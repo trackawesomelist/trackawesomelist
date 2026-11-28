@@ -12,6 +12,10 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 *   [TradingCalendars](https://tradingcalendars.com) - Offers a free plan for Market Holidays API (10 API calls a day, no card). FX, bank, payment-system, and exchange calendars for fintech and market infrastructure — plus live open, half-day, or closed status for every exchange, through one API.
 
+### DNS
+
+*   [Nomadns](https://nomadns.net) - Free and open-source DDNS service. 3 subdomains per account, up to 10 device hostnames per subdomain, IPv4/IPv6, HTTPS updates, DNSSEC and ACME DNS-01.
+
 ### Remote Desktop Tools
 
 *   [DeviceView](https://deviceview.ai) - Unattended remote view and control for Android, iOS, Windows, macOS and Linux (including Wayland) devices over peer-to-peer WebRTC, right from the browser, plus automations for self-healing fleets. Free for up to 5 devices.

@@ -8,9 +8,17 @@ This is list of discounts on software (SaaS, PaaS, IaaS, etc.) and other offerin
 
 ## [Nov 30 - Dec 06, 2026](/content/2026/48/README.md)
 
+### Web Hosting
+
+*   [Simafri VPS for Students](https://www.simafri.com/en/free-vps-for-students/) \[FREE] - Free VPS (1 vCPU, 2 GB RAM, 20 GB NVMe, root SSH) for 10 months for students whose school partners with Fondation Simafri; the school confirms enrollment.
+
 ### Learning Resources
 
 *   [TCM Security](https://certifications.tcm-sec.com/) \[DISCOUNT] - Practical, hands-on cybersecurity certifications (PNPT, PJPT and more). Students get a 20% off coupon.
+
+### Lists and trackers
+
+*   [Student Offers (⭐7)](https://github.com/ATSDopi/TheStudentRepo) \[FREE] - An international list of student discounts, credits, freebies and free tools, sorted by category and country (65+ countries). Each offer states its verification method (SheerID, UNiDAYS, Student Beans, GitHub Education, ISIC) and each category splits student-gated offers from a free-for-everyone tier. A weekly link-check keeps it maintained.
 
 ## [Nov 16 - Nov 22, 2026](/content/2026/46/README.md)
 

@@ -2,21 +2,27 @@
 
 :neckbeard: Awesome list GitHub Wikis
 
-[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/MyHoneyBadger/awesome-github-wiki/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 MyHoneyBadger/awesome-github-wiki](https://github.com/MyHoneyBadger/awesome-github-wiki) · ⭐ 487 · 🏷️ Miscellaneous
+[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/MyHoneyBadger/awesome-github-wiki/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 MyHoneyBadger/awesome-github-wiki](https://github.com/MyHoneyBadger/awesome-github-wiki) · ⭐ 502 · 🏷️ Miscellaneous
 
 [ Daily / [Weekly](/content/MyHoneyBadger/awesome-github-wiki/week/README.md) / [Overview](/content/MyHoneyBadger/awesome-github-wiki/readme/README.md) ]
+
+## [Nov 28, 2026](/content/2026/11/28/README.md)
+
+### Useful links with tips & tricks
+
+*   [GitHub repository on documenting REST APIs for the GitHub wiki (⭐13)](https://github.com/binkley/wiki-docs)
 
 ## [Sep 06, 2026](/content/2026/09/06/README.md)
 
 ### Examples
 
-*   [Isthimius/Gondwana (⭐14)](https://github.com/Isthimius/Gondwana/wiki)
+*   [Isthimius/Gondwana (⭐21)](https://github.com/Isthimius/Gondwana/wiki)
 
 ## [Aug 30, 2026](/content/2026/08/30/README.md)
 
 ### Popular AI Tools
 
-*   [Github Wiki Generator (⭐0)](https://github.com/Samyc2002/GithubWikiGenerator)
+*   [Github Wiki Generator (⭐1)](https://github.com/Samyc2002/GithubWikiGenerator)
 
 ## [May 26, 2026](/content/2026/05/26/README.md)
 
@@ -24,10 +30,10 @@
 
 *   [CodeWiki (Google)](https://codewiki.google/)
 *   [DeepWiki](https://docs.devin.ai/work-with-devin/deepwiki)
-*   [RepoWiki (⭐259)](https://github.com/he-yufeng/RepoWiki)
+*   [RepoWiki (⭐312)](https://github.com/he-yufeng/RepoWiki)
 *   [LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)
 *   [Github Wiki Generator (⭐13)](https://github.com/Satttoshi/github-wiki-generator)
-*   [OpenDeepWiki (⭐3.6k)](https://github.com/AIDotNet/OpenDeepWiki)
+*   [OpenDeepWiki (⭐3.7k)](https://github.com/AIDotNet/OpenDeepWiki)
 
 ## [Mar 29, 2026](/content/2026/03/29/README.md)
 
@@ -39,7 +45,7 @@
 
 ### Examples
 
-*   [GyulyVGC/sniffnet (⭐41k)](https://github.com/GyulyVGC/sniffnet/wiki)
+*   [GyulyVGC/sniffnet (⭐43k)](https://github.com/GyulyVGC/sniffnet/wiki)
 
 ### Useful links with tips & tricks
 
@@ -49,7 +55,7 @@
 
 ### Examples
 
-*   [AWS/aws-parallelcluster (⭐889)](https://github.com/aws/aws-parallelcluster/wiki)
+*   [AWS/aws-parallelcluster (⭐886)](https://github.com/aws/aws-parallelcluster/wiki)
 
 ## [Apr 23, 2025](/content/2025/04/23/README.md)
 
@@ -109,7 +115,7 @@
 
 ### Examples
 
-*   [internetarchive/openlibrary (⭐6.6k)](https://github.com/internetarchive/openlibrary/wiki)
+*   [internetarchive/openlibrary (⭐7k)](https://github.com/internetarchive/openlibrary/wiki)
 
 ## [Oct 01, 2023](/content/2023/10/01/README.md)
 
@@ -121,7 +127,7 @@
 
 ### Useful links with tips & tricks
 
-*   [Search wiki of the repository on GitHub (⭐196)](https://github.com/linyows/github-wiki-search)
+*   [Search wiki of the repository on GitHub (⭐197)](https://github.com/linyows/github-wiki-search)
 
 ## [Jun 10, 2023](/content/2023/06/10/README.md)
 
@@ -228,12 +234,6 @@
 ### Useful links with tips & tricks
 
 *   [Git Tutorial - 24 - GitHub Wiki](https://www.youtube.com/watch?v=4B0XNThjO0E)
-
-## [Sep 25, 2022](/content/2022/09/25/README.md)
-
-### Examples
-
-*   [facebook/react-native (⭐126k)](https://github.com/facebook/react-native/wiki)
 
 ## [Sep 24, 2022](/content/2022/09/24/README.md)
 

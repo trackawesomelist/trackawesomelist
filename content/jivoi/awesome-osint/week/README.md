@@ -6,6 +6,29 @@
 
 [ [Daily](/content/jivoi/awesome-osint/README.md) / Weekly / [Overview](/content/jivoi/awesome-osint/readme/README.md) ]
 
+## [Nov 30 - Dec 06, 2026](/content/2026/48/README.md)
+
+### Social Media Tools / TikTok
+
+*   [Tikvoya](https://tikvoya.com/) - Browser-based TikTok profile viewer for OSINT research. Explore public profiles, recent videos, comments, and available follower/following lists without a TikTok login.
+
+### Domain and IP Research / GitHub
+
+*   [Netcraft Site Report](https://toolbar.netcraft.com/site_report?url=example.com) - is an online database that will provide you a report with detail information about a particular website and the history associated with it.
+
+### Data and Statistics / GitHub
+
+*   [ILO World Employment and Social Outlook Trends](https://www.ilo.org/publications/world-employment-and-social-outlook-trends-2015)
+*   [Population Reference Bureau Data Finder](https://www.prb.org/data/)
+
+### Browsers / GitHub
+
+*   [Tor Browser](https://www.torproject.org/download/) - Tor is a free software that prevents people from learning your location or browsing habits by letting you communicate anonymously on the Internet.
+
+### OSINT RSS Feeds / GitHub
+
+*   [OSINT Combine Blog](https://www.osintcombine.com/blog) - Current OSINT tradecraft, investigations, and monitoring workflows.
+
 ## [Nov 23 - Nov 29, 2026](/content/2026/47/README.md)
 
 ### Data Breach Search Engines
@@ -50,7 +73,7 @@
 
 ### Other Tools / GitHub
 
-*   [btc-toolkit (⭐3)](https://github.com/devdavidejesus/btc-toolkit) - Command line tool to read Bitcoin on-chain data: decode OP\_RETURN messages and inscriptions, inspect addresses and transactions, and verify a transaction against its block's Merkle proof.
+*   [btc-toolkit (⭐5)](https://github.com/devdavidejesus/btc-toolkit) - Command line tool to read Bitcoin on-chain data: decode OP\_RETURN messages and inscriptions, inspect addresses and transactions, and verify a transaction against its block's Merkle proof.
 
 ## [Nov 02 - Nov 08, 2026](/content/2026/44/README.md)
 
@@ -73,7 +96,7 @@
 
 ### Geospatial Research and Mapping Tools / GitHub
 
-*   [Aleph (⭐875)](https://github.com/Belluxx/Aleph) - Download satellite imagery, Street View photos, 3D models, buildings and elevation for any area or point on Earth. No API keys required.
+*   [Aleph (⭐956)](https://github.com/Belluxx/Aleph) - Download satellite imagery, Street View photos, 3D models, buildings and elevation for any area or point on Earth. No API keys required.
 
 ### Privacy and Encryption Tools / GitHub
 
@@ -133,7 +156,7 @@
 
 ### Google Dorks Tools
 
-*   [DorkEye (⭐162)](https://github.com/xPloits3c/DorkEye) - Automated Google dorking tool that generates thousands of advanced queries per second from a file to find exposed files, thanks to CAPTCHA bypass and ban avoidance. It also tests for vulnerabilities, runs multi-agent analysis, and extracts metadata.
+*   [DorkEye (⭐165)](https://github.com/xPloits3c/DorkEye) - Automated Google dorking tool that generates thousands of advanced queries per second from a file to find exposed files, thanks to CAPTCHA bypass and ban avoidance. It also tests for vulnerabilities, runs multi-agent analysis, and extracts metadata.
 
 ### Speciality Search Engines
 
@@ -141,8 +164,8 @@
 
 ### Social Media Tools / Telegram
 
-*   [Telegram-Archive (⭐252)](https://github.com/GeiserX/Telegram-Archive) - Self-hosted backup of a Telegram account's chats and media that runs on a schedule, keeps edits and deleted messages, and has a local web viewer with search across every chat.
-*   [tg-chat-dump (⭐6)](https://github.com/renkagod/tg-chat-dump) - Archives a whole Telegram group, channel or forum into a searchable SQLite database and per-topic text and JSONL files, at 100k+ messages a minute in Telegram's export mode. Filters by date, author and message type.
+*   [Telegram-Archive (⭐260)](https://github.com/GeiserX/Telegram-Archive) - Self-hosted backup of a Telegram account's chats and media that runs on a schedule, keeps edits and deleted messages, and has a local web viewer with search across every chat.
+*   [tg-chat-dump (⭐7)](https://github.com/renkagod/tg-chat-dump) - Archives a whole Telegram group, channel or forum into a searchable SQLite database and per-topic text and JSONL files, at 100k+ messages a minute in Telegram's export mode. Filters by date, author and message type.
 *   [TGScope](https://tgscope.io/) - Search engine and catalog of 3M+ public Telegram channels by topic, language and size, with per-channel stats and event pages that collect posts mentioning places, companies and people.
 *   [TGScope Channel Creation Date](https://tgscope.io/tools/telegram-channel-creation-date) - Web tool that tells when a Telegram channel or supergroup was created from its username, t.me link or numeric ID.
 *   [Tme-s (⭐2)](https://github.com/axmaier/tme-s) - Reads public Telegram channels through the logged-out t.me/s/ web preview: no API key, no phone number, no account. Keyword filter, JSON output, Python stdlib only.
@@ -322,7 +345,6 @@
 *   [Google Public Data Explorer](https://www.google.com/publicdata/directory)
 *   [Government of Canada Open Data](https://open.canada.ca/en)
 *   [Human Development Reports](https://hdr.undp.org/en/global-reports)
-*   [ILO World Employment and Social Outlook Trends](https://www.ilo.org/global/research/global-reports/weso/2015/lang--en/index.htm)
 *   [ILOSTAT](https://www.ilo.org/ilostat/faces/oracle/webcenter/portalapp/pagehierarchy/Page137.jspx?_afrLoop=443508925711569\&clean=true#%40%3F_afrLoop%3D443508925711569%26clean%3Dtrue%26_adf.ctrl-state%3Dl4dwldaf3_9)
 *   [IMF World Economic Outlook Database](https://www.imf.org/external/ns/cs.aspx?id=28)
 *   [Index Mundi](https://www.indexmundi.com)
@@ -339,7 +361,6 @@
 *   [Paul Hensel’s General Informational Data Page](https://www.paulhensel.org/dataintl.html)
 *   [Penn World Table](https://www.rug.nl/research/ggdc/data/pwt/pwt-8.1)
 *   [Pew Research Center](https://www.pewinternet.org/datasets)
-*   [Population Reference Bureau Data Finder](https://www.prb.org/DataFinder.aspx)
 *   [PRS Risk Indicators](https://www.prsgroup.com)
 *   [SESRIC Basic Social and Economic Indicators](https://www.sesric.org/baseind.php)
 *   [SESRIC Databases](https://www.sesric.org/databases-index.php)
@@ -579,7 +600,6 @@
 *   [IPFingerprints](https://www.ipfingerprints.com) - is used to find the approximate geographic location of an IP address along with some other useful information including ISP, TimeZone, Area Code, State.
 *   [IPVoid](https://www.ipvoid.com) - IP address toolset.
 *   [Kloth](https://www.kloth.net/services)
-*   [Netcraft Site Report](https://toolbar.netcraft.com/site_report?url=undefined#last_reboot) - is an online database that will provide you a report with detail information about a particular website and the history associated with it.
 *   [OpenLinkProfiler](https://www.openlinkprofiler.org/)
 *   [RedirectDetective](https://redirectdetective.com)
 *   [SameID](https://sameid.net)
@@ -1116,7 +1136,6 @@
 *   [EUvsDisinfo](https://euvsdisinfo.eu/category/blog/feed/) - Research, analysis, and case studies focused on disinformation narratives and influence operations.
 *   [Fake News – Inforrm's Blog](https://inforrm.org/tag/fake-news/feed/) - Media law and misinformation analysis relevant to disinformation investigations.
 *   [Krebs on Security](https://krebsonsecurity.com/feed/) - Investigative reporting on cybercrime, breaches, and threat actors.
-*   [OSINT Combine Blog](https://www.osintcombine.com/blog-feed.xml) - Current OSINT tradecraft, investigations, and monitoring workflows.
 *   [SANS Internet Storm Center Diary (Full Text)](https://isc.sans.edu/rssfeed_full.xml) - High-signal incident reports, malware observations, and operational security analysis.
 *   [The Citizen Lab](https://citizenlab.ca/feed/) - Research on surveillance, spyware, censorship, and digital threats relevant to advanced OSINT work.
 *   [Trace Labs Blog](https://www.tracelabs.org/blog/rss.xml) - Missing-person OSINT methodology, case support, and investigative workflows.
@@ -2082,7 +2101,7 @@
 
 ### Infographics and Data Visualization / GitHub
 
-*   [Perspective (⭐11k)](https://github.com/finos/perspective) - interactive data visualization and analytics component, well-suited for large, streaming and static datasets.
+*   [Perspective (⭐12k)](https://github.com/finos/perspective) - interactive data visualization and analytics component, well-suited for large, streaming and static datasets.
 
 ### Other Tools / GitHub
 
@@ -2600,7 +2619,7 @@
 
 ### Username Check / GitHub
 
-*   [Sherlock (⭐111k)](https://github.com/sherlock-project/sherlock) - Search for a username in multiple platforms/websites.
+*   [Sherlock (⭐119k)](https://github.com/sherlock-project/sherlock) - Search for a username in multiple platforms/websites.
 
 ### Browsers / GitHub
 
@@ -2798,10 +2817,6 @@
 ### Keywords Discovery and Research / GitHub
 
 *   [Google Trends](https://www.google.com/trends) - See how many users are searching for specific keywords.
-
-### Browsers / GitHub
-
-*   [Tor Browser](https://www.torproject.org/projects/torbrowser.html.en) - Tor is a free software that prevents people from learning your location or browsing habits by letting you communicate anonymously on the Internet.
 
 ### Other Tools / GitHub
 
