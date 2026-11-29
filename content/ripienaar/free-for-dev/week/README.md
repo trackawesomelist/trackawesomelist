@@ -46,6 +46,10 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 *   [Nomadns](https://nomadns.net) - Free and open-source DDNS service. 3 subdomains per account, up to 10 device hostnames per subdomain, IPv4/IPv6, HTTPS updates, DNSSEC and ACME DNS-01.
 
+### Storage and Media Processing
+
+*   [file.cafe](https://file.cafe/) - Free uploads up to 20 GB per file without an account; files are deleted after 7 days, or 30 days with a free account. Open-source CLI for uploading from the terminal or CI.
+
 ### Analytics, Events and Statistics
 
 *   [Hotjar](https://contentsquare.com/) - Website Analytics and Reports . Free Plan allows 2000 pageviews/day. One hundred snapshots/day (max capacity: 300). Three snapshot heatmaps can be stored for 365 days. Unlimited Team Members. Also in App and standalone surveys, feedback widgets with screenshots. Free tier allows creating 3 surveys & 3 feedback widgets and collecting 20 responses per month.

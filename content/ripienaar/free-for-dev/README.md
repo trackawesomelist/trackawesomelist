@@ -12,6 +12,10 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 *   [Mailpassed DMARC monitoring](https://mailpassed.com/monitor) - A dashboard that explains DMARC reports in plain English. Free forever for one domain with a 30-day view and 13 months of report history, no credit card required
 
+### Storage and Media Processing
+
+*   [file.cafe](https://file.cafe/) - Free uploads up to 20 GB per file without an account; files are deleted after 7 days, or 30 days with a free account. Open-source CLI for uploading from the terminal or CI.
+
 ## [Nov 28, 2026](/content/2026/11/28/README.md)
 
 ### APIs, Data, and ML

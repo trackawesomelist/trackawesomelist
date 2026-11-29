@@ -45,6 +45,7 @@ Contributions welcome. Add links through pull requests or create an issue to sta
 ## Community resources
 
 *   [Buddy Visual Tests](https://buddy.works/docs/tests/visual-tests/storybook) - Visual regression testing for Storybook in the Buddy.Works cloud. Upload the built Storybook to compare every story with approved baselines across browsers and devices, and get a hosted Storybook for each tested version.
+*   [CoDesignFlo](https://codesignflo.com) - Renders your stories as Figma components on every commit, and sends designers' edits back to your coding agent.
 *   [DEV.to #storybook](https://dev.to/t/storybook) - Posts about Storybook on DEV.to blogging platform.
 *   [Documentation Primitives](https://github.com/DAN-AKL/storybook-documentation-primitives) - Custom DocBlocks for Storybook Docs.
 *   [Sherlo](https://sherlo.io) - Visual regression testing for React Native, integrated with Storybook; renders on iOS and Android simulators in the cloud.

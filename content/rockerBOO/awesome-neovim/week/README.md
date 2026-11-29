@@ -30,6 +30,10 @@ Collections of awesome neovim plugins.
 *   [Malick-Tammal/chroma.nvim (⭐17)](https://github.com/Malick-Tammal/chroma.nvim) - Fast, customizable Lua theming engine for Neovim with 99+ base46-compatible colorschemes.
 *   [j4flmao/themeforge\_nvim (⭐3)](https://github.com/j4flmao/themeforge_nvim) - Visual theme workbench to preview, blend, and tune editor colors without editing config files.
 
+### Colorscheme / Colorscheme Switchers
+
+*   [Christian-SC26/rex-theme.nvim (⭐2)](https://github.com/Christian-SC26/rex-theme.nvim) - Two-way colorscheme sync with the Rex terminal on macOS, with separate dark and light themes and every Rex theme available as a colorscheme.
+
 ### Utility / Cursorline
 
 *   [kochetkov-ma/brewpage-nvim (⭐2)](https://github.com/kochetkov-ma/brewpage-nvim) - Publish buffers or selections to BrewPage as shareable web pages and copy the link.
@@ -41,6 +45,10 @@ Collections of awesome neovim plugins.
 ### Remote Development / Indent
 
 *   [mistgc/sshdev.nvim (⭐3)](https://github.com/mistgc/sshdev.nvim) - Happily develop on a remote machine, similar to VSCode's "Remote-SSH" plugin.
+
+### Workflow / Competitive Programming
+
+*   [monroedean/vimcoach (⭐2)](https://github.com/monroedean/vimcoach) - Buffer-aware Vim motion and editing coach.
 
 ## [Nov 23 - Nov 29, 2026](/content/2026/47/README.md)
 
@@ -102,7 +110,7 @@ Collections of awesome neovim plugins.
 
 ### Utility / Cursorline
 
-*   [leblocks/treetags.nvim (⭐0)](https://github.com/leblocks/treetags.nvim) - Fast, Tree-sitter-based code tags and symbol navigation.
+*   [leblocks/treetags.nvim (⭐8)](https://github.com/leblocks/treetags.nvim) - Fast, Tree-sitter-based code tags and symbol navigation.
 
 ### Workflow / Stats Tracking
 

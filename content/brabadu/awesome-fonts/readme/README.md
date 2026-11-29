@@ -72,6 +72,7 @@ A curated list of fonts and typography resources.
 *   [Open Baskerville (⭐393)](https://github.com/klepas/open-baskerville)
 *   [Redacted (⭐5.4k)](https://github.com/christiannaths/Redacted-Font) - Keep your wireframes free of distracting Lorem Ipsum
 *   [SansBullshitSans (⭐324)](https://github.com/RoelN/SansBullshitSans)
+*   [Sixrow (⭐0)](https://github.com/excellent-so/sixrow) - Scanline display variable font with an adjustable gap between six rows, plus a mono
 *   [Urbanist (⭐574)](https://github.com/coreyhu/Urbanist) - Geometric sans-serif variable font
 *   [Vazirmatn Soft (⭐2)](https://github.com/truthofmatthew/vazirmatn-soft) - A rounded Persian and Arabic typeface based on Vazirmatn, with a variable weight axis
 *   [Vigil (⭐4)](https://github.com/vigilantkeno/vigilfont) - A softened geometric grotesk for body copy, rounded by hierarchy rather than uniformly
@@ -163,6 +164,7 @@ A curated list of fonts and typography resources.
 *   [Hack (⭐17k)](https://github.com/source-foundry/Hack)
 *   [Inconsolata](http://levien.com/type/myfonts/inconsolata.html)
 *   [Lab Mono (⭐155)](https://github.com/hatsumatsu/Lab-Mono) - Geometric monospaced typeface
+*   [Luciole Mono](https://scriptor-pro.github.io/luciole-mono/) - Monospaced version of Luciole, a typeface designed for visually impaired readers, with clearly distinguishable characters
 *   [Maple Mono](https://font.subf.dev/en/) - Smooth your coding flow
 *   [Meslo-Font (⭐2.7k)](https://github.com/andreberg/Meslo-Font) - Customized version of Apple's Menlo font
 *   [Miracode (⭐1.4k)](https://github.com/IdreesInc/Miracode)

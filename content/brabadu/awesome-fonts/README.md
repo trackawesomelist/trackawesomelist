@@ -6,6 +6,16 @@ Curated list of fonts and everything
 
 [ Daily / [Weekly](/content/brabadu/awesome-fonts/week/README.md) / [Overview](/content/brabadu/awesome-fonts/readme/README.md) ]
 
+## [Nov 29, 2026](/content/2026/11/29/README.md)
+
+### Free fonts / Fonts
+
+*   [Sixrow (⭐0)](https://github.com/excellent-so/sixrow) - Scanline display variable font with an adjustable gap between six rows, plus a mono
+
+### Programming fonts / Fonts
+
+*   [Luciole Mono](https://scriptor-pro.github.io/luciole-mono/) - Monospaced version of Luciole, a typeface designed for visually impaired readers, with clearly distinguishable characters
+
 ## [Nov 22, 2026](/content/2026/11/22/README.md)
 
 ### Free fonts / Fonts

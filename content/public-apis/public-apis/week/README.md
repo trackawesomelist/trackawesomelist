@@ -142,6 +142,17 @@ A collective list of free APIs
   Install: [Glama](https://glama.ai/mcp/connectors/domains.unique/mcp-server) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=domains.unique/mcp-server)
 
 
+- Name: [Waitlyze](https://waitlyze.com/docs/mcp)
+
+  Description: Open-source waitlist platform: launch pages, referral fraud checks, analytics and broadcasts
+
+  Auth: `OAuth`
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/com.waitlyze/waitlyze) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=waitlyze)
+
+
 
 ### Vehicle
 
@@ -170,6 +181,17 @@ A collective list of free APIs
 
 ### Art & Design
 
+- API: [ColorID](https://colorid.org/api/)
+
+  Description: Closest paint colors to any hex across 35 brands and RAL, plus search by color name or code
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
 - API: [DummyImg](https://www.dummyimg.in/)
 
   Description: Generate placeholder images of any size with custom text, colors, fonts and formats
@@ -195,6 +217,17 @@ A collective list of free APIs
 
 ### Books
 
+- API: [OpenQuran](https://openquran.app/en/developers)
+
+  Description: Free AI search that returns Quran surah and verse references from a plain-language query
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: No
+
+
 - API: [Sovereign Logos](https://sovereignlogos.com/developers)
 
   Description: Septuagint, KJV with Apocrypha, Geneva and WEB Bible text with citation links
@@ -214,6 +247,17 @@ A collective list of free APIs
   Description: Real estate LLC skip trace, video hook transcripts, eBay sold comps and building permits
 
   Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [Hailtrades](https://hailtrades.com/for-agents)
+
+  Description: Emergency plumbers and electricians in Toronto/GTA: hours, call-out fees, licences
+
+  Auth: No
 
   HTTPS: Yes
 
@@ -259,6 +303,17 @@ A collective list of free APIs
   CORS: No
 
 
+- API: [CoinStats](https://coinstats.app/api-docs)
+
+  Description: Crypto prices, market data, wallet balances and news
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
 - API: [SODAX](https://docs.sodax.com/developers/http-api)
 
   Description: Cross-network swap quotes and intents across 20+ networks, plus token, price and intent data
@@ -272,6 +327,17 @@ A collective list of free APIs
 
 
 ### Data Validation
+
+- API: [CheckVAT](https://checkvatnumber.co.uk/vat-api)
+
+  Description: UK and EU VAT number checks: live EU VIES lookups and UK format and check digit validation
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
 
 - API: [Qelka](https://qelka.com/docs)
 
@@ -379,6 +445,17 @@ A collective list of free APIs
   CORS: Yes
 
 
+- API: [UrlChart](https://urlchart.com)
+
+  Description: Chart images from a URL, compatible with Google Image Charts; free tier without a key
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: No
+
+
 
 ### Documents & Productivity
 
@@ -453,6 +530,28 @@ A collective list of free APIs
   CORS: No
 
 
+- API: [MyTempMail](https://mytempmail.cc/developers/)
+
+  Description: Disposable receive-only inboxes for testing signup and verification emails
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+- API: [Sendfinery](https://sendfinery.com/docs)
+
+  Description: Check a domain's SPF, DKIM, DMARC and MX records, look up DNS and analyze email headers
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
 
 ### Environment
 
@@ -510,6 +609,19 @@ A collective list of free APIs
   : [Run in Postman](https://www.postman.com/lagt-82-1642194/eu-etf-check/collection/1zkmpm6/eu-etf-check-api)
 
 
+- API: [Fear Gauge by Trifecta Signals (⭐1)](https://github.com/trifectasignals/fear-gauge-feed)
+
+  Description: Daily close-based stock market sentiment gauge (0-100) as free JSON
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+  : 
+
+
 - API: [Investboard Public Calculators](https://investboard.com/calculators/api)
 
   Description: Compound interest, fund fees, rebalancing, and German investment tax calculations
@@ -534,6 +646,70 @@ A collective list of free APIs
   CORS: Unknown
 
 
+- API: [Numbers, Singapore](https://numbers.sg/developers/)
+
+  Description: Singapore SORA, T-bills, COE, CPF, tax and SGD exchange rates, each with its source and date
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [T21](https://t21.one/en/developers/)
+
+  Description: Mongolian financial facts (prices, filings, ownership, statistics) with source and observation time
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+  : 
+
+
+- API: [Trifecta Oscillator (⭐1)](https://github.com/trifectasignals/oscillator-feed)
+
+  Description: Daily close-based market-breadth oscillator reading as free JSON, history back to 1999
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+  : 
+
+
+- API: [YieldTerminal Pro](https://yieldterminalpro.com/developers)
+
+  Description: Quarterly revenue, net income and EPS read from company results filings, each with its SEC link
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+  : 
+
+
+
+### Food & Drink
+
+- API: [HealthyFastFood](https://healthyfastfood.org/developers)
+
+  Description: Restaurant menu, nutrition, size and allergen data for 290+ chains across 6 countries
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
 
 ### Geocoding
 
@@ -542,6 +718,39 @@ A collective list of free APIs
   Description: Danish addresses: autocomplete, lookup, reverse geocoding, cleansing (DAWA-compatible)
 
   Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [IPDatum](https://www.ipdatum.com/docs)
+
+  Description: IPv4/IPv6 geolocation, ASN, and VPN/proxy/Tor/cloud/anycast signals with confidence radius
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [ParseAddr](https://parseaddr.com/docs)
+
+  Description: Split free-text postal addresses into structured fields
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [PostalCR](https://postalcr.dev/en/api/)
+
+  Description: Costa Rica postal codes for every province, canton and district, plus towns and beaches
+
+  Auth: No
 
   HTTPS: Yes
 
@@ -645,6 +854,17 @@ A collective list of free APIs
   CORS: Unknown
 
 
+- API: [nRouter](https://nrouter.ai/docs)
+
+  Description: OpenAI-compatible LLM gateway with routing, per-key budgets and request audit records
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
+
 
 ### Music
 
@@ -684,6 +904,17 @@ A collective list of free APIs
   CORS: No
 
 
+- API: [GPU Price Index](https://bestneoclouds.com/gpu-price-index/)
+
+  Description: On-demand GPU cloud prices per GPU-hour from 21 providers, plus a weekly median index (CSV, JSON)
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
 
 ### Photography
 
@@ -712,6 +943,17 @@ A collective list of free APIs
   CORS: Yes
 
 
+- API: [Starport](https://starport.im/data/api)
+
+  Description: Visible satellite passes, launch schedule with viewing spots, satellite coverage, GPS jamming
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: No
+
+
 - API: [VPS Scouter](https://vpsscouter.com/data)
 
   Description: Weekly VPS prices and specs from 34 providers in CSV and JSON, CC BY 4.0
@@ -724,7 +966,32 @@ A collective list of free APIs
 
 
 
+### Security
+
+- API: [EPSS](https://api.first.org/epss/)
+
+  Description: Exploit Prediction Scoring System scores for CVEs, published daily by FIRST
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
 ### Shopping
+
+- API: [CompsAPI](https://compsapi.com/docs)
+
+  Description: Sold eBay listings with 3 years of price history, plus sold prices from 12 more marketplaces
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
 
 - API: [EverBee Research](https://research-open-api.everbee.com/docs/swagger.html)
 
@@ -856,6 +1123,20 @@ A collective list of free APIs
   Description: Subtitles for movies and TV episodes by IMDb or TMDB id
 
   Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Weather
+
+- API: [tides.watch](https://tides.watch/api/)
+
+  Description: Worldwide tide times and heights from official and open sources
+
+  Auth: `apiKey`
 
   HTTPS: Yes
 
@@ -27014,20 +27295,6 @@ A collective list of free APIs
 
 
 ## [Dec 21 - Dec 27, 2020](/content/2020/51/README.md)
-
-### Cryptocurrency
-
-- API: [CoinStats](https://documenter.getpostman.com/view/5734027/RzZ6Hzr3?version=latest)
-
-  Description: Crypto Tracker
-
-  Auth: No
-
-  HTTPS: Yes
-
-  CORS: Unknown
-
-
 
 ### Games & Comics
 

@@ -6,6 +6,12 @@ A collection of awesome resources about @storybookjs ecosystem 🎨
 
 [ Daily / [Weekly](/content/lauthieb/awesome-storybook/week/README.md) / [Overview](/content/lauthieb/awesome-storybook/readme/README.md) ]
 
+## [Nov 29, 2026](/content/2026/11/29/README.md)
+
+### Community resources
+
+*   [CoDesignFlo](https://codesignflo.com) - Renders your stories as Figma components on every commit, and sends designers' edits back to your coding agent.
+
 ## [Nov 26, 2026](/content/2026/11/26/README.md)
 
 ### Community resources

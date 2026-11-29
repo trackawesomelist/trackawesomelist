@@ -11,6 +11,7 @@ A collection of awesome resources about @storybookjs ecosystem 🎨
 ### Community resources
 
 *   [Buddy Visual Tests](https://buddy.works/docs/tests/visual-tests/storybook) - Visual regression testing for Storybook in the Buddy.Works cloud. Upload the built Storybook to compare every story with approved baselines across browsers and devices, and get a hosted Storybook for each tested version.
+*   [CoDesignFlo](https://codesignflo.com) - Renders your stories as Figma components on every commit, and sends designers' edits back to your coding agent.
 
 ## [Oct 26 - Nov 01, 2026](/content/2026/43/README.md)
 

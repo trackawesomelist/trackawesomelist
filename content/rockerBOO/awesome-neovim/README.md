@@ -12,9 +12,17 @@ Collections of awesome neovim plugins.
 
 *   [j4flmao/themeforge\_nvim (⭐3)](https://github.com/j4flmao/themeforge_nvim) - Visual theme workbench to preview, blend, and tune editor colors without editing config files.
 
+### Colorscheme / Colorscheme Switchers
+
+*   [Christian-SC26/rex-theme.nvim (⭐2)](https://github.com/Christian-SC26/rex-theme.nvim) - Two-way colorscheme sync with the Rex terminal on macOS, with separate dark and light themes and every Rex theme available as a colorscheme.
+
 ### Editing Support / Comment
 
 *   [VerySpecificAccount/gliter.nvim#gliter.undotree (⭐2)](https://github.com/VerySpecificAccount/gliter.nvim/blob/main/doc/gliter.undotree.md) - Module of `gliter.nvim` for the built-in `:Undotree` viewer: a `<Leader>u` toggle, colors for every part of the tree, and a full-width bottom window showing the diff of each undo step.
+
+### Workflow / Competitive Programming
+
+*   [monroedean/vimcoach (⭐2)](https://github.com/monroedean/vimcoach) - Buffer-aware Vim motion and editing coach.
 
 ## [Nov 26, 2026](/content/2026/11/26/README.md)
 
@@ -102,7 +110,7 @@ Collections of awesome neovim plugins.
 
 ### Utility / Cursorline
 
-*   [leblocks/treetags.nvim (⭐0)](https://github.com/leblocks/treetags.nvim) - Fast, Tree-sitter-based code tags and symbol navigation.
+*   [leblocks/treetags.nvim (⭐8)](https://github.com/leblocks/treetags.nvim) - Fast, Tree-sitter-based code tags and symbol navigation.
 
 ## [Nov 13, 2026](/content/2026/11/13/README.md)
 
