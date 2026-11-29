@@ -6,6 +6,16 @@ A curated list of Rust code and resources.
 
 [ Daily / [Weekly](/content/rust-unofficial/awesome-rust/week/README.md) / [Overview](/content/rust-unofficial/awesome-rust/readme/README.md) ]
 
+## [Nov 29, 2026](/content/2026/11/29/README.md)
+
+### Applications
+
+*   [Zfinix/another (⭐833)](https://github.com/Zfinix/another) - Desktop app built with Tauri that mirrors and controls Android phones from macOS, Linux and Windows, with a local MCP server that lets AI agents drive the phone
+
+### Applications / Utilities
+
+*   [qianyiai/KuroCat (⭐2k)](https://github.com/qianyiai/KuroCat) - Cross-platform 3D/2D transparent desktop typing cat and AI companion built with Tauri v2, featuring OS-level password privacy guard, OBS alpha overlay, and a built-in MCP server.
+
 ## [Nov 28, 2026](/content/2026/11/28/README.md)
 
 ### Applications / Industrial automation
@@ -335,7 +345,7 @@ A curated list of Rust code and resources.
 
 ### Applications / Text editors
 
-*   [sventmueller/splat (⭐87)](https://github.com/sventmueller/splat) - An ultrafast native Markdown editor for macOS on AppKit, no Electron. Edits in the preview leave untouched lines byte-for-byte identical, so Git diffs stay clean. LaTeX and Mermaid offline, 35 languages. [![build badge](https://github.com/sventmueller/splat/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/sventmueller/splat/actions/workflows/ci.yml)
+*   [sventmueller/splat (⭐94)](https://github.com/sventmueller/splat) - An ultrafast native Markdown editor for macOS on AppKit, no Electron. Edits in the preview leave untouched lines byte-for-byte identical, so Git diffs stay clean. LaTeX and Mermaid offline, 35 languages. [![build badge](https://github.com/sventmueller/splat/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/sventmueller/splat/actions/workflows/ci.yml)
 
 ## [Nov 02, 2026](/content/2026/11/02/README.md)
 

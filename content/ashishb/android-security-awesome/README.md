@@ -6,6 +6,17 @@ A collection of android security related resources
 
 [ Daily / [Weekly](/content/ashishb/android-security-awesome/week/README.md) / [Overview](/content/ashishb/android-security-awesome/readme/README.md) ]
 
+## [Nov 29, 2026](/content/2026/11/29/README.md)
+
+### Tools / Online Analyzers
+
+*   [Privara Unmask](https://tajapps.com/unmask/) - Online Android malware sandbox that detonates APKs on a sandboxed Android 17 phone and recovers the C2 server, with STIX/CSV/PDF reports, an API and an MCP connector. Not free (pay per result, free trial).
+
+### Tools / Misc Tools
+
+*   [BakaBlocker](https://gitlab.com/YKupriyanov/BakaBlocker) - Open-source autonomous on-device Android debloater and 24/7 OEM spyware/telemetry shield (`Background Jail`) using a local Wireless ADB bridge without PC or Root.
+*   [Null Messenger](https://gitlab.com/YKupriyanov/NullMessenger) - Open-source serverless, zero-storage RAM-only (`4 KB mlock`) ephemeral P2P messenger for Android over the BitTorrent Mainline DHT (`BEP-44`) with a built-in C++ OpenGL RAM keyboard, 20s message ash burn, 60s room coordinate teleportation, and 0.1ms accelerometer snatch-wipe.
+
 ## [Nov 25, 2026](/content/2026/11/25/README.md)
 
 ### Tools / Misc Tools

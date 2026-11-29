@@ -6,6 +6,12 @@ A curated list of testing resources
 
 [ Daily / [Weekly](/content/TheJambo/awesome-testing/week/README.md) / [Overview](/content/TheJambo/awesome-testing/readme/README.md) ]
 
+## [Nov 29, 2026](/content/2026/11/29/README.md)
+
+### Software / Accessibility & Usability Testing
+
+*   [a11ied (⭐1)](https://github.com/hypothesi/a11ied) - Accessibility testing CLI and library: WCAG and ARIA lookup, axe-core scans, and VoiceOver, NVDA, and TalkBack automation.
+
 ## [Nov 28, 2026](/content/2026/11/28/README.md)
 
 ### Software / Test Automation Frameworks
@@ -137,10 +143,6 @@ A curated list of testing resources
 ### Software / Service Virtualization
 
 *   [Buggregator (⭐1.1k)](https://github.com/buggregator/server) - Local debugging server with a mock server (OpenAPI import), HTTP request capture and a fake SMTP server whose API waits for an email and extracts one-time codes.
-
-### Software / Test Automation Frameworks
-
-*   [blastradius (⭐13)](https://github.com/baokhang83/blastradius) - Test impact analysis for JVM projects (Maven, Gradle, JUnit 5) that runs only the tests affected by a change, using class dependencies recorded by a Java agent.
 
 ### Software / Static Analysis
 

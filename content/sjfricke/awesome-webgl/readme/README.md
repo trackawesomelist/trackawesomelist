@@ -143,7 +143,7 @@ Processing Unit (GPU).
 
 #### Chrome Specific Tools/Debugger
 
-*   [GLSL Shader Editor Extension (⭐636)](https://github.com/spite/ShaderEditorExtension) - Chrome DevTools extension to help you edit shaders live in the browser.
+*   [GLSL Shader Editor Extension (⭐637)](https://github.com/spite/ShaderEditorExtension) - Chrome DevTools extension to help you edit shaders live in the browser.
 *   [Spector.js Extension](https://chromewebstore.google.com/detail/spectorjs/denbgaamihkadbghdceggmchnflmhpmk) - Explore and Troubleshoot your WebGL and WebGL2 scenes easily.
 *   [Webgl Insight (⭐914)](https://github.com/3Dparallax/insight) - Chrome extension WebGL debugging toolkit providing a variety of capabilities.
 
@@ -256,7 +256,7 @@ Processing Unit (GPU).
 
 *   [A-Frame](https://aframe.io/) - Web framework for building virtual reality experiences.
     *   [Awesome-AFrame (⭐1.3k)](https://github.com/aframevr/awesome-aframe)
-*   [Primrose (⭐535)](https://github.com/capnmidnight/Primrose/) - Rapidly prototype VR applications in your browser.
+*   [Primrose (⭐534)](https://github.com/capnmidnight/Primrose/) - Rapidly prototype VR applications in your browser.
 
 ## Libraries
 
@@ -268,7 +268,9 @@ Processing Unit (GPU).
 *   [Blend4Web](https://www.blend4web.com/en/) - Tool for interactive 3D visualization on the Internet.
 *   [ClayGL](https://claygl.xyz/) - WebGL graphic Library for building scalable Web3D applications.
 *   [CopperLicht](https://www.ambiera.com/copperlicht/index.html) - JavaScript library and WebGL 3D engine for creating games and 3D applications.
+*   [Crucible](https://crucible.codepawl.com/) - Cook crisp 3D with your AI. Stop prompting 3D blind. Shape live worlds with your AI.
 *   [Hilo3d (⭐668)](https://github.com/hiloteam/Hilo3d) - WebGL rendering engine for 3D games.
+*   [phoria2](https://kevs3d.co.uk/phoria2/) - Small, agent friendly WebGL 2 library for charts, diagrams, dashboards and product viewers.
 *   [PlayCanvas](https://playcanvas.com/) - Game engine platform to build interactive experiences.
 *   [Scene.js](http://scenejs.org/) - Extensible WebGL-based engine for high-detail 3D visualisation.
 *   [Three.js](https://threejs.org/) - Aimed to create an easy to use, lightweight, 3D library.
@@ -303,9 +305,9 @@ Processing Unit (GPU).
 
 *   [Cesium](https://cesium.com/) - Open-source library for world-class 3D globes and maps.
 *   [Deck.gl](http://deck.gl/) - WebGL overlay suite for React providing a set of highly performant data visualization overlays.
-*   [Globedots (⭐2)](https://github.com/swamoth/globedots) - Dot-matrix globe on WebGL2 in 17 kB, with markers, arcs, labels, heat maps, and a day-night line.
+*   [Globedots (⭐3)](https://github.com/swamoth/globedots) - Dot-matrix globe on WebGL2 in 17 kB, with markers, arcs, labels, heat maps, and a day-night line.
 *   [leaflet-webgl-markers (⭐3)](https://github.com/tang-tc/leaflet-webgl-markers) - Leaflet plugin for rendering millions of point markers on a single WebGL canvas, with FBO picking and zero redraw while dragging.
-*   [TradeCanvas (⭐52)](https://github.com/bonguynvan/tradecanvas) - Financial charting library that draws candles, indicators and depth heatmaps with WebGL 2, falling back to Canvas 2D.
+*   [TradeCanvas (⭐105)](https://github.com/bonguynvan/tradecanvas) - Financial charting library that draws candles, indicators and depth heatmaps with WebGL 2, falling back to Canvas 2D.
 *   [xeokit](https://xeokit.io/) - Web Graphics SDK for AEC/BIM applications with 3D-tiles, real-world coordinates and double precision.
 
 ### Computer Vision (GPGPU)
@@ -315,10 +317,10 @@ Processing Unit (GPU).
 
 ### Particles and Effects
 
-*   [NixieFX (⭐26)](https://github.com/azakhary/nixie-fx) - Particle and VFX runtime for PixiJS and Three.js, authored in a browser-based editor.
+*   [NixieFX (⭐33)](https://github.com/azakhary/nixie-fx) - Particle and VFX runtime for PixiJS and Three.js, authored in a browser-based editor.
 *   [Phenomenon (⭐1.8k)](https://github.com/vaneenige/phenomenon) - Very small, low-level WebGL library that provides the essentials to deliver a high performance experience.
-*   [textmode.js (⭐175)](https://github.com/humanbydefinition/textmode.js) - Lightweight, framework-agnostic creative coding library for real-time ASCII and textmode graphics using WebGL2.
-*   [Vysmo Transitions (⭐9)](https://github.com/vysmodev/vysmo) - Tree-shakable WebGL 2 library of 60 endpoint-correct transitions with mesh and multi-pass support, \~5 KB gzipped.
+*   [textmode.js (⭐184)](https://github.com/humanbydefinition/textmode.js) - Lightweight, framework-agnostic creative coding library for real-time ASCII and textmode graphics using WebGL2.
+*   [Vysmo Transitions (⭐10)](https://github.com/vysmodev/vysmo) - Tree-shakable WebGL 2 library of 60 endpoint-correct transitions with mesh and multi-pass support, \~5 KB gzipped.
 
 ### WebAR
 
@@ -332,7 +334,7 @@ Processing Unit (GPU).
 *   [OSG.js](https://cedricpinson.github.io/osgjs-website/) - WebGL framework based on OpenSceneGraph concepts to interact with WebGL.
 *   [Pex-gl](http://vorg.github.io/pex/) - JavaScript libraries for computational thinking in Plask/Node.js and WebGL.
 *   [React 360 (⭐8.7k)](https://github.com/facebookarchive/react-360) - Build VR websites and interactive 360 experiences with React (archived by Facebook).
-*   [Turbulenz (⭐5.1k)](https://github.com/turbulenz/turbulenz_engine) - Modular 3D and 2D game framework for making HTML5 powered games for browsers, desktops and mobile devices.
+*   [Turbulenz (⭐5.2k)](https://github.com/turbulenz/turbulenz_engine) - Modular 3D and 2D game framework for making HTML5 powered games for browsers, desktops and mobile devices.
 *   [Whitestorm.js](https://whs.io/) - Framework for developing 3D web apps with physics.
 
 ## Community
@@ -355,7 +357,7 @@ Processing Unit (GPU).
 
 > Similar awesome lists
 
-*   [awesome (⭐529k)](https://github.com/sindresorhus/awesome) - Curated list of awesome lists.
+*   [awesome (⭐538k)](https://github.com/sindresorhus/awesome) - Curated list of awesome lists.
 *   [awesome-opengl (⭐2.5k)](https://github.com/eug/awesome-opengl) - Curated list of awesome OpenGL libraries, debuggers and resources. Inspired by awesome-... stuff.
 *   [awesome-vulkan (⭐3.7k)](https://github.com/vinjn/awesome-vulkan) - Curated list of awesome Vulkan projects and ecosystem.
 *   [gamedev (⭐18k)](https://github.com/ellisonleao/magictools) - Awesome list about game development.

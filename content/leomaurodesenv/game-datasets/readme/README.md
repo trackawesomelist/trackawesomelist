@@ -110,12 +110,12 @@ API is *"a set of functions and procedures allowing the creation of applications
 
 *   [Habitica (⭐1.8k)](https://github.com/HabitRPG/habitica-android) - Gamify your life.
 *   [Pixel Dungeon (⭐4k)](https://github.com/watabou/pixel-dungeon) - Roguelike game.
-*   [Shattered Pixel Dungeon (⭐6.8k)](https://github.com/00-Evan/shattered-pixel-dungeon) - Improved Pixel Dungeon.
+*   [Shattered Pixel Dungeon (⭐6.9k)](https://github.com/00-Evan/shattered-pixel-dungeon) - Improved Pixel Dungeon.
 
 ### Web
 
-*   [Digger (⭐95)](https://github.com/lutzroeder/digger) - Boulderdash game.
-*   [Duck Hunt (⭐637)](https://github.com/MattSurabian/DuckHunt-JS) - Shooting game in ducks. [Play](http://duckhuntjs.com/).
+*   [Digger (⭐94)](https://github.com/lutzroeder/digger) - Boulderdash game.
+*   [Duck Hunt (⭐639)](https://github.com/MattSurabian/DuckHunt-JS) - Shooting game in ducks. [Play](http://duckhuntjs.com/).
 *   [Infinite Mario Bros (⭐534)](https://github.com/robertkleffner/mariohtml5) - Super Mario Bros. [Play](https://openhtml5games.github.io/games-mirror/dist/mariohtml5/main.html).
 *   [Onslaught! Arena (⭐204)](https://github.com/lostdecade/onslaught_arena) - Fight off hordes of medieval monsters. [Play](http://arcade.lostdecadegames.com/onslaught-arena/).
 *   [PixelGamesHub](https://pixelgameshub.com/) - Curated index of AI-powered browser games.
@@ -283,6 +283,7 @@ API is *"a set of functions and procedures allowing the creation of applications
 *   [Open HTML5 Games](https://github.com/OpenHTML5Games) - JavaScript and HTML5 games.
 *   [Open-source games](https://pt.wikipedia.org/wiki/Lista_de_jogos_de_c%C3%B3digo_aberto) - Open-source games (PT-BR).
 *   [PlayerSells Open Data (⭐0)](https://github.com/playersells/open-data/) - Measured streaming and creator datasets: Kick and Twitch viewing by category, simulcasting, and follower and engagement benchmarks (CC BY 4.0).
+*   [RespawnStack](https://respawnstack.com) - Curated directory of AI tools for game development (art, audio, code, production).
 *   [UCI](https://archive.ics.uci.edu/) - Datasets.
 
 ***

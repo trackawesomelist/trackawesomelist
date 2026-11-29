@@ -40,6 +40,7 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 ### Email
 
 *   [Buttondown](https://buttondown.com/) - Newsletter service. Up to 100 subscribers free
+*   [Mailpassed DMARC monitoring](https://mailpassed.com/monitor) - A dashboard that explains DMARC reports in plain English. Free forever for one domain with a 30-day view and 13 months of report history, no credit card required
 
 ### DNS
 

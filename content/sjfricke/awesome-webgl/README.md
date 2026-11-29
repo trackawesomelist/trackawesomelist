@@ -6,6 +6,13 @@ A curated list of awesome WebGL libraries, resources and much more
 
 [ Daily / [Weekly](/content/sjfricke/awesome-webgl/week/README.md) / [Overview](/content/sjfricke/awesome-webgl/readme/README.md) ]
 
+## [Nov 29, 2026](/content/2026/11/29/README.md)
+
+### Engines and Frameworks / Firefox Specific Tools/Debugger
+
+*   [Crucible](https://crucible.codepawl.com/) - Cook crisp 3D with your AI. Stop prompting 3D blind. Shape live worlds with your AI.
+*   [phoria2](https://kevs3d.co.uk/phoria2/) - Small, agent friendly WebGL 2 library for charts, diagrams, dashboards and product viewers.
+
 ## [Nov 15, 2026](/content/2026/11/15/README.md)
 
 ### Bug Reporting
@@ -112,9 +119,9 @@ A curated list of awesome WebGL libraries, resources and much more
 
 ### Maps and Visualizations / Firefox Specific Tools/Debugger
 
-*   [Globedots (⭐2)](https://github.com/swamoth/globedots) - Dot-matrix globe on WebGL2 in 17 kB, with markers, arcs, labels, heat maps, and a day-night line.
+*   [Globedots (⭐3)](https://github.com/swamoth/globedots) - Dot-matrix globe on WebGL2 in 17 kB, with markers, arcs, labels, heat maps, and a day-night line.
 *   [leaflet-webgl-markers (⭐3)](https://github.com/tang-tc/leaflet-webgl-markers) - Leaflet plugin for rendering millions of point markers on a single WebGL canvas, with FBO picking and zero redraw while dragging.
-*   [TradeCanvas (⭐52)](https://github.com/bonguynvan/tradecanvas) - Financial charting library that draws candles, indicators and depth heatmaps with WebGL 2, falling back to Canvas 2D.
+*   [TradeCanvas (⭐105)](https://github.com/bonguynvan/tradecanvas) - Financial charting library that draws candles, indicators and depth heatmaps with WebGL 2, falling back to Canvas 2D.
 
 ### Computer Vision (GPGPU) / Firefox Specific Tools/Debugger
 
@@ -122,9 +129,9 @@ A curated list of awesome WebGL libraries, resources and much more
 
 ### Particles and Effects / Firefox Specific Tools/Debugger
 
-*   [NixieFX (⭐26)](https://github.com/azakhary/nixie-fx) - Particle and VFX runtime for PixiJS and Three.js, authored in a browser-based editor.
-*   [textmode.js (⭐175)](https://github.com/humanbydefinition/textmode.js) - Lightweight, framework-agnostic creative coding library for real-time ASCII and textmode graphics using WebGL2.
-*   [Vysmo Transitions (⭐9)](https://github.com/vysmodev/vysmo) - Tree-shakable WebGL 2 library of 60 endpoint-correct transitions with mesh and multi-pass support, \~5 KB gzipped.
+*   [NixieFX (⭐33)](https://github.com/azakhary/nixie-fx) - Particle and VFX runtime for PixiJS and Three.js, authored in a browser-based editor.
+*   [textmode.js (⭐184)](https://github.com/humanbydefinition/textmode.js) - Lightweight, framework-agnostic creative coding library for real-time ASCII and textmode graphics using WebGL2.
+*   [Vysmo Transitions (⭐10)](https://github.com/vysmodev/vysmo) - Tree-shakable WebGL 2 library of 60 endpoint-correct transitions with mesh and multi-pass support, \~5 KB gzipped.
 
 ### WebAR / Firefox Specific Tools/Debugger
 
@@ -212,7 +219,7 @@ A curated list of awesome WebGL libraries, resources and much more
 
 ### Frameworks / Firefox Specific Tools/Debugger
 
-*   [Primrose (⭐535)](https://github.com/capnmidnight/Primrose/) - Rapidly prototype VR applications in your browser.
+*   [Primrose (⭐534)](https://github.com/capnmidnight/Primrose/) - Rapidly prototype VR applications in your browser.
 
 ### Low-level Rendering / Firefox Specific Tools/Debugger
 
@@ -287,7 +294,7 @@ A curated list of awesome WebGL libraries, resources and much more
 
 ### Legacy / Unmaintained / Firefox Specific Tools/Debugger
 
-*   [Turbulenz (⭐5.1k)](https://github.com/turbulenz/turbulenz_engine) - Modular 3D and 2D game framework for making HTML5 powered games for browsers, desktops and mobile devices.
+*   [Turbulenz (⭐5.2k)](https://github.com/turbulenz/turbulenz_engine) - Modular 3D and 2D game framework for making HTML5 powered games for browsers, desktops and mobile devices.
 
 ## [Nov 25, 2017](/content/2017/11/25/README.md)
 
@@ -462,7 +469,7 @@ A curated list of awesome WebGL libraries, resources and much more
 
 ### Tools/Debugging / Chrome Specific Tools/Debugger
 
-*   [GLSL Shader Editor Extension (⭐636)](https://github.com/spite/ShaderEditorExtension) - Chrome DevTools extension to help you edit shaders live in the browser.
+*   [GLSL Shader Editor Extension (⭐637)](https://github.com/spite/ShaderEditorExtension) - Chrome DevTools extension to help you edit shaders live in the browser.
 
 ### Videos / Firefox Specific Tools/Debugger
 
@@ -488,7 +495,7 @@ A curated list of awesome WebGL libraries, resources and much more
 
 ### Related lists / Firefox Specific Tools/Debugger
 
-*   [awesome (⭐529k)](https://github.com/sindresorhus/awesome) - Curated list of awesome lists.
+*   [awesome (⭐538k)](https://github.com/sindresorhus/awesome) - Curated list of awesome lists.
 *   [awesome-opengl (⭐2.5k)](https://github.com/eug/awesome-opengl) - Curated list of awesome OpenGL libraries, debuggers and resources. Inspired by awesome-... stuff.
 *   [awesome-vulkan (⭐3.7k)](https://github.com/vinjn/awesome-vulkan) - Curated list of awesome Vulkan projects and ecosystem.
 *   [gamedev (⭐18k)](https://github.com/ellisonleao/magictools) - Awesome list about game development.

@@ -6,6 +6,12 @@
 
 [ Daily / [Weekly](/content/leomaurodesenv/game-datasets/week/README.md) / [Overview](/content/leomaurodesenv/game-datasets/readme/README.md) ]
 
+## [Nov 29, 2026](/content/2026/11/29/README.md)
+
+### Miscellaneous / Related
+
+*   [RespawnStack](https://respawnstack.com) - Curated directory of AI tools for game development (art, audio, code, production).
+
 ## [Nov 26, 2026](/content/2026/11/26/README.md)
 
 ### Dataset / Web
@@ -361,7 +367,7 @@
 ### Artificial Intelligence / Mobile
 
 *   [Pixel Dungeon (⭐4k)](https://github.com/watabou/pixel-dungeon) - Roguelike game.
-*   [Shattered Pixel Dungeon (⭐6.8k)](https://github.com/00-Evan/shattered-pixel-dungeon) - Improved Pixel Dungeon.
+*   [Shattered Pixel Dungeon (⭐6.9k)](https://github.com/00-Evan/shattered-pixel-dungeon) - Improved Pixel Dungeon.
 
 ### Artificial Intelligence / Web
 
@@ -465,7 +471,7 @@
 
 ### Artificial Intelligence / Web
 
-*   [Digger (⭐95)](https://github.com/lutzroeder/digger) - Boulderdash game.
+*   [Digger (⭐94)](https://github.com/lutzroeder/digger) - Boulderdash game.
 
 ### Dataset / Web
 
@@ -492,7 +498,7 @@
 
 ### Artificial Intelligence / Web
 
-*   [Duck Hunt (⭐637)](https://github.com/MattSurabian/DuckHunt-JS) - Shooting game in ducks. [Play](http://duckhuntjs.com/).
+*   [Duck Hunt (⭐639)](https://github.com/MattSurabian/DuckHunt-JS) - Shooting game in ducks. [Play](http://duckhuntjs.com/).
 *   [Starship](http://maettig.com/code/canvas/starship-sorades-13k.zip) - Traditional starship game.
 *   [WebNES](https://github.com/pubby) - Play rooms of NES in web browser. [Play](http://pubby.github.io/webnes/index_app.html).
 

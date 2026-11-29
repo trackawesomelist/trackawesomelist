@@ -18,6 +18,10 @@
 *   [GamerScroll](https://gamerscroll.com/) - Free daily top-grossing chart history for App Store and Google Play in the US, Japan, Korea, Taiwan and China, plus Steam concurrent players.
 *   [Markan](https://markan.games) - Free Steam market data for about 200,000 games and DLC, with sales and revenue estimates, a GraphQL API, an MCP server and Google Sheets and Excel add-ins.
 
+### Miscellaneous / Related
+
+*   [RespawnStack](https://respawnstack.com) - Curated directory of AI tools for game development (art, audio, code, production).
+
 ## [Nov 02 - Nov 08, 2026](/content/2026/44/README.md)
 
 ### API
@@ -359,7 +363,7 @@
 ### Artificial Intelligence / Mobile
 
 *   [Pixel Dungeon (⭐4k)](https://github.com/watabou/pixel-dungeon) - Roguelike game.
-*   [Shattered Pixel Dungeon (⭐6.8k)](https://github.com/00-Evan/shattered-pixel-dungeon) - Improved Pixel Dungeon.
+*   [Shattered Pixel Dungeon (⭐6.9k)](https://github.com/00-Evan/shattered-pixel-dungeon) - Improved Pixel Dungeon.
 
 ### Artificial Intelligence / Web
 
@@ -459,7 +463,7 @@
 
 ### Artificial Intelligence / Web
 
-*   [Digger (⭐95)](https://github.com/lutzroeder/digger) - Boulderdash game.
+*   [Digger (⭐94)](https://github.com/lutzroeder/digger) - Boulderdash game.
 
 ### Dataset / Web
 
@@ -480,7 +484,7 @@
 
 ### Artificial Intelligence / Web
 
-*   [Duck Hunt (⭐637)](https://github.com/MattSurabian/DuckHunt-JS) - Shooting game in ducks. [Play](http://duckhuntjs.com/).
+*   [Duck Hunt (⭐639)](https://github.com/MattSurabian/DuckHunt-JS) - Shooting game in ducks. [Play](http://duckhuntjs.com/).
 *   [Starship](http://maettig.com/code/canvas/starship-sorades-13k.zip) - Traditional starship game.
 *   [WebNES](https://github.com/pubby) - Play rooms of NES in web browser. [Play](http://pubby.github.io/webnes/index_app.html).
 

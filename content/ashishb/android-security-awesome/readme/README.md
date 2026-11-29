@@ -42,32 +42,33 @@ If you find this project useful, please consider [supporting it](https://github.
 8.  [Koodous](https://koodous.com) - Performs static/dynamic malware analysis over a vast repository of Android samples and checks them against public and private Yara rules.
 9.  [Immuniweb](https://www.immuniweb.com/mobile/). Does an "OWASP Mobile Top 10 Test", "Mobile App Privacy Check", and an application permissions test. The free tier is 4 tests per day, including a report after registration
 10. [ANY.RUN](https://app.any.run/) - An interactive cloud-based malware analysis platform with support for Android application analysis. Limited free plan available.
-11. ~~[BitBaan](https://malab.bitbaan.com/)~~
-12. ~~[AVC UnDroid](http://undroid.av-comparatives.info/)~~
-13. ~~[AMAaaS](https://amaaas.com) - Free Android Malware Analysis Service. A bare-metal service that features static and dynamic analysis for Android applications. A product of [MalwarePot](https://malwarepot.com/index.php/AMAaaS)~~.
-14. ~~[AppCritique](https://appcritique.boozallen.com) - Upload your Android APKs and receive comprehensive free security assessments~~
-15. ~~[NVISO ApkScan](https://apkscan.nviso.be/) - sunsetting on Oct 31, 2019~~
-16. ~~[Mobile Malware Sandbox](http://www.mobilemalware.com.br/analysis/index_en.php)~~
-17. ~~[IBM Security AppScan Mobile Analyzer](https://appscan.bluemix.net/mobileAnalyzer) - not free~~
-18. ~~[Visual Threat](https://www.visualthreat.com/) - no longer an Android app analyzer~~
-19. ~~[Tracedroid](http://tracedroid.few.vu.nl/)~~
-20. ~~[habo](https://habo.qq.com/) - 10/day~~
-21. ~~[CopperDroid](http://copperdroid.isg.rhul.ac.uk/copperdroid/)~~
-22. ~~[SandDroid](http://sanddroid.xjtu.edu.cn/)~~
-23. ~~[Stowaway](http://www.android-permissions.org/)~~
-24. ~~[Anubis](http://anubis.iseclab.org/)~~
-25. ~~[Mobile app insight](http://www.mobile-app-insight.org)~~
-26. ~~[Mobile-Sandbox](http://mobile-sandbox.com)~~
-27. ~~[Ijiami](http://safe.ijiami.cn/)~~
-28. ~~[Comdroid](http://www.comdroid.org/)~~
-29. ~~[Android Sandbox](http://www.androidsandbox.net/)~~
-30. ~~[Foresafe](http://www.foresafe.com/scan)~~
-31. ~~[Dexter](https://dexter.dexlabs.org/)~~
-32. ~~[MobiSec Eacus](http://www.mobiseclab.org/eacus.jsp)~~
-33. ~~[Fireeye](https://fireeye.ijinshan.com/)- max 60MB 15/day~~
-34. ~~[approver](https://approver.talos-sec.com/) - Approver  is a fully automated security analysis and risk assessment platform for Android and iOS apps. Not free.~~
-35. ~~[Fraunhofer App-ray](http://app-ray.co/) - expired domain~~
-36. ~~[AndroTotal](http://andrototal.org/) - dead~~
+11. [Privara Unmask](https://tajapps.com/unmask/) - Online Android malware sandbox that detonates APKs on a sandboxed Android 17 phone and recovers the C2 server, with STIX/CSV/PDF reports, an API and an MCP connector. Not free (pay per result, free trial).
+12. ~~[BitBaan](https://malab.bitbaan.com/)~~
+13. ~~[AVC UnDroid](http://undroid.av-comparatives.info/)~~
+14. ~~[AMAaaS](https://amaaas.com) - Free Android Malware Analysis Service. A bare-metal service that features static and dynamic analysis for Android applications. A product of [MalwarePot](https://malwarepot.com/index.php/AMAaaS)~~.
+15. ~~[AppCritique](https://appcritique.boozallen.com) - Upload your Android APKs and receive comprehensive free security assessments~~
+16. ~~[NVISO ApkScan](https://apkscan.nviso.be/) - sunsetting on Oct 31, 2019~~
+17. ~~[Mobile Malware Sandbox](http://www.mobilemalware.com.br/analysis/index_en.php)~~
+18. ~~[IBM Security AppScan Mobile Analyzer](https://appscan.bluemix.net/mobileAnalyzer) - not free~~
+19. ~~[Visual Threat](https://www.visualthreat.com/) - no longer an Android app analyzer~~
+20. ~~[Tracedroid](http://tracedroid.few.vu.nl/)~~
+21. ~~[habo](https://habo.qq.com/) - 10/day~~
+22. ~~[CopperDroid](http://copperdroid.isg.rhul.ac.uk/copperdroid/)~~
+23. ~~[SandDroid](http://sanddroid.xjtu.edu.cn/)~~
+24. ~~[Stowaway](http://www.android-permissions.org/)~~
+25. ~~[Anubis](http://anubis.iseclab.org/)~~
+26. ~~[Mobile app insight](http://www.mobile-app-insight.org)~~
+27. ~~[Mobile-Sandbox](http://mobile-sandbox.com)~~
+28. ~~[Ijiami](http://safe.ijiami.cn/)~~
+29. ~~[Comdroid](http://www.comdroid.org/)~~
+30. ~~[Android Sandbox](http://www.androidsandbox.net/)~~
+31. ~~[Foresafe](http://www.foresafe.com/scan)~~
+32. ~~[Dexter](https://dexter.dexlabs.org/)~~
+33. ~~[MobiSec Eacus](http://www.mobiseclab.org/eacus.jsp)~~
+34. ~~[Fireeye](https://fireeye.ijinshan.com/)- max 60MB 15/day~~
+35. ~~[approver](https://approver.talos-sec.com/) - Approver  is a fully automated security analysis and risk assessment platform for Android and iOS apps. Not free.~~
+36. ~~[Fraunhofer App-ray](http://app-ray.co/) - expired domain~~
+37. ~~[AndroTotal](http://andrototal.org/) - dead~~
 
 ### Static Analysis Tools
 
@@ -259,6 +260,8 @@ If you find this project useful, please consider [supporting it](https://github.
 21. ~~[Opcodes table for quick reference](http://ww38.xchg.info/corkami/opcodes_tables.pdf)~~
 22. ~~[APK-Downloader](http://codekiem.com/2012/02/24/apk-downloader/)~~ - seems dead now
 23. ~~[Dalvik opcodes](http://pallergabor.uw.hu/androidblog/dalvik_opcodes.html)~~
+24. [BakaBlocker](https://gitlab.com/YKupriyanov/BakaBlocker) - Open-source autonomous on-device Android debloater and 24/7 OEM spyware/telemetry shield (`Background Jail`) using a local Wireless ADB bridge without PC or Root.
+25. [Null Messenger](https://gitlab.com/YKupriyanov/NullMessenger) - Open-source serverless, zero-storage RAM-only (`4 KB mlock`) ephemeral P2P messenger for Android over the BitTorrent Mainline DHT (`BEP-44`) with a built-in C++ OpenGL RAM keyboard, 20s message ash burn, 60s room coordinate teleportation, and 0.1ms accelerometer snatch-wipe.
 
 ### Vulnerable Applications for practice
 
