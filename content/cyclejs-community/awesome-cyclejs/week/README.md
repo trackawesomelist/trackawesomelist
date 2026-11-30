@@ -2,9 +2,15 @@
 
 A curated list of awesome Cycle.js resources
 
-[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/cyclejs-community/awesome-cyclejs/week/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 cyclejs-community/awesome-cyclejs](https://github.com/cyclejs-community/awesome-cyclejs) · ⭐ 822 · 🏷️ Front-End Development
+[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/cyclejs-community/awesome-cyclejs/week/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 cyclejs-community/awesome-cyclejs](https://github.com/cyclejs-community/awesome-cyclejs) · ⭐ 821 · 🏷️ Front-End Development
 
 [ [Daily](/content/cyclejs-community/awesome-cyclejs/README.md) / Weekly / [Overview](/content/cyclejs-community/awesome-cyclejs/readme/README.md) ]
+
+## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
+
+### Learn / Example Applications
+
+*   [paramonych/wod-builder (⭐0)](https://github.com/paramonych/wod-builder) - Production workout-builder client for the OpenCoach platform in TypeScript, Cycle.js and xstream, with camera, speech, audio, WebAPI and other drivers
 
 ## [Oct 05 - Oct 11, 2026](/content/2026/40/README.md)
 
@@ -117,14 +123,14 @@ A curated list of awesome Cycle.js resources
 *   [lucamezzalira/jsday-cycle-js ★16 (⭐17)](https://github.com/lucamezzalira/jsday-cycle-js) - Reactive Live London Tube trains status example built with Cycle.js.
 *   [cyclejs-community/built-with-cycle ★9 (⭐9)](https://github.com/cyclejs-community/built-with-cycle) - [A website](http://cyclejs-community.github.io/built-with-cycle) to showcase the cool projects built with Cycle.js
 *   [class-ideas/cyclejs-hangman ★10 (⭐8)](https://github.com/class-ideas/cyclejs-hangman) - A hangman game built with Cycle.js
-*   [wmaurer/cyclejs-fractals ★15 (⭐22)](https://github.com/wmaurer/cyclejs-fractals) - Dancing pythagorean tree fractal - Animating 2048 SVG nodes.
+*   [wmaurer/cyclejs-fractals ★15 (⭐21)](https://github.com/wmaurer/cyclejs-fractals) - Dancing pythagorean tree fractal - Animating 2048 SVG nodes.
 *   [fabiothiroki/cyclejs-starwars ★2 (⭐6)](https://github.com/fabiothiroki/cyclejs-starwars) - A Star Wars character search app using Cycle.js, RxJS and Virtual DOM tests.
-*   [staltz/mmmmm-mobile ★124 (⭐953)](https://github.com/staltz/mmmmm-mobile/) - A React Native + Cycle.js app to implement a social network on Secure Scuttlebutt networks
-*   [cyclejs/todomvc-cycle ★214 (⭐237)](https://github.com/cyclejs/todomvc-cycle/) - TodoMVC [example](https://cyclejs.github.io/todomvc-cycle/) implemented in Cycle.js
+*   [staltz/mmmmm-mobile ★124 (⭐950)](https://github.com/staltz/mmmmm-mobile/) - A React Native + Cycle.js app to implement a social network on Secure Scuttlebutt networks
+*   [cyclejs/todomvc-cycle ★214 (⭐236)](https://github.com/cyclejs/todomvc-cycle/) - TodoMVC [example](https://cyclejs.github.io/todomvc-cycle/) implemented in Cycle.js
 
 ### Tools / CLI
 
-*   [cyclejs-community/create-cycle-app ★160 (⭐237)](https://github.com/cyclejs-community/create-cycle-app) - Create Cycle.js apps with no build configuration.
+*   [cyclejs-community/create-cycle-app ★160 (⭐238)](https://github.com/cyclejs-community/create-cycle-app) - Create Cycle.js apps with no build configuration.
 
 ### Libraries / Drivers
 
@@ -142,7 +148,7 @@ A curated list of awesome Cycle.js resources
 *   [CyclicMaterials/cycle-hammer-driver ★11 (⭐12)](https://github.com/CyclicMaterials/cycle-hammer-driver) - A Cycle.js driver to wrap Hammer.js and detect touch gestures
 *   [jessaustin/cycle-sse-driver ★6 (⭐6)](https://github.com/jessaustin/cycle-sse-driver) - Source driver for Server-Sent Events/EventSource.
 *   [tylors/cycle-snabbdom ★41 (⭐41)](https://github.com/TylorS/cycle-snabbdom) - DOM driver using Snabbdom
-*   [cyclejs-community/cyclic-router ★90 (⭐109)](https://github.com/cyclejs-community/cyclic-router) - Router Driver built for Cycle.js
+*   [cyclejs-community/cyclic-router ★90 (⭐108)](https://github.com/cyclejs-community/cyclic-router) - Router Driver built for Cycle.js
 *   [Widdershin/cycle-animation-driver ★33 (⭐34)](https://github.com/Widdershin/cycle-animation-driver) - Cycle driver for requestAnimationFrame
 *   [dralletje/cycle-firebase ★21 (⭐21)](https://github.com/dralletje/cycle-firebase) - A Cycle.js Driver for Firebase
 *   [edge/cycle-blessed ★46 (⭐49)](https://github.com/edge/cycle-blessed) - A Cycle.js Driver for terminal applications
@@ -155,11 +161,11 @@ A curated list of awesome Cycle.js resources
 *   [cyclejs-community/cycle-keyboard ★9 (⭐9)](https://github.com/cyclejs-community/cycle-keyboard) - A keyboard driver for cycle.js
 *   [garrydzeng/cycle-page ★3 (⭐4)](https://github.com/garrydzeng/cycle-page) - A tiny client-side router for Cycle.js
 *   [jbowden1982/cycle-socketcluster ★5 (⭐4)](https://github.com/jbowden1982/cycle-socketcluster) - A socketcluster driver for Cycle.js
-*   [cyclejs-community/redux-cycles ★599 (⭐739)](https://github.com/cyclejs-community/redux-cycles) - A Redux middleware that allows you to handle actions lifecycle with Cycle.js
+*   [cyclejs-community/redux-cycles ★599 (⭐738)](https://github.com/cyclejs-community/redux-cycles) - A Redux middleware that allows you to handle actions lifecycle with Cycle.js
 *   [JuniperChicago/cycle-gun ★18 (⭐27)](https://github.com/JuniperChicago/cycle-gun) - A basic Cycle.js driver wrapping a gun.js instance allowing graph storage and p2p sync
 *   [EnigmaCurry/cycle-deepstream ★8 (⭐10)](https://github.com/EnigmaCurry/cycle-deepstream) - A Cycle.js driver for [deepstream.io](https://deepstream.io)
 *   [Alex0007/cycle-express-driver ★1 (⭐3)](https://github.com/Alex0007/cycle-express-driver) - A Cycle.js driver for Express.js server
-*   [mrpierrot/cycle-node-http-server ★4 (⭐5)](https://github.com/mrpierrot/cycle-node-http-server) - A Cycle.js driver for Node.js HTTP(S) server
+*   [mrpierrot/cycle-node-http-server ★4 (⭐6)](https://github.com/mrpierrot/cycle-node-http-server) - A Cycle.js driver for Node.js HTTP(S) server
 *   [Avalander/cycle-idb ★4 (⭐13)](https://github.com/Avalander/cycle-idb) - A Cycle.js driver wrapping IndexedDB
 
 ### Libraries / Utilities
@@ -182,7 +188,7 @@ A curated list of awesome Cycle.js resources
 *   [cmdv/cycle-webpack-boilerplate ★101 (⭐94)](https://github.com/Cmdv/cycle-webpack-boilerplate) - Cycle app with routing, state handling and tests.
 *   [Widdershin/cycle-hot-reloading-example ★27 (⭐26)](https://github.com/Widdershin/cycle-hot-reloading-example) - A Cycle.js starter project with hot reloading using browserify-hmr
 *   [cycle-community/typescript-starter-cycle ★22 (⭐36)](https://github.com/cyclejs-community/typescript-starter-cycle) - A simple project for getting started with TypeScript in cycle.js, using Webpack. Has settings for Visual Studio Code as candy.
-*   [wyqydsyq/unicycle ★6 (⭐10)](https://github.com/wyqydsyq/unicycle) - A boilerplate universal Cycle app running on a Koa.js server with HMR and ServiceWorkers via Webpack
+*   [wyqydsyq/unicycle ★6 (⭐11)](https://github.com/wyqydsyq/unicycle) - A boilerplate universal Cycle app running on a Koa.js server with HMR and ServiceWorkers via Webpack
 *   [syarul/cycle-iso ★4 (⭐4)](https://github.com/syarul/cycle-iso) - A barebone boilerplate Cycle app with data stream base on promises and  fetched with Falcor.js
 
 ### Libraries / Testing

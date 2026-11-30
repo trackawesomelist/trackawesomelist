@@ -6,6 +6,25 @@
 
 [ [Daily](/content/jivoi/awesome-osint/README.md) / Weekly / [Overview](/content/jivoi/awesome-osint/readme/README.md) ]
 
+## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
+
+### Email Search / Email Check / GitHub
+
+*   [FindWorkEmails](https://findworkemails.com/tools/mx-spf-checker) - Free zero-signup MX, SPF, DMARC, and corporate work email verification utilities (with live SMTP checks and domain lookup).
+*   [user-scanner (⭐5.8k)](https://github.com/kaifcodec/user-scanner) - Takes an email, scan on various popular sites, games and retrieve info if the email is registered there or not.
+
+### Fact Checking / GitHub
+
+*   [SlopTotal](https://sloptotal.com) - Checks whether text, a web page or a document was likely written by AI, showing the score from each of 23 open-source detectors. Self-hostable.
+
+### Agentic and LLM OSINT Tools / GitHub
+
+*   List your Agentic and LLM OSINT tools here
+
+### Other Tools / GitHub
+
+*   [OSINT Toolkit (⭐36)](https://github.com/ayxkaddd/Osint-ToolKit) - Self-hosted web workspace for OSINT investigations: username search across \~700 sites plus email, phone, domain, IP and Telegram lookups, saved into cases with notes, a link graph and one-click pivots between the identifiers found.
+
 ## [Nov 30 - Dec 06, 2026](/content/2026/48/README.md)
 
 ### Social Media Tools / TikTok
@@ -502,9 +521,9 @@
 
 ### Email Search / Email Check / GitHub
 
-*   [Email Address Validator](https://www.email-validator.net)  - Improve deliverability, reduce bounce rates, prevent fraud and minimize funnel leaks.
+*   [Email Address Validator](https://www.email-validator.net) - Improve deliverability, reduce bounce rates, prevent fraud and minimize funnel leaks.
 *   [Email Format](https://email-format.com) - is a website that allows you to find email address formats used by different companies.
-*   [MailTester](https://mailtester.com) - hunt for emails and improve your email deliverability
+*   [MailTester](https://mailtester.com) - Hunt for emails and improve your email deliverability.
 *   [Verify Email](https://verify-email.org) - The fastest and most accurate email verification tool.
 
 ### Phone Number Research / GitHub
@@ -1101,7 +1120,7 @@
 
 ### Email Search / Email Check / GitHub
 
-*   [Email Extractor](https://99tools.net/email-extractor/)  - A browser-based utility to quickly extract email addresses from bulk text or raw data for further investigation.
+*   [Email Extractor](https://99tools.net/email-extractor/) - A browser-based utility to quickly extract email addresses from bulk text or raw data for further investigation.
 
 ### Other Tools / GitHub
 
@@ -1271,7 +1290,7 @@
 
 ### Email Search / Email Check / GitHub
 
-*   [Blacklist Checker](https://blacklistchecker.com/) - Blacklist Checker is an email blacklist checker, monitor and API that checks 100+ blacklists in seconds
+*   [Blacklist Checker](https://blacklistchecker.com/) - Blacklist Checker is an email blacklist checker, monitor and API that checks 100+ blacklists in seconds.
 *   [IntelBase](https://intelbase.is/) - Forensics platform focused on reverse email lookup and email data enrichment.
 
 ## [Jan 05 - Jan 11, 2026](/content/2026/1/README.md)
@@ -1286,9 +1305,9 @@
 
 *   [CertKit Certificate Search](https://www.certkit.io/tools/ct-logs/) - Fast search for public SSL/TLS certificate records.
 
-### Email Search / Email Check / GitHub
+### Username Check / GitHub
 
-*   [user-scanner](https://github.com/kaifcodec/user-scanner.git) - Takes an email, scan on various popular sites, games and retrieve info if the email is registered there or not.
+*   [user-scanner](https://github.com/kaifcodec/user-scanner.git) — Check a username's presence across dev/social/gaming/creator site
 
 ### Domain and IP Research / GitHub
 
@@ -1828,7 +1847,7 @@
 
 ### Email Search / Email Check / GitHub
 
-*   [OSINTEye (⭐34)](https://github.com/atiilla/OsintEye) - OSINT Eye: A WPF Desktop Application for GitHub Intelligence, Social Media Reconnaissance, and Subdomain Discovery
+*   [OSINTEye (⭐34)](https://github.com/atiilla/OsintEye) - OSINT Eye: A WPF Desktop Application for GitHub Intelligence, Social Media Reconnaissance, and Subdomain Discovery.
 
 ## [Oct 21 - Oct 27, 2024](/content/2024/43/README.md)
 
@@ -2405,7 +2424,7 @@
 
 ### Email Search / Email Check / GitHub
 
-*   [Email Permutator](https://www.polished.app/email-permutator/) - a powerful tool designed to aid professionals in generating a range of potential email addresses for a specific contact.
+*   [Email Permutator](https://www.polished.app/email-permutator/) - A powerful tool designed to aid professionals in generating a range of potential email addresses for a specific contact.
 
 ## [May 31 - Jun 06, 2021](/content/2021/22/README.md)
 

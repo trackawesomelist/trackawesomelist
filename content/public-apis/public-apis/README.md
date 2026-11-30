@@ -6,6 +6,300 @@ A collective list of free APIs
 
 [ Daily / [Weekly](/content/public-apis/public-apis/week/README.md) / [Overview](/content/public-apis/public-apis/readme/README.md) ]
 
+## [Nov 30, 2026](/content/2026/11/30/README.md)
+
+### APIs Covered Under APILayer Suite!
+
+- Name: [Atwork](https://atwork.so/mcp)
+
+  Description: Connect Claude, ChatGPT or any MCP client to your Atwork sheets, tasks, pages and dashboards
+
+  Auth: `OAuth`
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/so.atwork/workspace) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=so.atwork)
+
+
+- Name: [Hearthis](https://hearthis.at/api/#mcp)
+
+  Description: Search and read tracks, DJ mixes, profiles, sets, groups and events on hearthis.at
+
+  Auth: No
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/at.hearthis/hearthis-public)
+
+
+- Name: [SocialTap](https://socialtap.dev/mcp/)
+
+  Description: Public posts, profiles, comments and transcripts from TikTok, YouTube, X and 32 more platforms
+
+  Auth: `OAuth`
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/dev.socialtap/mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=dev.socialtap)
+
+
+- Name: [The Board Game Database](https://docs.theboardgamedb.com/guides/mcp/)
+
+  Description: Board games for agents: players, play time, designers, publishers, awards and rules in 7 languages
+
+  Auth: No
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/org.thebgdb/mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.theboardgamedb)
+
+
+- Name: [UnblockingAPI (⭐2)](https://github.com/unblockingapi/mcp)
+
+  Description: Fetch pages that block bots, need JavaScript or are geo-blocked, as Markdown or HTML for AI agents
+
+  Auth: `apiKey`
+
+  Transport: `stdio`, `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/servers/unblockingapi/mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.unblockingapi/mcp) · [npm](https://www.npmjs.com/package/@unblockingapi/mcp)
+
+
+- Name: [ZeroBounce (⭐4)](https://github.com/zerobounce/zerobounce-mcp)
+
+  Description: Validate, score and find emails, clean lists in bulk, run inbox placement tests and email warmup
+
+  Auth: `apiKey`
+
+  Transport: `stdio`, `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/servers/zerobounce/zerobounce-mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=zerobounce)
+
+
+
+### Development
+
+- API: [QRlanza](https://qrlanza.com/free-qr-code-api)
+
+  Description: Static QR codes as SVG or PNG from one GET request, with size, colors and error correction
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Art & Design
+
+- API: [Drint](https://drint.io/developers)
+
+  Description: 3D packaging mockups and print-ready dielines (FEFCO, ECMA) at any size
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Blockchain
+
+- API: [Carbium](https://carbium.sh/docs)
+
+  Description: Solana JSON-RPC, DAS, WebSocket and a quote API, with a free plan and a no-key endpoint
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Business
+
+- API: [Belfirm](https://belfirm.be/en/docs/)
+
+  Description: Belgian company register (KBO/BCE) with webhooks and email alerts on bankruptcy, moves and renames
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Documents & Productivity
+
+- API: [VendID MRZ](https://vend-id.com/sdk/docs)
+
+  Description: Read passport and ID card MRZ from a photo, ICAO 9303 check digits verified
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Email
+
+- API: [ZeroBounce](https://www.zerobounce.net/docs/)
+
+  Description: Validate and score email addresses, find business emails and check recent inbox activity
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Games & Comics
+
+- API: [Cubeyay](https://cubeyay.com/cube-solver-api/)
+
+  Description: Solve a 3x3 puzzle cube from a scramble or facelets, with each move explained in plain words
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [The Board Game Database](https://docs.theboardgamedb.com/)
+
+  Description: Board games in 7 languages: players, play time, designers, publishers, awards and rules
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Machine Learning
+
+- API: [ClipCloud](https://clipcloud.cliplabs.top/docs/)
+
+  Description: Text-to-image generation in 35 styles, prompts in any language, 25 free images a day
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+
+### Music
+
+- API: [Hearthis](https://hearthis.at/api/)
+
+  Description: Music and DJ mixes: tracks, profiles, sets, groups, genres and search
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [PlayScan](https://developer.playscan.app/docs)
+
+  Description: Sheet music photos, scans and PDFs to MusicXML, MXL and MIDI (OMR)
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+
+### Open Data
+
+- API: [Errata Air Alerts](https://api.errata.page/docs/)
+
+  Description: Air-danger alerts (UAV, missile) by Russian region from official and relay channels, with history
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [Korea Real Estate](https://api.koreapropertydata.com/docs)
+
+  Description: South Korean property sale and lease records from the government (MOLIT), in English
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Social
+
+- API: [EGC Tracker](https://egctracker.com/docs)
+
+  Description: Winning posts, hooks and team playbooks from tech company founders and employees on X
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [SocialAPI](https://socialapi.sh/docs)
+
+  Description: Public profiles, posts, comments and trends from TikTok, Instagram, YouTube, X, Reddit and more
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+- API: [SocialTap](https://socialtap.dev/docs/)
+
+  Description: Public profiles, posts, comments and transcripts from 35 social platforms in one schema
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+
+### Sports & Fitness
+
+- API: [Sports Data Platform](https://sportsdataplatform.me/docs)
+
+  Description: Historical football standings (1938-2026), match stats and closing odds via OpenAPI 3.1
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+
 ## [Nov 29, 2026](/content/2026/11/29/README.md)
 
 ### APIs Covered Under APILayer Suite!

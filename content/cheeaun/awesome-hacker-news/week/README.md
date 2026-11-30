@@ -6,6 +6,12 @@ Awesome Hacker News: a collection of awesome Hacker News apps, libraries, resour
 
 [ [Daily](/content/cheeaun/awesome-hacker-news/README.md) / Weekly / [Overview](/content/cheeaun/awesome-hacker-news/readme/README.md) ]
 
+## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
+
+### Android / Nevix
+
+*   [hn2 (⭐1)](https://github.com/ndom91/android-hn)
+
 ## [Nov 30 - Dec 06, 2026](/content/2026/48/README.md)
 
 ### Web

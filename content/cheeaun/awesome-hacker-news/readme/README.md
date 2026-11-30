@@ -245,6 +245,7 @@ A collection of awesome [Hacker News](https://news.ycombinator.com/) apps, libra
 *   [Haiker](https://haiker.app)
 *   [Hews](https://leavjenn.github.io/Hews/)
 *   [HN-Android (⭐497)](https://github.com/manmal/hn-android/)
+*   [hn2 (⭐1)](https://github.com/ndom91/android-hn)
 *   [Materialistic](https://f-droid.org/de/packages/io.github.hidroh.materialistic/)
 *   [Panda](https://play.google.com/store/apps/details?id=uk.co.elliotmurray.hackernews)
 *   [Pumpkin Reader (⭐25)](https://github.com/pumpkinz/pumpkin-reader)

@@ -85,13 +85,14 @@ Happy hacking and hunting 🧙‍♂️
 *   [Social Network Analysis](#-social-network-analysis)
 *   [Privacy and Encryption Tools](#-privacy-and-encryption-tools)
 *   [DNS](#-dns)
+*   [Agentic and LLM OSINT Tools](#-agentic-and-llm-osint-tools)
 *   [Maritime](#-maritime)
-*   [Other Tools](#-other-tools)
 *   [Threat Intelligence](#-threat-intelligence)
 *   [Gaming Platforms](#-gaming-platforms)
 *   [Music Streaming Services](#-music-streaming-services)
 *   [OSINT Videos](#-osint-videos)
 *   [OSINT Blogs](#-osint-blogs)
+*   [Other Tools](#-other-tools)
 *   [Other Resources](#-other-resources)
 *   [Related Awesome Lists](#-related-awesome-lists)
 
@@ -731,15 +732,16 @@ Thanks to our main contributors
 ## [↑](#-table-of-contents) Email Search / Email Check
 
 *   [Blackbird (⭐10k)](https://github.com/p1ngul1n0/blackbird) - Search for accounts associated with a given email across various platforms.
-*   [Blacklist Checker](https://blacklistchecker.com/) - Blacklist Checker is an email blacklist checker, monitor and API that checks 100+ blacklists in seconds
+*   [Blacklist Checker](https://blacklistchecker.com/) - Blacklist Checker is an email blacklist checker, monitor and API that checks 100+ blacklists in seconds.
 *   [DeHashed](https://dehashed.com/) - DeHashed helps prevent ATO with our extensive data set & breach notification solution. Match employee and consumer logins against the world’s largest repository of aggregated publicly available assets leaked from third-party breaches. Secure passwords before criminals can abuse stolen information, and protect your enterprise.
-*   [Email Address Validator](https://www.email-validator.net)  - Improve deliverability, reduce bounce rates, prevent fraud and minimize funnel leaks.
-*   [Email Extractor](https://99tools.net/email-extractor/)  - A browser-based utility to quickly extract email addresses from bulk text or raw data for further investigation.
+*   [Email Address Validator](https://www.email-validator.net) - Improve deliverability, reduce bounce rates, prevent fraud and minimize funnel leaks.
+*   [Email Extractor](https://99tools.net/email-extractor/) - A browser-based utility to quickly extract email addresses from bulk text or raw data for further investigation.
 *   [Email Format](https://email-format.com) - is a website that allows you to find email address formats used by different companies.
-*   [Email Permutator](https://www.polished.app/email-permutator/) - a powerful tool designed to aid professionals in generating a range of potential email addresses for a specific contact.
+*   [Email Permutator](https://www.polished.app/email-permutator/) - A powerful tool designed to aid professionals in generating a range of potential email addresses for a specific contact.
 *   [EmailHippo](https://tools.verifyemailaddress.io) - is an email address verification platform that will check whether a given email address exists or not.
 *   [EmailRep](https://emailrep.io) - Email address reputation and risk scoring service.
 *   [Epieos Tools](https://tools.epieos.com) - Collection of OSINT tools for email investigations.
+*   [FindWorkEmails](https://findworkemails.com/tools/mx-spf-checker) - Free zero-signup MX, SPF, DMARC, and corporate work email verification utilities (with live SMTP checks and domain lookup).
 *   [Ghunt (⭐20k)](https://github.com/mxrch/GHunt) - Investigate Google emails and documents.
 *   [Gitrecon (⭐57)](https://github.com/atiilla/gitrecon) - Node.js tool to scan GitHub repositories for exposed email addresses and names.
 *   [h8mail (⭐5.4k)](https://github.com/khast3x/h8mail) - Password Breach Hunting and Email OSINT, locally or using premium services. Supports chasing down related email.
@@ -751,12 +753,12 @@ Thanks to our main contributors
 *   [LeakCheck](https://leakcheck.io/) - Data Breach Search Engine with 7.5B+ entries collected from more than 3000 databases. Search by e-mail, username, keyword, password or corporate domain name.
 *   [LeakRadar](https://leakradar.io/) - Scans for compromised emails and domains in stealer logs, offering proactive breach prevention and real-time alerts.
 *   [MailAccess (⭐1.8k)](https://github.com/KatrielMoses/MailAccess) - Free email OSINT tool, checks 800+ platforms, breach exposure via HIBP, infostealer logs via Hudson Rock, and builds a cross-platform identity graph with confidence scoring. `pip install mailaccess`
-*   [MailTester](https://mailtester.com) - hunt for emails and improve your email deliverability
+*   [MailTester](https://mailtester.com) - Hunt for emails and improve your email deliverability.
 *   [Minerva OSINT](https://minervaosint.com) - Email search tool that finds and aggregates data on a target email from over a hundred websites.
 *   [Multirbl](https://multirbl.valli.org/dnsbl-lookup) - MultiRBL Valli checks if an IP or domain is listed on multiple public RBLs (blacklists) simultaneously.
 *   [mxtoolbox](https://mxtoolbox.com/) - Free online tools to investigate/troubleshoot email server issues.
 *   [OpenLeads (⭐74)](https://github.com/Samyrrrrrr990/openleads) - Open-source CLI that finds people and their work emails from public sources (OpenStreetMap, GitHub, OpenAlex, SEC EDGAR, company team pages) and labels each address as found, pattern, or guessed. Runs locally, no API keys.
-*   [OSINTEye (⭐34)](https://github.com/atiilla/OsintEye) - OSINT Eye: A WPF Desktop Application for GitHub Intelligence, Social Media Reconnaissance, and Subdomain Discovery
+*   [OSINTEye (⭐34)](https://github.com/atiilla/OsintEye) - OSINT Eye: A WPF Desktop Application for GitHub Intelligence, Social Media Reconnaissance, and Subdomain Discovery.
 *   [Pipl](https://pipl.com) - a provider of identity solutions.
 *   [Reacher](https://reacher.email) - Real-time email verification API, written in Rust, 100% open-source.
 *   [SherlockEye](https://sherlockeye.io/) - Search for publicly available data linked to an email address across multiple sources on the internet.
@@ -766,7 +768,7 @@ Thanks to our main contributors
 *   [ThatsThem](https://thatsthem.com/reverse-email-lookup) - Reverse Email Lookup.
 *   [Toofr](https://www.toofr.com) - Find Anyone’s Email Address in Seconds.
 *   [TraceFind](https://tracefind.info) - Uncover the Truth Behind Any Email — Instantly. Scans hundreds of sites for email presence, breaches and more.
-*   [user-scanner](https://github.com/kaifcodec/user-scanner.git) - Takes an email, scan on various popular sites, games and retrieve info if the email is registered there or not.
+*   [user-scanner (⭐5.8k)](https://github.com/kaifcodec/user-scanner) - Takes an email, scan on various popular sites, games and retrieve info if the email is registered there or not.
 *   [Verify Email](https://verify-email.org) - The fastest and most accurate email verification tool.
 *   [VoilaNorbert](https://www.voilanorbert.com) - Find anyone's contact information for lead research or talent acquisition.
 
@@ -1288,6 +1290,7 @@ Thanks to our main contributors
 *   [Emergent](https://www.emergent.info)
 *   [Fact Check](https://www.factcheck.org)
 *   [Full Fact](https://fullfact.org)
+*   [SlopTotal](https://sloptotal.com) - Checks whether text, a web page or a document was likely written by AI, showing the score from each of 23 open-source detectors. Self-hostable.
 *   [Snopes](https://www.snopes.com) - The definitive Internet reference source for urban legends, folklore, myths, rumors, and misinformation.
 *   [Verification Handbook](https://verificationhandbook.com)
 
@@ -1597,6 +1600,10 @@ Thanks to our main contributors
 *   [Merklemap](https://www.merklemap.com/) - Discover and enumerate all subdomains associated with a website, including those not publicly advertised. Works by ingesting certificate transparency logs.
 *   [Subhunt (⭐3)](https://github.com/ahmadouniass/Subdomains-finder-subhunt) - Multi-source subdomain enumeration tool querying crt.sh Certificate Transparency logs, HackerTarget, and RapidDNS. Features HTTP/HTTPS liveness probing with status codes, alive/dead filtering, multi-format export (TXT/JSON/CSV), and a full CLI.
 
+## [↑](#-table-of-contents) Agentic and LLM OSINT Tools
+
+*   List your Agentic and LLM OSINT tools here
+
 ## [↑](#-table-of-contents) Maritime
 
 *   [Logibook](https://logibook.dataint.net) - Trade and logistics reference covering 250 countries: 58,730 sourced entities across ports, airports, terminals, trade zones and carriers, built from the NGA World Port Index, UN/LOCODE, SMDG terminal and liner code lists, ISO 6346 container codes, UNCTAD liner shipping connectivity and World Bank port throughput. Each port page also shows the nearest airport, city and trade zone with distances. Every figure carries its source and year. Web reference only, no API or bulk download.
@@ -1636,6 +1643,7 @@ Thanks to our main contributors
 *   [Orbit (⭐626)](https://github.com/s0md3v/Orbit) - Draws relationships between crypto wallets with recursive crawling of transaction history.
 *   [OSINT Framework](https://osintframework.com/) - Web based framework for OSINT.
 *   [OSINT-Tool](https://www.osint-tool.com/) - A browser extension that gives you access to a suite of OSINT utilities (Dehashed, Epieos, Domaintools, Exif data, Reverse image search, etc) directly on any webpage you visit.
+*   [OSINT Toolkit (⭐36)](https://github.com/ayxkaddd/Osint-ToolKit) - Self-hosted web workspace for OSINT investigations: username search across \~700 sites plus email, phone, domain, IP and Telegram lookups, saved into cases with notes, a link graph and one-click pivots between the identifiers found.
 *   [OSINT.SH](https://osint.sh/) - Information Gathering Toolset.
 *   [OsintStalker (⭐733)](https://github.com/milo2012/osintstalker) - Python script for Facebook and geolocation OSINT.
 *   [Outwit](https://www.outwit.com) - Find, grab and organize all kinds of data and media from online sources.
