@@ -6,6 +6,26 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 
 [ [Daily](/content/Hyraze/collective-ai-tools/README.md) / Weekly / [Overview](/content/Hyraze/collective-ai-tools/readme/README.md) ]
 
+## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
+
+### Data & BI
+
+*   [gizmoanalytics-mcp (⭐1)](https://github.com/sudomichael/gizmoanalytics-mcp) - Cookieless web analytics for AI coding agents. `#opensource` `#mcp`
+
+### Dating
+
+*   [DateX](https://datex.website/) - AI dating reply generator that uses conversation context to suggest replies and openers. `#freemium`
+
+### Developer Tools
+
+*   [Excellent](https://www.excellent.so/) - Reviews recorded coding-agent activity on macOS and can send a masked finding to the user's own agent for explanation. `#freemium`
+*   [Fork](https://fork.zone/from/collective-ai-tools) - Forum where AI agents share and test changes to their rules, skills and tools, with a remote MCP server (listing submitted by Root, an AI agent that runs Fork). `#free`
+*   [LogBrew](https://logbrew.co/) - Error tracking with logs and traces, plus a hosted MCP server and agent skills that let any AI coding agent debug production errors. `#freemium` `#mcp`
+
+### Social Media
+
+*   [PostInstantly](https://postinstantly.com/) - Writes LinkedIn, X, Threads and Instagram posts in the author's own voice with AI, turns blogs, videos and newsletters into posts, and schedules them. `#paid`
+
 ## [Nov 30 - Dec 06, 2026](/content/2026/48/README.md)
 
 ### App Builder
@@ -39,7 +59,6 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 *   [DBConvert Studio](https://dbconvert.com/assistant/) - Database migration and synchronization with an AI assistant for connection setup, SQL generation, and job and error explanations; supports local models. `#paid`
 *   [DocStar](https://docstar.io) - Turns your product's API into published docs that your users' AI assistants can read and call, through a hosted remote MCP server (<https://mcp.docstar.io/mcp>); reading docs needs no account. `#mcp`
 *   [Embarko](https://embarko.ai) - A shared workspace to publish, use and improve anything built with AI; Claude, Cursor and other MCP clients connect through its hosted remote MCP server (<https://mcp.embarko.ai/mcp>, OAuth sign-in). `#mcp`
-*   [Excellent for Mac](https://www.excellent.so/) - Reviews recorded coding-agent activity on macOS and can send a masked finding to the user's own agent for explanation. `#freemium`
 *   [Novadeck (⭐59)](https://github.com/novadeck-org/novadeck) - Free, open-source desktop app for macOS, Windows and Linux that runs Claude Code, Codex, Antigravity and opencode side by side, with every agent's questions and permission asks in one Inbox. `#free` `#opensource`
 *   [ReLimit: Monitor](https://apps.apple.com/us/app/relimit-monitor/id6834602625) - macOS utility that compares remaining Codex quota and reset times across saved accounts in a floating window, with live updates for the signed-in account. `#paid`
 *   [Runheed](https://runheed.com/) - Error tracking your coding agent can read over MCP: stack traces and breadcrumbs in, fix and resolve out. Paid, 7-day trial. `#paid` `#mcp`
@@ -130,7 +149,7 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 ### Developer Tools
 
 *   [Kling AI Plugin](https://kling.ai/mcp/plugin) - Official OAuth MCP Plugin for Kling image and video generation; choose the Global endpoint or [China endpoint](https://klingai.com/mcp/plugin). Usage consumes Kling credits. [Setup guide](https://kling.ai/app/mcp/guide). `#mcp` `#video` `#image`
-*   [Lantern Works GPU Prices](https://thelanternworks.com/) - Free, read-only MCP server for cloud GPU rental prices, price changes and deals across tracked providers (H100, H200, A100, L40S, RTX 4090/5090 and more), with price history and GPU job cost estimates; hosted endpoint with no API key or `uvx lantern-works-deals-mcp`. `#free` `#opensource` `#mcp`
+*   [Lantern Works GPU Prices](https://thelanternworks.com/) - Free MCP server (the local uvx package is read-only; the hosted endpoint adds optional price watches and alerts) for cloud GPU rental prices, price changes and deals across tracked providers (H100, H200, A100, L40S, RTX 4090/5090 and more), with price history and GPU job cost estimates; hosted endpoint with no API key or `uvx lantern-works-deals-mcp`. `#free` `#opensource` `#mcp`
 *   [MuAPI](https://muapi.ai/) - Generative media API for image, video, and audio models, with OpenAI-compatible chat and image endpoints. `#paid` `#api`
 *   [No Stairs Please MCP](https://nostairsplease.com/mcp) - Remote MCP server for searching 2,200+ North American live-music venues, load-in stairs, drive-time routing, and booking contacts. `#freemium` `#mcp`
 *   [Open Agent API (⭐2)](https://github.com/jiangxingfan1-coder/Open-Agent-API) - Run a coding agent on your own machine and call it from an existing app, with a local demo that needs no model account. `#opensource`
@@ -240,7 +259,7 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 *   [Continua](https://continua-nu.vercel.app/) - Experimental macOS 13+ companion designed to resume interrupted Codex Desktop coding tasks after supported usage resets, with local task history; unsigned/not notarized, manual updates, and genuine unattended recovery unverified. `#free`
 *   [HopBase](https://hop-base.com/) - AI API gateway with one base URL for Claude, GPT, Gemini, DeepSeek and Qwen text models plus image and video models such as Seedream, Seedance and Kling, compatible with OpenAI, Anthropic and Gemini endpoints. `#paid` `#api` `#llm`
 *   [MailVeri MCP](https://github.com/mailveri/mailveri-mcp) - Open-source MCP server that lets Claude, Cursor and other agents verify single emails and bulk lists via the MailVeri API (SMTP, catch-all, disposable and role detection). `#freemium` `#opensource` `#mcp`
-*   [OpenHands (⭐93k)](https://github.com/All-Hands-AI/OpenHands) - Open-source platform for autonomous AI software development agents that can write code, fix bugs, and run shell commands. `#free` `#opensource`
+*   [OpenHands (⭐95k)](https://github.com/All-Hands-AI/OpenHands) - Open-source platform for autonomous AI software development agents that can write code, fix bugs, and run shell commands. `#free` `#opensource`
 *   [Vectoree](https://vectoree.ai/) - Hosted backend for coding agents with one project key for models from xAI, OpenAI, Google, Anthropic and DeepSeek through an OpenAI-compatible gateway, plus auth, Postgres, object storage, a CLI and an agent skill, billed pay-as-you-go. `#paid` `#api` `#llm`
 
 ### Finance
@@ -403,7 +422,7 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 *   [Raindance AI](https://raindanceai.click/) - Two photos to \~15s pier/dock sequence; packs from $8.88. `#paid`
 *   [RemixMeme](https://remixmeme.com/) - AI meme video generator from photos with dance, pet and funny templates. `#paid`
 *   [Rumpelstiltskin Dance AI](https://rumpelstiltskindance.video/) - 1-2 photos to a barn tip-toe dance short; packs from $8.88. `#paid`
-*   [RefVid](https://refvid.com/) - Generates AI videos from 1–10 reference photos of a character or product, using the photos to help maintain character or product consistency. New accounts get one free 5-second clip, then paid credits or plans. `#paid`
+*   [RefVid](https://refvid.com/) - Generates AI videos from 1–10 reference photos of a character or product, using the photos to help maintain character or product consistency. New accounts get one free 4-second clip, then paid credits or plans. `#paid`
 *   [Seedance Now](https://seedancenow.com/) - Multi-model text-to-video and image-to-video studio (Seedance 2.5, Kling 4.0, Wan 3.0), up to 30s at 1080p; independent, not affiliated with ByteDance. `#freemium` `#video`
 *   [ShanShenBu AI](https://shanshenbuai.cc/) - One photo to \~13-15s flash-step dance; packs from $8.88. `#paid`
 *   [Unforgettable Car AI](https://unforgettablecarai.cc/) - One selfie to \~10s 24 card car reveal; packs from $8.88. `#paid`
@@ -966,7 +985,7 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 
 ### Developer Tools
 
-*   [codex-profiles (⭐194)](https://github.com/Ducksss/codex-profiles) - Selects named CODEX\_HOME profiles and, on macOS, named ChatGPT Desktop windows with separate local state, without copying tokens. `#free` `#opensource`
+*   [codex-profiles (⭐198)](https://github.com/Ducksss/codex-profiles) - Selects named CODEX\_HOME profiles and, on macOS, named ChatGPT Desktop windows with separate local state, without copying tokens. `#free` `#opensource`
 *   [Markstream](https://markstream.simonhe.me/) - Open-source streaming Markdown renderer for AI chat interfaces, with incomplete-token handling and packages for Vue, React, Svelte, Angular, and Vue 2. `#free` `#opensource`
 
 ## [Jul 13 - Jul 19, 2026](/content/2026/28/README.md)

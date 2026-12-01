@@ -6,6 +6,24 @@ A curated list of awesome Go frameworks, libraries and software
 
 [ Daily / [Weekly](/content/avelino/awesome-go/week/README.md) / [Overview](/content/avelino/awesome-go/readme/README.md) ]
 
+## [Dec 01, 2026](/content/2026/12/01/README.md)
+
+### File Handling
+
+*   [go-ignore (⭐0)](https://github.com/Sriram-PR/go-ignore) - Match paths against .gitignore rules and walk a tree the way git does, checked against git check-ignore.
+
+### Game Development
+
+*   [go-sdl3 (⭐158)](https://github.com/Zyko0/go-sdl3) - Go bindings for [SDL3](https://www.libsdl.org/).
+
+### Utilities
+
+*   [miro-cli (⭐3)](https://github.com/olgasafonova/miro-cli) - CLI for the Miro REST API with JSON output, dry-run mode, and a local SQLite mirror for offline board search.
+
+### Middlewares / Actual middlewares
+
+*   [gorl (⭐147)](https://github.com/AliRizaAynaci/gorl) - Modular rate limiter with in-memory and atomic Redis Lua backends, four algorithms, and HTTP/Gin/Fiber/Echo middleware.
+
 ## [Nov 28, 2026](/content/2026/11/28/README.md)
 
 ### Artificial Intelligence
@@ -212,7 +230,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ### Security
 
-*   [ITB (⭐11)](https://github.com/everanium/itb) - Experimental symmetric cipher construction with Lean 4 formal proofs of its design.
+*   [ITB (⭐12)](https://github.com/everanium/itb) - Experimental symmetric cipher construction with Lean 4 formal proofs of its design.
 
 ### Template Engines
 
@@ -529,7 +547,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ### Artificial Intelligence
 
-*   [Cynative (⭐232)](https://github.com/cynative/cynative) - Framework for building security engineering AI agents in Go. Read-only by construction, built-in sandbox, 45 agent blueprints for AWS, GCP, Azure, K8s, GitHub & GitLab deep research.
+*   [Cynative (⭐236)](https://github.com/cynative/cynative) - Framework for building security engineering AI agents in Go. Read-only by construction, built-in sandbox, 45 agent blueprints for AWS, GCP, Azure, K8s, GitHub & GitLab deep research.
 *   [thermal (⭐2)](https://github.com/jadmadi/thermal) - Terminal contribution heatmap, streak tracker, and token leaderboard for AI coding assistants.
 
 ## [Sep 24, 2026](/content/2026/09/24/README.md)
@@ -3776,7 +3794,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ### Security
 
-*   [go-peer (⭐328)](https://github.com/number571/go-peer) - A software library for creating secure and anonymous decentralized systems.
+*   [go-peer (⭐326)](https://github.com/number571/go-peer) - A software library for creating secure and anonymous decentralized systems.
 
 ## [Jan 05, 2024](/content/2024/01/05/README.md)
 
@@ -6568,10 +6586,10 @@ A curated list of awesome Go frameworks, libraries and software
 ### Project Layout
 
 *   [ardanlabs/service (⭐4.1k)](https://github.com/ardanlabs/service) - A [starter kit (⭐4.1k)](https://github.com/ardanlabs/service/wiki) for building production grade scalable web service applications.
-*   [cookiecutter-golang (⭐737)](https://github.com/lacion/cookiecutter-golang) - A Go application boilerplate template for quick starting projects following production best practices.
+*   [cookiecutter-golang (⭐735)](https://github.com/lacion/cookiecutter-golang) - A Go application boilerplate template for quick starting projects following production best practices.
 *   [go-sample (⭐138)](https://github.com/zitryss/go-sample) - A sample layout for Go application projects with the real code.
 *   [go-starter (⭐623)](https://github.com/allaboutapps/go-starter) - An opinionated production-ready RESTful JSON backend template, highly integrated with VSCode DevContainers.
-*   [go-todo-backend (⭐340)](https://github.com/Fs02/go-todo-backend) - Go Todo Backend example using modular project layout for product microservice.
+*   [go-todo-backend (⭐339)](https://github.com/Fs02/go-todo-backend) - Go Todo Backend example using modular project layout for product microservice.
 *   [gobase (⭐66)](https://github.com/wajox/gobase) - A simple skeleton for golang application with basic setup for real golang application.
 *   [golang-standards/project-layout (⭐57k)](https://github.com/golang-standards/project-layout) - Set of common historical and emerging project layout patterns in the Go ecosystem. Note: despite the org-name they do not represent official golang standards, see [this issue (⭐57k)](https://github.com/golang-standards/project-layout/issues/117) for more information. Nonetheless, some may find the layout useful.
 *   [golang-templates/seed (⭐563)](https://github.com/golang-templates/seed) - Go application GitHub repository template.

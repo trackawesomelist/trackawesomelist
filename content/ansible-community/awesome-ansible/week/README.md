@@ -6,6 +6,12 @@ Awesome Ansible List
 
 [ [Daily](/content/ansible-community/awesome-ansible/README.md) / Weekly / [Overview](/content/ansible-community/awesome-ansible/readme/README.md) ]
 
+## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
+
+### Tools
+
+*   [Tangsible (⭐23)](https://github.com/claude42/tangsible) - An interactive workbench for Ansible to run and debug playbooks, inspect variables and their origins, render Jinja2 templates, manage vaulted variables, build execution environments - and more.
+
 ## [Nov 30 - Dec 06, 2026](/content/2026/48/README.md)
 
 ### Tools

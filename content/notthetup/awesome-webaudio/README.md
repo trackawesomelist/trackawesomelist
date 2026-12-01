@@ -6,6 +6,12 @@ A curated list of awesome WebAudio packages and resources.
 
 [ Daily / [Weekly](/content/notthetup/awesome-webaudio/week/README.md) / [Overview](/content/notthetup/awesome-webaudio/readme/README.md) ]
 
+## [Dec 01, 2026](/content/2026/12/01/README.md)
+
+### Packages / Apps
+
+*   [Frettle](https://frettle.gruvw.com) [Github (⭐34)](https://github.com/gruvw/frettle) - Chords and scales visualizer for guitar, bass, ukulele, mandolin, banjo and piano. Includes capo-relative notes, alternate tunings, and a built-in tuner and metronome.
+
 ## [Nov 30, 2026](/content/2026/11/30/README.md)
 
 ### Packages / Libraries

@@ -6,16 +6,31 @@
 
 [ Daily / [Weekly](/content/delftopenhardware/awesome-open-hardware/week/README.md) / [Overview](/content/delftopenhardware/awesome-open-hardware/readme/README.md) ]
 
+## [Dec 01, 2026](/content/2026/12/01/README.md)
+
+### Projects / Automation, Manufacturing, and Robotics
+
+*   [OpenAMRobot](https://github.com/openAMRobot) - General-purpose dual-arm mobile manipulator for embodied AI, with CAD, electronics, firmware and ROS 2 software.
+
+### Projects / Scientific Instruments
+
+*   [ESP32 ACIR Meter (⭐0)](https://github.com/daniil43ru/esp32-acir-meter) - Open-hardware AC internal-resistance meter for 18650/21700 cells: Kelvin four-wire sensing and lock-in detection on an ESP32, \~0.98 mOhm per ADC LSB. Design stage, hardware verification wanted.
+
+### Design Tools / Mechanical and Electrical
+
+*   [mesh2cad (⭐166)](https://github.com/emirmrkaljevic/mesh2cad) - A command line tool that converts STL meshes of simple mechanical parts into STEP files and editable parametric CadQuery, OpenSCAD, and FreeCAD scripts.
+*   [PCB TraceMill (⭐2)](https://github.com/aazriel/pcbtracemill) - A program for milling printed circuit boards on a hobby CNC router, turning Gerber and drill files into G-code with a 3D preview and auto-levelling.
+
 ## [Oct 14, 2026](/content/2026/10/14/README.md)
 
 ### Projects / Automation, Manufacturing, and Robotics
 
-*   [Gearotons M17 (⭐14)](https://github.com/tomrodinger/servomotor) - Integrated servomotor with the motor, driver, motion controller and encoder in one NEMA 17 body.
-*   [SO-ARM 102 (⭐139)](https://github.com/roboninecom/SO-ARM-102) - 3D-printable leader-follower robotic arm with a parallel gripper, open CAD files, a bill of materials, and assembly instructions.
+*   [Gearotons M17 (⭐19)](https://github.com/tomrodinger/servomotor) - Integrated servomotor with the motor, driver, motion controller and encoder in one NEMA 17 body.
+*   [SO-ARM 102 (⭐394)](https://github.com/roboninecom/SO-ARM-102) - 3D-printable leader-follower robotic arm with a parallel gripper, open CAD files, a bill of materials, and assembly instructions.
 
 ### Projects / Consumer Devices
 
-*   [Tiny Film Camera (⭐18)](https://github.com/SuveenE/tiny-film-camera) - Raspberry Pi Zero 2 W digital camera with physical controls, three selectable image filters, and a 3D-printable enclosure.
+*   [Tiny Film Camera (⭐21)](https://github.com/SuveenE/tiny-film-camera) - Raspberry Pi Zero 2 W digital camera with physical controls, three selectable image filters, and a 3D-printable enclosure.
 
 ### Platforms / Integrated Circuit
 
@@ -24,13 +39,13 @@
 
 ### Related Awesome / Integrated Circuit
 
-*   [Awesome KiCad Projects (⭐198)](https://github.com/way2pramil/awesome-kicad-projects) - Curated list of open source hardware projects whose PCBs are designed in KiCad.
+*   [Awesome KiCad Projects (⭐241)](https://github.com/way2pramil/awesome-kicad-projects) - Curated list of open source hardware projects whose PCBs are designed in KiCad.
 
 ## [Aug 31, 2026](/content/2026/08/31/README.md)
 
 ### Design Tools / Mechanical and Electrical
 
-*   [Jumpstarter (⭐226)](https://github.com/jumpstarter-dev/jumpstarter) - Open source hardware-in-the-loop testing framework for automated testing on real and virtual hardware with CI/CD integration.
+*   [Jumpstarter (⭐237)](https://github.com/jumpstarter-dev/jumpstarter) - Open source hardware-in-the-loop testing framework for automated testing on real and virtual hardware with CI/CD integration.
 
 ## [Aug 27, 2026](/content/2026/08/27/README.md)
 
@@ -41,12 +56,12 @@
 ### Projects / Development Boards
 
 *   [iCEBreaker](https://codeberg.org/icebreaker-fpga/icebreaker) - Low-cost FPGA development board based around the Lattice iCE40.
-*   [Icepi Zero (⭐836)](https://github.com/cheyao/icepi-zero) - A Lattice ECP5-based FPGA development board in the form factor of the Raspberry Pi Zero.
-*   [nRF52840 ProMicro (⭐106)](https://github.com/sasodoma/nrf52840-promicro) - A Nordic nRF52840-based development board in the form factor of the Arduino Pro Micro.
+*   [Icepi Zero (⭐880)](https://github.com/cheyao/icepi-zero) - A Lattice ECP5-based FPGA development board in the form factor of the Raspberry Pi Zero.
+*   [nRF52840 ProMicro (⭐120)](https://github.com/sasodoma/nrf52840-promicro) - A Nordic nRF52840-based development board in the form factor of the Arduino Pro Micro.
 
 ### Projects / Scientific Instruments
 
-*   [HackRF Pro (⭐67)](https://github.com/greatscottgadgets/hackrf-pro) - Upgraded version of the [HackRF One (⭐8.2k)](https://github.com/greatscottgadgets/hackrf), a low-cost software-defined radio.
+*   [HackRF Pro (⭐84)](https://github.com/greatscottgadgets/hackrf-pro) - Upgraded version of the [HackRF One (⭐8.3k)](https://github.com/greatscottgadgets/hackrf), a low-cost software-defined radio.
 *   [LibreVNA (⭐1.7k)](https://github.com/jankae/LibreVNA) - A vector network analyzer capable of measurements up to 6 GHz.
 
 ### Platforms / Integrated Circuit
@@ -57,10 +72,10 @@
 
 ### Design Tools / Mechanical and Electrical
 
-*   [Elmer (⭐1.7k)](https://github.com/ElmerCSC/elmerfem) - A software suite for running finite element method simulations.
+*   [Elmer (⭐1.8k)](https://github.com/ElmerCSC/elmerfem) - A software suite for running finite element method simulations.
 *   [FreeCAD](https://www.freecad.org/) - A mechanical computer-aided design program for designing 3D parametric parts.
 *   [KiCad](https://www.kicad.org/) - An electronic design automation program for designing printed circuit boards.
-*   [KiCad StepUp (⭐693)](https://github.com/easyw/kicadStepUpMod) - A mechanical collaboration tool for moving projects between KiCad and FreeCAD.
+*   [KiCad StepUp (⭐709)](https://github.com/easyw/kicadStepUpMod) - A mechanical collaboration tool for moving projects between KiCad and FreeCAD.
 *   [Ngspice](https://ngspice.sourceforge.io/download.html) - A mixed-signal electronic circuit simulator.
 
 ### Design Tools / Integrated Circuit
@@ -79,7 +94,7 @@
 
 ### Projects / Automation, Manufacturing, and Robotics
 
-*   [JPL Open Source Rover (⭐9.7k)](https://github.com/nasa-jpl/open-source-rover) - A six wheeled, build-it-yourself, open-source rover.
+*   [JPL Open Source Rover (⭐9.8k)](https://github.com/nasa-jpl/open-source-rover) - A six wheeled, build-it-yourself, open-source rover.
 
 ## [May 27, 2026](/content/2026/05/27/README.md)
 
@@ -97,7 +112,7 @@
 
 ### Projects / Development Boards
 
-*   [pic0rick (⭐111)](https://github.com/kelu124/pic0rick/) - A Raspberry Pi Pico platform for pulse-echo ultrasound imaging hardware.
+*   [pic0rick (⭐125)](https://github.com/kelu124/pic0rick/) - A Raspberry Pi Pico platform for pulse-echo ultrasound imaging hardware.
 
 ### Conferences / Integrated Circuit
 
@@ -150,7 +165,7 @@
 
 ### Projects / Consumer Devices
 
-*   [PiSpot Show (⭐3)](https://github.com/GeiserX/PiSpot-Show) - Raspberry Pi appliance that drives HDMI displays as self-updating Wi-Fi voucher kiosks with live weather.
+*   [PiSpot Show (⭐4)](https://github.com/GeiserX/PiSpot-Show) - Raspberry Pi appliance that drives HDMI displays as self-updating Wi-Fi voucher kiosks with live weather.
 *   [PiSpot Watch (⭐3)](https://github.com/GeiserX/PiSpot-Watch) - Wrist-wearable Raspberry Pi Zero smartwatch with e-ink display that generates Wi-Fi voucher codes on demand.
 
 ## [Jan 17, 2024](/content/2024/01/17/README.md)
@@ -182,7 +197,7 @@
 
 ### Projects / Scientific Instruments
 
-*   [Open Gamma Detector (⭐378)](https://github.com/Open-Gamma-Project/Open-Gamma-Detector) - Hackable, low-cost gamma-ray spectrometer.
+*   [Open Gamma Detector (⭐393)](https://github.com/Open-Gamma-Project/Open-Gamma-Detector) - Hackable, low-cost gamma-ray spectrometer.
 
 ## [Aug 07, 2022](/content/2022/08/07/README.md)
 
@@ -199,7 +214,7 @@
 
 ### Related Awesome / Integrated Circuit
 
-*   [Awesome Electronics (⭐8.2k)](https://github.com/kitspace/awesome-electronics) - A curated list of awesome resources for electronic engineers and hobbyists.
+*   [Awesome Electronics (⭐8.4k)](https://github.com/kitspace/awesome-electronics) - A curated list of awesome resources for electronic engineers and hobbyists.
 
 ## [Jun 23, 2022](/content/2022/06/23/README.md)
 
@@ -285,7 +300,7 @@
 *   [OpenBCI](https://openbci.com/) - Brain-computer interface.
 *   [OpenFlexure](https://openflexure.org/) - 3D-printed microscope with a precise mechanical stage.
 *   [OpenSPIM](https://openspim.org/) - Open-access platform for three-dimensional (3D) microscopy.
-*   [openUC2 (⭐535)](https://github.com/openUC2/UC2-GIT) - Modular microscopy toolbox.
+*   [openUC2 (⭐546)](https://github.com/openUC2/UC2-GIT) - Modular microscopy toolbox.
 *   [SafeCast](https://safecast.org/) - Environmental measurements for the public domain.
 
 ### Talks / Integrated Circuit
@@ -319,5 +334,5 @@
 
 ### Related Awesome / Integrated Circuit
 
-*   [Awesome Open Electronics (⭐761)](https://github.com/ajaymnk/open-electronics) - List with resources for Electronics Enthusiasts.
-*   [Awesome Open (⭐100)](https://github.com/paulhendricks/awesome-open) - A list of open companies and communities.
+*   [Awesome Open Electronics (⭐773)](https://github.com/ajaymnk/open-electronics) - List with resources for Electronics Enthusiasts.
+*   [Awesome Open (⭐102)](https://github.com/paulhendricks/awesome-open) - A list of open companies and communities.

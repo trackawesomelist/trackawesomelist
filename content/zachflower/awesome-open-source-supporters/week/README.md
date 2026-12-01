@@ -6,6 +6,12 @@
 
 [ [Daily](/content/zachflower/awesome-open-source-supporters/README.md) / Weekly / [Overview](/content/zachflower/awesome-open-source-supporters/readme/README.md) ]
 
+## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
+
+### Dependency Management
+
+*   [Stackurity](https://stackurity.ai/open-source.html) `requires-approval` - Vulnerability and end-of-life monitoring of dependencies in public GitHub repositories.
+
 ## [Nov 30 - Dec 06, 2026](/content/2026/48/README.md)
 
 ### Miscellaneous

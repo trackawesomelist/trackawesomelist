@@ -6,6 +6,12 @@ A collection of web typography resources
 
 [ Daily / [Weekly](/content/deanhume/typography/week/README.md) / [Overview](/content/deanhume/typography/readme/README.md) ]
 
+## [Dec 01, 2026](/content/2026/12/01/README.md)
+
+### Font Combinations
+
+*   [Headline font vs body font: x-height and letter spacing](https://www.hassandev.me/blog/youtube/choosing-bw-headline-fonts-and-body-fonts-_eF6Dmy3MXI)
+
 ## [Nov 25, 2026](/content/2026/11/25/README.md)
 
 ### Tools
@@ -113,10 +119,6 @@ A collection of web typography resources
 ### Books
 
 *   [Combining Typefaces: Free guide to great typography](https://blog.typekit.com/2016/04/29/combining-typefaces-free-guide-to-great-typography/)
-
-### Font Combinations
-
-*   [Google Font Combinations](https://briangardner.com/google-font-combinations/)
 
 ## [Dec 14, 2016](/content/2016/12/14/README.md)
 
@@ -296,7 +298,6 @@ A collection of web typography resources
 ### Font Combinations
 
 *   [Google web fonts in action](http://femmebot.github.io/google-type/)
-*   [Top 5 Google Fonts](http://techdissected.com/web-and-computing/design/top-5-google-font-combinations/)
 
 ## [Nov 17, 2014](/content/2014/11/17/README.md)
 
