@@ -6,6 +6,12 @@ A curated list of awesome MySQL software, libraries, tools and resources
 
 [ Daily / [Weekly](/content/shlomi-noach/awesome-mysql/week/README.md) / [Overview](/content/shlomi-noach/awesome-mysql/readme/README.md) ]
 
+## [Dec 02, 2026](/content/2026/12/02/README.md)
+
+### Incubating
+
+*   [InnoDump (⭐27)](https://github.com/PrzemekMalkowski/innodump) - Offline dump utility for InnoDB, MyISAM and MyRocks.
+
 ## [Nov 24, 2026](/content/2026/11/24/README.md)
 
 ### Binlog-Replication
@@ -38,7 +44,7 @@ A curated list of awesome MySQL software, libraries, tools and resources
 
 ### GUI
 
-*   [StackRender (⭐557)](https://github.com/stackrender/stackrender) - Free and open-source database schema design and SQL migration generator for MySQL.
+*   [StackRender (⭐561)](https://github.com/stackrender/stackrender) - Free and open-source database schema design and SQL migration generator for MySQL.
 *   [LibreDB Studio (⭐1.4k)](https://github.com/libredb/libredb-studio) - Browser-based SQL IDE for MySQL and nine other engines, deployed as a container or Helm chart next to the database.
 
 ### Toolkits
@@ -226,7 +232,7 @@ A curated list of awesome MySQL software, libraries, tools and resources
 
 ### Sharding
 
-*   [Jetpants](https://github.com/tumblr/jetpants) - An automation suite for managing large range sharding clusters, by Tumblr.
+*   [Jetpants (⭐1.1k)](https://github.com/tumblr/jetpants) - An automation suite for managing large range sharding clusters, by Tumblr.
 *   [Vitess (⭐21k)](https://github.com/vitessio/vitess) - vitess provides servers and tools which facilitate scaling of MySQL databases for large scale web services.
 
 ### Toolkits

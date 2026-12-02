@@ -6,6 +6,12 @@
 
 [ [Daily](/content/academic/awesome-datascience/README.md) / Weekly / [Overview](/content/academic/awesome-datascience/readme/README.md) ]
 
+## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
+
+### Bloggers / Book Deals (Affiliated)
+
+*   [The File Drawer](https://chris-said.io/) - Chris Said's science blog
+
 ## [Nov 30 - Dec 06, 2026](/content/2026/48/README.md)
 
 ### Books / Visualization Tools
@@ -33,7 +39,7 @@
 
 ### Tools
 
-*   [ai-evaluation (⭐128)](https://github.com/future-agi/agent-learning-kit) - Open-source LLM and agent evaluation framework with 50+ metrics, LLM-as-Judge augmentation, and guardrail scanners (jailbreak, PII, prompt-injection). Useful for scoring RAG outputs, agent trajectories, and function-calling behavior in data-science workflows.
+*   [ai-evaluation (⭐129)](https://github.com/future-agi/agent-learning-kit) - Open-source LLM and agent evaluation framework with 50+ metrics, LLM-as-Judge augmentation, and guardrail scanners (jailbreak, PII, prompt-injection). Useful for scoring RAG outputs, agent trajectories, and function-calling behavior in data-science workflows.
 
 ### Research & Knowledge Retrieval
 
@@ -92,14 +98,14 @@
 ### Deep Learning Packages / PyTorch Ecosystem
 
 *   [PyTorchNet (⭐1.7k)](https://github.com/meta-pytorch/tnt)
-*   [PyToune (⭐579)](https://github.com/freud14/poutyne)
+*   [PyToune (⭐577)](https://github.com/freud14/poutyne)
 *   [pytorch\_tabular (⭐1.7k)](https://github.com/pytorch-tabular/pytorch_tabular)
 
 ### Deep Learning Packages / TensorFlow Ecosystem
 
 *   [Sonnet (⭐10k)](https://github.com/google-deepmind/sonnet)
 *   [TRFL (⭐3.1k)](https://github.com/google-deepmind/trfl)
-*   [tensorflow-upstream (⭐707)](https://github.com/ROCm/tensorflow-upstream)
+*   [tensorflow-upstream (⭐706)](https://github.com/ROCm/tensorflow-upstream)
 *   [TensorLight (⭐11)](https://github.com/b3nk4n/tensorlight)
 
 ### Deep Learning Packages / Visualization Tools
@@ -183,7 +189,7 @@
 ### Other Awesome Lists / Book Deals (Affiliated)
 
 *   [awesome-dataviz (⭐4.5k)](https://github.com/hal9ai/awesome-dataviz)
-*   [Awesome Computer Vision Models (⭐545)](https://github.com/gmalivenko/awesome-computer-vision-models)
+*   [Awesome Computer Vision Models (⭐546)](https://github.com/gmalivenko/awesome-computer-vision-models)
 *   [What is generative AI?](https://www.techtarget.com/news/What-is-GenAI-Generative-AI-explained/834454/)
 *   [Awesome Python Math Packages (⭐19)](https://github.com/VascoSch92/awesome-python-math-packages) - A curated list of Python packages for mathematics, from linear algebra and optimization to statistics and topology.
 
@@ -250,11 +256,11 @@
 
 ### Tools
 
-*   [Jev Social (⭐214)](https://github.com/socai-io/jev-social) - Read-only social research agent that lets Jev choose bounded Instagram, TikTok, and LinkedIn operations, runs them through the local socai CLI in Chrome, and preserves source-linked evidence beside a cited report.
+*   [Jev Social (⭐226)](https://github.com/socai-io/jev-social) - Read-only social research agent that lets Jev choose bounded Instagram, TikTok, and LinkedIn operations, runs them through the local socai CLI in Chrome, and preserves source-linked evidence beside a cited report.
 
 ### Projects
 
-*   [Synthetic Hospital (⭐150)](https://github.com/sparkcpark/synthetic_hospital) - A Medical Benchmark & EHR Simulation Platform
+*   [Synthetic Hospital (⭐153)](https://github.com/sparkcpark/synthetic_hospital) - A Medical Benchmark & EHR Simulation Platform
 
 ### MOOC's
 
@@ -302,7 +308,7 @@
 
 ### Deep Learning Packages / Visualization Tools
 
-*   [FlexViz (⭐82)](https://github.com/flex-analytics/flexviz) - Python library for interactive, cross-filtered dashboards that stay responsive on 100M+ rows by aggregating with Polars on the server.
+*   [FlexViz (⭐84)](https://github.com/flex-analytics/flexviz) - Python library for interactive, cross-filtered dashboards that stay responsive on 100M+ rows by aggregating with Polars on the server.
 
 ## [Aug 24 - Aug 30, 2026](/content/2026/34/README.md)
 
@@ -647,7 +653,7 @@
 
 ### General Machine Learning Packages / Deep Learning architectures
 
-*   [PerpetualBooster (⭐718)](https://github.com/perpetual-ml/perpetual)
+*   [PerpetualBooster (⭐719)](https://github.com/perpetual-ml/perpetual)
 
 ### Other Awesome Lists / Book Deals (Affiliated)
 
@@ -760,7 +766,7 @@
 
 ### Comparison / Three kinds of Machine Learning Systems
 
-*   [datacompy (⭐671)](https://github.com/capitalone/datacompy) - DataComPy is a package to compare two Pandas DataFrames.
+*   [datacompy (⭐673)](https://github.com/capitalone/datacompy) - DataComPy is a package to compare two Pandas DataFrames.
 
 ## [Apr 22 - Apr 28, 2024](/content/2024/17/README.md)
 
@@ -1309,7 +1315,7 @@
 *   [NYC Taxi Visualization Blog](https://chriswhong.github.io/nyctaxi/)
 *   [Data-Mania](https://www.data-mania.com/)
 *   [Data-Magnum](https://data-magnum.com/)
-*   [Data Mania Blog](https://www.data-mania.com/blog/) - [The File Drawer](https://chris-said.io/) - Chris Said's science blog
+*   [Data Mania Blog](https://www.data-mania.com/blog/)
 *   [DataNews](https://datanews.tumblr.com/)
 *   [Periscopic](https://periscopic.com/#!/news)
 *   [Meaning of](https://www.kennybastani.com/)
@@ -1341,7 +1347,7 @@
 
 ### Other Awesome Lists / Book Deals (Affiliated)
 
-*   [awesome-datasets (⭐80k)](https://github.com/awesomedata/awesome-public-datasets)
+*   [awesome-datasets (⭐81k)](https://github.com/awesomedata/awesome-public-datasets)
 *   [Awesome Data Science Ideas (⭐691)](https://github.com/JosPolfliet/awesome-ai-usecases)
 *   [Awesome Drug Synergy, Interaction and Polypharmacy Prediction (⭐102)](https://github.com/AstraZeneca/awesome-drug-pair-scoring)
 

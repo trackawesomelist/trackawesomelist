@@ -13,9 +13,22 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 *   [PlanVortex](https://planvortex.com) - Publishing API: Post, schedule, read comments or DMs in all your social networks (Instagram, Facebook, TikTok, YouTube, LinkedIn and more). Includes API, webhooks and MCP for AI agents, plugin on ChatGPT. Free forever for 2 connected accounts, unlimited posts and users and API access, no credit card required.
 *   [Worklittle](https://docs.worklittle.com) - Jobs API and MCP server over 7.5M+ open job listings: search, job details, company search, salary averages and market stats. Free with no card required. A personal key gets 1,000 search results, 10,000 job detail calls and 100 stats calls a month for free.
 
+### Code Quality
+
+*   [SonarQube Cloud](https://sonarsource.com) - Automated source code analysis for Java, JavaScript, C/C++, C#, VB.NET, PHP, Objective-C, Swift, Python, Groovy and even more languages, free for Open Source
+
 ### Monitoring
 
+*   [Checkmeup](https://checkmeup.net)  - Cron, uptime, SSL, domain, port and DNS monitoring with status pages. Free for 10 monitors with 5-minute checks, no card.
 *   [SearchVitals](https://searchvitals.com) - Real-time Core Web Vitals (INP/LCP/CLS) diagnostics, uptime monitoring, and crawler access testing. Free plan includes 5 uptime checks (10-minute interval) and free online audit tools.
+
+### Issue Tracking and Project Management
+
+*   [Suggix](https://www.suggix.com/) - Feedback, roadmap, and changelog tool; free plan has unlimited roadmap and changelog features, plus 1 feedback board, 100 feedback posts, 1 admin, and unlimited end users.
+
+### Data Visualization on Maps
+
+*   [WayMatrix](https://www.waymatrix.io) - Provides travel duration and distance matrices, directions and isochrone API for North America. The free plan covers 25,000 elements a month with no card required.
 
 ## [Nov 30 - Dec 06, 2026](/content/2026/48/README.md)
 
@@ -176,10 +189,6 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 ### Tools for Teams and Collaboration
 
 *   [Stoat](https://stoat.chat/) - An OpenSource alternative for[Discord](https://discord.com/), that respects your privacy. It also have most proprietary features from discord for free. Stoat is a all in one application that is secure and fast, while being 100% free. every features are free. They also have (official & unofficial) plugins support unlike most main-stream chatting applications.
-
-### Code Quality
-
-*   [SonarQube Cloud](https://sonarsouce.com) - Automated source code analysis for Java, JavaScript, C/C++, C#, VB.NET, PHP, Objective-C, Swift, Python, Groovy and even more languages, free for Open Source
 
 ### CI and CD
 
@@ -2456,7 +2465,7 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 ### Email
 
-*   [Resend](https://resend.com) - Transactional emails API for developers. 3,000 emails/month, 100 emails/day free, one custom domain.
+*   [Resend](https://resend.com) - Transactional emails API for developers. 3,000 emails/month, 100 emails/day free, three custom domains.
 
 ## [May 29 - Jun 04, 2023](/content/2023/22/README.md)
 

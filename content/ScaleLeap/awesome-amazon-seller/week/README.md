@@ -6,6 +6,27 @@ A curated list of tools and resources for Amazon sellers.
 
 [ [Daily](/content/ScaleLeap/awesome-amazon-seller/README.md) / Weekly / [Overview](/content/ScaleLeap/awesome-amazon-seller/readme/README.md) ]
 
+## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
+
+### Software and Tools
+
+*   [amazon-error-compliance-skills (⭐0)](https://github.com/inchTodd/amazon-error-compliance-skills) - MIT-licensed agent skills (Claude, Cursor) that pre-check deal and Prime Exclusive Discount prices, explain coupon errors and triage listing upload error codes from numbers the seller types in. Runs locally and asks for no Seller Central or SP-API credentials.
+*   [EconoFlip](https://econoflip.com) - Free Chrome extension that shows the Buy Box price, FBA and referral fees, sales tax and estimated net profit of each product while you browse a supported store's website in Canada or the US.
+*   [EDIParse](https://ediparse.com/) - Browser-local ANSI X12 EDI parser and converter for Amazon Vendor Central 850, 855, 856, 810, and 820 transactions. Exports Excel, QuickBooks IIF/QBO, and 4x6 GS1-128 SSCC-18 labels. Free plan. [GitHub (⭐0)](https://github.com/laozhang713/ansi-x12-edi-sample-files)
+*   [GTIN & EAN Check](https://workspace.google.com/marketplace/app/gtin_ean_check/331681427270) - Google Sheets add-on that checks a column of EAN, UPC and GTIN codes for a wrong check digit or length, lost leading zeros, scientific notation, invisible characters and repeated codes. Adds a report sheet with the cell of each bad code, and sheet functions such as GTIN\_CHECK. Free.
+*   [OptimalCentral Free Tools](https://www.optimalcentral.com/tools) - Free Amazon title and search term length counters, ACOS and referral fee calculators, and listing and review policy checks. Most need no sign-up.
+*   [SellerForge](https://www.sellerforge.ai) - Connects to Seller Central and Amazon Ads through the official read-only APIs and runs listing audits, PPC analysis, FBA reimbursement checks, account health monitoring and Plan of Action drafts. Also readable in ChatGPT, Claude and Cursor over MCP. From $49 a month, with a 7-day free trial.
+*   [ShineSnap Amazon Image Checker](https://shinesnap.com/tools/amazon-image-checker) - Free browser tool that checks a main image for a pure white background, frame fill, size and file format, and marks the areas that are not pure white. The image stays on the device.
+*   [WisePPC](https://wiseppc.com/) - Amazon PPC and Seller Central analytics in one app, with an MCP server so your own AI assistant can read the same data and propose ad and listing changes within the permissions you set. 30-day free trial.
+
+### Product Research and Pre-Launch
+
+*   [Govseer Amazon SDS check](https://govseer.com/tools/amazon-sds-check) - Free check of a safety data sheet against the hazmat document rules of Amazon, and of a listing for pesticide claims.
+
+### Other
+
+*   [Awesome KDP AI Tools (⭐4)](https://github.com/grades2018/awesome-kdp-ai-tools) - Curated list of AI and software tools for publishing books on Amazon KDP, from keyword and category research to formatting, covers and listing assets.
+
 ## [Nov 23 - Nov 29, 2026](/content/2026/47/README.md)
 
 ### Product Research and Pre-Launch
@@ -50,7 +71,7 @@ A curated list of tools and resources for Amazon sellers.
 ### Software and Tools
 
 *   [ChineseCheck](https://chinesecheck.com) - Verify a Chinese supplier before paying: look up the company by English name, Chinese name or Unified Social Credit Code and read its registration record in English for free; paid reports add court enforcement, litigation and penalty records.
-*   [RefVid](https://refvid.com) - AI product video generator that keeps label, logo and packaging consistent across clips, from 1-5 photos or an Amazon product link. Free credits on sign-up.
+*   [RefVid](https://refvid.com) - AI product video generator that keeps label, logo and packaging consistent across clips, from 1-10 photos or an Amazon product link. Free credits on sign-up.
 *   [ScrapeUnblocker](https://docs.scrapeunblocker.com/plugins/amazon) - Web scraping API with Amazon endpoints that return JSON: product pages, search results with sponsored and Prime flags, Best Sellers and other ranked lists, and reviews, across Amazon's regional marketplaces. Also available as an MCP server.
 *   [Utlista](https://www.utlista.com) - Turns a product catalogue into Amazon listings for seven EU marketplaces. Writes the title, bullets, description and backend search terms for each marketplace, and checks each field against Amazon's limits. Exports a flat file per marketplace. Free for ten products.
 *   [Vendooly](https://vendooly.com/en/) - MCP connector that brings Seller Central and Amazon Ads into ChatGPT and Claude through the official Amazon APIs. The AI prepares each change with a before/after preview and it runs only after your approval. 14-day free trial.
@@ -213,7 +234,6 @@ A curated list of tools and resources for Amazon sellers.
 
 ### Blogs
 
-*   [JumpSend](https://www.jumpsend.com/blog/) - Authored by Greg Mercer and Adam Zlotnik. Tips for sellers on how to increase reviews and listing optimization.
 *   [JungleScout](https://www.junglescout.com/blog/) - The most recent Amazon seller resources in the universe. Stay up to date and ahead of the competition with the latest Amazon strategies.
 *   [SellerEngine](https://sellerengine.com/blog/) - A blog with regular updates with an awesome Amazon Account Holder Digest series.
 *   [SellerLabs](https://www.sellerlabs.com/blog/) - A blog from SellerLabs with awesome ICYMI: Amazon Seller News series.

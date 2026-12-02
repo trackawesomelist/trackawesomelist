@@ -6,11 +6,17 @@
 
 [ Daily / [Weekly](/content/transitive-bullshit/awesome-ffmpeg/week/README.md) / [Overview](/content/transitive-bullshit/awesome-ffmpeg/readme/README.md) ]
 
+## [Dec 02, 2026](/content/2026/12/02/README.md)
+
+### JavaScript
+
+*   [HyperFrames (⭐89k)](https://github.com/heygen-com/hyperframes) - Open-source AI video editor and framework that renders HTML, CSS and JavaScript animations to MP4 by seeking each frame in headless Chrome and encoding with FFmpeg.
+
 ## [Sep 18, 2026](/content/2026/09/18/README.md)
 
 ### JavaScript
 
-*   [lottie-render (⭐2)](https://github.com/steven-panxd/lottie-render) - Converts Lottie animations to MP4 using Playwright and FFmpeg, as a library or self-hosted HTTP service.
+*   [lottie-render (⭐3)](https://github.com/steven-panxd/lottie-render) - Converts Lottie animations to MP4 using Playwright and FFmpeg, as a library or self-hosted HTTP service.
 
 ## [Aug 24, 2026](/content/2026/08/24/README.md)
 
@@ -22,19 +28,19 @@
 
 ### Tutorials
 
-*   [FFmpeg Cheatsheet for Video Automation (⭐1.7k)](https://github.com/rendi-api/ffmpeg-cheatsheet)
+*   [FFmpeg Cheatsheet for Video Automation (⭐1.8k)](https://github.com/rendi-api/ffmpeg-cheatsheet)
 
 ## [May 04, 2025](/content/2025/05/04/README.md)
 
 ### Tutorials
 
-*   [A Beginner's FFmpeg Cookbook (⭐103)](https://github.com/talwrii/ffmpeg-cookbook)
+*   [A Beginner's FFmpeg Cookbook (⭐105)](https://github.com/talwrii/ffmpeg-cookbook)
 
 ## [Apr 22, 2020](/content/2020/04/22/README.md)
 
 ### JavaScript
 
-*   [editly (⭐5.5k)](https://github.com/mifi/editly) - Declarative video editing tool and library with slick animations and transitions.
+*   [editly (⭐5.7k)](https://github.com/mifi/editly) - Declarative video editing tool and library with slick animations and transitions.
 
 ## [May 26, 2019](/content/2019/05/26/README.md)
 
@@ -66,7 +72,7 @@
 
 ### JavaScript
 
-*   [ffmpeg-concat (⭐989)](https://github.com/transitive-bullshit/ffmpeg-concat) - Concats a list of videos together using FFmpeg with sexy OpenGL transitions.
+*   [ffmpeg-concat (⭐994)](https://github.com/transitive-bullshit/ffmpeg-concat) - Concats a list of videos together using FFmpeg with sexy OpenGL transitions.
 *   [ffmpeg-extract-frames (⭐64)](https://github.com/transitive-bullshit/ffmpeg-extract-frames) - Extracts screenshots from a video using FFmpeg.
 *   [ffmpeg.js (⭐3.5k)](https://github.com/Kagami/ffmpeg.js) - Port of FFmpeg to JavaScript via Emscripten. Allows for limited FFmpeg use on the client-side.
 *   [ffmpeg-static (⭐1.4k)](https://github.com/eugeneware/ffmpeg-static) - Provides static FFmpeg binaries for macOS, Linux, and Windows. Very useful for CI testing.
@@ -75,7 +81,7 @@
 
 ### Native
 
-*   [ffmpeg-gl-transition (⭐719)](https://github.com/transitive-bullshit/ffmpeg-gl-transition) - FFmpeg filter for applying GLSL transitions between video streams ([gl-transitions](https://gl-transitions.com/)).
+*   [ffmpeg-gl-transition (⭐721)](https://github.com/transitive-bullshit/ffmpeg-gl-transition) - FFmpeg filter for applying GLSL transitions between video streams ([gl-transitions](https://gl-transitions.com/)).
 
 ## [Jul 31, 2018](/content/2018/07/31/README.md)
 

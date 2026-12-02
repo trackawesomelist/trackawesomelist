@@ -6,6 +6,16 @@ Curated list of fonts and everything
 
 [ [Daily](/content/brabadu/awesome-fonts/README.md) / Weekly / [Overview](/content/brabadu/awesome-fonts/readme/README.md) ]
 
+## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
+
+### General
+
+*   [Google Fonts Pairings](https://alltoolsverse.com/tools/google-fonts-pairings/) - Curated heading and body font combinations with live previews and ready-to-copy CSS.
+
+### Programming fonts / Programming fonts with ligatures
+
+*   [OpenMono](https://openmono.com/) - Free, open source mono font built on Iosevka: 90 styles in 9 weights and 5 widths, with 55 code ligatures
+
 ## [Nov 30 - Dec 06, 2026](/content/2026/48/README.md)
 
 ### Free fonts / Fonts

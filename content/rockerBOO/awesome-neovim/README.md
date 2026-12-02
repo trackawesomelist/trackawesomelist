@@ -6,6 +6,16 @@ Collections of awesome neovim plugins.
 
 [ Daily / [Weekly](/content/rockerBOO/awesome-neovim/week/README.md) / [Overview](/content/rockerBOO/awesome-neovim/readme/README.md) ]
 
+## [Dec 02, 2026](/content/2026/12/02/README.md)
+
+### File Explorer / Markdown and LaTeX
+
+*   [987poiuytrewq/direct.nvim (⭐1)](https://github.com/987poiuytrewq/direct.nvim) - Edit directory listings as text, with inline trees, on-disk undo/redo and built-in Git integration.
+
+### Git / Quickfix
+
+*   [gautambatra/perforated.nvim (⭐2)](https://github.com/gautambatra/perforated.nvim) - Perforce integration that provides most `p4` actions and `P4V`-like features such as diffing and time-lapse views.
+
 ## [Nov 29, 2026](/content/2026/11/29/README.md)
 
 ### Colorscheme / Colorscheme Creation
@@ -94,13 +104,13 @@ Collections of awesome neovim plugins.
 
 ### Colorscheme / Markdown and LaTeX
 
-*   [dybdeskarphet/min.nvim (⭐20)](https://github.com/dybdeskarphet/min.nvim) - ***`[TS][LSP][L/D][Lua]`*** A minimal colorscheme with several flavors, conceptually inspired by Alabaster.
+*   [dybdeskarphet/min.nvim (⭐21)](https://github.com/dybdeskarphet/min.nvim) - ***`[TS][LSP][L/D][Lua]`*** A minimal colorscheme with several flavors, conceptually inspired by Alabaster.
 
 ## [Nov 15, 2026](/content/2026/11/15/README.md)
 
 ### Note Taking / Cursorline
 
-*   [xheisenbugx/org.nvim (⭐132)](https://github.com/xheisenbugx/org.nvim) - Fully-featured reimplementation of Emacs' `org-mode`.
+*   [xheisenbugx/org.nvim (⭐148)](https://github.com/xheisenbugx/org.nvim) - Fully-featured reimplementation of Emacs' `org-mode`.
 
 ## [Nov 14, 2026](/content/2026/11/14/README.md)
 
@@ -198,7 +208,7 @@ Collections of awesome neovim plugins.
 
 ### Colorscheme / Markdown and LaTeX
 
-*   [kryptamine/gruber-darker-renaissance (⭐14)](https://github.com/kryptamine/gruber-darker-renaissance) - ***`[TS][LSP][Lua]`*** A dark, minimal colorscheme based on Gruber Darker.
+*   [kryptamine/gruber-darker-renaissance (⭐15)](https://github.com/kryptamine/gruber-darker-renaissance) - ***`[TS][LSP][Lua]`*** A dark, minimal colorscheme based on Gruber Darker.
 
 ## [Oct 30, 2026](/content/2026/10/30/README.md)
 
@@ -364,7 +374,7 @@ Collections of awesome neovim plugins.
 
 ### Utility / Cursorline
 
-*   [ChrisGVE/docshelf.nvim (⭐5)](https://github.com/ChrisGVE/docshelf.nvim) - Offline API documentation from `devdocs.io`, `Hackage`, `docs.rs`, `pkg.go.dev`, `Sphinx` / `DocC` sites and `Dash` docsets, converted to text for reading and grepping in a buffer, with per-language filtering and automatic updates.
+*   [ChrisGVE/docshelf.nvim (⭐6)](https://github.com/ChrisGVE/docshelf.nvim) - Offline API documentation from `devdocs.io`, `Hackage`, `docs.rs`, `pkg.go.dev`, `Sphinx` / `DocC` sites and `Dash` docsets, converted to text for reading and grepping in a buffer, with per-language filtering and automatic updates.
 
 ## [Sep 27, 2026](/content/2026/09/27/README.md)
 
@@ -3866,7 +3876,7 @@ Collections of awesome neovim plugins.
 
 ### Programming Languages Support / Golang
 
-*   [yanskun/gotests.nvim (⭐29)](https://github.com/yanskun/gotests.nvim) - Make Go tests easy with [gotests (⭐5.3k)](https://github.com/cweill/gotests).
+*   [yanskun/gotests.nvim (⭐29)](https://github.com/yanskun/gotests.nvim) - Make Go tests easy with [gotests (⭐5.4k)](https://github.com/cweill/gotests).
 
 ## [Mar 03, 2024](/content/2024/03/03/README.md)
 

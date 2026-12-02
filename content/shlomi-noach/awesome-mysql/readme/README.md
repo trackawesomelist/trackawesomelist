@@ -150,7 +150,7 @@ This list accepts and encourages pull requests. See [CONTRIBUTING (⭐2.6k)](htt
 
 *   [Adminer (⭐8k)](https://github.com/vrana/adminer/) - Database management in a single PHP file.
 *   [DBeaver (⭐53k)](https://github.com/dbeaver/dbeaver/) - A cross-platform SQL and NoSQL database client.
-*   [StackRender (⭐557)](https://github.com/stackrender/stackrender) - Free and open-source database schema design and SQL migration generator for MySQL.
+*   [StackRender (⭐561)](https://github.com/stackrender/stackrender) - Free and open-source database schema design and SQL migration generator for MySQL.
 *   [HeidiSQL (⭐6.3k)](https://github.com/HeidiSQL/HeidiSQL) - MySQL GUI frontend for Windows.
 *   [ILLA Cloud (⭐12k)](https://github.com/illacloud/illa-builder) - Low-code internal tool builder integrated with Mysql, can be used as GUI for Mysql.
 *   [LibreDB Studio (⭐1.4k)](https://github.com/libredb/libredb-studio) - Browser-based SQL IDE for MySQL and nine other engines, deployed as a container or Helm chart next to the database.
@@ -226,7 +226,7 @@ This list accepts and encourages pull requests. See [CONTRIBUTING (⭐2.6k)](htt
 
 *Sharding solutions/frameworks*
 
-*   [Jetpants](https://github.com/tumblr/jetpants) - An automation suite for managing large range sharding clusters, by Tumblr.
+*   [Jetpants (⭐1.1k)](https://github.com/tumblr/jetpants) - An automation suite for managing large range sharding clusters, by Tumblr.
 *   [Vitess (⭐21k)](https://github.com/vitessio/vitess) - vitess provides servers and tools which facilitate scaling of MySQL databases for large scale web services.
 
 ## Toolkits
@@ -260,6 +260,7 @@ This list accepts and encourages pull requests. See [CONTRIBUTING (⭐2.6k)](htt
 
 Projects that are known to be non-production and yet have either traction or substance that warrants exposure.
 
+*   [InnoDump (⭐27)](https://github.com/PrzemekMalkowski/innodump) - Offline dump utility for InnoDB, MyISAM and MyRocks.
 *   [masume (⭐109)](https://github.com/masumedb/masume) - Keyboard-first terminal database client with AI chat and an MCP server.
 *   [VillageSQL (⭐196)](https://github.com/villagesql/villagesql-server) - A drop-in replacement for MySQL with extensions for the agentic AI era.
 

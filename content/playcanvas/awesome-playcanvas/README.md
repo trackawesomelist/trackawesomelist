@@ -6,6 +6,12 @@ A curated list of awesome PlayCanvas assets, resources, and more.
 
 [ Daily / [Weekly](/content/playcanvas/awesome-playcanvas/week/README.md) / [Overview](/content/playcanvas/awesome-playcanvas/readme/README.md) ]
 
+## [Dec 02, 2026](/content/2026/12/02/README.md)
+
+### 3D Gaussian Splatting / YouTube Playables
+
+*   [Echo Viewer](https://spaitial.ai/gallery) - Explore splats created by the world models of SpAItial AI.
+
 ## [Nov 24, 2026](/content/2026/11/24/README.md)
 
 ### PlayCanvas Products
@@ -118,12 +124,6 @@ A curated list of awesome PlayCanvas assets, resources, and more.
 ### 3D Gaussian Splatting / YouTube Playables
 
 *   [Braintrance](https://www.braintrance.net/) - A platform to share and experience 3D memories.
-
-## [Jun 26, 2026](/content/2026/06/26/README.md)
-
-### 3D Gaussian Splatting / YouTube Playables
-
-*   [Echo-2 Viewer](https://spaitial.ai/gallery) - Explore splats created by the world models of SpAItial AI.
 
 ## [Jun 05, 2026](/content/2026/06/05/README.md)
 
@@ -322,7 +322,7 @@ A curated list of awesome PlayCanvas assets, resources, and more.
 
 ### Extensions and Utilities
 
-*   [@recast-navigation/playcanvas](https://www.npmjs.com/package/@recast-navigation/playcanvas) - NavMesh and Pathfinding using [Recast (⭐8.2k)](https://github.com/recastnavigation/recastnavigation) for PlayCanvas.
+*   [@recast-navigation/playcanvas](https://www.npmjs.com/package/@recast-navigation/playcanvas) - NavMesh and Pathfinding using [Recast (⭐8.3k)](https://github.com/recastnavigation/recastnavigation) for PlayCanvas.
 
 ## [Jul 01, 2024](/content/2024/07/01/README.md)
 

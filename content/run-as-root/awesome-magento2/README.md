@@ -6,11 +6,68 @@ Curated list of awesome Magento 2 Extensions, Resources and other Highlights
 
 [ Daily / [Weekly](/content/run-as-root/awesome-magento2/week/README.md) / [Overview](/content/run-as-root/awesome-magento2/readme/README.md) ]
 
+## [Dec 02, 2026](/content/2026/12/02/README.md)
+
+### Tools / Meet Magento
+
+*   [magento2-devcontainer (⭐18)](https://github.com/graycoreio/magento2-devcontainer) 🫡 - Devcontainer for Magento 2 development.
+
+### Open Source Extensions / Development Utilities
+
+*   [magento2-regenerate\_url\_rewrites (⭐442)](https://github.com/olegkoval/magento2-regenerate_url_rewrites) 🫡 - Console command to regenerate the URL rewrites of products and categories.
+*   [magento2-regenerate-catalog-urls (⭐284)](https://github.com/elgentos/magento2-regenerate-catalog-urls) 🫡 - Console commands to regenerate product and category URL rewrites and category URL paths.
+*   [Magento 2 MCP Module (⭐26)](https://github.com/magebitcom/magento2-mcp-module) - Extensible MCP server module that lets MCP-compatible AI agents work with a store.
+
+### Open Source Extensions / Localization
+
+*   [module-eu-withdrawal (⭐21)](https://github.com/mageme/module-eu-withdrawal) 🫡 - EU withdrawal button (Widerrufsbutton) required by Directive (EU) 2023/2673, with audit trail and confirmation receipt. Hyvä-compatible.
+
+### Open Source Extensions / CMS
+
+*   [Angeo LLMs.txt (⭐18)](https://github.com/angeo-dev/module-llms-txt) - Generates llms.txt, llms-full.txt and JSONL files so AI crawlers can read the catalog.
+*   [magento2-catalog-infinite-scroll (⭐9)](https://github.com/CoullWorks/magento2-catalog-infinite-scroll) - AJAX infinite scroll and load-more for any product list (category, search, Page Builder, CMS and widget lists), with masonry layouts.
+
+### Open Source Extensions / Marketing
+
+*   [Mage-OS RMA (⭐23)](https://github.com/mage-os/module-rma) 🫡 - Return Merchandise Authorization (RMA) for Mage-OS and Magento Open Source.
+*   [ACP-for-Magento-2 (⭐13)](https://github.com/run-as-root/ACP-for-Magento-2) - Agentic Commerce Protocol integration, with a product feed for AI shopping agents.
+*   [Mage-OS Shopping Feed (⭐18)](https://github.com/mage-os/module-shopping-feed) - Product feeds for Google Shopping, Meta, Microsoft, TikTok and Pinterest, with custom mappings, filters and scheduling.
+*   [Mageplaza SMTP (⭐305)](https://github.com/mageplaza/magento-2-smtp) - Send transactional emails through a custom SMTP server, with an email log.
+
+### Open Source Extensions / Adminhtml / Backend
+
+*   [magento2-composer-dashboard (⭐16)](https://github.com/LBannenberg/magento2-composer-dashboard) - Admin dashboard showing installed Composer packages and available updates.
+*   [EU Tax Rate Sync (⭐0)](https://github.com/storetown-media/stm-magento-2-eu-tax-rate-sync) - Keeps EU VAT rates (plus CH, GB, NO) up to date and creates the matching tax rules; rates changed by hand are kept.
+*   [Mago (⭐26)](https://github.com/mago-assistant/mago) - AI admin assistant that answers questions about the store and changes settings after confirmation.
+
+### Open Source Extensions / Security
+
+*   [m2-meta-security-patches (⭐26)](https://github.com/SamJUK/m2-meta-security-patches) - Composer meta-package that applies the critical and isolated security patches Adobe releases.
+
+### Open Source Extensions / Infrastructure
+
+*   [Magento-nginx-config (⭐504)](https://github.com/magenx/Magento-nginx-config) 🔥 - Optimised Nginx configuration for Magento 2.
+*   [Magento Inventory (MSI) (⭐356)](https://github.com/magento/inventory) 🫡 - Source of the Multi-Source Inventory modules.
+*   [Yireo\_Webp2 (⭐212)](https://github.com/yireo/Yireo_Webp2) 🫡 - Adds WebP image support to Magento 2.
+*   [Govard (⭐15)](https://github.com/ddtcorex/govard) - Go-based local development orchestrator with Docker stacks, local HTTPS and first-class Magento support.
+
+### Open Source Extensions / Progressive Web Application
+
+*   [Satoshi for Hyvä (⭐289)](https://github.com/scandiweb/satoshi-hyva) - Open-source storefront theme built on top of Hyvä.
+
+### Platforms / Other
+
+*   [Mage-OS (⭐330)](https://github.com/mage-os/mageos-magento2) 🫡 - Independent, community-driven distribution of Magento Open Source.
+
+### Other Magento 2 related Awesome Lists / Other
+
+*   [Awesome Magento AI (⭐18)](https://github.com/MagePsycho/awesome-magento-ai) - A curated list of AI tools for Magento 2, Adobe Commerce and Mage-OS.
+
 ## [Nov 28, 2026](/content/2026/11/28/README.md)
 
 ### Tools / Meet Magento
 
-*   [madock (⭐42)](https://github.com/faradey/madock) - Go CLI for Docker-based Magento 2 development environments — several projects side by side, database import/export, Xdebug, Varnish, snapshots and sync with a remote dev site.
+*   [madock (⭐42)](https://github.com/faradey/madock) 🫡 - Go CLI for Docker-based Magento 2 development environments — several projects side by side, database import/export, Xdebug, Varnish, snapshots and sync with a remote dev site.
 
 ## [Nov 23, 2026](/content/2026/11/23/README.md)
 
@@ -81,13 +138,12 @@ Curated list of awesome Magento 2 Extensions, Resources and other Highlights
 *   [Vinai Kopp](https://mage2.tv/) - President of Mage-OS; Technical Director at Hyva Themes; 3x Magento Master; creator of Mage2Katas; lead of the Mage-OS Technical Working Group.
 *   [Willem Poortman](https://wpoortman.nl) - Senior Developer at Hyva Themes; creator of the Magewire framework for server-side Magento 2 components.
 *   [Willem Wigman](https://www.hyva.io/blog/author/willemwigman) - Founder and CEO of Hyva Themes; creator of the Hyva frontend framework for Magento 2; released Hyva as open source in November 2025.
-*   [Noah Oken-Berg](https://www.abovethefray.com) - Chair of the Magento Association Board of Directors; CEO of Above The Fray; focused on community governance and sustainable ecosystem growth.
 
 ## [Jun 29, 2026](/content/2026/06/29/README.md)
 
 ### Open Source Extensions / Search
 
-*   [magento2-module-meilisearch (⭐55)](https://github.com/walkwizus/magento2-module-meilisearch) - The Meilisearch extension for Magento 2 enables replacing Magento's default search engine (OpenSearch) with Meilisearch.
+*   [magento2-module-meilisearch (⭐56)](https://github.com/walkwizus/magento2-module-meilisearch) - The Meilisearch extension for Magento 2 enables replacing Magento's default search engine (OpenSearch) with Meilisearch.
 
 ### Open Source Extensions / Marketing
 
@@ -98,7 +154,7 @@ Curated list of awesome Magento 2 Extensions, Resources and other Highlights
 
 ### Open Source Extensions / CMS
 
-*   [magento-2-seeder (⭐38)](https://github.com/run-as-root/magento-2-seeder) - Laravel-style database seeder for Magento 2 / Mage-OS. Generate realistic products (all types), categories, customers, orders (all states), CMS pages, and reviews via bin/magento db:seed.
+*   [magento-2-seeder (⭐38)](https://github.com/run-as-root/magento-2-seeder) 🫡 - Laravel-style database seeder for Magento 2 / Mage-OS. Generate realistic products (all types), categories, customers, orders (all states), CMS pages, and reviews via bin/magento db:seed.
 
 ## [May 11, 2026](/content/2026/05/11/README.md)
 
@@ -148,7 +204,7 @@ Curated list of awesome Magento 2 Extensions, Resources and other Highlights
 
 ### Open Source Extensions / CMS
 
-*   [module-page-builder-widget (⭐30)](https://github.com/mage-os/module-page-builder-widget) - Native Magento Page Builder support for CMS Widgets
+*   [module-page-builder-widget (⭐31)](https://github.com/mage-os/module-page-builder-widget) - Native Magento Page Builder support for CMS Widgets
 
 ### Open Source Extensions / Adminhtml / Backend
 
@@ -371,8 +427,8 @@ Curated list of awesome Magento 2 Extensions, Resources and other Highlights
 
 ### Open Source Extensions / CMS
 
-*   [Magento 2 Blog Extension by Magefan (⭐270)](https://github.com/magefan/module-blog) 🔥 🫡 - Free Blog module for Magento 2 with unlimited blog posts and categories, SEO friendly, lazy load and AMP support.
-*   [Mageplaza Blog Extension (⭐121)](https://github.com/mageplaza/magento-2-blog-extension) 🫡 - Simple but well-working Blog Extension.
+*   [Magento 2 Blog Extension by Magefan (⭐271)](https://github.com/magefan/module-blog) 🔥 🫡 - Free Blog module for Magento 2 with unlimited blog posts and categories, SEO friendly, lazy load and AMP support.
+*   [Mageplaza Blog Extension (⭐122)](https://github.com/mageplaza/magento-2-blog-extension) 🫡 - Simple but well-working Blog Extension.
 *   [Opengento GDPR (⭐147)](https://github.com/opengento/magento2-gdpr) - Magento 2 GDPR module to help be GDPR compliant.
 
 ### Open Source Extensions / Marketing
@@ -385,7 +441,7 @@ Curated list of awesome Magento 2 Extensions, Resources and other Highlights
 *   [Menu Editor (⭐335)](https://github.com/SnowdogApps/magento2-menu) 🔥 🫡 - Provides a powerful menu editor to replace category-based menus in Magento 2.
 *   [Sentry.io (⭐188)](https://github.com/justbetter/magento2-sentry) 🫡 - Application monitoring and error tracking software for Magento 2.
 *   [FireGento Fast Simple Import (⭐140)](https://github.com/firegento/FireGento_FastSimpleImport2) 🫡 - Wrapper for Magento 2 ImportExport functionality, which imports products and customers from arrays.
-*   [Custom SMTP (⭐327)](https://github.com/magepal/magento2-gmail-smtp-app) - Configure Magento 2 to send all transactional email using Google App, Gmail, Amazon SES, Microsoft Office 365 and other SMTP servers.
+*   [Custom SMTP (⭐328)](https://github.com/magepal/magento2-gmail-smtp-app) - Configure Magento 2 to send all transactional email using Google App, Gmail, Amazon SES, Microsoft Office 365 and other SMTP servers.
 *   [Customer Force Login (⭐168)](https://github.com/bitExpert/magento2-force-login) - Forces customers to log in before accessing certain pages.
 *   [Magento 2 Import Framework (⭐127)](https://github.com/techdivision/import) - A library supporting generic Magento 2 import functionality.
 *   [Preview Checkout Success Page (⭐78)](https://github.com/magepal/magento2-preview-checkout-success-page) - Quickly and easily preview and test your order confirmation page, without the need to place a new order each time.
@@ -419,7 +475,7 @@ Curated list of awesome Magento 2 Extensions, Resources and other Highlights
 
 ### Official Resources / Other
 
-*   [Magento Coding Standards (⭐378)](https://github.com/magento/magento-coding-standard) 🫡 - Official Magento 2 advanced ruleset for PHP\_CodeSniffer.
+*   [Magento Coding Standards (⭐376)](https://github.com/magento/magento-coding-standard) 🫡 - Official Magento 2 advanced ruleset for PHP\_CodeSniffer.
 *   [Magento 2 data migration tool (⭐339)](https://github.com/magento/data-migration-tool) - Official Magento 1 → Magento 2 migration tool.
 *   [Magento 2 Architecture (⭐278)](https://github.com/magento/architecture) - Architectural discussions about Magento 2.
 
@@ -465,7 +521,7 @@ Curated list of awesome Magento 2 Extensions, Resources and other Highlights
 
 ### Open Source Extensions / Adminhtml / Backend
 
-*   [Clean Admin Menu (⭐165)](https://github.com/redchamps/clean-admin-menu) - Merges 3rd-party extensions into a single menu.
+*   [Clean Admin Menu (⭐166)](https://github.com/redchamps/clean-admin-menu) - Merges 3rd-party extensions into a single menu.
 
 ## [Jan 14, 2020](/content/2020/01/14/README.md)
 
@@ -541,8 +597,8 @@ Curated list of awesome Magento 2 Extensions, Resources and other Highlights
 
 ### Blogs / Company Blogs
 
-*   [inchoo](http://inchoo.net/category/magento-2/) 🫡 - Inchoo's Magento development blog.
 *   [Classy Llama](https://www.classyllama.com/blog) - Magento agency blog.
+*   [inchoo](http://inchoo.net/category/magento-2/) - Inchoo's Magento development blog.
 *   [dev98](https://dev98.de/) - German Magento agency blog.
 *   [integer\_net blog](https://www.integer-net.com/blog/) - integer\_net's technical Magento blog.
 

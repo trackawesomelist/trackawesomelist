@@ -6,6 +6,12 @@ A curated list of awesome PlayCanvas assets, resources, and more.
 
 [ [Daily](/content/playcanvas/awesome-playcanvas/README.md) / Weekly / [Overview](/content/playcanvas/awesome-playcanvas/readme/README.md) ]
 
+## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
+
+### 3D Gaussian Splatting / YouTube Playables
+
+*   [Echo Viewer](https://spaitial.ai/gallery) - Explore splats created by the world models of SpAItial AI.
+
 ## [Nov 30 - Dec 06, 2026](/content/2026/48/README.md)
 
 ### PlayCanvas Products
@@ -91,12 +97,6 @@ A curated list of awesome PlayCanvas assets, resources, and more.
 *   [Splat Labs](https://www.splatlabs.ai/) - Capture, host and share immersive Gaussian splat digital twins.
 *   [Splatimation](https://splatimation.com/) - Create and publish 3D virtual tours.
 *   [SplatMart](https://www.splatmart.com/) - Marketplace for buying and selling Gaussian splat scenes and assets.
-
-## [Jun 29 - Jul 05, 2026](/content/2026/26/README.md)
-
-### 3D Gaussian Splatting / YouTube Playables
-
-*   [Echo-2 Viewer](https://spaitial.ai/gallery) - Explore splats created by the world models of SpAItial AI.
 
 ## [Jun 08 - Jun 14, 2026](/content/2026/23/README.md)
 
@@ -281,7 +281,7 @@ A curated list of awesome PlayCanvas assets, resources, and more.
 
 ### Extensions and Utilities
 
-*   [@recast-navigation/playcanvas](https://www.npmjs.com/package/@recast-navigation/playcanvas) - NavMesh and Pathfinding using [Recast (⭐8.2k)](https://github.com/recastnavigation/recastnavigation) for PlayCanvas.
+*   [@recast-navigation/playcanvas](https://www.npmjs.com/package/@recast-navigation/playcanvas) - NavMesh and Pathfinding using [Recast (⭐8.3k)](https://github.com/recastnavigation/recastnavigation) for PlayCanvas.
 
 ## [Jul 01 - Jul 07, 2024](/content/2024/27/README.md)
 

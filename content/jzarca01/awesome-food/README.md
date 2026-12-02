@@ -6,6 +6,12 @@ A curated list of food related projects on Github
 
 [ Daily / [Weekly](/content/jzarca01/awesome-food/week/README.md) / [Overview](/content/jzarca01/awesome-food/readme/README.md) ]
 
+## [Dec 02, 2026](/content/2026/12/02/README.md)
+
+### API for Food services
+
+*   [RestoSignals](https://restosignals.com/docs) - REST API and remote MCP server for US restaurants and bars 1-6 months before they open, built from public liquor-license, food-permit and business filings and scored 0-100, plus a liquor-license lookup. Free tier.
+
 ## [Nov 28, 2026](/content/2026/11/28/README.md)
 
 ### Food-related projects
