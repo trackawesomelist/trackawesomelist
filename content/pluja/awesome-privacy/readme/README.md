@@ -403,7 +403,7 @@ Embedded comment widgets load third-party trackers on every page that uses them,
 
 🚫 **Avoid**
 
-*   **Disqus**: tracked visitors across sites for ad profiling without consent, Norway's regulator said in 2021. <sub>[ToS;DR](https://tosdr.org/en/service/239) · [Source](https://www.datatilsynet.no/en/news/2021/intent-to-issue--25-million-fine-to-disqus-inc/)</sub>
+*   **Disqus**: shared visitors' data with its parent company without valid consent, Norway's regulator ruled in 2024. <sub>[ToS;DR](https://tosdr.org/en/service/239) · [Source](https://www.datatilsynet.no/en/news/news-2024/reprimand-issued-to-disqus/)</sub>
 
 ✅ **Use instead**
 
@@ -431,7 +431,7 @@ Online translators keep the text you paste in, which often includes private mess
 
 *   **[Apertium](https://apertium.org/)** - Rule-based machine translation platform that can run offline on your computer. <sub>GPL-2.0</sub>
 *   **[LibreTranslate](https://libretranslate.com/)** - Self-hosted machine translation API and web app with no ties to proprietary services. <sub>self-host · AGPL-3.0</sub>
-*   **[Linguist](https://linguister.io)** - Browser extension for translating pages and selected text, with a built-in offline translator and [custom translators](https://linguister.io/docs/CustomTranslator). <sub>Browser · BSD-3-Clause</sub>
+*   **[Linguist](https://linguister.io)** - Browser extension for translating pages and selected text, with a built-in offline translator and [custom translators](https://linguister.io/docs/CustomTranslator). `⚠️ website trackers` <sub>Browser · BSD-3-Clause</sub>
 *   **[Softcatala](https://www.softcatala.org/traductor/)** - Online translator between Catalan and languages such as Spanish, English, French and Portuguese, run by a nonprofit. `⚠️ website trackers`
 
 #### Alternative Google Translate frontends
@@ -453,7 +453,7 @@ These services build a profile from everything you read. A local or self-hosted 
 
 ✅ **Use instead**
 
-*   **[Capy Reader (⭐1.5k)](https://github.com/jocmp/capyreader)** - Small RSS reader, local or synced with Miniflux and FreshRSS. <sub>Android · GPL-3.0 · [F-Droid](https://f-droid.org/packages/com.capyreader.app/) (Play Store version has trackers)</sub>
+*   **[Capy Reader (⭐1.5k)](https://github.com/jocmp/capyreader)** - Small RSS reader, local or synced with Miniflux and FreshRSS. <sub>Android · GPL-3.0 · [F-Droid](https://f-droid.org/packages/com.capyreader.app/)</sub>
 *   **[Feeder (⭐3.1k)](https://github.com/spacecowboy/Feeder)** - RSS reader that fetches feeds directly on your device, with no account. <sub>Android · GPL-3.0</sub>
 *   **[Fluent Reader (⭐9.8k)](https://github.com/yang991178/fluent-reader)** - Desktop RSS reader that keeps your feeds locally, with optional sync to self-hosted services. <sub>Linux · Windows · macOS · BSD-3-Clause</sub>
 *   **[FreshRSS](https://freshrss.org/)** - Self-hosted feed aggregator with a web interface, multi-user support and an API for mobile apps. <sub>self-host · AGPL-3.0</sub>
@@ -516,7 +516,7 @@ Your browser sees everything you do online, and the big ones are built by ad and
 *   **[Brave](https://brave.com/)** - Chromium-based browser that blocks ads and trackers out of the box. `⚠️ telemetry opt-out` <sub>MPL-2.0</sub>
 *   **[Firefox](https://www.firefox.com/en-US/)** - Independent browser from Mozilla that needs some [hardening](https://anonymousplanet.net/guide/#hardening-firefox) for strong privacy. `⚠️ website trackers` `⚠️ telemetry opt-out`
     *   **[LibreWolf](https://librewolf.net/)** - Firefox fork with telemetry removed, stricter defaults and uBlock Origin built in. <sub>Linux · macOS · Windows</sub>
-*   **[Floorp](https://floorp.app/)** - Firefox fork with telemetry disabled and extensive layout customization. <sub>Linux · macOS · Windows · MPL-2.0</sub>
+*   **[Floorp](https://floorp.app/)** - Firefox fork with telemetry disabled and extensive layout customization. `⚠️ website trackers` <sub>Linux · macOS · Windows · MPL-2.0</sub>
 *   **[Mullvad Browser](https://mullvad.net/en/browser/)** - Tor Browser's anti-fingerprinting without the Tor network, made by the Tor Project and Mullvad. <sub>Linux · macOS · Windows</sub>
 *   **[Tor Browser](https://www.torproject.org/)** - Hardened Firefox that routes your traffic through the Tor network to resist tracking and censorship. <sub>Android · Linux · macOS · Windows</sub>
 *   **[Ungoogled Chromium (⭐28k)](https://github.com/ungoogled-software/ungoogled-chromium)** - Chromium with Google's web services and background requests stripped out. <sub>Linux · macOS · Windows · BSD-3-Clause</sub>
@@ -529,13 +529,13 @@ Your browser sees everything you do online, and the big ones are built by ad and
 Read what an add-on does before installing it. A badly chosen one can hurt your privacy, and too many slow your browser down.
 
 > \[!TIP]
-> In uBlock Origin, read about the [blocking modes (⭐69k)](https://github.com/gorhill/uBlock/wiki/Blocking-mode) and pick one. Turning on EasyList Cookie under Filter lists > Annoyances hides most cookie banners.
+> In uBlock Origin, read about the [blocking modes (⭐70k)](https://github.com/gorhill/uBlock/wiki/Blocking-mode) and pick one. Turning on EasyList Cookie under Filter lists > Annoyances hides most cookie banners.
 
 *   **[ClearURLs](https://clearurls.xyz/)** - Strips tracking parameters from links and URLs. <sub>Browser · LGPL-3.0</sub>
 *   **[LibRedirect](https://libredirect.manerakai.com/)** - Redirects YouTube, Reddit, Google Maps and other sites to privacy-friendly front ends, successor to Privacy Redirect. <sub>Browser · GPL-3.0</sub>
     *   **[Predirect (⭐280)](https://github.com/pritkr/predirect)** - Similar extension built on Manifest V3 with minimal permissions, for Chromium browsers that no longer run older extensions. <sub>Browser · GPL-3.0</sub>
 *   **[Privacy Badger](https://privacybadger.org/)** - EFF extension that learns to block trackers by watching them follow you across sites. <sub>Browser</sub>
-*   **[uBlock Origin (⭐69k)](https://github.com/gorhill/uBlock)** - Light, efficient ad and tracker blocker, in full only on Firefox since Chrome dropped Manifest V2 extensions. <sub>Browser · GPL-3.0</sub>
+*   **[uBlock Origin (⭐70k)](https://github.com/gorhill/uBlock)** - Light, efficient ad and tracker blocker, in full only on Firefox since Chrome dropped Manifest V2 extensions. <sub>Browser · GPL-3.0</sub>
 
 ##### Useful Tools
 
@@ -687,7 +687,7 @@ A password manager lets you use a strong, different password for every account w
 
 *   **[AliasVault](https://www.aliasvault.com)** - End-to-end encrypted password manager with a built-in email alias server. <sub>self-host · AGPL-3.0</sub>
 *   **[Bitwarden](https://bitwarden.com)** - Password manager with end-to-end encrypted sync across all your devices. `⚠️ website trackers` <sub>self-host</sub>
-    *   **[Vaultwarden (⭐71k)](https://github.com/dani-garcia/vaultwarden)** - Lightweight, unofficial Bitwarden-compatible server you can host yourself. <sub>self-host · AGPL-3.0</sub>
+    *   **[Vaultwarden (⭐72k)](https://github.com/dani-garcia/vaultwarden)** - Lightweight, unofficial Bitwarden-compatible server you can host yourself. <sub>self-host · AGPL-3.0</sub>
 *   **[KeePassXC](https://keepassxc.org/)** - Offline password manager that keeps your vault in an encrypted file you control, with no account or sync service. <sub>Linux · macOS · Windows</sub>
     *   **[KeePassDX](https://www.keepassdx.com/)** - KeePass-compatible password manager for Android. <sub>Android · GPL-3.0 · [F-Droid](https://f-droid.org/packages/com.kunzisoft.keepass.libre/)</sub>
     *   **[Strongbox](https://strongboxsafe.com/)** - KeePass-compatible password manager for iPhone, iPad and Mac. <sub>iOS · macOS · AGPL-3.0</sub>
@@ -729,9 +729,9 @@ Sending a password or a private note over chat or email leaves a copy in every i
 *   **[crypt.fyi](https://www.crypt.fyi)** - Self-destructing secret sharing with end-to-end encryption, from the web, the command line or a browser extension.
 *   **[Deleto](https://dele.to)** - Shares passwords and other secrets with client-side encryption and automatic self-destruction.
 *   **[NoPaste (⭐456)](https://github.com/bokub/nopaste)** - Pastebin with no server storage at all; the text is compressed into the link you share. <sub>MIT</sub>
-*   **[PrivateBin (⭐8.7k)](https://github.com/PrivateBin/PrivateBin)** - Minimal pastebin where everything is encrypted in the browser, so the server knows nothing about what you paste. <sub>self-host</sub>
+*   **[PrivateBin (⭐8.8k)](https://github.com/PrivateBin/PrivateBin)** - Minimal pastebin where everything is encrypted in the browser, so the server knows nothing about what you paste. <sub>self-host</sub>
 *   **[scrt.link](https://scrt.link)** - Shares end-to-end encrypted secrets that disappear after they're read.
-*   **[Yopass (⭐3.2k)](https://github.com/jhaals/yopass)** - Shares encrypted secrets and files through one-time links that expire. <sub>self-host · Apache-2.0</sub>
+*   **[Yopass (⭐3.3k)](https://github.com/jhaals/yopass)** - Shares encrypted secrets and files through one-time links that expire. <sub>self-host · Apache-2.0</sub>
 
 ***
 
@@ -787,7 +787,7 @@ Mainstream cloud drives can read everything you upload and scan it on their serv
 *   **[Peergos](https://peergos.org/)** - End-to-end encrypted space for files, photos and documents, with calendar, tasks, chat and email built in. <sub>self-host · AGPL-3.0</sub>
 *   **[PrivateStorage](https://private.storage/)** - Client-side encrypted storage and folder sync with no account, paid for in a way that isn't linked to your files.
 *   **[Proton Drive](https://proton.me/drive)** - End-to-end encrypted cloud storage from the makers of Proton Mail.
-*   **[Seafile](https://www.seafile.com/en/home/)** - Fast self-hosted file sync and sharing, with optional per-library client-side encryption and a built-in wiki. <sub>self-host</sub>
+*   **[Seafile](https://www.seafile.com/en/home/)** - Fast self-hosted file sync and sharing, with optional per-library client-side encryption and a built-in wiki. `⚠️ website trackers` <sub>self-host</sub>
 *   **[Sync-in](https://sync-in.com/)** - Self-hosted file storage, sharing and sync with WebDAV, desktop clients and online document editing. <sub>self-host · AGPL-3.0</sub>
 
 #### Other useful tools
@@ -816,15 +816,15 @@ Upload-and-share services keep a readable copy of your files on their servers an
 *   **[Localsend](https://localsend.org/)** - Shares files with nearby devices over your local network, with no internet connection or account needed. <sub>Apache-2.0 · [F-Droid](https://f-droid.org/packages/org.localsend.localsend_app/)</sub>
 *   **[Lufi](https://framagit.org/fiat-tux/hat-softwares/lufi)** - File sharing server that encrypts uploads in your browser, so the server never sees the contents. <sub>self-host</sub>
 *   **[Magic Wormhole (⭐23k)](https://github.com/magic-wormhole/magic-wormhole)** - Sends files from one computer to another with end-to-end encryption, using a short one-time code. <sub>CLI · MIT</sub>
-*   **[OnionShare (⭐7.2k)](https://github.com/onionshare/onionshare)** - Shares files, hosts websites and runs chat rooms over Tor onion services, anonymously and without a third-party server.
+*   **[OnionShare (⭐7.3k)](https://github.com/onionshare/onionshare)** - Shares files, hosts websites and runs chat rooms over Tor onion services, anonymously and without a third-party server.
 *   **[PairDrop (⭐12k)](https://github.com/schlagmichdoch/PairDrop)** - Snapdrop fork that shares files in the browser on your local network, and with paired devices beyond it. <sub>fork · GPL-3.0</sub>
-*   **[Paperless-ngx (⭐48k)](https://github.com/paperless-ngx/paperless-ngx)** - Self-hosted document manager that scans, indexes and archives your paperwork on your own server. <sub>self-host · GPL-3.0</sub>
+*   **[Paperless-ngx (⭐49k)](https://github.com/paperless-ngx/paperless-ngx)** - Self-hosted document manager that scans, indexes and archives your paperwork on your own server. <sub>self-host · GPL-3.0</sub>
 *   **[QRcp (⭐11k)](https://github.com/claudiodangelis/qrcp)** - Transfers files over Wi-Fi from your computer to your phone by scanning a QR code in the terminal. <sub>CLI · MIT</sub>
 *   **[scrt.link](https://scrt.link/file)** - End-to-end encrypted file transfer of up to 100 GB, stored in Switzerland for up to 30 days. <sub>MIT</sub>
 *   **[Send](https://gitlab.com/timvisee/send)** - Fork of Firefox Send that encrypts files in the browser and expires links after a set time or number of downloads. <sub>self-host · fork</sub>
 *   **[Snapdrop](https://snapdrop.me)** - Local file sharing in the browser, inspired by Apple's AirDrop. <sub>self-host · GPL-3.0</sub>
 *   **[Winden](https://winden.app/)** - Magic Wormhole in the browser, for end-to-end encrypted transfers without installing anything. <sub>MIT</sub>
-*   **[Yopass (⭐3.2k)](https://github.com/jhaals/yopass)** - Shares encrypted secrets and files through one-time links that expire. <sub>self-host · Apache-2.0</sub>
+*   **[Yopass (⭐3.3k)](https://github.com/jhaals/yopass)** - Shares encrypted secrets and files through one-time links that expire. <sub>self-host · Apache-2.0</sub>
 
 ***
 
@@ -868,10 +868,10 @@ Popular note apps store everything you write on their servers, usually readable 
 *   **[Obsidian](https://obsidian.md)** - Markdown notes kept as plain files on your device, with optional end-to-end encrypted sync. `⚠️ closed source`
 *   **[OpenHabitTracker](https://openhabittracker.net/)** - Habit, task and note tracker that keeps your data on the device, or syncs to a server you run yourself. `⚠️ website trackers`
 *   **[Quillpad](https://quillpad.github.io/)** - Markdown notes and task lists for Android, with optional Nextcloud sync, forked from Quillnote. <sub>Android · fork · GPL-3.0 · [F-Droid](https://f-droid.org/packages/io.github.quillpad/)</sub>
-*   **[SiYuan (⭐47k)](https://github.com/siyuan-note/siyuan)** - Local-first personal knowledge base built from blocks you can link, embed and query. <sub>AGPL-3.0</sub>
+*   **[SiYuan (⭐48k)](https://github.com/siyuan-note/siyuan)** - Local-first personal knowledge base built from blocks you can link, embed and query. <sub>AGPL-3.0</sub>
 *   **[Standard Notes](https://standardnotes.com/)** - End-to-end encrypted notes app that syncs across all your devices. <sub>AGPL-3.0 · [F-Droid](https://f-droid.org/packages/com.standardnotes/)</sub>
 *   **[Super Productivity](https://super-productivity.com)** - To-do list and time tracker that keeps data local with no account, with optional sync over WebDAV or Dropbox. <sub>MIT</sub>
-*   **[Tasks.org](https://tasks.org)** - To-do and task manager that works offline, with CalDAV sync. `⚠️ website trackers` <sub>Android · GPL-3.0 · [F-Droid](https://f-droid.org/packages/org.tasks/) (Play Store version has trackers)</sub>
+*   **[Tasks.org](https://tasks.org)** - To-do and task manager that works offline, with CalDAV sync. `⚠️ website trackers` <sub>Android · GPL-3.0 · [F-Droid](https://f-droid.org/packages/org.tasks/)</sub>
 *   **[TinyList](https://tinylist.app/)** - Notes and checklists you can share without an account, with no ads or tracking. <sub>MIT</sub>
 *   **[Trilium Notes (⭐39k)](https://github.com/TriliumNext/Trilium)** - Hierarchical personal knowledge base you can sync through your own server, with optional encryption for individual notes. <sub>self-host · AGPL-3.0</sub>
 *   **[Vikunja](https://vikunja.io)** - Self-hosted to-do app with lists, kanban boards and Gantt charts. <sub>self-host · AGPL-3.0</sub>
@@ -951,7 +951,7 @@ Bookmarks and read-later lists reveal a lot about what you read and care about. 
 *   **[Karakeep](https://karakeep.com/)** - Self-hosted app for saving links, notes and images, with full-text search and optional AI tagging, formerly Hoarder. <sub>self-host · AGPL-3.0</sub>
 *   **[LinkAce (⭐3.4k)](https://github.com/Kovah/LinkAce)** - Self-hosted bookmark archive that monitors and organizes your saved links. <sub>self-host · GPL-3.0</sub>
 *   **[LinkDing (⭐11k)](https://github.com/sissbruecker/linkding)** - Minimal, fast self-hosted bookmark manager that is easy to run with Docker. <sub>self-host · MIT</sub>
-*   **[Linkwarden](https://linkwarden.app)** - Self-hosted bookmark manager that saves and archives full copies of the pages you collect. <sub>self-host · AGPL-3.0</sub>
+*   **[Linkwarden](https://linkwarden.app)** - Self-hosted bookmark manager that saves and archives full copies of the pages you collect. `⚠️ website trackers` <sub>self-host · AGPL-3.0</sub>
 *   **[Readeck](https://readeck.org)** - Single-binary self-hosted read-it-later app that saves articles for offline reading. <sub>self-host</sub>
 *   **[Shiori (⭐12k)](https://github.com/go-shiori/shiori)** - Self-hosted bookmark manager written in Go, usable from the command line or a web interface. <sub>self-host · MIT</sub>
 *   **[Wallabag](https://wallabag.org/)** - Read-it-later server you can host yourself, or use through a paid hosted service. <sub>self-host · MIT · [F-Droid](https://f-droid.org/packages/fr.gaulupeau.apps.InThePoche/)</sub>
@@ -993,7 +993,7 @@ Hosted backends like Google Firebase keep your app's data and your users' accoun
 *   **[Appwrite](https://appwrite.io/)** - Self-hosted backend with auth, databases, storage and functions for web and mobile apps. <sub>self-host · BSD-3-Clause</sub>
 *   **[Baserow](https://baserow.io/)** - Self-hosted no-code database and spreadsheet, as an Airtable alternative. `⚠️ website trackers` <sub>self-host</sub>
 *   **[Pocketbase](https://pocketbase.io/)** - Backend in a single Go binary, with an embedded SQLite database, realtime subscriptions, auth and an admin UI. <sub>self-host</sub>
-*   **[Supabase](https://supabase.com/)** - Postgres-based Firebase alternative with auth, storage and realtime APIs, though [self-hosting (⭐115k)](https://github.com/supabase/supabase/issues/4440#issuecomment-992108832) is [limited (⭐115k)](https://github.com/supabase/supabase/issues/4934). <sub>self-host · Apache-2.0</sub>
+*   **[Supabase](https://supabase.com/)** - Postgres-based Firebase alternative with auth, storage and realtime APIs, though [self-hosting (⭐115k)](https://github.com/supabase/supabase/issues/4440#issuecomment-992108832) is [limited (⭐115k)](https://github.com/supabase/supabase/issues/4934). `⚠️ website trackers` <sub>self-host · Apache-2.0</sub>
 *   **[TrailBase](https://trailbase.io/)** - Single-executable Firebase alternative built on Rust and SQLite, with REST and realtime APIs, auth and an admin UI. <sub>self-host · OSL-3.0</sub>
 
 <sub>[↑ Back to contents](#contents)</sub>
@@ -1147,7 +1147,7 @@ Mainstream photo editors push your work into their cloud and collect usage data 
 
 #### Desktop
 
-*   **[Czkawka (⭐35k)](https://github.com/qarmin/czkawka)** - Finds duplicate files, similar images and other clutter in your photo folders. <sub>Linux · macOS · Windows</sub>
+*   **[Czkawka (⭐36k)](https://github.com/qarmin/czkawka)** - Finds duplicate files, similar images and other clutter in your photo folders. <sub>Linux · macOS · Windows</sub>
 *   **[darktable](https://www.darktable.org/)** - Raw developer and photo workflow app, a Lightroom alternative. <sub>Linux · macOS · Windows · GPL-3.0</sub>
 *   **[digiKam](https://www.digikam.org/)** - Photo manager for large collections, with tagging, face recognition and editing, all on your own files. <sub>Linux · macOS · Windows</sub>
 *   **[GIMP](https://www.gimp.org/)** - Raster image editor for retouching, compositing and drawing, a Photoshop alternative. <sub>Linux · macOS · Windows</sub>
@@ -1187,7 +1187,7 @@ Commercial video editors are closed source and often tied to an online account, 
 
 Many screen recorders upload your recordings to their own cloud and ask you to sign in first. These record locally, with no account.
 
-*   **[OBS Studio](https://obsproject.com/)** - Video recording and live streaming studio that records everything locally. `⚠️ website trackers` <sub>Linux · macOS · Windows · GPL-2.0</sub>
+*   **[OBS Studio](https://obsproject.com/)** - Video recording and live streaming studio that records everything locally. <sub>Linux · macOS · Windows · GPL-2.0</sub>
 *   **[Screenity](https://screenity.io/)** - Screen recorder and annotation tool for Chrome that keeps your videos on your device, with no sign-in. <sub>Browser · GPL-3.0</sub>
 
 ***
@@ -1480,7 +1480,7 @@ Avoid Android TV, LG webOS and the other systems preinstalled on smart TVs.
 
 *   **[Kodi](https://kodi.tv/)** - Media center that plays your local and network media libraries on almost any device.
 *   **[LibreELEC](https://libreelec.tv/)** - Minimal Linux system that boots straight into Kodi on Raspberry Pi, x86 and other devices.
-*   **[OSMC](https://osmc.tv/)** - Kodi-based media center system for the Raspberry Pi and OSMC's own Vero boxes. <sub>GPL-2.0</sub>
+*   **[OSMC](https://osmc.tv/)** - Kodi-based media center system for the Raspberry Pi and OSMC's own Vero boxes. `⚠️ website trackers` <sub>GPL-2.0</sub>
 
 Kodi is an app, not an operating system, so you can also build your own setup: a [Raspberry Pi 4](https://www.raspberrypi.com/products/raspberry-pi-4-model-b/) running Linux, plugged into your TV, with [KDE Connect](https://kdeconnect.kde.org/) to control playback from your phone.
 
@@ -1594,7 +1594,7 @@ Remote desktop tools can see and control everything on a machine, so trust matte
 *   **[Remmina](https://remmina.org/)** - Remote desktop client for Linux that connects over RDP, VNC, SPICE and SSH. <sub>Linux</sub>
 *   **[RustDesk](https://rustdesk.com/)** - Remote desktop app that connects through its developers' public servers by default, which log your IP address, device and session details, or through a server you host. `⚠️ website trackers` <sub>self-host · AGPL-3.0 · [F-Droid](https://f-droid.org/packages/com.carriez.flutter_hbb/)</sub>
 *   **[screego](https://screego.net/)** - Self-hosted screen sharing over WebRTC, built for developers. <sub>self-host · GPL-3.0</sub>
-*   **[Sunshine + Moonlight](https://app.lizardbyte.dev/Sunshine)** - Low-latency desktop and game streaming, with Sunshine on the host and Moonlight clients connecting to it. `⚠️ website trackers` <sub>self-host · GPL-3.0</sub>
+*   **[Sunshine + Moonlight](https://sunshine.lizardbyte.dev/)** - Low-latency desktop and game streaming, with Sunshine on the host and Moonlight clients connecting to it. <sub>self-host · GPL-3.0</sub>
 *   **[UltraVNC](https://uvnc.com/)** - VNC server and viewer for Windows, with file transfer and optional encryption plugins. `⚠️ website trackers` <sub>Windows · GPL-3.0</sub>
 
 ***
@@ -1605,7 +1605,7 @@ Cloud AI services see everything you type, tie it to your account and payment de
 
 #### ChatGPT
 
-*   **[Jan](https://jan.ai/)** - Desktop chat app that runs open models offline, with optional connections to cloud providers.
+*   **[Jan](https://jan.ai/)** - Desktop chat app that runs open models offline, with optional connections to cloud providers. `⚠️ website trackers`
 *   **[LibreChat](https://www.librechat.ai/)** - Self-hosted chat interface that puts many AI providers and local models behind one UI you control. <sub>self-host · MIT</sub>
 *   **[llama.cpp (⭐136k)](https://github.com/ggml-org/llama.cpp)** - C/C++ engine that runs open language models locally on ordinary CPUs and GPUs. <sub>MIT</sub>
 *   **[LocalAI](https://localai.io/)** - Self-hosted OpenAI-compatible API that runs language, image and voice models on your own hardware. <sub>self-host · MIT</sub>
@@ -1618,7 +1618,7 @@ Cloud AI services see everything you type, tie it to your account and payment de
 #### AI Coding
 
 *   **[Aider](https://aider.chat)** - Terminal pair programmer that edits code in your local git repository with the model you choose. <sub>CLI · Apache-2.0</sub>
-*   **[Cline](https://cline.bot/)** - Coding agent for your editor that works with your own API keys or local models. `⚠️ telemetry opt-out` <sub>Apache-2.0</sub>
+*   **[Cline](https://cline.bot/)** - Coding agent for your editor that works with your own API keys or local models. `⚠️ telemetry opt-out` `⚠️ website trackers` <sub>Apache-2.0</sub>
     *   **[Zoo Code](https://www.zoocode.dev/)** - Community continuation of Roo Code, itself a Cline fork, after the Roo team archived it. <sub>fork · Apache-2.0</sub>
 *   **[OpenCode](https://opencode.ai/)** - Coding agent that connects to local models or any of more than 75 model providers. <sub>MIT</sub>
 *   **[Tabby](https://www.tabbyml.com/)** - Self-hosted code completion server that runs on your own hardware, an alternative to GitHub Copilot. `⚠️ telemetry opt-out` `⚠️ website trackers` <sub>self-host</sub>
@@ -1636,14 +1636,14 @@ Cloud AI services see everything you type, tie it to your account and payment de
 
 *   **[FunASR (⭐21k)](https://github.com/modelscope/FunASR)** - Local speech recognition toolkit with voice detection, punctuation and speaker labels; it downloads models from ModelScope by default. <sub>MIT</sub>
 *   **[Moonshine](https://moonshine.ai/)** - Speech recognition models built for fast, low-latency transcription on the device itself.
-*   **[OpenAI Whisper (⭐113k)](https://github.com/openai/whisper)** - Speech recognition model you can run offline to transcribe many languages and translate them into English. <sub>MIT</sub>
+*   **[OpenAI Whisper (⭐114k)](https://github.com/openai/whisper)** - Speech recognition model you can run offline to transcribe many languages and translate them into English. <sub>MIT</sub>
     *   **[faster-whisper (⭐27k)](https://github.com/SYSTRAN/faster-whisper)** - Whisper reimplemented on CTranslate2, up to four times faster with less memory. <sub>MIT</sub>
     *   **[whisper.cpp (⭐55k)](https://github.com/ggml-org/whisper.cpp)** - C/C++ port of Whisper that runs efficiently on ordinary CPUs and GPUs. <sub>MIT</sub>
 *   **[Parakeet TDT](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3)** - NVIDIA speech recognition model that transcribes quickly and accurately on your own hardware.
 
 ##### Apps and services
 
-*   **[Amical](https://amical.ai/)** - Desktop dictation app that transcribes offline with open Whisper or Parakeet models and no account, with an optional paid cloud service. `⚠️ closed server` <sub>macOS · Windows · MIT</sub>
+*   **[Amical](https://amical.ai/)** - Desktop dictation app that transcribes offline with open Whisper or Parakeet models and no account, with an optional paid cloud service. `⚠️ closed server` `⚠️ website trackers` <sub>macOS · Windows · MIT</sub>
 *   **[FUTO Voice Input](https://voiceinput.futo.org/)** - Voice input for Android that works with other keyboards and runs entirely on the device. `⚠️ source-available` <sub>Android</sub>
 *   **[Minutes](https://useminutes.app/)** - Records and transcribes meetings and voice memos on your device, with search over the history for local AI tools.
 *   **[OpenWhispr](https://openwhispr.com/)** - Desktop dictation app that can transcribe fully offline with local models, with cloud processing as an option. `⚠️ website trackers` <sub>Linux · macOS · Windows · MIT</sub>
@@ -1842,7 +1842,7 @@ Your location history shows where you live, work and sleep. These tools record i
 
 #### Tracking
 
-*   **[Dawarich](https://dawarich.app)** - Self-hosted alternative to Google Timeline for storing and browsing your location history. <sub>self-host · AGPL-3.0</sub>
+*   **[Dawarich](https://dawarich.app)** - Self-hosted alternative to Google Timeline for storing and browsing your location history. `⚠️ website trackers` <sub>self-host · AGPL-3.0</sub>
 *   **[Nextcloud PhoneTrack](https://apps.nextcloud.com/apps/phonetrack)** - Nextcloud app for your location history, fed by its [Android app](https://gitlab.com/eneiluj/phonetrack-android) or [other loggers (⭐184)](https://github.com/julien-nc/phonetrack/blob/main/doc/user.md#logging-methods), which can cache positions offline and upload them in batches. <sub>AGPL-3.0</sub>
 *   **[OwnTracks](https://owntracks.org/)** - Phone app that sends your location to your own server, focused on where you are now rather than full history. <sub>Android · iOS · EPL-1.0 · [F-Droid](https://f-droid.org/packages/org.owntracks.android/)</sub>
 *   **[Traccar](https://www.traccar.org/)** - Self-hosted GPS tracking server, made for dedicated GPS tracking devices. `⚠️ website trackers` <sub>self-host · Apache-2.0</sub>

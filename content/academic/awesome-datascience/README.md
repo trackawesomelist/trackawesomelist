@@ -6,6 +6,16 @@
 
 [ Daily / [Weekly](/content/academic/awesome-datascience/week/README.md) / [Overview](/content/academic/awesome-datascience/readme/README.md) ]
 
+## [Dec 03, 2026](/content/2026/12/03/README.md)
+
+### Tools
+
+*   [TrustMesh (⭐0)](https://github.com/truongnguyen217011-ai/trustmesh-agentic-web) - Open-source browser-local dual-site agentic website implementation (Worldwide Agentic Web MVP Profile 0.3) and zero-dependency conformance validator CLI/ESM library with Neuro SAN multi-agent graphs and typed action boundaries. MIT licensed.
+
+### Datasets / Book Deals (Affiliated)
+
+*   [AI Science Tracker](https://huggingface.co/datasets/marcello-pichini/ai-science-tracker) - Open catalog of about 5,400 AI-enabled scientific discoveries, each linked to its original source with an evidence level (CC BY 4.0).
+
 ## [Dec 02, 2026](/content/2026/12/02/README.md)
 
 ### Bloggers / Book Deals (Affiliated)

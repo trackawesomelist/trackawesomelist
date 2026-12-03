@@ -11,16 +11,18 @@
 ### Programming Languages / [Other](#other-1)
 
 *   [Progpilot (⭐370)](https://github.com/designsecurity/progpilot) — A static analysis tool for security purposes.
+*   **deal** :warning: — Design by contract for Python. Write bug-free code.  By adding a few decorators to your code, you get for free tests, static analysis, formal verification, and much more.
 *   **dbcritic** :warning: — dbcritic finds problems in a database schema, such as a missing primary key constraint in a table.
+
+### Other / [Other](#other-1)
+
+*   [AI Guard](https://getaiguard.dev) — ESLint plugin and CLI for problems common in AI-generated JavaScript and TypeScript, such as floating promises, empty catch blocks, hardcoded secrets, SQL built from strings, routes without auth middleware, placeholder implementations and tests that cannot fail. Also reports changes that weaken checks, such as skipped tests or lowered coverage, and outputs SARIF for GitHub Code Scanning. Rules also run in Oxlint.
+*   **foodcritic** :warning: — A lint tool that checks Chef cookbooks for common problems.
 
 ### Multiple languages / [Other](#other-1)
 
 *   **dotnet-format** :warning: — A code formatter for .NET. Preferences will be read from an `.editorconfig` file, if present, otherwise a default set of preferences will be used. At this time dotnet-format is able to format C# and Visual Basic projects with a subset of supported `.editorconfig` options.
 *   **Roslyn Analyzers** :warning: — Roslyn-based implementation of FxCop analyzers.
-
-### Other / [Other](#other-1)
-
-*   [foodcritic](http://www.foodcritic.io) — A lint tool that checks Chef cookbooks for common problems.
 
 ## [Nov 30 - Dec 06, 2026](/content/2026/48/README.md)
 
@@ -1027,7 +1029,6 @@
 *   [Spoon](https://spoon.gforge.inria.fr) — Spoon is a metaprogramming library to analyze and transform Java source code (incl Java 9, 10, 11, 12, 13, 14). It parses source files to build a well-designed AST with powerful analysis and transformation API. Can be integrated in Maven and Gradle.
 *   [retire.js](https://retirejs.github.io/retire.js) — Scanner detecting the use of JavaScript libraries with known vulnerabilities.
 *   [Reflection (⭐124)](https://github.com/phpDocumentor/Reflection) — Reflection library to do Static Analysis for PHP Projects
-*   [deal](https://deal.readthedocs.io/) — Design by contract for Python. Write bug-free code.  By adding a few decorators to your code, you get for free tests, static analysis, formal verification, and much more.
 
 ### Other / [Other](#other-1)
 

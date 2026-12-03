@@ -8,6 +8,10 @@ A curated list of testing resources
 
 ## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
 
+### Software / AI & LLM Testing
+
+*   [PlumbCheck (⭐1)](https://github.com/stepan4002/plumbcheck) - Open-source unit tests for AI agents' tool calls: replays tool responses from fixtures, fails on forbidden or unapproved calls, adds prompt-injection variants, and reports as JUnit/HTML in CI (JS, Python, MCP, GitHub Action).
+
 ### Software / Visual Testing
 
 *   [VisualCI (⭐1)](https://github.com/DocSpring/visualci) - Visual and snapshot testing for PDFs, screenshots and data snapshots, reviewed by coding agents over MCP.
@@ -290,10 +294,6 @@ A curated list of testing resources
 
 *   [Waterfall AI Test (⭐9)](https://github.com/jiongfeng/waterfall-ai-test-platform) - Open-source visual workbench for Playwright Test Agents that turns requirements into editable plans and verified Playwright tests with human review, repair workflows, version history, and execution evidence.
 
-### Software / Accessibility & Usability Testing
-
-*   [Site Punchlist](https://sitepunchlist.com) - Crawls a whole site with axe-core and groups repeated findings by the shared component causing them, so one fix covers every page it appears on. Publishes which WCAG 2.2 criteria automation can and cannot reach. Free five-page scan, no account.
-
 ### Software / Test Automation Frameworks
 
 *   [optics-framework (⭐100)](https://github.com/mozarkai/optics-framework) - Self-healing test automation for mobile, web and Smart TV. Keyword-driven CSV/YAML tests run on Appium, Selenium and Playwright; when a locator breaks it falls back across XPath, text, OCR and image strategies, with optional AI-powered self-healing.
@@ -408,7 +408,7 @@ A curated list of testing resources
 
 ### Training (Includes developer training for automation testers) / Static Analysis
 
-*   [FrontRow (⭐7)](https://github.com/majdukovic/frontrow) - Open source React Native mobile app built as a hands on training surface for QA automation. Cross platform testIDs work across Maestro, Appium, Espresso and XCUITest, and a deep QA Debug Menu lets trainees force the failure modes that actually bite in production (4xx, 5xx, timeouts, offline, denied permissions, declined IAP, expired tokens) without flaky backends.
+*   [FrontRow (⭐8)](https://github.com/majdukovic/frontrow) - Open source React Native mobile app built as a hands on training surface for QA automation. Cross platform testIDs work across Maestro, Appium, Espresso and XCUITest, and a deep QA Debug Menu lets trainees force the failure modes that actually bite in production (4xx, 5xx, timeouts, offline, denied permissions, declined IAP, expired tokens) without flaky backends.
 
 ## [May 11 - May 17, 2026](/content/2026/19/README.md)
 

@@ -230,8 +230,9 @@ Converters from various static schedule formats to and from GTFS.
 #### GTFS Data Collection and Maintenance Tools
 
 *   [AddTransit](https://addtransit.com/gtfs-transit-file.php) - SaaS (Software as a Service) platform to create, edit and publish schedules in GTFS format.
-*   [bus-router (⭐42)](https://github.com/atlregional/bus-router) - Python script that generates missing shapes.txt for GTFS using routing from [Google Maps Directions API](https://developers.google.com/maps/documentation/directions/) or [OSRM (⭐8.2k)](https://github.com/Project-OSRM/osrm-backend/wiki/Server-api).
+*   [bus-router (⭐42)](https://github.com/atlregional/bus-router) - Python script that generates missing shapes.txt for GTFS using routing from [Google Maps Directions API](https://developers.google.com/maps/documentation/directions/) or [OSRM (⭐8.3k)](https://github.com/Project-OSRM/osrm-backend/wiki/Server-api).
 *   [Croquis (⭐24)](https://github.com/julian-city/croquis) - An open-source R package and Shiny web application for transit sketch planning and GTFS production and editing. Users can upload an existing GTFS file or rapidly create one from scratch on an interactive map interface.
+*   [GOAT (⭐183)](https://github.com/plan4better/goat) - Open-source WebGIS that computes public transport quality classes (ÖV-Güteklassen), transit catchment areas and other accessibility indicators from GTFS, alongside walking and cycling accessibility. It also has a GTFS data explorer, for viewing feed statistics and editing GTFS data for transport planning. Hosted version at [goat.plan4better.de](https://goat.plan4better.de/).
 *   [gtfs-blocks-to-transfers (⭐10)](https://github.com/TransitApp/GTFS-blocks-to-transfers) - A Python tool to convert GTFS blocks, defined by setting [trip.block\_id (⭐1.1k)](https://github.com/google/transit/blob/master/gtfs/spec/en/reference.md#example-blocks-and-service-day) into a series of [trip-to-trip transfers (proposal) (⭐1.1k)](https://github.com/google/transit/pull/303).
 *   [GTFS Diff](https://transport.data.gouv.fr/tools/gtfs_diff) - GTFS Diff is a specification created by transport.data.gouv.fr and aims at providing a simple and unified way to express differences between GTFS files.
 *   [GTFS Editor (⭐136)](https://github.com/conveyal/gtfs-editor) and [Gtfs Data Manager (⭐24)](https://github.com/conveyal/gtfs-data-manager) - A (self-hosted) web-based GTFS editing framework. (Note: this project has been deprecated in favor of [IBI Data Tools (⭐147)](https://github.com/ibi-group/datatools-ui).)
@@ -282,6 +283,7 @@ Converters from various static schedule formats to and from GTFS.
 *   [GTFS Display](https://codeberg.org/dancingCycle/gtfs-display) - Analyse, monitor and maintain GTFS data ([Example instances](https://www.swingbe.de/activity/gtfs-display/)).
 *   [PTNA](https://wiki.openstreetmap.org/wiki/Public_Transport_Network_Analysis) - Public Transit Nework Analysis is a open source system for finding and aggregating information about public transportation lines mapped in OSM.
 *   [Trak.Tools (⭐0)](https://github.com/SparksTheFolf/trak.tools) - Alows viewing raw GTFS data on a select scale to further enhance visual data editing and easier viewing.
+*   [GOAT (⭐183)](https://github.com/plan4better/goat) - Open-source WebGIS that computes public transport quality classes (ÖV-Güteklassen), transit catchment areas and other accessibility indicators from GTFS, alongside walking and cycling accessibility. It also has a GTFS data explorer, for viewing feed statistics and editing GTFS data for transport planning. Hosted version at [goat.plan4better.de](https://goat.plan4better.de/).
 
 #### GTFS Timetable Publishing Tools
 
@@ -531,6 +533,7 @@ Apps people use when taking transit.
 *   [Tiramisu Transit (⭐5)](https://github.com/CMU-RERC-APT/tiramisu3-pr) - An adaptive mobile transit app that shows real-time bus arrival information developed and deployed by Carnegie Mellon University. No longer maintained.
 *   [OsmAnd](https://wiki.openstreetmap.org/wiki/OsmAnd) - OsmAnd is a GPS Navigation and map application that runs on many Android and iOS smartphones and tablets, featuring optional offline maps and turn by...
 *   [BUS DATA](https://pinniped.page/projects/bus-data) - Visual bus tracker for London Transit (London, Ontario, Canada) with extra facts and figures. Source [on GitHub (⭐9)](https://github.com/ObsidianSeal/pinniped.page).
+*   [DoveBus](https://dovebus.it) - Realtime map of every Autolinee Toscane bus in Tuscany, Italy, built on Regione Toscana's GTFS and GTFS-Realtime feeds. Shows each trip's delay and how old each position is. Open-source (AGPL-3.0) [on GitHub (⭐0)](https://github.com/Kin39/DoveBus), including the API behind the map.
 
 #### Web Apps (closed source)
 
@@ -548,11 +551,12 @@ Apps people use when taking transit.
 *   [Amtraker](https://amtraker.com/) - Live tracker for Amtrak trains across the US, with route maps and station ETAs.
 *   [Bus RT Insights](https://busrtinsights.com) - Web-based transit analytics platform that turns GTFS and GTFS-Realtime data into automated KPIs, service delivery analysis, load profiles, and interactive maps and dashboards for any agency that has GTFS and GTFS-RT publicly available.
 *   [haltestelle.net](https://haltestelle.net) - Live departure boards for every stop in Germany's VRR and VRS transit networks (Rhine-Ruhr / Rhine-Sieg, NRW), powered by the TRIAS realtime interface. Also shows live vehicle positions along each line and real-time elevator/escalator status — runs entirely in the browser, no app needed.
+*   [Punkto](https://punkto.sk/) - Timetables and journey planner for public transport in Slovakia: city transit in 51 towns, ŽSR trains and regional buses, with departure boards for every stop and station, direct connections between towns and fares. Web app and iOS app.
 
 #### Native Apps (open source)
 
 *   [Arrivals KMP (⭐18)](https://github.com/jdamcd/arrivals-kmp) - Kotlin Multiplatform live transit arrivals app with macOS toolbar, CLI, and desktop targets. Supports e.g. MTA, TfL, UK National Rail, or any GTFS-RT feed.
-*   [Home Assistant (⭐92k)](https://github.com/home-assistant/core/tree/dev/homeassistant/components/gtfs) The General Transit Feed Specification (GTFS) integration was introduced in Home Assistant 0.17, and it's used by 70 active installations.
+*   [Home Assistant (⭐93k)](https://github.com/home-assistant/core/tree/dev/homeassistant/components/gtfs) The General Transit Feed Specification (GTFS) integration was introduced in Home Assistant 0.17, and it's used by 70 active installations.
 *   [KDE Itinerary](https://apps.kde.org/itinerary/) - App (Desktop and Android) for planning trips. It can find public transport routes, store them offline, add events to your trips, see the floor plan of train stations, and much more. [Souce Code](https://invent.kde.org/pim/itinerary), [GitHub (⭐69)](https://github.com/KDE/itinerary)
 *   [MACS Transit Android App (⭐9)](https://github.com/yeSpud/MACSTransitApp) - A bus tracker app for Android devices for the MACS Transit system in Fairbanks, Alaska. Uses RouteMatch APIs.
 *   [Next Train - Connecticut (⭐1)](https://github.com/data-creative/NextTrainCT) - A React-native mobile app for searching train schedules published by the Shore Line East transit agency in Connecticut. Relies on a deployment of the [Next Train API (⭐6)](https://github.com/data-creative/next-train-api).
@@ -593,6 +597,7 @@ Experimental and production transit hardware.
 *   [TripKit (⭐110)](https://github.com/alexander-albers/tripkit) - TripKit is a Swift-library to get data from public transport providers.
 *   [KPublicTransport](https://invent.kde.org/libraries/kpublictransport) - A C++ library for accessing realtime public transport data and for performing public transport journey queries.
 *   [SkedGo's TripKit SDKs](https://developer.tripgo.com) - Open source SDKs for Android, iOS and React for accessing [SkedGo](https://skedgo.com)'s TripGo API, including trip planning UI components.
+*   [tfl-ts (⭐4)](https://github.com/ghcpuman902/tfl-ts) - Typed TypeScript client for the Transport for London (TfL) Unified API, with zero runtime dependencies, offline station sequences and a CLI.
 
 ### Visualizations
 
@@ -773,6 +778,7 @@ Blog posts, and reports related to open transit data.
 
 #### Related lists
 
+*   [Awesome NAPCORE Tools](https://awesome.napcore.eu/) - Curated tools for European mobility data standards (DATEX II, NeTEx, SIRI, Transmodel, mobilityDCAT-AP), maintained by NAPCORE for National Access Points. Overlaps this list for NeTEx, SIRI and GTFS tools such as MOTIS, Transitous and OpenTripPlanner.
 *   [awesome-europe (⭐158)](https://github.com/GeiserX/awesome-europe#transport-and-mobility) - Curated list of open source projects for the EU / EEA, with a transport and mobility section that overlaps this list (HAFAS, NeTEx, ETCS, SIRI, Transitous, OpenTripPlanner EU deployments).
 
 ## License

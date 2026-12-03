@@ -32,6 +32,39 @@ A collective list of free APIs
   Install: [Glama](https://glama.ai/mcp/connectors/at.hearthis/hearthis-public)
 
 
+- Name: [JamFrame MCP](https://jamframe.com/docs/ai-apps/)
+
+  Description: Render images, carousels, PDFs and videos from your templates and post them to social accounts
+
+  Auth: `OAuth`
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/com.jamframe/mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.jamframe/mcp)
+
+
+- Name: [NameOcean](https://nameocean.net/developers/mcp/)
+
+  Description: Manage domains, DNS, SSL, app servers, email and uptime monitors at NameOcean
+
+  Auth: `OAuth`
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/net.nameocean/mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=net.nameocean/mcp)
+
+
+- Name: [Pom Labs](https://glama.ai/mcp/connectors/dev.workers.pomlabs.pom-data-api/pomlabs-social-data)
+
+  Description: Transcripts, comments, profiles and reviews from YouTube, Instagram, TikTok, Reddit; 38 tools
+
+  Auth: `apiKey`
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/dev.workers.pomlabs.pom-data-api/pomlabs-social-data) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=dev.workers.pomlabs.pom-data-api/pomlabs-social-data)
+
+
 - Name: [SocialTap](https://socialtap.dev/mcp/)
 
   Description: Public posts, profiles, comments and transcripts from TikTok, YouTube, X and 32 more platforms
@@ -90,6 +123,17 @@ A collective list of free APIs
   CORS: Yes
 
 
+- API: [NameOcean WHOIS](https://nameocean.net/developers/api/#op-whoisLookup)
+
+  Description: WHOIS/RDAP data of any domain as JSON: registrar, dates, status, nameservers, DNSSEC
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
 
 ### Art & Design
 
@@ -104,12 +148,37 @@ A collective list of free APIs
   CORS: Yes
 
 
+- API: [JamFrame](https://jamframe.com/docs/api/)
+
+  Description: Fill your design templates with data to render images, carousels, PDFs and MP4 videos
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
 
 ### Blockchain
 
 - API: [Carbium](https://carbium.sh/docs)
 
   Description: Solana JSON-RPC, DAS, WebSocket and a quote API, with a free plan and a no-key endpoint
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Books
+
+- API: [Bible Verse](https://bibleverse-api.com/docs/)
+
+  Description: Bible text by reference in 1,000+ translations and 250+ languages, as JSON or plain text
 
   Auth: `apiKey`
 
@@ -133,6 +202,48 @@ A collective list of free APIs
 
 
 
+### Calendar
+
+- API: [AmLichVietNam](https://amlichvietnam.vn/developers)
+
+  Description: Vietnamese lunar calendar conversion, auspicious days, and Tử Vi / Bát Tự summaries
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Cryptocurrency
+
+- API: [Leverage Ceiling](https://signalcheckerhq.org/leverage-ceiling/)
+
+  Description: Daily highest leverage that 99% of real entries survived, 12 coins
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Currency Exchange
+
+- API: [CROZAX](https://crozax.com/press#api)
+
+  Description: Pakistan gold, silver, USD/PKR, open-market currency and petrol rates in PKR
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
 ### Documents & Productivity
 
 - API: [VendID MRZ](https://vend-id.com/sdk/docs)
@@ -149,6 +260,17 @@ A collective list of free APIs
 
 ### Email
 
+- API: [Email Verifier](https://emailverifier.dev/docs/api)
+
+  Description: Verify emails for deliverability, disposable domains, role addresses and typos
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
 - API: [ZeroBounce](https://www.zerobounce.net/docs/)
 
   Description: Validate and score email addresses, find business emails and check recent inbox activity
@@ -161,7 +283,48 @@ A collective list of free APIs
 
 
 
+### Finance
+
+- API: [HAI Composite](https://happyai.today/developers/)
+
+  Description: Daily history for an equal-weighted index of 53 AI stocks and its constituents
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+  : 
+
+
+
+### Food & Drink
+
+- API: [PrijsProfeet](https://www.prijsprofeet.nl/api)
+
+  Description: Supermarket promotions and prices of 20+ Dutch, Belgian and German chains, refreshed nightly
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+
 ### Games & Comics
+
+- API: [ActivityForge](https://rapidapi.com/aerolyf-global-holdings-llc-aerolyf-global-holdings-llc-default/api/activityforge)
+
+  Description: Generate kids' activity puzzles (word searches, mazes, dot-to-dots) with verified answer keys
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
 
 - API: [Cubeyay](https://cubeyay.com/cube-solver-api/)
 
@@ -174,9 +337,59 @@ A collective list of free APIs
   CORS: Yes
 
 
+- API: [RustBuddy](https://rustbuddy.dev/developers)
+
+  Description: Rust (game) skin prices from Steam and third-party marketplaces, with offers and price history
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
 - API: [The Board Game Database](https://docs.theboardgamedb.com/)
 
   Description: Board games in 7 languages: players, play time, designers, publishers, awards and rules
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Geocoding
+
+- API: [Geloky](https://rapidapi.com/samsandr1996-4VrhG4ruory/api/geocoding-forward-and-reverse)
+
+  Description: Worldwide geocoding and reverse geocoding in batches of 100, road distances and nearest locations
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [IPIDB](https://ipidb.com/docs)
+
+  Description: IP geolocation, ASN, blacklist and MAC vendor lookup
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Government
+
+- API: [India GI Tags](https://india-gi-tags-api.vercel.app/docs)
+
+  Description: Official IP India Geographical Indications registry covering 684 GI products across 34 states/UTs
 
   Auth: No
 
@@ -199,12 +412,34 @@ A collective list of free APIs
   CORS: No
 
 
+- API: [Fish Audio](https://docs.fish.audio/api-reference/introduction)
+
+  Description: Text-to-speech and voice cloning with REST and WebSocket endpoints; free tier
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
+
 
 ### Music
 
 - API: [Hearthis](https://hearthis.at/api/)
 
   Description: Music and DJ mixes: tracks, profiles, sets, groups, genres and search
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [LyricsFeast Charts](https://lyricsfeast.com/charts-api.html)
+
+  Description: Trending songs and Apple Music charts with links to lyrics in 8 languages
 
   Auth: No
 
@@ -247,6 +482,78 @@ A collective list of free APIs
   HTTPS: Yes
 
   CORS: Yes
+
+
+- API: [PC28](https://pc2f.cc/docs.html)
+
+  Description: Canadian PC28 lottery: 121 days of draw history, sum/size/parity stats, omissions and streaks
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Phone
+
+- API: [ProWebLook](https://docs.proweblook.com/api-reference/phone-validation)
+
+  Description: Phone, WhatsApp, email, caller ID & IP verification APIs with free starter tier
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Security
+
+- API: [Agent Flight Recorder](https://flightrecorder.getingeniousai.com/openapi.json)
+
+  Description: Tamper-evident hash-chained audit logs for AI agent actions
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
+
+- API: [BoundaryVault](https://boundaryvault.getingeniousai.com/openapi.json)
+
+  Description: Post-hoc agent log forensics & disclosure packets
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
+
+- API: [Rogue-Agent Defense](https://rogue-defense.getingeniousai.com/openapi.json)
+
+  Description: Runtime defense for AI agents: injection guards & egress control
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
+
+- API: [TrustGate](https://trustgate.getingeniousai.com/openapi.json)
+
+  Description: MCP server trust monitoring: rug-pull & toxic-combination diffs
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Unknown
 
 
 
@@ -297,6 +604,70 @@ A collective list of free APIs
   HTTPS: Yes
 
   CORS: No
+
+
+
+### Transportation
+
+- API: [CDL Waypoint](https://cdldotguide.com/developers/)
+
+  Description: US DOT physical clinics, CDL schools, state medical card rules and CDL fees as JSON
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [Rush Hour Planner](https://rushhourplanner.com/openapi.json)
+
+  Description: Hourly drive-time forecast and best departure for road routes in the US, UK and Canada
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
+
+- API: [Travelino](https://travelino.com/developers/)
+
+  Description: Vacation rental listings, availability, price quotes and bookings
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Video
+
+- API: [TubePull](https://tubepull.com/developers/docs)
+
+  Description: Turn YouTube, TikTok, Instagram, X or Reddit video URLs into MP4 or MP3 files on signed links
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+
+### Weather
+
+- API: [Global Weather](https://rapidapi.com/calmlet/api/global-weather-api5)
+
+  Description: Global current weather and forecasts, powered by MET Norway
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Unknown
 
 
 
@@ -8149,7 +8520,7 @@ A collective list of free APIs
   Install: –
 
 
-- Name: [OpenSwissData (⭐1)](https://github.com/cammac-creator/openswissdata/tree/main/sdks/mcp-server)
+- Name: [OpenSwissData (⭐2)](https://github.com/cammac-creator/openswissdata/tree/main/sdks/mcp-server)
 
   Description: Swiss customs tariff (TARES), FINMA register and warnings, NOGA/NACE/ISIC code crosswalks
 

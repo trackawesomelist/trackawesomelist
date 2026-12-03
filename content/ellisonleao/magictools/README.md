@@ -6,6 +6,16 @@
 
 [ Daily / [Weekly](/content/ellisonleao/magictools/week/README.md) / [Overview](/content/ellisonleao/magictools/readme/README.md) ]
 
+## [Dec 03, 2026](/content/2026/12/03/README.md)
+
+### Graphics / Spritesheet Tools
+
+*   :money\_with\_wings: [FrameSprite](https://www.framesprite.com/) - AI-powered 2D sprite animation and transparent sprite sheet generator for Unity, Godot, and Cocos.
+
+### Graphics / Vector/Image Editor
+
+*   :free: [MyOnlineImages Pixel & Sprite Studio](https://myonlineimages.top/category/pixel/) - Browser-local collection of 23+ open-source pixel art, sprite sheet, and tileset extrusion editors for 2D game development; free, no signup, nothing uploaded.
+
 ## [Dec 02, 2026](/content/2026/12/02/README.md)
 
 ### Graphics / Assets/Placeholders

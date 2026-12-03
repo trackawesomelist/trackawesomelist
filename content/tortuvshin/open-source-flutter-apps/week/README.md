@@ -17,21 +17,15 @@ A curated, self-refreshing directory of real open-source application codebases -
 ### Tools
 
 *   [FileCat](https://openappscout.com/apps/filecat/) - Multi-panel file manager with tabs, built-in viewers, archive browsing, and remote access. ([Source (⭐12)](https://github.com/benny-cz/FileCat))
-*   [ReNotify](https://openappscout.com/apps/renotify/) - Notification history for Android that saves every notification, including dismissed ones, and can resend any of them with its original time. ([Source (⭐6)](https://github.com/Bahoz420/ReNotify-App-OpenSource))
-*   [SoundVisualizer](https://openappscout.com/apps/soundvisualizer/) - Shows the sound a phone is playing as a glow on the screen edges, for deaf and hard-of-hearing people. ([Source (⭐7)](https://github.com/SOVIS-Team/SoundVisualizer-Android))
 
 ### Developer Tools
 
-*   [Mercury CLI](https://openappscout.com/apps/mercury-cli/) - Terminal coding agent that runs parallel sessions and delegates to crewmates in isolated git worktrees, on 22 model providers or local models. ([Source (⭐31)](https://github.com/Whq02/MercuryCLI))
+*   [Mercury CLI](https://openappscout.com/apps/mercury-cli/) - Terminal coding agent that runs parallel sessions and delegates to crewmates in isolated git worktrees, on 20+ model providers or local models. ([Source (⭐31)](https://github.com/Whq02/MercuryCLI))
 *   [OpenMeld](https://openappscout.com/apps/openmeld/) - Shared workspace where people, a hosted coordinator agent and your own coding agents work on the same tasks and files. ([Source (⭐1.4k)](https://github.com/amplifthq/openmeld))
+*   [PocketBase](https://openappscout.com/apps/pocketbase/) - Backend in one file with a database, realtime, auth, file storage and an admin dashboard. ([Source (⭐62k)](https://github.com/pocketbase/pocketbase))
 *   [rfig](https://openappscout.com/apps/rfig/) - Command completion menus and directory-scoped history suggestions for zsh, Bash and Fish on macOS and Linux. ([Source (⭐29)](https://github.com/tamia6/rfig))
-*   [SwarmHub](https://openappscout.com/apps/swarmhub/) - Native Mac chat app that runs Claude Code, Codex, Gemini CLI and OpenCode as persistent bots on your Mac or an SSH server. ([Source (⭐5)](https://github.com/conrader/swarmhub))
 *   [Terax](https://openappscout.com/apps/terax-ai/) - Small terminal-first workspace with an editor, git graph and AI panel that uses your own keys or local models. ([Source (⭐9.5k)](https://github.com/crynta/terax-ai))
 *   [Termphin](https://openappscout.com/apps/termphin/) - SSH client for Android and iOS whose sessions survive a locked phone, lost signal or a network change. ([Source (⭐20)](https://github.com/Termphin/Termphin))
-
-### Business
-
-*   [Open POS](https://openappscout.com/apps/openpos/) - A free point-of-sale app and cash register for small shops, cafes, food trucks and market stands. It works without internet, with no account, subscription or ads. ([Source (⭐3)](https://github.com/onepiece92/openPOS))
 
 ### Games
 
@@ -49,7 +43,6 @@ A curated, self-refreshing directory of real open-source application codebases -
 
 ### Productivity
 
-*   [ManaWG](https://openappscout.com/apps/manawg/) - Self-hostable shared-flat app with expense splitting, a cleaning rota, shopping list, calendar, notice board and chat. ([Source (⭐2)](https://github.com/Abuarchiv/manawg))
 *   [ParrotFlow](https://openappscout.com/apps/parrotflow/) - Scriptable local dictation that uses the text on your screen to fix names, and your rules to format numbers, dates, and links. ([Source (⭐17)](https://github.com/znat/parrotflow))
 
 ### Tools
@@ -59,7 +52,7 @@ A curated, self-refreshing directory of real open-source application codebases -
 ### Developer Tools
 
 *   [Kaeso](https://openappscout.com/apps/kaeso/) - MIT-licensed, self-hosted AI gateway in Rust, with OpenAI- and Anthropic-compatible APIs, SSO, budgets and request logs. ([Source (⭐62)](https://github.com/logicplanes/kaeso))
-*   [RunWisp](https://openappscout.com/apps/runwisp/) - crond and supervisord in one binary, with a web dashboard and a TUI. ([Source (⭐95)](https://github.com/runwisp/runwisp))
+*   [RunWisp](https://openappscout.com/apps/runwisp/) - crond and supervisord in one binary, with a web dashboard and a TUI. ([Source (⭐112)](https://github.com/runwisp/runwisp))
 
 ### Communication
 
@@ -102,7 +95,7 @@ A curated, self-refreshing directory of real open-source application codebases -
 *   [Invoice Ninja Admin Portal](https://openappscout.com/apps/admin-portal/) - Invoice Ninja's app for quotes, invoices, payments and time tracking on mobile, desktop and web. ([Source (⭐1.8k)](https://github.com/invoiceninja/admin-portal))
 *   [Oinkoin](https://openappscout.com/apps/oinkoin/) - Offline, ad-free expense tracker for Android, Windows and Linux with budgets, charts and biometric lock. ([Source (⭐491)](https://github.com/emavgl/oinkoin))
 *   [Peercoin Flutter](https://openappscout.com/apps/peercoin_flutter/) - Self-custodial Peercoin wallet for Android, iOS and the web, with seed phrase backup and testnet. ([Source (⭐32)](https://github.com/peercoin/peercoin_flutter))
-*   [Sossoldi](https://openappscout.com/apps/sossoldi/) - A net worth and personal finance tracker for expenses, income and investments, on mobile, desktop and web. ([Source (⭐1.4k)](https://github.com/RIP-Comm/sossoldi))
+*   [Sossoldi](https://openappscout.com/apps/sossoldi/) - A net worth and personal finance tracker for accounts, expenses, income and budgets, on mobile and desktop. ([Source (⭐1.4k)](https://github.com/RIP-Comm/sossoldi))
 *   [Waterfly III](https://openappscout.com/apps/waterfly-iii/) - An unofficial Android app for Firefly III to track accounts, budgets and bills from your phone. ([Source (⭐744)](https://github.com/dreautall/waterfly-iii))
 
 ### Tools

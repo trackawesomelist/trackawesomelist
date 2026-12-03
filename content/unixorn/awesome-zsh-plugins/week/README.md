@@ -8,9 +8,14 @@ A collection of ZSH frameworks, plugins, themes and tutorials.
 
 ## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
 
+### Raw ZSH
+
+*   [ZSH Productivity Guide: Aliases, Functions, Plugins, Prompt and History (with a Ready .zshrc) (⭐0)](https://github.com/Ralpberry-Labs/zsh-productivity) - zsh-productivity is a practical guide to making the Z shell (ZSH) fast and pleasant, plus a ready-to-use .zshrc that starts in about 20 ms without any framework. It covers the options that matter, shared and searchable history, smart tab completion, key bindings, aliases (including ZSH-only global and suffix aliases), a set of tested shell functions, the best ZSH plugins and plugin managers, prompt choices like Starship, glob qualifiers and parameter expansion tricks, modern CLI tools (fzf, zoxide, eza, bat, atuin), and how to profile a slow shell.
+
 ### Plugins / [superconsole](https://github.com/alexchmykhalo/superconsole) - Windows-only
 
 *   [glyph (⭐7)](https://github.com/fru-dev3/glyph) - Wraps `claude`, `codex`, `agy` and other AI coding agent CLIs so every session is named with a label, the project, the agent, the machine and the start time, and the same name goes on the terminal title and tmux window.
+*   [omp (⭐0)](https://github.com/sternenfluss/omp-zsh) - command integration and session-aware Starship prompt indicator for [Oh My Pi](https://omp.sh/). Includes [fzf (⭐85k)](https://github.com/junegunn/fzf) pickers, inline tool approvals and a session-aware starship prompt indicator.
 *   [talk2term (⭐0)](https://github.com/ProDevs-Kol/zsh-talk2term) - Use plain English in your terminal — and let AI convert it to safe, executable shell commands.
 
 ### Completions / [superconsole](https://github.com/alexchmykhalo/superconsole) - Windows-only
@@ -20,6 +25,7 @@ A collection of ZSH frameworks, plugins, themes and tutorials.
 ### Themes / [superconsole](https://github.com/alexchmykhalo/superconsole) - Windows-only
 
 *   [alev (⭐0)](https://github.com/ljgonzalez1/alev-zsh) - Based on alepimentel's [ale (⭐4)](https://github.com/alepimentel/ale-zsh) theme. Includes decorators for user\@hostname, current directory, `git` information, last command exit code, status indicators for root and ssh connection, and active virtual environments.
+*   [Imperium (⭐1)](https://github.com/Hardcore-lab/zsh-theme-warhammer40k) - Warhammer 40,000-inspired two-line ZSH theme with decorators for `git` status, command timing, exit-code alerts, and a compact prompt in terminal history.
 *   [starchip (⭐0)](https://github.com/hong4rc/starchip) - Written in Rust. Fast- it shows at once and never makes you wait for `git`: the directory and branch draw in about 2 ms, and the git status and tool versions fill in a moment later from a background process. A theme is a short file, and your own config only lists what you change.
 
 ## [Nov 30 - Dec 06, 2026](/content/2026/48/README.md)
@@ -52,7 +58,7 @@ A collection of ZSH frameworks, plugins, themes and tutorials.
 *   [copylast (⭐0)](https://github.com/salimmohamed/copylast) - Reads the last command's output straight out of [tmux](https://tmux.app/)'s scrollback, so it's instant and you get exactly what you saw.
 *   [fzf-unified (⭐0)](https://github.com/ooodnakov/zsh-fzf-unified) - A single managed source of truth for everything fzf inside ZSH: shell integration (Ctrl-T / Alt-C), history search (Ctrl-R), [ripgrep (⭐70k)](https://github.com/burntsushi/ripgrep) live grep (Ctrl-G), Tab completion (fzf-tab, vendored) and the Up/Down arrow policy — one plugin instead of several loosely-coupled ones fighting over the same keybindings.
 *   [git-sweep (⭐1)](https://github.com/rosado-io/zsh-git-sweep) - Small ZSH plugin for cleaning up Git branches and worktrees, with protected branch patterns, dry-run previews, optional interactive selection, and explicit remote cleanup.
-*   [shellsense (ThePubDoc) (⭐1)](https://github.com/ThePubDoc/shellsense) - IDE-style autocomplete for your terminal. Type a command and a list of what can come next opens under the word you are typing: subcommands, options, git branches, npm scripts, files and folders, each with a short description. Pick one with the arrow keys or keep typing to narrow the list.
+*   [shellsense (ThePubDoc) (⭐2)](https://github.com/ThePubDoc/shellsense) - IDE-style autocomplete for your terminal. Type a command and a list of what can come next opens under the word you are typing: subcommands, options, git branches, npm scripts, files and folders, each with a short description. Pick one with the arrow keys or keep typing to narrow the list.
 *   [shellsense (venopyX) (⭐7)](https://github.com/venopyX/shellsense) - AI-powered ZSH plugin designed to enhance your terminal experience with powerful features and AI-powered capabilities. Developed using Python, ShellSense offers a streamlined workflow for various tasks, making your terminal more efficient and user-friendly.
 *   [wslpath (⭐1)](https://github.com/Tenko-Star/zsh-wslpath) - Convert a Windows path on the WSL ZSH command line by pressing Tab. Pasting or dragging a path into the terminal does not change it. The plugin uses WSL's wslpath and only replaces the path if the file or directory exists.
 *   [zest (⭐70)](https://github.com/rostik32/zest) - Fig-style autocomplete popup for macOS. Shows subcommands, options, git branches and files with descriptions under the cursor in Terminal.app, iTerm2, Ghostty, VS Code and Cursor. Specs for 1,500 commands; new ones are a YAML file.

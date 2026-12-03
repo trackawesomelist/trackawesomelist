@@ -2,19 +2,25 @@
 
 A curated list of Cheminformatics libraries and software.
 
-[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/hsiaoyi0504/awesome-cheminformatics/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 hsiaoyi0504/awesome-cheminformatics](https://github.com/hsiaoyi0504/awesome-cheminformatics) · ⭐ 625 · 🏷️ Miscellaneous
+[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/hsiaoyi0504/awesome-cheminformatics/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 hsiaoyi0504/awesome-cheminformatics](https://github.com/hsiaoyi0504/awesome-cheminformatics) · ⭐ 899 · 🏷️ Miscellaneous
 
 [ Daily / [Weekly](/content/hsiaoyi0504/awesome-cheminformatics/week/README.md) / [Overview](/content/hsiaoyi0504/awesome-cheminformatics/readme/README.md) ]
+
+## [Dec 03, 2026](/content/2026/12/03/README.md)
+
+### Libraries / Machine Learning
+
+*   [synomega (⭐2)](https://github.com/zbc0315/synomega) - Retrosynthesis and reaction-prediction toolkit (D-MPNN template classifier + RDKit) with single-step retro/forward prediction, multi-step route planning, a continuous synthesizability score, and multi-component evolution.
 
 ## [Mar 15, 2024](/content/2024/03/15/README.md)
 
 ### Libraries / Machine Learning
 
-*   [Chemprop (⭐1.5k)](https://github.com/chemprop/chemprop) - Directed message passing neural networks for property prediction of molecules and reactions with uncertainty and interpretation.
+*   [Chemprop (⭐2.5k)](https://github.com/chemprop/chemprop) - Directed message passing neural networks for property prediction of molecules and reactions with uncertainty and interpretation.
 
 ### Libraries / Docking
 
-*   [DOCKSTRING (⭐121)](https://github.com/dockstring/dockstring) - Automates and standardizes ligand preparation for AutoDock Vina.
+*   [DOCKSTRING (⭐191)](https://github.com/dockstring/dockstring) - Automates and standardizes ligand preparation for AutoDock Vina.
 
 ## [Jan 05, 2023](/content/2023/01/05/README.md)
 
@@ -28,56 +34,56 @@ A curated list of Cheminformatics libraries and software.
 
 ### Libraries / Molecular Dynamics
 
-*   [ProDy (⭐379)](https://github.com/prody/ProDy) - A Python package for protein dynamics analysis
+*   [ProDy (⭐562)](https://github.com/prody/ProDy) - A Python package for protein dynamics analysis
 
 ### Libraries / Others
 
 *   [Gypsum-DL](https://git.durrantlab.pitt.edu/jdurrant/gypsum_dl) - a program for converting 2D SMILES strings to 3D models.
-*   [RDchiral (⭐144)](https://github.com/connorcoley/rdchiral) - Wrapper for RDKit's RunReactants to improve stereochemistry handling
-*   [confgen (⭐4)](https://github.com/Et9797/confgen-webapp) - Webapp for generating conformers
+*   [RDchiral (⭐194)](https://github.com/connorcoley/rdchiral) - Wrapper for RDKit's RunReactants to improve stereochemistry handling
+*   [confgen (⭐7)](https://github.com/Et9797/confgen-webapp) - Webapp for generating conformers
 
 ## [Dec 22, 2022](/content/2022/12/22/README.md)
 
 ### See Also / Books
 
-*   [awesome-molecular-docking (⭐80)](https://github.com/yangnianzu0515/awesome-molecular-docking) - A curated list of molecular docking software, datasets, and other closely related resources.
+*   [awesome-molecular-docking (⭐108)](https://github.com/yangnianzu0515/awesome-molecular-docking) - A curated list of molecular docking software, datasets, and other closely related resources.
 
 ## [Dec 11, 2022](/content/2022/12/11/README.md)
 
 ### Libraries / Machine Learning
 
-*   [DGL-LifeSci (⭐667)](https://github.com/awslabs/dgl-lifesci) - DGL-LifeSci is a [DGL](https://www.dgl.ai/)-based package for various applications in life science with graph neural network.
+*   [DGL-LifeSci (⭐812)](https://github.com/awslabs/dgl-lifesci) - DGL-LifeSci is a [DGL](https://www.dgl.ai/)-based package for various applications in life science with graph neural network.
 
 ## [Aug 30, 2022](/content/2022/08/30/README.md)
 
 ### Libraries / Machine Learning
 
-*   [olorenchemengine (⭐95)](https://github.com/Oloren-AI/olorenchemengine) - Molecular property prediction with unified API for diverse models and respresentations,
+*   [olorenchemengine](https://github.com/Oloren-AI/olorenchemengine) - Molecular property prediction with unified API for diverse models and respresentations,
     with integrated uncertainty quantification, interpretability, and hyperparameter/architecture tuning.
 
 ## [Jun 17, 2022](/content/2022/06/17/README.md)
 
 ### Libraries / Others
 
-*   [Auto-QChem (⭐71)](https://github.com/PrincetonUniversity/auto-qchem) - an automated workflow for the generation and storage of DFT calculations for organic molecules.
+*   [Auto-QChem (⭐134)](https://github.com/PrincetonUniversity/auto-qchem) - an automated workflow for the generation and storage of DFT calculations for organic molecules.
 
 ## [Feb 06, 2022](/content/2022/02/06/README.md)
 
 ### Libraries / General Purpose
 
-*   [CGRtools (⭐38)](https://github.com/cimm-kzn/CGRtools) - Toolkit for processing molecules, reactions and condensed graphs of reactions. Can be used for chemical standardization, MCS search, tautomers generation with backward compatibility to RDKit and NetworkX.
+*   [CGRtools (⭐53)](https://github.com/cimm-kzn/CGRtools) - Toolkit for processing molecules, reactions and condensed graphs of reactions. Can be used for chemical standardization, MCS search, tautomers generation with backward compatibility to RDKit and NetworkX.
 
 ## [Jan 06, 2022](/content/2022/01/06/README.md)
 
 ### See Also / Books
 
-*   [awesome-small-molecule-ml (⭐168)](https://github.com/benb111/awesome-small-molecule-ml) - A list of papers, data sets, and other resources for machine learning for small-molecule drug discovery.
+*   [awesome-small-molecule-ml (⭐245)](https://github.com/benb111/awesome-small-molecule-ml) - A list of papers, data sets, and other resources for machine learning for small-molecule drug discovery.
 
 ## [Dec 22, 2021](/content/2021/12/22/README.md)
 
 ### Libraries / Format Checking
 
-*   [pdb-tools (⭐344)](https://github.com/haddocking/pdb-tools) - A swiss army knife for manipulating and editing PDB files.
+*   [pdb-tools (⭐463)](https://github.com/haddocking/pdb-tools) - A swiss army knife for manipulating and editing PDB files.
 
 ## [Sep 17, 2021](/content/2021/09/17/README.md)
 
@@ -89,7 +95,7 @@ A curated list of Cheminformatics libraries and software.
 
 ### Libraries / General Purpose
 
-*   [datamol (⭐417)](https://github.com/datamol-org/datamol): - Molecular Manipulation Made Easy. A light wrapper build on top of RDKit.
+*   [datamol (⭐560)](https://github.com/datamol-org/datamol): - Molecular Manipulation Made Easy. A light wrapper build on top of RDKit.
 
 ### Libraries / Visualization
 
@@ -99,22 +105,22 @@ A curated list of Cheminformatics libraries and software.
 
 ### Libraries / Machine Learning
 
-*   [Summit (⭐106)](https://github.com/sustainable-processes/summit) - A python package for optimizing chemical reactions using machine learning (contains 10 algorithms + several benchmarks).
+*   [Summit (⭐156)](https://github.com/sustainable-processes/summit) - A python package for optimizing chemical reactions using machine learning (contains 10 algorithms + several benchmarks).
 
 ## [Dec 26, 2020](/content/2020/12/26/README.md)
 
 ### Libraries / Format Checking
 
-*   [ChEMBL\_Structure\_Pipeline (formerly standardiser) (⭐173)](https://github.com/chembl/ChEMBL_Structure_Pipeline) - Tool designed to provide a simple way of standardising molecules as a prelude to e.g. molecular modelling exercises.
+*   [ChEMBL\_Structure\_Pipeline (formerly standardiser) (⭐251)](https://github.com/chembl/ChEMBL_Structure_Pipeline) - Tool designed to provide a simple way of standardising molecules as a prelude to e.g. molecular modelling exercises.
 
 ### Libraries / Machine Learning
 
-*   [ChemML (⭐148)](https://github.com/hachmannlab/chemml) - ChemML is a machine learning and informatics program suite for the analysis, mining, and modeling of chemical and materials data. (based on Tensorflow)
-*   [chemmodlab (⭐12)](https://github.com/jrash/ChemModLab) - A Cheminformatics Modeling Laboratory for Fitting and Assessing Machine Learning Models in R.
+*   [ChemML (⭐180)](https://github.com/hachmannlab/chemml) - ChemML is a machine learning and informatics program suite for the analysis, mining, and modeling of chemical and materials data. (based on Tensorflow)
+*   [chemmodlab (⭐18)](https://github.com/jrash/ChemModLab) - A Cheminformatics Modeling Laboratory for Fitting and Assessing Machine Learning Models in R.
 
 ### Libraries / Others
 
-*   [OPSIN (⭐126)](https://github.com/dan2097/opsin) - Open Parser for Systematic IUPAC nomenclature
+*   [OPSIN (⭐249)](https://github.com/dan2097/opsin) - Open Parser for Systematic IUPAC nomenclature
 
 ### Resources / Courses
 
@@ -124,7 +130,7 @@ A curated list of Cheminformatics libraries and software.
 
 ### Libraries / Molecular Descriptors
 
-*   [DescriptaStorus (⭐201)](https://github.com/bp-kelley/descriptastorus) - Descriptor computation(chemistry) and (optional) storage for machine learning.
+*   [DescriptaStorus (⭐284)](https://github.com/bp-kelley/descriptastorus) - Descriptor computation(chemistry) and (optional) storage for machine learning.
 
 ### Libraries / Docking
 
@@ -134,7 +140,7 @@ A curated list of Cheminformatics libraries and software.
 
 ### Libraries / General Purpose
 
-*   [MolecularGraph.jl (⭐183)](https://github.com/mojaie/MolecularGraph.jl) - A graph-based molecule modeling and chemoinformatics analysis toolkit fully implemented in Julia
+*   [MolecularGraph.jl (⭐233)](https://github.com/mojaie/MolecularGraph.jl) - A graph-based molecule modeling and chemoinformatics analysis toolkit fully implemented in Julia
 
 ## [May 27, 2020](/content/2020/05/27/README.md)
 
@@ -153,25 +159,25 @@ A curated list of Cheminformatics libraries and software.
 ### Libraries / Web APIs
 
 *   [CIRpy](http://cirpy.readthedocs.org/) - Python wrapper for the [NCI Chemical Identifier Resolver (CIR)](https://cactus.nci.nih.gov/chemical/structure).
-*   [chemminetools (⭐35)](https://github.com/girke-lab/chemminetools) - Open source web framework for small molecule analysis based on Django.
+*   [chemminetools (⭐42)](https://github.com/girke-lab/chemminetools) - Open source web framework for small molecule analysis based on Django.
 
 ## [May 19, 2020](/content/2020/05/19/README.md)
 
 ### Libraries / General Purpose
 
-*   [ChemPy (⭐503)](https://github.com/bjodah/chempy) - A Python package useful for chemistry (mainly physical/inorganic/analytical chemistry)
+*   [ChemPy (⭐660)](https://github.com/bjodah/chempy) - A Python package useful for chemistry (mainly physical/inorganic/analytical chemistry)
 
 ## [May 17, 2020](/content/2020/05/17/README.md)
 
 ### Libraries / Others
 
-*   [eiR (⭐3)](https://github.com/girke-lab/eiR) - Accelerated similarity searching of small molecules
+*   [eiR (⭐4)](https://github.com/girke-lab/eiR) - Accelerated similarity searching of small molecules
 
 ## [May 16, 2020](/content/2020/05/16/README.md)
 
 ### Libraries / Machine Learning
 
-*   [OpenChem (⭐645)](https://github.com/Mariewelt/OpenChem) - OpenChem is a deep learning toolkit for Computational Chemistry with PyTorch backend.
+*   [OpenChem (⭐765)](https://github.com/Mariewelt/OpenChem) - OpenChem is a deep learning toolkit for Computational Chemistry with PyTorch backend.
 
 ## [May 13, 2020](/content/2020/05/13/README.md)
 
@@ -189,11 +195,11 @@ A curated list of Cheminformatics libraries and software.
 
 ### Libraries / Others
 
-*   [Cookiecutter for Computational Molecular Sciences (⭐353)](https://github.com/MolSSI/cookiecutter-cms) - Python-centric Cookiecutter for Molecular Computational Chemistry Packages by [MolSSL](https://molssi.org/)
+*   [Cookiecutter for Computational Molecular Sciences (⭐466)](https://github.com/MolSSI/cookiecutter-cms) - Python-centric Cookiecutter for Molecular Computational Chemistry Packages by [MolSSL](https://molssi.org/)
 
 ### Resources / Courses
 
-*   [Python for chemoinformatics (⭐217)](https://github.com/Mishima-syk/py4chemoinformatics)
+*   [Python for chemoinformatics (⭐237)](https://github.com/Mishima-syk/py4chemoinformatics)
 
 ## [Apr 20, 2020](/content/2020/04/20/README.md)
 
@@ -228,7 +234,7 @@ A curated list of Cheminformatics libraries and software.
 
 ### Applications / Virtual Machine
 
-*   [3D e-Chem Virtual Machine (⭐16)](https://github.com/3D-e-Chem/3D-e-Chem-VM) - Virtual machine with all software and sample data to run 3D-e-Chem Knime workflows
+*   [3D e-Chem Virtual Machine (⭐17)](https://github.com/3D-e-Chem/3D-e-Chem-VM) - Virtual machine with all software and sample data to run 3D-e-Chem Knime workflows
 
 ## [Jan 29, 2020](/content/2020/01/29/README.md)
 
@@ -246,11 +252,11 @@ A curated list of Cheminformatics libraries and software.
 
 ### Libraries / Format Checking
 
-*   [rd\_filters (⭐119)](https://github.com/PatWalters/rd_filters) - A script to run structural alerts using the RDKit and ChEMBL
+*   [rd\_filters (⭐175)](https://github.com/PatWalters/rd_filters) - A script to run structural alerts using the RDKit and ChEMBL
 
 ### Libraries / Machine Learning
 
-*   [DeepChem (⭐5k)](https://github.com/deepchem/deepchem) - Deep learning library for Chemistry based on Tensorflow
+*   [DeepChem (⭐7.2k)](https://github.com/deepchem/deepchem) - Deep learning library for Chemistry based on Tensorflow
 *   [pytorch-geometric](https://pytorch-geometric.readthedocs.io/en/latest/) - A PyTorch library provides implementation of many graph convolution algorithms.
 
 ## [Jan 05, 2020](/content/2020/01/05/README.md)
@@ -269,7 +275,7 @@ A curated list of Cheminformatics libraries and software.
 
 ### Libraries / Visualization
 
-*   [3Dmol.js (⭐741)](https://github.com/3dmol/3Dmol.js) - An object-oriented, webGL based JavaScript library for online molecular visualization.
+*   [3Dmol.js (⭐1k)](https://github.com/3dmol/3Dmol.js) - An object-oriented, webGL based JavaScript library for online molecular visualization.
 
 ## [Oct 24, 2019](/content/2019/10/24/README.md)
 
@@ -287,7 +293,7 @@ A curated list of Cheminformatics libraries and software.
 
 ### Resources / Courses
 
-*   [TeachOpenCADD (⭐650)](https://github.com/volkamerlab/TeachOpenCADD) - A teaching platform for computer-aided drug design (CADD) using open source packages and data.
+*   [TeachOpenCADD (⭐1.1k)](https://github.com/volkamerlab/TeachOpenCADD) - A teaching platform for computer-aided drug design (CADD) using open source packages and data.
 
 ## [Jun 19, 2019](/content/2019/06/19/README.md)
 
@@ -299,7 +305,7 @@ A curated list of Cheminformatics libraries and software.
 
 ### Libraries / Machine Learning
 
-*   [chainer-chemistry (⭐604)](https://github.com/pfnet-research/chainer-chemistry) - A Library for Deep Learning in Biology and Chemistry.
+*   [chainer-chemistry (⭐716)](https://github.com/pfnet-research/chainer-chemistry) - A Library for Deep Learning in Biology and Chemistry.
 
 ## [Feb 28, 2019](/content/2019/02/28/README.md)
 
@@ -314,13 +320,13 @@ A curated list of Cheminformatics libraries and software.
 
 ### See Also / Books
 
-*   [deeplearning-biology (⭐1.9k)](https://github.com/hussius/deeplearning-biology#chemoinformatics-and-drug-discovery-) - Chemoinformatics and drug discovery section in deeplearning-biology repo.
+*   [deeplearning-biology (⭐2.2k)](https://github.com/hussius/deeplearning-biology#chemoinformatics-and-drug-discovery-) - Chemoinformatics and drug discovery section in deeplearning-biology repo.
 
 ## [Dec 15, 2018](/content/2018/12/15/README.md)
 
 ### Libraries / Visualization
 
-*   [rdeditor (⭐75)](https://github.com/EBjerrum/rdeditor) - Simple RDKit molecule editor GUI using PySide.
+*   [rdeditor (⭐181)](https://github.com/EBjerrum/rdeditor) - Simple RDKit molecule editor GUI using PySide.
 
 ## [Dec 10, 2018](/content/2018/12/10/README.md)
 
@@ -351,7 +357,7 @@ A curated list of Cheminformatics libraries and software.
 
 ### Libraries / Databases
 
-*   [razi (⭐37)](https://github.com/rvianello/razi) - Cheminformatic extension for the SQLAlchemy database.
+*   [razi (⭐41)](https://github.com/rvianello/razi) - Cheminformatic extension for the SQLAlchemy database.
 
 ## [May 08, 2018](/content/2018/05/08/README.md)
 
@@ -361,7 +367,7 @@ A curated list of Cheminformatics libraries and software.
 
 ### Libraries / Visualization
 
-*   [JChemPaint (⭐106)](https://github.com/JChemPaint/jchempaint) - Chemical 2D structure editor application/applet based on the [Chemistry Development Kit](https://sourceforge.net/projects/cdk/).
+*   [JChemPaint (⭐150)](https://github.com/JChemPaint/jchempaint) - Chemical 2D structure editor application/applet based on the [Chemistry Development Kit](https://sourceforge.net/projects/cdk/).
 
 ## [May 04, 2018](/content/2018/05/04/README.md)
 
@@ -371,7 +377,7 @@ A curated list of Cheminformatics libraries and software.
 
 ### Libraries / Molecular Dynamics
 
-*   [cclib (⭐301)](https://github.com/cclib/cclib) - Parsers and algorithms for computational chemistry logfiles.
+*   [cclib (⭐435)](https://github.com/cclib/cclib) - Parsers and algorithms for computational chemistry logfiles.
 
 ## [May 03, 2018](/content/2018/05/03/README.md)
 
@@ -393,12 +399,12 @@ A curated list of Cheminformatics libraries and software.
 ### Libraries / General Purpose
 
 *   [RDKit](http://www.rdkit.org/) - Collection of cheminformatics and machine-learning software written in C++ and Python.
-*   [Indigo (⭐270)](https://github.com/epam/Indigo) - Universal molecular toolkit that can be used for molecular fingerprinting, substructure search, and molecular visualization written in C++ package, with Java, C#, and Python wrappers.
+*   [Indigo (⭐415)](https://github.com/epam/Indigo) - Universal molecular toolkit that can be used for molecular fingerprinting, substructure search, and molecular visualization written in C++ package, with Java, C#, and Python wrappers.
 *   [ChemmineR](https://www.bioconductor.org/packages/release/bioc/vignettes/ChemmineR/inst/doc/ChemmineR.html) - Cheminformatics package for analyzing drug-like small molecule data in R.
 
 ### Libraries / Format Checking
 
-*   [MolVS (⭐143)](https://github.com/mcs07/MolVS) - Molecule validation and standardization based on [RDKit](http://www.rdkit.org/).
+*   [MolVS (⭐189)](https://github.com/mcs07/MolVS) - Molecule validation and standardization based on [RDKit](http://www.rdkit.org/).
 
 ### Libraries / Visualization
 
@@ -406,19 +412,19 @@ A curated list of Cheminformatics libraries and software.
 
 ### Libraries / Molecular Descriptors
 
-*   [mordred (⭐317)](https://github.com/mordred-descriptor/mordred) - Molecular descriptor calculator based on [RDKit](http://www.rdkit.org/).
-*   [mol2vec (⭐239)](https://github.com/samoturk/mol2vec) - Vector representations of molecular substructures.
+*   [mordred (⭐487)](https://github.com/mordred-descriptor/mordred) - Molecular descriptor calculator based on [RDKit](http://www.rdkit.org/).
+*   [mol2vec (⭐294)](https://github.com/samoturk/mol2vec) - Vector representations of molecular substructures.
 
 ### Libraries / Web APIs
 
-*   [webchem (⭐153)](https://github.com/ropensci/webchem) - Chemical Information from the Web.
-*   [Beaker (⭐47)](https://github.com/chembl/chembl_beaker) - [RDKit](http://www.rdkit.org/) and [OSRA](https://cactus.nci.nih.gov/osra/) in the [Bottle](http://bottlepy.org/docs/dev/) on [Tornado](http://www.tornadoweb.org/en/stable/).
+*   [webchem (⭐187)](https://github.com/ropensci/webchem) - Chemical Information from the Web.
+*   [Beaker (⭐50)](https://github.com/chembl/chembl_beaker) - [RDKit](http://www.rdkit.org/) and [OSRA](https://cactus.nci.nih.gov/osra/) in the [Bottle](http://bottlepy.org/docs/dev/) on [Tornado](http://www.tornadoweb.org/en/stable/).
 
 ### Libraries / Molecular Dynamics
 
 *   [Gromacs](http://www.gromacs.org/) - Molecular dynamics package mainly designed for simulations of proteins, lipids and nucleic acids.
 *   [OpenMM](http://openmm.org/) - High performance toolkit for molecular simulation including extensive language bindings for Python, C, C++, and even Fortran.
-*   [MDTraj (⭐533)](https://github.com/mdtraj/mdtraj) - Analysis of molecular dynamics trajectories.
+*   [MDTraj (⭐747)](https://github.com/mdtraj/mdtraj) - Analysis of molecular dynamics trajectories.
 
 ### Resources / Courses
 
@@ -448,4 +454,4 @@ A curated list of Cheminformatics libraries and software.
 
 ### See Also / Books
 
-*   [awesome-python-chemistry (⭐999)](https://github.com/lmmentel/awesome-python-chemistry) - Another list focuses on Python stuff related to Chemistry.
+*   [awesome-python-chemistry (⭐1.5k)](https://github.com/lmmentel/awesome-python-chemistry) - Another list focuses on Python stuff related to Chemistry.

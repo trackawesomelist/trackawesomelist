@@ -6,6 +6,17 @@ Awesome list of GraphQL
 
 [ [Daily](/content/chentsulin/awesome-graphql/README.md) / Weekly / [Overview](/content/chentsulin/awesome-graphql/readme/README.md) ]
 
+## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
+
+### Java / React
+
+*   [RESTHeart (⭐893)](https://github.com/SoftInstigate/restheart) - Java framework for backends that serves GraphQL APIs on MongoDB declared without code, with fields mapped to queries and aggregations, and runs your own services as plugins.
+
+### Go / React
+
+*   [gql-go (⭐2)](https://github.com/gql-go/graphql) - Code-first implementation of GraphQL for Go, the community-maintained continuation of graphql-go/graphql.
+    <a name="go-example" />
+
 ## [Nov 30 - Dec 06, 2026](/content/2026/48/README.md)
 
 ### API Management, Delivery & Observability / React
@@ -35,7 +46,7 @@ Awesome list of GraphQL
 ### Tools - Testing, Prototyping & Mocking / React
 
 *   [fieldtwin](https://nickgeorgeai.com/fieldtwin) - Local, stateful twin of the Jobber GraphQL API, with its documented query costs, throttling, and webhooks, for testing integrations and AI agents.
-*   [MockForge (⭐13)](https://github.com/SaaSy-Solutions/mockforge) - Open-source mock server that serves a GraphQL API from an SDL schema with generated data, alongside REST, gRPC, WebSocket, and Kafka mocks.
+*   [MockForge (⭐15)](https://github.com/SaaSy-Solutions/mockforge) - Open-source mock server that serves a GraphQL API from an SDL schema with generated data, alongside REST, gRPC, WebSocket, and Kafka mocks.
 
 ## [Oct 12 - Oct 18, 2026](/content/2026/41/README.md)
 
@@ -406,7 +417,6 @@ Awesome list of GraphQL
 ### Go / React
 
 *   [grpc-graphql-gateway (⭐425)](https://github.com/ysugimoto/grpc-graphql-gateway) - Protoc plugin that generates GraphQL execution code from Protocol Buffers.
-    <a name="go-example" />
 
 ## [May 12 - May 18, 2025](/content/2025/19/README.md)
 

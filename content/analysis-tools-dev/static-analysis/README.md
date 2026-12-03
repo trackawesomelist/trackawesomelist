@@ -6,6 +6,17 @@
 
 [ Daily / [Weekly](/content/analysis-tools-dev/static-analysis/week/README.md) / [Overview](/content/analysis-tools-dev/static-analysis/readme/README.md) ]
 
+## [Dec 03, 2026](/content/2026/12/03/README.md)
+
+### Programming Languages / [Other](#other-1)
+
+*   **deal** :warning: — Design by contract for Python. Write bug-free code.  By adding a few decorators to your code, you get for free tests, static analysis, formal verification, and much more.
+
+### Other / [Other](#other-1)
+
+*   [AI Guard](https://getaiguard.dev) — ESLint plugin and CLI for problems common in AI-generated JavaScript and TypeScript, such as floating promises, empty catch blocks, hardcoded secrets, SQL built from strings, routes without auth middleware, placeholder implementations and tests that cannot fail. Also reports changes that weaken checks, such as skipped tests or lowered coverage, and outputs SARIF for GitHub Code Scanning. Rules also run in Oxlint.
+*   **foodcritic** :warning: — A lint tool that checks Chef cookbooks for common problems.
+
 ## [Dec 01, 2026](/content/2026/12/01/README.md)
 
 ### Programming Languages / [Other](#other-1)
@@ -17,10 +28,6 @@
 
 *   **dotnet-format** :warning: — A code formatter for .NET. Preferences will be read from an `.editorconfig` file, if present, otherwise a default set of preferences will be used. At this time dotnet-format is able to format C# and Visual Basic projects with a subset of supported `.editorconfig` options.
 *   **Roslyn Analyzers** :warning: — Roslyn-based implementation of FxCop analyzers.
-
-### Other / [Other](#other-1)
-
-*   [foodcritic](http://www.foodcritic.io) — A lint tool that checks Chef cookbooks for common problems.
 
 ## [Nov 23, 2026](/content/2026/11/23/README.md)
 
@@ -1167,7 +1174,6 @@
 ### Programming Languages / [Other](#other-1)
 
 *   [Reflection (⭐124)](https://github.com/phpDocumentor/Reflection) — Reflection library to do Static Analysis for PHP Projects
-*   [deal](https://deal.readthedocs.io/) — Design by contract for Python. Write bug-free code.  By adding a few decorators to your code, you get for free tests, static analysis, formal verification, and much more.
 
 ## [Feb 26, 2023](/content/2023/02/26/README.md)
 

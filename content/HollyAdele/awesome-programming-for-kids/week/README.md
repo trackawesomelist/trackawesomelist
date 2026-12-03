@@ -2,9 +2,15 @@
 
 A curated list of resources for teaching kids programming. 
 
-[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/HollyAdele/awesome-programming-for-kids/week/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 HollyAdele/awesome-programming-for-kids](https://github.com/HollyAdele/awesome-programming-for-kids) · ⭐ 1.1K · 🏷️ Learn
+[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/HollyAdele/awesome-programming-for-kids/week/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 HollyAdele/awesome-programming-for-kids](https://github.com/HollyAdele/awesome-programming-for-kids) · ⭐ 1.2K · 🏷️ Learn
 
 [ [Daily](/content/HollyAdele/awesome-programming-for-kids/README.md) / Weekly / [Overview](/content/HollyAdele/awesome-programming-for-kids/readme/README.md) ]
+
+## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
+
+### Upper Elementary
+
+*   [Omar and Nabeeh's World](https://omar-nabeeh.pages.dev/) - Free interactive Arabic lessons that teach kids Python with a friendly robot, plus online safety and life skills. No sign-up, no ads, works offline.
 
 ## [Nov 11 - Nov 17, 2024](/content/2024/46/README.md)
 
@@ -39,7 +45,7 @@ A curated list of resources for teaching kids programming.
 
 ### Lower Elementary
 
-*   [Python Turtle (⭐406)](https://github.com/PythonTurtle/PythonTurtle) original (1986-2021) simple 'Python-Turtle' model.
+*   [Python Turtle (⭐438)](https://github.com/PythonTurtle/PythonTurtle) original (1986-2021) simple 'Python-Turtle' model.
 
 ## [Mar 22 - Mar 28, 2021](/content/2021/12/README.md)
 

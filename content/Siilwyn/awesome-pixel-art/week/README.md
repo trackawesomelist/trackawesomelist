@@ -6,6 +6,13 @@ Curated list of everything awesome around pixel art.
 
 [ [Daily](/content/Siilwyn/awesome-pixel-art/README.md) / Weekly / [Overview](/content/Siilwyn/awesome-pixel-art/readme/README.md) ]
 
+## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
+
+### Tools / Editors
+
+*   [Gribble](https://gribble.app) - Free with cloud upgrades. Cross-platform on web, Android and iOS with sync, pixel UI and community features.
+*   [Pixlove](https://pixlove.org/) - Free, works in the browser and as an offline PWA. Layers, animation and text layers, plus a community gallery and challenges.
+
 ## [Oct 05 - Oct 11, 2026](/content/2026/40/README.md)
 
 ### Tools / Editors

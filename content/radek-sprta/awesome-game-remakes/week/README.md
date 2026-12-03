@@ -8,15 +8,52 @@ Actively maintained open-source game remakes.
 
 ## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
 
+### Action
+
+*   [Magic Balls (⭐27)](https://github.com/turican0/MagicBalls) - Rewrite game Magic Carpet 2 with Engine GODOT and REMC2 engine REMC2
+
+### Adventure
+
+*   [Horké léto Remastered (⭐0)](https://github.com/007hacky007/horke-leto-remastered) - Engine reimplementation of the Czech adventure Horké léto (1998) for macOS and Windows, with redrawn scenes. Requires the original CD.
+
+### Arcade
+
+*   [Kdo chce bít milionáře (⭐0)](https://github.com/007hacky007/kdo-chce-bit-milionare) - Engine reimplementation in Rust of Who Wants to Beat Up a Millionaire (2000, Czech release) for macOS and Windows. Requires the original CD.
+*   [That's You! (⭐0)](https://github.com/007hacky007/thats-you-desktop) - The PS4 PlayLink party game rebuilt as a native Mac and PC game from your own copy; phones join through a web page instead of the discontinued app.
+
+### FPS
+
+*   [vril-engoine (⭐35)](https://github.com/nzp-team/vril-engine) - The Nazi Zombies: Portable engine. Powered by Vril'Ya technology.
+*   [q2pro (⭐2)](https://github.com/MashedD/q2pro) - An enhanced Quake 2 client and server for Windows and Linux, built for smooth play, low input lag and modern systems while staying compatible with existing servers, mods and demos.
+*   [q2pro-ng (⭐8)](https://github.com/skullernet/q2pro-ng) - Experimental client and server for Quake II Enhanced. The goal is to improve the engine further than KEX port did: put game code into QVM sandbox, add proper client game module, and clean up network protocol by dropping legacy features.
+*   [q2repro (⭐70)](https://github.com/Paril/q2repro) - Q2REPRO is a fork of Q2PRO designed to be a drop-in replacement of the Kex Quake II re-release engine.
+*   [unezquake](https://github.com/dusy-qw/unezquake-source) - unezQuake is a fork of the ezQuake client that aims to bring more permissive standards and fun features to Quakeworld to help the game evolve in a positive way.
+
 ### RPG
 
 *   [Fable: Return to Albion (⭐679)](https://github.com/Fable2Recomp/Fable-Return-to-Albion) - A modern, native PC and Android remake of Fable II and Fable III.
 *   [U8 Ether Gate (⭐13)](https://github.com/LostMystic/u8-ether-gate) - Clean-room engine for Ultima VIII: Pagan with optional companions, turn-based combat, the Eight Virtues and original bug fixes, for Linux and the browser. Requires the original game files. Project page: <https://evergamer.com/game/u8-ether-gate-e4vl>
 
+### Platformer
+
+*   [King's Valley II (⭐3)](https://github.com/wagenheimer/kings-valley-2) - C# reconstruction of the 1988 Konami MSX puzzle platformer, with local cartridge extraction, MSX1 and MSX2 presentations, the Edit Contest challenges and a level editor.
+
 ### Racing
 
 *   [DRIG (⭐27)](https://github.com/PipeKnight/drig-race-driver) - Early Rust/Bevy engine reimplementation of Race Driver: GRID (2008) for Windows, Linux, and macOS; requires the original PC game files.
+*   [NFS High Stakes for Apple Silicon (⭐0)](https://github.com/007hacky007/need-for-speed-4-macos-arm64) - Recomp of Need for Speed: High Stakes (PC) to native macOS on Apple Silicon. Builds from your own game copy.
+*   [NFS Most Wanted for Apple Silicon (⭐0)](https://github.com/007hacky007/nfs-most-wanted-macos-arm64) - Recomp of Need for Speed: Most Wanted (2005, PC) to native macOS on Apple Silicon. Builds from your own game copy.
+*   [NFS Porsche Unleashed for Apple Silicon (⭐0)](https://github.com/007hacky007/nfs-porsche-macos-arm64) - Recomp of Need for Speed: Porsche Unleashed (PC) to native macOS on Apple Silicon. Builds from your own game copy.
 *   [Spirited Drive (⭐24)](https://github.com/BytesNRust/spirited-drive) - Reimplementation of The Need for Speed SE (1996) for Windows and macOS; requires the original CD's files.
+
+### Simulator
+
+*   [Gearhead Garage for Apple Silicon (⭐1)](https://github.com/007hacky007/gearhead-garage-macos-arm64) - Recomp of Snap-on Gearhead Garage (1999, PC) to native macOS on Apple Silicon. Builds from your own game copy.
+
+### Strategy
+
+*   [Black & White 2 for Apple Silicon (⭐0)](https://github.com/007hacky007/black-and-white-2) - Recomp of Black & White 2 (2005, PC) to native macOS on Apple Silicon. Builds from your own game discs.
+*   [Mad TV Upscaled (⭐0)](https://github.com/007hacky007/mad-tv-upscaled) - Recomp of Mad TV (DOS, 1991) to macOS and Windows, with every picture upscaled 6x. Requires the original game files.
 
 ## [Nov 23 - Nov 29, 2026](/content/2026/47/README.md)
 
@@ -150,6 +187,7 @@ Actively maintained open-source game remakes.
 *   [SpeedBreaker (⭐732)](https://github.com/SpeedBreakerProject/speedbreaker) - Recomp of Need For Speed: Most Wanted (2005, Xbox 360) to PC.
 *   [Street Rod (⭐14)](https://github.com/kylofon/street-rod-sdl3) - Recomp of Street Rod.
 *   [Street Rod Enhanced (⭐24)](https://github.com/kylofon/streetrod-enhanced) - Enhanced version of Street Rod.
+    *   [Street Rod Remastered (⭐0)](https://github.com/007hacky007/street-rod-remastered) - Fork of Street Rod Enhanced that adds Street Rod 2, every picture redrawn at 4x and the music played by a band.
 *   [Test Drive (⭐19)](https://github.com/kylofon/test-drive-sdl3) - Open-source recomp of Test Drive (1987).
 *   [Test Drive Enhanced (⭐31)](https://github.com/kylofon/testdrive-enhanced) - Enhanced version of Test Drive.
 *   [Test Drive II (⭐10)](https://github.com/kylofon/test-drive-2-sdl3) - Open-source recomp of Test Drive II: The Duel.

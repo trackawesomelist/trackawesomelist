@@ -2,23 +2,35 @@
 
 😎 Awesome lists of capacitor plugins. Made by Capgo
 
-[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/riderx/awesome-capacitor/week/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 riderx/awesome-capacitor](https://github.com/riderx/awesome-capacitor) · ⭐ 638 · 🏷️ Platforms
+[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/riderx/awesome-capacitor/week/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 riderx/awesome-capacitor](https://github.com/riderx/awesome-capacitor) · ⭐ 641 · 🏷️ Platforms
 
 [ [Daily](/content/riderx/awesome-capacitor/README.md) / Weekly / [Overview](/content/riderx/awesome-capacitor/readme/README.md) ]
+
+## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
+
+### Official plugins
+
+*   [Camera (⭐6)](https://github.com/ionic-team/capacitor-camera) - Provides the ability to take a photo with the camera or choose an existing one from the photo album.
+*   [Local Notifications (⭐1)](https://github.com/ionic-team/capacitor-local-notifications) - Provides a way to schedule device notifications locally (i.e. without a server sending push notifications).
+
+### Learning / Community Tutorials
+
+*   [Capacitor cloud build services compared](https://capgo.app/best/capacitor-cloud-build/) - Capgo Builder, Codemagic, Bitrise, Capawesome Cloud, GitHub Actions with Fastlane, and Ionic Appflow side by side.
+*   [Staged rollouts for Capacitor apps](https://capgo.app/blog/capacitor-staged-rollouts/) - Percentage rollouts for live updates with auto-pause and rollback, plus App Store phased release and Google Play staged rollout.
 
 ## [Oct 26 - Nov 01, 2026](/content/2026/43/README.md)
 
 ### Other plugins / Specialized Hardware
 
-*   [Apple Maps (⭐2)](https://github.com/katamaengineering/capacitor-plugin-apple-maps) - Native MapKit maps with markers, overlays, clustering, and camera controls. iOS only.
+*   [Apple Maps (⭐3)](https://github.com/katamaengineering/capacitor-plugin-apple-maps) - Native MapKit maps with markers, overlays, clustering, and camera controls. iOS only.
 *   [Fully Drawn (⭐0)](https://github.com/byVik/capacitor-plugins/tree/main/packages/fully-drawn) - Reports time to full display to Android vitals with reportFullyDrawn.
-*   [Foldable (⭐42)](https://github.com/erkamyaman/capacitor-foldable) - iPhone Duo and Android foldables: fold state, posture, hinge angle and size classes, with a Device Posture and Viewport Segments polyfill.
+*   [Foldable (⭐52)](https://github.com/erkamyaman/capacitor-foldable) - iPhone Duo and Android foldables: fold state, posture, hinge angle and size classes, with a Device Posture and Viewport Segments polyfill.
 *   [Play Games (⭐0)](https://github.com/byVik/capacitor-plugins/tree/main/packages/play-games) - Google Play Games Services v2: sign-in, leaderboards, achievements and saved games.
 *   [UMP Consent (⭐0)](https://github.com/byVik/capacitor-plugins/tree/main/packages/ump-consent) - Google UMP consent form with Consent Mode v2 mapping, no AdMob plugin required.
 
 ### Tools / Incompatible
 
-*   [Device Hub Pro (⭐40)](https://github.com/gitemre/device-hub-pro) - Free, open-source Mac app to mirror and control Android emulators, Android phones and iOS simulators side by side, with device controls, deep links, logs and captures.
+*   [Device Hub Pro (⭐192)](https://github.com/gitemre/device-hub-pro) - Free, open-source Mac app to mirror and control Android emulators, Android phones and iOS simulators side by side, with device controls, deep links, logs and captures.
 
 ### Freelancers / Case study
 
@@ -28,7 +40,7 @@
 
 ### Tools / Incompatible
 
-*   [Capgo Skills (⭐72)](https://github.com/Cap-go/capgo-skills) - 55 open-source agent skills for Capacitor: plugins, Capacitor 9 and Xcode 27 upgrades, debugging, testing, live updates. Works with Claude Code, Cursor, Codex, and Gemini CLI.
+*   [Capgo Skills (⭐79)](https://github.com/Cap-go/capgo-skills) - 55 open-source agent skills for Capacitor: plugins, Capacitor 9 and Xcode 27 upgrades, debugging, testing, live updates. Works with Claude Code, Cursor, Codex, and Gemini CLI.
 
 ## [Aug 24 - Aug 30, 2026](/content/2026/34/README.md)
 
@@ -43,19 +55,19 @@
 
 ### Official plugins
 
-*   [File Transfer (⭐11)](https://github.com/ionic-team/capacitor-file-transfer) - Provides mechanisms for downloading and uploading files.
-*   [File Viewer (⭐5)](https://github.com/ionic-team/capacitor-file-viewer) - Provides mechanisms for opening files and previewing media.
+*   [File Transfer (⭐12)](https://github.com/ionic-team/capacitor-file-transfer) - Provides mechanisms for downloading and uploading files.
+*   [File Viewer (⭐7)](https://github.com/ionic-team/capacitor-file-viewer) - Provides mechanisms for opening files and previewing media.
 
 ### Community plugins
 
-*   [Safe Area (⭐177)](https://github.com/capacitor-community/safe-area) - Expose native safe area insets to your web project.
+*   [Safe Area (⭐178)](https://github.com/capacitor-community/safe-area) - Expose native safe area insets to your web project.
 
 ### [Capgo plugins](https://capgo.app/) / Core & Updates
 
 *   [Electron Updater (⭐7)](https://github.com/Cap-go/electron-updater) - OTA live updates for Electron apps with the same API as the updater plugin.
 *   [Cordova Updater (⭐3)](https://github.com/Cap-go/cordova-updater) - OTA live updates for Cordova iOS and Android with the same API as the updater plugin.
 *   [Tauri Updater (⭐2)](https://github.com/Cap-go/tauri-updater) - OTA live updates for Tauri apps.
-*   [Notifications (⭐210)](https://github.com/Cap-go/capgo.app/tree/main/packages/capacitor-notifications) - Send native iOS and Android push notifications with user lookup, badges, and stats.
+*   [Notifications (⭐214)](https://github.com/Cap-go/capgo.app/tree/main/packages/capacitor-notifications) - Send native iOS and Android push notifications with user lookup, badges, and stats.
 
 ### [Capgo plugins](https://capgo.app/) / Video Calling & Real-time
 
@@ -118,7 +130,7 @@
 
 ### Demo apps / Case study
 
-*   [vue-data-storage-sqlite-app-starter (⭐3)](https://github.com/Cap-go/vue-data-storage-sqlite-app-starter) - Vue starter for SQLite key/value storage.
+*   [vue-data-storage-sqlite-app-starter (⭐4)](https://github.com/Cap-go/vue-data-storage-sqlite-app-starter) - Vue starter for SQLite key/value storage.
 *   [react-data-storage-sqlite-app-starter (⭐2)](https://github.com/Cap-go/react-data-storage-sqlite-app-starter) - React starter for SQLite key/value storage.
 
 ### Apps built with Capacitor / Case study
@@ -137,7 +149,7 @@
 ### Related lists / Case study
 
 *   [Alexintosh/Awesome-Ionic (⭐1.5k)](https://github.com/Alexintosh/Awesome-Ionic) - Curated list of Ionic resources.
-*   [Cap-go/awesome-ionic (⭐863)](https://github.com/Cap-go/awesome-ionic) - Curated list of Ionic Framework resources.
+*   [Cap-go/awesome-ionic (⭐865)](https://github.com/Cap-go/awesome-ionic) - Curated list of Ionic Framework resources.
 
 ## [Jul 13 - Jul 19, 2026](/content/2026/28/README.md)
 
@@ -162,29 +174,29 @@
 
 ### [Capgo plugins](https://capgo.app/) / Location & Navigation
 
-*   [Mock Location Detector (⭐3)](https://github.com/Cap-go/capacitor-mock-location-detector) - Detect simulated GPS locations and spoofing developer tools.
+*   [Mock Location Detector (⭐4)](https://github.com/Cap-go/capacitor-mock-location-detector) - Detect simulated GPS locations and spoofing developer tools.
 
 ### [Capgo plugins](https://capgo.app/) / Authentication & Security
 
 *   [Device Integrity (⭐0)](https://github.com/Cap-go/capacitor-device-integrity) - Check Widevine, Play Integrity, App Attest, and DeviceCheck signals.
-*   [Passkey (⭐4)](https://github.com/Cap-go/capacitor-passkey) - WebAuthn-compatible passkey shim for native apps.
+*   [Passkey (⭐5)](https://github.com/Cap-go/capacitor-passkey) - WebAuthn-compatible passkey shim for native apps.
 *   [reCAPTCHA (⭐2)](https://github.com/Cap-go/capacitor-recaptcha) - Generate reCAPTCHA and reCAPTCHA Enterprise tokens.
 *   [SSL Pinning (⭐3)](https://github.com/Cap-go/capacitor-ssl-pinning) - Pin HTTPS certificates through CapacitorHttp on Android and iOS.
 *   [Verisoul (⭐2)](https://github.com/Cap-go/capacitor-verisoul) - Fraud prevention sessions for Capacitor apps.
 
 ### [Capgo plugins](https://capgo.app/) / UI & Display
 
-*   [Native Navigation (⭐42)](https://github.com/Cap-go/capacitor-native-navigation) - Native navbar, tabbar, safe-area handling, and WebView transitions.
+*   [Native Navigation (⭐46)](https://github.com/Cap-go/capacitor-native-navigation) - Native navbar, tabbar, safe-area handling, and WebView transitions.
 *   [Native Loader (⭐3)](https://github.com/Cap-go/capacitor-native-loader) - Native animated loaders, transparent overlays, Lottie assets, and WebView resizing.
-*   [Pretty Toast (⭐5)](https://github.com/Cap-go/capacitor-pretty-toast) - Native-first toast notifications for Capacitor and the web.
+*   [Pretty Toast (⭐6)](https://github.com/Cap-go/capacitor-pretty-toast) - Native-first toast notifications for Capacitor and the web.
 *   [Privacy Screen (⭐4)](https://github.com/Cap-go/capacitor-privacy-screen) - Hide app content in screenshots and app switcher previews.
 *   [Date Picker (⭐2)](https://github.com/Cap-go/capacitor-date-picker) - Native date, time, date-time, year-month, and range pickers.
-*   [Sheets (⭐8)](https://github.com/Cap-go/capacitor-sheets) - Framework-agnostic sheets, drawers, dialogs, and overlay primitives.
+*   [Sheets (⭐10)](https://github.com/Cap-go/capacitor-sheets) - Framework-agnostic sheets, drawers, dialogs, and overlay primitives.
 
 ### [Capgo plugins](https://capgo.app/) / Purchases & Payments
 
 *   [Stripe Identity (⭐2)](https://github.com/Cap-go/capacitor-stripe-identity) - Verify identities with Stripe Identity.
-*   [Stripe Pay (⭐3)](https://github.com/Cap-go/capacitor-stripe-pay) - Payment Sheet, Apple Pay, and Google Pay for Stripe.
+*   [Stripe Pay (⭐5)](https://github.com/Cap-go/capacitor-stripe-pay) - Payment Sheet, Apple Pay, and Google Pay for Stripe.
 *   [Stripe Terminal (⭐4)](https://github.com/Cap-go/capacitor-stripe-terminal) - In-person Stripe Terminal payments.
 
 ### [Capgo plugins](https://capgo.app/) / Communication & Messaging
@@ -195,14 +207,14 @@
 ### [Capgo plugins](https://capgo.app/) / Analytics & Tracking
 
 *   [AppsFlyer (⭐3)](https://github.com/Cap-go/capacitor-appsflyer) - Attribution, analytics, and deep links for AppsFlyer.
-*   [Contentsquare (⭐4)](https://github.com/Cap-go/capacitor-contentsquare) - Mobile analytics SDK integration for Capacitor apps.
+*   [Contentsquare (⭐3)](https://github.com/Cap-go/capacitor-contentsquare) - Mobile analytics SDK integration for Capacitor apps.
 *   [Facebook Analytics (⭐3)](https://github.com/Cap-go/capacitor-facebook-analytics) - Meta/Facebook App Events analytics for Capacitor apps.
-*   [Install Referrer (⭐4)](https://github.com/Cap-go/capacitor-install-referrer) - Attribution via Google Play Install Referrer and Apple AdServices.
+*   [Install Referrer (⭐5)](https://github.com/Cap-go/capacitor-install-referrer) - Attribution via Google Play Install Referrer and Apple AdServices.
 *   [RudderStack (⭐2)](https://github.com/Cap-go/capacitor-rudderstack) - Analytics, identity, and event tracking for RudderStack.
 
 ### [Capgo plugins](https://capgo.app/) / Contacts & Health
 
-*   [Calendar (⭐2)](https://github.com/Cap-go/capacitor-calendar) - Manage calendar events on iOS and Android.
+*   [Calendar (⭐3)](https://github.com/Cap-go/capacitor-calendar) - Manage calendar events on iOS and Android.
 
 ### [Capgo plugins](https://capgo.app/) / Android Specific
 
@@ -212,7 +224,7 @@
 
 *   [Auto (⭐3)](https://github.com/Cap-go/capacitor-auto) - CarPlay and Android Auto communication.
 *   [Intune (⭐2)](https://github.com/Cap-go/capacitor-intune) - Microsoft Intune MAM enrollment, app protection policies, app config, and MSAL authentication.
-*   [Widget Kit (⭐9)](https://github.com/Cap-go/capacitor-widget-kit) - Build iOS widgets, Live Activities, and shared App Group integrations.
+*   [Widget Kit (⭐10)](https://github.com/Cap-go/capacitor-widget-kit) - Build iOS widgets, Live Activities, and shared App Group integrations.
 
 ### [Capgo plugins](https://capgo.app/) / Firebase
 
@@ -220,14 +232,14 @@
 
 ### [Capgo plugins](https://capgo.app/) / Utilities
 
-*   [Background Task (⭐2)](https://github.com/Cap-go/capacitor-background-task) - Periodic background fetch tasks on iOS and Android.
+*   [Background Task (⭐3)](https://github.com/Cap-go/capacitor-background-task) - Periodic background fetch tasks on iOS and Android.
 *   [Network Diagnostics (⭐3)](https://github.com/Cap-go/capacitor-network-diagnostics) - Run native network diagnostics from Capacitor.
 *   [WebView Crash (⭐2)](https://github.com/Cap-go/capacitor-webview-crash) - Detect recovered WebView crashes.
 
 ### [Capgo plugins](https://capgo.app/) / Specialized Hardware
 
-*   [UWB (⭐3)](https://github.com/Cap-go/capacitor-uwb) - Ultra-Wideband ranging on iOS and Android.
-*   [Zebra DataWedge (⭐4)](https://github.com/Cap-go/capacitor-zebra-datawedge) - Manage Zebra DataWedge profiles, notifications, queries, and soft scanning.
+*   [UWB (⭐4)](https://github.com/Cap-go/capacitor-uwb) - Ultra-Wideband ranging on iOS and Android.
+*   [Zebra DataWedge (⭐5)](https://github.com/Cap-go/capacitor-zebra-datawedge) - Manage Zebra DataWedge profiles, notifications, queries, and soft scanning.
 
 ### Other plugins / Specialized Hardware
 
@@ -251,17 +263,17 @@
 
 ### [Capgo plugins](https://capgo.app/) / Device & Sensors
 
-*   [Age Range (⭐3)](https://github.com/Cap-go/capacitor-age-range) - Cross-platform age range detection for Android and iOS.
+*   [Age Range (⭐4)](https://github.com/Cap-go/capacitor-age-range) - Cross-platform age range detection for Android and iOS.
 
 ### [Capgo plugins](https://capgo.app/) / Authentication & Security
 
-*   [App Attest (⭐6)](https://github.com/Cap-go/capacitor-app-attest) - Device attestation with Apple App Attest (iOS) and Play Integrity (Android).
+*   [App Attest (⭐9)](https://github.com/Cap-go/capacitor-app-attest) - Device attestation with Apple App Attest (iOS) and Play Integrity (Android).
 *   [App Tracking Transparency (⭐3)](https://github.com/Cap-go/capacitor-app-tracking-transparency) - Request ATT authorization for tracking on iOS.
 *   [Persona (⭐3)](https://github.com/Cap-go/capacitor-persona) - Launch Persona inquiry flows on iOS and Android.
 
 ### [Capgo plugins](https://capgo.app/) / UI & Display
 
-*   [Live Activities (⭐7)](https://github.com/Cap-go/capacitor-live-activities) - Manage iOS Live Activities from Capacitor.
+*   [Live Activities (⭐9)](https://github.com/Cap-go/capacitor-live-activities) - Manage iOS Live Activities from Capacitor.
 
 ### [Capgo plugins](https://capgo.app/) / Communication & Messaging
 
@@ -275,14 +287,14 @@
 
 ### Official plugins
 
-*   [File system (⭐7)](https://github.com/ionic-team/capacitor-filesystem) - Provides a NodeJS-like API for working with files on the device.
-*   [Geolocation (⭐13)](https://github.com/ionic-team/capacitor-geolocation) - Provides simple methods for getting and tracking the current position of the device using GPS, along with altitude, heading, and speed information if available.
-*   [Haptics (⭐0)](https://github.com/ionic-team/capacitor-haptics) - Provides physical feedback to the user through touch or vibration.
-*   [Keyboard (⭐4)](https://github.com/ionic-team/capacitor-keyboard) - Provides keyboard display and visibility control, along with event tracking when the keyboard shows and hides.
+*   [File system (⭐9)](https://github.com/ionic-team/capacitor-filesystem) - Provides a NodeJS-like API for working with files on the device.
+*   [Geolocation (⭐14)](https://github.com/ionic-team/capacitor-geolocation) - Provides simple methods for getting and tracking the current position of the device using GPS, along with altitude, heading, and speed information if available.
+*   [Haptics (⭐2)](https://github.com/ionic-team/capacitor-haptics) - Provides physical feedback to the user through touch or vibration.
+*   [Keyboard (⭐6)](https://github.com/ionic-team/capacitor-keyboard) - Provides keyboard display and visibility control, along with event tracking when the keyboard shows and hides.
 
 ### Community plugins
 
-*   [SQLite (⭐663)](https://github.com/capacitor-community/sqlite) - Native & electron SQLite databases.
+*   [SQLite (⭐666)](https://github.com/capacitor-community/sqlite) - Native & electron SQLite databases.
 *   [WebSocket (⭐22)](https://github.com/mia-z/capacitor-websocket) - Plugin providing native WebSocket implementations for each platform.
 
 ### Other plugins / Specialized Hardware
@@ -309,12 +321,12 @@
 
 ### [Capgo plugins](https://capgo.app/) / Core & Updates
 
-*   [Updater (⭐869)](https://github.com/Cap-go/capacitor-updater) - Live update for capacitor apps.
+*   [Updater (⭐891)](https://github.com/Cap-go/capacitor-updater) - Live update for capacitor apps.
 *   [Live Reload (⭐11)](https://github.com/Cap-go/capacitor-live-reload) - Reload Capacitor apps from a remote Vite dev server.
 
 ### [Capgo plugins](https://capgo.app/) / Device & Sensors
 
-*   [Accelerometer (⭐9)](https://github.com/Cap-go/capacitor-accelerometer) - Read device accelerometer measurements.
+*   [Accelerometer (⭐10)](https://github.com/Cap-go/capacitor-accelerometer) - Read device accelerometer measurements.
 *   [Barometer (⭐8)](https://github.com/Cap-go/capacitor-barometer) - Access device barometer readings.
 *   [Brightness (⭐5)](https://github.com/Cap-go/capacitor-brightness) - Control screen brightness on iOS and Android.
 *   [Compass (⭐6)](https://github.com/Cap-go/capacitor-compass) - Native compass heading plugin.
@@ -328,8 +340,8 @@
 ### [Capgo plugins](https://capgo.app/) / Camera & Media
 
 *   [Camera Preview (⭐52)](https://github.com/Cap-go/capacitor-camera-preview) - Native camera preview with custom controls.
-*   [Document Scanner (⭐25)](https://github.com/Cap-go/capacitor-document-scanner) - Scan documents on iOS and Android.
-*   [Audio Recorder (⭐16)](https://github.com/Cap-go/capacitor-audio-recorder) - Record audio on iOS, Android, and Web.
+*   [Document Scanner (⭐26)](https://github.com/Cap-go/capacitor-document-scanner) - Scan documents on iOS and Android.
+*   [Audio Recorder (⭐18)](https://github.com/Cap-go/capacitor-audio-recorder) - Record audio on iOS, Android, and Web.
 *   [Native Audio (⭐79)](https://github.com/Cap-go/capacitor-native-audio) - A native plugin for native audio engine.
 *   [Audio Session (⭐10)](https://github.com/Cap-go/capacitor-audiosession) - Get notified about audio interrupts & route changes on iOS.
 *   [Screen Recorder (⭐29)](https://github.com/Cap-go/capacitor-screen-recorder) - Record device's screen.
@@ -341,59 +353,59 @@
 *   [JW Player (⭐11)](https://github.com/Cap-go/capacitor-jw-player) - Play videos from jwplayer.com.
 *   [Mux Player (⭐11)](https://github.com/Cap-go/capacitor-mux-player) - Native Mux Player SDK to play video on iOS and Android.
 *   [YouTube Player (⭐11)](https://github.com/Cap-go/capacitor-youtube-player) - Embed YouTube player controls in Capacitor apps.
-*   [Media Session (⭐11)](https://github.com/Cap-go/capacitor-media-session) - Expose media session controls of the device.
+*   [Media Session (⭐12)](https://github.com/Cap-go/capacitor-media-session) - Expose media session controls of the device.
 
 ### [Capgo plugins](https://capgo.app/) / Storage & Files
 
 *   [Data Storage SQLite (⭐106)](https://github.com/Cap-go/capacitor-data-storage-sqlite) - SQLite Storage of key/value strings pair.
-*   [Fast SQL (⭐22)](https://github.com/Cap-go/capacitor-fast-sql) - High-performance native SQLite plugin with custom protocol for efficient sync operations.
-*   [File (⭐5)](https://github.com/Cap-go/capacitor-file) - System operations compatible with Cordova File plugin API.
+*   [Fast SQL (⭐23)](https://github.com/Cap-go/capacitor-fast-sql) - High-performance native SQLite plugin with custom protocol for efficient sync operations.
+*   [File (⭐6)](https://github.com/Cap-go/capacitor-file) - System operations compatible with Cordova File plugin API.
 *   [File Picker (⭐6)](https://github.com/Cap-go/capacitor-file-picker) - Pick files, images, videos, and directories.
 *   [File Compressor (⭐7)](https://github.com/Cap-go/capacitor-file-compressor) - Efficient image compression supporting PNG, JPEG, and WebP formats.
-*   [Downloader (⭐15)](https://github.com/Cap-go/capacitor-downloader) - Download file in background or foreground.
-*   [Uploader (⭐29)](https://github.com/Cap-go/capacitor-uploader) - Upload file natively.
-*   [Zip (⭐6)](https://github.com/Cap-go/capacitor-zip) - Zipping and unzipping files on iOS, Android, and Web.
+*   [Downloader (⭐16)](https://github.com/Cap-go/capacitor-downloader) - Download file in background or foreground.
+*   [Uploader (⭐30)](https://github.com/Cap-go/capacitor-uploader) - Upload file natively.
+*   [Zip (⭐5)](https://github.com/Cap-go/capacitor-zip) - Zipping and unzipping files on iOS, Android, and Web.
 
 ### [Capgo plugins](https://capgo.app/) / Location & Navigation
 
-*   [Background Geolocation (⭐28)](https://github.com/Cap-go/capacitor-background-geolocation) - Receive accurate geolocation updates even while the app is in the background.
+*   [Background Geolocation (⭐31)](https://github.com/Cap-go/capacitor-background-geolocation) - Receive accurate geolocation updates even while the app is in the background.
 *   [Native Geocoder (⭐42)](https://github.com/Cap-go/capacitor-nativegeocoder) - Native forward and reverse geocoding.
 *   [Launch Navigator (⭐10)](https://github.com/Cap-go/capacitor-launch-navigator) - Launch native route navigation apps for Android and iOS.
 
 ### [Capgo plugins](https://capgo.app/) / Authentication & Security
 
-*   [Native Biometric (⭐88)](https://github.com/Cap-go/capacitor-native-biometric) - Access native biometric APIs for Android and iOS.
-*   [Social Login (⭐219)](https://github.com/Cap-go/capacitor-social-login) - All social logins in one plugin.
-*   [Autofill Save Password (⭐19)](https://github.com/Cap-go/capacitor-autofill-save-password) - Prompt to save login into device password manager.
+*   [Native Biometric (⭐87)](https://github.com/Cap-go/capacitor-native-biometric) - Access native biometric APIs for Android and iOS.
+*   [Social Login (⭐224)](https://github.com/Cap-go/capacitor-social-login) - All social logins in one plugin.
+*   [Autofill Save Password (⭐18)](https://github.com/Cap-go/capacitor-autofill-save-password) - Prompt to save login into device password manager.
 *   [Persistent Account (⭐12)](https://github.com/Cap-go/capacitor-persistent-account) - Securely store account information for a user.
-*   [Is Root (⭐14)](https://github.com/Cap-go/capacitor-is-root) - Jailbreak/Root Detection Plugin.
+*   [Is Root (⭐15)](https://github.com/Cap-go/capacitor-is-root) - Jailbreak/Root Detection Plugin.
 
 ### [Capgo plugins](https://capgo.app/) / UI & Display
 
-*   [In App Browser (⭐134)](https://github.com/Cap-go/capacitor-inappbrowser) - Native in-app browser for secure web content.
+*   [In App Browser (⭐136)](https://github.com/Cap-go/capacitor-inappbrowser) - Native in-app browser for secure web content.
 *   [Navigation Bar (⭐31)](https://github.com/Cap-go/capacitor-navigation-bar) - Set navigation bar color for Android Lollipop and higher.
-*   [Home Indicator (⭐12)](https://github.com/Cap-go/capacitor-home-indicator) - Hide and show home button indicator in Capacitor app.
-*   [Screen Orientation (⭐7)](https://github.com/Cap-go/capacitor-screen-orientation) - Control device orientation with support for bypassing orientation lock.
+*   [Home Indicator (⭐13)](https://github.com/Cap-go/capacitor-home-indicator) - Hide and show home button indicator in Capacitor app.
+*   [Screen Orientation (⭐8)](https://github.com/Cap-go/capacitor-screen-orientation) - Control device orientation with support for bypassing orientation lock.
 *   [Flash (⭐25)](https://github.com/Cap-go/capacitor-flash) - Switch the Flashlight / Torch of your device.
 *   [Keep Awake (⭐6)](https://github.com/Cap-go/capacitor-keep-awake) - Prevent the device screen from dimming or sleeping.
 *   [Text Interaction (⭐10)](https://github.com/Cap-go/capacitor-textinteraction) - Toggle text interaction in Capacitor based iOS apps.
-*   [Transitions (⭐25)](https://github.com/Cap-go/capacitor-transitions) - Framework-agnostic page transitions for Capacitor apps - iOS-style navigation.
+*   [Transitions (⭐28)](https://github.com/Cap-go/capacitor-transitions) - Framework-agnostic page transitions for Capacitor apps - iOS-style navigation.
 *   [Printer (⭐8)](https://github.com/Cap-go/capacitor-printer) - Print documents, HTML, PDFs, images and web views.
-*   [PDF Generator (⭐11)](https://github.com/Cap-go/capacitor-pdf-generator) - Generate PDF files from HTML strings or URLs.
+*   [PDF Generator (⭐12)](https://github.com/Cap-go/capacitor-pdf-generator) - Generate PDF files from HTML strings or URLs.
 
 ### [Capgo plugins](https://capgo.app/) / Purchases & Payments
 
-*   [Native Purchases (⭐50)](https://github.com/Cap-go/capacitor-native-purchases) - In-app Subscriptions Made Easy.
+*   [Native Purchases (⭐49)](https://github.com/Cap-go/capacitor-native-purchases) - In-app Subscriptions Made Easy.
 *   [Pay (⭐13)](https://github.com/Cap-go/capacitor-pay) - Trigger native payment for iOS (Apple Pay) and Android (Google Pay).
 
 ### [Capgo plugins](https://capgo.app/) / Communication & Messaging
 
 *   [Crisp (⭐19)](https://github.com/Cap-go/capacitor-crisp) - Native SDK for customer messaging and chat support.
-*   [NFC (⭐27)](https://github.com/Cap-go/capacitor-nfc) - Native NFC tag discovery, reading and writing for iOS and Android.
+*   [NFC (⭐28)](https://github.com/Cap-go/capacitor-nfc) - Native NFC tag discovery, reading and writing for iOS and Android.
 *   [Bluetooth Low Energy (⭐9)](https://github.com/Cap-go/capacitor-bluetooth-low-energy) - BLE plugin with support for scanning, connecting, reading, writing, and notifications.
-*   [WiFi (⭐9)](https://github.com/Cap-go/capacitor-wifi) - Manage WiFi connectivity for your Capacitor app.
+*   [WiFi (⭐11)](https://github.com/Cap-go/capacitor-wifi) - Manage WiFi connectivity for your Capacitor app.
 *   [iBeacon (⭐13)](https://github.com/Cap-go/capacitor-ibeacon) - Proximity detection and beacon region monitoring.
-*   [Speech Recognition (⭐18)](https://github.com/Cap-go/capacitor-speech-recognition) - Comprehensive on-device speech recognition with live partial results.
+*   [Speech Recognition (⭐19)](https://github.com/Cap-go/capacitor-speech-recognition) - Comprehensive on-device speech recognition with live partial results.
 *   [Speech Synthesis (⭐7)](https://github.com/Cap-go/capacitor-speech-synthesis) - Synthesize speech from text with full control over language, voice, pitch, rate, and volume.
 
 ### [Capgo plugins](https://capgo.app/) / Video Calling & Real-time
@@ -411,26 +423,26 @@
 ### [Capgo plugins](https://capgo.app/) / Contacts & Health
 
 *   [Contacts (⭐12)](https://github.com/Cap-go/capacitor-contacts) - Work with device contacts using Capacitor APIs.
-*   [Health (⭐31)](https://github.com/Cap-go/capacitor-health) - Interact with data from Apple HealthKit and Health Connect.
+*   [Health (⭐34)](https://github.com/Cap-go/capacitor-health) - Interact with data from Apple HealthKit and Health Connect.
 
 ### [Capgo plugins](https://capgo.app/) / App Store & Market
 
 *   [Native Market (⭐18)](https://github.com/Cap-go/capacitor-native-market) - A native market plugin for linking to Google Play or App Store.
-*   [In App Review (⭐6)](https://github.com/Cap-go/capacitor-in-app-review) - Prompt users to submit app store ratings and reviews without leaving your app.
+*   [In App Review (⭐7)](https://github.com/Cap-go/capacitor-in-app-review) - Prompt users to submit app store ratings and reviews without leaving your app.
 
 ### [Capgo plugins](https://capgo.app/) / Android Specific
 
 *   [Usage Stats Manager (⭐10)](https://github.com/Cap-go/capacitor-android-usagestatsmanager) - Exposes the Android's UsageStatsManager SDK.
 *   [Android Age Signals (⭐9)](https://github.com/Cap-go/capacitor-android-age-signals) - Exposes Google Play Age Signals to your app.
 *   [Android Inline Install (⭐10)](https://github.com/Cap-go/capacitor-android-inline-install) - Trigger Android inline install feature.
-*   [Android Kiosk (⭐13)](https://github.com/Cap-go/capacitor-android-kiosk) - Lock device into kiosk mode with launcher functionality.
-*   [Intent Launcher (⭐9)](https://github.com/Cap-go/capacitor-intent-launcher) - Launch Android intents and open system settings screens on Android and iOS.
+*   [Android Kiosk (⭐16)](https://github.com/Cap-go/capacitor-android-kiosk) - Lock device into kiosk mode with launcher functionality.
+*   [Intent Launcher (⭐8)](https://github.com/Cap-go/capacitor-intent-launcher) - Launch Android intents and open system settings screens on Android and iOS.
 
 ### [Capgo plugins](https://capgo.app/) / Platform Integrations
 
-*   [Supabase (⭐8)](https://github.com/Cap-go/capacitor-supabase) - Native Supabase SDK integration - Auth, Database, and JWT access.
+*   [Supabase (⭐7)](https://github.com/Cap-go/capacitor-supabase) - Native Supabase SDK integration - Auth, Database, and JWT access.
 *   [WeChat (⭐15)](https://github.com/Cap-go/capacitor-wechat) - SDK for authentication, sharing, payments, and mini-programs.
-*   [Watch (⭐14)](https://github.com/Cap-go/capacitor-watch) - Apple Watch communication with bidirectional messaging support.
+*   [Watch (⭐15)](https://github.com/Cap-go/capacitor-watch) - Apple Watch communication with bidirectional messaging support.
 *   [Share Target (⭐20)](https://github.com/Cap-go/capacitor-share-target) - Receive shared content from other apps.
 
 ### [Capgo plugins](https://capgo.app/) / Firebase
@@ -450,8 +462,8 @@
 
 *   [Alarm (⭐15)](https://github.com/Cap-go/capacitor-alarm) - Manage native alarms.
 *   [Env (⭐11)](https://github.com/Cap-go/capacitor-env) - Set Env var in Capacitor config and read them at runtime.
-*   [WebView Guardian (⭐8)](https://github.com/Cap-go/capacitor-webview-guardian) - Detect when the WebView was killed in the background and relaunch it on foreground.
-*   [LLM (⭐44)](https://github.com/Cap-go/capacitor-llm) - Adds support for LLM locally run for Capacitor.
+*   [WebView Guardian (⭐9)](https://github.com/Cap-go/capacitor-webview-guardian) - Detect when the WebView was killed in the background and relaunch it on foreground.
+*   [LLM (⭐45)](https://github.com/Cap-go/capacitor-llm) - Adds support for LLM locally run for Capacitor.
 
 ### [Capgo plugins](https://capgo.app/) / Specialized Hardware
 
@@ -461,7 +473,7 @@
 
 ### Other plugins / Specialized Hardware
 
-*   [Native Audio Player (⭐5)](https://github.com/smartcompanion-app/native-audio-player) - Play audio that keeps playing in the background, player is shown in system controls, audio output can be switched between speaker/earpiece.
+*   [Native Audio Player (⭐6)](https://github.com/smartcompanion-app/native-audio-player) - Play audio that keeps playing in the background, player is shown in system controls, audio output can be switched between speaker/earpiece.
 
 ## [Jul 21 - Jul 27, 2025](/content/2025/29/README.md)
 
@@ -476,19 +488,19 @@
 
 ### Other plugins / Specialized Hardware
 
-*   [Capacitor voice recorder (⭐119)](https://github.com/tchvu3/capacitor-voice-recorder) - A plugin for simple voice recording.
+*   [Capacitor voice recorder (⭐121)](https://github.com/tchvu3/capacitor-voice-recorder) - A plugin for simple voice recording.
 
 ## [Aug 05 - Aug 11, 2024](/content/2024/32/README.md)
 
 ### Other plugins / Specialized Hardware
 
-*   [Capacitor Calendar (⭐87)](https://github.com/ebarooni/capacitor-calendar) - A plugin for interacting with calendar and reminders.
+*   [Capacitor Calendar (⭐89)](https://github.com/ebarooni/capacitor-calendar) - A plugin for interacting with calendar and reminders.
 
 ## [Jul 15 - Jul 21, 2024](/content/2024/29/README.md)
 
 ### Tools / Incompatible
 
-*   [Tailwind Capacitor (⭐22)](https://github.com/Cap-go/tailwind-capacitor) - Collection of helper plugin for Tailwind, it add safe area class and others utlitilies.
+*   [Tailwind Capacitor (⭐23)](https://github.com/Cap-go/tailwind-capacitor) - Collection of helper plugin for Tailwind, it add safe area class and others utlitilies.
 *   [Capacitor safe area simulator](https://chromewebstore.google.com/detail/capacitor-safe-area-simul/ddaaodgcccedhjbjeollookhompnlfhi) - Chrome extension to simulate safe area in the browser, it support Ionic, Knsta UI and Tailwind Capacitor.
 
 ## [Jul 01 - Jul 07, 2024](/content/2024/27/README.md)
@@ -501,7 +513,7 @@
 
 ### Other plugins / Specialized Hardware
 
-*   [capacitor-plugin-camera (⭐18)](https://github.com/xulihang/capacitor-plugin-camera) - A camera plugin that is designed to make it easy to perform image processing tasks like barcode reading and OCR. We can use reflection to get the camera frames in another plugin so that it can enjoy native performance.
+*   [capacitor-plugin-camera (⭐17)](https://github.com/xulihang/capacitor-plugin-camera) - A camera plugin that is designed to make it easy to perform image processing tasks like barcode reading and OCR. We can use reflection to get the camera frames in another plugin so that it can enjoy native performance.
 *   [Bing Translator (⭐2)](https://github.com/sabereen/capacitor-bing-translator) - A simple and **free** API for using [Bing Translator](https://bing.com/translator).
 
 ## [Dec 25 - Dec 31, 2023](/content/2023/52/README.md)
@@ -514,7 +526,7 @@
 
 ### Other plugins / Specialized Hardware
 
-*   [Purchases (⭐232)](https://github.com/RevenueCat/purchases-capacitor) - Capacitor in-app purchases and subscriptions made easy with RevenueCat.
+*   [Purchases (⭐234)](https://github.com/RevenueCat/purchases-capacitor) - Capacitor in-app purchases and subscriptions made easy with RevenueCat.
 
 ## [Aug 14 - Aug 20, 2023](/content/2023/33/README.md)
 
@@ -523,7 +535,7 @@
 *   [Biometric Auth (⭐226)](https://github.com/aparajita/capacitor-biometric-auth) - Easy access to native biometric auth APIs on iOS and Android.
 *   [Dark Mode (⭐33)](https://github.com/aparajita/capacitor-dark-mode) - Universal, reliable dark mode support on the web, iOS and Android.
 *   [Logger (⭐22)](https://github.com/aparajita/capacitor-logger) - Better logging for the web and native Ionic/Capacitor apps.
-*   [Secure Storage (⭐172)](https://github.com/aparajita/capacitor-secure-storage) - Secure, flexible storage for Capacitor apps using iOS Keychain and Android Keystore. Supports Keychain sync across devices on iOS.
+*   [Secure Storage (⭐176)](https://github.com/aparajita/capacitor-secure-storage) - Secure, flexible storage for Capacitor apps using iOS Keychain and Android Keystore. Supports Keychain sync across devices on iOS.
 
 ## [Jan 23 - Jan 29, 2023](/content/2023/4/README.md)
 
@@ -551,8 +563,8 @@
 
 ### [Transistor Software plugins](https://www.transistorsoft.com/) / Specialized Hardware
 
-*   [Background Geolocation (⭐143)](https://github.com/transistorsoft/capacitor-background-geolocation) - The most sophisticated background location-tracking & geofencing module with battery-conscious motion-detection intelligence for iOS and Android.
-*   [Background Fetch (⭐91)](https://github.com/transistorsoft/capacitor-background-fetch) - Periodic callbacks in the background for both iOS and Android.
+*   [Background Geolocation (⭐145)](https://github.com/transistorsoft/capacitor-background-geolocation) - The most sophisticated background location-tracking & geofencing module with battery-conscious motion-detection intelligence for iOS and Android.
+*   [Background Fetch (⭐90)](https://github.com/transistorsoft/capacitor-background-fetch) - Periodic callbacks in the background for both iOS and Android.
 *   [Background Geolocation Firebase (⭐6)](https://github.com/transistorsoft/capacitor-background-geolocation-firebase) - Firebase adapter for Capacitor Background Geolocation.
 
 ## [Nov 14 - Nov 20, 2022](/content/2022/46/README.md)
@@ -575,11 +587,11 @@
 
 ### Official plugins
 
-*   [Preferences (⭐683)](https://github.com/ionic-team/capacitor-plugins/tree/main/preferences) - Provides a simple key/value persistent store for lightweight data, ex Storage.
+*   [Preferences (⭐688)](https://github.com/ionic-team/capacitor-plugins/tree/main/preferences) - Provides a simple key/value persistent store for lightweight data, ex Storage.
 
 ### Community plugins
 
-*   [Electron (⭐398)](https://github.com/capacitor-community/electron) - Support for the Electron platform.
+*   [Electron (⭐399)](https://github.com/capacitor-community/electron) - Support for the Electron platform.
 
 ## [Jul 18 - Jul 24, 2022](/content/2022/29/README.md)
 
@@ -590,8 +602,8 @@
     *   [Availability (⭐2)](https://github.com/cartona/capacitor-google-play-availability) - Verifies that Google Play services is installed and enabled, and request enabling Google Play services on device.
     *   [Fit (⭐23)](https://github.com/Ad-Scientiam/capacitor-google-fit) - Retrieve data from Google Fit.
     *   [MlKit Language (⭐3)](https://github.com/hemangsk/capacitor-mlkit-language) - Identify the language of a string of text.
-    *   [MlKit Vision (⭐13)](https://github.com/trancee/capacitor-google-mlkit-vision/) - Detect faces in an image, identify key facial features, and get the contours of detected faces.
-*   [Playlist (⭐32)](https://github.com/phiamo/capacitor-plugin-playlist) - Native support for audio playlists, background support, and lock screen controls.
+    *   [MlKit Vision (⭐14)](https://github.com/trancee/capacitor-google-mlkit-vision/) - Detect faces in an image, identify key facial features, and get the contours of detected faces.
+*   [Playlist (⭐33)](https://github.com/phiamo/capacitor-plugin-playlist) - Native support for audio playlists, background support, and lock screen controls.
 
 ## [Jul 04 - Jul 10, 2022](/content/2022/27/README.md)
 
@@ -626,8 +638,8 @@
 ### Tools / Incompatible
 
 *   [Docgen (⭐13)](https://github.com/ionic-team/capacitor-docgen) - Docs Readme Markdown and JSON Generator for Capacitor Plugins.
-*   [Plugin generator (⭐123)](https://github.com/ionic-team/create-capacitor-plugin) - Create a new Capacitor plugin.
-*   [Assets (⭐584)](https://github.com/ionic-team/capacitor-assets) - Local Capacitor icon/splash screen resource generation tool.
+*   [Plugin generator (⭐124)](https://github.com/ionic-team/create-capacitor-plugin) - Create a new Capacitor plugin.
+*   [Assets (⭐589)](https://github.com/ionic-team/capacitor-assets) - Local Capacitor icon/splash screen resource generation tool.
 
 ### Learning / Official guides
 
@@ -672,7 +684,7 @@
 
 ### Official plugins
 
-*   [Device (⭐683)](https://github.com/ionic-team/capacitor-plugins/tree/main/device) - Exposes internal information about the device, such as the model and operating system version, along with user information such as unique IDs.
+*   [Device (⭐688)](https://github.com/ionic-team/capacitor-plugins/tree/main/device) - Exposes internal information about the device, such as the model and operating system version, along with user information such as unique IDs.
 
 ### Learning / Community Tutorials
 
@@ -701,11 +713,11 @@
 
 ### Official plugins
 
-*   [Toast (⭐683)](https://github.com/ionic-team/capacitor-plugins/tree/main/toast) - Provides a native notification pop up for displaying important information to a user.
+*   [Toast (⭐688)](https://github.com/ionic-team/capacitor-plugins/tree/main/toast) - Provides a native notification pop up for displaying important information to a user.
 
 ### Community plugins
 
-*   [Keep awake (⭐174)](https://github.com/capacitor-community/keep-awake) - Prevent your screen from getting some sleep.
+*   [Keep awake (⭐176)](https://github.com/capacitor-community/keep-awake) - Prevent your screen from getting some sleep.
 *   Microsoft
     *   [Appcenter (⭐34)](https://github.com/capacitor-community/appcenter-sdk-capacitor/tree/master/appcenter) - Microsoft AppCenter SDK integration.
     *   [Analytics (⭐34)](https://github.com/capacitor-community/appcenter-sdk-capacitor/tree/master/appcenter-analytics) - AppCenter Analytics.
@@ -713,31 +725,31 @@
 
 ### Other plugins / Specialized Hardware
 
-*   [Healthkit (⭐89)](https://github.com/Ad-Scientiam/capacitor-healthkit) - Retrieve data from HealthKit.
+*   [Healthkit (⭐87)](https://github.com/Ad-Scientiam/capacitor-healthkit) - Retrieve data from HealthKit.
 *   [UDP (⭐3)](https://github.com/brugsel/capacitor-udp) - Support both IPv6 and IPv4, multicast and broadcast.
 
 ## [Jan 17 - Jan 23, 2022](/content/2022/3/README.md)
 
 ### Official plugins
 
-*   [App (⭐683)](https://github.com/ionic-team/capacitor-plugins/tree/main/app) - Handles high-level App state and events.
-*   [Screen Reader (⭐683)](https://github.com/ionic-team/capacitor-plugins/tree/main/screen-reader) - Provides access to TalkBack/VoiceOver/etc. and provides simple text-to-speech capabilities for visual accessibility.
+*   [App (⭐688)](https://github.com/ionic-team/capacitor-plugins/tree/main/app) - Handles high-level App state and events.
+*   [Screen Reader (⭐688)](https://github.com/ionic-team/capacitor-plugins/tree/main/screen-reader) - Provides access to TalkBack/VoiceOver/etc. and provides simple text-to-speech capabilities for visual accessibility.
 
 ### Community plugins
 
 *   Firebase
     *   [Analytics (⭐178)](https://github.com/capacitor-community/firebase-analytics) - A native plugin for Firebase analytics.
-    *   [Crashlytics (⭐76)](https://github.com/capacitor-community/firebase-crashlytics) - Firebase Crashlytics.
-    *   [Fcm (⭐272)](https://github.com/capacitor-community/fcm) - Enable Firebase Cloud Messaging features for Capacitor apps.
+    *   [Crashlytics (⭐77)](https://github.com/capacitor-community/firebase-crashlytics) - Firebase Crashlytics.
+    *   [Fcm (⭐274)](https://github.com/capacitor-community/fcm) - Enable Firebase Cloud Messaging features for Capacitor apps.
     *   [Remote config (⭐23)](https://github.com/capacitor-community/firebase-remote-config) - A native plugin for Firebase remote config.
 *   [Photoviewer (⭐71)](https://github.com/capacitor-community/photoviewer) - Table images with full-screen and sharing capabilities.
-*   [Privacy screen (⭐103)](https://github.com/capacitor-community/privacy-screen) - Protects your app from displaying a screenshot in recents screen/App Switcher.
-*   [Screen brightness (⭐31)](https://github.com/capacitor-community/screen-brightness) - Control screen brightness on iOS and android.
+*   [Privacy screen (⭐102)](https://github.com/capacitor-community/privacy-screen) - Protects your app from displaying a screenshot in recents screen/App Switcher.
+*   [Screen brightness (⭐30)](https://github.com/capacitor-community/screen-brightness) - Control screen brightness on iOS and android.
 
 ### Other plugins / Specialized Hardware
 
 *   [Oauth2 (⭐280)](https://github.com/moberwasserlechner/capacitor-oauth2) - Generic OAuth 2 client plugin. It let you configure the OAuth parameters yourself instead of using SDKs.
-*   [Video player (⭐130)](https://github.com/jepiqueau/capacitor-video-player) - Play a video full-screen on iOS, Android, Web and Electron platforms.
+*   [Video player (⭐129)](https://github.com/jepiqueau/capacitor-video-player) - Play a video full-screen on iOS, Android, Web and Electron platforms.
 
 ## [Dec 27 - Jan 02, 2021](/content/2021/52/README.md)
 
@@ -753,43 +765,41 @@
 
 ### Official plugins
 
-*   [Action Sheet (⭐683)](https://github.com/ionic-team/capacitor-plugins/tree/main/action-sheet) - Provides access to native Action Sheets.
-*   [App Launcher (⭐683)](https://github.com/ionic-team/capacitor-plugins/tree/main/app-launcher) - Allows to check if an app can be opened and open it.
-*   [Browser (⭐683)](https://github.com/ionic-team/capacitor-plugins/tree/main/browser) - Provides the ability to open an in-app browser and subscribe to browser events.
-*   [Camera (⭐683)](https://github.com/ionic-team/capacitor-plugins/tree/main/camera) - Provides the ability to take a photo with the camera or choose an existing one from the photo album.
-*   [Clipboard (⭐683)](https://github.com/ionic-team/capacitor-plugins/tree/main/clipboard) - Enables copy and pasting to/from the system clipboard.
-*   [Dialog (⭐683)](https://github.com/ionic-team/capacitor-plugins/tree/main/dialog) - Provides methods for triggering native dialog windows for alerts, confirmations, and input prompts.
-*   [Local Notifications (⭐683)](https://github.com/ionic-team/capacitor-plugins/tree/main/local-notifications) - Provides a way to schedule device notifications locally (i.e. without a server sending push notifications).
-*   [Motion (⭐683)](https://github.com/ionic-team/capacitor-plugins/tree/main/motion) - Tracks accelerometer and device orientation (compass heading, etc.).
-*   [Network (⭐683)](https://github.com/ionic-team/capacitor-plugins/tree/main/network) - Provides network and connectivity information.
-*   [Push Notifications (⭐683)](https://github.com/ionic-team/capacitor-plugins/tree/main/push-notifications) - Provides access to native push notifications.
-*   [Share (⭐683)](https://github.com/ionic-team/capacitor-plugins/tree/main/share) - Provides methods for sharing content in any sharing-enabled apps the user may have installed.
-*   [Splash Screen (⭐683)](https://github.com/ionic-team/capacitor-plugins/tree/main/splash-screen) - Provides methods for showing or hiding a Splash image.
-*   [Status Bar (⭐683)](https://github.com/ionic-team/capacitor-plugins/tree/main/status-bar) - Provides methods for configuring the style of the Status Bar, along with showing or hiding it.
-*   [Text Zoom (⭐683)](https://github.com/ionic-team/capacitor-plugins/tree/main/text-zoom) - Provides the ability to change Web View text size for visual accessibility.
+*   [Action Sheet (⭐688)](https://github.com/ionic-team/capacitor-plugins/tree/main/action-sheet) - Provides access to native Action Sheets.
+*   [App Launcher (⭐688)](https://github.com/ionic-team/capacitor-plugins/tree/main/app-launcher) - Allows to check if an app can be opened and open it.
+*   [Browser (⭐688)](https://github.com/ionic-team/capacitor-plugins/tree/main/browser) - Provides the ability to open an in-app browser and subscribe to browser events.
+*   [Clipboard (⭐688)](https://github.com/ionic-team/capacitor-plugins/tree/main/clipboard) - Enables copy and pasting to/from the system clipboard.
+*   [Dialog (⭐688)](https://github.com/ionic-team/capacitor-plugins/tree/main/dialog) - Provides methods for triggering native dialog windows for alerts, confirmations, and input prompts.
+*   [Motion (⭐688)](https://github.com/ionic-team/capacitor-plugins/tree/main/motion) - Tracks accelerometer and device orientation (compass heading, etc.).
+*   [Network (⭐688)](https://github.com/ionic-team/capacitor-plugins/tree/main/network) - Provides network and connectivity information.
+*   [Push Notifications (⭐688)](https://github.com/ionic-team/capacitor-plugins/tree/main/push-notifications) - Provides access to native push notifications.
+*   [Share (⭐688)](https://github.com/ionic-team/capacitor-plugins/tree/main/share) - Provides methods for sharing content in any sharing-enabled apps the user may have installed.
+*   [Splash Screen (⭐688)](https://github.com/ionic-team/capacitor-plugins/tree/main/splash-screen) - Provides methods for showing or hiding a Splash image.
+*   [Status Bar (⭐688)](https://github.com/ionic-team/capacitor-plugins/tree/main/status-bar) - Provides methods for configuring the style of the Status Bar, along with showing or hiding it.
+*   [Text Zoom (⭐688)](https://github.com/ionic-team/capacitor-plugins/tree/main/text-zoom) - Provides the ability to change Web View text size for visual accessibility.
 
 ### Community plugins
 
-*   [Admob (⭐299)](https://github.com/capacitor-community/admob) - A native plugin for AdMob.
-*   [Apple sign in (⭐168)](https://github.com/capacitor-community/apple-sign-in) - Capacitor Sign in with Apple.
+*   [Admob (⭐302)](https://github.com/capacitor-community/admob) - A native plugin for AdMob.
+*   [Apple sign in (⭐166)](https://github.com/capacitor-community/apple-sign-in) - Capacitor Sign in with Apple.
 *   [Background geolocation (⭐250)](https://github.com/capacitor-community/background-geolocation) - Receive geolocation updates even while app is backgrounded.
-*   [Barcode scanner (⭐444)](https://github.com/capacitor-community/barcode-scanner) - A fast and efficient QR / barcode scanner for Capacitor.
-*   [Bluetooth-le (⭐359)](https://github.com/capacitor-community/bluetooth-le) - Bluetooth Low Energy.
+*   [Barcode scanner (⭐443)](https://github.com/capacitor-community/barcode-scanner) - A fast and efficient QR / barcode scanner for Capacitor.
+*   [Bluetooth-le (⭐358)](https://github.com/capacitor-community/bluetooth-le) - Bluetooth Low Energy.
 *   [Camera preview (⭐229)](https://github.com/capacitor-community/camera-preview) - Native camera preview with custom controls.
 *   [Googlemaps (⭐162)](https://github.com/capacitor-community/capacitor-googlemaps-native) - Plugin using native Maps API for Android and iOS.
-*   [Contacts (⭐144)](https://github.com/capacitor-community/contacts) - Plugin for accessing device contacts.
-*   [Date picker (⭐94)](https://github.com/capacitor-community/date-picker) - Native DateTime Picker Plugin for Capacitor Apps.
-*   [Facebook Login (⭐114)](https://github.com/capacitor-community/facebook-login) - A native plugin for Facebook Login.
+*   [Contacts (⭐145)](https://github.com/capacitor-community/contacts) - Plugin for accessing device contacts.
+*   [Date picker (⭐95)](https://github.com/capacitor-community/date-picker) - Native DateTime Picker Plugin for Capacitor Apps.
+*   [Facebook Login (⭐115)](https://github.com/capacitor-community/facebook-login) - A native plugin for Facebook Login.
 *   [Flipper (⭐12)](https://github.com/capacitor-community/flipper) - A native plugin for flipper debugger.
-*   [Http (⭐210)](https://github.com/capacitor-community/http) - A native HTTP plugin for CORS-free requests and file transfers.
-*   [Intercom (⭐70)](https://github.com/capacitor-community/intercom) - Enable Intercom features for Capacitor apps.
-*   [Media (⭐134)](https://github.com/capacitor-community/media) - Enable some media features for Capacitor such as create albums, save videos, gifs and more.
-*   [Native audio (⭐154)](https://github.com/capacitor-community/native-audio) - A native plugin for native audio engine.
+*   [Http (⭐211)](https://github.com/capacitor-community/http) - A native HTTP plugin for CORS-free requests and file transfers.
+*   [Intercom (⭐71)](https://github.com/capacitor-community/intercom) - Enable Intercom features for Capacitor apps.
+*   [Media (⭐135)](https://github.com/capacitor-community/media) - Enable some media features for Capacitor such as create albums, save videos, gifs and more.
+*   [Native audio (⭐155)](https://github.com/capacitor-community/native-audio) - A native plugin for native audio engine.
 *   [Native market (⭐34)](https://github.com/capacitor-community/native-market) - A native market plugin for linking to google play or app store.
-*   [React hooks (⭐267)](https://github.com/capacitor-community/react-hooks) - Hooks for using Capacitor plugins in React apps.
+*   [React hooks (⭐268)](https://github.com/capacitor-community/react-hooks) - Hooks for using Capacitor plugins in React apps.
 *   [Realm (⭐26)](https://github.com/capacitor-community/realm) - A native plugin for MongoDB Realm.
-*   [Speech recognition (⭐130)](https://github.com/capacitor-community/speech-recognition) - A native plugin for speech recognition.
-*   [Stripe (⭐247)](https://github.com/capacitor-community/stripe) - SDK bindings for payment processing in Capacitor Applications.
+*   [Speech recognition (⭐129)](https://github.com/capacitor-community/speech-recognition) - A native plugin for speech recognition.
+*   [Stripe (⭐249)](https://github.com/capacitor-community/stripe) - SDK bindings for payment processing in Capacitor Applications.
 *   [Tauri (⭐125)](https://github.com/capacitor-community/tauri) - Support for the Tauri platform.
 *   [Text to speech (⭐130)](https://github.com/capacitor-community/text-to-speech) - Synthesizing speech from text.
 *   [Twitter (⭐12)](https://github.com/capacitor-community/twitter) - Enable TwitterKit features for Capacitor.
@@ -810,12 +820,12 @@
 *   NativeScript
     *   [NativeScript Capacitor (⭐44)](https://github.com/NativeScript/capacitor) - Empower Capacitor with native APIs.
     *   [Augmented Reality (⭐119)](https://github.com/EddyVerbruggen/nativescript-ar) - Add AR experiences.
-*   [Navigation bar (⭐83)](https://github.com/hugotomazi/navigation-bar) - Manipulation and control of the navigation bar visibility.
-*   [Rate app (⭐237)](https://github.com/Nodonisko/capacitor-rate-app) - Let users rate your app using native rate app dialog for both Android and iOS.
+*   [Navigation bar (⭐84)](https://github.com/hugotomazi/navigation-bar) - Manipulation and control of the navigation bar visibility.
+*   [Rate app (⭐239)](https://github.com/Nodonisko/capacitor-rate-app) - Let users rate your app using native rate app dialog for both Android and iOS.
 *   [Read sms (⭐3)](https://github.com/Ayush-Rajniwal/cap-read-sms) - Read the user's SMS with their permission.
 *   [Screenshot (⭐18)](https://github.com/ludufre/capacitor-screenshot) - Take a screenshot of the current view.
 *   [Send intent (⭐13)](https://github.com/tavosansal/capacitor-plugin-send-intent) - Expose a listener in your JavaScript application for when another application sends data to your Capacitor application via the Android share menu or share sheet.
-*   [Sentry (⭐147)](https://github.com/getsentry/sentry-capacitor) - Add Sentry error tracking and performance monitoring for Capacitor apps.
+*   [Sentry (⭐148)](https://github.com/getsentry/sentry-capacitor) - Add Sentry error tracking and performance monitoring for Capacitor apps.
 *   [Stripe terminal (⭐31)](https://github.com/eventOneHQ/capacitor-stripe-terminal) - Terminal plugin for in-person payment processing.
 *   [Sprig (⭐0)](https://github.com/crabbydavis/sprig) - All-in-one  product research platform.
 *   [Square Payments (⭐2)](https://github.com/jbrown0824/capacitor-square-payments) - Enable Square Payments for Capacitor.

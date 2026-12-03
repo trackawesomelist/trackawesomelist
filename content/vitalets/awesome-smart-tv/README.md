@@ -6,24 +6,30 @@
 
 [ Daily / [Weekly](/content/vitalets/awesome-smart-tv/week/README.md) / [Overview](/content/vitalets/awesome-smart-tv/readme/README.md) ]
 
+## [Dec 03, 2026](/content/2026/12/03/README.md)
+
+### Samsung Tizen / Other
+
+*   [AttuneTV (⭐0)](https://github.com/thellis954/attunetv) <sub><img src="https://img.shields.io/github/stars/thellis954/attunetv?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/thellis954/attunetv?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - A Tizen companion that pairs a phone browser with the TV and shares viewing context and conversation across both screens.
+
 ## [Nov 09, 2026](/content/2026/11/09/README.md)
 
 ### Other Lists / Official resources
 
-*   [awesome-webos (⭐230)](https://github.com/tolgakurtuluss/awesome-webos) <sub><img src="https://img.shields.io/github/stars/tolgakurtuluss/awesome-webos?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/tolgakurtuluss/awesome-webos?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - A curated list of resources for webOS.
+*   [awesome-webos (⭐346)](https://github.com/tolgakurtuluss/awesome-webos) <sub><img src="https://img.shields.io/github/stars/tolgakurtuluss/awesome-webos?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/tolgakurtuluss/awesome-webos?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - A curated list of resources for webOS.
 
 ## [Oct 20, 2026](/content/2026/10/20/README.md)
 
 ### Testing / Official resources
 
-*   [Optics (⭐65)](https://github.com/mozarkai/optics-framework) <sub><img src="https://img.shields.io/github/stars/mozarkai/optics-framework?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/mozarkai/optics-framework?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - Test automation for Android TV, Samsung Tizen and LG webOS apps through Appium, with tests written as CSV or YAML steps that press remote-control keys and check the screen by text, OCR or image. Also runs on Android, iOS and web (python).
+*   [Optics (⭐100)](https://github.com/mozarkai/optics-framework) <sub><img src="https://img.shields.io/github/stars/mozarkai/optics-framework?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/mozarkai/optics-framework?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - Test automation for Android TV, Samsung Tizen and LG webOS apps through Appium, with tests written as CSV or YAML steps that press remote-control keys and check the screen by text, OCR or image. Also runs on Android, iOS and web (python).
 
 ## [Oct 18, 2026](/content/2026/10/18/README.md)
 
 ### Samsung Tizen / Other
 
-*   [TizenBrew (⭐1.7k)](https://github.com/reisxd/TizenBrew) <sub><img src="https://img.shields.io/github/stars/reisxd/TizenBrew?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/reisxd/TizenBrew?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - A way to experience modded websites and you can install newer apps without fighting with Tizen Studio
-*   [TizenTube (⭐2.4k)](https://github.com/reisxd/TizenTube) <sub><img src="https://img.shields.io/github/stars/reisxd/TizenTube?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/reisxd/TizenTube?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - A TizenBrew module that enhances your favourite streaming websites viewing experience by removing ads and adding support for Sponsorblock.
+*   [TizenBrew (⭐1.8k)](https://github.com/reisxd/TizenBrew) <sub><img src="https://img.shields.io/github/stars/reisxd/TizenBrew?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/reisxd/TizenBrew?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - A way to experience modded websites and you can install newer apps without fighting with Tizen Studio
+*   [TizenTube (⭐2.6k)](https://github.com/reisxd/TizenTube) <sub><img src="https://img.shields.io/github/stars/reisxd/TizenTube?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/reisxd/TizenTube?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - A TizenBrew module that enhances your favourite streaming websites viewing experience by removing ads and adding support for Sponsorblock.
 
 ### LG webOS / Third-party remote control libraries
 
@@ -34,25 +40,25 @@
 
 ### Samsung Tizen / Other
 
-*   [Beam-TV (⭐17)](https://github.com/TAGISWILD/beam-tv) <sub><img src="https://img.shields.io/github/stars/TAGISWILD/beam-tv?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/TAGISWILD/beam-tv?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - Open-source, no-account media player for Samsung Tizen TVs. Plays USB and local-network (DLNA) video/audio/subtitles directly on the TV (JavaScript).
+*   [Beam-TV (⭐18)](https://github.com/TAGISWILD/beam-tv) <sub><img src="https://img.shields.io/github/stars/TAGISWILD/beam-tv?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/TAGISWILD/beam-tv?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - Open-source, no-account media player for Samsung Tizen TVs. Plays USB and local-network (DLNA) video/audio/subtitles directly on the TV (JavaScript).
 
 ## [Jun 14, 2026](/content/2026/06/14/README.md)
 
 ### Cross-platform tools / Official resources
 
-*   [Fluxcast (⭐456)](https://github.com/IlyaP358/fluxcast) <sub><img src="https://img.shields.io/github/stars/IlyaP358/fluxcast?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/IlyaP358/fluxcast?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - A user-friendly Python utility for mirroring Linux desktops to Smart TVs via Miracast and DLNA, supporting GNOME, KDE, and wlroots/Wayland.
+*   [Fluxcast (⭐517)](https://github.com/IlyaP358/fluxcast) <sub><img src="https://img.shields.io/github/stars/IlyaP358/fluxcast?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/IlyaP358/fluxcast?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - A user-friendly Python utility for mirroring Linux desktops to Smart TVs via Miracast and DLNA, supporting GNOME, KDE, and wlroots/Wayland.
 
 ## [Apr 03, 2026](/content/2026/04/03/README.md)
 
 ### Cross-platform tools / Official resources
 
-*   [smartest-tv (⭐56)](https://github.com/Hybirdss/smartest-tv) <sub><img src="https://img.shields.io/github/stars/Hybirdss/smartest-tv?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/Hybirdss/smartest-tv?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - CLI and MCP server for playing Netflix, YouTube, and Spotify on any smart TV by name. Deep links content across LG, Samsung, Android TV, and Roku — say "Frieren S2E8" and it plays (Python).
+*   [smartest-tv (⭐62)](https://github.com/Hybirdss/smartest-tv) <sub><img src="https://img.shields.io/github/stars/Hybirdss/smartest-tv?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/Hybirdss/smartest-tv?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - CLI and MCP server for playing Netflix, YouTube, and Spotify on any smart TV by name. Deep links content across LG, Samsung, Android TV, and Roku — say "Frieren S2E8" and it plays (Python).
 
 ## [Feb 03, 2021](/content/2021/02/03/README.md)
 
 ### Testing / Official resources
 
-*   [stb-tester (⭐195)](https://github.com/stb-tester/stb-tester) <sub><img src="https://img.shields.io/github/stars/stb-tester/stb-tester?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/stb-tester/stb-tester?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - Automated User Interface Testing for Set-Top Boxes & Smart TVs (python).
+*   [stb-tester (⭐196)](https://github.com/stb-tester/stb-tester) <sub><img src="https://img.shields.io/github/stars/stb-tester/stb-tester?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/stb-tester/stb-tester?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - Automated User Interface Testing for Set-Top Boxes & Smart TVs (python).
 
 ## [Nov 25, 2020](/content/2020/11/25/README.md)
 
@@ -74,7 +80,7 @@
 
 ### Misc / Official resources
 
-*   [docker-tizen-webos-sdk (⭐137)](https://github.com/vitalets/docker-tizen-webos-sdk) <sub><img src="https://img.shields.io/github/stars/vitalets/docker-tizen-webos-sdk?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/vitalets/docker-tizen-webos-sdk?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - Docker image with Samsung Tizen CLI and LG webOS CLI. Allows to develop, build, launch and debug Smart TV apps without installing Tizen Studio and webOS SDK.
+*   [docker-tizen-webos-sdk (⭐138)](https://github.com/vitalets/docker-tizen-webos-sdk) <sub><img src="https://img.shields.io/github/stars/vitalets/docker-tizen-webos-sdk?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/vitalets/docker-tizen-webos-sdk?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - Docker image with Samsung Tizen CLI and LG webOS CLI. Allows to develop, build, launch and debug Smart TV apps without installing Tizen Studio and webOS SDK.
 
 ## [Jun 30, 2020](/content/2020/06/30/README.md)
 
@@ -90,10 +96,10 @@
 
 ### Navigation libraries / Official resources
 
-*   [js-spatial-navigation (⭐431)](https://github.com/luke-chang/js-spatial-navigation) <sub><img src="https://img.shields.io/github/stars/luke-chang/js-spatial-navigation?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/luke-chang/js-spatial-navigation?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - A javascript-based implementation of Spatial Navigation.
+*   [js-spatial-navigation (⭐433)](https://github.com/luke-chang/js-spatial-navigation) <sub><img src="https://img.shields.io/github/stars/luke-chang/js-spatial-navigation?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/luke-chang/js-spatial-navigation?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - A javascript-based implementation of Spatial Navigation.
 *   [react-js-spatial-navigation (⭐33)](https://github.com/dead/react-js-spatial-navigation) <sub><img src="https://img.shields.io/github/stars/dead/react-js-spatial-navigation?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/dead/react-js-spatial-navigation?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - A wrapper of js-spatial-navigation to react components.
 *   [react-key-navigation (⭐76)](https://github.com/dead/react-key-navigation) <sub><img src="https://img.shields.io/github/stars/dead/react-key-navigation?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/dead/react-key-navigation?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - Spatial Navigation components for React. Similar to the ["Focus Management"](http://bbc.github.io/tal/widgets/focus-management.html) of the [BBC TAL](https://bbc.github.io/tal/).
-*   [react-spatial-navigation (⭐226)](https://github.com/NoriginMedia/react-spatial-navigation) <sub><img src="https://img.shields.io/github/stars/NoriginMedia/react-spatial-navigation?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/NoriginMedia/react-spatial-navigation?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - HOC-based Spatial Navigation (key navigation) solution for React.
+*   [react-spatial-navigation (⭐225)](https://github.com/NoriginMedia/react-spatial-navigation) <sub><img src="https://img.shields.io/github/stars/NoriginMedia/react-spatial-navigation?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/NoriginMedia/react-spatial-navigation?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - HOC-based Spatial Navigation (key navigation) solution for React.
 
 ## [May 21, 2020](/content/2020/05/21/README.md)
 
@@ -123,13 +129,13 @@
 
 ### Samsung Tizen / Official resources
 
-*   [Wits (⭐124)](https://github.com/Samsung/Wits) <sub><img src="https://img.shields.io/github/stars/Samsung/Wits?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/Samsung/Wits?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - A tool for reloading tv app's JavaScript/CSS without reinstalling the app every time you make a change.
+*   [Wits (⭐123)](https://github.com/Samsung/Wits) <sub><img src="https://img.shields.io/github/stars/Samsung/Wits?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/Samsung/Wits?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - A tool for reloading tv app's JavaScript/CSS without reinstalling the app every time you make a change.
 
 ## [Feb 06, 2019](/content/2019/02/06/README.md)
 
 ### LG webOS / Third-party remote control libraries
 
-*   [homebridge-webos-tv (⭐712)](https://github.com/merdok/homebridge-webos-tv) <sub><img src="https://img.shields.io/github/stars/merdok/homebridge-webos-tv?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/merdok/homebridge-webos-tv?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - A plugin for [Homebridge (⭐26k)](https://github.com/nfarina/homebridge) which allows you to control your webOS TV.
+*   [homebridge-webos-tv (⭐720)](https://github.com/merdok/homebridge-webos-tv) <sub><img src="https://img.shields.io/github/stars/merdok/homebridge-webos-tv?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/merdok/homebridge-webos-tv?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - A plugin for [Homebridge (⭐26k)](https://github.com/nfarina/homebridge) which allows you to control your webOS TV.
 
 ## [Jan 09, 2019](/content/2019/01/09/README.md)
 
@@ -148,7 +154,7 @@
 ### Samsung Tizen / Third-party remote control libraries
 
 *   [homebridge-samsungtv2016 (⭐56)](https://github.com/kyleaa/homebridge-samsungtv2016) <sub><img src="https://img.shields.io/github/stars/kyleaa/homebridge-samsungtv2016?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/kyleaa/homebridge-samsungtv2016?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - A plugin for [Homebridge (⭐26k)](https://github.com/nfarina/homebridge) that allows you to control your 2016 Samsung TV with HomeKit and Siri (JavaScript).
-*   [homebridge-samsung-tizen (⭐681)](https://github.com/tavicu/homebridge-samsung-tizen) <sub><img src="https://img.shields.io/github/stars/tavicu/homebridge-samsung-tizen?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/tavicu/homebridge-samsung-tizen?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - A plugin for [Homebridge (⭐26k)](https://github.com/nfarina/homebridge) that allows you to control your Samsung Tizen TV with HomeKit and Siri (JavaScript).
+*   [homebridge-samsung-tizen (⭐685)](https://github.com/tavicu/homebridge-samsung-tizen) <sub><img src="https://img.shields.io/github/stars/tavicu/homebridge-samsung-tizen?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/tavicu/homebridge-samsung-tizen?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - A plugin for [Homebridge (⭐26k)](https://github.com/nfarina/homebridge) that allows you to control your Samsung Tizen TV with HomeKit and Siri (JavaScript).
 
 ## [Sep 18, 2018](/content/2018/09/18/README.md)
 
@@ -162,7 +168,7 @@
 
 ### Samsung Tizen / Third-party remote control libraries
 
-*   [samsung-remote-models-2014-and-newer (⭐53)](https://github.com/tdudek/samsung-remote-models-2014-and-newer) <sub><img src="https://img.shields.io/github/stars/tdudek/samsung-remote-models-2014-and-newer?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/tdudek/samsung-remote-models-2014-and-newer?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - Encrypted communication with the internal web service of Samsung TV models 2014+.
+*   [samsung-remote-models-2014-and-newer (⭐52)](https://github.com/tdudek/samsung-remote-models-2014-and-newer) <sub><img src="https://img.shields.io/github/stars/tdudek/samsung-remote-models-2014-and-newer?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/tdudek/samsung-remote-models-2014-and-newer?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - Encrypted communication with the internal web service of Samsung TV models 2014+.
 *   [SmartCrypto (⭐12)](https://github.com/sectroyer/SmartCrypto) <sub><img src="https://img.shields.io/github/stars/sectroyer/SmartCrypto?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/sectroyer/SmartCrypto?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - SmartView2 encrypted handshake API implementation in C/Python.
 
 ## [Mar 19, 2018](/content/2018/03/19/README.md)
@@ -231,16 +237,16 @@
 
 *   [webOS TV Developers Site](http://webostv.developer.lge.com) - WebOS TV apps development principles, tutorials, API documentation and packaging tools.
 *   [webOS TV IDE + SDK](http://webostv.developer.lge.com/sdk/download/download-sdk/) - IDE for apps development including a Command Line Interface and emulator.
-*   [Connect SDK](http://www.svlconnectsdk.com/) - Open source framework developed by LG that connects your mobile apps with multiple media device platforms. Currently supports 8 platforms. But seems [abandoned (⭐328)](https://github.com/ConnectSDK/Connect-SDK-Android/issues/364).
+*   [Connect SDK](http://www.svlconnectsdk.com/) - Open source framework developed by LG that connects your mobile apps with multiple media device platforms. Currently supports 8 platforms. But seems [abandoned (⭐327)](https://github.com/ConnectSDK/Connect-SDK-Android/issues/364).
 *   [webOS TV Developers Forum](http://developer.lge.com/community/forums/RetrieveForumList.dev?prodTypeCode=TV) - Ask questions, share information and learn about Smart TV app development with other developers.
 
 ### LG webOS / Third-party remote control libraries
 
 *   [lgtv2 (⭐352)](https://github.com/hobbyquaker/lgtv2) <sub><img src="https://img.shields.io/github/stars/hobbyquaker/lgtv2?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/hobbyquaker/lgtv2?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - Node.js module for remote control of LG webOS TV via WebSocket messages (JavaScript).
-*   [node-red-contrib-lgtv (⭐60)](https://github.com/hobbyquaker/node-red-contrib-lgtv) <sub><img src="https://img.shields.io/github/stars/hobbyquaker/node-red-contrib-lgtv?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/hobbyquaker/node-red-contrib-lgtv?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - Module for [Node-RED](https://nodered.org) allowing  remote control of LG webOS Smart TVs (JavaScript).
+*   [node-red-contrib-lgtv (⭐62)](https://github.com/hobbyquaker/node-red-contrib-lgtv) <sub><img src="https://img.shields.io/github/stars/hobbyquaker/node-red-contrib-lgtv?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/hobbyquaker/node-red-contrib-lgtv?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - Module for [Node-RED](https://nodered.org) allowing  remote control of LG webOS Smart TVs (JavaScript).
 *   [node-webos (⭐32)](https://github.com/WeeJeWel/node-webos) <sub><img src="https://img.shields.io/github/stars/WeeJeWel/node-webos?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/WeeJeWel/node-webos?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - Node.js module to discover and control webOS TVs (JavaScript).
 *   [pylgtv (⭐76)](https://github.com/TheRealLink/pylgtv) <sub><img src="https://img.shields.io/github/stars/TheRealLink/pylgtv?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/TheRealLink/pylgtv?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - Library to control webOS based LG Tv devices (Python).
-*   [LGWebOSRemote (⭐665)](https://github.com/klattimer/LGWebOSRemote) <sub><img src="https://img.shields.io/github/stars/klattimer/LGWebOSRemote?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/klattimer/LGWebOSRemote?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - Command line tool for webOS remote control of LG TVs (Python).
+*   [LGWebOSRemote (⭐672)](https://github.com/klattimer/LGWebOSRemote) <sub><img src="https://img.shields.io/github/stars/klattimer/LGWebOSRemote?style=flat-square&label=%E2%98%85&color=777777" alt="Stars"></sub> <sub><img src="https://img.shields.io/github/last-commit/klattimer/LGWebOSRemote?style=flat-square&label=upd&color=777777" alt="Last commit"></sub> - Command line tool for webOS remote control of LG TVs (Python).
 
 ### LG webOS / Videos
 

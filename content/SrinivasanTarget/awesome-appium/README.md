@@ -2,21 +2,27 @@
 
 A curated list of delightful Appium resources.
 
-[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/SrinivasanTarget/awesome-appium/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 SrinivasanTarget/awesome-appium](https://github.com/SrinivasanTarget/awesome-appium) · ⭐ 463 · 🏷️ Testing
+[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/SrinivasanTarget/awesome-appium/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 SrinivasanTarget/awesome-appium](https://github.com/SrinivasanTarget/awesome-appium) · ⭐ 464 · 🏷️ Testing
 
 [ Daily / [Weekly](/content/SrinivasanTarget/awesome-appium/week/README.md) / [Overview](/content/SrinivasanTarget/awesome-appium/readme/README.md) ]
+
+## [Dec 03, 2026](/content/2026/12/03/README.md)
+
+### Blogs
+
+*   [Appium vs Espresso vs XCUITest vs Maestro](https://qualflare.com/blog/appium-vs-espresso-vs-xcuitest-vs-maestro/) - Compares mobile test frameworks by device requirements, team ownership and reporting, with a practical evaluation checklist.
 
 ## [Oct 26, 2026](/content/2026/10/26/README.md)
 
 ### Test Frameworks
 
-*   [agent-qa (⭐911)](https://github.com/vostride/agent-qa) - Natural-language Android and iOS testing through Appium from vostride, with advanced memidex memory and self-improvement from verified runs.
+*   [agent-qa (⭐862)](https://github.com/vostride/agent-qa) - Natural-language Android and iOS testing through Appium from vostride, with advanced memidex memory and self-improvement from verified runs.
 
 ## [Oct 20, 2026](/content/2026/10/20/README.md)
 
 ### Test Frameworks
 
-*   [Optics (⭐57)](https://github.com/mozarkai/optics-framework) - Open-source Python framework that runs Android, iOS, Android TV, Samsung Tizen and LG webOS tests through Appium, written as CSV or YAML keyword steps, with element lookup that falls back from XPath to text, OCR and image matching.
+*   [Optics (⭐100)](https://github.com/mozarkai/optics-framework) - Open-source Python framework that runs Android, iOS, Android TV, Samsung Tizen and LG webOS tests through Appium, written as CSV or YAML keyword steps, with element lookup that falls back from XPath to text, OCR and image matching.
 
 ## [Oct 16, 2026](/content/2026/10/16/README.md)
 
@@ -26,11 +32,11 @@ A curated list of delightful Appium resources.
 
 ### Test Frameworks
 
-*   [zosma-qa (⭐9)](https://github.com/zosmaai/zosma-qa) - Unified QA platform with one CLI for Appium mobile testing, Playwright web E2E, and k6 load tests — includes zero-config scaffolding, WebdriverIO test helpers, and AI agents that autonomously plan, generate, and self-heal your test suites.
+*   [zosma-qa (⭐10)](https://github.com/zosmaai/zosma-qa) - Unified QA platform with one CLI for Appium mobile testing, Playwright web E2E, and k6 load tests — includes zero-config scaffolding, WebdriverIO test helpers, and AI agents that autonomously plan, generate, and self-heal your test suites.
 
 ### Sample Apps for Practice
 
-*   [FrontRow (⭐7)](https://github.com/majdukovic/frontrow) - Open source React Native concert ticketing app built specifically as a QA automation training surface. Ships Appium WebdriverIO and TypeScript scaffolds with full WDIO configs for iOS and Android, smoke and login specs, and a central testID registry that maps to accessibility identifiers on both platforms. Includes a QA Debug Menu with force error modes, time travel, and deterministic IAP outcomes for practising failure mode testing.
+*   [FrontRow (⭐8)](https://github.com/majdukovic/frontrow) - Open source React Native concert ticketing app built specifically as a QA automation training surface. Ships Appium WebdriverIO and TypeScript scaffolds with full WDIO configs for iOS and Android, smoke and login specs, and a central testID registry that maps to accessibility identifiers on both platforms. Includes a QA Debug Menu with force error modes, time travel, and deterministic IAP outcomes for practising failure mode testing.
 
 ## [Sep 28, 2021](/content/2021/09/28/README.md)
 
@@ -141,7 +147,7 @@ A curated list of delightful Appium resources.
 
 *   [coteafs-appium (⭐148)](https://github.com/WasiqB/coteafs-appium) - A tester friendly Mobile Automation Framework built on top of Appium which supports testing web and native apps for Android, iOS and Windows real or emulator Mobiles and Tablets.
 *   [Optimus](https://github.com/testvagrant/optimusTemplate) - Cucumber based Mobile Automation Framework, which supports test parallelization.
-*   [PageObject Pattern Framework (⭐187)](https://github.com/saikrishna321/PageObjectPatternAppium) - Sample Page Object Pattern Framework to use directly.
+*   [PageObject Pattern Framework (⭐186)](https://github.com/saikrishna321/PageObjectPatternAppium) - Sample Page Object Pattern Framework to use directly.
 *   [Parallel Framework Java-Client (⭐1k)](https://github.com/saikrishna321/AppiumTestDistribution) - Run appium tests in parallel across iOS and Android devices.
 
 ## [May 04, 2019](/content/2019/05/04/README.md)
@@ -418,7 +424,7 @@ A curated list of delightful Appium resources.
 
 ### Cloud and Docker Solutions
 
-*   [Official Appium Docker Images (⭐674)](https://github.com/appium/appium-docker-android) - DockerFile for Appium Android Real Devices.
+*   [Official Appium Docker Images (⭐673)](https://github.com/appium/appium-docker-android) - DockerFile for Appium Android Real Devices.
 *   [Appium Docker Images (⭐16k)](https://github.com/butomo1989/docker-android) - DockerFile for Appium Android.
 
 ## [Mar 12, 2017](/content/2017/03/12/README.md)
@@ -477,9 +483,9 @@ A curated list of delightful Appium resources.
 *   [Python (⭐1.8k)](https://github.com/appium/python-client)
 *   [Java (⭐1.3k)](https://github.com/appium/java-client)
 *   [JavaScript](http://webdriver.io/)
-*   [Objective C (⭐81)](https://github.com/appium/selenium-objective-c)
+*   [Objective C (⭐80)](https://github.com/appium/selenium-objective-c)
 *   [PHP (⭐70)](https://github.com/appium/php-client)
-*   [C# (.NET) (⭐398)](https://github.com/appium/appium-dotnet-driver)
+*   [C# (.NET) (⭐397)](https://github.com/appium/appium-dotnet-driver)
 *   [RobotFramework (⭐428)](https://github.com/jollychang/robotframework-appiumlibrary)
 
 ### Inspectors
@@ -488,7 +494,7 @@ A curated list of delightful Appium resources.
 *   [WebDriverAgent Inspector (⭐4.3k)](https://github.com/facebook/WebDriverAgent/wiki/Starting-WebDriverAgent) - A WebDriver server for iOS that runs inside the Simulator.
 *   [Selendroid Inspector](http://selendroid.io/inspector.html) - The web app which is embedded inside your selendroid test server.
 *   [Appium iOS Inspector (⭐146)](https://github.com/mykola-mokhnach/Appium-iOS-Inspector) - The tool for iOS elements location based on the original source of Selendroid Inspector.
-*   [app-inspector (⭐387)](https://github.com/macacajs/app-inspector) - Macacajs App Inspector.
+*   [app-inspector (⭐389)](https://github.com/macacajs/app-inspector) - Macacajs App Inspector.
 
 ### Tutorials
 
@@ -518,7 +524,7 @@ A curated list of delightful Appium resources.
 
 ### Cloud and Docker Solutions
 
-*   [Appium Tests in AWS Device Farm (⭐92)](https://github.com/awslabs/aws-device-farm-appium-tests-for-sample-app) - Sample Appium tests runs on AWS Device Farm.
+*   [Appium Tests in AWS Device Farm (⭐91)](https://github.com/awslabs/aws-device-farm-appium-tests-for-sample-app) - Sample Appium tests runs on AWS Device Farm.
 *   [Appium Tests in OpenSTF Device Farm (⭐110)](https://github.com/openstf/stf-appium-example) - Sample Appium tests runs on STF Device Farm.
 *   [Appium Docker File (⭐7)](https://github.com/aluedeke/appium-android) - DockerFile for Appium Android.
 *   [Appium Docker File (⭐8)](https://github.com/softsam/docker-appium) - DockerFile for Appium Android.

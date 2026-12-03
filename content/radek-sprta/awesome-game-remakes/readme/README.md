@@ -54,6 +54,7 @@ If you are looking for not only remakes have a look at:
 *   [King Kong Recompiled (⭐307)](https://github.com/TekRantGaming/king-kong-recompiled) - King Kong (Xbox 360) recomp to Windows and Linux.
 *   [Lantern Engine (⭐2.1k)](https://github.com/Awakenchan/LanternEngine) - Bloodborne recomp to Windows and Linux.
 *   [LCS Recomp (⭐320)](https://github.com/elmasas/lcs-recomp) - GTA: Liberty City Stories (PSP) recomp to Windows.
+*   [Magic Balls (⭐27)](https://github.com/turican0/MagicBalls) - Rewrite game Magic Carpet 2 with Engine GODOT and REMC2 engine REMC2
 *   [MDK Sdl (⭐116)](https://github.com/nemo22/mdk-sdl) - Port of MDK to SDL. Includes enhancements.
 *   [MeleePC (⭐623)](https://github.com/999sian/melee-pc) - Super Smash Bros. Melee recomp to desktop and mobile.
 *   [Metal Mutant-web (⭐3)](https://github.com/kznsq/metal-mutant-web) - Metal Mutant recomp to JavaScript.
@@ -86,6 +87,7 @@ If you are looking for not only remakes have a look at:
 *   [DetectiveDS (⭐6)](https://github.com/RustyPixelsUK/DetectiveDS) - A remake of the original C64 classic The Detective Game for Nintendo DS.
 *   [Dusklight (⭐6.6k)](https://github.com/TwilitRealm/dusklight) - Dusklight is a reverse-engineered reimplementation of Twilight Princess.
 *   [Flipendo (⭐62)](https://github.com/kroplabeskidu/flipendo) - Source port of Harry Potter and the Philosopher's Stone and Chamber of Secrets (PC, KnowWonder) on SurrealEngine. Requires the original game files.
+*   [Horké léto Remastered (⭐0)](https://github.com/007hacky007/horke-leto-remastered) - Engine reimplementation of the Czech adventure Horké léto (1998) for macOS and Windows, with redrawn scenes. Requires the original CD.
 *   [HPEngine (⭐58)](https://github.com/artemnikonov/hpengine) - Engine reimplementation of Harry Potter and the Philosopher's Stone and Chamber of Secrets (PC, KnowWonder) that runs the games' own UnrealScript; native on Macs, Windows, Linux and Steam Deck. Requires the original game files.
 *   [lba1-classic (⭐3)](https://github.com/LBALab/lba1-classic) - Little Big Adventure: Twinsen's Adventure Definitive Edition
 *   [lba2-classic-community (⭐120)](https://github.com/LBALab/lba2-classic-community) - Little Big Adventure 2 engine source code.
@@ -111,6 +113,7 @@ If you are looking for not only remakes have a look at:
 *   [galaxy-eggbert (⭐3)](https://github.com/openeggbert/galaxy-eggbert) - 3D remake of Speedy Blupi / Mobile Eggbert, moving from Urho3D toward a native CNA + Easy3D engine.
 *   [guardian (⭐0)](https://github.com/LaughingInPurgatory/guardian) - A modern, endless remake of the classic arcade game Defender
 *   [GradiusRemake (⭐0)](https://github.com/luisfae/GradiusRemake) - Remake of the game Gradius (NES - 1986)
+*   [Kdo chce bít milionáře (⭐0)](https://github.com/007hacky007/kdo-chce-bit-milionare) - Engine reimplementation in Rust of Who Wants to Beat Up a Millionaire (2000, Czech release) for macOS and Windows. Requires the original CD.
 *   [Maze-Runner-FPS (⭐0)](https://github.com/IbsYoussef/Maze-Runner-FPS) - Remake of classic Maze Runner game from the 70s -- written in Rust
 *   [Metal-Slug-Remake (⭐6)](https://github.com/ahmadraza2730/Metal-Slug-Remake) - A Metal Slug-inspired 2D action game built in C++ with SFML — featuring enemy AI, procedural terrain via Perlin noise, and a full weapon/damage system. OOP course project (CS-1004).
 *   [Mr.Boom (⭐232)](https://github.com/Javanaise/mrboom-libretro) - 8-player Bomberman clone for RetroArch/Libretro.
@@ -125,6 +128,7 @@ If you are looking for not only remakes have a look at:
 *   [Retro-Arcade-Remakes (⭐2)](https://github.com/danywaked/Retro-Arcade-Remakes) - C++ retro arcade remakes showcasing clean OOP design, game loops, collision systems, and state management.
 *   [SpaceRox.MX2 (⭐1)](https://github.com/lostjared/SpaceRox.MX2) - 2D Asteroids Style Game using MX2.
 *   [Taisei (⭐1.7k)](https://github.com/taisei-project/taisei) - Fan-made, open-source clone of the Touhou series. :flower\_playing\_cards:
+*   [That's You! (⭐0)](https://github.com/007hacky007/thats-you-desktop) - The PS4 PlayLink party game rebuilt as a native Mac and PC game from your own copy; phones join through a web page instead of the discontinued app.
 *   [The Great Escape in C (⭐133)](https://github.com/dpt/The-Great-Escape-in-C) - Classic ZX Spectrum game The Great Escape in portable C. :flower\_playing\_cards:
 *   [Zelda Classic (⭐49)](https://github.com/ArmageddonGames/ZeldaClassic) - A game and editing tool that lets you create custom Legend of Zelda quests.
 *   [WarhawkDS (⭐3)](https://github.com/RustyPixelsUK/WarhawkDS) - Warhawk DS remake of the C64 game Warhawk to the Nintendo DS in native assembler.
@@ -183,6 +187,7 @@ If you are looking for not only remakes have a look at:
 *   [mint-metal (⭐19)](https://github.com/zturtleman/mint-metal) - Incomplete (unusable for practical purposes) Heavy Metal F.A.K.K.² / American McGee's Alice game code for Spearmint.
 *   [NBlood (⭐834)](https://github.com/nukeykt/NBlood) - Port of the classic FPS Blood.
 *   [NearChuckle (⭐64)](https://github.com/rohit-n/NearChuckle) - A Linux port of Far Cry 1.
+*   [vril-engoine (⭐35)](https://github.com/nzp-team/vril-engine) - The Nazi Zombies: Portable engine. Powered by Vril'Ya technology.
 *   [Oblivion-Reconstructed (⭐5)](https://github.com/themuffinator/Oblivion-Reconstructed) - Reverse-engineered Oblivion Extension Pack source code for original Quake II.
 *   [OmegA-engine (⭐38)](https://github.com/Bishop-333/OmegA-engine) - Modern OpenArena engine based on Quake3e
 *   [OmegA-mod (⭐31)](https://github.com/Bishop-333/OmegA-mod) - OmegA mod for OpenArena
@@ -196,6 +201,9 @@ If you are looking for not only remakes have a look at:
 *   [Perfect Dark (⭐240)](https://github.com/DabDavis/perfect-dark-dabs-mod) - Recomp of the N64 game Perfect Dark to PC, with enhancements.
 *   [qk1](https://git.sr.ht/~ft/qk1) - Modernized Quake for Unix-like operating systems and 9front.
 *   [qk1 (⭐7)](https://github.com/qwx9/qk1) - quake 1 and quakeworld port for plan9.
+*   [q2pro (⭐2)](https://github.com/MashedD/q2pro) - An enhanced Quake 2 client and server for Windows and Linux, built for smooth play, low input lag and modern systems while staying compatible with existing servers, mods and demos.
+*   [q2pro-ng (⭐8)](https://github.com/skullernet/q2pro-ng) - Experimental client and server for Quake II Enhanced. The goal is to improve the engine further than KEX port did: put game code into QVM sandbox, add proper client game module, and clean up network protocol by dropping legacy features.
+*   [q2repro (⭐70)](https://github.com/Paril/q2repro) - Q2REPRO is a fork of Q2PRO designed to be a drop-in replacement of the Kex Quake II re-release engine.
 *   [q2tools-220 (⭐83)](https://github.com/qbism/q2tools-220) - Quake 2 map compiler tools with v220 map support, automatic phong, enhancements, and fixes.
 *   [Q2RTXPerimental (⭐22)](https://github.com/PolyhedronStudio/Q2RTXPerimental) - My 'Experimental' fork of NVIDIA’s implementation of RTX ray-tracing in Quake II
 *   [qfusion (⭐81)](https://github.com/Warsow/qfusion) - This is Warsow's fork of qfusion, the id Tech 2 derived game engine.
@@ -219,6 +227,7 @@ If you are looking for not only remakes have a look at:
 *   [tremulous (⭐2)](https://github.com/justinl1996/tremulous) - Latest Tremulous based on GrangerHub/tremulous
 *   [Tyrquake (⭐51)](https://github.com/libretro/tyrquake) - Libretro port of Tyrquake.
 *   [UZDoom (⭐2.4k)](https://github.com/UZDoom/UZDoom) - Modder-friendly OpenGL and Vulkan source port based on the DOOM engine. :flower\_playing\_cards:
+*   [unezquake](https://github.com/dusy-qw/unezquake-source) - unezQuake is a fork of the ezQuake client that aims to bring more permissive standards and fun features to Quakeworld to help the game evolve in a positive way.
 *   [MadnessPatch (⭐500)](https://github.com/Wemino/MadnessPatch) - A patch that fixes various issues in the PC port of Alice: Madness Returns.
 *   [VorpalFix (⭐358)](https://github.com/Wemino/VorpalFix) - A patch that addresses various technical issues and adds quality-of-life improvements to the 2011 remaster of American McGee's Alice.
 *   [vkQuake (⭐2.3k)](https://github.com/Novum/vkQuake) - Vulkan Quake port based on QuakeSpasm.
@@ -308,6 +317,7 @@ If you are looking for not only remakes have a look at:
 *   [Ghostship (⭐952)](https://github.com/HarbourMasters/Ghostship) - Super Mario 64 reimplementation for PC.
 *   [Jak Project (⭐3.7k)](https://github.com/open-goal/jak-project) - The project's goal is to port the original trilogy (Jak 1 -> Jak 3) to PC.
 *   [Jazz² Resurrection (⭐600)](https://github.com/deathkiller/jazz2) - Reimplementation of Jazz Jackrabbit 2.
+*   [King's Valley II (⭐3)](https://github.com/wagenheimer/kings-valley-2) - C# reconstruction of the 1988 Konami MSX puzzle platformer, with local cartridge extraction, MSX1 and MSX2 presentations, the Edit Contest challenges and a level editor.
 *   [Lionheart Remake (⭐89)](https://github.com/b3dgs/lionheart-remake) - Java remake of Lionheart Amiga game.
 *   [ManicMinerLL (⭐4)](https://github.com/RustyPixelsUK/ManicMinerLL) - A re-working of Manic Miner onto the DS using levels created for other official computer released versions.
 *   [NXEngine-evo (⭐556)](https://github.com/nxengine/nxengine-evo) - Rewrite of the masterpiece jump-and-run platformer Doukutsu Monogatari (also known as Cave Story).
@@ -330,6 +340,9 @@ If you are looking for not only remakes have a look at:
 *   [hi-octane202x (⭐18)](https://github.com/woalexan/hi-octane202x) - Hi-Octane with level editor using Irrlicht engine.
 *   [HiOctaneTools (⭐34)](https://github.com/movAX13h/HiOctaneTools) - Tools to inspect and modify levels of the game Hi-Octane by Bullfrog (1995).
 *   [Interstate 82 Widescreen Fix (⭐15)](https://github.com/SputnikKaputtnik/interstate82-widescreen-4k-fix) - Critical fixes to the game Interstate 82.
+*   [NFS High Stakes for Apple Silicon (⭐0)](https://github.com/007hacky007/need-for-speed-4-macos-arm64) - Recomp of Need for Speed: High Stakes (PC) to native macOS on Apple Silicon. Builds from your own game copy.
+*   [NFS Most Wanted for Apple Silicon (⭐0)](https://github.com/007hacky007/nfs-most-wanted-macos-arm64) - Recomp of Need for Speed: Most Wanted (2005, PC) to native macOS on Apple Silicon. Builds from your own game copy.
+*   [NFS Porsche Unleashed for Apple Silicon (⭐0)](https://github.com/007hacky007/nfs-porsche-macos-arm64) - Recomp of Need for Speed: Porsche Unleashed (PC) to native macOS on Apple Silicon. Builds from your own game copy.
 *   [Open76 (⭐3)](https://github.com/rob518183/Open76) - Interstate '76 engine reimplementation
 *   [OpenMCM2 (⭐39)](https://github.com/crspytopgn/openmcm2) - Motocross Madness 2 (2000) engine reimplementation in Rust for Windows, macOS, Linux and the browser; uses your own MM2 files or its free art set. :flower\_playing\_cards:
 *   [OpenNFS (⭐875)](https://github.com/OpenNFS/OpenNFS) - Attempt to recreate the classic Need for Speed Games (1-6).
@@ -347,6 +360,7 @@ If you are looking for not only remakes have a look at:
 *   [Spirited Drive (⭐24)](https://github.com/BytesNRust/spirited-drive) - Reimplementation of The Need for Speed SE (1996) for Windows and macOS; requires the original CD's files.
 *   [Street Rod (⭐14)](https://github.com/kylofon/street-rod-sdl3) - Recomp of Street Rod.
 *   [Street Rod Enhanced (⭐24)](https://github.com/kylofon/streetrod-enhanced) - Enhanced version of Street Rod.
+    *   [Street Rod Remastered (⭐0)](https://github.com/007hacky007/street-rod-remastered) - Fork of Street Rod Enhanced that adds Street Rod 2, every picture redrawn at 4x and the music played by a band.
 *   [Test Drive (⭐19)](https://github.com/kylofon/test-drive-sdl3) - Open-source recomp of Test Drive (1987).
 *   [Test Drive Enhanced (⭐31)](https://github.com/kylofon/testdrive-enhanced) - Enhanced version of Test Drive.
 *   [Test Drive II (⭐10)](https://github.com/kylofon/test-drive-2-sdl3) - Open-source recomp of Test Drive II: The Duel.
@@ -381,6 +395,7 @@ If you are looking for not only remakes have a look at:
 *   [FS2Open (⭐516)](https://github.com/scp-fs2open/fs2open.github.com) - FreeSpace2 Source Code Project.
 *   [Librelancer (⭐610)](https://github.com/Librelancer/Librelancer) - Reimplementation of the 2003 space game Freelancer.
 *   [Endless Sky (⭐7.8k)](https://github.com/endless-sky/endless-sky) - Space exploration, trading, and combat game.
+*   [Gearhead Garage for Apple Silicon (⭐1)](https://github.com/007hacky007/gearhead-garage-macos-arm64) - Recomp of Snap-on Gearhead Garage (1999, PC) to native macOS on Apple Silicon. Builds from your own game copy.
 *   [Gunboat (⭐3)](https://github.com/PlasticCog/Gunboat) - Open-source recomp of the game Gunboat.
 *   [pizzalegacy](https://codeberg.org/cowomaly/pizzalegacy) - Pizza Legacy is an open-source reimplementation of the 1994 DOS game Pizza Tycoon (released as Pizza Connection in Germany).
 *   [OpenGG (⭐2)](https://github.com/tymsky/OpenGG) - Open-source engine for Gearhead Garage: The Virtual Mechanic (1999), the car repair game; requires the original game files.
@@ -404,6 +419,7 @@ If you are looking for not only remakes have a look at:
 *   [Ancient Beast (⭐1.9k)](https://github.com/FreezingMoon/AncientBeast) - Spiritual successor to Heroes of Might and Magic III focusing on combat; matched based eSport.
 *   [Antares (⭐113)](https://github.com/arescentral/antares) - Remake of Ares, a tactical space combat game.
 *   [Beyond-All-Reason (⭐4.4k)](https://github.com/beyond-all-reason/Beyond-All-Reason) - Open source RTS game built on top of the Recoil RTS Engine
+*   [Black & White 2 for Apple Silicon (⭐0)](https://github.com/007hacky007/black-and-white-2) - Recomp of Black & White 2 (2005, PC) to native macOS on Apple Silicon. Builds from your own game discs.
 *   [CivOne (⭐262)](https://github.com/SWY1985/CivOne) - Implementation of Sid Meier's Civilization.
 *   [Unciv (⭐12k)](https://github.com/yairm210/Unciv) - Open-source Android/Desktop remake of Civ V.
 *   [OpenCiv3 (⭐710)](https://github.com/C7-Game/OpenCiv3) - OpenCiv3 is an open-source, cross-platform, mod-oriented, modernized remake of Civilization III by the fan community built with the Godot Engine and C#.
@@ -444,6 +460,7 @@ If you are looking for not only remakes have a look at:
 *   [kiomet (⭐181)](https://github.com/SoftbearStudios/kiomet) - Kiomet.com real-time strategy game (repository commits may lag behind game updates)
 *   [machines (⭐52)](https://github.com/WiredForWar/machines) - Community fork of Machines: Wired for War
 *   [Mad TV online](https://madtvgame-tribute.com) - Recomp and enhancement/fixes to the German DOS game Mad TV. No github available yet, but playable online. Mad TV is a unique game that was quite buggy, and this recomp includes many fixes.
+*   [Mad TV Upscaled (⭐0)](https://github.com/007hacky007/mad-tv-upscaled) - Recomp of Mad TV (DOS, 1991) to macOS and Windows, with every picture upscaled 6x. Requires the original game files.
 *   [maxr (⭐52)](https://github.com/maxr-dot-org/maxr) - A turn based strategy game.
 *   [mc2 (⭐166)](https://github.com/alariq/mc2) - Mech Commander 2 open source engine + OpenGL Linux port.
 *   [MegaGlest (⭐422)](https://github.com/MegaGlest/megaglest-source) - MegaGlest real-time strategy game engine (cross-platform, 3-d).
