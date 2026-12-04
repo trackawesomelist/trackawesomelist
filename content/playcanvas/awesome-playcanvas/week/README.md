@@ -12,6 +12,10 @@ A curated list of awesome PlayCanvas assets, resources, and more.
 
 *   [Eye Lie](https://opengame.io/g/8whvnrwnt7) - Only you can see and noone else can know!
 
+### Games / Messenger Games
+
+*   [Bitmoji Party](https://www.snapchat.com/lens/1a8ad04e1c6a48ea9838eb770ff72988) - Multiplayer party games on Snapchat.
+
 ### 3D Gaussian Splatting / YouTube Playables
 
 *   [Echo Viewer](https://spaitial.ai/gallery) - Explore splats created by the world models of SpAItial AI.

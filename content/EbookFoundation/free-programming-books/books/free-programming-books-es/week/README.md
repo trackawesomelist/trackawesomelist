@@ -12,6 +12,10 @@
 
 *   [Anatomía de Tor (⭐123)](https://github.com/aleff-github/onion-routing-anatomy/releases/tag/v1.0.0-es) - Alessandro Greco (PDF, EPUB)
 
+### Go / Sistemas Operativos
+
+*   [Aprender Go: guía para programadores que ya saben programar](https://oshy.tech/blog/aprender-go/) - OshyTech (HTML)
+
 ## [Nov 23 - Nov 29, 2026](/content/2026/47/README.md)
 
 ### 1 - Agnósticos / Algoritmos y Estructuras de Datos

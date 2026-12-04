@@ -6,6 +6,20 @@ A curated list of testing resources
 
 [ Daily / [Weekly](/content/TheJambo/awesome-testing/week/README.md) / [Overview](/content/TheJambo/awesome-testing/readme/README.md) ]
 
+## [Dec 04, 2026](/content/2026/12/04/README.md)
+
+### Software / AI & LLM Testing
+
+*   [Open QA Protocol (OQP) (⭐18)](https://github.com/OrangeproAI/open-qa-protocol) - An OpenAPI 3.1 standard for agentic software verification. Discover capabilities, query business rules, assess release risk, and execute autonomous testing workflows.
+
+### Software / Screen Recording & Session Replays
+
+*   [DemoCI (⭐0)](https://github.com/devansh2396/democi) - Compiles Playwright flows into interactive HTML product tours, auto-zoom MP4 demo videos, and annotated Markdown guides in CI.
+
+### Blogs / Static Analysis
+
+*   [TesterPath](https://testerpath.com/)
+
 ## [Dec 03, 2026](/content/2026/12/03/README.md)
 
 ### Software / AI & LLM Testing
@@ -518,7 +532,7 @@ A curated list of testing resources
 
 ### Software / UI & End-to-End Testing
 
-*   [agent-qa (⭐862)](https://github.com/vostride/agent-qa) - Self-improving QA agent for natural-language web and mobile tests, with execution memory and regression detection.
+*   [agent-qa (⭐834)](https://github.com/vostride/agent-qa) - Self-improving QA agent for natural-language web and mobile tests, with execution memory and regression detection.
 
 ## [May 27, 2026](/content/2026/05/27/README.md)
 
@@ -620,7 +634,7 @@ A curated list of testing resources
 
 ### Software / Service Virtualization
 
-*   [mockd (⭐155)](https://github.com/getmockd/mockd) - Open-source multi-protocol mock server supporting HTTP, gRPC, GraphQL, WebSocket, MQTT, and SOAP with chaos engineering and proxy recording.
+*   [mockd (⭐157)](https://github.com/getmockd/mockd) - Open-source multi-protocol mock server supporting HTTP, gRPC, GraphQL, WebSocket, MQTT, and SOAP with chaos engineering and proxy recording.
 
 ### Blogs / Static Analysis
 

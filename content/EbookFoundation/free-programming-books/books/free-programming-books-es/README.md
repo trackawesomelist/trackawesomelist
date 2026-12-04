@@ -6,6 +6,12 @@
 
 [ Daily / [Weekly](/content/EbookFoundation/free-programming-books/books/free-programming-books-es/week/README.md) / [Overview](/content/EbookFoundation/free-programming-books/books/free-programming-books-es/readme/README.md) ]
 
+## [Dec 04, 2026](/content/2026/12/04/README.md)
+
+### Go / Sistemas Operativos
+
+*   [Aprender Go: guía para programadores que ya saben programar](https://oshy.tech/blog/aprender-go/) - OshyTech (HTML)
+
 ## [Dec 01, 2026](/content/2026/12/01/README.md)
 
 ### 1 - Agnósticos / Misceláneos

@@ -194,6 +194,7 @@ A curated list of awesome PlayCanvas assets, resources, and more.
 
 ### Messenger Games
 
+*   [Bitmoji Party](https://www.snapchat.com/lens/1a8ad04e1c6a48ea9838eb770ff72988) - Multiplayer party games on Snapchat.
 *   [GameWave](https://apps.apple.com/us/app/gamewave-games-for-imessage/id1506797690) - Multiplayer games for iMessage.
 
 ### YouTube Playables

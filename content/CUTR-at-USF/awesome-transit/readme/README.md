@@ -288,6 +288,7 @@ Converters from various static schedule formats to and from GTFS.
 #### GTFS Timetable Publishing Tools
 
 *   [GTFS-to-HTML](https://gtfstohtml.com) - Generate human-readable timetables in HTML or PDF format directly from GTFS.
+*   [PTD GTFS Schedules](https://wordpress.org/plugins/ptd-gtfs-schedules/) - Open source WordPress plugin that imports a GTFS feed and publishes line lists and line pages with simplified route diagrams, stop times and departure boards.
 *   [Timetable Kit (⭐54)](https://github.com/neroden/timetable_kit) - An open source Python 3.10 module and scripts depending on [GTFS Kit (⭐122)](https://github.com/mrcagney/gtfs_kit), designed to create complex printed/PDF timetables with flexible layouts. Currently only working out of the box for Amtrak's GTFS, but under active development.
 *   [TimeTablePublisher (TTPUB) (⭐27)](https://github.com/OpenTransitTools/ttpub) - A web publishing system developed by TriMet that allows a transit agency to examine, modify, and transform raw scheduling data into easy-to-read timetables for customer information purposes
 
@@ -327,6 +328,7 @@ Converters from various static schedule formats to and from GTFS.
 *   [GTFS-realtime Alerts Producer Web Application (⭐2)](https://github.com/OneBusAway/onebusaway-service-alerts) - A Java-based web application for producing GTFS-realtime Service Alerts.
 *   [GTFS-realtime TripUpdates & VehiclePositions Producer Demo (⭐11)](https://github.com/OneBusAway/onebusaway-gtfs-realtime-trip-updates-producer-demo/wiki) - A Java-based demo project for producing GTFS-realtime TripUpdates (estimated arrivals) and Vehicle Positions.
 *   [GTFS-realtime Vehicle Positions Consumer/Visualizer Demo (⭐67)](https://github.com/OneBusAway/onebusaway-gtfs-realtime-visualizer) - A Java-based demo project for consuming a GTFS-realtime Vehicle Positions feed and displaying this info on a map.
+*   [subwaytop (⭐2)](https://github.com/ArkaKhorchidian/subwaytop) - Python terminal app that decodes the NYC Subway GTFS-realtime feeds to show every train live on a map, with station departure boards and service alerts.
 
 #### GTFS Realtime Validators
 
@@ -515,6 +517,7 @@ Apps people use when taking transit.
 *   [Instabus (⭐75)](https://github.com/luqmaan/instabus) - Realtime map of Austin's (CapMetro) public transit. Has no server/backend dependency at all and runs completely on GitHub pages. No longer maintained; the instabus.org domain no longer points at the project.
 *   [Is SEPTA Fucked?](https://www.isseptafucked.com/) - Status dashboard for SEPTA (Philadelphia) showing whether Regional Rail, Metro, and bus service is currently disrupted.
 *   [Is Metro Burning?](https://ismetroburning.com/) - Similar at-a-glance status board for WMATA (D.C. Metro).
+*   [Netnou (⭐2)](https://github.com/xiidoz/netnou) - Live map for realtime feeds without vehicle positions: places every vehicle by its timetable and GTFS-RT delay, on routes it computes from OpenStreetMap. One container runs all of Germany (1.9 million trips, 250,000 stations) at [öpnv.live](https://xn--pnv-rna.live).
 *   [OpenTripPlanner Client GWT (⭐12)](https://github.com/mecatran/OpenTripPlanner-client-gwt) - A Google Web Toolkit-based web interface for OpenTripPlanner
 *   [OpenTripPlanner.js (⭐19)](https://github.com/conveyal/otp.js) - A Javascript-based client for OpenTripPlanner (no longer under development)
 *   [OTP-UI React Component Library (⭐74)](https://github.com/opentripplanner/otp-ui) - React Javascript component library, which can be used to build trip planner webapps. See the [Storybook](http://www.opentripplanner.org/otp-ui) for a demo.
@@ -551,6 +554,9 @@ Apps people use when taking transit.
 *   [Amtraker](https://amtraker.com/) - Live tracker for Amtrak trains across the US, with route maps and station ETAs.
 *   [Bus RT Insights](https://busrtinsights.com) - Web-based transit analytics platform that turns GTFS and GTFS-Realtime data into automated KPIs, service delivery analysis, load profiles, and interactive maps and dashboards for any agency that has GTFS and GTFS-RT publicly available.
 *   [haltestelle.net](https://haltestelle.net) - Live departure boards for every stop in Germany's VRR and VRS transit networks (Rhine-Ruhr / Rhine-Sieg, NRW), powered by the TRIAS realtime interface. Also shows live vehicle positions along each line and real-time elevator/escalator status — runs entirely in the browser, no app needed.
+*   [WoW Train (glosx.app)](https://glosx.app/) - Free train trip planner for Europe and Japan in 5 languages. Publishes open-data timetable tables (first/last train, direct trains per day, fastest journey, CSV download) built from official GTFS feeds: [Switzerland](https://glosx.app/swiss-trains/) (SBB), [Austria](https://glosx.app/austria-trains/) (ÖBB), [Norway](https://glosx.app/norway-trains/) (Entur), [Sweden](https://glosx.app/sweden-trains/) (Trafiklab) and [Finland](https://glosx.app/finland-trains/) (Digitraffic), plus live Swiss departures via OJP 2.0.
+*   [sametrain.eu](https://sametrain.eu/en/index.html) - Daily comparison of the fares different European railway ticket sellers (DB, ÖBB, SBB, ČD, PKP Intercity, Trenitalia, Eurostar, Omio, …) charge for the same train, per route and booking lead time. Raw data as CSV under CC BY 4.0 ([Zenodo](https://doi.org/10.5281/zenodo.23669337)).
+*   [Robotaxis](https://robotaxis.fyi) - Directory of robotaxi services by city: operating status, service area, airports and booking apps, with every fact cited to a public source. Also offers a free REST API and MCP endpoint.
 *   [Punkto](https://punkto.sk/) - Timetables and journey planner for public transport in Slovakia: city transit in 51 towns, ŽSR trains and regional buses, with departure boards for every stop and station, direct connections between towns and fares. Web app and iOS app.
 
 #### Native Apps (open source)
@@ -604,6 +610,7 @@ Experimental and production transit hardware.
 #### GTFS Based Visualizations
 
 *   [All Transit](https://all-transit.com) - Interactive GTFS route and schedule animation (for U.S. cities) using Mapbox GL JS, Deck.gl and Transitland. Github repository [here (⭐27)](https://github.com/kylebarron/all-transit).
+*   [Atlas](https://www.transitatlas.fyi/?utm_source=awesome-transit) - Web map of scheduled transit frequency across US and Canadian agencies on one map, built from GTFS.
 *   [À portée de tram](https://tram.camilleroux.com/) - Interactive travel-time maps for 25 cities in France, Belgium and Canada: pick a departure and the city is colored by travel time by tram and metro (optionally bus), with isochrones and a detailed itinerary. Times are computed from GTFS timetables (median ride times, waits from headways, branch-aware waits, published transfer times). Open-source [on GitHub (⭐16)](https://github.com/camilleroux/montpellier-temps-transport).
 *   [BusGraphs Access Analyzer](https://gitlab.com/publictransitanalytics-pub/readme) - Web application for measuring the access provided by real and hypothetical fixed-route public transit networks, and visualizing and decomposing this access in variety of ways.
 *   [fastest-bus-analysis-in-the-west (⭐25)](https://github.com/vta/fastest-bus-analysis-in-the-west) - A python Pandas script that combines Ridership/APC, Swiftly speed and dwell data, bus stop inventory, GTFS, and geospatial shapes to create a stop by stop, route by route, time grouping filterable dataset for cross-analyses.  The dataset is then visualized in [Tableau](https://public.tableau.com/profile/vivek7797#!/vizhome/stopsandspeedanalyses/Story1) to help VTA Planners find places to make bus and rail network faster and more reliable through speedups methods like stop consolidation and dedicated lanes.
@@ -713,6 +720,8 @@ Tools for transit agencies.  See also [GTFS Data Collection and Maintenance Tool
 *   [RideSheet](https://docs.ridesheet.org) – A simple, spreadsheet-based tool for small demand-responsive transportation (DRT) services.
 *   Route Trends ([webapp](https://metrotransitmn.shinyapps.io/route-trends/), [GitHub (⭐16)](https://github.com/metrotransit/route-trends)) - An R Shiny app to ingest ridership time series, and return seasonal, trend, and residual components according to [STL methodology](https://otexts.com/fpp2/stl.html) and forecasts including uncertainty based on those components.  Sponsored by [Metro Transit](https://www.metrotransit.org/) (Minneapolis-St. Paul).
 *   [TBEST](https://tbest.org/) - TBEST (Transit Boardings Estimation and Simulation Tool) is an effort to develop a multi-faceted GIS-based modeling, planning and analysis tool which integrates socio-economic, land use, and transit network data into a platform for scenario-based transit ridership estimation and analysis. Funded by the Florida Department of Transportation. Free to use but not open-source.
+*   [RideSheet](https://docs.ridesheet.org) – A simple, spreadsheet-based tool for small demand-responsive transportation (DRT) services.
+*   [commute-corridor-matcher (⭐0)](https://github.com/Mitvia/commute-corridor-matcher) - Pure TypeScript corridor matching, route detour calculation, and Scope 3 employee commute emissions analyzer. ([Website](https://mitvia.com))
 *   [TransAM](\[http://camsys.software/products/transam]\(https://github.com/camsys/transam_core\)) - An open-source asset management platform for public transportation agencies.
 *   [Veodyn (⭐13)](https://github.com/veodyn/veodyn-ce) - An open-source, self-hosted data platform for transit agencies: connectors for GTFS, GTFS Realtime, GBFS, TMDD and NTCIP 1203 feeds, historical capture into ClickHouse, a SQL editor, dashboards, a data catalog, and publishing of GBFS and GTFS Realtime feeds. [Documentation](https://docs.veodyn.com) and [live demo](https://demo.veodyn.com).
 
@@ -741,6 +750,8 @@ Places to ask questions and find other community resources.
 ### Research and Commentary
 
 Blog posts, and reports related to open transit data.
+
+*   [Airport-to-City-Centre Access Index](https://mubboo.flights/research/airport-city-access-index) - Source-linked CSV and methodology for published public transport times and fares in a 60-city panel (September 2026 snapshot), with CC BY 4.0 data, documented missing values and fixed city-centre endpoints.
 
 #### Blog posts
 

@@ -17,6 +17,7 @@
 ### Other / [Other](#other-1)
 
 *   [AI Guard](https://getaiguard.dev) — ESLint plugin and CLI for problems common in AI-generated JavaScript and TypeScript, such as floating promises, empty catch blocks, hardcoded secrets, SQL built from strings, routes without auth middleware, placeholder implementations and tests that cannot fail. Also reports changes that weaken checks, such as skipped tests or lowered coverage, and outputs SARIF for GitHub Code Scanning. Rules also run in Oxlint.
+*   [Skylos](https://skylos.dev) — Open-source PR gate that checks what AI coding agents changed before merge: deleted or skipped tests, packages that do not exist, security bugs, secrets, vulnerable dependencies, quality regressions and dead code. Deepest in Python, TypeScript/JavaScript and Java. Go, PHP and Dart get dead-code and security checks. Checks GitHub Actions, GitLab CI and Dockerfiles too. Runs locally without an account. GitHub Action, agent hooks for Claude Code, Codex and Cursor, VS Code extension and MCP server.
 *   **foodcritic** :warning: — A lint tool that checks Chef cookbooks for common problems.
 
 ### Multiple languages / [Other](#other-1)
@@ -53,7 +54,7 @@
 
 ### More collections / [Other](#other-1)
 
-*   [Dev Quality Gates (⭐391)](https://github.com/mokevnin/dev-quality-gates) — An opinionated list of quality gates for a dozen languages, CI, infrastructure and git workflows, with one recommended tool per job and its limits
+*   [Dev Quality Gates (⭐423)](https://github.com/mokevnin/dev-quality-gates) — An opinionated list of quality gates for a dozen languages, CI, infrastructure and git workflows, with one recommended tool per job and its limits
 
 ## [Nov 16 - Nov 22, 2026](/content/2026/46/README.md)
 
@@ -108,7 +109,7 @@
 ### Other / [Other](#other-1)
 
 *   [compose-lint](https://tmatens.github.io/compose-lint/) — Security linter for Docker Compose files. Checks compose.yaml against 27 rules taken from the OWASP Docker Security Cheat Sheet and the CIS Docker Benchmark: mounted Docker socket, privileged mode, missing no-new-privileges, extra capabilities, writable root filesystem, ports bound to all interfaces, credentials in environment variables, unpinned images. Each finding says how to fix it and which runtime error the fix can cause. JSON and SARIF output, a GitHub Action, and a dry-run auto-fix.
-*   [GitStats (⭐99)](https://github.com/shenxianpeng/gitstats) — Generates a static HTML report from a Git repository's history: activity, authors, code ownership, hotspots and bus factor, file churn, tags and lines of code over time. It also counts the commits that name an AI coding assistant (agent accounts, Co-authored-by and Assisted-by lines). Works on any Git repository with only git and Python, writes JSON, compares several repositories, and runs as a GitHub Action.
+*   [GitStats (⭐100)](https://github.com/shenxianpeng/gitstats) — Generates a static HTML report from a Git repository's history: activity, authors, code ownership, hotspots and bus factor, file churn, tags and lines of code over time. It also counts the commits that name an AI coding assistant (agent accounts, Co-authored-by and Assisted-by lines). Works on any Git repository with only git and Python, writes JSON, compares several repositories, and runs as a GitHub Action.
 
 ## [Oct 12 - Oct 18, 2026](/content/2026/41/README.md)
 
@@ -382,12 +383,6 @@
 
 *   [axe-core](https://www.deque.com/axe/) — Accessibility engine for automated Web UI testing. Tests HTML against WCAG 2.0, 2.1, and 2.2 guidelines. Used by Google Lighthouse, Microsoft Accessibility Insights, and thousands of organizations worldwide.
 *   [Pa11y](https://pa11y.org/) — Automated accessibility testing tool that runs HTML CodeSniffer or axe-core from the command line. Supports CI/CD integration, multiple reporters, and testing against WCAG 2.1 AA standards.
-
-## [Mar 09 - Mar 15, 2026](/content/2026/10/README.md)
-
-### Multiple languages / [Other](#other-1)
-
-*   [Skylos (⭐958)](https://github.com/duriantaco/skylos) — Dead code detection, security scanning, secrets detection, and code quality analysis for Python, TypeScript, and Go. Framework-aware analysis with 98% recall. Includes CI/CD GitHub Action, VS Code extension, and MCP server for AI agent integration.
 
 ## [Mar 02 - Mar 08, 2026](/content/2026/9/README.md)
 

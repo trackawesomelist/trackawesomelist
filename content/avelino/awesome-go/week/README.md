@@ -20,7 +20,12 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [geometry (⭐4)](https://github.com/gravitton/geometry) - Generic, cross-platform deterministic 2D geometry: shapes, paths, collisions and raycasts.
 *   [go-sdl3 (⭐158)](https://github.com/Zyko0/go-sdl3) - Go bindings for [SDL3](https://www.libsdl.org/).
+*   [gravitton/grid (⭐5)](https://github.com/gravitton/grid) - Generic 2D grids: rectangular, isometric and hexagonal, with sight and pathfinding.
 *   [hexagon (⭐9)](https://github.com/gravitton/hexagon) - Hexagonal grid math: coordinates, ranges, lines and field of view.
+
+### Security
+
+*   [y509 (⭐42)](https://github.com/dyokto/y509) - TUI for X.509 certificate chains that reports whether a chain verifies and, separately, whether a server served it correctly.
 
 ### Utility/Miscellaneous
 
@@ -544,7 +549,6 @@ A curated list of awesome Go frameworks, libraries and software
 ### Security
 
 *   [mist (⭐2)](https://github.com/iSerganov/mist) - Asymmetric-key audio steganography library that hides encrypted messages inside compressed audio using X25519 and ChaCha20-Poly1305.
-*   [y509 (⭐42)](https://github.com/kanywst/y509) - TUI for X.509 certificate chains that reports whether a chain verifies and, separately, whether a server served it correctly.
 
 ## [Sep 07 - Sep 13, 2026](/content/2026/36/README.md)
 
@@ -5337,7 +5341,7 @@ A curated list of awesome Go frameworks, libraries and software
 *   [go-imap (⭐2.4k)](https://github.com/emersion/go-imap) - IMAP library for clients and servers.
 *   [go-message (⭐460)](https://github.com/emersion/go-message) - Streaming library for the Internet Message Format and mail messages.
 *   [go-premailer (⭐209)](https://github.com/vanng822/go-premailer) - Inline styling for HTML mail in Go.
-*   [go-simple-mail (⭐700)](https://github.com/xhit/go-simple-mail) - Very simple package to send emails with SMTP Keep Alive and two timeouts: Connect and Send.
+*   [go-simple-mail (⭐699)](https://github.com/xhit/go-simple-mail) - Very simple package to send emails with SMTP Keep Alive and two timeouts: Connect and Send.
 *   [Hectane (⭐226)](https://github.com/hectane/hectane) - Lightweight SMTP client providing an HTTP API.
 *   [hermes (⭐3k)](https://github.com/matcornic/hermes) - Golang package that generates clean, responsive HTML e-mails.
 *   [mailchain (⭐139)](https://github.com/mailchain/mailchain) - Send encrypted emails to blockchain addresses written in Go.

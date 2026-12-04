@@ -81,6 +81,7 @@ To get your pull request accepted, your link must follow these rules:
 *   :free: [2D Cartoon Mobile Game UI Pack](https://graphicburger.com/mobile-game-gui/) - cartoon user interface asset pack. It comes as a layered psd file.
 *   :free: [3DTexel](https://3dtexel.com/free-library/) - 1,600+ handmade CC0 assets: seamless PBR materials (incl. stylized), HDRIs, decals, 3D models and IES lights. A free account may be required for some downloads.
 *   :free: [420 Pixel Art Icons for RPGs](https://7soul1.deviantart.com/art/420-Pixel-Art-Icons-for-RPG-129892453) - Set of 420 RPG icons, free for commercial use.
+*   :money\_with\_wings: [AFTERGRID](https://pulsar-assets.itch.io/aftergrid) - Cyberpunk HUD controls and six animated instrument loops. Includes a free radar sprite sheet and a Godot 4 sample.
 *   :free: [Blender 3D models](https://www.blender-models.com/) - 3D models, particle systems/effects
 *   :free: [CC0 Materials](https://cc0materials.com) - Free CC0 PBR textures for game environments, up to 4K with OpenGL and DirectX normal maps for Unity, Unreal and Godot.
 *   :money\_with\_wings: [CGTextures](https://www.textures.com) - A large collection of textures.
@@ -244,6 +245,7 @@ To get your pull request accepted, your link must follow these rules:
 #### Modeling
 
 *   :moneybag: [3ds Max](https://www.autodesk.com/products/3ds-max/overview)
+*   :money\_with\_wings: [Almighty](https://almighty.you/) - Browser AI 3D game asset generator (textured GLB, Draco Compact GLB, Mixamo-ready FBX with embedded textures, and STL) plus free local 3D file tools (GLB/FBX/OBJ/STL/USDZ/VRM converter, Draco compressor, and Mixamo animation merger).
 *   :tada: [Blender](https://www.blender.org/) - The free software and open-source 3D grate of the world
 *   :money\_with\_wings: [Daz 3D](https://www.daz3d.com/) - A 3D software allows you to easily create custom scenes and characters in seconds.
 *   :tada: [Inca](https://incacad.com) - Free, open-source 3D modeling, animation and rendering app that works like Maya 2020, with OBJ, FBX, glTF and STL import.
@@ -357,6 +359,7 @@ To get your pull request accepted, your link must follow these rules:
 *   :tada: [Kivy](https://kivy.org) - Cross platform Python framework for creating apps and games for Linux, Windows, OS X, Android and iOS
 *   :tada: [KogGE](https://korge.org) - Modern Multiplatform Game Engine for Kotlin. Write games for the JVM, JavaScript, Android and iOS in no time using Kotlin.
 *   :money\_with\_wings: [Leadwerks](https://www.leadwerks.com/) - Easy-to-learn game engine for 3D and VR.
+*   :free: [LGUI (⭐183)](https://github.com/LumioGames/LGUI) - Source-available (PolyForm Shield 1.0.0, free for commercial games) cross-engine game UI framework for AI coding agents: author FairyGUI screens and TypeScript MVC in the browser with headless tests and screenshot verification, then export to Unity.
 *   :tada: [LibGDX](https://libgdx.com/) - Powerful (totally free) library for Java, code once and run the game on desktop, Android, Web, and iOS.
 *   :tada: [LimeJS](https://www.limejs.com/) - HTML5 game framework for building fast, native-experience games for all modern touchscreens and
 *   :tada: [LITIengine](https://litiengine.com/) - 2D Java Game Engine. It provides all the infrastructure to create tile based 2D games with plain java
@@ -438,7 +441,9 @@ To get your pull request accepted, your link must follow these rules:
 *   :money\_with\_wings: [3DLoom](https://3dloom.com) - Image or text to textured 3D game assets, exported as GLB, FBX, OBJ or USDZ, with a low-poly mode for props. 20 free credits on sign-up and no subscription; the GLB, OBJ and FBX converters are free and need no account.
 *   :tada: [AI Art Engine (⭐292)](https://github.com/Justin-sky/ai-art-engine) - Node-based AI game asset studio for generating and refining sprites, Spine 2D/DragonBones/Live2D rigs, 3D models, PBR materials, shaders and SFX, with MCP agent control and Unity/Godot/Cocos export.
 *   :tada: [AI Game Developer (⭐4.7k)](https://github.com/IvanMurzak/Unity-MCP) - `Unity Editor` and `Unity Runtime` AI integration. Unit Test, Coding, C# Roslyn, Reflection, Assets. Helps to create games with AI. And helps to run AI logic during gameplay.
+*   :money\_with\_wings: [AI Game Makers](https://aigamemakers.com) - Turns a one-line prompt into a playable Roblox game, with a .rbxlx export in about 35 minutes. Free to try, with paid plans.
 *   :moneybag: [Buildaloo](https://buildaloo.com/?utm_source=magictools\&utm_medium=directory) - AI game maker for kids 5–12: a kid says a game idea out loud and plays the game in the browser. Parent account, no ads, no stranger chat.
+*   :moneybag: [Chunkyard](https://chunkyard.net/) - Game engine that connects to your Claude or Codex subscription to make top-down 2D games faster. Exports to Windows, macOS, Linux and the web, or publishes free to play.chunkyard.net.
 *   :money\_with\_wings: [Claude Game Studio](https://claudegamestudio.com/) - Claude Code plugin for making browser games: 10 tested genre starters, 123 models, 43 materials, 13 skies, and skills to design, build, playtest and fix. The kit is $29 a year; the pixel art maker, game idea generator and design document template on the site are free.
 *   :money\_with\_wings: [Coplay](https://coplay.dev?ref=github\&utm_source=magictools) - AI Copilot for Unity
 *   :money\_with\_wings: [Flockbay](https://flockbay.com/?utm_source=magictools\&utm_medium=directory\&utm_campaign=listing) - Free AI game maker built on Godot: a desktop app where an AI agent builds and playtests a Godot 4 project on your disk, on free hosted AI, your own Claude or ChatGPT account, or your own agent over MCP. Optional paid plans add hosted AI usage.
@@ -486,6 +491,7 @@ To get your pull request accepted, your link must follow these rules:
 *   :free: [Overture Free Game Music Sampler](https://csaf.itch.io/free-game-music-sampler) - 68 game music tracks from 34 albums (fantasy, retro, horror, science fiction, cozy) as OGG, 67 of them with loop points in the file, plus the MIDI source of every track; royalty free for commercial use, no credit required. Composed by code written with an AI assistant, no AI audio models.
 *   :free: [PacDV](https://www.pacdv.com/sounds/index.html) - royalty free sounds collection.
 *   :free: [PulseLite UI SFX](https://bigshadex.itch.io/pulselite-ui-sfx-free) - 20 free UI sounds (clicks, hovers, confirms, errors, rewards) in WAV/OGG, procedurally synthesized with no samples or AI audio models, sounds CC BY 4.0, plus an optional Godot 4 drop-in script (MIT).
+*   :free: [Purple Maple Anime Game BGM](https://bgm.ai-purplemaple.com/) - 60 seamless-loop anime and JRPG game BGM tracks across 10 genres in 48 kHz OGG (-16 LUFS); 40 CC0 1.0 (no credit required) and 20 CC BY 4.0, free for commercial use with no signup. Created with open-source ACE-Step 1.5 and bar-aligned with equal-power crossfades for click-free looping.
 *   :money\_with\_wings: [RFTracks](https://rftracks.com/use-cases/gaming) - Royalty free music for games made with AI tools, filterable by mood, genre and tempo, MP3 downloads; free for commercial games with a credit link to RFTracks, paid plans without credit.
 *   :free: [SFXMint](https://sfxmint.com/) - CC0 game and UI sound effects in WAV/MP3; AI-generated or procedurally synthesized, with no signup required for library downloads.
 *   :free: [SoundBible.com](https://soundbible.com/) - Royalty-free, searchable archive of sound effects under various licenses.
@@ -553,6 +559,7 @@ To get your pull request accepted, your link must follow these rules:
 *   [Polygon](https://www.polygon.com/)
 *   [Real-Time Rendering](https://www.realtimerendering.com/)
 *   [TIGSource](https://www.tigsource.com/)
+*   [Tripo 3D Games](https://www.tripo3d.ai/3d-games) - Free 3D browser games, 113 in 14 genres, made with AI game makers and coding agents; some game pages list the AI-generated 3D models they use. No download or sign-up.
 *   [WTF Games](https://wtfgames.io/) - Free HTML5 games playable directly in the browser without downloads or registration.
 
 ### Books
@@ -618,6 +625,7 @@ To get your pull request accepted, your link must follow these rules:
 *   :money\_with\_wings: [HacknPlan](https://hacknplan.com/) - Project management for game developers
 *   :money\_with\_wings: [IMS Creators](https://ims.cr5.space/) - Game Design driven Project Management Tool
 *   :free: [Indiely](https://getindiely.com/) - Browser tools for Steam store page analysis, capsule artwork preparation, and launch checklists.
+*   :money\_with\_wings: [Kanbanq](https://www.kanbanq.app/) - Kanban board for game dev teams with cycles, Tasks for later, 3D model and audio previews on cards, and an AI assistant.
 *   :free: [Manalens Tools](https://manalens.dev/tools?utm_source=magictools\&utm_medium=referral\&utm_campaign=directory) - 80+ free, no-login browser tools for Steam and itch.io devs: Steam page grader, capsule maker and preview, UTM link builder, sales estimator, regional pricing, sale calendar, Next Fest prep, and wishlist calculators.
 *   :free: [Overheard Calendar](https://getoverheard.com/calendar/) - Submission deadlines for indie game festivals, showcases, awards, Steam events and funds, each checked on the organiser's page
 *   :money\_with\_wings: [Questlog](https://www.questlog.build) - Project management for game developers with built-in GDD editor

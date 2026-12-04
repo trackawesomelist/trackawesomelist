@@ -6,6 +6,12 @@ A curated list of awesome PlayCanvas assets, resources, and more.
 
 [ Daily / [Weekly](/content/playcanvas/awesome-playcanvas/week/README.md) / [Overview](/content/playcanvas/awesome-playcanvas/readme/README.md) ]
 
+## [Dec 04, 2026](/content/2026/12/04/README.md)
+
+### Games / Messenger Games
+
+*   [Bitmoji Party](https://www.snapchat.com/lens/1a8ad04e1c6a48ea9838eb770ff72988) - Multiplayer party games on Snapchat.
+
 ## [Dec 03, 2026](/content/2026/12/03/README.md)
 
 ### Games / Browser Games
