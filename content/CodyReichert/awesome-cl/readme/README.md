@@ -238,6 +238,7 @@ sellers who aren't evil for physical resources.
 *   [Autolith (⭐613)](https://github.com/lambda-symbolics/autolith) - a live, self-modifying Common Lisp agent.
     *   <https://autolith.rocks/>
 *   [nodecode (⭐287)](https://github.com/nodecode-ai/nodecode) - a living agent organism in Lisp. It becomes yours and evolves over time. MIT.
+    *   <https://nodecode.ai/>
 
 ## Around the OpenAI API
 
@@ -267,7 +268,7 @@ Work In Progress:
 
 ## Machine Learning
 
-*   [MGL (⭐654)](https://github.com/melisgl/mgl) - a machine learning library for backpropagation neural networks, boltzmann machines, gaussian processes and more. [MIT][200].
+*   [MGL (⭐651)](https://github.com/melisgl/mgl) - a machine learning library for backpropagation neural networks, boltzmann machines, gaussian processes and more. [MIT][200].
     *   some parts originally contributed by Ravenpack International.
     *   used by its [author](https://github.com/melisgl) to [win (⭐128)](https://github.com/melisgl/higgsml) the Higgs Boson Machine Learning Challenge.
     *   more about the author: he also won the Google [AI Challenge](https://en.wikipedia.org/wiki/AI_Challenge) in 2010 using Common Lisp, but without MGL, as no machine learning was needed. A [related talk](https://www.youtube.com/watch?v=7sgERtZkycU) (59', 2013).
@@ -518,7 +519,7 @@ See also: cl-duckdb for fast parsing, [lisp-stat's data-frames `read-csv`](https
 
 *   👍 [jzon (⭐203)](https://github.com/Zulu-Inuoe/jzon/) - a correct, safe and fast JSON parser. [MIT][200].
     *   jzon is the only CL JSON library which correctly declines all invalid inputs per the official JSON test suite and accepts all valid inputs per that suite.
-    *   it doesn't crash on invalid input (jsown), doesn't choke on large datasets (Jonathan), and more.
+    *   it doesn't crash on invalid input (jsown), doesn't choke on large datasets nor has issues with floats (Jonathan), and more.
     *   "I believe jzon to be the superior choice and hope for it to become the new, true de-facto library in the world of JSON-in-CL once and for all."
 *   [shasht (⭐62)](https://github.com/yitzchak/shasht) -  Common Lisp JSON reading and writing for the Kzinti. [MIT][14].
     *   "Shasht is one of the two new libraries that I particularly like and is already in quicklisp. It is fast, it handles null correctly, it encodes CLOS objects, structures and hash-tables. It can also do incremental encoding." Sabra Crolleton.
@@ -549,8 +550,12 @@ and search for JSON RPC below.
 
 ## TOML
 
-*   [parcom/toml (⭐89)](https://github.com/fosskers/parcom) - An extension to `parcom` for simple, no-dependency TOML parsing.
 *   [clop (⭐25)](https://github.com/sheepduke/clop) - A 1.0-compliant TOML parser.
+*   [tomlet (⭐8)](https://github.com/fukamachi/tomlet/) - A TOML v1.0.0 parser for Common Lisp.
+    *   compared to clop: less dependencies (only cl-ppcre where clop depends on esrap, alexandria, parse-number, local-time, str, and cl-ppcre transitively); clop doesn't parse unicode codepoints beyond U+FFFF (as of 2026-11-30).
+*   [parcom/toml (⭐89)](https://github.com/fosskers/parcom) - An extension to `parcom` for simple, no-dependency TOML parsing.
+
+[Comparison of TOML parsers (⭐8)](https://github.com/fukamachi/tomlet/blob/main/TOML-LIBRARY-COMPARISON.md)
 
 ## XML
 
@@ -575,6 +580,10 @@ To read Excel files:
     *   "allow developers to handle complex spreadsheets with minimal code while maintaining memory efficiency for large datasets."
     *   full writing support.
     *   robust format detection.
+
+To read Docx files:
+
+*   [cl-docx (⭐1)](https://github.com/kagetora66/cl-docx/) - Simple Reader and Writer for docx files written in Common Lisp. Gpl3.0, 2026.
 
 ## YAML
 
@@ -942,7 +951,15 @@ AI-developed, new and experimental as of Oct, 2026:
 
 ## Other implementations
 
-Mainly for historical purposes. We don't list all implementations that have ever existed.
+*   [AmiLisp (⭐41)](https://github.com/mdbergmann/amilisp) - a compact, portable Common Lisp with native binaries for **macOS, Linux and Windows** as well as the Amiga family: AmigaOS 3+ (68020+) and MorphOS (PPC). A bytecode VM written in portable C, with an optional native JIT (arm64, m68k). [Apache2][89].
+    *   runs identically on all platforms: develop on macOS, Linux or Windows, run the same code (and the same compiled FASL files) on an Amiga.
+    *   loads ASDF and Quicklisp, runs libraries such as Alexandria, FSet, Sento, Drakma and Hunchentoot. CLOS, threads, sockets, FFI, SLY support.
+    *   native Amiga GUI and OS bindings (Intuition, ReAction, MUI, ARexx…), and ships with Clamacs, an Emacs-flavoured editor/IDE written in Common Lisp. Amiga and MorphOS binaries are [on Aminet](http://aminet.net/package/dev/lang/amilisp).
+    *   built with LLMs.
+
+And those implementations, which are rather dormant:
+
+(we don't aim at listing all implementations that have ever existed)
 
 *   [CMUCL](http://www.cons.org/cmucl/) - An implementation from Carnegie Mellon University. Public domain. SBCL is a fork of CMUCL.
 *   [GNU CLISP](http://www.clisp.org/) - A GNU implementation; contains a compiler and an interpreter. [Standard conformance][6]. [GNU GPL3][2]. They develop [on Gitlab](https://gitlab.com/gnu-clisp/clisp).
@@ -963,7 +980,7 @@ You can check the implementations' compatibility to common extensions here: [por
 *   [Eclector (⭐132)](https://github.com/s-expressionists/Eclector/) - A portable Common Lisp reader that is highly customizable, can recover from errors and can return concrete syntax trees.
     *   used in tools and libraries but still *under active development*
 *   [rewrite-cl (⭐21)](https://github.com/atgreen/rewrite-cl) - Read, modify, and write Common Lisp source code while preserving whitespace and comments. MIT. *Built with LLMs*.
-*   [cl-sourcery](https://sr.ht/~hajovonta/cl-sourcery/) - Intercepts all standard CL definition forms (defun, defmacro, defclass, defstruct, etc.) to capture and store the exact source as written — including whitespace, comments, and formatting. MIT. *Built with LLMs*.
+*   [cl-sourcery (⭐0)](https://github.com/hajovonta/cl-sourcery) - Intercepts all standard CL definition forms (defun, defmacro, defclass, defstruct, etc.) to capture and store the exact source as written — including whitespace, comments, and formatting. MIT. *Built with LLMs*.
 
 See also:
 
@@ -1054,7 +1071,6 @@ And also:
 ## Iteration
 
 *   ⭐ [iterate](https://common-lisp.net/project/iterate/) - An iteration construct for Common Lisp which is extensible and Lispier. [MIT][200].
-*   [Khazern (⭐22)](https://github.com/s-expressionists/Khazern) - An implementation of CL:LOOP that can be used in any CL implementation without replacing the core CL:LOOP, is extensible and has a "batteries included" extension system with many useful iteration constructs.
 *   [for](https://shinmera.github.io/for/) - A concise, lispy and extensible iteration macro. It is extensible and sensible, and unlike iterate it does not require code-walking and is easier to extend. [zlib][33].
 *   [series](https://series.sourceforge.net/) - Functional style without any runtime penalty at all. [MIT][200].
 *   [trivial-do (⭐23)](https://github.com/yitzchak/trivial-do/) -  Additional dolist style macros for Common Lisp. [MIT][200].
@@ -1067,6 +1083,14 @@ And also:
 *   [picl (⭐17)](https://github.com/anlsh/picl) - An (almost) complete port of Python's itertools package, complete with laziness where applicable, and not relying on cl-cont. [MIT][200].
 *   [gtwiwtg](https://cicadas.surf/cgit/colin/gtwiwtg.git/about/) - A lazy sequences library. Similar to 'series' but not as complete. However it has a 'modern' API with stuff like `take`, `filter`, `for`, `fold`, etc. that is easy to use.
 *   [gmap (⭐22)](https://github.com/slburson/misc-extensions) - A concise and extensible iteration facility that has the advantage of integrating well with FSet (see the Data Structures section), as it was written by the same author. In Quicklisp as part of `misc-extensions`. Public domain.
+
+`loop` related:
+
+*   [Khazern (⭐22)](https://github.com/s-expressionists/Khazern) - An implementation of CL:LOOP that can be used in any CL implementation without replacing the core CL:LOOP, is extensible and has a "batteries included" extension system with many useful iteration constructs.
+
+<!---->
+
+*   [loop-continue (⭐3)](https://github.com/Gleefre/loop-continue) - the well known "continue" keyword for loop, as well as `tag` and `go`. Supports multiple implementations. Apache2.0.
 
 ## Lambda shorthands
 
@@ -1490,6 +1514,7 @@ See also:
 ## Deployment
 
 *   👍 [deploy](https://shinmera.github.io/deploy) - A toolkit for binary deployment of Lisp applications, with extra support for foreign shared libraries. [zlib][33].
+    *   its companion [deploy-command-line](https://shinmera.com/docs/deploy-command-line/)a simple command line arguments handling system to quickly extend your program shipped with Deploy and provide a set of extra commands that users might find useful.
 *   [common-lisp-heroku-example (⭐5)](https://github.com/fstamour/common-lisp-heroku-example) -  Example of Common Lisp server on Heroku using Docker.
 *   [cube (⭐39)](https://github.com/xh4/cube) - Kubernetes client library for Common LISP generated from the Swagger specification. [MIT][200].
 *   [s2i-lisp (⭐30)](https://github.com/container-lisp/s2i-lisp) - Source-to-Image builder image based on CentOS or alternatively RHEL7 for building Common LISP images for OpenShift (and also Docker). It features an up-to-date SBCL with Quicklisp installation, SLIME or SLY integration and allows customization via environment variables. [Apache2][89]
@@ -1560,6 +1585,8 @@ out of the box availability for CL:
     *   user creation optionally with confirmation tokens (suitable for mailing to users),
 
 *   [mito-email-auth (⭐5)](https://github.com/40ants/mito-email-auth) - Helper to authenticate a website's users by sending them unique code by email.
+
+*   [anansi (⭐1)](https://github.com/Jach/anansi/) - Rate-limited function calls with special support for mitigating potential denial of service on web login forms. Unlicence.
 
 *   [cl-cas (⭐2)](https://github.com/fferrere/cl-cas) - A library to help [CAS authenticaton](https://en.wikipedia.org/wiki/Central_Authentication_Service) to Common Lisp web applications. Not in Quicklisp.
     *   [cas-middleware (⭐0)](https://github.com/fferrere/cas-middleware) - CAS authenticaton middleware for Caveman.
@@ -1648,7 +1675,7 @@ Parsing email addresses:
     Service (S3) and CloudFront service. [BSD][15].
 *   [north](https://shinmera.github.io/north) - The successor to the South (Simple OaUTH) library, implementing the full oAuth 1.0a protocol, both client and server sides. Using North you can easily become an oAuth provider or consumer. [zlib][33].
 *   [Ciao (⭐29)](https://github.com/kjinho/ciao) - an easy-to-use Common Lisp OAuth 2.0 client library. It is a port of the Racket OAuth 2.0 Client to Common Lisp. [LGPL3][9].
-*   [cl-oauth2](https://sr.ht/~hajovonta/cl-oauth2/) - OAuth 2.0 and OpenID Connect client library for Common Lisp. Supports authorization code (with PKCE), client credentials, device authorization, token refresh, JWT verification (RS256/ES256/HS256), OIDC discovery, and token caching. MIT.
+*   [cl-oauth2 (⭐0)](https://github.com/hajovonta/cl-oauth2/) - OAuth 2.0 and OpenID Connect client library for Common Lisp. Supports authorization code (with PKCE), client credentials, device authorization, token refresh, JWT verification (RS256/ES256/HS256), OIDC discovery, and token caching. MIT.
     *   *built with LLMs*
 *   [tooter](https://codeberg.org/shinmera/tooter) - a client library implementing the full v1 REST API protocol for Mastodon. [zlib][33].
 *   [cl-irc](https://www.common-lisp.net/project/cl-irc/) - An IRC client library. [Expat][14].
@@ -1886,6 +1913,8 @@ do better? We can always build a binary.*
     *   mouse support, 60fps rendering, deploy anywhere via SSH or TTYD.
 *   [uncursed (⭐45)](https://github.com/Plisp/uncursed) - cross-platform library for writing terminal interfaces with minimal dependencies. BSD\_3Clause.
     *   a higher-level buffered drawing abstraction and low-level utilities are provided.
+*   [charmed (⭐3)](https://github.com/parenworks/charmed) - Pure-Lisp ANSI terminal control library - no ncurses dependency. MIT.
+    *   colors, widgets (panel, scrollable list), boxes and rectangles, inputs and keys. Used for the [CLatter (⭐6)](https://github.com/glenneth1/CLatter) IRC client, the [gilt](https://github.com/glenneth1/gilt) Git TUI, and more.
 
 ## Shells, shells interfaces
 
@@ -2167,6 +2196,7 @@ See also:
 *   [testiere](https://cicadas.surf/cgit/colin/testiere.git/about/) - a testing utility where tests are included at the top of a `defun/t` form. They are run when you recompile your functions interactively. With mocking and stubbing support. [GPL3][2].
     *   [testiere-mode (⭐3)](https://github.com/dotemacs/testiere-mode.el) for Emacs, to hide and show the `#+testiere` section.
 *   [cl-hamcrest (⭐19)](https://github.com/40ants/cl-hamcrest) -  a set of [Hamcrest](https://hamcrest.org/) matchers that can be combined to create flexible expressions of intent. Helps make your unittests more readable by using  assertions such as `has-plist-entries`, `has-slots`, `has-length`, `contains`, `contains-in-any-order`, `has-all`… [BSD\_3Clause][15].
+*   [sunny-side (⭐2)](https://github.com/denzuko/sunny-side/) - A minimal pure-Lisp Gherkin engine -- parses .feature files and runs each Scenario as an ordinary FiveAM test. BSD\_3Clause.
 
 Editor utilities:
 
@@ -2266,7 +2296,7 @@ Common Lisp implementations have plenty of debugging tools. See: [Cookbook / deb
 *   [printv (⭐69)](https://github.com/danlentz/printv) -  A batteries-included tracing and debug-logging macro. [Apache2][89].
 *   [journal (⭐44)](https://github.com/melisgl/journal) - a library for logging, tracing, record-and-replay testing and persistence. MIT.
 *   [brake (⭐13)](https://github.com/varjagg/brake) -  An extended breakpoint facility for Common Lisp. [MIT][200].
-*   [cl-codegraph](https://sr.ht/~hajovonta/cl-codegraph/) - Automatic Knowledge Graph of Common Lisp code via live image introspection.
+*   [cl-codegraph (⭐0)](https://github.com/hajovonta/cl-codegraph) - Automatic Knowledge Graph of Common Lisp code via live image introspection.
     *   Given a package loaded in the SBCL image, builds and maintains a
         graph of its symbols, class hierarchies, method
         specializations, call relationships, and metadata — all without
@@ -2356,6 +2386,7 @@ File watching libraries:
 *   [cl-git](https://cl-git.russellsim.org/) - a CFFI interface to the libgit2 library. [LGPL3][9].
 *   [legit](https://shinmera.github.io/legit/) - an interface to the Git binary. [zlib][33].
 *   [git-api](https://codeberg.org/fourier/git-api) - Common Lisp library to access a git repository. It doesn't need git or libgit installed. [BSD][15].
+*   [ingot (⭐1)](https://github.com/genworks/ingot/) - Git in Common Lisp, repositories byte-for-byte the ones C Git makes, with no git binary and no subprocess. *Built with LLMs*. MIT.
 
 See also the [Lem editor's Git interface](https://lem-project.github.io/usage/usage/#version-control-with-lemlegit-git-experimental)!
 

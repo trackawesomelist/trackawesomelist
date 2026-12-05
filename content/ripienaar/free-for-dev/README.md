@@ -6,6 +6,12 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 [ Daily / [Weekly](/content/ripienaar/free-for-dev/week/README.md) / [Overview](/content/ripienaar/free-for-dev/readme/README.md) ]
 
+## [Dec 05, 2026](/content/2026/12/05/README.md)
+
+### Email
+
+*   [FlatInbox](https://flatinbox.com) - Free business email on your own domain: 500 emails sent and 5,000 received a month, 10 GB storage, unlimited team members, addresses and domains. No credit card required.
+
 ## [Dec 04, 2026](/content/2026/12/04/README.md)
 
 ### BaaS

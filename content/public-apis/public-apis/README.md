@@ -2,7 +2,7 @@
 
 A collective list of free APIs
 
-[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/public-apis/public-apis/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 public-apis/public-apis](https://github.com/public-apis/public-apis) · ⭐ 500K · 🏷️ Miscellaneous
+[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/public-apis/public-apis/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 public-apis/public-apis](https://github.com/public-apis/public-apis) · ⭐ 503K · 🏷️ Miscellaneous
 
 [ Daily / [Weekly](/content/public-apis/public-apis/week/README.md) / [Overview](/content/public-apis/public-apis/readme/README.md) ]
 
@@ -21,6 +21,92 @@ A collective list of free APIs
   Install: [Claude Code / Cursor](https://go.filestack.com/docs/plugins/filestack-claude-plugin/)
 
 
+- Name: [European Financial Data](https://eurofindata.com/docs/mcp)
+
+  Description: European listed-company financials from ESEF filings, short positions, insider trades and holdings
+
+  Auth: `apiKey`
+
+  Transport: `HTTP`
+
+  Install: –
+
+
+- Name: [iQuota](https://iquota.io/developers)
+
+  Description: Live availability, rates and direct booking at independent hotels and holiday rentals
+
+  Auth: No
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/io.iquota/hotels)
+
+
+- Name: [SLDX](https://api.sldx.com.br/homepage/mcp)
+
+  Description: MCP server for Brazilian B3 market data: stock quotes, dividends, fundamentals and funds
+
+  Auth: `apiKey`
+
+  Transport: `stdio`, `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/br.com.sldx/sldx) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=br.com.sldx/sldx)
+
+
+
+### Health
+
+- API: [TRTcompare](https://trtcompare.co/data)
+
+  Description: US online testosterone (TRT) clinic cash prices, first-year costs and public records
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Blockchain
+
+- API: [FreeRPC](https://freerpc.com)
+
+  Description: Free keyless RPC endpoints for Ethereum, Bitcoin, Solana and many other blockchains
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Business
+
+- API: [Deedz](https://www.deedz.fr/developpeurs)
+
+  Description: French company, director and trademark autocomplete with SIREN, SIRET, VAT number and activity
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [EInvoice Engine](https://einvoiceengine.com/docs/quickstart)
+
+  Description: Validate, parse, convert and create EU e-invoices (XRechnung, ZUGFeRD, Peppol, KSeF), free sandbox
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
 
 ### Calendar
 
@@ -36,6 +122,56 @@ A collective list of free APIs
 
 
 
+### Cryptocurrency
+
+- API: [Coinbell](https://coinbell.org/developers)
+
+  Description: Live USDT P2P rates in 28 currencies, crypto prices, funding, liquidations and whale transfers
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Development
+
+- API: [Cloudbrowser](https://cloudbrowser.tv/docs/api)
+
+  Description: Manage persistent Chrome browsers for agents with CDP connections, pause and fork
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+- API: [QRCode Alligator](https://qrcode-alligator.com/developers?utm_source=public-apis\&utm_medium=dev_directory\&utm_campaign=listings)
+
+  Description: Create dynamic QR codes and short links, change destinations after printing, read scan statistics
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+- API: [WhatsDownNow](https://whatsdownnow.com/developers)
+
+  Description: Live status for 280 apps, AI APIs and cloud services from official status pages plus HTTP checks
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
 ### Documents & Productivity
 
 - API: [Smart Image Enhancement](https://apilayer.com/developers/suite)
@@ -47,6 +183,17 @@ A collective list of free APIs
   HTTPS: Yes
 
   CORS: Unknown
+
+
+- API: [Webcite](https://webcite.co/api-docs)
+
+  Description: Parse documents to Markdown with OCR and verify claims against sources with citations
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
 
 
 
@@ -65,6 +212,17 @@ A collective list of free APIs
   : 
 
 
+- API: [SLDX](https://api.sldx.com.br/docs/)
+
+  Description: Brazilian B3 stock quotes, dividends, fundamentals, FIIs, investment funds and exchange rates
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
 - API: [Tax Data](https://apilayer.com/developers/suite)
 
   Description: Instant VAT number and tax validation across the globe
@@ -79,6 +237,123 @@ A collective list of free APIs
 
 
 
+### Food & Drink
+
+- API: [ClipParse](https://docs.clipparse.com/)
+
+  Description: Recipes with ingredients, quantities and steps from short-form videos (TikTok, Instagram)
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+
+### Geocoding
+
+- API: [GeoIPHub](https://help.geoiphub.com/docs/api?utm_source=public-apis\&utm_medium=directory\&utm_campaign=listings)
+
+  Description: IP geolocation, ASN, VPN/proxy/Tor detection, threat flags and a rules-based 0-100 fraud score
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+- API: [Which District India](https://which-district-india.at01.io/api/)
+
+  Description: Indian PIN codes to post offices, district and state; towns and villages to districts
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Jobs
+
+- API: [JobsGlitch](https://jobsglitch.com/developer)
+
+  Description: Over a million live jobs from employers' own hiring systems, filterable by skills, pay and seniority
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Machine Learning
+
+- API: [Autelica Capture QA](https://app.autelica.com/check/docs/api)
+
+  Description: Scores multi-camera robot-learning video per second as usable or unusable, with a free tier
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+- API: [TeamoRouter](https://teamorouter.com/docs)
+
+  Description: One API key for Claude, GPT, Gemini, DeepSeek and more via OpenAI and Anthropic-compatible APIs
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Open Data
+
+- API: [PetrolCast](https://petrolcast.com/developers)
+
+  Description: Official fuel prices by country, with history, forecasts and their accuracy record
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
+
+- API: [STK](https://stk-evidence.com/docs#rules)
+
+  Description: Which laws give each customer-service action to a person, per jurisdiction; signed, CC BY 4.0
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+
+### Patent
+
+- API: [NameCheck](https://getnamecheck.xyz/api/)
+
+  Description: Free US trademark search and YouTube handle check, no key required
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+
 ### Photography
 
 - API: [Image Upload](https://apilayer.com/developers/suite)
@@ -90,6 +365,98 @@ A collective list of free APIs
   HTTPS: Yes
 
   CORS: Unknown
+
+
+
+### Security
+
+- API: [CheckLeaked](https://checkleaked.cc/developers)
+
+  Description: Data-breach search by email, username, phone or domain, plus free k-anonymity password checks
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [MandateGuard](https://mandateguard.getingeniousai.com/openapi.json)
+
+  Description: Spending-policy layer for AI agents with signed mandate receipts
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
+
+
+### Social
+
+- API: [Groundsocial](https://groundsocial.dev/docs)
+
+  Description: Public posts, comments, profiles and search from 77 social and web platforms as JSON
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+- API: [Handles](https://handlesapi.com/docs)
+
+  Description: Public social data from X, Instagram, TikTok, YouTube, Telegram, Bluesky, Twitch, Kick and LinkedIn
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+
+### Sports & Fitness
+
+- API: [Korean League Standings](https://thesportswave.net/developers)
+
+  Description: Standings for KBO baseball, K League football, KBL/WKBL basketball and V-League volleyball
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Text Analysis
+
+- API: [SlopCheck](https://slopcheck.io/developers)
+
+  Description: Score an X (Twitter) post for slop: engagement bait and filler. 50 calls a day, no key
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Weather
+
+- API: [Meteosource](https://www.meteosource.com)
+
+  Description: Weather forecasts, alerts, 20 years of history and air quality for any location
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
 
 
 
@@ -4322,7 +4689,7 @@ A collective list of free APIs
 
 ### APILayer APIs
 
-- Name: [Git (⭐92k)](https://github.com/modelcontextprotocol/servers/tree/main/src/git)
+- Name: [Git (⭐93k)](https://github.com/modelcontextprotocol/servers/tree/main/src/git)
 
   Description: Read, search, diff, and commit to local Git repositories
 
@@ -11126,7 +11493,7 @@ A collective list of free APIs
   Install: [Cursor](https://cursor.directory/plugins/apilayer-mcp-adapter) · [Glama](https://glama.ai/mcp/connectors/com.apilayer.mcp/apilayer-mcp-adapter)
 
 
-- Name: [Filesystem (⭐92k)](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem)
+- Name: [Filesystem (⭐93k)](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem)
 
   Description: Read/write local files
 
@@ -16946,7 +17313,7 @@ A collective list of free APIs
   CORS: Unknown
 
 
-- API: [The Report of the Week (⭐65)](https://github.com/andyklimczak/TheReportOfTheWeek-API)
+- API: [The Report of the Week (⭐67)](https://github.com/andyklimczak/TheReportOfTheWeek-API)
 
   Description: Food & Drink Reviews
 
@@ -19599,7 +19966,7 @@ A collective list of free APIs
 
 ### Entertainment
 
-- API: [Corporate Buzz Words (⭐367)](https://github.com/sameerkumar18/corporate-bs-generator-api)
+- API: [Corporate Buzz Words (⭐368)](https://github.com/sameerkumar18/corporate-bs-generator-api)
 
   Description: REST API for Corporate Buzz Words
 
@@ -19613,7 +19980,7 @@ A collective list of free APIs
 
 ### Games & Comics
 
-- API: [GraphQL Pokemon (⭐202)](https://github.com/favware/graphql-pokemon)
+- API: [GraphQL Pokemon (⭐201)](https://github.com/favware/graphql-pokemon)
 
   Description: GraphQL powered Pokemon API. Supports generations 1 through 8
 
@@ -20936,7 +21303,7 @@ A collective list of free APIs
 
 ### Books
 
-- API: [PoetryDB (⭐664)](https://github.com/thundercomb/poetrydb#readme)
+- API: [PoetryDB (⭐666)](https://github.com/thundercomb/poetrydb#readme)
 
   Description: Enables you to get instant data from our vast poetry collection
 
@@ -20980,7 +21347,7 @@ A collective list of free APIs
 
 ### Music
 
-- API: [Gaana (⭐152)](https://github.com/cyberboysumanjay/GaanaAPI)
+- API: [Gaana (⭐153)](https://github.com/cyberboysumanjay/GaanaAPI)
 
   Description: API to retrieve song information from Gaana
 
@@ -21633,7 +22000,7 @@ A collective list of free APIs
   CORS: Yes
 
 
-- API: [PokéAPI (GraphQL) (⭐190)](https://github.com/mazipan/graphql-pokeapi)
+- API: [PokéAPI (GraphQL) (⭐191)](https://github.com/mazipan/graphql-pokeapi)
 
   Description: The Unofficial GraphQL for PokeAPI
 
@@ -22363,7 +22730,7 @@ A collective list of free APIs
   CORS: Yes
 
 
-- API: [Codex (⭐296)](https://github.com/Jaagrav/CodeX)
+- API: [Codex (⭐295)](https://github.com/Jaagrav/CodeX)
 
   Description: Online Compiler for Various Languages
 
@@ -22396,7 +22763,7 @@ A collective list of free APIs
   CORS: Unknown
 
 
-- API: [Sonar (⭐648)](https://github.com/Cgboal/SonarSearch)
+- API: [Sonar (⭐649)](https://github.com/Cgboal/SonarSearch)
 
   Description: Project Sonar DNS Enumeration API
 
@@ -23542,7 +23909,7 @@ A collective list of free APIs
   CORS: Unknown
 
 
-- API: [Yo Momma Jokes (⭐77)](https://github.com/beanboi7/yomomma-apiv2)
+- API: [Yo Momma Jokes (⭐76)](https://github.com/beanboi7/yomomma-apiv2)
 
   Description: REST API for Yo Momma Jokes
 
@@ -24031,7 +24398,7 @@ A collective list of free APIs
 
 ### Photography
 
-- API: [Readme typing SVG (⭐9.5k)](https://github.com/DenverCoder1/readme-typing-svg)
+- API: [Readme typing SVG (⭐9.6k)](https://github.com/DenverCoder1/readme-typing-svg)
 
   Description: Customizable typing and deleting text SVG
 
@@ -24190,7 +24557,7 @@ A collective list of free APIs
   CORS: Unknown
 
 
-- API: [npm Registry (⭐499)](https://github.com/npm/registry/blob/master/docs/REGISTRY-API.md)
+- API: [npm Registry (⭐498)](https://github.com/npm/registry/blob/master/docs/REGISTRY-API.md)
 
   Description: Query information about your favorite Node.js libraries programatically
 
@@ -24806,7 +25173,7 @@ A collective list of free APIs
 
 ### Cryptocurrency
 
-- API: [Indodax (⭐175)](https://github.com/btcid/indodax-official-api-docs)
+- API: [Indodax (⭐176)](https://github.com/btcid/indodax-official-api-docs)
 
   Description: Trade your Bitcoin and other assets with rupiah
 
@@ -25986,7 +26353,7 @@ A collective list of free APIs
   CORS: Yes
 
 
-- API: [IMDbOT (⭐181)](https://github.com/SpEcHiDe/IMDbOT)
+- API: [IMDbOT (⭐184)](https://github.com/SpEcHiDe/IMDbOT)
 
   Description: Unofficial IMDb Movie / Series Information
 
@@ -26683,7 +27050,7 @@ A collective list of free APIs
 
 ### Sports & Fitness
 
-- API: [Football Standings (⭐121)](https://github.com/azharimm/football-standings-api)
+- API: [Football Standings (⭐123)](https://github.com/azharimm/football-standings-api)
 
   Description: Display football standings e.g epl, la liga, serie a etc. The data is based on espn site
 
@@ -26879,7 +27246,7 @@ A collective list of free APIs
 
 ### URL Shorteners
 
-- API: [GoTiny (⭐23)](https://github.com/robvanbakel/gotiny-api)
+- API: [GoTiny (⭐24)](https://github.com/robvanbakel/gotiny-api)
 
   Description: A lightweight URL shortener, focused on ease-of-use for the developer and end-user
 
@@ -27174,7 +27541,7 @@ A collective list of free APIs
 
 ### Music
 
-- API: [JioSaavn (⭐471)](https://github.com/cyberboysumanjay/JioSaavnAPI)
+- API: [JioSaavn (⭐473)](https://github.com/cyberboysumanjay/JioSaavnAPI)
 
   Description: API to retrieve song information, album meta data and many more from JioSaavn
 
@@ -27460,7 +27827,7 @@ A collective list of free APIs
   CORS: No
 
 
-- API: [Steam (⭐652)](https://github.com/Revadike/InternalSteamWebAPI/wiki)
+- API: [Steam (⭐658)](https://github.com/Revadike/InternalSteamWebAPI/wiki)
 
   Description: Internal Steam Web API documentation
 
@@ -27474,7 +27841,7 @@ A collective list of free APIs
 
 ### Personality
 
-- API: [Stoicism Quote (⭐118)](https://github.com/tlcheah2/stoic-quote-lambda-public-api)
+- API: [Stoicism Quote (⭐119)](https://github.com/tlcheah2/stoic-quote-lambda-public-api)
 
   Description: Quotes about Stoicism
 
@@ -27674,7 +28041,7 @@ A collective list of free APIs
 
 ### Science & Math
 
-- API: [inspirehep.net (⭐60)](https://github.com/inspirehep/rest-api-doc)
+- API: [inspirehep.net (⭐62)](https://github.com/inspirehep/rest-api-doc)
 
   Description: High Energy Physics info. system
 
@@ -27786,7 +28153,7 @@ A collective list of free APIs
 
 ### Development
 
-- API: [Cloudflare Trace (⭐196)](https://github.com/fawazahmed0/cloudflare-trace-api)
+- API: [Cloudflare Trace (⭐197)](https://github.com/fawazahmed0/cloudflare-trace-api)
 
   Description: Get IP Address, Timestamp, User Agent, Country Code, IATA, HTTP Version, TLS/SSL Version & More
 
@@ -28020,7 +28387,7 @@ A collective list of free APIs
 
 ### Currency Exchange
 
-- API: [Currency-api (⭐93)](https://github.com/fawazahmed0/currency-api#readme)
+- API: [Currency-api (⭐95)](https://github.com/fawazahmed0/currency-api#readme)
 
   Description: Free Currency Exchange Rates API with 150+ Currencies & No Rate Limits
 
@@ -28969,7 +29336,7 @@ A collective list of free APIs
 
 ### Weather
 
-- API: [weather-api (⭐487)](https://github.com/robertoduessmann/weather-api)
+- API: [weather-api (⭐488)](https://github.com/robertoduessmann/weather-api)
 
   Description: A RESTful free API to check the weather
 
@@ -29001,7 +29368,7 @@ A collective list of free APIs
 
 ### Development
 
-- API: [jsDelivr (⭐250)](https://github.com/jsdelivr/data.jsdelivr.com)
+- API: [jsDelivr (⭐251)](https://github.com/jsdelivr/data.jsdelivr.com)
 
   Description: Package info and download stats on jsDelivr CDN
 
@@ -29595,7 +29962,7 @@ A collective list of free APIs
 
 ### Books
 
-- API: [Crossref Metadata Search (⭐805)](https://github.com/CrossRef/rest-api-doc)
+- API: [Crossref Metadata Search (⭐808)](https://github.com/CrossRef/rest-api-doc)
 
   Description: Books & Articles Metadata
 
@@ -29925,7 +30292,7 @@ A collective list of free APIs
 
 ### Geocoding
 
-- API: [Cartes.io (⭐128)](https://github.com/M-Media-Group/Cartes.io/wiki/API)
+- API: [Cartes.io (⭐129)](https://github.com/M-Media-Group/Cartes.io/wiki/API)
 
   Description: Create maps and markers for anything
 
@@ -30150,7 +30517,7 @@ A collective list of free APIs
 
 ### Security
 
-- API: [Intelligence X (⭐564)](https://github.com/IntelligenceX/SDK/blob/master/Intelligence%20X%20API.pdf)
+- API: [Intelligence X (⭐566)](https://github.com/IntelligenceX/SDK/blob/master/Intelligence%20X%20API.pdf)
 
   Description: Perform OSINT via Intelligence X
 
@@ -30495,7 +30862,7 @@ A collective list of free APIs
 
 ### Finance
 
-- API: [Real Time Finance (⭐119)](https://github.com/Real-time-finance/finance-websocket-API/)
+- API: [Real Time Finance (⭐120)](https://github.com/Real-time-finance/finance-websocket-API/)
 
   Description: Websocket API to access realtime stock data
 
@@ -31107,7 +31474,7 @@ A collective list of free APIs
 
 ### Personality
 
-- API: [Dictum (⭐195)](https://github.com/fisenkodv/dictum)
+- API: [Dictum (⭐196)](https://github.com/fisenkodv/dictum)
 
   Description: API to get access to the collection of the most inspiring expressions of mankind
 
@@ -31201,7 +31568,7 @@ A collective list of free APIs
 
 ### Transportation
 
-- API: [Transport for Berlin, Germany (⭐144)](https://github.com/derhuerst/vbb-rest/blob/3/docs/index.md)
+- API: [Transport for Berlin, Germany (⭐145)](https://github.com/derhuerst/vbb-rest/blob/3/docs/index.md)
 
   Description: Third-party VBB API
 
@@ -32917,7 +33284,7 @@ A collective list of free APIs
   CORS: Unknown
 
 
-- API: [Harvard Art Museums (⭐426)](https://github.com/harvardartmuseums/api-docs)
+- API: [Harvard Art Museums (⭐427)](https://github.com/harvardartmuseums/api-docs)
 
   Description: Art
 
@@ -34024,7 +34391,7 @@ A collective list of free APIs
   CORS: Yes
 
 
-- API: [Mexico (⭐110)](https://github.com/IcaliaLabs/sepomex)
+- API: [Mexico (⭐109)](https://github.com/IcaliaLabs/sepomex)
 
   Description: Mexico RESTful zip codes API
 
@@ -34501,7 +34868,7 @@ A collective list of free APIs
   CORS: Unknown
 
 
-- API: [The Old Reader (⭐203)](https://github.com/theoldreader/api)
+- API: [The Old Reader (⭐204)](https://github.com/theoldreader/api)
 
   Description: RSS reader
 
@@ -35616,7 +35983,7 @@ A collective list of free APIs
   CORS: Unknown
 
 
-- API: [Breaking Bad Quotes (⭐473)](https://github.com/shevabam/breaking-bad-quotes)
+- API: [Breaking Bad Quotes (⭐475)](https://github.com/shevabam/breaking-bad-quotes)
 
   Description: Some Breaking Bad quotes
 
@@ -35660,7 +36027,7 @@ A collective list of free APIs
   CORS: Unknown
 
 
-- API: [Ron Swanson Quotes (⭐309)](https://github.com/jamesseanwright/ron-swanson-quotes#ron-swanson-quotes-api)
+- API: [Ron Swanson Quotes (⭐310)](https://github.com/jamesseanwright/ron-swanson-quotes#ron-swanson-quotes-api)
 
   Description: Television
 
