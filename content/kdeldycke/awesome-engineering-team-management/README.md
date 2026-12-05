@@ -6,6 +6,34 @@
 
 [ Daily / [Weekly](/content/kdeldycke/awesome-engineering-team-management/week/README.md) / [Overview](/content/kdeldycke/awesome-engineering-team-management/readme/README.md) ]
 
+## [Dec 05, 2026](/content/2026/12/05/README.md)
+
+### Roles / Engineers
+
+*   “Maybe we're all 10x developers after all. But led by 0.1x managers.” — me, [2020-09-30](https://web.archive.org/web/20200930135619/https://twitter.com/kdeldycke/status/1311280334068219909)
+
+### Agile / Delivery
+
+*   [Waterfall](https://beza1e1.tuxen.de/waterfall.html) - The history of the methodology that everybody likes to laugh about. The 1970 paper it comes from warns that the one-pass sequence “is risky and invites failure”, then fixes it with iterations. The US Department of Defense made it a standard in 1985 anyway: “basically, they didn't read the second half of the paper”.
+*   “Maybe ERPs are the ultimate test of an agile culture. (…) Most ERP projects fail. (…) The reality requires the whole business to change: its processes, its workflows, its traditions. Therefore, only companies flexible enough can survive such deep transformations. Companies that are agile.” — me, [2020-02-05](https://news.ycombinator.com/item?id=22245212).
+
+### Training / Delivery
+
+*   “Bloomberg has full-time staff who focus solely on training other employees in Python. I thought all corporate training was done incidentally as needed by experts in the company, or through freelance contractors.” ([source](https://ehmatthes.com/blog/pycon_2022_highlights/)).
+
+### Communication / Writing
+
+*   “Stripe strongly encourages writing for its own sake. So much so that they run their own press.” ([source](https://news.ycombinator.com/item?id=39405305)).
+*   [If You're House Is Still Available, Send Me an Email: Personality Influences Reactions to Written Errors in Email Messages](https://doi.org/10.1371/journal.pone.0149885) - How readers judge a writer on typos and on grammar errors (“grammos”), each according to their own personality: “Less agreeable people were more sensitive to grammos, while more conscientious and less open people were sensitive to typos.”
+
+### Politics / Equity
+
+*   “Middle management is the solution for companies that don't know how to make people both autonomous and aligned to the business goals.” — me, 2016-03-17
+
+### Setbacks and Failures / Burnout
+
+*   [Accident of an Airbus A340-600 during an engine test before its delivery](https://bea.aero/fileadmin/documents/docspa/2007/f-cj071115/pdf/f-cj071115.pdf#page=26) - A case of the above, in an accident report (in French). The test ran without wheel chocks, on the four engines at once, and the aircraft hit a wall. In a context of permanent industrial and commercial pressure, the absence of a system to detect and correct the drifts of the ground tests favoured a test outside of the established procedures.
+
 ## [Aug 07, 2026](/content/2026/08/07/README.md)
 
 ### Engineering to Management Transition
@@ -212,7 +240,7 @@
 
 ### Engineering / Technology
 
-*   “Software development is more akin to the product design and development phase of industrial production than to the manufacturing.” ([source](https://accu.org/bookreviews/1998/kloss_1668/)) - This quote is from a review of [*Superdistribution - Objects as Property on the Electronic Frontier*](https://openlibrary.org/isbn/0201502089), in which the creator of Objective-C was advocating in the 90's for a new economic framework that rewards creation of components in proportion to their use. But software production is not like manufacturing of widgets in a factory. [A (software) object is not an (hardware) widget](https://x.com/kdeldycke/status/1697974273623675254).
+*   “Software development is more akin to the product design and development phase of industrial production than to the manufacturing.” ([source](https://accu.org/bookreviews/1998/kloss_1668/)) - This quote is from a review of [*Superdistribution - Objects as Property on the Electronic Frontier*](https://openlibrary.org/isbn/0201502089), in which the creator of Objective-C was advocating in the 90's for a new economic framework that rewards creation of components in proportion to their use. But software production is not like manufacturing of widgets in a factory. A (software) object is not an (hardware) widget.
 
 ## [Jun 16, 2023](/content/2023/06/16/README.md)
 
@@ -424,7 +452,7 @@
 
 ### Cognitive Tools / Collections
 
-*   [Awesome Concepts (⭐624)](https://github.com/lukasz-madon/awesome-concepts) - Laws, principles, mental models and cognitive biases.
+*   [Awesome Concepts (⭐646)](https://github.com/lukasz-madon/awesome-concepts) - Laws, principles, mental models and cognitive biases.
 
 ## [Sep 27, 2021](/content/2021/09/27/README.md)
 
@@ -506,7 +534,7 @@
 
 ### Roles / Engineering Managers
 
-*   [100+ Lessons Learned for Project Managers](https://llis.nasa.gov/lesson/1956) - 122 aphorisms providind insights into NASA project management success. Covers design, decision-making, managing staff, working with superiors and contractors.
+*   [100+ Lessons Learned for Project Managers](https://llis.nasa.gov/lesson/1956) - 122 aphorisms providing insights into NASA project management success. Covers design, decision-making, managing staff, working with superiors and contractors.
 
 ### Politics / Equity
 
@@ -757,7 +785,7 @@
 
 ### Recruitment / Job Boards
 
-*   [Awesome Job Boards (⭐1.8k)](https://github.com/tramcar/awesome-job-boards) - Niche job boards by domains, technology, roles and area.
+*   [Awesome Job Boards (⭐1.9k)](https://github.com/tramcar/awesome-job-boards) - Niche job boards by domains, technology, roles and area.
 
 ### Recruitment / Hiring Process
 
@@ -943,7 +971,7 @@
 
 ### Building Teams
 
-*   [Paper we love: Software Engineering Organizations (⭐108k)](https://github.com/papers-we-love/papers-we-love/tree/master/software_engineering_orgs) - “The practice of software engineering, and its history is, itself, a complex study in humanity, coordination, and communication.”
+*   [Paper we love: Software Engineering Organizations (⭐112k)](https://github.com/papers-we-love/papers-we-love/tree/master/software_engineering_orgs) - “The practice of software engineering, and its history is, itself, a complex study in humanity, coordination, and communication.”
 *   [Developer Tropes: "Google does it"](https://tomaytotomato.com/developer-tropes-2/) - It's [cargo-cultish](https://en.wikipedia.org/wiki/Cargo_cult) to imitate the big names in our industry as a path to success. Instead, the take home from this article “would be that managers and other leaders should be like ecologists; who measure, observe and nurture their ecosystems. Doing so will help build a unique workplace that will yield great results.”
 
 ### Roles / Executives
@@ -974,7 +1002,7 @@
 
 ### Recruitment / Hiring Process
 
-*   [Open Sourced Interview Process (⭐427)](https://github.com/cockroachlabs/open-sourced-interview-process) - Cockroach Labs published their process “to create familiarity for candidates and account for bias, resulting in a better candidate experience and hiring decisions.”
+*   [Open Sourced Interview Process (⭐431)](https://github.com/cockroachlabs/open-sourced-interview-process) - Cockroach Labs published their process “to create familiarity for candidates and account for bias, resulting in a better candidate experience and hiring decisions.”
 *   [Rethinking the Hiring Process](https://www.karllhughes.com/posts/rethinking-hiring) - “Testing programmers at something they aren't actually expected to be good at and expecting to learn something about how they would work at your company is delusional, and I think these kind of interviews only serve to make the hiring team feel smarter and ensure better outcomes for engineers with traditional CS backgrounds.”
 
 ### Recruitment / Coding Challenge
@@ -1142,7 +1170,7 @@
 
 ### Remote Work / Technical Debt
 
-*   [Awesome Remote Job (⭐47k)](https://github.com/lukasz-madon/awesome-remote-job) - Resources on working remotely, including job boards, coworking spaces, and a list of companies embracing the culture.
+*   [Awesome Remote Job (⭐51k)](https://github.com/lukasz-madon/awesome-remote-job) - Resources on working remotely, including job boards, coworking spaces, and a list of companies embracing the culture.
 
 ### Communication / Writing
 
@@ -1164,7 +1192,7 @@
 
 ### Recruitment / Job Boards
 
-*   [Hiring Without Whiteboards (⭐51k)](https://github.com/poteto/hiring-without-whiteboards) - List of companies without the kind of CS trivia questions that are associated with bad interview practices.
+*   [Hiring Without Whiteboards (⭐54k)](https://github.com/poteto/hiring-without-whiteboards) - List of companies without the kind of CS trivia questions that are associated with bad interview practices.
 
 ### Recruitment / Interview
 
@@ -1173,7 +1201,7 @@
 ### Recruitment / Coding Challenge
 
 *   [FizzBuzz Enterprise Edition (⭐24k)](https://github.com/EnterpriseQualityCoding/FizzBuzzEnterpriseEdition) - A satire of over-engineering for the sake of enterprise-grade software.
-*   [Awesome Interviews (⭐84k)](https://github.com/MaximAbramchuck/awesome-interview-questions) - A huge database of questions sorted by topic to get inspiration from.
+*   [Awesome Interviews (⭐86k)](https://github.com/MaximAbramchuck/awesome-interview-questions) - A huge database of questions sorted by topic to get inspiration from.
 
 ### Meetings / 1 on 1
 
@@ -1191,7 +1219,7 @@
 
 ### Product Management / Standups
 
-*   [Open Product Management (⭐4.4k)](https://github.com/tron1991/open-product-management) - Resources, interviews, case studies, sample products & projects, communities, open source tools, free & paid services on product management, for technical people to learn the field.
+*   [Open Product Management (⭐4.5k)](https://github.com/tron1991/open-product-management) - Resources, interviews, case studies, sample products & projects, communities, open source tools, free & paid services on product management, for technical people to learn the field.
 *   [How to exit vim, the Product Manager way (⭐7.2k)](https://github.com/hakluke/how-to-exit-vim/blob/master/README.md#the-product-manager-way) - A satire with a grain of truth, especially the comparison between the basic vs experienced level.
 
 ### Compensation / Equity
@@ -1252,7 +1280,7 @@
 
 ### Culture / Procrastination
 
-*   [hacker-laws (⭐27k)](https://github.com/dwmkerr/hacker-laws) - Laws, Theories, Principles and Patterns that developers will find useful.
+*   [hacker-laws (⭐28k)](https://github.com/dwmkerr/hacker-laws) - Laws, Theories, Principles and Patterns that developers will find useful.
 
 ### Cognitive Tools / Collections
 
@@ -1273,7 +1301,7 @@
 
 ### Product Management / Standups
 
-*   [Awesome Product Management (⭐2.3k)](https://github.com/dend/awesome-product-management) - A reference. All the missing pieces are found below.
+*   [Awesome Product Management (⭐2.5k)](https://github.com/dend/awesome-product-management) - A reference. All the missing pieces are found below.
 
 ### Product Management / Hiring PMs
 

@@ -19,6 +19,7 @@
 ### Datasets / Book Deals (Affiliated)
 
 *   [AI Science Tracker](https://huggingface.co/datasets/marcello-pichini/ai-science-tracker) - Open catalog of about 5,400 AI-enabled scientific discoveries, each linked to its original source with an evidence level (CC BY 4.0).
+*   [Folkroom Living Cultural Traditions Dataset (⭐0)](https://github.com/akshaykrsingh25/folkroom-open-data) - Source-cited global dataset of living folk traditions with verified Wikidata identifiers, coordinates, UNESCO inscriptions, and vitality tiers in CSV, JSONL, and Croissant 1.0.
 
 ## [Nov 30 - Dec 06, 2026](/content/2026/48/README.md)
 
@@ -1565,7 +1566,7 @@
 
 ### Deep Learning Packages / TensorFlow Ecosystem
 
-*   [TensorFlow (⭐202k)](https://github.com/tensorflow/tensorflow)
+*   [TensorFlow (⭐201k)](https://github.com/tensorflow/tensorflow)
 *   [TFLearn (⭐9.6k)](https://github.com/tflearn/tflearn)
 *   [Polyaxon (⭐3.7k)](https://github.com/polyaxon/polyaxon)
 *   [NeuPy (⭐735)](https://github.com/itdxer/neupy)

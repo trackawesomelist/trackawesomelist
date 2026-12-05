@@ -6,9 +6,96 @@ A collective list of free APIs
 
 [ Daily / [Weekly](/content/public-apis/public-apis/week/README.md) / [Overview](/content/public-apis/public-apis/readme/README.md) ]
 
+## [Dec 05, 2026](/content/2026/12/05/README.md)
+
+### APILayer APIs
+
+- Name: [Filestack MCP (⭐5)](https://github.com/filestack/filestack-claude-plugin)
+
+  Description: Upload, transform, OCR, convert and sign files for agents; 19 tools
+
+  Auth: `apiKey`
+
+  Transport: `stdio`
+
+  Install: [Claude Code / Cursor](https://go.filestack.com/docs/plugins/filestack-claude-plugin/)
+
+
+
+### Calendar
+
+- API: [Checkiday - National Holiday](https://apilayer.com/developers/suite)
+
+  Description: Industry-leading holiday data with over 5,000 holidays and thousands of descriptions
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
+
+
+### Documents & Productivity
+
+- API: [Smart Image Enhancement](https://apilayer.com/developers/suite)
+
+  Description: Performs image upscaling by adding detail to images through multiple super-resolution algorithms
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
+
+
+### Finance
+
+- API: [Bank Data](https://apilayer.com/developers/suite)
+
+  Description: Instant IBAN and SWIFT number validation across the globe
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
+  : 
+
+
+- API: [Tax Data](https://apilayer.com/developers/suite)
+
+  Description: Instant VAT number and tax validation across the globe
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
+  : 
+
+
+
+### Photography
+
+- API: [Image Upload](https://apilayer.com/developers/suite)
+
+  Description: Image Optimization
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
+
+
 ## [Dec 03, 2026](/content/2026/12/03/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [JamFrame MCP](https://jamframe.com/docs/ai-apps/)
 
@@ -405,7 +492,7 @@ A collective list of free APIs
 
 ## [Nov 30, 2026](/content/2026/11/30/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [Atwork](https://atwork.so/mcp)
 
@@ -699,7 +786,7 @@ A collective list of free APIs
 
 ## [Nov 29, 2026](/content/2026/11/29/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [12happy (⭐0)](https://github.com/12happyhq/12happy-mcp)
 
@@ -1526,7 +1613,7 @@ A collective list of free APIs
 
 ## [Nov 23, 2026](/content/2026/11/23/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [Unique.domains (⭐0)](https://github.com/UniqueDomains/mcp-server)
 
@@ -1886,7 +1973,7 @@ A collective list of free APIs
 
 ## [Nov 20, 2026](/content/2026/11/20/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [Dispola](https://dispola.ca/en)
 
@@ -2257,7 +2344,7 @@ A collective list of free APIs
 
 ## [Nov 19, 2026](/content/2026/11/19/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [Inbox eSIM](https://inboxesim.com/llms.txt)
 
@@ -2292,7 +2379,7 @@ A collective list of free APIs
   Install: [Anthropic](https://claude.ai/directory/connectors/loupe) · [Glama](https://glama.ai/mcp/connectors/legal.loupe/citation-lookup)
 
 
-- Name: [VesselAPI MCP (⭐1)](https://github.com/vessel-api/vesselapi-mcp)
+- Name: [VesselAPI MCP (⭐2)](https://github.com/vessel-api/vesselapi-mcp)
 
   Description: Vessel search, positions, ETAs, port events and EU MRV emissions as 19 tools for AI agents
 
@@ -2627,7 +2714,7 @@ A collective list of free APIs
 
 ## [Nov 16, 2026](/content/2026/11/16/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [aamio](https://aamio.at/)
 
@@ -2804,7 +2891,7 @@ A collective list of free APIs
 
 ## [Nov 15, 2026](/content/2026/11/15/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [Bewary](https://bewary.app/mcp)
 
@@ -3057,7 +3144,7 @@ A collective list of free APIs
 
 ## [Nov 13, 2026](/content/2026/11/13/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [CartViral](https://cartviral.com/mcp)
 
@@ -3492,7 +3579,7 @@ A collective list of free APIs
 
 ## [Nov 11, 2026](/content/2026/11/11/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [Company Facts](https://companyfacts.dev)
 
@@ -3830,7 +3917,7 @@ A collective list of free APIs
 
 ## [Nov 08, 2026](/content/2026/11/08/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [CoworkingView](https://coworkingview.com/en/mcp)
 
@@ -4233,7 +4320,7 @@ A collective list of free APIs
 
 ## [Nov 05, 2026](/content/2026/11/05/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [Git (⭐92k)](https://github.com/modelcontextprotocol/servers/tree/main/src/git)
 
@@ -4662,7 +4749,7 @@ A collective list of free APIs
 
 ## [Nov 04, 2026](/content/2026/11/04/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [iGaming Tools](https://i-gaming.tools/docs/mcp/)
 
@@ -5067,7 +5154,7 @@ A collective list of free APIs
 
 ## [Nov 02, 2026](/content/2026/11/02/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [FindIP MCP (⭐0)](https://github.com/findip-net/findip-mcp)
 
@@ -5394,7 +5481,7 @@ A collective list of free APIs
 
 ## [Oct 30, 2026](/content/2026/10/30/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [Toolalize (⭐0)](https://github.com/Vertisky/toolalize-mcp)
 
@@ -5697,7 +5784,7 @@ A collective list of free APIs
 
 ## [Oct 29, 2026](/content/2026/10/29/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [ContextFetch (⭐2)](https://github.com/lachy3433/contextfetch-mcp)
 
@@ -6039,7 +6126,7 @@ A collective list of free APIs
 
 ## [Oct 24, 2026](/content/2026/10/24/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [crawlbrulee (⭐1)](https://github.com/crawlbrulee/crawlbrulee-mcp)
 
@@ -6366,7 +6453,7 @@ A collective list of free APIs
 
 ## [Oct 21, 2026](/content/2026/10/21/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [BlockVectra (⭐3)](https://github.com/blockvectra/mcp)
 
@@ -6491,7 +6578,7 @@ A collective list of free APIs
 
 ## [Oct 19, 2026](/content/2026/10/19/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [Refnusa](https://refnusa.dev/)
 
@@ -6652,7 +6739,7 @@ A collective list of free APIs
 
 ## [Oct 18, 2026](/content/2026/10/18/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [Council of AI](https://councilof.ai/connect/claude/)
 
@@ -7320,7 +7407,7 @@ A collective list of free APIs
 
 ## [Oct 15, 2026](/content/2026/10/15/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [SkyAccess (⭐6)](https://github.com/sky-access/skyaccess-mcp)
 
@@ -7990,7 +8077,7 @@ A collective list of free APIs
 
 ## [Oct 12, 2026](/content/2026/10/12/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [Agent Nexus](https://agentnexus.app)
 
@@ -8352,7 +8439,7 @@ A collective list of free APIs
 
 ## [Oct 11, 2026](/content/2026/10/11/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [Catastro GPS (⭐2)](https://github.com/TheHiddenPandaDev/catastro_gps_mcp)
 
@@ -8770,7 +8857,7 @@ A collective list of free APIs
 
 ## [Oct 06, 2026](/content/2026/10/06/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [Silicon Floor](https://siliconfloor.com/docs/mcp)
 
@@ -9050,7 +9137,7 @@ A collective list of free APIs
 
 ## [Oct 04, 2026](/content/2026/10/04/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [Kuro](https://meetkuro.com/agents/)
 
@@ -10022,7 +10109,7 @@ A collective list of free APIs
 
 ## [Sep 29, 2026](/content/2026/09/29/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [corpusAI Cloud Pricing](https://cloud.trycorpus.ai/docs#quick-start-for-agents)
 
@@ -11026,7 +11113,7 @@ A collective list of free APIs
 
 ## [Sep 21, 2026](/content/2026/09/21/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [IPstack MCP](https://ipstack.com/mcp)
 
@@ -13071,7 +13158,7 @@ A collective list of free APIs
 
 ## [Sep 09, 2026](/content/2026/09/09/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - API: [Filestack](https://www.filestack.com/signup-free//?utm_source=Github\&utm_medium=Referral\&utm_campaign=Public-apis-repo-Best-sellers)
 
@@ -16631,20 +16718,6 @@ A collective list of free APIs
 
 ## [Jun 01, 2026](/content/2026/06/01/README.md)
 
-### Calendar
-
-- API: [Checkiday - National Holiday](https://apilayer.com/marketplace/checkiday-api)
-
-  Description: Industry-leading holiday data with over 5,000 holidays and thousands of descriptions
-
-  Auth: `apiKey`
-
-  HTTPS: Yes
-
-  CORS: Unknown
-
-
-
 ### Development
 
 - API: [Talordata](https://docs.talordata.com/)
@@ -16670,46 +16743,6 @@ A collective list of free APIs
   HTTPS: Yes
 
   CORS: Yes
-
-
-- API: [Smart Image Enhancement](https://apilayer.com/marketplace/image_enhancement-api)
-
-  Description: Performs image upscaling by adding detail to images through multiple super-resolution algorithms
-
-  Auth: `apiKey`
-
-  HTTPS: Yes
-
-  CORS: Unknown
-
-
-
-### Finance
-
-- API: [Bank Data](https://apilayer.com/marketplace/bank_data-api)
-
-  Description: Instant IBAN and SWIFT number validation across the globe
-
-  Auth: `apiKey`
-
-  HTTPS: Yes
-
-  CORS: Unknown
-
-  : 
-
-
-- API: [Tax Data](https://apilayer.com/marketplace/tax_data-api)
-
-  Description: Instant VAT number and tax validation across the globe
-
-  Auth: `apiKey`
-
-  HTTPS: Yes
-
-  CORS: Unknown
-
-  : 
 
 
 
@@ -18132,7 +18165,7 @@ A collective list of free APIs
 
 ## [Feb 20, 2026](/content/2026/02/20/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - API: [Zenserp](https://zenserp.com/?utm_source=Github\&utm_medium=Referral\&utm_campaign=Public-apis-repo-Best-sellers)
 
@@ -18165,7 +18198,7 @@ A collective list of free APIs
 
 ## [Nov 24, 2025](/content/2025/11/24/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - API: [Aviationstack](https://aviationstack.com/?utm_source=Github\&utm_medium=Referral\&utm_campaign=Public-apis-repo-Best-sellers)
 
@@ -18306,7 +18339,7 @@ A collective list of free APIs
 
 
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - API: [Numverify](https://numverify.com/?utm_source=Github\&utm_medium=Referral\&utm_campaign=Public-apis-repo-Best-sellers)
 
@@ -18346,20 +18379,6 @@ A collective list of free APIs
 - API: [ipstack](https://ipstack.com/)
 
   Description: Locate and identify website visitors by IP address
-
-  Auth: `apiKey`
-
-  HTTPS: Yes
-
-  CORS: Unknown
-
-
-
-### Photography
-
-- API: [Image Upload](https://apilayer.com/marketplace/image_upload-api)
-
-  Description: Image Optimization
 
   Auth: `apiKey`
 

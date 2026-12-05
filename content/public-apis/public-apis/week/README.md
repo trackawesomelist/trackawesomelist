@@ -8,7 +8,18 @@ A collective list of free APIs
 
 ## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
+
+- Name: [Filestack MCP (⭐5)](https://github.com/filestack/filestack-claude-plugin)
+
+  Description: Upload, transform, OCR, convert and sign files for agents; 19 tools
+
+  Auth: `apiKey`
+
+  Transport: `stdio`
+
+  Install: [Claude Code / Cursor](https://go.filestack.com/docs/plugins/filestack-claude-plugin/)
+
 
 - Name: [Atwork](https://atwork.so/mcp)
 
@@ -215,6 +226,17 @@ A collective list of free APIs
   CORS: Yes
 
 
+- API: [Checkiday - National Holiday](https://apilayer.com/developers/suite)
+
+  Description: Industry-leading holiday data with over 5,000 holidays and thousands of descriptions
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
+
 
 ### Cryptocurrency
 
@@ -245,6 +267,17 @@ A collective list of free APIs
 
 
 ### Documents & Productivity
+
+- API: [Smart Image Enhancement](https://apilayer.com/developers/suite)
+
+  Description: Performs image upscaling by adding detail to images through multiple super-resolution algorithms
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
 
 - API: [VendID MRZ](https://vend-id.com/sdk/docs)
 
@@ -285,6 +318,19 @@ A collective list of free APIs
 
 ### Finance
 
+- API: [Bank Data](https://apilayer.com/developers/suite)
+
+  Description: Instant IBAN and SWIFT number validation across the globe
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
+  : 
+
+
 - API: [HAI Composite](https://happyai.today/developers/)
 
   Description: Daily history for an equal-weighted index of 53 AI stocks and its constituents
@@ -294,6 +340,19 @@ A collective list of free APIs
   HTTPS: Yes
 
   CORS: Yes
+
+  : 
+
+
+- API: [Tax Data](https://apilayer.com/developers/suite)
+
+  Description: Instant VAT number and tax validation across the globe
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Unknown
 
   : 
 
@@ -510,6 +569,20 @@ A collective list of free APIs
 
 
 
+### Photography
+
+- API: [Image Upload](https://apilayer.com/developers/suite)
+
+  Description: Image Optimization
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
+
+
 ### Security
 
 - API: [Agent Flight Recorder](https://flightrecorder.getingeniousai.com/openapi.json)
@@ -673,7 +746,7 @@ A collective list of free APIs
 
 ## [Nov 30 - Dec 06, 2026](/content/2026/48/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [12happy (⭐0)](https://github.com/12happyhq/12happy-mcp)
 
@@ -1811,7 +1884,7 @@ A collective list of free APIs
 
 ## [Nov 23 - Nov 29, 2026](/content/2026/47/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [aamio](https://aamio.at/)
 
@@ -1890,7 +1963,7 @@ A collective list of free APIs
   Install: [Glama](https://glama.ai/mcp/connectors/ly.scrape/scrapely-mcp-server) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=ly.scrape/scrapely-mcp-server)
 
 
-- Name: [VesselAPI MCP (⭐1)](https://github.com/vessel-api/vesselapi-mcp)
+- Name: [VesselAPI MCP (⭐2)](https://github.com/vessel-api/vesselapi-mcp)
 
   Description: Vessel search, positions, ETAs, port events and EU MRV emissions as 19 tools for AI agents
 
@@ -2677,7 +2750,7 @@ A collective list of free APIs
 
 ## [Nov 16 - Nov 22, 2026](/content/2026/46/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [Bewary](https://bewary.app/mcp)
 
@@ -3639,7 +3712,7 @@ A collective list of free APIs
 
 ## [Nov 09 - Nov 15, 2026](/content/2026/45/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [CoworkingView](https://coworkingview.com/en/mcp)
 
@@ -5095,7 +5168,7 @@ A collective list of free APIs
 
 ## [Nov 02 - Nov 08, 2026](/content/2026/44/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [ContextFetch (⭐2)](https://github.com/lachy3433/contextfetch-mcp)
 
@@ -5702,7 +5775,7 @@ A collective list of free APIs
 
 ## [Oct 26 - Nov 01, 2026](/content/2026/43/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [BlockVectra (⭐3)](https://github.com/blockvectra/mcp)
 
@@ -6281,7 +6354,7 @@ A collective list of free APIs
 
 ## [Oct 19 - Oct 25, 2026](/content/2026/42/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [Agent Nexus](https://agentnexus.app)
 
@@ -7832,7 +7905,7 @@ A collective list of free APIs
 
 ## [Oct 12 - Oct 18, 2026](/content/2026/41/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [Catastro GPS (⭐2)](https://github.com/TheHiddenPandaDev/catastro_gps_mcp)
 
@@ -8496,7 +8569,7 @@ A collective list of free APIs
 
 ## [Oct 05 - Oct 11, 2026](/content/2026/40/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [corpusAI Cloud Pricing](https://cloud.trycorpus.ai/docs#quick-start-for-agents)
 
@@ -9696,7 +9769,7 @@ A collective list of free APIs
 
 ## [Sep 28 - Oct 04, 2026](/content/2026/39/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - Name: [IPstack MCP](https://ipstack.com/mcp)
 
@@ -11702,7 +11775,7 @@ A collective list of free APIs
 
 ## [Sep 14 - Sep 20, 2026](/content/2026/37/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - API: [Filestack](https://www.filestack.com/signup-free//?utm_source=Github\&utm_medium=Referral\&utm_campaign=Public-apis-repo-Best-sellers)
 
@@ -15051,17 +15124,6 @@ A collective list of free APIs
   CORS: Yes
 
 
-- API: [Checkiday - National Holiday](https://apilayer.com/marketplace/checkiday-api)
-
-  Description: Industry-leading holiday data with over 5,000 holidays and thousands of descriptions
-
-  Auth: `apiKey`
-
-  HTTPS: Yes
-
-  CORS: Unknown
-
-
 - API: [The Calendar](https://the-calendar.net/api/)
 
   Description: Public holidays for US states and 30 countries plus sports and finance calendars as static JSON
@@ -15178,17 +15240,6 @@ A collective list of free APIs
   CORS: Unknown
 
 
-- API: [Smart Image Enhancement](https://apilayer.com/marketplace/image_enhancement-api)
-
-  Description: Performs image upscaling by adding detail to images through multiple super-resolution algorithms
-
-  Auth: `apiKey`
-
-  HTTPS: Yes
-
-  CORS: Unknown
-
-
 - API: [Zero Retention PDF](https://xeropdf.com)
 
   Description: Zero-retention HTML to PDF conversion
@@ -15256,19 +15307,6 @@ A collective list of free APIs
 
 ### Finance
 
-- API: [Bank Data](https://apilayer.com/marketplace/bank_data-api)
-
-  Description: Instant IBAN and SWIFT number validation across the globe
-
-  Auth: `apiKey`
-
-  HTTPS: Yes
-
-  CORS: Unknown
-
-  : 
-
-
 - API: [BriefTape](https://brieftape.com)
 
   Description: Real-time AI-summarized SEC filings, Fed, FDA and BLS data, ticker-tagged
@@ -15302,19 +15340,6 @@ A collective list of free APIs
   HTTPS: Yes
 
   CORS: Yes
-
-  : 
-
-
-- API: [Tax Data](https://apilayer.com/marketplace/tax_data-api)
-
-  Description: Instant VAT number and tax validation across the globe
-
-  Auth: `apiKey`
-
-  HTTPS: Yes
-
-  CORS: Unknown
 
   : 
 
@@ -17104,7 +17129,7 @@ A collective list of free APIs
 
 ## [Feb 23 - Mar 01, 2026](/content/2026/8/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - API: [Zenserp](https://zenserp.com/?utm_source=Github\&utm_medium=Referral\&utm_campaign=Public-apis-repo-Best-sellers)
 
@@ -17137,7 +17162,7 @@ A collective list of free APIs
 
 ## [Dec 01 - Dec 07, 2025](/content/2025/48/README.md)
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - API: [Aviationstack](https://aviationstack.com/?utm_source=Github\&utm_medium=Referral\&utm_campaign=Public-apis-repo-Best-sellers)
 
@@ -17278,7 +17303,7 @@ A collective list of free APIs
 
 
 
-### APIs Covered Under APILayer Suite!
+### APILayer APIs
 
 - API: [Numverify](https://numverify.com/?utm_source=Github\&utm_medium=Referral\&utm_campaign=Public-apis-repo-Best-sellers)
 
@@ -17318,20 +17343,6 @@ A collective list of free APIs
 - API: [ipstack](https://ipstack.com/)
 
   Description: Locate and identify website visitors by IP address
-
-  Auth: `apiKey`
-
-  HTTPS: Yes
-
-  CORS: Unknown
-
-
-
-### Photography
-
-- API: [Image Upload](https://apilayer.com/marketplace/image_upload-api)
-
-  Description: Image Optimization
 
   Auth: `apiKey`
 

@@ -6,6 +6,12 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 
 [ [Daily](/content/typeddjango/awesome-python-typing/README.md) / Weekly / [Overview](/content/typeddjango/awesome-python-typing/readme/README.md) ]
 
+## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
+
+### Tools / Working with types
+
+*   [mypy\_primer (⭐116)](https://github.com/hauntsaninja/mypy_primer) - Run Python type checkers over millions of lines of code.
+
 ## [Nov 30 - Dec 06, 2026](/content/2026/48/README.md)
 
 ### Integrations / Mypy plugins
@@ -23,36 +29,36 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 
 ### Dynamic type checkers
 
-*   [pydantic (⭐29k)](https://github.com/pydantic/pydantic) - Data parsing using Python type hinting. Supports dataclasses.
+*   [pydantic (⭐30k)](https://github.com/pydantic/pydantic) - Data parsing using Python type hinting. Supports dataclasses.
 
 ### Stub packages
 
-*   [boto3-stubs (⭐6)](https://github.com/youtype/types-boto3) - Stubs for [boto3 (⭐9.9k)](https://github.com/boto/boto3).
+*   [boto3-stubs (⭐7)](https://github.com/youtype/types-boto3) - Stubs for [boto3 (⭐9.9k)](https://github.com/boto/boto3).
 *   [types-aiobotocore (⭐0)](https://github.com/youtype/types_aiobotocore_docs) - Stubs for [aiobotocore (⭐1.4k)](https://github.com/aio-libs/aiobotocore).
 
 ### Additional types
 
-*   [annotated-types (⭐615)](https://github.com/annotated-types/annotated-types) - Reusable constraint types to use with `typing.Annotated`.
-*   [annotated-doc (⭐82)](https://github.com/fastapi/annotated-doc) - Document parameters, class attributes, return types, and variables inline, with `typing.Annotated`.
+*   [annotated-types (⭐618)](https://github.com/annotated-types/annotated-types) - Reusable constraint types to use with `typing.Annotated`.
+*   [annotated-doc (⭐89)](https://github.com/fastapi/annotated-doc) - Document parameters, class attributes, return types, and variables inline, with `typing.Annotated`.
 
 ## [Sep 28 - Oct 04, 2026](/content/2026/39/README.md)
 
 ### Dynamic type checkers
 
-*   [type\_enforced (⭐71)](https://github.com/connor-makowski/type_enforced) - Fast runtime type enforcement for annotations with no dependencies. Includes fast $O(1)$ and full $O(n)$ operations.
+*   [type\_enforced (⭐73)](https://github.com/connor-makowski/type_enforced) - Fast runtime type enforcement for annotations with no dependencies. Includes fast $O(1)$ and full $O(n)$ operations.
 
 ## [Jun 01 - Jun 07, 2026](/content/2026/22/README.md)
 
 ### Static type checkers
 
-*   [zuban (⭐1.2k)](https://github.com/zubanls/zuban) - A Mypy-compatible Python type checker and Language Server built in Rust.
+*   [zuban (⭐1.3k)](https://github.com/zubanls/zuban) - A Mypy-compatible Python type checker and Language Server built in Rust.
 
 ## [May 18 - May 24, 2026](/content/2026/20/README.md)
 
 ### Static type checkers
 
-*   [pyrefly (⭐7.2k)](https://github.com/facebook/pyrefly) - A fast type checker and language server for Python.
-*   [pycroscope (⭐49)](https://github.com/JelleZijlstra/pycroscope) - A semi-static type checker for Python code. It imports the modules it type checks, enabling `pycroscope` to understand many dynamic constructs that other type checkers will reject. This makes it possible to extend `pycroscope` with plugins that interact directly with your code.
+*   [pyrefly (⭐7.3k)](https://github.com/facebook/pyrefly) - A fast type checker and language server for Python.
+*   [pycroscope (⭐51)](https://github.com/JelleZijlstra/pycroscope) - A semi-static type checker for Python code. It imports the modules it type checks, enabling `pycroscope` to understand many dynamic constructs that other type checkers will reject. This makes it possible to extend `pycroscope` with plugins that interact directly with your code.
 
 ## [Apr 13 - Apr 19, 2026](/content/2026/15/README.md)
 
@@ -95,13 +101,13 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 
 ### Stub packages
 
-*   [scipy-stubs (⭐95)](https://github.com/jorenham/scipy-stubs) - Stubs for [SciPy (⭐15k)](https://github.com/scipy/scipy).
+*   [scipy-stubs (⭐96)](https://github.com/jorenham/scipy-stubs) - Stubs for [SciPy (⭐15k)](https://github.com/scipy/scipy).
 
 ## [Jul 08 - Jul 14, 2024](/content/2024/28/README.md)
 
 ### Backports and improvements
 
-*   [typing-extensions (⭐594)](https://github.com/python/typing_extensions) - Backported and experimental type hints.
+*   [typing-extensions (⭐599)](https://github.com/python/typing_extensions) - Backported and experimental type hints.
 
 ## [Jul 01 - Jul 07, 2024](/content/2024/27/README.md)
 
@@ -113,13 +119,13 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 
 ### Tools / Helper tools to add annotations to existing code
 
-*   [no\_implicit\_optional (⭐108)](https://github.com/hauntsaninja/no_implicit_optional) - A codemod to make your implicit optional type hints [PEP 484](https://peps.python.org/pep-0484/#union-types) compliant.
+*   [no\_implicit\_optional (⭐107)](https://github.com/hauntsaninja/no_implicit_optional) - A codemod to make your implicit optional type hints [PEP 484](https://peps.python.org/pep-0484/#union-types) compliant.
 
 ## [Apr 01 - Apr 07, 2024](/content/2024/14/README.md)
 
 ### Additional types
 
-*   [optype (⭐97)](https://github.com/jorenham/optype) - Opinionated `collections.abc` and `operators` alternative: Flexible single-method protocols and typed operators with predictable names.
+*   [optype (⭐98)](https://github.com/jorenham/optype) - Opinionated `collections.abc` and `operators` alternative: Flexible single-method protocols and typed operators with predictable names.
 
 ## [Mar 04 - Mar 10, 2024](/content/2024/10/README.md)
 
@@ -153,7 +159,7 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 
 ### Tools / Helper tools to add annotations to existing code
 
-*   [jsonschema-gentypes (⭐49)](https://github.com/camptocamp/jsonschema-gentypes) - Generate Python types based on TypedDict from a JSON Schema.
+*   [jsonschema-gentypes (⭐49)](https://github.com/camptocamp/jsonschema-gentypes) - Generate Python types based on `TypedDict` from a JSON Schema.
 
 ### Articles / Third-party articles
 
@@ -174,7 +180,6 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 ### Tools / Working with types
 
 *   [mypy-baseline (⭐83)](https://github.com/orsinium-labs/mypy-baseline) - Integrate mypy with existing codebase. A CLI tool that filters out existing type errors and reports only new ones.
-*   [retype (⭐145)](https://github.com/ambv/retype) - Another tool to apply stubs to code.
 *   [typesplainer (⭐86)](https://github.com/wasi-master/typesplainer) - A Python type explainer.
 
 ### Tools / Helper tools to add annotations to existing code
@@ -185,7 +190,7 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 
 ### Tools / Helper tools to add annotations to existing code
 
-*   [autotyping (⭐286)](https://github.com/JelleZijlstra/autotyping) - Automatically add simple return type annotations for functions (bool, None, Optional).
+*   [autotyping (⭐287)](https://github.com/JelleZijlstra/autotyping) - Automatically add simple return type annotations for functions (bool, None, Optional).
 
 ## [Jan 24 - Jan 30, 2022](/content/2022/4/README.md)
 
@@ -195,7 +200,7 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 
 ### Stub packages
 
-*   [celery-types (⭐159)](https://github.com/sbdchd/celery-types) - Type stubs for [Celery (⭐29k)](https://github.com/celery/celery) and its related packages [django-celery-results (⭐786)](https://github.com/celery/django-celery-results), [ampq (⭐316)](https://github.com/celery/py-amqp), [kombu (⭐3.2k)](https://github.com/celery/kombu), [billiard (⭐437)](https://github.com/celery/billiard), [vine (⭐129)](https://github.com/celery/vine) and [ephem (⭐903)](https://github.com/brandon-rhodes/pyephem).
+*   [celery-types (⭐159)](https://github.com/sbdchd/celery-types) - Type stubs for [Celery (⭐29k)](https://github.com/celery/celery) and its related packages [django-celery-results (⭐786)](https://github.com/celery/django-celery-results), [ampq (⭐314)](https://github.com/celery/py-amqp), [kombu (⭐3.2k)](https://github.com/celery/kombu), [billiard (⭐437)](https://github.com/celery/billiard), [vine (⭐130)](https://github.com/celery/vine) and [ephem (⭐905)](https://github.com/brandon-rhodes/pyephem).
 
 ### Articles / Third-party articles
 
@@ -217,10 +222,6 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 
 *   [trycast (⭐89)](https://github.com/davidfstr/trycast) - Parse JSON-like values whose shape is defined by typed dictionaries (TypedDicts) and other standard Python type hints.
 
-### Tools / Linters
-
-*   [flake8-type-ignore](https://gitlab.com/jonafato/flake8-type-ignore/) - flake8 plugin to disallow type: ignore comments in your typed Python code.
-
 ### Articles / Third-party articles
 
 *   [Python-typing-koans (⭐121)](https://github.com/kracekumar/python-typing-koans/) - A set of examples to learn optional static typing in Python.
@@ -232,7 +233,7 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 
 ### Tools / Linters
 
-*   [flake8-type-checking (⭐128)](https://github.com/snok/flake8-type-checking) - Plugin to help you guard any type-annotation-only import correctly.
+*   [flake8-type-checking (⭐129)](https://github.com/snok/flake8-type-checking) - Plugin to help you guard any type-annotation-only import correctly.
 
 ## [Sep 27 - Oct 03, 2021](/content/2021/39/README.md)
 
@@ -274,16 +275,16 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 
 *   [botostubs (⭐91)](https://github.com/jeshan/botostubs) - Gives you code assistance for any boto3 API in any IDE.
 *   [PyQt5-stubs (⭐71)](https://github.com/stlehmann/PyQt5-stubs) - Stubs for [PyQt5](https://www.riverbankcomputing.com/software/pyqt/intro).
-*   [sqlalchemy-stubs (⭐586)](https://github.com/dropbox/sqlalchemy-stubs) - Stubs for [SQLAlchemy (⭐12k)](https://github.com/sqlalchemy/sqlalchemy).
+*   [sqlalchemy-stubs (⭐585)](https://github.com/dropbox/sqlalchemy-stubs) - Stubs for [SQLAlchemy (⭐12k)](https://github.com/sqlalchemy/sqlalchemy).
 *   [typeshed (⭐5.2k)](https://github.com/python/typeshed) - Collection of library stubs, with static types.
 
 ### Additional types
 
 *   [meiga (⭐82)](https://github.com/alice-biometrics/meiga) - Simple, typed and monad-based Result type.
 *   [option (⭐103)](https://github.com/MaT1g3R/option) - Rust like `Option` and `Result` types.
-*   [phantom-types (⭐236)](https://github.com/antonagestam/phantom-types) - Phantom types.
+*   [phantom-types (⭐238)](https://github.com/antonagestam/phantom-types) - Phantom types.
 *   [returns (⭐4.4k)](https://github.com/dry-python/returns) - Make your functions return something meaningful, typed, and safe.
-*   [safetywrap (⭐46)](https://github.com/mplanchard/safetywrap) - Fully typesafe, Rust-like Result and Option types.
+*   [safetywrap (⭐46)](https://github.com/mplanchard/safetywrap) - Fully typesafe, Rust-like `Result` and `Option` types.
 
 ### Backports and improvements
 
@@ -291,8 +292,8 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 
 ### Tools / Linters
 
-*   [flake8-pyi (⭐84)](https://github.com/ambv/flake8-pyi) - Plugin for Flake8 that provides specializations for type hinting stub files.
-*   [wemake-python-styleguide (⭐2.9k)](https://github.com/wemake-services/wemake-python-styleguide) - The strictest and most opinionated Python linter ever.
+*   [flake8-pyi (⭐86)](https://github.com/ambv/flake8-pyi) - Plugin for Flake8 that provides specializations for type hinting stub files.
+*   [wemake-python-styleguide (⭐3k)](https://github.com/wemake-services/wemake-python-styleguide) - The strictest and most opinionated Python linter ever.
 
 ### Tools / Testing
 
@@ -300,7 +301,7 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 
 ### Tools / Working with types
 
-*   [com2ann (⭐157)](https://github.com/ilevkivskyi/com2ann) - Tool for translation of type comments to type annotations.
+*   [com2ann (⭐158)](https://github.com/ilevkivskyi/com2ann) - Tool for translation of type comments to type annotations.
 *   [mypy-silent (⭐19)](https://github.com/whtsky/mypy-silent/) - Silence mypy by adding or removing code comments.
 *   [typing-inspect (⭐376)](https://github.com/ilevkivskyi/typing_inspect) - The typing\_inspect module defines experimental API for runtime inspection of types defined in the `typing` module.
 
@@ -317,7 +318,7 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 ### Integrations / Mypy plugins
 
 *   [mypy-playground (⭐78)](https://github.com/ymyzk/mypy-playground) - Online playground for mypy.
-*   [mypy-pycharm-plugin (⭐320)](https://github.com/dropbox/mypy-PyCharm-plugin) - Mypy integration for PyCharm.
+*   [mypy-pycharm-plugin (⭐319)](https://github.com/dropbox/mypy-PyCharm-plugin) - Mypy integration for PyCharm.
 *   [pylance (⭐2.2k)](https://github.com/microsoft/pylance-release) - PyRight integration for VSCode.
 
 ### Articles / Third-party articles
@@ -342,7 +343,7 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 
 ### Tools / Linters
 
-*   [flake8-typing-only-imports (⭐128)](https://github.com/sondrelg/flake8-typing-only-imports) - flake8 plugin that helps identify which imports to put into type-checking blocks, and how to adjust your type annotations once imports are moved.
+*   [flake8-typing-only-imports (⭐129)](https://github.com/sondrelg/flake8-typing-only-imports) - flake8 plugin that helps identify which imports to put into type-checking blocks, and how to adjust your type annotations once imports are moved.
 
 ## [Mar 01 - Mar 07, 2021](/content/2021/9/README.md)
 
@@ -354,12 +355,6 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 
 *   [pyannotate (⭐1.4k)](https://github.com/dropbox/pyannotate) - Insert annotations into your source code based on call arguments and return types observed at runtime.
 
-## [Oct 05 - Oct 11, 2020](/content/2020/40/README.md)
-
-### Tools / Working with types
-
-*   [typing-json](https://pypi.org/project/typing-json/) - Lib for working with typed objects and JSON.
-
 ## [Sep 21 - Sep 27, 2020](/content/2020/38/README.md)
 
 ### Tools / Linters
@@ -370,7 +365,7 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 
 ### Tools / Testing
 
-*   [pytest-mypy-testing (⭐34)](https://github.com/davidfritzsche/pytest-mypy-testing) - Pytest plugin to test mypy static type analysis.
+*   [pytest-mypy-testing (⭐35)](https://github.com/davidfritzsche/pytest-mypy-testing) - Pytest plugin to test mypy static type analysis.
 
 ## [May 25 - May 31, 2020](/content/2020/21/README.md)
 
@@ -427,7 +422,7 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 ### Stub packages
 
 *   [django-stubs (⭐2k)](https://github.com/typeddjango/django-stubs) - Stubs for [Django (⭐92k)](https://github.com/django/django).
-*   [djangorestframework-stubs (⭐542)](https://github.com/typeddjango/djangorestframework-stubs) - Stubs for [DRF (⭐30k)](https://github.com/encode/django-rest-framework).
+*   [djangorestframework-stubs (⭐543)](https://github.com/typeddjango/djangorestframework-stubs) - Stubs for [DRF (⭐30k)](https://github.com/encode/django-rest-framework).
 
 ### Tools / Linters
 
@@ -435,7 +430,7 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 
 ### Tools / Testing
 
-*   [pytest-mypy-plugins (⭐128)](https://github.com/typeddjango/pytest-mypy-plugins) - Pytest plugin for testing mypy types, stubs, and plugins.
+*   [pytest-mypy-plugins (⭐129)](https://github.com/typeddjango/pytest-mypy-plugins) - Pytest plugin for testing mypy types, stubs, and plugins.
 
 ### Tools / Working with types
 
@@ -456,5 +451,5 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 
 ### Related / Third-party articles
 
-*   [awesome-python (⭐334k)](https://github.com/vinta/awesome-python) - Curated list of awesome Python frameworks, libraries, software and resources.
-*   [python-typecheckers (⭐76)](https://github.com/ethanhs/python-typecheckers) - List of Python type checkers: static and runtime.
+*   [awesome-python (⭐337k)](https://github.com/vinta/awesome-python) - Curated list of awesome Python frameworks, libraries, software and resources.
+*   [python-typecheckers (⭐77)](https://github.com/ethanhs/python-typecheckers) - List of Python type checkers: static and runtime.

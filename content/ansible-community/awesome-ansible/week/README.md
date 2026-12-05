@@ -11,6 +11,7 @@ Awesome Ansible List
 ### Tools
 
 *   [Tangsible (⭐23)](https://github.com/claude42/tangsible) - An interactive workbench for Ansible to run and debug playbooks, inspect variables and their origins, render Jinja2 templates, manage vaulted variables, build execution environments - and more.
+*   [EnvMap (⭐4)](https://github.com/ammar-hassoun/envmap) - Self-hosted DevOps control plane that keeps versioned playbooks and host groups, runs ansible-playbook in check mode or for real on a schedule or by hand, and keeps every run's command and full output.
 
 ## [Nov 30 - Dec 06, 2026](/content/2026/48/README.md)
 

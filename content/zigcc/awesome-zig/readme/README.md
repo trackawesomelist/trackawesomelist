@@ -118,7 +118,7 @@ A collaborative list of awesome Zig libraries and resources.
 *   [zed-extensions/Zig (⭐98)](https://github.com/zed-extensions/zig) - Zig extension for Zed editor.
 *   [jinzhongjia/zig-lamp (⭐41)](https://github.com/jinzhongjia/zig-lamp) - Improve the Zig development experience in Neovim.
 *   [neurocyte/flow (⭐2.6k)](https://github.com/neurocyte/flow) - Flow Control - a programmer's text editor written in Zig.
-*   [jinzhongjia/zig-analyzer (⭐7)](https://github.com/jinzhongjia/zig-analyzer) - A language server (LSP) for Zig, built on an incremental query engine. AI-generated.
+*   [jinzhongjia/zig-analyzer (⭐24)](https://github.com/jinzhongjia/zig-analyzer) - A language server (LSP) for Zig, built on an incremental query engine. AI-generated.
 
 ### Linters
 
@@ -194,6 +194,7 @@ A collaborative list of awesome Zig libraries and resources.
 *   [hgrsd/duplik](https://codeberg.org/hgrsd/duplik) - Zig-based CLI to detect duplicate files. No-AI.
 *   [ensky0/tildaz (⭐25)](https://github.com/ensky0/tildaz) - Native Quake-style drop-down terminal for Linux, macOS, and Windows, written in Zig on libghostty-vt. AI-assisted.
 *   [aikoschurmann/zog (⭐52)](https://github.com/aikoschurmann/zog) - Fast JSONL search engine with a SQL-like query language for filtering, field extraction and aggregation. A SIMD prefilter skips lines that cannot match and a validating parser decides the rest exactly. AI-assisted.
+*   [BRATAN-CORP/clap (⭐9)](https://github.com/BRATAN-CORP/clap) - Command-line frontend for C/C++ that provisions a pinned, checksum-verified Zig toolchain and supports CMake and Ninja. AI-assisted.
 
 ### Linker
 
@@ -521,7 +522,7 @@ A collaborative list of awesome Zig libraries and resources.
 *   [floscodes/zerve (⭐68)](https://github.com/floscodes/zerve) - A simple framework for writing web services in Zig.
 *   [deatil/zig-paseto (⭐3)](https://github.com/deatil/zig-paseto) - A PASETO (Platform-Agnostic SEcurity TOkens) library for Zig.
 *   [ziex-dev/ziex (⭐437)](https://github.com/ziex-dev/ziex) - A full-stack web framework for Zig. [ziex.dev](https://ziex.dev).
-*   [im-ng/zero (⭐36)](https://github.com/im-ng/zero) - Simple and opinionated web framework written in Zig and aims to make microservices development in Zig easier.
+*   [im-ng/zero (⭐36)](https://github.com/im-ng/zero) - A Zig framework for building web applications and microservices as a single binary without garbage collection, with 30+ integrations included [zerofmk.in](https://zerofmk.in). AI-assisted.
 *   [GuneshRaj/zigar (⭐3)](https://github.com/GuneshRaj/zigar) - Zigar is a web application framework for Zig that supports ASP / JSP-like template syntax with ASP-style tags.
 *   [llllOllOOll/spider (⭐55)](https://github.com/llllOllOOll/spider) - A web framework for Zig with a focus on ergonomics and performance.
 *   [brmassa/liquidz](https://gitlab.com/brmassa/liquidz) - A [Liquid template language](https://shopify.github.io/liquid/) implementation in Zig.
