@@ -6,6 +6,20 @@ A curated list of testing resources
 
 [ Daily / [Weekly](/content/TheJambo/awesome-testing/week/README.md) / [Overview](/content/TheJambo/awesome-testing/readme/README.md) ]
 
+## [Dec 06, 2026](/content/2026/12/06/README.md)
+
+### Software / API Testing
+
+*   [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) - Free browser tool for classifying saved AI API responses and SSE errors without sending requests.
+
+### Software / Static Analysis
+
+*   [dead-tests (⭐1)](https://github.com/dylanpulver/dead-tests) - Finds tests that never run or can never fail, across Python, Java, Kotlin, C#, PHP, Ruby, Go, Rust and JS/TS.
+
+### Blogs / Static Analysis
+
+*   [Testland](https://testland.io/blog)
+
 ## [Dec 05, 2026](/content/2026/12/05/README.md)
 
 ### Software / Test Execution Infrastructure
@@ -127,7 +141,7 @@ A curated list of testing resources
 
 ### Software / Service Virtualization
 
-*   [ChronoStack (⭐2)](https://github.com/Asmodeus14/ChronoStack) - Open-source CLI that moves time forward across a Docker Compose stack (Postgres, Redis and your services together, no code changes) to test trials, renewals, scheduled jobs and outages in virtual time, with scenarios, seeded simulated users and JUnit reports.
+*   [ChronoStack (⭐4)](https://github.com/Asmodeus14/ChronoStack) - Open-source CLI that moves time forward across a Docker Compose stack (Postgres, Redis and your services together, no code changes) to test trials, renewals, scheduled jobs and outages in virtual time, with scenarios, seeded simulated users and JUnit reports.
 
 ### Software / Test Report Diagnostics
 

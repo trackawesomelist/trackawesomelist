@@ -8,6 +8,10 @@ A curated list of testing resources
 
 ## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
 
+### Software / API Testing
+
+*   [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) - Free browser tool for classifying saved AI API responses and SSE errors without sending requests.
+
 ### Software / AI & LLM Testing
 
 *   [PlumbCheck (⭐1)](https://github.com/stepan4002/plumbcheck) - Open-source unit tests for AI agents' tool calls: replays tool responses from fixtures, fails on forbidden or unapproved calls, adds prompt-injection variants, and reports as JUnit/HTML in CI (JS, Python, MCP, GitHub Action).
@@ -37,6 +41,10 @@ A curated list of testing resources
 
 *   [DemoCI (⭐0)](https://github.com/devansh2396/democi) - Compiles Playwright flows into interactive HTML product tours, auto-zoom MP4 demo videos, and annotated Markdown guides in CI.
 
+### Software / Static Analysis
+
+*   [dead-tests (⭐1)](https://github.com/dylanpulver/dead-tests) - Finds tests that never run or can never fail, across Python, Java, Kotlin, C#, PHP, Ruby, Go, Rust and JS/TS.
+
 ### Training (Includes developer training for automation testers) / Static Analysis
 
 *   [QA-ace](https://qa-ace.com/en) - Free glossary covering multiple ISTQB certifications, certification guides, and an interactive exam simulator.
@@ -44,6 +52,7 @@ A curated list of testing resources
 ### Blogs / Static Analysis
 
 *   [TesterPath](https://testerpath.com/)
+*   [Testland](https://testland.io/blog)
 
 ## [Nov 30 - Dec 06, 2026](/content/2026/48/README.md)
 
@@ -96,7 +105,7 @@ A curated list of testing resources
 
 ### Software / Service Virtualization
 
-*   [ChronoStack (⭐2)](https://github.com/Asmodeus14/ChronoStack) - Open-source CLI that moves time forward across a Docker Compose stack (Postgres, Redis and your services together, no code changes) to test trials, renewals, scheduled jobs and outages in virtual time, with scenarios, seeded simulated users and JUnit reports.
+*   [ChronoStack (⭐4)](https://github.com/Asmodeus14/ChronoStack) - Open-source CLI that moves time forward across a Docker Compose stack (Postgres, Redis and your services together, no code changes) to test trials, renewals, scheduled jobs and outages in virtual time, with scenarios, seeded simulated users and JUnit reports.
 
 ### Software / UI & End-to-End Testing
 

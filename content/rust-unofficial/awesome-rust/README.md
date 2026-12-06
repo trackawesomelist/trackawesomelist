@@ -12,6 +12,18 @@ A curated list of Rust code and resources.
 
 *   [alecvs3/MossDL (⭐70)](https://github.com/alecvs3/MossDL) - Cross-platform Tauri download manager with a multi-connection Rust transfer core, userspace WireGuard/proxy per-download routing, and file-host exploration [![CI](https://github.com/alecvs3/MossDL/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/alecvs3/MossDL/actions/workflows/ci.yml)
 
+### Applications / Text editors
+
+*   [devot-notes/devot (⭐75)](https://github.com/devot-notes/devot) - Local-first Markdown notes app for macOS and iOS built with Tauri and Rust, with live preview, end-to-end encrypted sync, plugins, themes, and a built-in MCP bridge for AI tools. [![CI](https://github.com/devot-notes/devot/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/devot-notes/devot/actions/workflows/ci.yml)
+
+### Development tools / Workflow Automation
+
+*   [rcieri/glab-tui (⭐293)](https://github.com/rcieri/glab-tui) \[[glab-tui-crate](https://crates.io/crates/glab-tui-crate)] - A terminal UI for GitLab and GitHub built on top of glab and gh to manage issues, merge/pull requests, CI pipelines, runners, and releases [![CI](https://github.com/rcieri/glab-tui/actions/workflows/rust.yml/badge.svg?branch=main)](https://github.com/rcieri/glab-tui/actions/workflows/rust.yml)
+
+### Libraries / Artificial Intelligence
+
+*   [AntigmaLabs/ante (⭐2.1k)](https://github.com/AntigmaLabs/ante) \[[ante-llm](https://crates.io/crates/ante-llm)] - Streaming LLM client for the Anthropic, OpenAI, Gemini and Chat Completions APIs with OpenAI-compatible provider profiles (DeepSeek, GLM, Kimi, MiniMax, Qwen); the model layer of the Ante coding agent.
+
 ### Libraries / Text search
 
 *   [LEVOGNE/airust (⭐12)](https://github.com/LEVOGNE/airust) \[[airust](https://crates.io/crates/airust)] - In-memory knowledge engine with BM25 and TF-IDF search, optional hybrid semantic retrieval, reranking and a read-only MCP server for AI agents [![Build Status](https://github.com/LEVOGNE/airust/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/LEVOGNE/airust/actions/workflows/ci.yml)
@@ -2533,7 +2545,7 @@ A curated list of Rust code and resources.
 
 ### Libraries / Caching
 
-*   [hit-box/hitbox (⭐155)](https://github.com/hit-box/hitbox) - A declarative cache orchestration framework with HTTP middleware and multi-tier backends [![CI](https://github.com/hit-box/hitbox/actions/workflows/CI.yml/badge.svg)](https://github.com/hit-box/hitbox/actions/workflows/CI.yml)
+*   [hit-box/hitbox (⭐155)](https://github.com/hit-box/hitbox) \[[hitbox](https://crates.io/crates/hitbox)] - A declarative cache orchestration framework with HTTP middleware and multi-tier backends [![CI](https://github.com/hit-box/hitbox/actions/workflows/CI.yml/badge.svg)](https://github.com/hit-box/hitbox/actions/workflows/CI.yml)
 
 ## [Feb 08, 2026](/content/2026/02/08/README.md)
 

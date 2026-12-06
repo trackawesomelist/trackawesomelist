@@ -18,39 +18,119 @@ We track over 500 awesome list updates, and you can also subscribe to daily or w
 
 
 
-#### [1. Awesome Jax](/content/n2cholas/awesome-jax/README.md)
-
-##### Libraries / New Libraries
-
-*   [tensorcircuit-ng (⭐96)](https://github.com/tensorcircuit/tensorcircuit-ng) - Differentiable tensor-network-based quantum software framework. <img src="https://img.shields.io/github/stars/tensorcircuit/tensorcircuit-ng?style=social" align="center">
-
-##### Models and Projects / JAX
-
-*   [JAX-MPM (⭐20)](https://github.com/IntelligentMechanicsLab/JAX-MPM) - Differentiable material point simulation in JAX, with public dam-break validation and particle-trajectory friction-inversion examples.
-
-#### [2. Awesome Tensorflow Js](/content/aaronhma/awesome-tensorflow-js/README.md)
+#### [1. Awesome Tensorflow Js](/content/aaronhma/awesome-tensorflow-js/README.md)
 
 ##### 📖 Learn / 🤩 Powered by TensorFlow.js
 
 *   [SafeOS Guardian](https://safeos.sh/) - Motion and sound alerts from an old phone or laptop, with COCO-SSD person and animal alerts that run in the browser. \[[repo (⭐59)](https://github.com/framerslab/safeos)]
 
-#### [3. Awesome Webgl](/content/sjfricke/awesome-webgl/README.md)
+#### [2. Awesome Webgl](/content/sjfricke/awesome-webgl/README.md)
 
 ##### Particles and Effects / Firefox Specific Tools/Debugger
 
 *   [Dinggao UI (⭐18)](https://github.com/VaneAi888/dinggao-ui) - 12 zero-dependency, single-file 60fps WebGL2 liquid glass and Canvas UI micro-interaction components (MIT).
 
-#### [4. Free for Dev](/content/ripienaar/free-for-dev/README.md)
+#### [3. Awesome Iot](/content/HQarroum/awesome-iot/README.md)
+
+##### Software / Libraries and Tools
+
+*   [tdslite (⭐23)](https://github.com/tdslite/tdslite) - Send device data straight to Microsoft SQL Server: a header-only C++11 client that runs in 2 KB of RAM, with TLS (TDS 8.0 strict) and an ESPHome component.
+
+#### [4. Awesome Cpp](/content/fffaraz/awesome-cpp/README.md)
+
+##### Math
+
+*   [CCMath (⭐83)](https://github.com/Rinzii/ccmath) - A header-only C++17 library for fast, accurate compile-time and runtime mathematics. \[Apache-2.0 WITH LLVM-exception]
+
+#### [5. Awesome Gemini Cli](/content/Piebald-AI/awesome-gemini-cli/README.md)
+
+##### Interfaces
+
+*   [ShiftStage](https://shiftstage.app/r/awesome-gemini-cli) - Native iPhone, iPad and Apple Watch app with a small macOS agent that lets you answer and start Gemini CLI sessions running on your own Mac (and Claude Code, Codex, Qwen Code, opencode, Grok Build and Antigravity CLI): the session as a chat, approvals as buttons, plus a real terminal, files, git and processes. Free for one Mac on your own Wi-Fi, subscription for access from anywhere. Closed-source.
+
+##### Commands & Extensions
+
+*   [SightRadar skills (⭐1)](https://github.com/sightradar-hq/sightradar-skills) - Gemini CLI extension with 7 Agent Skills for the SightRadar face recognition API: find every photo a person appears in from one selfie, compare two faces, detect faces, bulk-index galleries and delete face data. Needs a SightRadar API key (paid API). Install: `gemini extensions install https://github.com/sightradar-hq/sightradar-skills`.
+
+##### Development Tools & Utilities
+
+*   [continuous-improvement (⭐11)](https://github.com/naimkatiman/continuous-improvement) - Hooks and skills for coding agents, installed into Gemini CLI with `npx continuous-improvement install --target gemini --hooks`: refuses destructive commands and blind edits, keeps a local log of tool calls, and loads saved lessons at session start. Gemini CLI runs the hooks only in a trusted folder.
+
+##### MCP Servers
+
+*   [Tivrin MCP (⭐0)](https://github.com/Tivrin/tivrin-mcp-server) - Zero-auth remote Streamable HTTP MCP server (`https://tivrin.com/mcp/public`, Official MCP Registry `io.github.Tivrin/tivrin-mcp-server`) exposing 600,000+ direct-employer open roles across 33,000+ companies and employer-stated salary benchmarks. Works with Gemini CLI: `gemini mcp add --transport http tivrin https://tivrin.com/mcp/public`.
+*   [Apex Flow Web Scraper](https://webscraper.apexflowlabs.com/integrations/gemini-cli.html?utm_source=awesome-gemini-cli\&utm_medium=referral) - Hosted MCP server for web scraping in Gemini CLI: add one `httpUrl` entry with a bearer API key to `settings.json`, then read pages as clean Markdown, crawl and map sites, search the web and check pages for changes. Firecrawl-compatible API; 1,000 free credits.
+*   [Simafri Suite](https://docs.simafri.com/en/suite/assistant-ia/) - Hosted MCP server for Simafri Suite, business email on your own domain: Gemini CLI reads, searches, replies to, forwards, schedules and files mail and works helpdesk tickets, with the rights of the person who connected it. Streamable HTTP at `https://suite-mcp.simafri.com/mcp`, with OAuth sign-in or a Bearer API key; add it with `gemini mcp add --transport http simafri-suite https://suite-mcp.simafri.com/mcp`.
+*   [Hirebase](https://www.hirebase.org/docs/mcp-server?utm_source=awesome-gemini-cli\&utm_medium=referral) - Hosted MCP server and Gemini CLI extension for live job postings collected from employers' own career pages and 80+ ATSs: search 7M+ jobs by title, skills, location, salary and seniority, read a posting in full, look up companies, and get salary percentiles, top hiring companies and top skills for any search. OAuth sign-in or API key; free plan.
+
+##### Documentation & Examples
+
+*   [Gemini CLI / Antigravity CLI with a custom Gemini endpoint](https://ethan-cur.github.io/claude-code-custom-base-url/gemini/) - Base URL rules (/gemini vs /gemini/v1beta), GEMINI\_API\_KEY, settings.json and 404 fixes for Gemini CLI, Antigravity CLI, @google/genai and OpenCode. Worked example uses a paid third-party API service that the author runs.
+
+#### [6. Awesome Jax](/content/n2cholas/awesome-jax/README.md)
+
+##### Libraries / New Libraries
+
+*   [driftax (⭐9)](https://github.com/wrkhard/driftax) - Drifting Generative Models - JAX/Flax implementation of [Generative Modeling via Drifting](https://arxiv.org/abs/2602.04770). <img src="https://img.shields.io/github/stars/wrkhard/driftax?style=social" align="center">
+*   [tensorcircuit-ng (⭐96)](https://github.com/tensorcircuit/tensorcircuit-ng) - Differentiable tensor-network-based quantum software framework. <img src="https://img.shields.io/github/stars/tensorcircuit/tensorcircuit-ng?style=social" align="center">
+*   [Exponax (⭐236)](https://github.com/Ceyron/exponax) - Efficient PDE solvers in 1D, 2D, and 3D using Fourier spectral methods and exponential time differencing. <img src="https://img.shields.io/github/stars/Ceyron/exponax?style=social" align="center">
+*   [gfnx (⭐97)](https://github.com/d-tiapkin/gfnx) - Fast and scalable library for Generative Flow Networks in JAX. <img src="https://img.shields.io/github/stars/d-tiapkin/gfnx?style=social" align="center">
+*   [tatva (⭐72)](https://github.com/smec-ethz/tatva) - Energy-centric finite-element library that allows writing any complex problem as an energy functional and uses JVPs and Sparse differentiation for scalability. <img src="https://img.shields.io/github/stars/smec-ethz/tatva?style=social" align="center">
+*   [sparsejac (⭐71)](https://github.com/mfschubert/sparsejac) - Efficient forward- and reverse-mode sparse jacobians with JAX. <img src="https://img.shields.io/github/stars/mfschubert/sparsejac?style=social" align="center">
+*   [Reinforced-lib (⭐66)](https://github.com/m-wojnar/reinforced-lib) - Reinforcement learning library built on JAX. <img src="https://img.shields.io/github/stars/m-wojnar/reinforced-lib?style=social" align="center">
+*   [AeroJAX (⭐360)](https://github.com/arriemeijer-creator/AeroJAX) - A high-performance, differentiable CFD solver for JAX optimized for Neural Operator integration and fast-loop simulation. <img src="https://img.shields.io/github/stars/arriemeijer-creator/AeroJAX?style=social" align="center">
+
+##### Models and Projects / JAX
+
+*   [JAX-MPM (⭐20)](https://github.com/IntelligentMechanicsLab/JAX-MPM) - Differentiable material point simulation in JAX, with public dam-break validation and particle-trajectory friction-inversion examples.
+
+#### [7. Magictools](/content/ellisonleao/magictools/README.md)
+
+##### Graphics / Assets/Placeholders
+
+*   :money\_with\_wings: [CSAF Verdant Library](https://csaf.itch.io/verdant-library) - 112 pixel art tileset packs in one download (73,635 tiles: 16x16 top down RPG overworlds, towns, dungeons and interiors, plus side view, hex, HD 32x32, Game Boy palette and 64x32 isometric volumes), with Godot 4 TileSets and Tiled .tsx files in 111 packs, RPG Maker MZ tileset images in 98 and a free sampler download. The tiles are generated by code written with AI tools.
+
+##### Graphics / Spritesheet Tools
+
+*   :tada: [Loopixel Sprite Importer & Halo Cleaner](https://loopixel.itch.io/loopixel-sprite-importers) - Free, open-source (MIT) sprite sheet and JSON atlas importers for Godot 4, Aseprite, Unity, and RPG Maker MV/MZ with `Nearest` filter enforcement and transparent alpha/chroma halo cleanup.
+*   :free: [SpriteFrames Generator](https://atelier10e.github.io/agents-web/agent-a/spriteframes-generator/) - Free browser tool that turns a sprite sheet into a Godot 4 SpriteFrames .tres. Files stay on your device.
+
+##### Graphics / Vector/Image Editor
+
+*   :free: [Palette Swapper](https://atelier10e.github.io/agents-web/agent-a/palette-swap/) - Free browser tool to recolour pixel-art sprites and apply Lospec palettes; PNG zip export. Files stay on your device.
+
+##### AI / Voxel Editors
+
+*   :free: [AI Game Vault](https://aigamevault.com) - Free directory of 220+ AI tools for making games, compared by price, license, engine support and GitHub stars, each checked against the tool's own page with the date. Also tracks games made with AI with their build logs, game jams that allow AI, and has a free MCP server so coding agents can search it.
+*   :money\_with\_wings: [Nimble Fox](https://nimblefox.ai/docs/agents) - Game hosting for AI coding agents: an agent uploads a browser game's web build and gets a link that plays on phones and the web. Free up to limits the agent can read.
+
+##### Music and Audio Editors / Voxel Editors
+
+*   :free: [Robot Voice Maker](https://robotvoicemaker.com/) - Free browser-based robotic NPC voice generator, 1982 SAM retro formant synthesizer, 16-band vocoder, and 8-bit bitcrusher for indie game dialogue and sci-fi SFX, with WAV (lossless) and MP3 export and royalty-free commercial use (no signup required).
+
+##### Ads / Voxel Editors
+
+*   :free: [Moonetix](https://moonetix.com/industries/games) - Offerwall for mobile, Unity, Godot and web games where players earn in-game currency by completing offers and the developer is paid per completed offer, with open-source Unity, Android, iOS and Godot integrations.
+
+#### [8. Free for Dev](/content/ripienaar/free-for-dev/README.md)
+
+##### Messaging and Streaming
+
+*   [textbee.dev](https://textbee.dev) - Open-source Android SMS gateway. Send and receive SMS through your own Android device with a REST API and webhooks. Free to send and receive up to 300 messages per month.
 
 ##### Monitoring
 
 *   [TrustComponent Monitoring](https://www.trustcomponent.com/en/products/monitoring) offers 10 free monitors with HTTP, ping or TCP checks every five minutes and one hosted status page.
 
-#### [5. Awesome Mac](/content/jaywcjlove/awesome-mac/README.md)
+#### [9. Awesome Mac](/content/jaywcjlove/awesome-mac/README.md)
 
 ##### Reading and Writing Tools / Ebooks
 
 *   [VoxCarrel](https://voxcarrel.com/) - Native library manager for audiobooks, ebooks and comics that keeps files in ordinary folders and collects Kindle, Kobo and Audible highlights. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/gemglobalventures/voxcarrel) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+
+##### Developer Tools / Developer Utilities
+
+*   [Tokenfield (⭐2)](https://github.com/Lysandrazyq/tokenfield) - Open-source native menu bar monitor for Claude Code, Codex, Gemini CLI, Cursor, and Antigravity with live progress, 5h/7d quota tracking, and local GitHub SVG usage cards. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Lysandrazyq/tokenfield) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
 ##### Design and Product / Screenshot Tools
 
@@ -68,39 +148,56 @@ We track over 500 awesome list updates, and you can also subscribe to daily or w
 
 *   [Zapret2Mac (⭐2)](https://github.com/ProxedService/zapret2-mac) - Menu bar app that restores YouTube and Discord when an ISP filters them with DPI, using the zapret2 engine without a VPN. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/ProxedService/zapret2-mac) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
+##### Utilities / Clipboard Tools
+
+*   [PastePlus](https://pasteplus.akang.store/en) - Native Swift 6 clipboard history (Clothesline, Cards & Follow Cursor), screenshot annotation, scrolling capture, auto-zoom screen recording, pin-to-screen, and collage — 100% local, cross-platform with Windows. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/k7airos/PastePlus) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+
+##### Utilities / Menu Bar Tools
+
+*   [Laylakqor (⭐4)](https://github.com/Abbos29/laylakqor) - Snow that settles on your windows and can follow the real weather, with a drift that works as a focus timer, a New Year garland that rings under the mouse and a snowman. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Abbos29/laylakqor) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+
 ##### Utilities / General Tools
 
 *   [Hue Configurator (⭐1)](https://github.com/syky27/hue-configurator) - Set up a Philips Hue home: rooms and zones, scenes, switch and motion sensor programs, firmware updates and bridge backups, over the local network only. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/syky27/hue-configurator) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ##### Utilities / Finder Tools
 
+*   [Bamboo Files (⭐8)](https://github.com/TursiThePanda/bamboo-files) - Dual-pane file manager with SFTP, FTP and S3, network shares that reconnect after sleep, 7z and RAR archives, and Android phones over USB without macFUSE; free for personal and non-commercial use. ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 *   [Blankly (⭐10)](https://github.com/Guf-Hub/blankly) - Create a new file or folder in the open Finder folder from a hotkey or the right-click menu, with your own templates. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Guf-Hub/blankly) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
 ##### Utilities / System Related Tools
 
 *   [Fannic (⭐2)](https://github.com/HanryYu/Fannic) - Native macOS fan controller for predictable Mac cooling: custom temperature curves, thermal-aware menu bar with timed speed overrides, and a fail-safe XPC helper. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/HanryYu/Fannic) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
-#### [6. Awesome Rust](/content/rust-unofficial/awesome-rust/README.md)
+#### [10. Awesome Rust](/content/rust-unofficial/awesome-rust/README.md)
 
 ##### Applications
 
 *   [alecvs3/MossDL (⭐70)](https://github.com/alecvs3/MossDL) - Cross-platform Tauri download manager with a multi-connection Rust transfer core, userspace WireGuard/proxy per-download routing, and file-host exploration [![CI](https://github.com/alecvs3/MossDL/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/alecvs3/MossDL/actions/workflows/ci.yml)
 
+##### Applications / Text editors
+
+*   [devot-notes/devot (⭐75)](https://github.com/devot-notes/devot) - Local-first Markdown notes app for macOS and iOS built with Tauri and Rust, with live preview, end-to-end encrypted sync, plugins, themes, and a built-in MCP bridge for AI tools. [![CI](https://github.com/devot-notes/devot/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/devot-notes/devot/actions/workflows/ci.yml)
+
+##### Development tools / Workflow Automation
+
+*   [rcieri/glab-tui (⭐293)](https://github.com/rcieri/glab-tui) \[[glab-tui-crate](https://crates.io/crates/glab-tui-crate)] - A terminal UI for GitLab and GitHub built on top of glab and gh to manage issues, merge/pull requests, CI pipelines, runners, and releases [![CI](https://github.com/rcieri/glab-tui/actions/workflows/rust.yml/badge.svg?branch=main)](https://github.com/rcieri/glab-tui/actions/workflows/rust.yml)
+
+##### Libraries / Artificial Intelligence
+
+*   [AntigmaLabs/ante (⭐2.1k)](https://github.com/AntigmaLabs/ante) \[[ante-llm](https://crates.io/crates/ante-llm)] - Streaming LLM client for the Anthropic, OpenAI, Gemini and Chat Completions APIs with OpenAI-compatible provider profiles (DeepSeek, GLM, Kimi, MiniMax, Qwen); the model layer of the Ante coding agent.
+
 ##### Libraries / Text search
 
 *   [LEVOGNE/airust (⭐12)](https://github.com/LEVOGNE/airust) \[[airust](https://crates.io/crates/airust)] - In-memory knowledge engine with BM25 and TF-IDF search, optional hybrid semantic retrieval, reranking and a read-only MCP server for AI agents [![Build Status](https://github.com/LEVOGNE/airust/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/LEVOGNE/airust/actions/workflows/ci.yml)
 
-#### [7. Awesome Cpp](/content/fffaraz/awesome-cpp/README.md)
+#### [11. Awesome Go](/content/avelino/awesome-go/README.md)
 
-##### Database
+##### Continuous Integration
 
-*   [tdslite (⭐23)](https://github.com/tdslite/tdslite) - Header-only C++11 client for Microsoft SQL Server that runs in 2 KB of RAM, from Arduino boards to Linux. \[MIT] [website](https://tdslite.github.io/)
+*   [gh-observer (⭐14)](https://github.com/fini-net/gh-observer) - Terminal watcher for GitHub PR checks and Actions runs that shows queue latency, runtimes, and ETAs from job history.
 
-##### Math
-
-*   [CCMath (⭐83)](https://github.com/Rinzii/ccmath) - A header-only C++17 library for fast, accurate compile-time and runtime mathematics. \[Apache-2.0 WITH LLVM-exception]
-
-#### [8. Awesome Zig](/content/zigcc/awesome-zig/README.md)
+#### [12. Awesome Zig](/content/zigcc/awesome-zig/README.md)
 
 ##### Fundamentals / Utility
 
@@ -112,6 +209,216 @@ We track over 500 awesome list updates, and you can also subscribe to daily or w
 *   [ip2location/ip2proxy-zig (⭐0)](https://github.com/ip2location/ip2proxy-zig) - Reader for IP2Proxy BIN databases that identifies VPN, proxy, Tor and data center addresses. AI-assisted.
 *   [ip2location/ip2location-io-zig (⭐0)](https://github.com/ip2location/ip2location-io-zig) - Client for the IP2Location.io IP geolocation API, supporting keyless and API key access. AI-assisted.
 
+#### [13. Awesome Testing](/content/TheJambo/awesome-testing/README.md)
+
+##### Software / API Testing
+
+*   [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) - Free browser tool for classifying saved AI API responses and SSE errors without sending requests.
+
+##### Software / Static Analysis
+
+*   [dead-tests (⭐1)](https://github.com/dylanpulver/dead-tests) - Finds tests that never run or can never fail, across Python, Java, Kotlin, C#, PHP, Ruby, Go, Rust and JS/TS.
+
+##### Blogs / Static Analysis
+
+*   [Testland](https://testland.io/blog)
+
+#### [14. Papers We Love](/content/papers-we-love/papers-we-love/README.md)
+
+##### Info / Other Good Places to Find Papers
+
+*   [arXiv Preprints Research MCP (⭐0)](https://github.com/theluckystrike/arxiv-preprints-research-mcp) (Public MCP server for searching arXiv preprints, reading abstracts, and pulling citations from AI clients)
+
+#### [15. Awesome Go](/content/abordage/awesome-go/README.md)
+
+##### 🏆 Top 100 by Stars
+
+*   [ory/hydra (⭐18k)](https://github.com/ory/hydra) — OAuth2 and OpenID Connect server ☆`17,703`
+*   [syncthing/syncthing (⭐91k)](https://github.com/syncthing/syncthing) — Open Source Continuous File Synchronization ☆`91,350`
+*   [rclone/rclone (⭐62k)](https://github.com/rclone/rclone) — Syncs files with cloud storage ☆`61,574`
+*   [nektos/act (⭐73k)](https://github.com/nektos/act) — Run your GitHub Actions locally ☆`72,886`
+*   [jesseduffield/lazydocker (⭐54k)](https://github.com/jesseduffield/lazydocker) — The lazier way to manage everything docker ☆`53,574`
+*   [abiosoft/colima (⭐32k)](https://github.com/abiosoft/colima) — Container runtimes on macOS (and Linux) with minimal setup ☆`31,953`
+*   [goharbor/harbor (⭐30k)](https://github.com/goharbor/harbor) — Container registry with access control and scanning ☆`29,853`
+*   [lima-vm/lima (⭐22k)](https://github.com/lima-vm/lima) — Linux virtual machines, with a focus on running containers ☆`22,570`
+*   [containerd/containerd (⭐22k)](https://github.com/containerd/containerd) — An open and reliable container runtime ☆`21,562`
+*   [google/cadvisor (⭐20k)](https://github.com/google/cadvisor) — Reports resource use of running containers ☆`19,566`
+*   [grafana/grafana (⭐78k)](https://github.com/grafana/grafana) — Dashboards for metrics, logs, and traces ☆`78,471`
+*   [aquasecurity/trivy (⭐40k)](https://github.com/aquasecurity/trivy) — Finds vulnerabilities and secrets in images and repos ☆`40,053`
+*   [grafana/loki (⭐29k)](https://github.com/grafana/loki) — Like Prometheus, but for logs. ☆`29,364`
+*   [influxdata/telegraf (⭐18k)](https://github.com/influxdata/telegraf) — Collects metrics, logs, and events ☆`17,938`
+*   [pulumi/pulumi (⭐26k)](https://github.com/pulumi/pulumi) — Pulumi - Infrastructure as Code in any programming language ☆`25,980`
+*   [gravitational/teleport (⭐21k)](https://github.com/gravitational/teleport) — Access gateway for servers, Kubernetes, and databases ☆`21,164`
+*   [istio/istio (⭐39k)](https://github.com/istio/istio) — Connect, secure, control, and observe services. ☆`38,563`
+*   [derailed/k9s (⭐35k)](https://github.com/derailed/k9s) — Kubernetes CLI To Manage Your Clusters In Style! ☆`35,215`
+*   [helm/helm (⭐30k)](https://github.com/helm/helm) — The Kubernetes Package Manager ☆`30,605`
+*   [cilium/cilium (⭐26k)](https://github.com/cilium/cilium) — eBPF-based Networking, Security, and Observability ☆`25,960`
+*   [argoproj/argo-cd (⭐25k)](https://github.com/argoproj/argo-cd) — Declarative Continuous Deployment for Kubernetes ☆`24,764`
+*   [go-delve/delve (⭐25k)](https://github.com/go-delve/delve) — Delve is a debugger for the Go programming language. ☆`24,986`
+*   [fatedier/frp (⭐111k)](https://github.com/fatedier/frp) — Reverse proxy for a server behind NAT ☆`111,041`
+*   [juanfont/headscale (⭐47k)](https://github.com/juanfont/headscale) — Self-hosted control server for Tailscale ☆`46,506`
+*   [tailscale/tailscale (⭐40k)](https://github.com/tailscale/tailscale) — The easiest, most secure way to use WireGuard and 2FA. ☆`40,385`
+*   [netbirdio/netbird (⭐32k)](https://github.com/netbirdio/netbird) — Mesh network across machines you control ☆`31,566`
+*   [slackhq/nebula (⭐19k)](https://github.com/slackhq/nebula) — Overlay network for hosts you control ☆`18,603`
+*   [gohugoio/hugo (⭐91k)](https://github.com/gohugoio/hugo) — The world’s fastest framework for building websites. ☆`90,653`
+*   [jesseduffield/lazygit (⭐84k)](https://github.com/jesseduffield/lazygit) — simple terminal UI for git commands ☆`84,360`
+*   [cli/cli (⭐48k)](https://github.com/cli/cli) — GitHub’s official command line tool ☆`47,546`
+*   [charmbracelet/gum (⭐25k)](https://github.com/charmbracelet/gum) — A tool for glamorous shell scripts ☆`24,803`
+*   [temporalio/temporal (⭐25k)](https://github.com/temporalio/temporal) — Temporal service ☆`24,900`
+
+##### Auth
+
+*   [casdoor/casdoor (⭐15k)](https://github.com/casdoor/casdoor) — Identity and access management server ☆`15,035`
+
+##### Databases
+
+*   [benbjohnson/litestream (⭐15k)](https://github.com/benbjohnson/litestream) — Streaming replication for SQLite. ☆`14,816`
+*   [weaviate/weaviate (⭐17k)](https://github.com/weaviate/weaviate) — Vector database for objects and embeddings ☆`16,984`
+
+##### DevOps & Build
+
+*   [opencontainers/runc (⭐14k)](https://github.com/opencontainers/runc) — Runs containers from an OCI bundle ☆`13,604`
+*   [distribution/distribution (⭐11k)](https://github.com/distribution/distribution) — Stores and serves OCI container images ☆`10,714`
+*   [nicholas-fedor/watchtower (⭐4.9k)](https://github.com/nicholas-fedor/watchtower) — Automate Docker container image updates ☆`4,948`
+*   [open-telemetry/opentelemetry-collector (⭐7.8k)](https://github.com/open-telemetry/opentelemetry-collector) — OpenTelemetry Collector ☆`7,834`
+*   [grafana/tempo (⭐5.6k)](https://github.com/grafana/tempo) — Stores distributed traces ☆`5,610`
+*   [kubernetes/kops (⭐17k)](https://github.com/kubernetes/kops) — Installs and upgrades Kubernetes clusters ☆`16,720`
+*   [GoogleContainerTools/skaffold (⭐16k)](https://github.com/GoogleContainerTools/skaffold) — Easy and Repeatable Kubernetes Development ☆`15,925`
+*   [kubernetes-sigs/kustomize (⭐12k)](https://github.com/kubernetes-sigs/kustomize) — Customization of kubernetes YAML configurations ☆`12,227`
+*   [linkerd/linkerd2 (⭐12k)](https://github.com/linkerd/linkerd2) — Service mesh for Kubernetes ☆`11,562`
+*   [kubernetes-sigs/metrics-server (⭐6.8k)](https://github.com/kubernetes-sigs/metrics-server) — Container metrics for Kubernetes autoscaling ☆`6,801`
+*   [stern/stern (⭐4.9k)](https://github.com/stern/stern) — ⎈ Multi pod and container log tailing for Kubernetes ☆`4,935`
+
+##### Finance & Blockchain
+
+*   [hyperledger/fabric (⭐17k)](https://github.com/hyperledger/fabric) — Permissioned distributed ledger ☆`16,793`
+
+##### Go Tooling
+
+*   [alajmo/sake (⭐754)](https://github.com/alajmo/sake) — Task runner for local and remote hosts ☆`754`
+
+##### Networking
+
+*   [coredns/coredns (⭐14k)](https://github.com/coredns/coredns) — CoreDNS is a DNS server that chains plugins ☆`14,488`
+*   [mr-karan/doggo (⭐4.6k)](https://github.com/mr-karan/doggo) — Command-line DNS Client for Humans. Written in Golang ☆`4,575`
+*   [c-robinson/iplib (⭐153)](https://github.com/c-robinson/iplib) — A library for working with IP addresses and networks in Go ☆`153`
+
+##### Security
+
+*   [smallstep/certificates (⭐9.1k)](https://github.com/smallstep/certificates) — Private certificate authority and ACME server ☆`9,136`
+*   [rfjakob/gocryptfs (⭐4.8k)](https://github.com/rfjakob/gocryptfs) — Encrypted overlay filesystem written in Go ☆`4,823`
+
+##### Utilities
+
+*   [wtfutil/wtf (⭐17k)](https://github.com/wtfutil/wtf) — The personal information dashboard for your terminal ☆`17,160`
+
+##### Version Control & Packages
+
+*   [gomods/athens (⭐4.8k)](https://github.com/gomods/athens) — A Go module datastore and proxy ☆`4,835`
+
+##### Workflow & Scheduling
+
+*   [argoproj/argo-workflows (⭐17k)](https://github.com/argoproj/argo-workflows) — Workflow Engine for Kubernetes ☆`17,140`
+
+#### [16. Awesome Mac](/content/abordage/awesome-mac/README.md)
+
+##### Audio & Video
+
+*   [SublerApp/Subler (⭐268)](https://github.com/SublerApp/Subler) — MP4 editor for subtitles, audio, chapters, and QuickTime tracks ☆`268`
+*   [vincentneo/LosslessSwitcher (⭐2k)](https://github.com/vincentneo/LosslessSwitcher) — Switches sample rate for Apple Music Lossless playback ☆`2,044`
+
+##### Communication
+
+*   [SakuraCordApp/SakuraCord (⭐182)](https://github.com/SakuraCordApp/SakuraCord) — A native macOS Discord client written in Swift and SwiftUI. ☆`182`
+
+##### Design & Graphics
+
+*   [KartikLabhshetwar/better-shot (⭐2.5k)](https://github.com/KartikLabhshetwar/better-shot) — Takes screenshots, records the screen, and edits video ☆`2,479`
+*   [michaelshimeles/rec-rs (⭐141)](https://github.com/michaelshimeles/rec-rs) — Records the screen and camera ☆`141`
+
+##### Developer Tools
+
+*   [alpcanaydin/tusk (⭐449)](https://github.com/alpcanaydin/tusk) — Keyboard-driven database client for macOS ☆`449`
+*   [emanuele-em/cove (⭐182)](https://github.com/emanuele-em/cove) — Database client for macOS, with one Swift plugin per engine ☆`182`
+*   [Augani/dory (⭐1.6k)](https://github.com/Augani/dory) — Runs Docker, Kubernetes, and Linux virtual machines on Apple Silicon ☆`1,642`
+*   [framna-dk/tartelet (⭐818)](https://github.com/framna-dk/tartelet) — Runs GitHub Actions jobs in ephemeral virtual machines ☆`818`
+
+##### File Management
+
+*   [mikekazakov/nimble-commander (⭐779)](https://github.com/mikekazakov/nimble-commander) — Nimble Commander - dual-pane file manager for Mac ☆`779`
+*   [ganeshrvel/openmtp (⭐7.8k)](https://github.com/ganeshrvel/openmtp) — OpenMTP - Advanced Android File Transfer Application for macOS ☆`7,855`
+
+##### Gaming
+
+*   [azmasm/hermit (⭐198)](https://github.com/azmasm/hermit) — Turns Switch game dumps into native Apple Silicon apps ☆`198`
+*   [AppleBlox/appleblox (⭐201)](https://github.com/AppleBlox/appleblox) — Lightweight Roblox launcher for MacOS ☆`201`
+
+##### Networking
+
+*   [Tunnelblick/Tunnelblick (⭐3.3k)](https://github.com/Tunnelblick/Tunnelblick) — OpenVPN client for macOS ☆`3,315`
+*   [Saffsanity/sill (⭐5.2k)](https://github.com/Saffsanity/sill) — Shows a Mac window live on iPhone or iPad ☆`5,328`
+
+##### Productivity
+
+*   [One-Clip/OneClip (⭐553)](https://github.com/One-Clip/OneClip) — Clipboard history for macOS, with screenshots and local sync ☆`553`
+
+##### Reading & Writing
+
+*   [davidhoo/MarkdownReader (⭐141)](https://github.com/davidhoo/MarkdownReader) — Reads Markdown with a file tree and a rendered preview ☆`141`
+
+##### Security
+
+*   [sinhong2011/triwarden (⭐106)](https://github.com/sinhong2011/triwarden) — Password manager for Vaultwarden and Bitwarden ☆`119`
+*   [doug-leith/appFirewall (⭐170)](https://github.com/doug-leith/appFirewall) — Shows and blocks network connections for each Mac app ☆`170`
+
+##### System Tools
+
+*   [felixhageloh/uebersicht (⭐5k)](https://github.com/felixhageloh/uebersicht) — ˈyːbɐˌzɪçt ☆`5,033`
+*   [mczachurski/wallpapper (⭐3.4k)](https://github.com/mczachurski/wallpapper) — Builds dynamic wallpapers for macOS ☆`3,446`
+*   [quicksilver/Quicksilver (⭐2.9k)](https://github.com/quicksilver/Quicksilver) — Quicksilver Project Source ☆`2,949`
+*   [MMFoundation/WallpaperMachine (⭐1.8k)](https://github.com/MMFoundation/WallpaperMachine) — Plays Wallpaper Engine scenes and video on the desktop ☆`1,751`
+*   [Toxblh/MTMR (⭐4.4k)](https://github.com/Toxblh/MTMR) — Custom Touch Bar layout for MacBook Pro ☆`4,369`
+*   [yujitach/MenuMeters (⭐3.1k)](https://github.com/yujitach/MenuMeters) — CPU, memory, disk, and network meters in the menu bar ☆`3,093`
+*   [munki/munki (⭐3.5k)](https://github.com/munki/munki) — Managed software installation for macOS — ☆`3,493`
+*   [Homebrew/BrewUI (⭐2.9k)](https://github.com/Homebrew/BrewUI) — Homebrew's official macOS GUI ☆`2,911`
+*   [wickenico/WailBrew (⭐2.9k)](https://github.com/wickenico/WailBrew) — Installs and updates Homebrew packages, casks, and services ☆`2,873`
+*   [Installomator/Installomator (⭐1.5k)](https://github.com/Installomator/Installomator) — Installation script to deploy standard software on Macs ☆`1,525`
+*   [msitarzewski/brew-browser (⭐1.1k)](https://github.com/msitarzewski/brew-browser) — Graphical interface for Homebrew packages and casks ☆`1,096`
+*   [Marginal/QuickLookVideo (⭐3.7k)](https://github.com/Marginal/QuickLookVideo) — Quick Look previews for video files in Finder ☆`3,684`
+*   [ealeksandrov/ProvisionQL (⭐2.5k)](https://github.com/ealeksandrov/ProvisionQL) — Quick Look plugin for mobile apps and provisioning profiles ☆`2,475`
+*   [rime/squirrel (⭐6.6k)](https://github.com/rime/squirrel) — Rime input method for macOS ☆`6,591`
+*   [azooKey/azooKey-Desktop (⭐1.1k)](https://github.com/azooKey/azooKey-Desktop) — Japanese input method for macOS ☆`1,126`
+*   [jasonwong1991/WonderBox (⭐600)](https://github.com/jasonwong1991/WonderBox) — Cleans disk space and controls fans and sleep ☆`599`
+*   [openvanilla/openvanilla (⭐548)](https://github.com/openvanilla/openvanilla) — Providing common input methods to Mac users ☆`548`
+*   [mtgto/macSKK (⭐323)](https://github.com/mtgto/macSKK) — Yet Another macOS SKK Input Method ☆`323`
+*   [kiding/SokIM (⭐261)](https://github.com/kiding/SokIM) — Korean and English input method for macOS ☆`261`
+*   [macadmins/outset (⭐254)](https://github.com/macadmins/outset) — Runs packages and scripts at boot, login, or on demand ☆`254`
+*   [leaperone/smctl (⭐160)](https://github.com/leaperone/smctl) — Sets fan curves, charge limits, and power policy ☆`160`
+*   [navilera/NavilIMEforMac (⭐121)](https://github.com/navilera/NavilIMEforMac) — Hangul input method for macOS ☆`121`
+
+##### 🏆 Top 50 by Stars
+
+*   [TheBoredTeam/boring.notch (⭐12k)](https://github.com/TheBoredTeam/boring.notch) — TheBoringNotch: Not so boring notch That Rocks ☆`11,539`
+*   [tw93/Mole (⭐76k)](https://github.com/tw93/Mole) — Cleans junk from a Mac or PC ☆`77,329`
+
+##### Window Management
+
+*   [OmniNull/OmniWM (⭐3.8k)](https://github.com/OmniNull/OmniWM) — Tiling window manager for Apple Silicon Macs ☆`3,798`
+*   [acsandmann/rift (⭐2.8k)](https://github.com/acsandmann/rift) — a tiling window manager for macos ☆`2,797`
+*   [karinushka/paneru (⭐2.5k)](https://github.com/karinushka/paneru) — A sliding, tiling window manager for MacOS. ☆`2,538`
+
+##### Browsers
+
+*   [ZigaoWang/zigzag (⭐401)](https://github.com/ZigaoWang/zigzag) — Feels great. Weighs nothing. The lightweight browser for Mac. ☆`414`
+*   [antiwork/chromeless (⭐282)](https://github.com/antiwork/chromeless) — Borderless browser for screenshots and fullscreen video ☆`282`
+*   [athasdev/browser (⭐106)](https://github.com/athasdev/browser) — Native macOS browser built with SwiftUI and WebKit ☆`106`
+
+##### 🌱 50 rising
+
+*   [marks-zyz/NoMicSwitch (⭐13)](https://github.com/marks-zyz/NoMicSwitch) — Never let AirPods hijack your Mac's microphone: pins the default ☆`15`
+*   [roypadina/SmartHiddenBar (⭐8)](https://github.com/roypadina/SmartHiddenBar) — Hide, list and open macOS 27 menu bar items - a Hidden Bar ☆`9`
+*   [royalpinto007/boardeject (⭐2)](https://github.com/royalpinto007/boardeject) — Export Apple Freeform selections to editable Excalidraw files ☆`2`
+
 ### [Dec 05, 2026](/content/2026/12/05/README.md)
 
 
@@ -122,13 +429,6 @@ We track over 500 awesome list updates, and you can also subscribe to daily or w
 
 *   [dashAI (⭐513)](https://github.com/DashAISoftware/dashAI) - Train, evaluate, compare and explain machine learning models on tabular, text, image and time series data without writing code, with local LLM chat, RAG and image generation. ([Website](https://www.dash-ai.com/)) — `Python` `JavaScript`
 
-##### ⏱️ Productivity (298) / ✏️ Text (17)
-
-*   [Stenografista (⭐7)](https://github.com/pantafive/stenografista) - Records calls from any app and turns them into searchable transcripts with speaker labels and summaries, processed on-device, with a local MCP server for AI agents. ([Website](https://stenografista.com)) — `Swift`
-*   [Krewbot (⭐7)](https://github.com/krewbot-organization/LocalMuse) - Open-source Muse alternative that runs on your Mac instead of Meta's servers: mail, calendar and browser errands, with memory kept as local Markdown files. ([Website](https://www.krewbot.com)) — `Swift` `TypeScript`
-*   [Bracemark (⭐5)](https://github.com/stxapps/bracemark-monorepo) - Safari extension for an end-to-end encrypted bookmark manager: save links into lists and tags, encrypted on your Mac before they sync to the web, iOS, and Android apps. ([Website](https://bracemark.com)) ([App Store](https://apps.apple.com/app/id6814343506?platform=mac)) — `TypeScript` `Swift`
-*   [Zapthen (⭐15)](https://github.com/depthsky2016/zapthen) - Menu bar app with a selection action bar, searchable clipboard history, a hold-right-click launcher and menu bar icon hiding. ([Website](https://zapthen.com)) — `Swift`
-
 ##### 👨‍💻 Development (149)
 
 *   [Agent Duel (⭐100)](https://github.com/bottomless/agent-duel) - Runs blind tests of coding models on your own repo. Two hidden models work on the same prompt, you vote before they are named, and the votes build a public leaderboard. ([Website](https://agentduel.com)) — `TypeScript`
@@ -136,6 +436,12 @@ We track over 500 awesome list updates, and you can also subscribe to daily or w
 ##### 💻 IDE (16) / ✏️ Text (17)
 
 *   [CresoEdit (⭐3)](https://github.com/cresohq/cresoedit) - GPU-rendered code editor with Git, a terminal, and built-in chat for Claude Code, Codex, Cursor, and other coding agents. — `Rust`
+
+##### ⏱️ Productivity (298) / ✏️ Text (17)
+
+*   [Krewbot (⭐7)](https://github.com/krewbot-organization/LocalMuse) - Open-source Muse alternative that runs on your Mac instead of Meta's servers: mail, calendar and browser errands, with memory kept as local Markdown files. ([Website](https://www.krewbot.com)) — `Swift` `TypeScript`
+*   [Bracemark (⭐5)](https://github.com/stxapps/bracemark-monorepo) - Safari extension for an end-to-end encrypted bookmark manager: save links into lists and tags, encrypted on your Mac before they sync to the web, iOS, and Android apps. ([Website](https://bracemark.com)) ([App Store](https://apps.apple.com/app/id6814343506?platform=mac)) — `TypeScript` `Swift`
+*   [Zapthen (⭐15)](https://github.com/depthsky2016/zapthen) - Menu bar app with a selection action bar, searchable clipboard history, a hold-right-click launcher and menu bar icon hiding. ([Website](https://zapthen.com)) — `Swift`
 
 ##### 🎧 Music (36) / ✏️ Text (17)
 
@@ -281,37 +587,7 @@ We track over 500 awesome list updates, and you can also subscribe to daily or w
 *   [claude-dnd-skill (⭐183)](https://github.com/neuralinitiative/claude-dnd-skill) by [Bobby-Gray](https://github.com/Bobby-Gray) - A plugin that makes Claude a persistent D\&D 5e Dungeon Master: real-RNG dice, combat and condition tracking, 2014/2024 rulesets, PDF module import with enforced story beats, campaign state that survives context compaction, and an optional TV/phone display companion for in-person play.\ <img src="https://img.shields.io/github/created-at/neuralinitiative/claude-dnd-skill?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="created">  <img src="https://img.shields.io/github/last-commit/neuralinitiative/claude-dnd-skill?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="last-commit">  <img src="https://img.shields.io/github/license/neuralinitiative/claude-dnd-skill?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="license">  <img src="https://img.shields.io/github/stars/neuralinitiative/claude-dnd-skill?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="stars">
 *   [kicad-happy (⭐1.9k)](https://github.com/aklofas/kicad-happy) by [Andrew Klofas](https://github.com/aklofas) - Skills for KiCad electronics design review. Stdlib-only Python analyzers parse schematics, PCB layouts and Gerbers into structured findings (power tree, ESD coverage, filters), plus EMC pre-compliance checks, SPICE simulation of detected subcircuits, BOM sourcing, and JLCPCB/PCBWay fab prep.\ <img src="https://img.shields.io/github/created-at/aklofas/kicad-happy?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="created">  <img src="https://img.shields.io/github/last-commit/aklofas/kicad-happy?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="last-commit">  <img src="https://img.shields.io/github/license/aklofas/kicad-happy?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="license">  <img src="https://img.shields.io/github/stars/aklofas/kicad-happy?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="stars">
 
-#### [9. Awesome Gemini Cli](/content/Piebald-AI/awesome-gemini-cli/README.md)
-
-##### Interfaces
-
-*   [Paneherd](https://paneherd.com/?utm_source=awesome-gemini-cli\&utm_medium=referral) - Free, open-source (MIT) VS Code and Cursor extension that runs Gemini CLI side by side with Claude Code, Codex, Copilot, Antigravity and other agents in a grid of editor terminals, each pane optionally in its own git worktree. Live status and the permission inbox cover Claude Code and Codex; Gemini CLI panes run as plain terminals.
-
-##### Agent Orchestration & CLI Tools
-
-*   [mestrecs/skills (⭐24)](https://github.com/mestrecs/skills) - Agent skills that run several Gemini CLI, Claude Code and Codex chats on one repo at once: a git worktree per chat, a shared test queue, a pull request each, review by a different model and a one-at-a-time merge queue. Also lets Claude Code chats send helper and review work to Gemini CLI.
-
-##### Commands & Extensions
-
-*   [Sprites (⭐0)](https://github.com/sprites-ai/ads-mcp-servers) - AI marketing agent for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads plus SEO, through Sprites' hosted MCP server (OAuth sign-in). It audits accounts, finds wasted spend and proposes changes as approval cards that only run after you approve. Needs a Sprites account; paid plans with a 7-day trial. Install: `gemini extensions install https://github.com/sprites-ai/ads-mcp-servers`.
-*   [Desearch (⭐3)](https://github.com/Desearch-ai/mcp-desearch) - Gemini CLI extension that connects to Desearch's hosted MCP server to search the web and public social platforms with a Desearch API key. Install: `gemini extensions install https://github.com/Desearch-ai/mcp-desearch`.
-
-##### Development Tools & Utilities
-
-*   [SlimePulse (⭐0)](https://github.com/waterdolphinkiller/slimepulse) - Lightweight (<10 MB) Tauri 2 + WebGL2 3D desktop pet and companion for Gemini CLI, Claude Code, Codex CLI, OpenCode, and Cursor. Ships a zero-dependency stdio MCP server (`node mcp-server/index.mjs` exposing `slimepulse_set_state`, `slimepulse_notify`, and `slimepulse_report_usage`), escalates dangerous commands (`rm -rf`, `git push --force`, `DROP TABLE`) to a red `NEED_APPROVAL` alert, and melts out of view during Zoom/OBS screen shares. Local-first, zero telemetry, MIT.
-
-##### MCP Servers
-
-*   [SendForMe](https://sendforme.co/?ref=awesome-gemini-cli) - SendForMe lets your AI agent mail real paper letters. See the exact proof, then we print it, mail it First-Class or Certified and track it. Remote Streamable HTTP MCP server with OAuth sign-in. Paid, $2.49 per letter. Install: `gemini mcp add --transport http sendforme https://sendforme.co/mcp`
-*   [Eventtia MCP (⭐0)](https://github.com/Eventtia/connect-mcp-server) - Official remote MCP server for the Eventtia event management platform: 51 tools to manage events, attendees, registrations, agendas, check-ins and payments. Streamable HTTP with OAuth 2.1 sign-in (`/mcp auth eventtia`); requires an Eventtia account. Install as a Gemini CLI extension: `gemini extensions install https://github.com/Eventtia/connect-mcp-server`, or add with: `gemini mcp add --transport http eventtia https://connect-mcp.eventtia.com/mcp`.
-*   [MimikFlow](https://mimikflow.com/features/mcp?utm_source=awesome-gemini-cli\&utm_medium=referral) - Hosted MCP server for MimikFlow, an AI SDR for LinkedIn B2B prospecting: check account, campaign and pipeline status, search prospects and add them to a campaign, approve drafted messages, read and answer prospect conversations, adjust targeting and see booked meetings. Remote Streamable HTTP with OAuth sign-in; the server is closed source. Requires a MimikFlow Pro plan or higher (from €97/month), 14-day free trial without a card. Add with `gemini mcp add --transport http mimikflow https://mimikflow.com/api/mcp`, or install the extension with `gemini extensions install https://github.com/mohamedalani/mimikflow-mcp`, then `/mcp auth mimikflow`.
-*   [Groundsocial (⭐0)](https://github.com/shivanshmehendiratta/groundsocial-mcp) - Hosted MCP server and Gemini CLI extension for public social and web data: Reddit, X, TikTok, Instagram, YouTube (comments and transcripts), LinkedIn, Bluesky, Hacker News, Google and 70+ more platforms as JSON, one read-only tool per endpoint, filterable with `?platforms=`. API key or OAuth (`/mcp auth groundsocial`); 100 free credits, then prepaid. Install: `gemini extensions install https://github.com/shivanshmehendiratta/groundsocial-mcp`.
-
-##### Documentation & Examples
-
-*   [AGENTS.md examples for every coding agent (TerminalBlog)](https://terminalblog.com/agents-md/) - Copy-paste rules files for five agents, including a GEMINI.md for Gemini CLI, plus a table of which instruction file each agent reads and how nested and global files load.
-
-#### [10. Awesome Amazon Seller](/content/ScaleLeap/awesome-amazon-seller/README.md)
+#### [9. Awesome Amazon Seller](/content/ScaleLeap/awesome-amazon-seller/README.md)
 
 ##### Software and Tools
 
@@ -323,7 +599,7 @@ We track over 500 awesome list updates, and you can also subscribe to daily or w
 
 *   [FBA Prep List](https://fbapreplist.com/) - Free directory of 352 US Amazon FBA prep centers, searchable by state and service.
 
-#### [11. Public Apis](/content/public-apis/public-apis/README.md)
+#### [10. Public Apis](/content/public-apis/public-apis/README.md)
 
 ##### APILayer APIs
 
@@ -777,7 +1053,7 @@ We track over 500 awesome list updates, and you can also subscribe to daily or w
 
 
 
-#### [12. Awesome Cl](/content/CodyReichert/awesome-cl/README.md)
+#### [11. Awesome Cl](/content/CodyReichert/awesome-cl/README.md)
 
 ##### TOML
 
@@ -835,23 +1111,43 @@ We track over 500 awesome list updates, and you can also subscribe to daily or w
 
 *   [ingot (⭐1)](https://github.com/genworks/ingot/) - Git in Common Lisp, repositories byte-for-byte the ones C Git makes, with no git binary and no subprocess. *Built with LLMs*. MIT.
 
-#### [13. Awesome Testing](/content/TheJambo/awesome-testing/README.md)
+#### [12. Awesome Gemini Cli](/content/Piebald-AI/awesome-gemini-cli/README.md)
 
-##### Software / Test Execution Infrastructure
+##### Interfaces
 
-*   [progon (⭐0)](https://github.com/rebaseandpanic/progon) - A self-hosted MIT CLI that runs existing test suites across languages and frameworks on a team's Linux VMs in one command, supports mutation testing on the Git diff, and returns a concise verdict with failure details.
+*   [Paneherd](https://paneherd.com/?utm_source=awesome-gemini-cli\&utm_medium=referral) - Free, open-source (MIT) VS Code and Cursor extension that runs Gemini CLI side by side with Claude Code, Codex, Copilot, Antigravity and other agents in a grid of editor terminals, each pane optionally in its own git worktree. Live status and the permission inbox cover Claude Code and Codex; Gemini CLI panes run as plain terminals.
 
-##### Software / Test Report Diagnostics
+##### Agent Orchestration & CLI Tools
 
-*   [Supercov (⭐178)](https://github.com/supercorp-ai/supercov) - Open source (MIT) per-test line, branch and MC/DC coverage and mutation testing for the test command a project already runs, in eight languages.
+*   [mestrecs/skills (⭐24)](https://github.com/mestrecs/skills) - Agent skills that run several Gemini CLI, Claude Code and Codex chats on one repo at once: a git worktree per chat, a shared test queue, a pull request each, review by a different model and a one-at-a-time merge queue. Also lets Claude Code chats send helper and review work to Gemini CLI.
 
-#### [14. Free for Dev](/content/ripienaar/free-for-dev/README.md)
+##### Commands & Extensions
+
+*   [Sprites (⭐0)](https://github.com/sprites-ai/ads-mcp-servers) - AI marketing agent for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads plus SEO, through Sprites' hosted MCP server (OAuth sign-in). It audits accounts, finds wasted spend and proposes changes as approval cards that only run after you approve. Needs a Sprites account; paid plans with a 7-day trial. Install: `gemini extensions install https://github.com/sprites-ai/ads-mcp-servers`.
+*   [Desearch (⭐3)](https://github.com/Desearch-ai/mcp-desearch) - Gemini CLI extension that connects to Desearch's hosted MCP server to search the web and public social platforms with a Desearch API key. Install: `gemini extensions install https://github.com/Desearch-ai/mcp-desearch`.
+
+##### Development Tools & Utilities
+
+*   [SlimePulse (⭐0)](https://github.com/waterdolphinkiller/slimepulse) - Lightweight (<10 MB) Tauri 2 + WebGL2 3D desktop pet and companion for Gemini CLI, Claude Code, Codex CLI, OpenCode, and Cursor. Ships a zero-dependency stdio MCP server (`node mcp-server/index.mjs` exposing `slimepulse_set_state`, `slimepulse_notify`, and `slimepulse_report_usage`), escalates dangerous commands (`rm -rf`, `git push --force`, `DROP TABLE`) to a red `NEED_APPROVAL` alert, and melts out of view during Zoom/OBS screen shares. Local-first, zero telemetry, MIT.
+
+##### MCP Servers
+
+*   [SendForMe](https://sendforme.co/?ref=awesome-gemini-cli) - SendForMe lets your AI agent mail real paper letters. See the exact proof, then we print it, mail it First-Class or Certified and track it. Remote Streamable HTTP MCP server with OAuth sign-in. Paid, $2.49 per letter. Install: `gemini mcp add --transport http sendforme https://sendforme.co/mcp`
+*   [Eventtia MCP (⭐0)](https://github.com/Eventtia/connect-mcp-server) - Official remote MCP server for the Eventtia event management platform: 51 tools to manage events, attendees, registrations, agendas, check-ins and payments. Streamable HTTP with OAuth 2.1 sign-in (`/mcp auth eventtia`); requires an Eventtia account. Install as a Gemini CLI extension: `gemini extensions install https://github.com/Eventtia/connect-mcp-server`, or add with: `gemini mcp add --transport http eventtia https://connect-mcp.eventtia.com/mcp`.
+*   [MimikFlow](https://mimikflow.com/features/mcp?utm_source=awesome-gemini-cli\&utm_medium=referral) - Hosted MCP server for MimikFlow, an AI SDR for LinkedIn B2B prospecting: check account, campaign and pipeline status, search prospects and add them to a campaign, approve drafted messages, read and answer prospect conversations, adjust targeting and see booked meetings. Remote Streamable HTTP with OAuth sign-in; the server is closed source. Requires a MimikFlow Pro plan or higher (from €97/month), 14-day free trial without a card. Add with `gemini mcp add --transport http mimikflow https://mimikflow.com/api/mcp`, or install the extension with `gemini extensions install https://github.com/mohamedalani/mimikflow-mcp`, then `/mcp auth mimikflow`.
+*   [Groundsocial (⭐0)](https://github.com/shivanshmehendiratta/groundsocial-mcp) - Hosted MCP server and Gemini CLI extension for public social and web data: Reddit, X, TikTok, Instagram, YouTube (comments and transcripts), LinkedIn, Bluesky, Hacker News, Google and 70+ more platforms as JSON, one read-only tool per endpoint, filterable with `?platforms=`. API key or OAuth (`/mcp auth groundsocial`); 100 free credits, then prepaid. Install: `gemini extensions install https://github.com/shivanshmehendiratta/groundsocial-mcp`.
+
+##### Documentation & Examples
+
+*   [AGENTS.md examples for every coding agent (TerminalBlog)](https://terminalblog.com/agents-md/) - Copy-paste rules files for five agents, including a GEMINI.md for Gemini CLI, plus a table of which instruction file each agent reads and how nested and global files load.
+
+#### [13. Free for Dev](/content/ripienaar/free-for-dev/README.md)
 
 ##### Email
 
 *   [FlatInbox](https://flatinbox.com) - Free business email on your own domain: 500 emails sent and 5,000 received a month, 10 GB storage, unlimited team members, addresses and domains. No credit card required.
 
-#### [15. Awesome Selfhosted](/content/awesome-selfhosted/awesome-selfhosted/README.md)
+#### [14. Awesome Selfhosted](/content/awesome-selfhosted/awesome-selfhosted/README.md)
 
 ##### Software / Generative Artificial Intelligence (GenAI)
 
@@ -865,7 +1161,7 @@ We track over 500 awesome list updates, and you can also subscribe to daily or w
 
 *   [Aastro](https://capricont.github.io/aastro-docs/) - Extensible API Gateway written in Go. ([Source Code (⭐25)](https://github.com/capricont/aastro)) `Apache-2.0` `Go/Docker`
 
-#### [16. Awesome Mac](/content/jaywcjlove/awesome-mac/README.md)
+#### [15. Awesome Mac](/content/jaywcjlove/awesome-mac/README.md)
 
 ##### Reading and Writing Tools / Note-taking
 
@@ -908,7 +1204,7 @@ We track over 500 awesome list updates, and you can also subscribe to daily or w
 
 *   [LuxCurve (⭐0)](https://github.com/nonml/LuxCurve) - Open-source menu bar app that replaces automatic brightness on the built-in display with a brightness and warmth curve calibrated to your own preferences. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/nonml/LuxCurve) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
-#### [17. Awesome Rust](/content/rust-unofficial/awesome-rust/README.md)
+#### [16. Awesome Rust](/content/rust-unofficial/awesome-rust/README.md)
 
 ##### Applications / System tools
 
@@ -934,17 +1230,27 @@ We track over 500 awesome list updates, and you can also subscribe to daily or w
 
 *   [emgyrz/colorsys.rs (⭐51)](https://github.com/emgyrz/colorsys.rs) \[[colorsys](https://crates.io/crates/colorsys)] - Color conversion and manipulation: RGB, HSL, CMYK and ANSI 256 colors, hex and CSS strings, no\_std [![CI](https://github.com/emgyrz/colorsys.rs/actions/workflows/tests.yml/badge.svg?branch=master)](https://github.com/emgyrz/colorsys.rs/actions/workflows/tests.yml)
 
-#### [18. Awesome Zig](/content/zigcc/awesome-zig/README.md)
+#### [17. Awesome Zig](/content/zigcc/awesome-zig/README.md)
 
 ##### Fundamentals / Utility
 
 *   [BRATAN-CORP/clap (⭐9)](https://github.com/BRATAN-CORP/clap) - Command-line frontend for C/C++ that provisions a pinned, checksum-verified Zig toolchain and supports CMake and Ninja. AI-assisted.
 
+#### [18. Awesome Testing](/content/TheJambo/awesome-testing/README.md)
+
+##### Software / Test Execution Infrastructure
+
+*   [progon (⭐0)](https://github.com/rebaseandpanic/progon) - A self-hosted MIT CLI that runs existing test suites across languages and frameworks on a team's Linux VMs in one command, supports mutation testing on the Git diff, and returns a concise verdict with failure details.
+
+##### Software / Test Report Diagnostics
+
+*   [Supercov (⭐178)](https://github.com/supercorp-ai/supercov) - Open source (MIT) per-test line, branch and MC/DC coverage and mutation testing for the test command a project already runs, in eight languages.
+
 #### [19. Awesome Mac](/content/abordage/awesome-mac/README.md)
 
-##### 🌱 50 rising / Shell Utilities
+##### 🌱 50 rising
 
-*   [Yvsleyen00941/Frostline (⭐4)](https://github.com/Yvsleyen00941/Frostline) — Snow piles up on your windows, and a little red plow clears it ☆`1`
+*   [Yvsleyen00941/Frostline (⭐4)](https://github.com/Yvsleyen00941/Frostline) — Snow piles up on your windows, and a little red plow clears it ☆`5`
 *   [yestoall/tics (⭐9)](https://github.com/yestoall/tics) — Make the Mac sound like a mechanical keyboard and mouse ☆`9`
 *   [jazzyalex/stargazer-bar (⭐7)](https://github.com/jazzyalex/stargazer-bar) — Tracks GitHub stars and release downloads in the menu bar. ☆`7`
 
@@ -993,64 +1299,13 @@ We track over 500 awesome list updates, and you can also subscribe to daily or w
 
 *   [prune (⭐0)](https://github.com/c0ptr/prune-zsh-theme) - A three-line, tree-style Zsh prompt, colored with the momo palette (Open Color). Includes decorators for the time and current directory.
 
-#### [6. Awesome Neovim](/content/rockerBOO/awesome-neovim/README.md)
-
-##### LSP
-
-*   [sontungexpt/mason-scout (⭐2)](https://github.com/sontungexpt/mason-scout) - Discover and get recommendations for Mason packages based on your development workflow.
-
-##### Utility / Cursorline
-
-*   [tariksucu/converter-studio.nvim (⭐1)](https://github.com/tariksucu/converter-studio.nvim) - Convert the current file to another format with your locally installed tools or through the Converter Studio desktop app or cloud.
-
-##### Utility / CSV Files
-
-*   [ga2631/csvsql.nvim (⭐3)](https://github.com/ga2631/csvsql.nvim) - Read-only, live-updating CSV/TSV table viewer with full SQL querying powered by DuckDB.
-
-#### [7. Magictools](/content/ellisonleao/magictools/README.md)
-
-##### Graphics / Assets/Placeholders
-
-*   :money\_with\_wings: [AFTERGRID](https://pulsar-assets.itch.io/aftergrid) - Cyberpunk HUD controls and six animated instrument loops. Includes a free radar sprite sheet and a Godot 4 sample.
-
-##### Graphics / Modeling
-
-*   :money\_with\_wings: [Almighty](https://almighty.you/) - Browser AI 3D game asset generator (textured GLB, Draco Compact GLB, Mixamo-ready FBX with embedded textures, and STL) plus free local 3D file tools (GLB/FBX/OBJ/STL/USDZ/VRM converter, Draco compressor, and Mixamo animation merger).
-
-##### Engines and Frameworks / Voxel Editors
-
-*   :free: [LGUI (⭐183)](https://github.com/LumioGames/LGUI) - Source-available (PolyForm Shield 1.0.0, free for commercial games) cross-engine game UI framework for AI coding agents: author FairyGUI screens and TypeScript MVC in the browser with headless tests and screenshot verification, then export to Unity.
-
-##### AI / Voxel Editors
-
-*   :money\_with\_wings: [AI Game Makers](https://aigamemakers.com) - Turns a one-line prompt into a playable Roblox game, with a .rbxlx export in about 35 minutes. Free to try, with paid plans.
-*   :moneybag: [Chunkyard](https://chunkyard.net/) - Game engine that connects to your Claude or Codex subscription to make top-down 2D games faster. Exports to Windows, macOS, Linux and the web, or publishes free to play.chunkyard.net.
-
-##### Collections / Voxel Editors
-
-*   :free: [Purple Maple Anime Game BGM](https://bgm.ai-purplemaple.com/) - 60 seamless-loop anime and JRPG game BGM tracks across 10 genres in 48 kHz OGG (-16 LUFS); 40 CC0 1.0 (no credit required) and 20 CC BY 4.0, free for commercial use with no signup. Created with open-source ACE-Step 1.5 and bar-aligned with equal-power crossfades for click-free looping.
-
-##### Blogs and Portals / Voxel Editors
-
-*   [Tripo 3D Games](https://www.tripo3d.ai/3d-games) - Free 3D browser games, 113 in 14 genres, made with AI game makers and coding agents; some game pages list the AI-generated 3D models they use. No download or sign-up.
-
-##### Project Management / Voxel Editors
-
-*   :money\_with\_wings: [Kanbanq](https://www.kanbanq.app/) - Kanban board for game dev teams with cycles, Tasks for later, 3D model and audio previews on cards, and an AI assistant.
-
-#### [8. Awesome Playcanvas](/content/playcanvas/awesome-playcanvas/README.md)
+#### [6. Awesome Playcanvas](/content/playcanvas/awesome-playcanvas/README.md)
 
 ##### Games / Messenger Games
 
 *   [Bitmoji Party](https://www.snapchat.com/lens/1a8ad04e1c6a48ea9838eb770ff72988) - Multiplayer party games on Snapchat.
 
-#### [9. Awesome Iot](/content/HQarroum/awesome-iot/README.md)
-
-##### Software / Libraries and Tools
-
-*   [Pinscope (⭐50)](https://github.com/pinscope-dev/pinscope-esp) - ESP32 remote access: its own HTTPS address, live logs, metrics, decoded crash reports and OTA updates, in 9.4 KB of RAM. ESP-IDF, Arduino, PlatformIO.
-
-#### [10. Awesome Transit](/content/CUTR-at-USF/awesome-transit/README.md)
+#### [7. Awesome Transit](/content/CUTR-at-USF/awesome-transit/README.md)
 
 ##### GTFS Timetable Publishing Tools / Rust
 
@@ -1082,7 +1337,7 @@ We track over 500 awesome list updates, and you can also subscribe to daily or w
 
 *   [Airport-to-City-Centre Access Index](https://mubboo.flights/research/airport-city-access-index) - Source-linked CSV and methodology for published public transport times and fares in a 60-city panel (September 2026 snapshot), with CC BY 4.0 data, documented missing values and fixed city-centre endpoints.
 
-#### [11. Awesome Javascript](/content/sorrycc/awesome-javascript/README.md)
+#### [8. Awesome Javascript](/content/sorrycc/awesome-javascript/README.md)
 
 ##### Package Managers
 
@@ -1470,17 +1725,7 @@ We track over 500 awesome list updates, and you can also subscribe to daily or w
 *   [MaximAbramchuck/awesome-interviews (⭐86k)](https://github.com/DopplerHQ/awesome-interview-questions) **📦 Archived** - A curated awesome list of lists of interview questions. Feel free to contribute!
 *   [apvarun/awesome-bun (⭐3.7k)](https://github.com/oven-sh/awesome-bun) - A curated list of awesome things related to Bun
 
-#### [12. Awesome Go](/content/avelino/awesome-go/README.md)
-
-##### Game Development
-
-*   [gravitton/grid (⭐5)](https://github.com/gravitton/grid) - Generic 2D grids: rectangular, isometric and hexagonal, with sight and pathfinding.
-
-##### Security
-
-*   [y509 (⭐42)](https://github.com/dyokto/y509) - TUI for X.509 certificate chains that reports whether a chain verifies and, separately, whether a server served it correctly.
-
-#### [13. Awesome Agents](/content/Scottcjn/awesome-agents/README.md)
+#### [9. Awesome Agents](/content/Scottcjn/awesome-agents/README.md)
 
 ##### Platforms
 
@@ -1539,27 +1784,12 @@ We track over 500 awesome list updates, and you can also subscribe to daily or w
 
 *   [WebsiteBench (⭐942)](https://github.com/TIGER-AI-Lab/WebsiteBench) - Benchmark for agents that reconstruct full-stack websites through browser exploration, evaluated on appearance and behavior.
 
-#### [14. Awesome Testing](/content/TheJambo/awesome-testing/README.md)
+#### [10. Awesome Mac](/content/jaywcjlove/awesome-mac/README.md)
 
-##### Software / AI & LLM Testing
+##### Audio and Video Tools / Audio Record and Process
 
-*   [Open QA Protocol (OQP) (⭐18)](https://github.com/OrangeproAI/open-qa-protocol) - An OpenAPI 3.1 standard for agentic software verification. Discover capabilities, query business rules, assess release risk, and execute autonomous testing workflows.
-
-##### Software / Screen Recording & Session Replays
-
-*   [DemoCI (⭐0)](https://github.com/devansh2396/democi) - Compiles Playwright flows into interactive HTML product tours, auto-zoom MP4 demo videos, and annotated Markdown guides in CI.
-
-##### Blogs / Static Analysis
-
-*   [TesterPath](https://testerpath.com/)
-
-#### [15. Free for Dev](/content/ripienaar/free-for-dev/README.md)
-
-##### BaaS
-
-*   [FastHook](https://www.fasthook.io/) - Connect your apps to automate tasks. The free plan includes 5,000 credits per month and supports up to 3 active workflows.
-
-#### [16. Awesome Mac](/content/jaywcjlove/awesome-mac/README.md)
+*   [Stenografista (⭐7)](https://github.com/pantafive/stenografista) - Call recorder that transcribes, labels speakers and summarizes calls from any app on-device, with full-text search and a local MCP server for AI agents. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/pantafive/stenografista) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [EQ](https://dylenq.github.io/macos-parametric-eq/) - Free, open-source system-wide parametric equalizer that imports AutoEq profiles and needs no audio driver. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/dylenq/macos-parametric-eq) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ##### Reading and Writing Tools / Markdown Tools [![](https://jaywcjlove.github.io/sb/ico/min-awesome.svg "Awesome List")](https://github.com/BubuAnabelas/awesome-markdown#tools)
 
@@ -1601,10 +1831,6 @@ We track over 500 awesome list updates, and you can also subscribe to daily or w
 
 *   [AMR](https://amraudio.app) - Menu bar server for Apple Music with automatic bit-perfect DAC sample-rate switching, 64-bit DSD256/PCM DSP, room Auto-PEQ, and phone/tablet remote control. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/1orgar/amr) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
-##### Audio and Video Tools / Audio Record and Process
-
-*   [EQ](https://dylenq.github.io/macos-parametric-eq/) - Free, open-source system-wide parametric equalizer that imports AutoEq profiles and needs no audio driver. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/dylenq/macos-parametric-eq) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
-
 ##### Download Management Tools / Audio Record and Process
 
 *   [MacGet](https://macget.suryansh.work/) - Native open-source download manager that learns each host's connection limit, resumes dropped downloads, catches browser downloads, and handles video and BitTorrent. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Suryansh-Codes2209/Macget) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
@@ -1625,35 +1851,116 @@ We track over 500 awesome list updates, and you can also subscribe to daily or w
 
 *   [Metanoia Clean (⭐1)](https://github.com/juanfraguirao/metanoia-clean) - Free, open-source SwiftUI cleaner for junk, large files, duplicates and app leftovers, with a sunburst disk map, that moves everything to the Trash and never touches protected folders. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/juanfraguirao/metanoia-clean) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
-#### [17. Awesome Rust](/content/rust-unofficial/awesome-rust/README.md)
-
-##### Applications / Productivity
-
-*   [0xTaoZ/onebrain-rooms (⭐49)](https://github.com/0xTaoZ/onebrain-rooms) - Native macOS workspace (Tauri + Rust) where Claude Code, Codex, and Gemini CLI collaborate in one group chat with a shared git-backed Markdown memory, per-agent read cursors, and per-run git file undo.
-
-#### [18. Awesome Cpp](/content/fffaraz/awesome-cpp/README.md)
+#### [11. Awesome Cpp](/content/fffaraz/awesome-cpp/README.md)
 
 ##### Integrated Development Environment
 
 *   [GridLock (⭐11)](https://github.com/bnorthern42/GridLock) - Open-source C++23 and Qt6 IDE and graphical debugger for parallel MPI, OpenMP, and HPC workflows built on GDB/MI. \[MIT] [website (⭐11)](https://github.com/bnorthern42/GridLock/wiki)
 
+#### [12. Awesome Neovim](/content/rockerBOO/awesome-neovim/README.md)
+
+##### LSP
+
+*   [sontungexpt/mason-scout (⭐2)](https://github.com/sontungexpt/mason-scout) - Discover and get recommendations for Mason packages based on your development workflow.
+
+##### Utility / Cursorline
+
+*   [tariksucu/converter-studio.nvim (⭐1)](https://github.com/tariksucu/converter-studio.nvim) - Convert the current file to another format with your locally installed tools or through the Converter Studio desktop app or cloud.
+
+##### Utility / CSV Files
+
+*   [ga2631/csvsql.nvim (⭐3)](https://github.com/ga2631/csvsql.nvim) - Read-only, live-updating CSV/TSV table viewer with full SQL querying powered by DuckDB.
+
+#### [13. Magictools](/content/ellisonleao/magictools/README.md)
+
+##### Graphics / Assets/Placeholders
+
+*   :money\_with\_wings: [AFTERGRID](https://pulsar-assets.itch.io/aftergrid) - Cyberpunk HUD controls and six animated instrument loops. Includes a free radar sprite sheet and a Godot 4 sample.
+
+##### Graphics / Modeling
+
+*   :money\_with\_wings: [Almighty](https://almighty.you/) - Browser AI 3D game asset generator (textured GLB, Draco Compact GLB, Mixamo-ready FBX with embedded textures, and STL) plus free local 3D file tools (GLB/FBX/OBJ/STL/USDZ/VRM converter, Draco compressor, and Mixamo animation merger).
+
+##### Engines and Frameworks / Voxel Editors
+
+*   :free: [LGUI (⭐183)](https://github.com/LumioGames/LGUI) - Source-available (PolyForm Shield 1.0.0, free for commercial games) cross-engine game UI framework for AI coding agents: author FairyGUI screens and TypeScript MVC in the browser with headless tests and screenshot verification, then export to Unity.
+
+##### AI / Voxel Editors
+
+*   :money\_with\_wings: [AI Game Makers](https://aigamemakers.com) - Turns a one-line prompt into a playable Roblox game, with a .rbxlx export in about 35 minutes. Free to try, with paid plans.
+*   :moneybag: [Chunkyard](https://chunkyard.net/) - Game engine that connects to your Claude or Codex subscription to make top-down 2D games faster. Exports to Windows, macOS, Linux and the web, or publishes free to play.chunkyard.net.
+
+##### Collections / Voxel Editors
+
+*   :free: [Purple Maple Anime Game BGM](https://bgm.ai-purplemaple.com/) - 60 seamless-loop anime and JRPG game BGM tracks across 10 genres in 48 kHz OGG (-16 LUFS); 40 CC0 1.0 (no credit required) and 20 CC BY 4.0, free for commercial use with no signup. Created with open-source ACE-Step 1.5 and bar-aligned with equal-power crossfades for click-free looping.
+
+##### Blogs and Portals / Voxel Editors
+
+*   [Tripo 3D Games](https://www.tripo3d.ai/3d-games) - Free 3D browser games, 113 in 14 genres, made with AI game makers and coding agents; some game pages list the AI-generated 3D models they use. No download or sign-up.
+
+##### Project Management / Voxel Editors
+
+*   :money\_with\_wings: [Kanbanq](https://www.kanbanq.app/) - Kanban board for game dev teams with cycles, Tasks for later, 3D model and audio previews on cards, and an AI assistant.
+
+#### [14. Awesome Iot](/content/HQarroum/awesome-iot/README.md)
+
+##### Software / Libraries and Tools
+
+*   [Pinscope (⭐50)](https://github.com/pinscope-dev/pinscope-esp) - ESP32 remote access: its own HTTPS address, live logs, metrics, decoded crash reports and OTA updates, in 9.4 KB of RAM. ESP-IDF, Arduino, PlatformIO.
+
+#### [15. Free for Dev](/content/ripienaar/free-for-dev/README.md)
+
+##### BaaS
+
+*   [FastHook](https://www.fasthook.io/) - Connect your apps to automate tasks. The free plan includes 5,000 credits per month and supports up to 3 active workflows.
+
+#### [16. Awesome Rust](/content/rust-unofficial/awesome-rust/README.md)
+
+##### Applications / Productivity
+
+*   [0xTaoZ/onebrain-rooms (⭐49)](https://github.com/0xTaoZ/onebrain-rooms) - Native macOS workspace (Tauri + Rust) where Claude Code, Codex, and Gemini CLI collaborate in one group chat with a shared git-backed Markdown memory, per-agent read cursors, and per-run git file undo.
+
+#### [17. Awesome Go](/content/avelino/awesome-go/README.md)
+
+##### Game Development
+
+*   [gravitton/grid (⭐5)](https://github.com/gravitton/grid) - Generic 2D grids: rectangular, isometric and hexagonal, with sight and pathfinding.
+
+##### Security
+
+*   [y509 (⭐42)](https://github.com/dyokto/y509) - TUI for X.509 certificate chains that reports whether a chain verifies and, separately, whether a server served it correctly.
+
+#### [18. Awesome Testing](/content/TheJambo/awesome-testing/README.md)
+
+##### Software / AI & LLM Testing
+
+*   [Open QA Protocol (OQP) (⭐18)](https://github.com/OrangeproAI/open-qa-protocol) - An OpenAPI 3.1 standard for agentic software verification. Discover capabilities, query business rules, assess release risk, and execute autonomous testing workflows.
+
+##### Software / Screen Recording & Session Replays
+
+*   [DemoCI (⭐0)](https://github.com/devansh2396/democi) - Compiles Playwright flows into interactive HTML product tours, auto-zoom MP4 demo videos, and annotated Markdown guides in CI.
+
+##### Blogs / Static Analysis
+
+*   [TesterPath](https://testerpath.com/)
+
 #### [19. Awesome Mac](/content/abordage/awesome-mac/README.md)
 
-##### Communication / Collaboration
+##### Communication
 
-*   [off-grid-ai/OGAD (⭐157)](https://github.com/off-grid-ai/OGAD) — Off Grid AI Desktop: local chat, images, file search and voice ☆`190`
+*   [off-grid-ai/OGAD (⭐157)](https://github.com/off-grid-ai/OGAD) — Off Grid AI Desktop: local chat, images, file search and voice ☆`193`
 
-##### System Tools / System Utilities
+##### System Tools
 
-*   [melissa-pereira-deel/home-rec (⭐15)](https://github.com/melissa-pereira-deel/home-rec) — Capture whatever your Mac is playing as a lossless WAV ☆`16`
+*   [melissa-pereira-deel/home-rec (⭐15)](https://github.com/melissa-pereira-deel/home-rec) — Capture whatever your Mac is playing as a lossless WAV ☆`17`
 
-##### 🌱 50 rising / Shell Utilities
+##### 🌱 50 rising
 
+*   [halinskiy/Corder (⭐8)](https://github.com/halinskiy/Corder) — Meeting recorder with no bot: mic and system audio, local Whisper ☆`8`
 *   [a692570/bolo (⭐9)](https://github.com/a692570/bolo) — Voice dictation for macOS, powered by Telnyx AI. Hold Right Option ☆`9`
 *   [berkinefeavci/healthy-battery (⭐9)](https://github.com/berkinefeavci/healthy-battery) — Free, open-source battery care for Apple Silicon ☆`9`
 *   [RoketrP/QuotaBar (⭐5)](https://github.com/RoketrP/QuotaBar) — Free, open-source Codex usage tracker for the macOS menu bar: monitor ☆`5`
 *   [DenisVisualStudio/SpaceGlance (⭐2)](https://github.com/DenisVisualStudio/SpaceGlance) — Free space of every disk in menu bar and desktop widgets ☆`2`
-*   [halinskiy/Corder (⭐8)](https://github.com/halinskiy/Corder) — Meeting recorder with no bot: mic and system audio, local Whisper ☆`8`
 *   [Yvsleyen00941/Rime (⭐4)](https://github.com/Yvsleyen00941/Rime) — Minimalist macOS PDF reader with frosted-ice distraction-free focus ☆`4`
 
 ---
@@ -1665,59 +1972,59 @@ We track over 500 awesome list updates, and you can also subscribe to daily or w
 1. [Public Apis](/content/public-apis/public-apis/README.md) - ([Source](https://github.com/public-apis/public-apis) ⭐ 503K 📝 12&#x2F;05) - A collective list of free APIs
 2. [Free Programming Books (English, By Programming Language)](/content/EbookFoundation/free-programming-books/README.md) - ([Source](https://github.com/EbookFoundation/free-programming-books) ⭐ 403K 📝 12&#x2F;04) - :books: Freely available programming books
 3. [Awesome Selfhosted](/content/awesome-selfhosted/awesome-selfhosted/README.md) - ([Source](https://github.com/awesome-selfhosted/awesome-selfhosted) ⭐ 343K 📝 12&#x2F;05) - A list of Free Software network services and web applications which can be hosted on your own servers
-4. [Awesome Go](/content/avelino/awesome-go/README.md) - ([Source](https://github.com/avelino/awesome-go) ⭐ 197K 📝 12&#x2F;04) - A curated list of awesome Go frameworks, libraries and software
+4. [Awesome Go](/content/avelino/awesome-go/README.md) - ([Source](https://github.com/avelino/awesome-go) ⭐ 197K 📝 12&#x2F;06) - A curated list of awesome Go frameworks, libraries and software
 5. [Awesome Python](/content/vinta/awesome-python/README.md) - ([Source](https://github.com/vinta/awesome-python) ⭐ 335K 📝 11&#x2F;28) - The definitive list that answers "I want to do X in Python, which tool should I use?"
 6. [Free for Dev](/content/ripienaar/free-for-dev/README.md) - ([Source](https://github.com/ripienaar/free-for-dev) ⭐ 143K 📝 12&#x2F;06) - A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev
 7. [Awesome Mac](/content/jaywcjlove/awesome-mac/README.md) - ([Source](https://github.com/jaywcjlove/awesome-mac) ⭐ 120K 📝 12&#x2F;06) -  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.
-8. [Awesome Cpp](/content/fffaraz/awesome-cpp/README.md) - ([Source](https://github.com/fffaraz/awesome-cpp) ⭐ 75K 📝 12&#x2F;06) - A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. Inspired by awesome-... stuff.
-9. [Awesome Machine Learning](/content/josephmisiti/awesome-machine-learning/README.md) - ([Source](https://github.com/josephmisiti/awesome-machine-learning) ⭐ 75K 📝 12&#x2F;04) - A curated list of awesome Machine Learning frameworks, libraries and software.
+8. [Papers We Love](/content/papers-we-love/papers-we-love/README.md) - ([Source](https://github.com/papers-we-love/papers-we-love) ⭐ 112K 📝 12&#x2F;06) - Papers from the computer science community to read and discuss.
+9. [Awesome Cpp](/content/fffaraz/awesome-cpp/README.md) - ([Source](https://github.com/fffaraz/awesome-cpp) ⭐ 75K 📝 12&#x2F;06) - A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny things. Inspired by awesome-... stuff.
 10. [Awesome Rust](/content/rust-unofficial/awesome-rust/README.md) - ([Source](https://github.com/rust-unofficial/awesome-rust) ⭐ 61K 📝 12&#x2F;06) - A curated list of Rust code and resources.
-11. [Awesome Claude Code](/content/hesreallyhim/awesome-claude-code/README.md) - ([Source](https://github.com/hesreallyhim/awesome-claude-code) ⭐ 59K 📝 12&#x2F;05) - A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins
-12. [Open Source Mac Os Apps](/content/serhii-londar/open-source-mac-os-apps/README.md) - ([Source](https://github.com/serhii-londar/open-source-mac-os-apps) ⭐ 52K 📝 12&#x2F;05) - 🚀 Awesome list of open source applications for macOS. https://t.me/s/opensourcemacosapps
-13. [Awesome for Beginners](/content/MunGell/awesome-for-beginners/README.md) - ([Source](https://github.com/MunGell/awesome-for-beginners) ⭐ 92K 📝 11&#x2F;24) - A list of awesome beginners-friendly projects.
-14. [Awesome Javascript](/content/sorrycc/awesome-javascript/README.md) - ([Source](https://github.com/sorrycc/awesome-javascript) ⭐ 35K 📝 12&#x2F;04) - 🐢 A collection of awesome browser-side  JavaScript libraries, resources and shiny things.
-15. [Awesome Datascience](/content/academic/awesome-datascience/README.md) - ([Source](https://github.com/academic/awesome-datascience) ⭐ 30K 📝 12&#x2F;05) - :memo: An awesome Data Science repository to learn and apply for real world problems.
-16. [Awesome Falsehood](/content/kdeldycke/awesome-falsehood/README.md) - ([Source](https://github.com/kdeldycke/awesome-falsehood) ⭐ 28K 📝 12&#x2F;05) - 😱 Falsehoods Programmers Believe in
-17. [Awesome Neovim](/content/rockerBOO/awesome-neovim/README.md) - ([Source](https://github.com/rockerBOO/awesome-neovim) ⭐ 22K 📝 12&#x2F;04) - Collections of awesome neovim plugins.
-18. [Awesome Osint](/content/jivoi/awesome-osint/README.md) - ([Source](https://github.com/jivoi/awesome-osint) ⭐ 31K 📝 11&#x2F;30) - :scream: A curated list of amazingly awesome OSINT
-19. [Awesome Privacy](/content/pluja/awesome-privacy/README.md) - ([Source](https://github.com/pluja/awesome-privacy) ⭐ 20K 📝 12&#x2F;03) - Awesome Privacy - A curated list of services and alternatives that respect your privacy because PRIVACY MATTERS.
-20. [Awesome Zsh Plugins](/content/unixorn/awesome-zsh-plugins/README.md) - ([Source](https://github.com/unixorn/awesome-zsh-plugins) ⭐ 18K 📝 12&#x2F;04) - A collection of ZSH frameworks, plugins, themes and tutorials.
-21. [Magictools](/content/ellisonleao/magictools/README.md) - ([Source](https://github.com/ellisonleao/magictools) ⭐ 18K 📝 12&#x2F;04) - :video_game: :pencil: A list of Game Development resources to make magic happen.
-22. [Static Analysis](/content/analysis-tools-dev/static-analysis/README.md) - ([Source](https://github.com/analysis-tools-dev/static-analysis) ⭐ 15K 📝 12&#x2F;04) - ⚙️ A curated list of static analysis (SAST) tools and linters for all programming languages, config files, build tools, and more. The focus is on tools which improve code quality.
-23. [Awesome Graphql](/content/chentsulin/awesome-graphql/README.md) - ([Source](https://github.com/chentsulin/awesome-graphql) ⭐ 15K 📝 12&#x2F;03) - Awesome list of GraphQL
-24. [Awesome Fastapi](/content/mjhea0/awesome-fastapi/README.md) - ([Source](https://github.com/mjhea0/awesome-fastapi) ⭐ 12K 📝 12&#x2F;04) - A curated list of awesome things related to FastAPI
-25. [Awesome Postgres](/content/dhamaniasad/awesome-postgres/README.md) - ([Source](https://github.com/dhamaniasad/awesome-postgres) ⭐ 12K 📝 12&#x2F;02) - A curated list of awesome PostgreSQL software, libraries, tools and resources, inspired by awesome-mysql
-26. [Awesome Langchain](/content/kyrolabs/awesome-langchain/README.md) - ([Source](https://github.com/kyrolabs/awesome-langchain) ⭐ 9.6K 📝 12&#x2F;03) - 😎 Awesome list of tools and projects with the awesome LangChain framework
-27. [Awesome Readme](/content/matiassingers/awesome-readme/README.md) - ([Source](https://github.com/matiassingers/awesome-readme) ⭐ 22K 📝 11&#x2F;23) - A curated list of awesome READMEs
-28. [Awesome Chatgpt Prompts](/content/f/awesome-chatgpt-prompts/README.md) - ([Source](https://github.com/f/awesome-chatgpt-prompts) ⭐ 177K 📝 11&#x2F;01) - f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
-29. [Awesome Electronics](/content/kitspace/awesome-electronics/README.md) - ([Source](https://github.com/kitspace/awesome-electronics) ⭐ 8.4K 📝 12&#x2F;01) - A curated list of awesome resources for Electronic Engineers and hobbyists
-30. [Android Security Awesome](/content/ashishb/android-security-awesome/README.md) - ([Source](https://github.com/ashishb/android-security-awesome) ⭐ 9.8K 📝 11&#x2F;29) - A collection of android security related resources
-31. [Awesome Math](/content/rossant/awesome-math/README.md) - ([Source](https://github.com/rossant/awesome-math) ⭐ 17K 📝 11&#x2F;22) - A curated list of awesome mathematics resources
-32. [Awesome Analytics](/content/newTendermint/awesome-analytics/README.md) - ([Source](https://github.com/newTendermint/awesome-analytics) ⭐ 4.3K 📝 12&#x2F;05) - A curated list of analytics frameworks, software and other tools.
-33. [Awesome Iot](/content/HQarroum/awesome-iot/README.md) - ([Source](https://github.com/HQarroum/awesome-iot) ⭐ 4.6K 📝 12&#x2F;04) - 🤖 A curated list of awesome Internet of Things projects and resources.
-34. [Awesome Incident Response](/content/meirwah/awesome-incident-response/README.md) - ([Source](https://github.com/meirwah/awesome-incident-response) ⭐ 9.6K 📝 11&#x2F;26) - A curated list of tools for incident response
-35. [Awesome Algorithms](/content/tayllan/awesome-algorithms/README.md) - ([Source](https://github.com/tayllan/awesome-algorithms) ⭐ 26K 📝 11&#x2F;16) - A curated list of awesome places to learn and/or practice algorithms.
-36. [Open Source Flutter Apps](/content/tortuvshin/open-source-flutter-apps/README.md) - ([Source](https://github.com/tortuvshin/open-source-flutter-apps) ⭐ 4.5K 📝 12&#x2F;03) - A curated, self-refreshing directory of real open-source application codebases - built for developers who want to learn from production apps and find projects worth contributing to.
-37. [Awesome Data Engineering](/content/igorbarinov/awesome-data-engineering/README.md) - ([Source](https://github.com/igorbarinov/awesome-data-engineering) ⭐ 9.3K 📝 11&#x2F;25) - A curated list of data engineering tools for software developers
-38. [Awesome Tmux](/content/rothgar/awesome-tmux/README.md) - ([Source](https://github.com/rothgar/awesome-tmux) ⭐ 10K 📝 11&#x2F;24) - A list of awesome resources for tmux
-39. [Awesome Vue](/content/vuejs/awesome-vue/README.md) - ([Source](https://github.com/vuejs/awesome-vue) ⭐ 73K 📝 11&#x2F;04) - 🎉 A curated list of awesome things related to Vue.js
-40. [Awesome Rails](/content/gramantin/awesome-rails/README.md) - ([Source](https://github.com/gramantin/awesome-rails) ⭐ 3.9K 📝 12&#x2F;03) - A curated list of awesome things related to Ruby on Rails
-41. [Awesome Cl](/content/CodyReichert/awesome-cl/README.md) - ([Source](https://github.com/CodyReichert/awesome-cl) ⭐ 3K 📝 12&#x2F;05) - A curated list of awesome Common Lisp frameworks, libraries and other shiny stuff.
-42. [Awesome Design Systems](/content/alexpate/awesome-design-systems/README.md) - ([Source](https://github.com/alexpate/awesome-design-systems) ⭐ 26K 📝 11&#x2F;13) - 💅🏻 ⚒ A collection of awesome design systems
-43. [Awesome Blazor](/content/AdrienTorris/awesome-blazor/README.md) - ([Source](https://github.com/AdrienTorris/awesome-blazor) ⭐ 9.4K 📝 11&#x2F;23) - Resources for Blazor, a .NET web framework using C#/Razor and HTML that runs in the browser with WebAssembly.
-44. [Awesome Zig](/content/zigcc/awesome-zig/README.md) - ([Source](https://github.com/zigcc/awesome-zig) ⭐ 2.6K 📝 12&#x2F;06) - A collaborative list of awesome Zig libraries and resources. 
-45. [Awesome Engineering Team Management](/content/kdeldycke/awesome-engineering-team-management/README.md) - ([Source](https://github.com/kdeldycke/awesome-engineering-team-management) ⭐ 2.6K 📝 12&#x2F;05) - 👔 How to transition from software development to engineering management
-46. [Awesome Testing](/content/TheJambo/awesome-testing/README.md) - ([Source](https://github.com/TheJambo/awesome-testing) ⭐ 2.4K 📝 12&#x2F;05) - A curated list of testing resources
-47. [Discount for Student Dev](/content/AchoArnold/discount-for-student-dev/README.md) - ([Source](https://github.com/AchoArnold/discount-for-student-dev) ⭐ 3.4K 📝 12&#x2F;02) - This is list of discounts on software (SaaS, PaaS, IaaS, etc.) and other offerings for developers who are students
-48. [Awesome Jax](/content/n2cholas/awesome-jax/README.md) - ([Source](https://github.com/n2cholas/awesome-jax) ⭐ 2.2K 📝 12&#x2F;06) - JAX - A curated list of resources https://github.com/google/jax
-49. [Awesome Terraform](/content/shuaibiyy/awesome-terraform/README.md) - ([Source](https://github.com/shuaibiyy/awesome-terraform) ⭐ 6.7K 📝 11&#x2F;24) - Curated list of resources on HashiCorp's Terraform and OpenTofu
-50. [Awesome Deno](/content/denolib/awesome-deno/README.md) - ([Source](https://github.com/denolib/awesome-deno) ⭐ 4.4K 📝 11&#x2F;27) - Curated list of awesome things related to Deno
+11. [Awesome Machine Learning](/content/josephmisiti/awesome-machine-learning/README.md) - ([Source](https://github.com/josephmisiti/awesome-machine-learning) ⭐ 75K 📝 12&#x2F;04) - A curated list of awesome Machine Learning frameworks, libraries and software.
+12. [Awesome Claude Code](/content/hesreallyhim/awesome-claude-code/README.md) - ([Source](https://github.com/hesreallyhim/awesome-claude-code) ⭐ 59K 📝 12&#x2F;05) - A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins
+13. [Open Source Mac Os Apps](/content/serhii-londar/open-source-mac-os-apps/README.md) - ([Source](https://github.com/serhii-londar/open-source-mac-os-apps) ⭐ 52K 📝 12&#x2F;05) - 🚀 Awesome list of open source applications for macOS. https://t.me/s/opensourcemacosapps
+14. [Awesome for Beginners](/content/MunGell/awesome-for-beginners/README.md) - ([Source](https://github.com/MunGell/awesome-for-beginners) ⭐ 92K 📝 11&#x2F;24) - A list of awesome beginners-friendly projects.
+15. [Awesome Javascript](/content/sorrycc/awesome-javascript/README.md) - ([Source](https://github.com/sorrycc/awesome-javascript) ⭐ 35K 📝 12&#x2F;04) - 🐢 A collection of awesome browser-side  JavaScript libraries, resources and shiny things.
+16. [Awesome Datascience](/content/academic/awesome-datascience/README.md) - ([Source](https://github.com/academic/awesome-datascience) ⭐ 30K 📝 12&#x2F;05) - :memo: An awesome Data Science repository to learn and apply for real world problems.
+17. [Awesome Falsehood](/content/kdeldycke/awesome-falsehood/README.md) - ([Source](https://github.com/kdeldycke/awesome-falsehood) ⭐ 28K 📝 12&#x2F;05) - 😱 Falsehoods Programmers Believe in
+18. [Magictools](/content/ellisonleao/magictools/README.md) - ([Source](https://github.com/ellisonleao/magictools) ⭐ 18K 📝 12&#x2F;06) - :video_game: :pencil: A list of Game Development resources to make magic happen.
+19. [Awesome Neovim](/content/rockerBOO/awesome-neovim/README.md) - ([Source](https://github.com/rockerBOO/awesome-neovim) ⭐ 22K 📝 12&#x2F;04) - Collections of awesome neovim plugins.
+20. [Awesome Osint](/content/jivoi/awesome-osint/README.md) - ([Source](https://github.com/jivoi/awesome-osint) ⭐ 31K 📝 11&#x2F;30) - :scream: A curated list of amazingly awesome OSINT
+21. [Awesome Privacy](/content/pluja/awesome-privacy/README.md) - ([Source](https://github.com/pluja/awesome-privacy) ⭐ 20K 📝 12&#x2F;03) - Awesome Privacy - A curated list of services and alternatives that respect your privacy because PRIVACY MATTERS.
+22. [Awesome Zsh Plugins](/content/unixorn/awesome-zsh-plugins/README.md) - ([Source](https://github.com/unixorn/awesome-zsh-plugins) ⭐ 18K 📝 12&#x2F;04) - A collection of ZSH frameworks, plugins, themes and tutorials.
+23. [Static Analysis](/content/analysis-tools-dev/static-analysis/README.md) - ([Source](https://github.com/analysis-tools-dev/static-analysis) ⭐ 15K 📝 12&#x2F;04) - ⚙️ A curated list of static analysis (SAST) tools and linters for all programming languages, config files, build tools, and more. The focus is on tools which improve code quality.
+24. [Awesome Graphql](/content/chentsulin/awesome-graphql/README.md) - ([Source](https://github.com/chentsulin/awesome-graphql) ⭐ 15K 📝 12&#x2F;03) - Awesome list of GraphQL
+25. [Awesome Fastapi](/content/mjhea0/awesome-fastapi/README.md) - ([Source](https://github.com/mjhea0/awesome-fastapi) ⭐ 12K 📝 12&#x2F;04) - A curated list of awesome things related to FastAPI
+26. [Awesome Postgres](/content/dhamaniasad/awesome-postgres/README.md) - ([Source](https://github.com/dhamaniasad/awesome-postgres) ⭐ 12K 📝 12&#x2F;02) - A curated list of awesome PostgreSQL software, libraries, tools and resources, inspired by awesome-mysql
+27. [Awesome Langchain](/content/kyrolabs/awesome-langchain/README.md) - ([Source](https://github.com/kyrolabs/awesome-langchain) ⭐ 9.6K 📝 12&#x2F;03) - 😎 Awesome list of tools and projects with the awesome LangChain framework
+28. [Awesome Readme](/content/matiassingers/awesome-readme/README.md) - ([Source](https://github.com/matiassingers/awesome-readme) ⭐ 22K 📝 11&#x2F;23) - A curated list of awesome READMEs
+29. [Awesome Chatgpt Prompts](/content/f/awesome-chatgpt-prompts/README.md) - ([Source](https://github.com/f/awesome-chatgpt-prompts) ⭐ 177K 📝 11&#x2F;01) - f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
+30. [Awesome Electronics](/content/kitspace/awesome-electronics/README.md) - ([Source](https://github.com/kitspace/awesome-electronics) ⭐ 8.4K 📝 12&#x2F;01) - A curated list of awesome resources for Electronic Engineers and hobbyists
+31. [Android Security Awesome](/content/ashishb/android-security-awesome/README.md) - ([Source](https://github.com/ashishb/android-security-awesome) ⭐ 9.8K 📝 11&#x2F;29) - A collection of android security related resources
+32. [Awesome Iot](/content/HQarroum/awesome-iot/README.md) - ([Source](https://github.com/HQarroum/awesome-iot) ⭐ 4.6K 📝 12&#x2F;06) - 🤖 A curated list of awesome Internet of Things projects and resources.
+33. [Awesome Math](/content/rossant/awesome-math/README.md) - ([Source](https://github.com/rossant/awesome-math) ⭐ 17K 📝 11&#x2F;22) - A curated list of awesome mathematics resources
+34. [Awesome Analytics](/content/newTendermint/awesome-analytics/README.md) - ([Source](https://github.com/newTendermint/awesome-analytics) ⭐ 4.3K 📝 12&#x2F;05) - A curated list of analytics frameworks, software and other tools.
+35. [Awesome Incident Response](/content/meirwah/awesome-incident-response/README.md) - ([Source](https://github.com/meirwah/awesome-incident-response) ⭐ 9.6K 📝 11&#x2F;26) - A curated list of tools for incident response
+36. [Awesome Algorithms](/content/tayllan/awesome-algorithms/README.md) - ([Source](https://github.com/tayllan/awesome-algorithms) ⭐ 26K 📝 11&#x2F;16) - A curated list of awesome places to learn and/or practice algorithms.
+37. [Open Source Flutter Apps](/content/tortuvshin/open-source-flutter-apps/README.md) - ([Source](https://github.com/tortuvshin/open-source-flutter-apps) ⭐ 4.5K 📝 12&#x2F;03) - A curated, self-refreshing directory of real open-source application codebases - built for developers who want to learn from production apps and find projects worth contributing to.
+38. [Awesome Data Engineering](/content/igorbarinov/awesome-data-engineering/README.md) - ([Source](https://github.com/igorbarinov/awesome-data-engineering) ⭐ 9.3K 📝 11&#x2F;25) - A curated list of data engineering tools for software developers
+39. [Awesome Tmux](/content/rothgar/awesome-tmux/README.md) - ([Source](https://github.com/rothgar/awesome-tmux) ⭐ 10K 📝 11&#x2F;24) - A list of awesome resources for tmux
+40. [Awesome Vue](/content/vuejs/awesome-vue/README.md) - ([Source](https://github.com/vuejs/awesome-vue) ⭐ 73K 📝 11&#x2F;04) - 🎉 A curated list of awesome things related to Vue.js
+41. [Awesome Rails](/content/gramantin/awesome-rails/README.md) - ([Source](https://github.com/gramantin/awesome-rails) ⭐ 3.9K 📝 12&#x2F;03) - A curated list of awesome things related to Ruby on Rails
+42. [Awesome Cl](/content/CodyReichert/awesome-cl/README.md) - ([Source](https://github.com/CodyReichert/awesome-cl) ⭐ 3K 📝 12&#x2F;05) - A curated list of awesome Common Lisp frameworks, libraries and other shiny stuff.
+43. [Awesome Design Systems](/content/alexpate/awesome-design-systems/README.md) - ([Source](https://github.com/alexpate/awesome-design-systems) ⭐ 26K 📝 11&#x2F;13) - 💅🏻 ⚒ A collection of awesome design systems
+44. [Awesome Blazor](/content/AdrienTorris/awesome-blazor/README.md) - ([Source](https://github.com/AdrienTorris/awesome-blazor) ⭐ 9.4K 📝 11&#x2F;23) - Resources for Blazor, a .NET web framework using C#/Razor and HTML that runs in the browser with WebAssembly.
+45. [Awesome Zig](/content/zigcc/awesome-zig/README.md) - ([Source](https://github.com/zigcc/awesome-zig) ⭐ 2.6K 📝 12&#x2F;06) - A collaborative list of awesome Zig libraries and resources. 
+46. [Awesome Testing](/content/TheJambo/awesome-testing/README.md) - ([Source](https://github.com/TheJambo/awesome-testing) ⭐ 2.4K 📝 12&#x2F;06) - A curated list of testing resources
+47. [Awesome Engineering Team Management](/content/kdeldycke/awesome-engineering-team-management/README.md) - ([Source](https://github.com/kdeldycke/awesome-engineering-team-management) ⭐ 2.6K 📝 12&#x2F;05) - 👔 How to transition from software development to engineering management
+48. [Discount for Student Dev](/content/AchoArnold/discount-for-student-dev/README.md) - ([Source](https://github.com/AchoArnold/discount-for-student-dev) ⭐ 3.4K 📝 12&#x2F;02) - This is list of discounts on software (SaaS, PaaS, IaaS, etc.) and other offerings for developers who are students
+49. [Awesome Jax](/content/n2cholas/awesome-jax/README.md) - ([Source](https://github.com/n2cholas/awesome-jax) ⭐ 2.2K 📝 12&#x2F;06) - JAX - A curated list of resources https://github.com/google/jax
+50. [Awesome Terraform](/content/shuaibiyy/awesome-terraform/README.md) - ([Source](https://github.com/shuaibiyy/awesome-terraform) ⭐ 6.7K 📝 11&#x2F;24) - Curated list of resources on HashiCorp's Terraform and OpenTofu
 
 ## All Tracked List
 
 ### Agentic AI
 
-- [Awesome Gemini Cli](/content/Piebald-AI/awesome-gemini-cli/README.md) - ([Source ⭐ 666, 📝 12&#x2F;05 ](https://github.com/Piebald-AI/awesome-gemini-cli)) - A curated list of awesome tools, extensions, and resources for Gemini CLI.
+- [Awesome Gemini Cli](/content/Piebald-AI/awesome-gemini-cli/README.md) - ([Source ⭐ 666, 📝 12&#x2F;06 ](https://github.com/Piebald-AI/awesome-gemini-cli)) - A curated list of awesome tools, extensions, and resources for Gemini CLI.
 
 ### Artificial Intelligence
 
@@ -2069,13 +2376,13 @@ We track over 500 awesome list updates, and you can also subscribe to daily or w
 - [Awesome Playcanvas](/content/playcanvas/awesome-playcanvas/README.md) - ([Source ⭐ 508, 📝 12&#x2F;04 ](https://github.com/playcanvas/awesome-playcanvas)) - A curated list of awesome PlayCanvas assets, resources, and more.
 - [Awesome Unity](/content/RyanNielson/awesome-unity/README.md) - ([Source ⭐ 6.7K, 📝 21&#x2F;04&#x2F;26 ](https://github.com/RyanNielson/awesome-unity)) - A curated list of awesome Unity assets, resources, and more.
 - [Game Datasets](/content/leomaurodesenv/game-datasets/README.md) - ([Source ⭐ 1.1K, 📝 11&#x2F;29 ](https://github.com/leomaurodesenv/game-datasets)) - :video_game: A curated list of awesome game datasets, and tools to artificial intelligence in games
-- [Magictools](/content/ellisonleao/magictools/README.md) - ([Source ⭐ 18K, 📝 12&#x2F;04 ](https://github.com/ellisonleao/magictools)) - :video_game: :pencil: A list of Game Development resources to make magic happen.
+- [Magictools](/content/ellisonleao/magictools/README.md) - ([Source ⭐ 18K, 📝 12&#x2F;06 ](https://github.com/ellisonleao/magictools)) - :video_game: :pencil: A list of Game Development resources to make magic happen.
 
 ### Hardware
 
 - [Awesome Beacon](/content/rabschi/awesome-beacon/README.md) - ([Source ⭐ 841, 📝 19&#x2F;05&#x2F;03 ](https://github.com/rabschi/awesome-beacon)) - A curated list of awesome Bluetooth beacon software and tools.
 - [Awesome Electronics](/content/kitspace/awesome-electronics/README.md) - ([Source ⭐ 8.4K, 📝 12&#x2F;01 ](https://github.com/kitspace/awesome-electronics)) - A curated list of awesome resources for Electronic Engineers and hobbyists
-- [Awesome Iot](/content/HQarroum/awesome-iot/README.md) - ([Source ⭐ 4.6K, 📝 12&#x2F;04 ](https://github.com/HQarroum/awesome-iot)) - 🤖 A curated list of awesome Internet of Things projects and resources.
+- [Awesome Iot](/content/HQarroum/awesome-iot/README.md) - ([Source ⭐ 4.6K, 📝 12&#x2F;06 ](https://github.com/HQarroum/awesome-iot)) - 🤖 A curated list of awesome Internet of Things projects and resources.
 - [Awesome Lidar](/content/szenergy/awesome-lidar/README.md) - ([Source ⭐ 1.4K, 📝 10&#x2F;26 ](https://github.com/szenergy/awesome-lidar)) - 😎 Awesome LIDAR list. The list includes LIDAR manufacturers, datasets, point cloud-processing algorithms, point cloud frameworks and simulators.
 - [Awesome Open Hardware](/content/delftopenhardware/awesome-open-hardware/README.md) - ([Source ⭐ 1.1K, 📝 12&#x2F;01 ](https://github.com/delftopenhardware/awesome-open-hardware)) - 🛠Helpful items for making open source hardware projects.
 - [Awesome Plotters](/content/beardicus/awesome-plotters/README.md) - ([Source ⭐ 1.3K, 📝 25&#x2F;12&#x2F;04 ](https://github.com/beardicus/awesome-plotters)) - A curated list of code and resources for computer-controlled drawing machines and other visual art robots.
@@ -2342,7 +2649,7 @@ We track over 500 awesome list updates, and you can also subscribe to daily or w
 - [Awesome Linux Containers](/content/Friz-zy/awesome-linux-containers/README.md) - ([Source ⭐ 1.6K, 📝 23&#x2F;06&#x2F;11 ](https://github.com/Friz-zy/awesome-linux-containers)) - A curated list of awesome Linux Containers frameworks, libraries and software
 - [Awesome Low Code](/content/zenitysec/awesome-low-code/README.md) - ([Source ⭐ 433, 📝 04&#x2F;05 ](https://github.com/zenitysec/awesome-low-code)) - Awesome Low Code platforms, vendors, tools and resources
 - [Awesome Mac](/content/jaywcjlove/awesome-mac/README.md) - ([Source ⭐ 120K, 📝 12&#x2F;06 ](https://github.com/jaywcjlove/awesome-mac)) -  This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use.
-- [Awesome Mac](/content/abordage/awesome-mac/README.md) - ([Source ⭐ 45, 📝 12&#x2F;05 ](https://github.com/abordage/awesome-mac)) - Curated collection of awesome macOS applications, tools, and resources. Auto-updated and always current with metadata, categorization, and quality filtering.
+- [Awesome Mac](/content/abordage/awesome-mac/README.md) - ([Source ⭐ 45, 📝 12&#x2F;06 ](https://github.com/abordage/awesome-mac)) - Curated collection of awesome macOS applications, tools, and resources. Auto-updated and always current with metadata, categorization, and quality filtering.
 - [Awesome Nix](/content/nix-community/awesome-nix/README.md) - ([Source ⭐ 5.3K, 📝 07&#x2F;24 ](https://github.com/nix-community/awesome-nix)) - 😎 A curated list of the best resources in the Nix community [maintainer=@cyntheticfox]
 - [Awesome Nodejs](/content/sindresorhus/awesome-nodejs/README.md) - ([Source ⭐ 67K, 📝 02&#x2F;08 ](https://github.com/sindresorhus/awesome-nodejs)) - :zap: Delightful Node.js packages and resources [BECAUSE OF TOO MUCH SPAM AND LOW-QUALITY SUBMISSIONS, SUBMISSIONS ARE PAUSED UNTIL JULY]
 - [Awesome Nodered](/content/naimo84/awesome-nodered/README.md) - ([Source ⭐ 351, 📝 23&#x2F;02&#x2F;23 ](https://github.com/naimo84/awesome-nodered)) - A collection of interesting nodes and resources for Node-RED
@@ -2395,8 +2702,8 @@ We track over 500 awesome list updates, and you can also subscribe to daily or w
 - [Awesome Fortran](/content/rabbiabram/awesome-fortran/README.md) - ([Source ⭐ 411, 📝 07&#x2F;03 ](https://github.com/rabbiabram/awesome-fortran)) - Awesome list of Fortran libs
 - [Awesome Fp Js](/content/stoeffel/awesome-fp-js/README.md) - ([Source ⭐ 6K, 📝 02&#x2F;08 ](https://github.com/stoeffel/awesome-fp-js)) - :sunglasses: A curated list of awesome functional programming stuff in js
 - [Awesome Frege](/content/sfischer13/awesome-frege/README.md) - ([Source ⭐ 27, 📝 19&#x2F;08&#x2F;14 ](https://github.com/sfischer13/awesome-frege)) - :star: Useful resources for the Frege programming language
-- [Awesome Go](/content/avelino/awesome-go/README.md) - ([Source ⭐ 197K, 📝 12&#x2F;04 ](https://github.com/avelino/awesome-go)) - A curated list of awesome Go frameworks, libraries and software
-- [Awesome Go](/content/abordage/awesome-go/README.md) - ([Source ⭐ 6, 📝 11&#x2F;23 ](https://github.com/abordage/awesome-go)) - Structured collection of Go frameworks, libraries, tools, and resources. Automatically maintained and up-to-date with metadata, filtering, and comprehensive categorization.
+- [Awesome Go](/content/avelino/awesome-go/README.md) - ([Source ⭐ 197K, 📝 12&#x2F;06 ](https://github.com/avelino/awesome-go)) - A curated list of awesome Go frameworks, libraries and software
+- [Awesome Go](/content/abordage/awesome-go/README.md) - ([Source ⭐ 6, 📝 12&#x2F;06 ](https://github.com/abordage/awesome-go)) - Structured collection of Go frameworks, libraries, tools, and resources. Automatically maintained and up-to-date with metadata, filtering, and comprehensive categorization.
 - [Awesome Groovy](/content/kdabir/awesome-groovy/README.md) - ([Source ⭐ 720, 📝 23&#x2F;07&#x2F;11 ](https://github.com/kdabir/awesome-groovy)) - A curated list of awesome groovy libraries, frameworks and resources
 - [Awesome Haskell](/content/krispo/awesome-haskell/README.md) - ([Source ⭐ 2.8K, 📝 22&#x2F;12&#x2F;16 ](https://github.com/krispo/awesome-haskell)) - A collection of awesome Haskell links, frameworks, libraries and software. Inspired by awesome projects line.
 - [Awesome Idris](/content/joaomilho/awesome-idris/README.md) - ([Source ⭐ 353, 📝 20&#x2F;01&#x2F;24 ](https://github.com/joaomilho/awesome-idris)) - 𝛌 Awesome Idris resources
@@ -2481,7 +2788,7 @@ We track over 500 awesome list updates, and you can also subscribe to daily or w
 - [Awesome Regression Testing](/content/mojoaxel/awesome-regression-testing/README.md) - ([Source ⭐ 2.4K, 📝 10&#x2F;03 ](https://github.com/mojoaxel/awesome-regression-testing)) - 🕶️ A curated list of resources around the topic: visual regression testing
 - [Awesome Selenium](/content/christian-bromann/awesome-selenium/README.md) - ([Source ⭐ 1.1K, 📝 09&#x2F;20 ](https://github.com/christian-bromann/awesome-selenium)) - A curated list of delightful Selenium resources.
 - [Awesome Tap](/content/sindresorhus/awesome-tap/README.md) - ([Source ⭐ 634, 📝 25&#x2F;11&#x2F;24 ](https://github.com/sindresorhus/awesome-tap)) - Useful resources for the Test Anything Protocol
-- [Awesome Testing](/content/TheJambo/awesome-testing/README.md) - ([Source ⭐ 2.4K, 📝 12&#x2F;05 ](https://github.com/TheJambo/awesome-testing)) - A curated list of testing resources
+- [Awesome Testing](/content/TheJambo/awesome-testing/README.md) - ([Source ⭐ 2.4K, 📝 12&#x2F;06 ](https://github.com/TheJambo/awesome-testing)) - A curated list of testing resources
 
 ### Theory
 
@@ -2493,7 +2800,7 @@ We track over 500 awesome list updates, and you can also subscribe to daily or w
 - [Awesome Osint](/content/jivoi/awesome-osint/README.md) - ([Source ⭐ 31K, 📝 11&#x2F;30 ](https://github.com/jivoi/awesome-osint)) - :scream: A curated list of amazingly awesome OSINT
 - [Awesome Recursion Schemes](/content/passy/awesome-recursion-schemes/README.md) - ([Source ⭐ 1.1K, 📝 20&#x2F;11&#x2F;25 ](https://github.com/passy/awesome-recursion-schemes)) - Resources for learning and using recursion schemes.
 - [Awesome Talks](/content/JanVanRyswyck/awesome-talks/README.md) - ([Source ⭐ 6.2K, 📝 11&#x2F;16 ](https://github.com/JanVanRyswyck/awesome-talks)) - Awesome online talks and screencasts
-- [Papers We Love](/content/papers-we-love/papers-we-love/README.md) - ([Source ⭐ 107K, 📝 07&#x2F;01 ](https://github.com/papers-we-love/papers-we-love)) - Papers from the computer science community to read and discuss.
+- [Papers We Love](/content/papers-we-love/papers-we-love/README.md) - ([Source ⭐ 112K, 📝 12&#x2F;06 ](https://github.com/papers-we-love/papers-we-love)) - Papers from the computer science community to read and discuss.
 - [Search Engine Optimization](/content/marcobiedermann/search-engine-optimization/README.md) - ([Source ⭐ 2.5K, 📝 25&#x2F;02&#x2F;24 ](https://github.com/marcobiedermann/search-engine-optimization)) - 🔍 A helpful checklist/collection of Search Engine Optimization (SEO) tips and techniques.
 
 ### Work

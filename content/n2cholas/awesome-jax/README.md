@@ -10,7 +10,14 @@ JAX - A curated list of resources https://github.com/google/jax
 
 ### Libraries / New Libraries
 
+*   [driftax (⭐9)](https://github.com/wrkhard/driftax) - Drifting Generative Models - JAX/Flax implementation of [Generative Modeling via Drifting](https://arxiv.org/abs/2602.04770). <img src="https://img.shields.io/github/stars/wrkhard/driftax?style=social" align="center">
 *   [tensorcircuit-ng (⭐96)](https://github.com/tensorcircuit/tensorcircuit-ng) - Differentiable tensor-network-based quantum software framework. <img src="https://img.shields.io/github/stars/tensorcircuit/tensorcircuit-ng?style=social" align="center">
+*   [Exponax (⭐236)](https://github.com/Ceyron/exponax) - Efficient PDE solvers in 1D, 2D, and 3D using Fourier spectral methods and exponential time differencing. <img src="https://img.shields.io/github/stars/Ceyron/exponax?style=social" align="center">
+*   [gfnx (⭐97)](https://github.com/d-tiapkin/gfnx) - Fast and scalable library for Generative Flow Networks in JAX. <img src="https://img.shields.io/github/stars/d-tiapkin/gfnx?style=social" align="center">
+*   [tatva (⭐72)](https://github.com/smec-ethz/tatva) - Energy-centric finite-element library that allows writing any complex problem as an energy functional and uses JVPs and Sparse differentiation for scalability. <img src="https://img.shields.io/github/stars/smec-ethz/tatva?style=social" align="center">
+*   [sparsejac (⭐71)](https://github.com/mfschubert/sparsejac) - Efficient forward- and reverse-mode sparse jacobians with JAX. <img src="https://img.shields.io/github/stars/mfschubert/sparsejac?style=social" align="center">
+*   [Reinforced-lib (⭐66)](https://github.com/m-wojnar/reinforced-lib) - Reinforcement learning library built on JAX. <img src="https://img.shields.io/github/stars/m-wojnar/reinforced-lib?style=social" align="center">
+*   [AeroJAX (⭐360)](https://github.com/arriemeijer-creator/AeroJAX) - A high-performance, differentiable CFD solver for JAX optimized for Neural Operator integration and fast-loop simulation. <img src="https://img.shields.io/github/stars/arriemeijer-creator/AeroJAX?style=social" align="center">
 
 ### Models and Projects / JAX
 
@@ -20,7 +27,7 @@ JAX - A curated list of resources https://github.com/google/jax
 
 ### Libraries / New Libraries
 
-*   [torchax (⭐252)](https://github.com/google/torchax/) - torchax is a library for Jax to interoperate with model code written in PyTorch.<img src="https://img.shields.io/github/stars/google/torchax?style=social" align="center">
+*   [torchax (⭐252)](https://github.com/google/torchax/) - A library for Jax to interoperate with model code written in PyTorch.<img src="https://img.shields.io/github/stars/google/torchax?style=social" align="center">
 
 ## [Jan 01, 2026](/content/2026/01/01/README.md)
 
@@ -84,7 +91,7 @@ JAX - A curated list of resources https://github.com/google/jax
 
 ### Libraries / New Libraries
 
-*   [EasyDeL (⭐381)](https://github.com/erfanzar/EasyDeL) - EasyDeL 🔮 is an OpenSource Library to make your training faster and more Optimized With cool Options for training and serving (Llama, MPT, Mixtral, Falcon, etc) in JAX <img src="https://img.shields.io/github/stars/erfanzar/EasyDeL?style=social" align="center">
+*   [EasyDeL (⭐381)](https://github.com/erfanzar/EasyDeL) - An OpenSource Library 🔮 to make your training faster and more Optimized With cool Options for training and serving (Llama, MPT, Mixtral, Falcon, etc) in JAX <img src="https://img.shields.io/github/stars/erfanzar/EasyDeL?style=social" align="center">
 *   [dynamiqs (⭐334)](https://github.com/dynamiqs/dynamiqs) - High-performance and differentiable simulations of quantum systems with JAX. <img src="https://img.shields.io/github/stars/dynamiqs/dynamiqs?style=social" align="center">
 
 ## [Apr 01, 2024](/content/2024/04/01/README.md)
@@ -454,7 +461,7 @@ JAX - A curated list of resources https://github.com/google/jax
 
 ### Libraries / New Libraries
 
-*   [PIX (⭐453)](https://github.com/deepmind/dm_pix) - PIX is an image processing library in JAX, for JAX. <img src="https://img.shields.io/github/stars/deepmind/dm_pix?style=social" align="center">
+*   [PIX (⭐453)](https://github.com/deepmind/dm_pix) - An image processing library in JAX, for JAX. <img src="https://img.shields.io/github/stars/deepmind/dm_pix?style=social" align="center">
 
 ## [Jul 14, 2021](/content/2021/07/14/README.md)
 
