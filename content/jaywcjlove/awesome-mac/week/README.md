@@ -20,6 +20,10 @@
 *   [Flow Notes](https://inchigor.com/flow-notes/) - Local-first notes in a chat with yourself, with optional encrypted sync between macOS and Android. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/inchigor/flow-notes) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [Lydie](https://lydie.co/) - Open-source writing app for a folder of Markdown files, with Notion-style blocks and databases. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/lydiehq/lydie) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
+### Reading and Writing Tools / Ebooks
+
+*   [VoxCarrel](https://voxcarrel.com/) - Native library manager for audiobooks, ebooks and comics that keeps files in ordinary folders and collects Kindle, Kobo and Audible highlights. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/gemglobalventures/voxcarrel) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+
 ### Reading and Writing Tools / RSS
 
 *   [Feedlight](https://www.feedlight.app) - Private RSS reader with local AI key points and chat, and read aloud with the Mac's built-in voices. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Nishanshetty/feedlight) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
@@ -54,6 +58,7 @@
 
 ### Design and Product / Screenshot Tools
 
+*   [DingCode](https://dingkit.dev) - 885 KB native Swift/AppKit screen-pin overlay and zero-dependency stdio MCP server that hands Claude Code, Cursor, and Codex exact UI coordinates, on-device Vision OCR, and DOM selectors without wasting tokens on full-screen PNGs. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/hoverwr-bit/DingCode) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [Lumela (⭐29)](https://github.com/mert-turkoglu/lumela) - Cross-platform screenshot tool that blurs emails, card numbers, IPs and API keys with on-device OCR, then beautifies the shot. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/mert-turkoglu/lumela) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [SnapApp](https://snapapp.im/) - Free snipping tool modeled on the Windows Snipping Tool, with an editor for arrows, shapes, text and highlights (blur, redaction and OCR in Pro). [!\[App Store\]\[app-store Icon\]](https://apps.apple.com/app/snapapp-snipping-tool/id6817683799?platform=mac) !\[Native App]\[Native Icon]
 
@@ -72,6 +77,10 @@
 *   [ForceLookupAI (⭐2)](https://github.com/OptiGTO/ForceLookupAI) - Native menu bar app that turns Force Click into an instant AI lookup popover backed by any local AI CLI such as Claude Code, Codex, Ollama, Gemini CLI, or custom scripts. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/OptiGTO/ForceLookupAI) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 *   [Rota (⭐7)](https://github.com/psardana/rota) - Open-source gatekeeper with a menu bar app that tells coding agents like Claude Code and Codex when they may use the Mac's CPU, memory and GPU, and moves their work around your blocked time. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/psardana/rota) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 *   [SwarmHub](https://swarmhub.org) - Open-source native app that runs Claude Code, Codex, Gemini CLI (beta) and OpenCode as persistent chat bots on your Mac or an SSH server. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/conrader/swarmhub) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+
+### Communication / Collaboration and Team Tools
+
+*   [Bellcote (⭐5)](https://github.com/ahmetmemiguven/Bellcote) - Unofficial native menu bar client for WhatsApp Web, built in SwiftUI with a Liquid Glass popover. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/ahmetmemiguven/Bellcote) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ### Data Recovery Tools / File Sharing
 
@@ -114,6 +123,7 @@
 
 ### Browsers / Audio Record and Process
 
+*   [Donut Browser](https://donutbrowser.com/) - Anti-detect browser that gives each profile its own fingerprint, cookies and proxy, with no account and no telemetry. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/donutbrowser/donutbrowser) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [Tarn](https://tarnbrowser.com/) - Open-source browser with vertical tabs, spaces backed by profiles, Split View and built-in ad and tracker blocking, on the system WebKit with Chromium optional per tab. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Quavon-dev/tarn-browser) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [Zigzag](https://zigzagbrowser.com/) - Lightweight native browser built on Safari's WebKit, with sidebar tabs organized into spaces, split view, Arc import, and Chrome and Firefox extensions. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/ZigaoWang/zigzag) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
@@ -133,6 +143,10 @@
 ### Security Tools / Audio Record and Process
 
 *   [OffSight](https://storiinnovations.github.io/OffSight/) - A software camera shutter that shows meeting apps a "Camera off" picture until you approve live video. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/StoriInnovations/OffSight) [![](https://jaywcjlove.github.io/sb/ico/min-app-store.svg "App Store Software")](https://apps.apple.com/us/app/offsight/id6821906917)
+
+### Proxy and VPN Tools / Audio Record and Process
+
+*   [Zapret2Mac (⭐2)](https://github.com/ProxedService/zapret2-mac) - Menu bar app that restores YouTube and Discord when an ISP filters them with DPI, using the zapret2 engine without a VPN. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/ProxedService/zapret2-mac) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ### Utilities / Clipboard Tools
 
@@ -163,6 +177,7 @@
 ### Utilities / General Tools
 
 *   [Freshen](https://freshen.gatheon.com) - Updates every app in /Applications from its own feed, Homebrew, GitHub or the App Store, keeps the old version 3 days for rollback, and installs hand-checked picks. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/depthsky2016/freshen) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+*   [Hue Configurator (⭐1)](https://github.com/syky27/hue-configurator) - Set up a Philips Hue home: rooms and zones, scenes, switch and motion sensor programs, firmware updates and bridge backups, over the local network only. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/syky27/hue-configurator) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ### Utilities / Productivity
 
@@ -171,6 +186,7 @@
 
 ### Utilities / Finder Tools
 
+*   [Blankly (⭐10)](https://github.com/Guf-Hub/blankly) - Create a new file or folder in the open Finder folder from a hotkey or the right-click menu, with your own templates. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Guf-Hub/blankly) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 *   [Explorer for Mac (⭐2)](https://github.com/vp-k/explorer-for-mac) - Native file manager that works like Windows 11 File Explorer, with Enter to open, F2 to rename, real cut and paste, and an address bar you can type a path into. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/vp-k/explorer-for-mac) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
 ### Utilities / Quality of Life Improvements
@@ -179,6 +195,7 @@
 
 ### Utilities / System Related Tools
 
+*   [Fannic (⭐2)](https://github.com/HanryYu/Fannic) - Native macOS fan controller for predictable Mac cooling: custom temperature curves, thermal-aware menu bar with timed speed overrides, and a fail-safe XPC helper. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/HanryYu/Fannic) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 *   [RemoveMacAI (⭐6.5k)](https://github.com/omlahore/RemoveMacAI) - Open-source command-line tool that turns off Apple Intelligence on macOS 27 and removes its downloaded models. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/omlahore/RemoveMacAI) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
 ### Remote Login Software / System Related Tools
@@ -582,7 +599,7 @@
 
 ### Utilities / Menu Bar Tools
 
-*   [Usagebar](https://bullfighterstudio.com/usagebar) - Free native macOS menu bar app that shows Claude Code, Codex, Cursor, Kimi Code, z.ai and DeepSeek usage limits, plus when they reset. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/betoxf/Usagebar) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+*   [Usagebar](https://bullfighterstudio.com/usagebar) - Free native macOS menu bar app that shows Claude Code, Codex, Cursor, Kimi Code, z.ai, Qwen and DeepSeek usage limits, plus when they reset. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/betoxf/Usagebar) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 *   [Claude Accounts (⭐7)](https://github.com/jomonkj/claude-accounts) - Switches the Claude desktop app between your accounts with one click, without losing sessions. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/jomonkj/claude-accounts) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 *   [Lafz Prompter](https://lafz.waqasrana.space/) - Teleprompter that sits under the MacBook notch, can hide from screen sharing, scrolls as you speak, and shows Urdu in Nastaliq. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/ranawaqas-ai/lafz-prompter) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 *   [Polka](https://romabmstu.github.io/polka/) - Turns the MacBook notch into a control center for VPN connections, tab groups from any browser, now playing, calendar, an on-device translator and clipboard history. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/romabmstu/polka) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
@@ -659,7 +676,7 @@
 *   [Browserdoor (⭐7)](https://github.com/schowave/browserdoor) - Open-source link picker that asks which browser, browser profile, or Zen space should open each link. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/schowave/browserdoor) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [Keylane (⭐70)](https://github.com/Acckion/Keylane) - Source-available keyboard launcher for macOS 26+ with app and file search, clipboard history, and system actions.
 *   [LinkUnbound](https://www.linkunbound.app/) - Open-source browser picker that asks which browser or browser profile should open each link, with rules by site or by the app the link came from. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/rgdevment/LinkUnbound) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
-*   [MagicInput](https://bullfighterstudio.com/magicinput) - Share one keyboard and mouse between a Mac and a Windows PC by moving the pointer past the screen edge, with clipboard sync and file transfer. ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [MagicInput](https://bullfighterstudio.com/magicinput) - Share one keyboard and mouse between a Mac and a Windows PC by moving the pointer past the screen edge, with clipboard sync and file transfer. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/betoxf/Magicinput) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [Perplexity](https://www.perplexity.ai/) - Search and discovery with AI.
 *   [SwiftBiu](https://apps.apple.com/cn/app/swiftbiu/id6754772331?platform=mac) - Text productivity tool with a customizable action bar and AI extensions. [![](https://jaywcjlove.github.io/sb/ico/min-app-store.svg "App Store Software")](https://apps.apple.com/cn/app/swiftbiu/id6754772331?platform=mac)
 *   [Takeline (⭐1)](https://github.com/Bouliw/takeline) - Fork of Textream that follows your voice in French and English entirely on the Mac, with retake detection and voice commands. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Bouliw/takeline) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")

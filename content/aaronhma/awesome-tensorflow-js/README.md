@@ -6,6 +6,12 @@ Awesome TensorFlow.js - A curated list of dedicated resources to master TensorFl
 
 [ Daily / [Weekly](/content/aaronhma/awesome-tensorflow-js/week/README.md) / [Overview](/content/aaronhma/awesome-tensorflow-js/readme/README.md) ]
 
+## [Dec 06, 2026](/content/2026/12/06/README.md)
+
+### 📖 Learn / 🤩 Powered by TensorFlow.js
+
+*   [SafeOS Guardian](https://safeos.sh/) - Motion and sound alerts from an old phone or laptop, with COCO-SSD person and animal alerts that run in the browser. \[[repo (⭐59)](https://github.com/framerslab/safeos)]
+
 ## [Nov 01, 2026](/content/2026/11/01/README.md)
 
 ### 📖 Learn / 🤩 Powered by TensorFlow.js

@@ -317,6 +317,7 @@ Processing Unit (GPU).
 
 ### Particles and Effects
 
+*   [Dinggao UI (⭐18)](https://github.com/VaneAi888/dinggao-ui) - 12 zero-dependency, single-file 60fps WebGL2 liquid glass and Canvas UI micro-interaction components (MIT).
 *   [NixieFX (⭐33)](https://github.com/azakhary/nixie-fx) - Particle and VFX runtime for PixiJS and Three.js, authored in a browser-based editor.
 *   [Phenomenon (⭐1.8k)](https://github.com/vaneenige/phenomenon) - Very small, low-level WebGL library that provides the essentials to deliver a high performance experience.
 *   [textmode.js (⭐184)](https://github.com/humanbydefinition/textmode.js) - Lightweight, framework-agnostic creative coding library for real-time ASCII and textmode graphics using WebGL2.
@@ -357,7 +358,7 @@ Processing Unit (GPU).
 
 > Similar awesome lists
 
-*   [awesome (⭐538k)](https://github.com/sindresorhus/awesome) - Curated list of awesome lists.
+*   [awesome (⭐546k)](https://github.com/sindresorhus/awesome) - Curated list of awesome lists.
 *   [awesome-opengl (⭐2.5k)](https://github.com/eug/awesome-opengl) - Curated list of awesome OpenGL libraries, debuggers and resources. Inspired by awesome-... stuff.
 *   [awesome-vulkan (⭐3.7k)](https://github.com/vinjn/awesome-vulkan) - Curated list of awesome Vulkan projects and ecosystem.
 *   [gamedev (⭐18k)](https://github.com/ellisonleao/magictools) - Awesome list about game development.

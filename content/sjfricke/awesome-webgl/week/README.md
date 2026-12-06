@@ -6,6 +6,12 @@ A curated list of awesome WebGL libraries, resources and much more
 
 [ [Daily](/content/sjfricke/awesome-webgl/README.md) / Weekly / [Overview](/content/sjfricke/awesome-webgl/readme/README.md) ]
 
+## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
+
+### Particles and Effects / Firefox Specific Tools/Debugger
+
+*   [Dinggao UI (⭐18)](https://github.com/VaneAi888/dinggao-ui) - 12 zero-dependency, single-file 60fps WebGL2 liquid glass and Canvas UI micro-interaction components (MIT).
+
 ## [Nov 30 - Dec 06, 2026](/content/2026/48/README.md)
 
 ### Engines and Frameworks / Firefox Specific Tools/Debugger
@@ -475,7 +481,7 @@ A curated list of awesome WebGL libraries, resources and much more
 
 ### Related lists / Firefox Specific Tools/Debugger
 
-*   [awesome (⭐538k)](https://github.com/sindresorhus/awesome) - Curated list of awesome lists.
+*   [awesome (⭐546k)](https://github.com/sindresorhus/awesome) - Curated list of awesome lists.
 *   [awesome-opengl (⭐2.5k)](https://github.com/eug/awesome-opengl) - Curated list of awesome OpenGL libraries, debuggers and resources. Inspired by awesome-... stuff.
 *   [awesome-vulkan (⭐3.7k)](https://github.com/vinjn/awesome-vulkan) - Curated list of awesome Vulkan projects and ecosystem.
 *   [gamedev (⭐18k)](https://github.com/ellisonleao/magictools) - Awesome list about game development.
