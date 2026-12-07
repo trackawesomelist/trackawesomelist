@@ -161,6 +161,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 *   [cloudf.one](https://www.cloudf.one) - Rent a real Samsung Android phone in Singapore on a Singtel or M1 SIM and use it from a browser tab, to check how an app behaves for Singapore users. Manual use only, no Appium or scripts.
 *   [Clousd](https://clousd.com) - Cloud Android phones (150+ device models, Android 12-17) for app testing in a browser tab, over ADB, or through a REST API and MCP server for AI-driven tests.
 *   [ContextQA MCP](https://mcp.contextqa.com/docs) - Hosted MCP server for creating and running end-to-end tests and investigating failures, with OAuth browser sign-in.
+*   [cookie-consent-check (⭐0)](https://github.com/stavares843/cookie-consent-check) - Open-source (MIT) Playwright and Cypress helpers that check no trackers load before a consent choice or after deny-all, and only allowed vendors after accepting, for Usercentrics, OneTrust, Cookiebot and IAB TCF v2.
 *   [Courgette](https://courgette-testing.com) - Declarative BDD UI testing with Gherkin.
 *   [DevAssure](https://app.devassure.io) - Agentic testing for E2E web UI on real browsers. Agent can be added to GitHub Actions to test only the flows that have changed in a PR.
 *   [Device Hub Pro (⭐192)](https://github.com/gitemre/device-hub-pro) - Free, open-source macOS app for manual testing on Android emulators, Android phones and iOS simulators side by side, with live mirroring, device controls (network, location, permissions, deep links, push), logs, screenshots and screen recordings.
@@ -175,6 +176,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 *   [Hercules (⭐1.3k)](https://github.com/test-zeus-ai/testzeus-hercules) - Open-source end-to-end testing agent.
 *   [Kane CLI](https://www.testmuai.com/kane-cli/) - Natural-language browser testing from the terminal, locally or in CI, with export to Playwright and shareable run evidence.
 *   [Keploy](https://keploy.io) – Open-source AI-powered end-to-end testing tool for APIs and microservices that auto-generates test cases and mocks from real traffic.
+*   [layout-guards (⭐0)](https://github.com/stavares843/layout-guards) - Open-source (MIT) in-page layout checks for Playwright and Cypress that report unreachable overflow, clipped content, a stuck scroll lock, fixed bars covering controls and small tap targets.
 *   [mendwright (⭐1)](https://github.com/saadbuilt/mendwright) - Self-healing selectors for Playwright and Selenium in Python. Repairs a broken selector from a saved fingerprint of the element, asks a model only when that isn't enough, checks the repair on the live page and can write it back into your code.
 *   [Mockatoo](https://mockatoo.globalunderdog.com) - Free hosted mock OAuth provider for Google, GitHub, Microsoft, Apple and four other providers, so E2E tests in Playwright, Cypress or CI can sign in without real accounts, CAPTCHAs or app registration.
 *   [Momentic](https://momentic.ai) - End-to-end tests for web apps in Chromium and mobile apps on hosted iOS simulators and Android emulators, written as YAML that mixes preset steps with natural-language AI steps and run from a CLI locally or in CI. Includes Mo, an agent that explores a running app from a brief and reports findings with evidence.
@@ -250,6 +252,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
     locales.
 *   [Random IMEI Generator](https://onlineminitools.com/random-imei-generator) - Browser tool that generates 15-digit IMEI numbers with a valid Luhn check digit, exportable as text, JSON or CSV.
 *   [Brume (⭐7)](https://github.com/brumeorg/Brume) - Copies a subset of a PostgreSQL database to a test environment, pseudonymizing personal data and keeping foreign keys valid.
+*   [inbox-otp (⭐0)](https://github.com/stavares843/inbox-otp) - Open-source (MIT) library that waits for the email a test triggered in a local Mailpit or MailHog, or an IMAP mailbox, and returns the one-time code or link, with a Playwright fixture and Cypress commands.
 
 ### Browser Extensions & Utilities
 
@@ -338,6 +341,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 *   [SmartBench (⭐3)](https://github.com/xianyu-sheng/SmartBench) - Open-source CLI for evidence-constrained code audits: deterministic static analysis owns the facts and LLM hypotheses must be validated against the code before they become findings.
 *   [test-inventory (⭐4)](https://github.com/Huldoser/test-inventory) - Extract declared tests, states and skip reasons from JavaScript and TypeScript source without running the suite, and compare saved inventories between revisions.
 *   [dead-tests (⭐1)](https://github.com/dylanpulver/dead-tests) - Finds tests that never run or can never fail, across Python, Java, Kotlin, C#, PHP, Ruby, Go, Rust and JS/TS.
+*   [stale-skips (⭐0)](https://github.com/stavares843/stale-skips) - Open-source (MIT) Playwright reporter and CLI that find skipped and fixme tests whose Jira, Linear or GitHub issue is already resolved, with static scanning for Jest, Vitest, Mocha and Cypress.
 
 ## Books
 

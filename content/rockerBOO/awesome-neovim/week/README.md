@@ -6,6 +6,28 @@ Collections of awesome neovim plugins.
 
 [ [Daily](/content/rockerBOO/awesome-neovim/README.md) / Weekly / [Overview](/content/rockerBOO/awesome-neovim/readme/README.md) ]
 
+## [Dec 14 - Dec 20, 2026](/content/2026/50/README.md)
+
+### Language / Markdown and LaTeX
+
+*   [assetfeed/assetfeed.nvim (⭐1)](https://github.com/assetfeed/assetfeed.nvim) - Check selected lines or a buffer for AI writing and mark the flagged paragraphs as diagnostics.
+
+### Snippet / Markdown and LaTeX
+
+*   [jo4086/snippet-picker.nvim (⭐2)](https://github.com/jo4086/snippet-picker.nvim) - Search and preview LuaSnip snippets with Snacks Picker, then expand or copy them.
+
+### Colorscheme / Markdown and LaTeX
+
+*   [ello-lithuania/steadfast.nvim (⭐0)](https://github.com/ello-lithuania/steadfast.nvim) - ***`[TS][LSP][Lua]`*** Four light colorschemes with warm paper backgrounds and one accent colour each, with every text colour at WCAG AA contrast.
+
+### Note Taking / Cursorline
+
+*   [cxwx/cxMathPreview.nvim (⭐1)](https://github.com/cxwx/cxMathPreview.nvim) - Render `$...$` math inside code comments as inline Unicode art; `$` in code stays untouched.
+
+### Game / Tmux
+
+*   [tnm-yes-anyidea/keyrics (⭐1)](https://github.com/tnm-yes-anyidea/keyrics.nvim) - Practice typing speed based on favourite Song lyrics,powered by LRCLIB API.
+
 ## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
 
 ### LSP
@@ -81,7 +103,7 @@ Collections of awesome neovim plugins.
 
 ### Language / Markdown and LaTeX
 
-*   [refine-sh/refine.nvim (⭐6)](https://github.com/refine-sh/refine.nvim) - Grammar and fluency checks with a local LLM, powered by the `Refine` app for macOS.
+*   [refine-sh/refine.nvim (⭐9)](https://github.com/refine-sh/refine.nvim) - Grammar and fluency checks with a local LLM, powered by the `Refine` app for macOS.
 
 ### Colorscheme / Markdown and LaTeX
 
@@ -93,7 +115,7 @@ Collections of awesome neovim plugins.
 
 ### Remote Development / Indent
 
-*   [bradley101/nvim-remote-ssh (⭐3)](https://github.com/bradley101/nvim-remote-ssh) - Work on a remote machine, similar to VSCode's "Remote-SSH" plugin.
+*   [bradley101/nvim-remote-ssh (⭐5)](https://github.com/bradley101/nvim-remote-ssh) - Work on a remote machine, similar to VSCode's "Remote-SSH" plugin.
 
 ### External Resource / OS-specific
 
@@ -1119,7 +1141,7 @@ Collections of awesome neovim plugins.
 
 ### Syntax / Markdown and LaTeX
 
-*   [BibekBhusal0/tree-hierarchy.nvim (⭐15)](https://github.com/BibekBhusal0/tree-hierarchy.nvim) - Edit text and nevigate based on Tree-sitter.
+*   [BibekBhusal0/tree-hierarchy.nvim (⭐15)](https://github.com/BibekBhusal0/tree-hierarchy.nvim) - Edit text and navigate based on Tree-sitter.
 
 ### Search / Markdown and LaTeX
 
@@ -1699,7 +1721,7 @@ Collections of awesome neovim plugins.
 ### Buffers / Markdown and LaTeX
 
 *   [chrisgrieser/nvim-early-retirement (⭐258)](https://github.com/chrisgrieser/nvim-early-retirement) - Send buffers into early retirement by automatically closing them after x minutes of inactivity.
-*   [axkirillov/hbac.nvim (⭐224)](https://github.com/axkirillov/hbac.nvim) - Automatically close buffers you are not working on.
+*   [axkirillov/hbac.nvim (⭐223)](https://github.com/axkirillov/hbac.nvim) - Automatically close buffers you are not working on.
 
 ### Colorscheme / Colorscheme Creation
 
@@ -4607,7 +4629,7 @@ Collections of awesome neovim plugins.
 *   [ms-jpq/chadtree (⭐1.7k)](https://github.com/ms-jpq/chadtree) - File manager. Better than NERDTree.
 *   [nvim-neo-tree/neo-tree.nvim (⭐5.7k)](https://github.com/nvim-neo-tree/neo-tree.nvim) - Browse the file system and other tree-like structures in whatever style suits you, including sidebars, floating windows, `netrw` split style, or all of them at once.
 *   [theblob42/drex.nvim (⭐95)](https://github.com/TheBlob42/drex.nvim) - A simple and configurable file explorer written in Lua.
-*   [SidOfc/carbon.nvim (⭐186)](https://github.com/SidOfc/carbon.nvim) - The simple directory tree viewer written in Lua.
+*   [SidOfc/carbon.nvim (⭐187)](https://github.com/SidOfc/carbon.nvim) - The simple directory tree viewer written in Lua.
 
 ### Project / Markdown and LaTeX
 
@@ -5339,7 +5361,7 @@ Collections of awesome neovim plugins.
 *   [rafamadriz/neon (⭐208)](https://github.com/rafamadriz/neon) - ***`[TS][LSP][L/D][Lua]`*** Customizable colorscheme with excellent italic and bold support, dark and light variants. Made to work and look good with Tree-sitter.
 *   [bluz71/vim-moonfly-colors (⭐1.4k)](https://github.com/bluz71/vim-moonfly-colors) - ***`[TS][LSP][Lua]`*** A dark charcoal colorscheme with Tree-sitter support.
 *   [ChristianChiarulli/nvcode-color-schemes.vim (⭐305)](https://github.com/ChristianChiarulli/nvcode-color-schemes.vim) - ***`[TS]`*** Nvcode, onedark, nord colorschemes with Tree-sitter support.
-*   [folke/tokyonight.nvim (⭐8.3k)](https://github.com/folke/tokyonight.nvim) - ***`[TS][LSP][L/D][Lua]`*** A clean, dark and light theme written in Lua, with support for LSP, Tree-sitter and lots of plugins.
+*   [folke/tokyonight.nvim (⭐8.4k)](https://github.com/folke/tokyonight.nvim) - ***`[TS][LSP][L/D][Lua]`*** A clean, dark and light theme written in Lua, with support for LSP, Tree-sitter and lots of plugins.
 *   [rockerBOO/boo-colorscheme-nvim (⭐293)](https://github.com/rockerBOO/boo-colorscheme-nvim) - ***`[TS][Lua]`*** A colorscheme with handcrafted support for LSP, Tree-sitter.
 *   [ray-x/aurora (⭐375)](https://github.com/ray-x/aurora) - ***`[TS][LSP][Lua]`*** A 24-bit dark theme with Tree-sitter and LSP support.
 *   [kdheepak/monochrome.nvim (⭐181)](https://github.com/kdheepak/monochrome.nvim) - ***`[TS][Lua]`*** A 16-bit monochrome colorscheme that uses [HSLuv](https://www.hsluv.org/) for perceptually distinct gray colors, with support for Tree-sitter and other commonly used plugins.
@@ -5506,7 +5528,7 @@ Collections of awesome neovim plugins.
 ### Colorscheme / Markdown and LaTeX
 
 *   [tomasiser/vim-code-dark (⭐1k)](https://github.com/tomasiser/vim-code-dark) - ***`[TS]`*** A dark color scheme heavily inspired by the look of the Dark+ scheme of VSCode.
-*   [sainnhe/sonokai (⭐1.9k)](https://github.com/sainnhe/sonokai) - ***`[TS][LSP]`*** High Contrast and Vivid Color Scheme based on Monokai Pro.
+*   [sainnhe/sonokai (⭐2k)](https://github.com/sainnhe/sonokai) - ***`[TS][LSP]`*** High Contrast and Vivid Color Scheme based on Monokai Pro.
 *   [sainnhe/edge (⭐1k)](https://github.com/sainnhe/edge) - ***`[TS][LSP][L/D]`*** Clean and Elegant Color Scheme inspired by Atom One and Material.
 
 ### Debugging / CSV Files
@@ -5540,10 +5562,6 @@ Collections of awesome neovim plugins.
 ### LSP
 
 *   [ray-x/navigator.lua (⭐1.4k)](https://github.com/ray-x/navigator.lua) - Learn existing code quickly and navigate code like a breeze. A swiss army knife makes exploring LSP and Tree-sitter symbols a piece of cake.
-
-### External / Version Manager
-
-*   [NTBBloodbath/nvenv](https://github.com/NTBBloodbath/nvenv) - A lightweight and blazingly fast version manager.
 
 ## [Apr 12 - Apr 18, 2021](/content/2021/15/README.md)
 

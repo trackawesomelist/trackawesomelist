@@ -6,6 +6,21 @@ A curated list of testing resources
 
 [ Daily / [Weekly](/content/TheJambo/awesome-testing/week/README.md) / [Overview](/content/TheJambo/awesome-testing/readme/README.md) ]
 
+## [Dec 07, 2026](/content/2026/12/07/README.md)
+
+### Software / UI & End-to-End Testing
+
+*   [cookie-consent-check (⭐0)](https://github.com/stavares843/cookie-consent-check) - Open-source (MIT) Playwright and Cypress helpers that check no trackers load before a consent choice or after deny-all, and only allowed vendors after accepting, for Usercentrics, OneTrust, Cookiebot and IAB TCF v2.
+*   [layout-guards (⭐0)](https://github.com/stavares843/layout-guards) - Open-source (MIT) in-page layout checks for Playwright and Cypress that report unreachable overflow, clipped content, a stuck scroll lock, fixed bars covering controls and small tap targets.
+
+### Software / Test Data Management
+
+*   [inbox-otp (⭐0)](https://github.com/stavares843/inbox-otp) - Open-source (MIT) library that waits for the email a test triggered in a local Mailpit or MailHog, or an IMAP mailbox, and returns the one-time code or link, with a Playwright fixture and Cypress commands.
+
+### Software / Static Analysis
+
+*   [stale-skips (⭐0)](https://github.com/stavares843/stale-skips) - Open-source (MIT) Playwright reporter and CLI that find skipped and fixme tests whose Jira, Linear or GitHub issue is already resolved, with static scanning for Jest, Vitest, Mocha and Cypress.
+
 ## [Dec 06, 2026](/content/2026/12/06/README.md)
 
 ### Software / API Testing

@@ -6,6 +6,12 @@ A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny
 
 [ Daily / [Weekly](/content/fffaraz/awesome-cpp/week/README.md) / [Overview](/content/fffaraz/awesome-cpp/readme/README.md) ]
 
+## [Dec 07, 2026](/content/2026/12/07/README.md)
+
+### Serialization
+
+*   [Apache Arrow (⭐17k)](https://github.com/apache/arrow) - A collection of libraries and tools for high-performance, in-memory data processing and interchange, with zero-copy reads and native support for multiple languages and platforms. \[Apache2]
+
 ## [Dec 06, 2026](/content/2026/12/06/README.md)
 
 ### Database

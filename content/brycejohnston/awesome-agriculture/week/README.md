@@ -6,6 +6,12 @@ Open source technology for agriculture, farming, and gardening
 
 [ [Daily](/content/brycejohnston/awesome-agriculture/README.md) / Weekly / [Overview](/content/brycejohnston/awesome-agriculture/readme/README.md) ]
 
+## [Dec 14 - Dec 20, 2026](/content/2026/50/README.md)
+
+### Markets and Food Systems / United States
+
+*   [Open Food Facts (⭐1.2k)](https://github.com/openfoodfacts/openfoodfacts-server) - Collaborative open database of food products worldwide, with ingredients, nutrition and allergen data under ODbL and a free read API.
+
 ## [Nov 30 - Dec 06, 2026](/content/2026/48/README.md)
 
 ### Research and General Data
@@ -16,19 +22,19 @@ Open source technology for agriculture, farming, and gardening
 
 ### Automation and Robotics
 
-*   [Sowbot (⭐104)](https://github.com/Agroecology-Lab/Sowbot) - Open-hardware seeding and weeding robot for smallholder agroecological farms, with a ROS 2 stack.
+*   [Sowbot (⭐107)](https://github.com/Agroecology-Lab/Sowbot) - Open-hardware seeding and weeding robot for smallholder agroecological farms, with a ROS 2 stack.
 
 ### Climate, Environment and Weather
 
-*   [MAgPIE (⭐145)](https://github.com/magpiemodel/magpie) - Global land-use allocation model linking agricultural production, land use and environmental impacts.
-*   [SoilHive Core (⭐9)](https://github.com/varda-ag/soilhive-core) - Federated platform for discovering, harmonising and sharing soil datasets across institutions.
+*   [MAgPIE (⭐147)](https://github.com/magpiemodel/magpie) - Global land-use allocation model linking agricultural production, land use and environmental impacts.
+*   [SoilHive Core (⭐10)](https://github.com/varda-ag/soilhive-core) - Federated platform for discovering, harmonising and sharing soil datasets across institutions.
 
 ### Crop Modeling, Phenotyping, and Pathology
 
-*   [apsimNGpy (⭐37)](https://github.com/MAGALA-RICHARD/apsimNGpy) - Python interface for running and analysing APSIM Next Generation simulations.
-*   [Contour Alley Designer (⭐0)](https://github.com/viridisconservation/contour-alley-designer) - Field-scale agroforestry design model (contour alley cropping, shelterbelts, silvopasture) that simulates 40 years on real terrain and soils. Research software in development.
+*   [apsimNGpy (⭐38)](https://github.com/MAGALA-RICHARD/apsimNGpy) - Python interface for running and analysing APSIM Next Generation simulations.
+*   [Contour Alley Designer (⭐1)](https://github.com/viridisconservation/contour-alley-designer) - Field-scale agroforestry design model (contour alley cropping, shelterbelts, silvopasture) that simulates 40 years on real terrain and soils. Research software in development.
 *   [CroptimizR (⭐32)](https://github.com/SticsRPacks/CroptimizR) - R package for parameter estimation and uncertainty analysis of crop models.
-*   [DSSAT (⭐240)](https://github.com/DSSAT/dssat-csm-os) - Decision Support System for Agrotechnology Transfer cropping system model.
+*   [DSSAT (⭐239)](https://github.com/DSSAT/dssat-csm-os) - Decision Support System for Agrotechnology Transfer cropping system model.
 *   [Epicrop.jl](https://codeberg.org/adamhsparks/Epicrop.jl) - Crop disease epidemic simulation using a compartmental (HLIP) model, in Julia.
 *   [FielDHub (⭐60)](https://github.com/DidierMurilloF/FielDHub) - R/Shiny app for designing agricultural field experiments.
 *   [Phenomenal (⭐45)](https://github.com/openalea/phenomenal) - 3D plant phenotyping and organ segmentation from multi-view images.
@@ -40,7 +46,7 @@ Open source technology for agriculture, farming, and gardening
 
 ### Data Standardization, Interoperability and APIs / United States
 
-*   [FoodOn (⭐249)](https://github.com/FoodOntology/foodon) - Open ontology for food, food sources and food processing.
+*   [FoodOn (⭐255)](https://github.com/FoodOntology/foodon) - Open ontology for food, food sources and food processing.
 
 ### Farm Management Systems and Record Keeping / United States
 
@@ -50,23 +56,23 @@ Open source technology for agriculture, farming, and gardening
 ### IoT, Hardware / United States
 
 *   [Mycodo (⭐3.3k)](https://github.com/kizniche/Mycodo) - Environmental monitoring and regulation for mushrooms, hydroponics and greenhouses.
-*   [OpenSprinkler (⭐569)](https://github.com/OpenSprinkler/OpenSprinkler-Firmware) - Firmware for the open irrigation controller.
-*   [Smart Irrigation (⭐572)](https://github.com/altmenorg/HAsmartirrigation) - Home Assistant integration that schedules irrigation from evapotranspiration.
+*   [OpenSprinkler (⭐575)](https://github.com/OpenSprinkler/OpenSprinkler-Firmware) - Firmware for the open irrigation controller.
+*   [Smart Irrigation (⭐575)](https://github.com/altmenorg/HAsmartirrigation) - Home Assistant integration that schedules irrigation from evapotranspiration.
 
 ### Markets and Food Systems / United States
 
 *   [FoodCoopShop (⭐124)](https://github.com/foodcoopshop/foodcoopshop) - Ordering and stock software for food co-ops and local farm shops.
 *   [foodsharing](https://gitlab.com/foodsharing-dev/foodsharing) - Platform behind foodsharing.de, coordinating volunteers who rescue surplus food.
-*   [Foodsoft (⭐360)](https://github.com/foodcoops/foodsoft) - Ordering, accounting and member management for non-profit food co-ops.
+*   [Foodsoft (⭐361)](https://github.com/foodcoops/foodsoft) - Ordering, accounting and member management for non-profit food co-ops.
 *   [Juntagrico (⭐55)](https://github.com/juntagrico/juntagrico) - Management platform for community-supported agriculture: memberships, shares, deliveries and work shifts.
 *   [Karrot](https://codeberg.org/karrot/karrot-frontend) - Organising tool for grassroots groups that save and share food.
 *   [Open Food Network (⭐1.3k)](https://github.com/openfoodfoundation/openfoodnetwork) - Online marketplace for farmers and food hubs to sell directly to eaters.
-*   [OpenOlitor (⭐20)](https://github.com/OpenOlitor/openolitor-server) - Administration software for community-supported agriculture initiatives.
+*   [OpenOlitor (⭐19)](https://github.com/OpenOlitor/openolitor-server) - Administration software for community-supported agriculture initiatives.
 *   [Teikei (⭐66)](https://github.com/teikei/teikei) - Map platform connecting consumers with community-supported agriculture (CSA) farms.
 
 ### Remote Sensing and Imagery / United States
 
-*   [OpenDroneMap (⭐6.6k)](https://github.com/OpenDroneMap/ODM) - Drone image processing into orthomosaics, elevation models and plant health maps.
+*   [OpenDroneMap (⭐6.7k)](https://github.com/OpenDroneMap/ODM) - Drone image processing into orthomosaics, elevation models and plant health maps.
 *   [sentinel-crop-pipeline (⭐5)](https://github.com/muend/sentinel-crop-pipeline) - Reproducible Sentinel-2 L2A data preparation for crop-classification models: scene discovery, cloud masking, patches, spatially blocked splits and label masks, with an optional Gemini or Claude scene filter.
 *   [WebODM (⭐4.3k)](https://github.com/WebODM/WebODM) - Web interface for processing and sharing OpenDroneMap drone surveys.
 
@@ -75,7 +81,7 @@ Open source technology for agriculture, farming, and gardening
 ### Automation and Robotics
 
 *   [Feldfreund Dev Kit (⭐11)](https://github.com/zauberzeug/feldfreund_devkit) - Open source development platform for autonomous outdoor robotics and agricultural weeding.
-*   [Field Mission Planner (⭐5)](https://github.com/tecelskyyivan-alt/ardu-field-planner) - Open-source spraying route planner for ArduPilot drones (coverage routes around obstacles, MAVLink upload, offline).
+*   [Field Mission Planner (⭐7)](https://github.com/tecelskyyivan-alt/ardu-field-planner) - Open-source spraying route planner for ArduPilot drones (coverage routes around obstacles, MAVLink upload, offline).
 *   [ROS Agriculture](https://rosagriculture.org/) - Open Source community focusing on using Robot Operating System to empower farmers with robotics tools.
 
 ### Calculators
@@ -94,7 +100,7 @@ Open source technology for agriculture, farming, and gardening
 
 *   [Furrow](https://furrow.land/farmland-price-index) - Farmland prices in 37 countries on 6 continents from national statistics.
 *   [Robot Lawn Mower Specs](https://yumaheymans.github.io/robot-lawn-mower-specs/) - CC BY 4.0 dataset of robotic mower specifications with cited sources and CSV/JSON downloads.
-*   [SoybeanYield (⭐162)](https://github.com/saeedkhaki92/CNN-RNN-Yield-Prediction) - A multimodal agricultural dataset for soybean yield forecasting, integrating yield performance, management practices, weather data, and soil parameters.
+*   [SoybeanYield (⭐163)](https://github.com/saeedkhaki92/CNN-RNN-Yield-Prediction) - A multimodal agricultural dataset for soybean yield forecasting, integrating yield performance, management practices, weather data, and soil parameters.
 
 ### Regional Data / India
 
@@ -110,36 +116,36 @@ Open source technology for agriculture, farming, and gardening
 
 ### Data Standardization, Interoperability and APIs / United States
 
-*   [Agro GPS MCP (⭐0)](https://github.com/TheHiddenPandaDev/agro_gps_mcp) - MCP server exposing the official plant protection product registers of 30 European countries (authorisation status, active substances, authorised uses per crop) to AI assistants; free, no key.
+*   [Agro GPS MCP (⭐1)](https://github.com/TheHiddenPandaDev/agro_gps_mcp) - MCP server exposing the official plant protection product registers of 30 European countries (authorisation status, active substances, authorised uses per crop) to AI assistants; free, no key.
 *   [ClearAg API Examples (⭐2)](https://github.com/DTNClearAg/clearag_api_examples) - A collection of code examples using the ClearAg APIs.
 *   [ISO-15143-3-API-OAuth2-CSharp-Example (⭐0)](https://github.com/JohnDeere/ISO-15143-3-API-OAuth2-CSharp-Example) - C# example for the John Deere ISO 15143-3 machine data API.
-*   [Open Agri Common Semantic Model (OCSM) (⭐7)](https://github.com/agstack/OpenAgri-OCSM) - Ontology reusing existing standards to support semantic interoperability across smart farming solutions.
+*   [Open Agri Common Semantic Model (OCSM) (⭐8)](https://github.com/agstack/OpenAgri-OCSM) - Ontology reusing existing standards to support semantic interoperability across smart farming solutions.
 *   [Open-Agriculture](https://github.com/Open-Agriculture) - Free and open source ISOBUS (ISO 11783) tools, including the AgIsoStack++ library, a Virtual Terminal, a DDOP editor and a VT object pool designer.
 *   [OperationsCenterAPI-OAuth2-Java-Example (⭐3)](https://github.com/JohnDeere/OperationsCenterAPI-OAuth2-Java-Example) - Java example for the John Deere Operations Center API.
 *   [OperationsCenterAPI-OAuth2-NodeJS-Example (⭐3)](https://github.com/JohnDeere/OperationsCenterAPI-OAuth2-NodeJS-Example) - Node.js example for the John Deere Operations Center API.
 *   [OperationsCenterAPI-OAuth2-Python-Example (⭐22)](https://github.com/JohnDeere/OperationsCenterAPI-OAuth2-Python-Example) - Python example for the John Deere Operations Center API.
 *   [Tilth](https://www.tilth.uk/data) - Free daily UK fertiliser price index API for nine grades, CC BY 4.0 licensed.
-*   [Trefle (⭐589)](https://github.com/treflehq/trefle-api) - Open source botanical REST API for querying plant species, taxonomy, and growing information.
+*   [Trefle (⭐590)](https://github.com/treflehq/trefle-api) - Open source botanical REST API for querying plant species, taxonomy, and growing information.
 
 ### Farm Management Systems and Record Keeping / United States
 
 *   [GrowerHub (⭐7)](https://github.com/aspinozaxxx-lab/growerhub) - Greenhouse and small-farm management with Zigbee2MQTT monitoring, plant and watering journals, and lighting and irrigation automation.
 *   [HortusFox (⭐1.7k)](https://github.com/danielbrendel/hortusfox-web) - Self-hosted collaborative plant management system with plant records, care tasks, inventory, photos, and a calendar.
 *   [Plant-it (⭐1.4k)](https://github.com/MDeLuise/plant-it) - Android gardening companion for logging plant care, keeping photos, and setting reminders.
-*   [Soil Mate (⭐29)](https://github.com/Open-Source-Agriculture/soil_logr) - Helper app designed to assist the collection of soil data.
-*   [Tania (⭐825)](https://github.com/usetania/tania-core) - Free and open source farming management system for everyone built with Go and Vue.js.
+*   [Soil Mate (⭐28)](https://github.com/Open-Source-Agriculture/soil_logr) - Helper app designed to assist the collection of soil data.
+*   [Tania (⭐828)](https://github.com/usetania/tania-core) - Free and open source farming management system for everyone built with Go and Vue.js.
 
 ### GIS Platforms / United States
 
-*   [AI Segmentation by TerraLab (⭐45)](https://github.com/TerraLabAI/QGIS_AI-Segmentation) - QGIS imagery segmentation plugin with local interactive processing and optional hosted processing with free-tier limits.
+*   [AI Segmentation by TerraLab (⭐47)](https://github.com/TerraLabAI/QGIS_AI-Segmentation) - QGIS imagery segmentation plugin with local interactive processing and optional hosted processing with free-tier limits.
 
 ### IoT, Hardware / United States
 
-*   [AgOpenGPS (⭐984)](https://github.com/AgOpenGPS-Official/AgOpenGPS) - Ag precision mapping and section control software.
+*   [AgOpenGPS (⭐997)](https://github.com/AgOpenGPS-Official/AgOpenGPS) - Ag precision mapping and section control software.
 
 ### Machine Learning and AI / United States
 
-*   [HealthyCropping (⭐4)](https://github.com/keylorpineda/healthycropping) - Android crop disease diagnosis application in development, using on-device computer vision for offline use.
+*   [HealthyCropping (⭐6)](https://github.com/keylorpineda/healthycropping) - Android crop disease diagnosis application in development, using on-device computer vision for offline use.
 
 ### Remote Sensing and Imagery / United States
 
@@ -170,7 +176,7 @@ Open source technology for agriculture, farming, and gardening
 
 *   [Agriculture Datasets Collection](https://lacunafund.org/datasets/agriculture/) - Curated collection of machine learning datasets specifically designed to address food security challenges in developing regions.
 *   [CEAOD](https://ceaod.github.io/) - Controlled Environment Agriculture Open Data repository providing standardized datasets for greenhouse and indoor farming research with data analysis tools.
-*   [CropHarvest (⭐246)](https://github.com/nasaharvest/cropharvest) - Open source remote sensing dataset for global crop type mapping with 95,186 labeled datapoints from satellite imagery, supporting machine learning research for food security.
+*   [CropHarvest (⭐250)](https://github.com/nasaharvest/cropharvest) - Open source remote sensing dataset for global crop type mapping with 95,186 labeled datapoints from satellite imagery, supporting machine learning research for food security.
 *   [FAO/NASA Harvest Crop Type Dataset](https://data.harvestportal.org/dataset/fao-bha-nasa-harvest-public-crop-type-datasets) - Ground truth crop type observations dataset with geolocated field data for validation and training of cropland classification models.
 
 ### IoT, Hardware / United States
@@ -181,7 +187,7 @@ Open source technology for agriculture, farming, and gardening
 
 ### IoT, Hardware / United States
 
-*   [Simplesteer (⭐6)](https://github.com/matmis/simplesteer) - RTK GPS tractor autosteer system with a web interface that you can control with a smartphone and can run on a Raspberry Pi.
+*   [Simplesteer (⭐5)](https://github.com/matmis/simplesteer) - RTK GPS tractor autosteer system with a web interface that you can control with a smartphone and can run on a Raspberry Pi.
 
 ## [Apr 07 - Apr 13, 2025](/content/2025/14/README.md)
 
@@ -193,7 +199,7 @@ Open source technology for agriculture, farming, and gardening
 
 ### Farm Management Systems and Record Keeping / United States
 
-*   [LiteFarm (⭐253)](https://github.com/LiteFarmOrg/LiteFarm) - LiteFarm is the world’s first community-led, not-for-profit, Farm management system
+*   [LiteFarm (⭐257)](https://github.com/LiteFarmOrg/LiteFarm) - LiteFarm is the world’s first community-led, not-for-profit, Farm management system
 
 ## [Jul 03 - Jul 09, 2023](/content/2023/27/README.md)
 
@@ -203,19 +209,19 @@ Open source technology for agriculture, farming, and gardening
 
 ### IoT, Hardware / United States
 
-*   [Farm-Data-Relay-System (⭐631)](https://github.com/timmbogner/Farm-Data-Relay-System) - System using ESP-NOW, LoRa, and other protocols to transport sensor data in remote areas without relying on WiFi.
-*   [OpenWeedLocator (⭐509)](https://github.com/geezacoleman/OpenWeedLocator) - Open Source, low-cost, image-based weed detection device for in-crop and fallow scenarios.
+*   [Farm-Data-Relay-System (⭐635)](https://github.com/timmbogner/Farm-Data-Relay-System) - System using ESP-NOW, LoRa, and other protocols to transport sensor data in remote areas without relying on WiFi.
+*   [OpenWeedLocator (⭐513)](https://github.com/geezacoleman/OpenWeedLocator) - Open Source, low-cost, image-based weed detection device for in-crop and fallow scenarios.
 
 ### Machine Learning and AI / United States
 
-*   [AgML (⭐355)](https://github.com/Project-AgML/AgML) - Centralized framework for agricultural machine learning.
-*   [FarmVibes.AI (⭐912)](https://github.com/microsoft/farmvibes-ai) - Multi-Modal GeoSpatial ML Models for Agriculture and Sustainability.
+*   [AgML (⭐357)](https://github.com/Project-AgML/AgML) - Centralized framework for agricultural machine learning.
+*   [FarmVibes.AI (⭐917)](https://github.com/microsoft/farmvibes-ai) - Multi-Modal GeoSpatial ML Models for Agriculture and Sustainability.
 
 ## [Sep 12 - Sep 18, 2022](/content/2022/37/README.md)
 
 ### Automation and Robotics
 
-*   [Fields2Cover (⭐929)](https://github.com/Fields2Cover/Fields2Cover) - Robust and efficient coverage paths for autonomous agricultural vehicles.
+*   [Fields2Cover (⭐942)](https://github.com/Fields2Cover/Fields2Cover) - Robust and efficient coverage paths for autonomous agricultural vehicles.
 
 ## [Mar 28 - Apr 03, 2022](/content/2022/13/README.md)
 
@@ -230,10 +236,10 @@ Open source technology for agriculture, farming, and gardening
 
 ### Machine Learning and AI / United States
 
-*   [agridat (⭐150)](https://github.com/kwstat/agridat) - R package providing an extensive collection of datasets from agricultural experiments.
+*   [agridat (⭐153)](https://github.com/kwstat/agridat) - R package providing an extensive collection of datasets from agricultural experiments.
 *   [Crop Yield Prediction (⭐422)](https://github.com/JiaxuanYou/crop_yield_prediction) - Deep gaussian process for crop yield prediction based on remote sensing data.
-*   [Deep Learning for Biologists with Keras (⭐108)](https://github.com/totti0223/deep_learning_for_biologists_with_keras) - Tutorials for deep learning based analysis (mainly) on biological relavent themes.
-*   [PlantCV (⭐841)](https://github.com/danforthcenter/plantcv) - Plant phenotyping software using computer vision.
+*   [Deep Learning for Biologists with Keras (⭐109)](https://github.com/totti0223/deep_learning_for_biologists_with_keras) - Tutorials for deep learning based analysis (mainly) on biological relavent themes.
+*   [PlantCV (⭐846)](https://github.com/danforthcenter/plantcv) - Plant phenotyping software using computer vision.
 
 ## [Feb 21 - Feb 27, 2022](/content/2022/8/README.md)
 
@@ -245,7 +251,7 @@ Open source technology for agriculture, farming, and gardening
 
 ### Research and General Data
 
-*   [CWFID (⭐164)](https://github.com/cwfid/dataset) - Dataset comprising field images, vegetation segmentation masks and crop/weed plant type annotations.
+*   [CWFID (⭐168)](https://github.com/cwfid/dataset) - Dataset comprising field images, vegetation segmentation masks and crop/weed plant type annotations.
 *   [Growstuff](https://www.growstuff.org/crops) - Record keeping & crop database, nice API
 *   [TERRA REF](https://terraref.org) - 1PB public domain high resolution sensor data from sorghum breeding trials ([data publication](https://doi.org/10.5061/dryad.4b8gtht99) with large files available on [globus.org at ncsa#terra-public](https://app.globus.org/file-manager?origin_id=e8feaff4-96cd-11ea-bf90-0e6cccbb0103\&origin_path=%2F))
 
@@ -290,21 +296,21 @@ Open source technology for agriculture, farming, and gardening
 
 *   [frostline (⭐165)](https://github.com/waldoj/frostline) - A dataset, API, and python parser for USDA plant hardiness zones.
 *   [GSODR (⭐98)](https://github.com/ropensci/GSODR) - Global summary daily weather data in R.
-*   [iem (⭐196)](https://github.com/akrherz/iem) - Code that makes the Iowa Environmental Mesonet run.
-*   [PyETo (⭐179)](https://github.com/woodcrafty/PyETo) - Python package for calculating reference/potential evapotranspiration (ETo).
+*   [iem (⭐197)](https://github.com/akrherz/iem) - Code that makes the Iowa Environmental Mesonet run.
+*   [PyETo (⭐178)](https://github.com/woodcrafty/PyETo) - Python package for calculating reference/potential evapotranspiration (ETo).
 *   [pyTSEB (⭐172)](https://github.com/hectornieto/pyTSEB) - A python two source energy balance model for estimation of evapotranspiration with remote sensing data.
-*   [soilDB (⭐102)](https://github.com/ncss-tech/soilDB) - R library for simplified access to NCSS soil databases.
+*   [soilDB (⭐103)](https://github.com/ncss-tech/soilDB) - R library for simplified access to NCSS soil databases.
 
 ### Data Standardization, Interoperability and APIs / United States
 
 *   [AgGateway’s ADAPT Toolkit](https://adaptframework.org) - Open Source project providing tools to simplify communication between growers, their machines, and their partners.
-*   [API-Code-Samples (⭐9)](https://github.com/aWhereAPI/API-Code-Samples) - Contains aWhere's API platform code samples.
+*   [API-Code-Samples (⭐10)](https://github.com/aWhereAPI/API-Code-Samples) - Contains aWhere's API platform code samples.
 *   [Open Ag Data Alliance](https://github.com/oada) - OADA is an open project designed to bring interoperability, security, and privacy to agricultural data.
-*   [SampleData (⭐39)](https://github.com/JohnDeere/SampleData) - Sample datacards, shapefiles, and other files you can use for testing.
+*   [SampleData (⭐40)](https://github.com/JohnDeere/SampleData) - Sample datacards, shapefiles, and other files you can use for testing.
 
 ### Farm Management Systems and Record Keeping / United States
 
-*   [Ekylibre (⭐496)](https://github.com/ekylibre/ekylibre) - Farm management information system for farmers and small enterprises built with Ruby on Rails and PostgreSQL/PostGIS.
+*   [Ekylibre (⭐497)](https://github.com/ekylibre/ekylibre) - Farm management information system for farmers and small enterprises built with Ruby on Rails and PostgreSQL/PostGIS.
 *   [farmOS (⭐1.4k)](https://github.com/farmOS/farmOS) - Web-based farm record keeping application built with Drupal and PHP.
 
 ### GIS Resources / United States

@@ -1251,6 +1251,7 @@ A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny
 
 ## Serialization
 
+*   [Apache Arrow (⭐17k)](https://github.com/apache/arrow) - A collection of libraries and tools for high-performance, in-memory data processing and interchange, with zero-copy reads and native support for multiple languages and platforms. \[Apache2]
 *   [BitSerializer (⭐35)](https://github.com/PavelKisliak/BitSerializer) - Multi-format serialization library (JSON, XML, YAML, CSV, MsgPack) \[MIT]
 *   [Bitsery (⭐1.3k)](https://github.com/fraillt/bitsery) - Header only C++ binary serialization library. \[MIT]
 *   [Bond (⭐2.6k)](https://github.com/Microsoft/bond) - An open source, cross-platform framework for working with schematized data. \[MIT]

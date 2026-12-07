@@ -6,6 +6,12 @@ Awesome Ansible List
 
 [ Daily / [Weekly](/content/ansible-community/awesome-ansible/week/README.md) / [Overview](/content/ansible-community/awesome-ansible/readme/README.md) ]
 
+## [Dec 07, 2026](/content/2026/12/07/README.md)
+
+### Tools
+
+*   [Ansible Galaxy Collections MCP (⭐0)](https://github.com/theluckystrike/ansible-galaxy-collections-mcp) - Zero-key MCP server for querying Red Hat Ansible Galaxy collections, namespaces, and release versions.
+
 ## [Dec 05, 2026](/content/2026/12/05/README.md)
 
 ### Tools
@@ -40,7 +46,7 @@ Awesome Ansible List
 
 ### Tools
 
-*   [speedrunner (⭐22)](https://github.com/anthonyGosme/speedrunner) - Cuts the start-up time of `ansible`, `ansible-doc` and other Ansible commands by serving them from a preloaded daemon, which helps scripts that call them many times.
+*   [speedrunner (⭐25)](https://github.com/anthonyGosme/speedrunner) - Cuts the start-up time of `ansible`, `ansible-doc` and other Ansible commands by serving them from a preloaded daemon, which helps scripts that call them many times.
 
 ## [Sep 29, 2026](/content/2026/09/29/README.md)
 
