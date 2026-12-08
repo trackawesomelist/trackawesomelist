@@ -6,6 +6,20 @@ A collaborative list of awesome Zig libraries and resources.
 
 [ Daily / [Weekly](/content/zigcc/awesome-zig/week/README.md) / [Overview](/content/zigcc/awesome-zig/readme/README.md) ]
 
+## [Dec 08, 2026](/content/2026/12/08/README.md)
+
+### Fundamentals / Utility
+
+*   [im-ng/cronz (⭐5)](https://github.com/im-ng/cronz) - Crontab notation scheduler to repeat one or more Zig functions with pre-allocation. It supports second's level configuration. AI-assisted.
+
+### Data & Science / Large Language Model
+
+*   [efesozen/codebale (⭐0)](https://github.com/efesozen/codebale) - Pack a codebase into one prompt-ready file for LLMs, following nested `.gitignore` rules, redacting well-known API key formats and fitting a calibrated token budget. Single binary, no dependencies. AI-generated.
+
+### Interoperability / Zig Progress Protocol
+
+*   [zpg (⭐7)](https://github.com/asciimoth/zpg) - CLI supervisor that runs commands and displays their progress tree in the terminal. AI-assisted.
+
 ## [Dec 06, 2026](/content/2026/12/06/README.md)
 
 ### Fundamentals / Utility
@@ -130,7 +144,7 @@ A collaborative list of awesome Zig libraries and resources.
 
 ### Fundamentals / Documentation and Testing
 
-*   [newmathphys/kern (⭐16)](https://github.com/newmathphys/kern) - Zero-trust verification gateway: a claim is admitted only with machine evidence, so every Z3 proof DAG is re-checked inside KERN's own Zig kernel and each counterexample is replayed against the real function in Python (for C/Zig/Rust the counterexample comes from the SMT model with machine-type bounds). Contract annotations (`@kern:requires`/`@kern:ensures`) are checked in Python, Zig, C and Rust, and the toolchain ships 125 Lean 4 theorems with 0 `sorry`. AI-assisted.
+*   [newmathphys/kern (⭐16)](https://github.com/newmathphys/kern) - Zero-trust verification gateway: a claim is admitted only with machine evidence, so every Z3 proof DAG is re-checked inside KERN's own Zig kernel and each counterexample is replayed against the real function in Python (for C/Zig/Rust the counterexample comes from the SMT model with machine-type bounds). Contract annotations (`@kern:requires`/`@kern:ensures`) are checked in Python, Zig, C and Rust, and the toolchain ships 147 Lean 4 theorems with 0 `sorry`. AI-assisted.
 
 ### Network & Web / Network
 

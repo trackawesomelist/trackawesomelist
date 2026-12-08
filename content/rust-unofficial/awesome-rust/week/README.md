@@ -8,6 +8,11 @@ A curated list of Rust code and resources.
 
 ## [Dec 14 - Dec 20, 2026](/content/2026/50/README.md)
 
+### Applications
+
+*   [arwidcool/BetterSPICE (⭐562)](https://github.com/arwidcool/BetterSPICE) - Free circuit simulator that runs while you draw, with SPICE analyses checked against ngspice. Rust engine that also compiles to WebAssembly, desktop app built with Tauri.
+*   [yungSNAT/reformed-agent (⭐361)](https://github.com/yungSNAT/reformed-agent) - A Rust port of Hermes Agent: an autonomous AI agent for the terminal and chat platforms that installs as a Rust binary and needs no Python or Node.js runtime [![CI](https://github.com/yungSNAT/reformed-agent/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/yungSNAT/reformed-agent/actions/workflows/ci.yml)
+
 ### Applications / Database
 
 *   [Rana718/FyroDB (⭐218)](https://github.com/Rana718/FyroDB) - Redis-compatible (RESP2) in-memory database with a PostgreSQL query-cache proxy, thread-per-core [![CI](https://github.com/Rana718/FyroDB/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Rana718/FyroDB/actions/workflows/ci.yml)
@@ -15,6 +20,14 @@ A curated list of Rust code and resources.
 ### Applications / System tools
 
 *   [yuefdev/ssd-sentinel (⭐53)](https://github.com/yuefdev/ssd-sentinel) - SSD & HDD health monitor, SMART diagnostics, disk benchmark, LBA surface scanner, and read-only NTFS file recovery desktop app for Windows [![CI](https://github.com/yuefdev/ssd-sentinel/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/yuefdev/ssd-sentinel/actions/workflows/ci.yml)
+
+### Development tools / Workflow Automation
+
+*   [btsouth/toolport (⭐249)](https://github.com/btsouth/toolport) - Checks every coding agent on your machine (Claude Code, Codex, Cursor, OpenCode and more) for plaintext API keys, MCP servers that differ between agents, broken skills and startup context with one command, `npx @toolport/cli`. Also a local MCP gateway and desktop app. [![CI](https://github.com/btsouth/toolport/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/btsouth/toolport/actions/workflows/ci.yml)
+
+### Libraries / Text search
+
+*   [infino-ai/infino (⭐200)](https://github.com/infino-ai/infino) \[[infino](https://crates.io/crates/infino)] - Embedded BM25, vector and SQL search library where the index lives inside a Parquet file, on local disk or object storage [![CI](https://github.com/infino-ai/infino/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/infino-ai/infino/actions/workflows/ci.yml)
 
 ## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
 
@@ -289,7 +302,7 @@ A curated list of Rust code and resources.
 
 *   [ChrisVip001/joyczl-agent (⭐111)](https://github.com/ChrisVip001/joyczl-agent) - Local-first personal agent: Rust owns the agent loop, memory and tools, and stores one append-only ledger row per turn, so every memory is inspectable and the FTS5 index can be rebuilt from the ledger. TypeScript dashboard, Python SDK. [![CI](https://github.com/ChrisVip001/joyczl-agent/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ChrisVip001/joyczl-agent/actions/workflows/ci.yml)
 *   [glimpse-hq/Glimpse (⭐65)](https://github.com/glimpse-hq/Glimpse) - Local voice dictation and meeting transcription for macOS and Windows, built with Tauri. Speech recognition and speaker labels run on your computer.
-*   [madebyzan/knovum (⭐63)](https://github.com/madebyzan/knovum) - A local-first AI knowledge workspace that turns scattered notes, PDFs and recordings into connected knowledge, cited answers and finished work. Built on a Rust core with a Tauri 2 desktop shell.
+*   [madebyzan/knovum (⭐161)](https://github.com/madebyzan/knovum) - A local-first AI knowledge workspace that turns scattered notes, PDFs and recordings into connected knowledge, cited answers and finished work. Built on a Rust core with a Tauri 2 desktop shell.
 
 ### Applications / Security tools
 

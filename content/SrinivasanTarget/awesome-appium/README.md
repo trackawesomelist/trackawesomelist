@@ -6,6 +6,24 @@ A curated list of delightful Appium resources.
 
 [ Daily / [Weekly](/content/SrinivasanTarget/awesome-appium/week/README.md) / [Overview](/content/SrinivasanTarget/awesome-appium/readme/README.md) ]
 
+## [Dec 08, 2026](/content/2026/12/08/README.md)
+
+### Blogs
+
+*   [Appium MCP Setup for Coding Agents](https://momentic.ai/blog/mobile-mcp-server-setup) - Configuring Appium MCP in Claude Code, Cursor and Codex, the drivers and toolchains it needs, and how it compares with Maestro MCP and mobile-mcp.
+
+### Cloud and Docker Solutions
+
+*   [Hearth (⭐12)](https://github.com/test-zeus-ai/testzeus-hearth) - Open-source, self-hosted device farm for Kubernetes that serves Appium for Android emulators and iOS simulators.
+
+### Cloud
+
+*   [BenchFleet](https://benchfleet.com) - Android phones in the cloud billed by the minute, plus a Hub for your own phones; a GitHub Action starts a phone, installs your APKs and runs tests.
+
+### Test Frameworks
+
+*   [Ghost in the Droid (⭐439)](https://github.com/ghost-in-the-droid/android-agent) - Python MCP server with 66 tools that lets AI agents drive real Android and iOS devices via ADB and WebDriverAgent, plus a hub of 117 replayable app skills. A complementary MCP/ADB-based approach to Appium's WebDriver layer. `pip install ghost-in-the-droid`
+
 ## [Dec 03, 2026](/content/2026/12/03/README.md)
 
 ### Blogs
@@ -16,13 +34,13 @@ A curated list of delightful Appium resources.
 
 ### Test Frameworks
 
-*   [agent-qa (⭐862)](https://github.com/vostride/agent-qa) - Natural-language Android and iOS testing through Appium from vostride, with advanced memidex memory and self-improvement from verified runs.
+*   [agent-qa (⭐834)](https://github.com/vostride/agent-qa) - Natural-language Android and iOS testing through Appium from vostride, with advanced memidex memory and self-improvement from verified runs.
 
 ## [Oct 20, 2026](/content/2026/10/20/README.md)
 
 ### Test Frameworks
 
-*   [Optics (⭐100)](https://github.com/mozarkai/optics-framework) - Open-source Python framework that runs Android, iOS, Android TV, Samsung Tizen and LG webOS tests through Appium, written as CSV or YAML keyword steps, with element lookup that falls back from XPath to text, OCR and image matching.
+*   [Optics (⭐516)](https://github.com/mozarkai/optics-framework) - Open-source Python framework that runs Android, iOS, Android TV, Samsung Tizen and LG webOS tests through Appium, written as CSV or YAML keyword steps, with element lookup that falls back from XPath to text, OCR and image matching.
 
 ## [Oct 16, 2026](/content/2026/10/16/README.md)
 

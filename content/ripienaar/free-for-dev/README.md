@@ -2,9 +2,28 @@
 
 A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev
 
-[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/ripienaar/free-for-dev/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) · ⭐ 143K · 🏷️ Miscellaneous
+[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/ripienaar/free-for-dev/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) · ⭐ 145K · 🏷️ Miscellaneous
 
 [ Daily / [Weekly](/content/ripienaar/free-for-dev/week/README.md) / [Overview](/content/ripienaar/free-for-dev/readme/README.md) ]
+
+## [Dec 08, 2026](/content/2026/12/08/README.md)
+
+### APIs, Data, and ML
+
+*   [AssetFeed](https://assetfeed.com/models) - AI text detection, OCR, text embeddings, reranking and finance news classification models. Our free plan includes 100 credits and our AI models in the browser are free for some requests.
+*   [Crystal Ball Markets rates API](https://crystalballmarkets.com/markets/rates-api) - Exchange rates, live market quotes and gold prices by country, as JSON. Free, no sign-up, up to 60 requests a minute. Requires only a visible link back credit.
+
+### Testing
+
+*   [Emuly](https://emuly.xyz) - Run an Android emulator for free in the cloud. It uses your free GitHub Codespaces allowance.
+
+### Forms
+
+*   [Formkove](https://formkove.com/) - Form backend for HTML and JS forms with AI spam filtering, honeypot and Turnstile support, email notifications, CSV exports, and a hosted MCP server. Free tier includes 300 submissions/month plus a 50-submission trial of AI tags, routing, and integrations (Slack, Teams, Discord, Sheets, webhooks, and more).
+
+### Analytics, Events and Statistics
+
+*   [TruVisits](https://truvisits.app) - Privacy-first Web and Product analytics platform, that counts only human visits with bots sorted out, with goals, funnels, journey, errors, and an MCP for AI assistants. Free Plan :Unlimited Sites, 25,000 human pageviews per month, 50,000 for the first 30 days with 6 months of data retention.
 
 ## [Dec 06, 2026](/content/2026/12/06/README.md)
 
@@ -1828,10 +1847,6 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 *   [Linkinize](https://linkinize.com) - Bookmark manager for teams with tagging, multi-workspaces, and collaboration. Free plan includes 4 workspaces and 10 team members.
 
-### CMS
-
-*   [Solo](https://soloist.ai) - Free AI website creator from Mozilla, create a beautiful website for your business from a few simple inputs. Free custom domain, no credit card needed.
-
 ### CI and CD
 
 *   [Mergify](https://mergify.com) - workflow automation and merge queue for GitHub - Free for public GitHub repositories
@@ -2234,7 +2249,7 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 ### Generative AI
 
-*   [Pollinations.AI](https://pollinations.ai/) - easy-to-use, free image generation AI with free API available. No signups or API keys required, and several option for integrating into a website or workflow. [#opensource (⭐5.3k)](https://github.com/pollinations/pollinations)
+*   [Pollinations.AI](https://pollinations.ai/) - easy-to-use, free image generation AI with free API available. No signups or API keys required, and several option for integrating into a website or workflow. [#opensource (⭐5.4k)](https://github.com/pollinations/pollinations)
 
 ## [Oct 30, 2024](/content/2024/10/30/README.md)
 

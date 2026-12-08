@@ -8,6 +8,10 @@ A curated list of testing resources
 
 ## [Dec 14 - Dec 20, 2026](/content/2026/50/README.md)
 
+### Software / Security Testing
+
+*   [shipvet (⭐0)](https://github.com/bradley0710/shipvet) - Local-first zero-dependency pre-flight security gate CLI, 10-tool read-only MCP server, GitHub Action, and VS Code/Cursor extension that catches hardcoded secrets, BiDi/invisible Unicode prompt injections, 7-ecosystem slopsquatted packages, OpenAPI/IaC flaws, and copyleft licenses before deploy.
+
 ### Software / UI & End-to-End Testing
 
 *   [cookie-consent-check (⭐0)](https://github.com/stavares843/cookie-consent-check) - Open-source (MIT) Playwright and Cypress helpers that check no trackers load before a consent choice or after deny-all, and only allowed vendors after accepting, for Usercentrics, OneTrust, Cookiebot and IAB TCF v2.

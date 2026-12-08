@@ -6,6 +6,12 @@ A curated list of awesome developer-first tools products.
 
 [ Daily / [Weekly](/content/agamm/awesome-developer-first/week/README.md) / [Overview](/content/agamm/awesome-developer-first/readme/README.md) ]
 
+## [Dec 08, 2026](/content/2026/12/08/README.md)
+
+### Messaging
+
+*   [textbee](https://textbee.dev) - SMS API that sends and receives text messages through your own Android phone. [![textbee](https://img.shields.io/github/stars/textbee/textbee?style=flat-square\&logo=github\&labelColor=%230D1117\&color=%23161B22)](https://github.com/textbee/textbee)
+
 ## [Nov 09, 2026](/content/2026/11/09/README.md)
 
 ### Authentication & Identity

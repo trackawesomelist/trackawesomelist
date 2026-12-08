@@ -200,6 +200,7 @@ Inspired by the [awesome (⭐546k)](https://github.com/sindresorhus/awesome) lis
 *   [IMAGE RECOGNITION WITH APPIUM](http://bitbar.com/appium-tip-27-using-appium-for-mobile-game-testing/) - USING APPIUM FOR MOBILE GAME TESTING
 *   [Uncover invisible changes in automated tests](https://sourcediving.com/how-to-uncover-invisible-changes-in-automated-tests-b6a5dbff564e) - By KazuCocoa
 *   [Adding AI to Appium](https://medium.com/testdotai/adding-ai-to-appium-f8db38ea4fac) - By test.ai
+*   [Appium MCP Setup for Coding Agents](https://momentic.ai/blog/mobile-mcp-server-setup) - Configuring Appium MCP in Claude Code, Cursor and Codex, the drivers and toolchains it needs, and how it compares with Maestro MCP and mobile-mcp.
 
 ## Workshops
 
@@ -214,9 +215,11 @@ Inspired by the [awesome (⭐546k)](https://github.com/sindresorhus/awesome) lis
 *   [Appium Docker File (⭐7)](https://github.com/aluedeke/appium-android) - DockerFile for Appium Android.
 *   [Appium Docker File (⭐8)](https://github.com/softsam/docker-appium) - DockerFile for Appium Android.
 *   [TestingBot](https://testingbot.com) - Cloud based Device Farm, run Appium tests on physical Android and iOS devices.
+*   [Hearth (⭐12)](https://github.com/test-zeus-ai/testzeus-hearth) - Open-source, self-hosted device farm for Kubernetes that serves Appium for Android emulators and iOS simulators.
 
 ## Cloud
 
+*   [BenchFleet](https://benchfleet.com) - Android phones in the cloud billed by the minute, plus a Hub for your own phones; a GitHub Action starts a phone, installs your APKs and runs tests.
 *   [TestMu AI](https://www.testmuai.com/lambdatest-appium/) - AI-native cloud testing platform (formerly LambdaTest), run Appium tests in parallel on real Android and iOS devices.
 
 ## Git Books
@@ -226,14 +229,15 @@ Inspired by the [awesome (⭐546k)](https://github.com/sindresorhus/awesome) lis
 
 ## Test Frameworks
 
-*   [agent-qa (⭐862)](https://github.com/vostride/agent-qa) - Natural-language Android and iOS testing through Appium from vostride, with advanced memidex memory and self-improvement from verified runs.
+*   [agent-qa (⭐834)](https://github.com/vostride/agent-qa) - Natural-language Android and iOS testing through Appium from vostride, with advanced memidex memory and self-improvement from verified runs.
 *   [Appium Cucumber Test (⭐37)](https://github.com/priyankshah217/AppiumCucumberTest) - Sample Appium Cucumber Project.
 *   [Appium-Native-Crawler (⭐55)](https://github.com/isonic1/Appium-Native-Crawler) - Appium Native Crawler CLI - Features include: Screenshots, Performance, Accessibility Detection, Google Translate, Applitools, Monkey Tester.
 *   [coteafs-appium (⭐148)](https://github.com/WasiqB/coteafs-appium) - A tester friendly Mobile Automation Framework built on top of Appium which supports testing web and native apps for Android, iOS and Windows real or emulator Mobiles and Tablets.
-*   [Optics (⭐100)](https://github.com/mozarkai/optics-framework) - Open-source Python framework that runs Android, iOS, Android TV, Samsung Tizen and LG webOS tests through Appium, written as CSV or YAML keyword steps, with element lookup that falls back from XPath to text, OCR and image matching.
+*   [Optics (⭐516)](https://github.com/mozarkai/optics-framework) - Open-source Python framework that runs Android, iOS, Android TV, Samsung Tizen and LG webOS tests through Appium, written as CSV or YAML keyword steps, with element lookup that falls back from XPath to text, OCR and image matching.
 *   [Optimus](https://github.com/testvagrant/optimusTemplate) - Cucumber based Mobile Automation Framework, which supports test parallelization.
 *   [PageObject Pattern Framework (⭐186)](https://github.com/saikrishna321/PageObjectPatternAppium) - Sample Page Object Pattern Framework to use directly.
 *   [Parallel Framework Java-Client (⭐1k)](https://github.com/saikrishna321/AppiumTestDistribution) - Run appium tests in parallel across iOS and Android devices.
+*   [Ghost in the Droid (⭐439)](https://github.com/ghost-in-the-droid/android-agent) - Python MCP server with 66 tools that lets AI agents drive real Android and iOS devices via ADB and WebDriverAgent, plus a hub of 117 replayable app skills. A complementary MCP/ADB-based approach to Appium's WebDriver layer. `pip install ghost-in-the-droid`
 *   [zosma-qa (⭐10)](https://github.com/zosmaai/zosma-qa) - Unified QA platform with one CLI for Appium mobile testing, Playwright web E2E, and k6 load tests — includes zero-config scaffolding, WebdriverIO test helpers, and AI agents that autonomously plan, generate, and self-heal your test suites.
 
 ## Sample Apps for Practice

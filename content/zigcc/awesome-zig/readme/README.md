@@ -76,6 +76,7 @@ A collaborative list of awesome Zig libraries and resources.
 *   [Interoperability](#interoperability)
     *   [FFI Bindings](#ffi-bindings)
     *   [Build with Zig](#build-with-zig)
+    *   [Zig Progress Protocol](#zig-progress-protocol)
 
 <!-- tocstop -->
 
@@ -132,7 +133,7 @@ A collaborative list of awesome Zig libraries and resources.
 *   [kristoff-it/zig-doctest (⭐79)](https://github.com/kristoff-it/zig-doctest) - A tool for testing snippets of code, useful for websites and books that talk about Zig.
 *   [ryo-zen/zig-docs-mcp (⭐3)](https://github.com/ryo-zen/zig-docs-mcp) - MCP server providing access to Zig language docs, stdlib references, and working code examples.
 *   [sb2bg/marionette (⭐105)](https://github.com/sb2bg/marionette) - Deterministic simulation testing for Zig with a `std.Io` implementation, letting you inject faults and replay failures from seeds.
-*   [newmathphys/kern (⭐16)](https://github.com/newmathphys/kern) - Zero-trust verification gateway: a claim is admitted only with machine evidence, so every Z3 proof DAG is re-checked inside KERN's own Zig kernel and each counterexample is replayed against the real function in Python (for C/Zig/Rust the counterexample comes from the SMT model with machine-type bounds). Contract annotations (`@kern:requires`/`@kern:ensures`) are checked in Python, Zig, C and Rust, and the toolchain ships 125 Lean 4 theorems with 0 `sorry`. AI-assisted.
+*   [newmathphys/kern (⭐16)](https://github.com/newmathphys/kern) - Zero-trust verification gateway: a claim is admitted only with machine evidence, so every Z3 proof DAG is re-checked inside KERN's own Zig kernel and each counterexample is replayed against the real function in Python (for C/Zig/Rust the counterexample comes from the SMT model with machine-type bounds). Contract annotations (`@kern:requires`/`@kern:ensures`) are checked in Python, Zig, C and Rust, and the toolchain ships 147 Lean 4 theorems with 0 `sorry`. AI-assisted.
 *   [okcontract/zean (⭐55)](https://github.com/okcontract/zean) - Translates supported Zig functions, captured from the compiler's AIR, into executable Lean 4 models so their memory contracts and behavior can be proved in Lean. AI-assisted.
 
 ### Package and Version Manager
@@ -196,6 +197,7 @@ A collaborative list of awesome Zig libraries and resources.
 *   [aikoschurmann/zog (⭐52)](https://github.com/aikoschurmann/zog) - Fast JSONL search engine with a SQL-like query language for filtering, field extraction and aggregation. A SIMD prefilter skips lines that cannot match and a validating parser decides the rest exactly. AI-assisted.
 *   [BRATAN-CORP/clap (⭐9)](https://github.com/BRATAN-CORP/clap) - Command-line frontend for C/C++ that provisions a pinned, checksum-verified Zig toolchain and supports CMake and Ninja. AI-assisted.
 *   [im-ng/zf (⭐0)](https://github.com/im-ng/zf) - Neofetch-inspired system info CLI application featuring a modular design for easy tool integration. AI-assisted.
+*   [im-ng/cronz (⭐5)](https://github.com/im-ng/cronz) - Crontab notation scheduler to repeat one or more Zig functions with pre-allocation. It supports second's level configuration. AI-assisted.
 
 ### Linker
 
@@ -648,6 +650,7 @@ A collaborative list of awesome Zig libraries and resources.
 *   [h0rv/openai.zig (⭐2)](https://github.com/h0rv/openai.zig) - Generated SDK for the OpenAI API. AI-assisted.
 *   [h0rv/anthropic.zig (⭐0)](https://github.com/h0rv/anthropic.zig) - Generated SDK for the Anthropic API. AI-assisted.
 *   [h0rv/openresponses.zig (⭐0)](https://github.com/h0rv/openresponses.zig) - Generated SDK for the Open Responses API specification. AI-assisted.
+*   [efesozen/codebale (⭐0)](https://github.com/efesozen/codebale) - Pack a codebase into one prompt-ready file for LLMs, following nested `.gitignore` rules, redacting well-known API key formats and fitting a calibrated token budget. Single binary, no dependencies. AI-generated.
 
 ### Machine Learning
 
@@ -867,4 +870,10 @@ Existing C/C++ projects that have replaced their original build systems with Zig
 *   [benchmark (⭐0)](https://github.com/kassane/benchmark) - A microbenchmark support library. First posted on [Ziggit](https://ziggit.dev/t/is-there-a-list-of-projects-that-has-been-zigged/1785).
 *   [boring\_tls (⭐11)](https://github.com/Thomvanoorschot/boring_tls) - Google's BoringTLS client and server. Adds TLS to any (including non standard library) TCP/HTTP traffic.
 *   [libui-ng (⭐1)](https://github.com/happystraw/libui-ng) - Library libui-ng (a portable GUI library for C) with the build system replaced by Zig.
+
+### Zig Progress Protocol
+
+The [Zig Progress Protocol](https://andrewkelley.me/post/zig-new-cli-progress-bar-explained.html#the-zig-progress-protocol-specification) lets a worker send progress updates to a supervisor through a pipe. Updates describe tasks and subtasks with completed and total item counts. The protocol has potential for wide adoption across languages and ecosystems, but remains little used outside Zig tooling. Use it in your projects to help make it a de facto standard for command-line progress reporting.
+
+*   [zpg (⭐7)](https://github.com/asciimoth/zpg) - CLI supervisor that runs commands and displays their progress tree in the terminal. AI-assisted.
 

@@ -6,6 +6,25 @@
 
 [ Daily / [Weekly](/content/ellisonleao/magictools/week/README.md) / [Overview](/content/ellisonleao/magictools/readme/README.md) ]
 
+## [Dec 08, 2026](/content/2026/12/08/README.md)
+
+### Graphics / Assets/Placeholders
+
+*   :free: [Grab3D](https://grab3d.com) - 3,000+ free CC0 3D models for games with GLB, FBX, OBJ, BLEND and USDZ downloads, including themed kits that share one style and scale and 90 rigged characters with walk and run cycles. No account required. Some of the high-detail models are generated with a 3D AI model and cleaned up in Blender.
+*   :money\_with\_wings: [TerraKit](https://khanglvm.github.io/terrakit/) - 12 hydraulically eroded 16-bit terrain biomes (2017x2017 and 4033x4033 PNG and .r16 heightmaps, RGBA splatmaps, tangent normal maps, and elevation JSON) for Unreal Engine 5, Unity, Godot 4, and Blender, with a browser WebGL2 terrain explorer and 3 free MIT-licensed starter biomes.
+
+### Graphics / Spritesheet Tools
+
+*   :free: [Image Splitter: Sprite Sheet Splitter](https://www.image-splitter.com/sprite-sheet-splitter/) - Browser tool that cuts a regular sprite sheet into numbered transparent PNG frames by tile width and height, with offset and spacing controls, a live frame preview and ZIP download. Files stay on your device.
+
+### Graphics / Texture Tools
+
+*   :money\_with\_wings: [SkyboxMaker](https://skyboxmaker.com) - Procedural space and sky skyboxes in the browser (nebulae, galaxies, planets, atmosphere), exported as panorama or cubemap in PNG, HDR or EXR for Godot, Unity, Unreal and Roblox. Free editor and 2K exports, paid HD packs. Code written with Claude.
+
+### Graphics / Modeling
+
+*   :money\_with\_wings: [Modelfy 3D](https://modelfy.art/) - Browser-based AI Image-to-3D and Text-to-3D generator that exports textured GLB/OBJ/USDZ game assets and print-ready STL files.
+
 ## [Dec 06, 2026](/content/2026/12/06/README.md)
 
 ### Graphics / Assets/Placeholders

@@ -6,6 +6,20 @@ Awesome Ansible List
 
 [ Daily / [Weekly](/content/ansible-community/awesome-ansible/week/README.md) / [Overview](/content/ansible-community/awesome-ansible/readme/README.md) ]
 
+## [Dec 08, 2026](/content/2026/12/08/README.md)
+
+### Tutorials
+
+*   [Ansible Tutorial by BlueBanquise team](https://bluebanquise.com/tutorials/sysadmin_ansible/) - Basic Ansible tutorial.
+
+### Tools
+
+*   [Ansible cmdb](https://pypi.org/project/ansible-cmdb/) - Takes the output of Ansible's fact gathering and converts it into a static HTML page.
+
+### Editor and IDE Integrations / French
+
+*   [Taskwright](https://plugins.jetbrains.com/plugin/36680-taskwright-for-ansible) - Ansible support plugin for JetBrains IDEs, with module and option completion from your installed ansible-doc, checks and Jinja2 support. Paid, with a 30-day trial.
+
 ## [Dec 07, 2026](/content/2026/12/07/README.md)
 
 ### Tools
@@ -247,12 +261,6 @@ Awesome Ansible List
 
 *   [kics (⭐2.8k)](https://github.com/Checkmarx/kics) - SAST Tool that scans your Ansible infrastructure as code playbooks for security vulnerabilities, compliance issues and misconfigurations.
 
-## [Dec 01, 2021](/content/2021/12/01/README.md)
-
-### Tutorials
-
-*   [Ansible Tutorial by BlueBanquise team](http://bluebanquise.com/documentation/releases/1.5.0/training_ansible.html) - Basic Ansible tutorial.
-
 ## [Nov 14, 2021](/content/2021/11/14/README.md)
 
 ### Tools
@@ -332,7 +340,7 @@ Awesome Ansible List
 
 ### Books
 
-*   [Ansible for DevOps](https://www.ansiblefordevops.com/) - This book helps to start using Ansible to provision and manage anywhere from one to thousands of servers. Free sample can be read [here](https://leanpub.com/ansible-for-devops/read_sample).
+*   [Ansible for DevOps](https://www.ansiblefordevops.com/) - This book helps to start using Ansible to provision and manage anywhere from one to thousands of servers. Free sample can be read [here](https://leanpub.com/ansible-for-devops).
 *   [Ansible for Kubernetes](https://www.ansibleforkubernetes.com/) - Deploy and maintain real-world massively-scalable and high-available applications with Ansible.
 
 ## [Aug 30, 2020](/content/2020/08/30/README.md)
@@ -393,7 +401,6 @@ Awesome Ansible List
 ### Tools
 
 *   [AWX (⭐16k)](https://github.com/ansible/awx) - Web-based user interface, REST API, and task engine built on top of Ansible. It is the upstream project for Automation Controller.
-*   [Ansible cmdb](https://github.com/fboender/ansible-cmdb) - Takes the output of Ansible's fact gathering and converts it into a static HTML page.
 
 ### Blog posts and opinions
 

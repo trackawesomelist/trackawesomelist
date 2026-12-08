@@ -6,6 +6,12 @@ A curated list of food related projects on Github
 
 [ Daily / [Weekly](/content/jzarca01/awesome-food/week/README.md) / [Overview](/content/jzarca01/awesome-food/readme/README.md) ]
 
+## [Dec 08, 2026](/content/2026/12/08/README.md)
+
+### Food-related projects
+
+*   [Gram](https://gram-lang.org/) - An open-source plain-text recipe language for developers who cook. Get baker's percentages, reusable base recipes, scaling, and backward-scheduled cooking plans. All compiled offline.
+
 ## [Dec 02, 2026](/content/2026/12/02/README.md)
 
 ### API for Food services
