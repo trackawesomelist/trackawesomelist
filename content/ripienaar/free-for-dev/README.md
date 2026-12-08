@@ -13,13 +13,30 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 *   [AssetFeed](https://assetfeed.com/models) - AI text detection, OCR, text embeddings, reranking and finance news classification models. Our free plan includes 100 credits and our AI models in the browser are free for some requests.
 *   [Crystal Ball Markets rates API](https://crystalballmarkets.com/markets/rates-api) - Exchange rates, live market quotes and gold prices by country, as JSON. Free, no sign-up, up to 60 requests a minute. Requires only a visible link back credit.
 
+### Tools for Teams and Collaboration
+
+*   [specgit](https://specgit.com/) - Visual editor with real-time collaboration rooms so your whole team and their agents can write docs, specs, and boards right beside the code in GitHub, across browser, Obsidian, and MCP. Connects editing, inline comments, approvals, and publishing to how GitHub works natively, via commits, review threads, and merges, saving only what you changed. Free for 1 repository with unlimited collaborators, live editing, and draft commits, plus 5 publishes to main/month.
+
 ### Testing
 
 *   [Emuly](https://emuly.xyz) - Run an Android emulator for free in the cloud. It uses your free GitHub Codespaces allowance.
+*   [VisualCI](https://visualci.com) - Visual regression and snapshot testing for PDFs, screenshots, JSON, HTML and text; your coding agent reviews each change over MCP. Free plan: 25,000 credits a month (1 per snapshot checked, 10 per image diff). Public open source projects get 1,000,000 credits a month free.
+
+### Security and PKI
+
+*   [ctlogs.dev](https://ctlogs.dev/) - Search the public Certificate Transparency record for TLS certificates by domain, subdomain, organization, IP address, serial or fingerprint, on the website or through a JSON API. Free API key for non-commercial use: 10,000 credits/month, 100 requests/hour. One request at a time, covering certificates valid now or expired within the last 90 days.
+
+### Monitoring
+
+*   [ViewMend](https://viewmend.com/) - Website change monitoring: checks your pages on a schedule and shows what changed in the text, layout and SEO fields, with before and after side by side. Free plan: 1 site, 3 pages checked daily, uptime monitoring for 1 page, 90 days of history, no credit card needed.
 
 ### Forms
 
 *   [Formkove](https://formkove.com/) - Form backend for HTML and JS forms with AI spam filtering, honeypot and Turnstile support, email notifications, CSV exports, and a hosted MCP server. Free tier includes 300 submissions/month plus a 50-submission trial of AI tags, routing, and integrations (Slack, Teams, Discord, Sheets, webhooks, and more).
+
+### Web Hosting
+
+*   [Solta](https://solta.now) - Solta turns a file into a site with its own link. Paste HTML, drop a folder or a PDF, and share it. The MCP connector lets Claude, ChatGPT and any other AI app that supports MCP publish and update sites for you. The free plan includes 2 live sites, 100 MB of storage and uploads up to 10 MB. Publishing works without an account.
 
 ### Analytics, Events and Statistics
 
@@ -498,7 +515,7 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 ### Security and PKI
 
-*   [CertAvert](https://certavert.com/monitoring) - Monitor SSL/TLS certificates on any port, checks expiry, chain problems, revocation, host mismatch. Monitor 15 domains free, get expiry notifications, email, Slack or Discord. No credit card required for signup.
+*   [CertAvert](https://certavert.com/monitoring) - Monitor SSL/TLS certificates on any port, checks expiry, chain problems, revocation, host mismatch. Monitor 25 domains with all features free, get expiry notifications, email, Slack, Teams or Discord. No credit card required for signup.
 
 ### Email
 

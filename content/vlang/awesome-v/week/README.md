@@ -6,6 +6,18 @@ A curated list of awesome V frameworks, libraries, software and resources.
 
 [ [Daily](/content/vlang/awesome-v/README.md) / Weekly / [Overview](/content/vlang/awesome-v/readme/README.md) ]
 
+## [Dec 14 - Dec 20, 2026](/content/2026/50/README.md)
+
+### Automotive
+
+*   [arxmodel (⭐1)](https://github.com/MartenH/arxmodel) - AUTOSAR models from many ARXML files: merged by the AUTOSAR merge model, edits written back to the files they came from.
+*   [blobly\_emb (⭐1)](https://github.com/MartenH/blobly_emb) - Embedded automotive ECU stack: multicore, simulation-first, with no dynamic memory allocation.
+*   [blobly\_net (⭐4)](https://github.com/MartenH/blobly_net) - Automotive bus tester: live CAN trace with DBC decoding, ECU simulation, UDS/DoIP diagnostics, SOME/IP, and Lua and Python test scripting.
+
+### Text processing
+
+*   [flatxml (⭐1)](https://github.com/MartenH/flatxml) - Flat, zero-copy XML parser, with a merged view over many documents.
+
 ## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
 
 ### Command-line

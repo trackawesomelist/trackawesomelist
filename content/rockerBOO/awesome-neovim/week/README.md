@@ -18,15 +18,28 @@ Collections of awesome neovim plugins.
 
 ### Colorscheme / Markdown and LaTeX
 
+*   [alibi85/blade-runner.nvim (⭐38)](https://github.com/alibi85/blade-runner.nvim) - ***`[TS][LSP][Lua]`*** Neon-noir dark colorscheme with optional selective bloom shaders.
 *   [ello-lithuania/steadfast.nvim (⭐0)](https://github.com/ello-lithuania/steadfast.nvim) - ***`[TS][LSP][Lua]`*** Four light colorschemes with warm paper backgrounds and one accent colour each, with every text colour at WCAG AA contrast.
 
 ### Note Taking / Cursorline
 
 *   [cxwx/cxMathPreview.nvim (⭐1)](https://github.com/cxwx/cxMathPreview.nvim) - Render `$...$` math inside code comments as inline Unicode art; `$` in code stays untouched.
 
+### Session / Indent
+
+*   [mamb0z/project-manager.nvim (⭐1)](https://github.com/mamb0z/project-manager.nvim) - Project sessions built on auto-session, opt-in per-project language servers, and workspace symbols and diagnostics across every server in the project.
+
 ### Game / Tmux
 
 *   [tnm-yes-anyidea/keyrics (⭐1)](https://github.com/tnm-yes-anyidea/keyrics.nvim) - Practice typing speed based on favourite Song lyrics,powered by LRCLIB API.
+
+### Workflow / Competitive Programming
+
+*   [jaipandya/vimninja.nvim (⭐0)](https://github.com/jaipandya/vimninja.nvim) - Coach that spots slow editing habits as you type and shows the faster Vim way, with lessons, a daily review and Vim golf.
+
+### Pre-made Configuration / Stats Tracking
+
+*   [sazardev/leader (⭐1)](https://github.com/sazardev/leader) - A fast, opinionated configuration with its own GPU window (Rust + wgpu), Zed-like menus, project sessions and an inline AI agent.
 
 ## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
 

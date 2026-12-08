@@ -6,6 +6,24 @@ Collections of awesome neovim plugins.
 
 [ Daily / [Weekly](/content/rockerBOO/awesome-neovim/week/README.md) / [Overview](/content/rockerBOO/awesome-neovim/readme/README.md) ]
 
+## [Dec 08, 2026](/content/2026/12/08/README.md)
+
+### Colorscheme / Markdown and LaTeX
+
+*   [alibi85/blade-runner.nvim (⭐38)](https://github.com/alibi85/blade-runner.nvim) - ***`[TS][LSP][Lua]`*** Neon-noir dark colorscheme with optional selective bloom shaders.
+
+### Session / Indent
+
+*   [mamb0z/project-manager.nvim (⭐1)](https://github.com/mamb0z/project-manager.nvim) - Project sessions built on auto-session, opt-in per-project language servers, and workspace symbols and diagnostics across every server in the project.
+
+### Workflow / Competitive Programming
+
+*   [jaipandya/vimninja.nvim (⭐0)](https://github.com/jaipandya/vimninja.nvim) - Coach that spots slow editing habits as you type and shows the faster Vim way, with lessons, a daily review and Vim golf.
+
+### Pre-made Configuration / Stats Tracking
+
+*   [sazardev/leader (⭐1)](https://github.com/sazardev/leader) - A fast, opinionated configuration with its own GPU window (Rust + wgpu), Zed-like menus, project sessions and an inline AI agent.
+
 ## [Dec 07, 2026](/content/2026/12/07/README.md)
 
 ### Language / Markdown and LaTeX

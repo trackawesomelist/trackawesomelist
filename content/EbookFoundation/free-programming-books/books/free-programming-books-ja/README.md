@@ -12,9 +12,26 @@
 
 *   [iOS OpenGL ES プログラミングガイド](https://web.archive.org/web/20170616044853/https://developer.apple.com/jp/documentation/3DDrawing/Conceptual/OpenGLES_ProgrammingGuide/Introduction/Introduction.html) - Apple Developer (HTML) *( :card\_file\_box: archived)*
 
+### CoffeeScript / 理論計算機科学
+
+*   [CoffeeScript基礎文法最速マスター](https://bokuweb.hatenablog.com/entry/2015/01/06/190240) - @bokuweb
+
+### iOS / Spock Framework
+
+*   [RubyMotion Tutorial: Ruby で iOS アプリを作ろう (⭐34)](https://github.com/RubyMotionJP/rubymotion-tutorial/tree/japanese) - Clay Allsopp, `trl:` RubyMotion JP
+
+### Java / Spock Framework
+
+*   [頑健なJavaプログラムの書き方](https://web.archive.org/web/20191208203727/http://seiza.dip.jp/link/files/writingrobustjavacode.pdf) - Scott W. Ambler, `trl:` 高橋徹 (PDF) *( :card\_file\_box: archived)*
+
+### JavaScript / Spock Framework
+
+*   [お気楽 JavaScript プログラミング超入門](http://www.nct9.ne.jp/m_hiroi/js/index.html) - 広井誠
+
 ### Lisp / Vue.js
 
 *   [GNU Emacs Lispリファレンスマニュアル](https://web.archive.org/web/20220408160737/http://www.fan.gr.jp/~ring/doc/elisp_20/elisp.html) *( :card\_file\_box: archived)*
+*   [マンガで分かるLisp(Manga Guide to Lisp)](https://lambda.zick.run/cdr/mwl/) - λ組
 
 ### Standard ML / Flask
 
@@ -137,7 +154,6 @@
 *   [Emacs Lisp基礎文法最速マスター](https://d.hatena.ne.jp/rubikitch/20100201/elispsyntax) - るびきち
 *   [LISP and PROLOG](https://web.archive.org/web/20060526095202/http://home.soka.ac.jp/~unemi/LispProlog) - 畝見達夫
 *   [On Lisp (草稿)](http://www.asahi-net.or.jp/~kc7k-nd) - Paul Graham, `trl:` 野田開
-*   [マンガで分かるLisp(Manga Guide to Lisp)](http://lambda.bugyo.tk/cdr/mwl) - λ組
 
 ## [Sep 02, 2022](/content/2022/09/02/README.md)
 
@@ -359,7 +375,6 @@
 
 ### CoffeeScript / 理論計算機科学
 
-*   [CoffeeScript基礎文法最速マスター](https://blog.bokuweb.me/entry/2015/01/06/190240) - @bokuweb
 *   [The Little Book on CoffeeScript](https://minghai.github.io/library/coffeescript) - Alex MacCaw, `trl:` Narumi Katoh
 *   [基本操作逆引きリファレンス（CoffeeScript）](https://kyu-mu.net/coffeescript/revref) - 飯塚直
 *   [正規表現リファレンス（CoffeeScript)](https://kyu-mu.net/coffeescript/regexp) - 飯塚直
@@ -724,10 +739,6 @@
 *   [Haskell 基礎文法最速マスター](https://ruicc.hatenablog.jp/entry/20100131/1264905896) - @ruicc
 *   [お気楽 Haskell プログラミング入門](http://www.nct9.ne.jp/m_hiroi/func/haskell.html) - 広井誠
 
-### JavaScript / Spock Framework
-
-*   [お気楽 JavaScript プログラミング超入門](http://www.nct9.ne.jp/m_hiroi/light/javascript.html) - 広井誠
-
 ### JavaScript / Node.js
 
 *   [Nodeビギナーズブック](https://www.nodebeginner.org/index-jp.html) - Manuel Kiessling, `trl:` Yuki Kawashima
@@ -804,12 +815,6 @@
 ### OCaml / Vue.js
 
 *   [Objective Caml 入門](https://web.archive.org/web/20161128072705/http://www.fos.kuis.kyoto-u.ac.jp:80/~t-sekiym/classes/isle4/mltext/ocaml.html) - 五十嵐淳
-
-## [Oct 02, 2016](/content/2016/10/02/README.md)
-
-### Java / Spock Framework
-
-*   [頑健なJavaプログラムの書き方](http://seiza.dip.jp/link/files/writingrobustjavacode.pdf) - Scott W. Ambler, `trl:` 高橋徹 (PDF)
 
 ## [Apr 04, 2016](/content/2016/04/04/README.md)
 
@@ -925,10 +930,6 @@
 *   [Scheme](https://ja.wikibooks.org/wiki/Scheme) - Wikibooks
 
 ## [Nov 13, 2015](/content/2015/11/13/README.md)
-
-### iOS / Spock Framework
-
-*   [RubyMotion Tutorial: Ruby で iOS アプリを作ろう](http://tutorial.rubymotion.jp) - Clay Allsopp, `trl:` RubyMotion JP
 
 ### Python / Yii
 

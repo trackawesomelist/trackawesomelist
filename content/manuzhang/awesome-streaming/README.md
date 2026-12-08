@@ -6,6 +6,16 @@ a curated list of awesome streaming frameworks, applications, etc
 
 [ Daily / [Weekly](/content/manuzhang/awesome-streaming/week/README.md) / [Overview](/content/manuzhang/awesome-streaming/readme/README.md) ]
 
+## [Dec 08, 2026](/content/2026/12/08/README.md)
+
+### Table of Contents / Engines and Platforms
+
+*   [NET (⭐8)](https://github.com/ai-2070/net) <sub>![Rust](https://img.shields.io/badge/language-Rust-blue)</sub> - Brokerless, end-to-end encrypted mesh for event streams, typed RPC and durable logs where every node is an equal peer, with TypeScript, Python, Go and C SDKs.
+
+### Table of Contents / Data Integration and Pipelines
+
+*   [Contrast Flow (⭐113)](https://github.com/contrastdata/flow) <sub>![Rust](https://img.shields.io/badge/language-Rust-blue)</sub> - Realtime Postgres to Apache Iceberg replication in one Rust binary. Sub-second latency, no Kafka.
+
 ## [Nov 23, 2026](/content/2026/11/23/README.md)
 
 ### Table of Contents / Data Integration and Pipelines
@@ -17,7 +27,7 @@ a curated list of awesome streaming frameworks, applications, etc
 
 ### Table of Contents / Applications and Tools
 
-*   [stream-fraud (⭐1)](https://github.com/RishabhPande/stream-fraud) \[Python] - Teaching demo of simulated transaction scoring, sliding-window features, and PSI/KS drift replay; not production stream processing infrastructure.
+*   [stream-fraud (⭐0)](https://github.com/RishabhPande/stream-fraud) \[Python] - Teaching demo of simulated transaction scoring, sliding-window features, and PSI/KS drift replay; not production stream processing infrastructure.
 
 ## [Nov 10, 2026](/content/2026/11/10/README.md)
 
@@ -33,7 +43,7 @@ a curated list of awesome streaming frameworks, applications, etc
 
 ### Table of Contents / Data Integration and Pipelines
 
-*   [mq-bridge (⭐28)](https://github.com/marcomq/mq-bridge) <sub>![Rust](https://img.shields.io/badge/language-Rust-blue)</sub> - Embeddable library and CLI for moving data between brokers, databases incl. CDC, object storage and HTTP, usable from Rust, Python and Node.js.
+*   [mq-bridge (⭐30)](https://github.com/marcomq/mq-bridge) <sub>![Rust](https://img.shields.io/badge/language-Rust-blue)</sub> - Embeddable library and CLI for moving data between brokers, databases incl. CDC, object storage and HTTP, usable from Rust, Python and Node.js.
 
 ## [Oct 12, 2026](/content/2026/10/12/README.md)
 
@@ -51,7 +61,7 @@ a curated list of awesome streaming frameworks, applications, etc
 
 ### Table of Contents / Libraries, SDKs, and Programming Models
 
-*   [PySAD (⭐320)](https://github.com/selimfirat/pysad) <sub>![Python](https://img.shields.io/badge/language-Python-blue)</sub> - Python library for anomaly detection on streaming data, with online detectors, stream simulators, and evaluators.
+*   [PySAD (⭐323)](https://github.com/selimfirat/pysad) <sub>![Python](https://img.shields.io/badge/language-Python-blue)</sub> - Python library for anomaly detection on streaming data, with online detectors, stream simulators, and evaluators.
 
 ## [Sep 25, 2026](/content/2026/09/25/README.md)
 
@@ -127,10 +137,10 @@ a curated list of awesome streaming frameworks, applications, etc
 *   [Brooklin (⭐973)](https://github.com/linkedin/Brooklin) <sub>![Java](https://img.shields.io/badge/language-Java-blue)</sub> - Distributed system for reliable nearline data streaming between heterogeneous systems at scale.
 *   [Camus (⭐878)](https://github.com/LinkedInAttic/camus) <sub>![Archived](https://img.shields.io/badge/status-archived-lightgrey)</sub> <sub>![Java](https://img.shields.io/badge/language-Java-blue)</sub> - LinkedIn's retired, previous-generation Kafka-to-HDFS pipeline.
 *   [Databus (⭐3.7k)](https://github.com/linkedin/databus) <sub>![Archived](https://img.shields.io/badge/status-archived-lightgrey)</sub> <sub>![Java](https://img.shields.io/badge/language-Java-blue)</sub> - LinkedIn source-agnostic distributed change data capture system.
-*   [faucet-stream (⭐22)](https://github.com/faucet-hq/faucet-stream) <sub>![Rust](https://img.shields.io/badge/language-Rust-blue)</sub> - Config-driven platform and embeddable library for ETL, CDC, and streaming data movement.
-*   [inGestr (⭐4k)](https://github.com/bruin-data/ingestr) <sub>![Go/Python](https://img.shields.io/badge/language-Go%2FPython-blue)</sub> - Command-line application and Python SDK for copying data between databases, SaaS applications, and data warehouses.
+*   [faucet-stream (⭐24)](https://github.com/faucet-hq/faucet-stream) <sub>![Rust](https://img.shields.io/badge/language-Rust-blue)</sub> - Config-driven platform and embeddable library for ETL, CDC, and streaming data movement.
+*   [inGestr (⭐4.1k)](https://github.com/bruin-data/ingestr) <sub>![Go/Python](https://img.shields.io/badge/language-Go%2FPython-blue)</sub> - Command-line application and Python SDK for copying data between databases, SaaS applications, and data warehouses.
 *   [Redpanda Connect (⭐8.8k)](https://github.com/redpanda-data/connect) <sub>![Go](https://img.shields.io/badge/language-Go-blue)</sub> - Declarative stream processor for moving, enriching, transforming, and filtering data between sources and sinks.
-*   [Suro (⭐799)](https://github.com/Netflix/suro) <sub>![Archived](https://img.shields.io/badge/status-archived-lightgrey)</sub> <sub>![Java](https://img.shields.io/badge/language-Java-blue)</sub> - Netflix data pipeline for collecting, aggregating, and dispatching application events.
+*   [Suro (⭐798)](https://github.com/Netflix/suro) <sub>![Archived](https://img.shields.io/badge/status-archived-lightgrey)</sub> <sub>![Java](https://img.shields.io/badge/language-Java-blue)</sub> - Netflix data pipeline for collecting, aggregating, and dispatching application events.
 
 ### Table of Contents / Applications and Tools
 
@@ -157,7 +167,7 @@ a curated list of awesome streaming frameworks, applications, etc
 
 ### Table of Contents / Engines and Platforms
 
-*   [Wingfoil (⭐232)](https://github.com/wingfoil-io/wingfoil) <sub>![Rust/Python/TypeScript](https://img.shields.io/badge/language-Rust%2FPython%2FTypeScript-blue)</sub> - Graph-based stream processing engine for latency-critical systems.
+*   [Wingfoil (⭐238)](https://github.com/wingfoil-io/wingfoil) <sub>![Rust/Python/TypeScript](https://img.shields.io/badge/language-Rust%2FPython%2FTypeScript-blue)</sub> - Graph-based stream processing engine for latency-critical systems.
 
 ## [Aug 03, 2026](/content/2026/08/03/README.md)
 
@@ -252,7 +262,7 @@ a curated list of awesome streaming frameworks, applications, etc
 
 ### Table of Contents / Applications and Tools
 
-*   [Substation (⭐410)](https://github.com/brexhq/substation) <sub>![Go](https://img.shields.io/badge/language-Go-blue)</sub> - Toolkit for routing, normalizing, and enriching security event and audit logs.
+*   [Substation (⭐411)](https://github.com/brexhq/substation) <sub>![Go](https://img.shields.io/badge/language-Go-blue)</sub> - Toolkit for routing, normalizing, and enriching security event and audit logs.
 
 ## [Feb 20, 2023](/content/2023/02/20/README.md)
 
@@ -268,7 +278,7 @@ a curated list of awesome streaming frameworks, applications, etc
 
 ### Table of Contents / Libraries, SDKs, and Programming Models
 
-*   [River (⭐6.1k)](https://github.com/online-ml/river) <sub>![Python](https://img.shields.io/badge/language-Python-blue)</sub> - Online machine learning library for Python.
+*   [River (⭐6.2k)](https://github.com/online-ml/river) <sub>![Python](https://img.shields.io/badge/language-Python-blue)</sub> - Online machine learning library for Python.
 
 ## [Aug 05, 2022](/content/2022/08/05/README.md)
 
@@ -327,7 +337,7 @@ a curated list of awesome streaming frameworks, applications, etc
 
 ### Table of Contents / Engines and Platforms
 
-*   [ksqlDB (⭐318)](https://github.com/confluentinc/ksql) <sub>![Java](https://img.shields.io/badge/language-Java-blue)</sub> - Source-available database purpose-built for stream processing applications.
+*   [ksqlDB (⭐320)](https://github.com/confluentinc/ksql) <sub>![Java](https://img.shields.io/badge/language-Java-blue)</sub> - Source-available database purpose-built for stream processing applications.
 *   [Materialize](https://materialize.com) <sub>![Rust](https://img.shields.io/badge/language-Rust-blue)</sub> - Incremental SQL engine for maintaining continuously updated views over changing data.
 
 ## [Mar 22, 2021](/content/2021/03/22/README.md)
@@ -358,7 +368,7 @@ a curated list of awesome streaming frameworks, applications, etc
 
 ### Table of Contents / Engines and Platforms
 
-*   [Gazette (⭐799)](https://github.com/gazette/core) <sub>![Go](https://img.shields.io/badge/language-Go-blue)</sub> - Cloud-storage-backed streaming infrastructure that combines SQL, batch, and millisecond-latency stream processing.
+*   [Gazette (⭐800)](https://github.com/gazette/core) <sub>![Go](https://img.shields.io/badge/language-Go-blue)</sub> - Cloud-storage-backed streaming infrastructure that combines SQL, batch, and millisecond-latency stream processing.
 
 ## [Mar 18, 2020](/content/2020/03/18/README.md)
 
@@ -409,10 +419,10 @@ a curated list of awesome streaming frameworks, applications, etc
 ### Table of Contents / Engines and Platforms
 
 *   [Apache Apex (⭐350)](https://github.com/apache/apex-core) <sub>![Archived](https://img.shields.io/badge/status-archived-lightgrey)</sub> <sub>![Java](https://img.shields.io/badge/language-Java-blue)</sub> - Unified platform for big data stream and batch processing.
-*   [Apache Flink (⭐26k)](https://github.com/apache/flink) <sub>![Java](https://img.shields.io/badge/language-Java-blue)</sub> - Distributed engine for stateful computation over bounded and unbounded data streams.
+*   [Apache Flink (⭐27k)](https://github.com/apache/flink) <sub>![Java](https://img.shields.io/badge/language-Java-blue)</sub> - Distributed engine for stateful computation over bounded and unbounded data streams.
 *   [Apache Kafka (⭐34k)](https://github.com/apache/kafka) <sub>![Java/Scala](https://img.shields.io/badge/language-Java%2FScala-blue)</sub> - Distributed event streaming platform for high-performance data pipelines and applications.
 *   [Apache Samza (⭐845)](https://github.com/apache/samza) <sub>![Java/Scala](https://img.shields.io/badge/language-Java%2FScala-blue)</sub> - Distributed stream processing framework built on Apache Kafka with standalone and YARN deployment options.
-*   [Apache Spark Streaming (⭐44k)](https://github.com/apache/spark) <sub>![Scala/Java/Python/R](https://img.shields.io/badge/language-Scala%2FJava%2FPython%2FR-blue)</sub> - Scalable, fault-tolerant stream processing on Apache Spark.
+*   [Apache Spark Streaming (⭐45k)](https://github.com/apache/spark) <sub>![Scala/Java/Python/R](https://img.shields.io/badge/language-Scala%2FJava%2FPython%2FR-blue)</sub> - Scalable, fault-tolerant stream processing on Apache Spark.
 *   [Apache Storm (⭐6.7k)](https://github.com/apache/storm) <sub>![Java](https://img.shields.io/badge/language-Java-blue)</sub> - Distributed real-time computation system for reliably processing unbounded streams of data.
 *   [Esper (⭐874)](https://github.com/espertechinc/esper) <sub>![Archived](https://img.shields.io/badge/status-archived-lightgrey)</sub> <sub>![Java](https://img.shields.io/badge/language-Java-blue)</sub> - Complex event processing, Streaming SQL, and event series analysis engine.
 *   [hailstorm (⭐93)](https://github.com/hailstorm-hs/hailstorm) <sub>![Archived](https://img.shields.io/badge/status-archived-lightgrey)</sub> <sub>![Haskell](https://img.shields.io/badge/language-Haskell-blue)</sub> - Distributed stream processing with exactly-once semantics based on Storm.

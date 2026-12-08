@@ -21,6 +21,7 @@ A curated list of awesome V frameworks, libraries, software and resources.
 ## Contents
 
 *   [Applications](#applications)
+    *   [Automotive](#automotive)
     *   [Build Systems](#build-systems)
     *   [Command-line](#command-line)
     *   [Editors](#editors)
@@ -74,6 +75,12 @@ A curated list of awesome V frameworks, libraries, software and resources.
     *   [Contributors](#contributors)
 
 ## Applications
+
+### Automotive
+
+*   [arxmodel (⭐1)](https://github.com/MartenH/arxmodel) - AUTOSAR models from many ARXML files: merged by the AUTOSAR merge model, edits written back to the files they came from.
+*   [blobly\_emb (⭐1)](https://github.com/MartenH/blobly_emb) - Embedded automotive ECU stack: multicore, simulation-first, with no dynamic memory allocation.
+*   [blobly\_net (⭐4)](https://github.com/MartenH/blobly_net) - Automotive bus tester: live CAN trace with DBC decoding, ECU simulation, UDS/DoIP diagnostics, SOME/IP, and Lua and Python test scripting.
 
 ### Build Systems
 
@@ -360,6 +367,7 @@ A curated list of awesome V frameworks, libraries, software and resources.
 *   [chalk (⭐24)](https://github.com/etienne-napoleone/chalk) - Colorize strings in the terminal.
 *   [cjson (⭐15)](https://github.com/lydiandy/cjson) - Wrap cJSON for vlang.
 *   [crayon (⭐61)](https://github.com/thecodrr/crayon) - Paint your terminal output like Picasso. 🖍️🎨
+*   [flatxml (⭐1)](https://github.com/MartenH/flatxml) - Flat, zero-copy XML parser, with a merged view over many documents.
 *   [iconv (⭐7)](https://github.com/fanlia/iconv) - Wrap iconv for vlang.
 *   [pcre2 (⭐6)](https://github.com/srackham/pcre2) - Library for processing PCRE regular expressions.
 *   [read\_xlsx\_v (⭐1)](https://github.com/fanlia/read_xlsx_v) - Read xlsx using vlang.
