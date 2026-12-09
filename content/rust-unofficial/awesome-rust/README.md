@@ -6,6 +6,12 @@ A curated list of Rust code and resources.
 
 [ Daily / [Weekly](/content/rust-unofficial/awesome-rust/week/README.md) / [Overview](/content/rust-unofficial/awesome-rust/readme/README.md) ]
 
+## [Dec 09, 2026](/content/2026/12/09/README.md)
+
+### Applications / Web
+
+*   [hyscaler/HyScribe (⭐862)](https://github.com/hyscaler/HyScribe) - A drop-in replacement for WordPress that serves an existing WordPress database and wp-content from a single binary (early release, not yet production ready) [![CI](https://github.com/hyscaler/HyScribe/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/hyscaler/HyScribe/actions/workflows/ci.yml)
+
 ## [Dec 08, 2026](/content/2026/12/08/README.md)
 
 ### Applications
@@ -87,7 +93,7 @@ A curated list of Rust code and resources.
 
 ### Applications / Utilities
 
-*   [Ntarasiuk/glass (⭐240)](https://github.com/Ntarasiuk/glass) - Low-latency remote desktop for macOS, Windows and Linux, used from any browser over WebTransport and WebCodecs. [![CI](https://github.com/Ntarasiuk/glass/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Ntarasiuk/glass/actions/workflows/ci.yml)
+*   [Ntarasiuk/glass (⭐270)](https://github.com/Ntarasiuk/glass) - Low-latency remote desktop for macOS, Windows and Linux, used from any browser over WebTransport and WebCodecs. [![CI](https://github.com/Ntarasiuk/glass/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Ntarasiuk/glass/actions/workflows/ci.yml)
 
 ### Applications / Workflow Automation
 
@@ -200,7 +206,7 @@ A curated list of Rust code and resources.
 
 ### Applications / System tools
 
-*   [huangy7/lokii (⭐157)](https://github.com/huangy7/lokii) - Sub-millisecond instant file search tool for macOS powered by a Rust memory index engine and Swift AppKit UI [![CI](https://github.com/huangy7/lokii/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/huangy7/lokii/actions/workflows/ci.yml)
+*   [huangy7/lokii (⭐236)](https://github.com/huangy7/lokii) - Sub-millisecond instant file search tool for macOS powered by a Rust memory index engine and Swift AppKit UI [![CI](https://github.com/huangy7/lokii/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/huangy7/lokii/actions/workflows/ci.yml)
 
 ## [Nov 27, 2026](/content/2026/11/27/README.md)
 
@@ -236,7 +242,7 @@ A curated list of Rust code and resources.
 
 ### Applications / Productivity
 
-*   [naxhq/NexQ (⭐151)](https://github.com/naxhq/NexQ) - Live transcription of both sides of a call, with answers from your own notes, for Windows and macOS. [![CI](https://github.com/naxhq/NexQ/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/naxhq/NexQ/actions/workflows/ci.yml)
+*   [naxhq/NexQ (⭐200)](https://github.com/naxhq/NexQ) - Live transcription of both sides of a call, with answers from your own notes, for Windows and macOS. [![CI](https://github.com/naxhq/NexQ/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/naxhq/NexQ/actions/workflows/ci.yml)
 
 ### Libraries / Graphics
 
@@ -252,11 +258,11 @@ A curated list of Rust code and resources.
 
 ### Applications / File manager
 
-*   [gelenmedya/rustyfiles (⭐567)](https://github.com/gelenmedya/rustyfiles) - A file manager for Windows that never freezes, GPU-rendered with GPUI
+*   [gelenmedya/rustyfiles (⭐5.1k)](https://github.com/gelenmedya/rustyfiles) - A file manager for Windows that never freezes, GPU-rendered with GPUI
 
 ### Applications / Text editors
 
-*   [Erkinbek/bigtext (⭐53)](https://github.com/Erkinbek/bigtext) \[[bigtext](https://crates.io/crates/bigtext)] - A desktop editor for multi-gigabyte text, log, CSV and SQL dump files on Windows, Linux and macOS. It never loads a whole file into memory: a sparse line index and streaming search, replace and save keep memory use bounded. [![build](https://github.com/Erkinbek/bigtext/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/Erkinbek/bigtext/actions/workflows/build.yml)
+*   [Erkinbek/bigtext (⭐87)](https://github.com/Erkinbek/bigtext) \[[bigtext](https://crates.io/crates/bigtext)] - A desktop editor for multi-gigabyte text, log, CSV and SQL dump files on Windows, Linux and macOS. It never loads a whole file into memory: a sparse line index and streaming search, replace and save keep memory use bounded. [![build](https://github.com/Erkinbek/bigtext/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/Erkinbek/bigtext/actions/workflows/build.yml)
 *   [FluxCode (⭐142)](https://github.com/MuaraAI/FluxCode) - A lightweight native code editor for Windows, macOS and Linux built on GPUI (\~50 ms startup, 1.4 MB idle RAM) with an integrated AI agent workspace (ACP), Git, and Python terminal. [![Build](https://github.com/MuaraAI/FluxCode/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/MuaraAI/FluxCode/actions/workflows/build.yml)
 
 ### Applications / Workflow Automation
@@ -269,7 +275,7 @@ A curated list of Rust code and resources.
 
 ### Libraries / Artificial Intelligence
 
-*   [brekkylab/ailoy (⭐181)](https://github.com/brekkylab/ailoy) \[[ailoy](https://crates.io/crates/ailoy)] - Agent SDK that gives every agent its own Linux microVM sandbox, with Python and Node.js bindings
+*   [brekkylab/ailoy (⭐304)](https://github.com/brekkylab/ailoy) \[[ailoy](https://crates.io/crates/ailoy)] - Agent SDK that gives every agent its own Linux microVM sandbox, with Python and Node.js bindings
 
 ### Libraries / Audio and Music
 
@@ -465,7 +471,7 @@ A curated list of Rust code and resources.
 
 ### Applications / Database
 
-*   [ModernRelay/omnigraph (⭐3.2k)](https://github.com/ModernRelay/omnigraph) - Typed property graph database that stores graphs on object storage (S3-compatible or local disk) in the Lance format, with Git-style branches and merges, schemas enforced on every write, and graph traversal, vector search and full-text search in one query. [![CI](https://github.com/ModernRelay/omnigraph/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ModernRelay/omnigraph/actions/workflows/ci.yml)
+*   [ModernRelay/omnigraph (⭐3.5k)](https://github.com/ModernRelay/omnigraph) - Typed property graph database that stores graphs on object storage (S3-compatible or local disk) in the Lance format, with Git-style branches and merges, schemas enforced on every write, and graph traversal, vector search and full-text search in one query. [![CI](https://github.com/ModernRelay/omnigraph/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ModernRelay/omnigraph/actions/workflows/ci.yml)
 
 ### Applications / Productivity
 
@@ -651,7 +657,7 @@ A curated list of Rust code and resources.
 
 ### Applications / Text editors
 
-*   [l0ng-ai/openidea (⭐10k)](https://github.com/l0ng-ai/openidea) - A native IDE with IntelliJ IDEA's keymap, tool windows and search-everywhere: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages. Built with Tauri 2. [![CI](https://github.com/l0ng-ai/openidea/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/l0ng-ai/openidea/actions/workflows/ci.yml)
+*   [l0ng-ai/openidea (⭐14k)](https://github.com/l0ng-ai/openidea) - A native IDE with IntelliJ IDEA's keymap, tool windows and search-everywhere: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages. Built with Tauri 2. [![CI](https://github.com/l0ng-ai/openidea/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/l0ng-ai/openidea/actions/workflows/ci.yml)
 
 ## [Oct 21, 2026](/content/2026/10/21/README.md)
 
@@ -850,7 +856,7 @@ A curated list of Rust code and resources.
 
 ### Applications / Productivity
 
-*   [burakdede/aisw (⭐156)](https://github.com/burakdede/aisw) \[[aisw](https://crates.io/crates/aisw)] - Switch Claude Code, Codex CLI, Gemini CLI and Antigravity CLI accounts with named profiles, cross-tool contexts and per-repository account guards [![CI](https://github.com/burakdede/aisw/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/burakdede/aisw/actions/workflows/ci.yml)
+*   [burakdede/aisw (⭐170)](https://github.com/burakdede/aisw) \[[aisw](https://crates.io/crates/aisw)] - Switch Claude Code, Codex CLI, Gemini CLI and Antigravity CLI accounts with named profiles, cross-tool contexts and per-repository account guards [![CI](https://github.com/burakdede/aisw/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/burakdede/aisw/actions/workflows/ci.yml)
 
 ### Applications / Video
 
@@ -864,32 +870,32 @@ A curated list of Rust code and resources.
 
 ### Applications / Graphics
 
-*   [storytold/cadcraft (⭐8.4k)](https://github.com/storytold/cadcraft) - An open-source, clean-room reimplementation of Autodesk AutoCAD, built in pure Rust.
+*   [storytold/cadcraft (⭐8.9k)](https://github.com/storytold/cadcraft) - An open-source, clean-room reimplementation of Autodesk AutoCAD, built in pure Rust.
 
 ### Applications / Image processing
 
-*   [storytold/lightcraft (⭐16k)](https://github.com/storytold/lightcraft) - An open-source, clean-room reimplementation of Adobe Lightroom in pure Rust.
+*   [storytold/lightcraft (⭐17k)](https://github.com/storytold/lightcraft) - An open-source, clean-room reimplementation of Adobe Lightroom in pure Rust.
 
 ## [Oct 07, 2026](/content/2026/10/07/README.md)
 
 ### Applications / Database
 
-*   [aimdb-dev/aimdb (⭐103)](https://github.com/aimdb-dev/aimdb) \[[aimdb-core](https://crates.io/crates/aimdb-core)] - Data ingestion layer for distributed systems with typed contracts, safe schema evolution and one place to see and manage every node, from microcontroller to cloud. [![CI](https://github.com/aimdb-dev/aimdb/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/aimdb-dev/aimdb/actions/workflows/ci.yml)
+*   [aimdb-dev/aimdb (⭐104)](https://github.com/aimdb-dev/aimdb) \[[aimdb-core](https://crates.io/crates/aimdb-core)] - Data ingestion layer for distributed systems with typed contracts, safe schema evolution and one place to see and manage every node, from microcontroller to cloud. [![CI](https://github.com/aimdb-dev/aimdb/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/aimdb-dev/aimdb/actions/workflows/ci.yml)
 
 ### Applications / Productivity
 
-*   [leepokai/Codync (⭐2.4k)](https://github.com/leepokai/Codync) - A host that runs Claude Code, Codex, Gemini and other ACP coding agents as persistent bots you message from an iPhone, desktop app or terminal UI (ratatui) [![build badge](https://github.com/leepokai/Codync/actions/workflows/host.yml/badge.svg?branch=main)](https://github.com/leepokai/Codync/actions/workflows/host.yml)
+*   [leepokai/Codync (⭐2.7k)](https://github.com/leepokai/Codync) - A host that runs Claude Code, Codex, Gemini and other ACP coding agents as persistent bots you message from an iPhone, desktop app or terminal UI (ratatui) [![build badge](https://github.com/leepokai/Codync/actions/workflows/host.yml/badge.svg?branch=main)](https://github.com/leepokai/Codync/actions/workflows/host.yml)
 
 ## [Oct 06, 2026](/content/2026/10/06/README.md)
 
 ### Applications / Social networks
 
 *   Matrix
-    *   [poljar/weechat-matrix-rs (⭐408)](https://github.com/poljar/weechat-matrix-rs) - Rust rewrite of the python weechat-matrix script.
+    *   [poljar/weechat-matrix-rs (⭐411)](https://github.com/poljar/weechat-matrix-rs) - Rust rewrite of the python weechat-matrix script.
 
 ### Libraries / Artificial Intelligence
 
-*   [samvallad33/vestige (⭐664)](https://github.com/samvallad33/vestige) - Causal proof engine and operating system for AI agents built on Strata, an append-only signed log. No vectors and no RAG. Every answer carries its proof as a memory id, an edge path or a receipt, and it traces a failure back to the commit that caused it [![CI](https://github.com/samvallad33/vestige/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/samvallad33/vestige/actions/workflows/ci.yml)
+*   [samvallad33/vestige (⭐666)](https://github.com/samvallad33/vestige) - Causal proof engine and operating system for AI agents built on Strata, an append-only signed log. No vectors and no RAG. Every answer carries its proof as a memory id, an edge path or a receipt, and it traces a failure back to the commit that caused it [![CI](https://github.com/samvallad33/vestige/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/samvallad33/vestige/actions/workflows/ci.yml)
 
 ### Libraries / Cryptography
 
@@ -970,7 +976,7 @@ A curated list of Rust code and resources.
 
 ### Libraries / Authentication
 
-*   [tenuo-ai/tenuo (⭐109)](https://github.com/tenuo-ai/tenuo) \[[tenuo](https://crates.io/crates/tenuo)] - Capability-based authorization for AI agents. Signed warrants scope tool calls and arguments, and only narrow when delegated [![CI](https://github.com/tenuo-ai/tenuo/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/tenuo-ai/tenuo/actions/workflows/ci.yml)
+*   [tenuo-ai/tenuo (⭐114)](https://github.com/tenuo-ai/tenuo) \[[tenuo](https://crates.io/crates/tenuo)] - Capability-based authorization for AI agents. Signed warrants scope tool calls and arguments, and only narrow when delegated [![CI](https://github.com/tenuo-ai/tenuo/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/tenuo-ai/tenuo/actions/workflows/ci.yml)
 
 ### Libraries / Parsing
 
@@ -1204,7 +1210,7 @@ A curated list of Rust code and resources.
 
 ### Applications / Utilities
 
-*   [lamco-admin/lamco-rdp-server (⭐151)](https://github.com/lamco-admin/lamco-rdp-server) - Wayland-native RDP server built on IronRDP, providing remote desktop access across Wayland Linux desktops (GNOME, KDE, COSMIC, wlroots compositors, and more) without X11.
+*   [lamco-admin/lamco-rdp-server (⭐162)](https://github.com/lamco-admin/lamco-rdp-server) - Wayland-native RDP server built on IronRDP, providing remote desktop access across Wayland Linux desktops (GNOME, KDE, COSMIC, wlroots compositors, and more) without X11.
 
 ## [Sep 05, 2026](/content/2026/09/05/README.md)
 
@@ -5571,7 +5577,7 @@ A curated list of Rust code and resources.
     *   [LMDB](https://www.symas.com/lmdb.php) \[[lmdb](https://crates.io/keywords/lmdb)]
         *   [meilisearch/heed (⭐923)](https://github.com/meilisearch/heed) \[[heed](https://crates.io/crates/heed)] - Fully typed LMDB wrappers with minimum overhead
         *   [vhbit/lmdb-rs (⭐113)](https://github.com/vhbit/lmdb-rs) \[[lmdb-rs](https://crates.io/crates/lmdb-rs)] - Rust bindings for LMDB
-    *   [Minigraf (⭐230)](https://github.com/project-minigraf/minigraf) \[[minigraf](https://crates.io/crates/minigraf)] - Zero-config, single-file, embedded graph database with bi-temporal Datalog queries
+    *   [Minigraf (⭐231)](https://github.com/project-minigraf/minigraf) \[[minigraf](https://crates.io/crates/minigraf)] - Zero-config, single-file, embedded graph database with bi-temporal Datalog queries
     *   MongoDB \[[mongodb](https://crates.io/keywords/mongodb)]
         *   [mongodb/mongo-rust-driver (⭐1.5k)](https://github.com/mongodb/mongo-rust-driver) \[[mongodb](https://crates.io/crates/mongodb)] - [MongoDB](https://www.mongodb.com/) bindings
     *   [MongrelDB](https://www.mongreldb.com)

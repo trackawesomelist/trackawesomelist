@@ -8,6 +8,18 @@ A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny
 
 ## [Dec 14 - Dec 20, 2026](/content/2026/50/README.md)
 
+### Concurrency
+
+*   [eventpp (⭐1.7k)](https://github.com/wqking/eventpp) - Event Dispatcher and callback list for C++. \[Apache2]
+
+### Containers
+
+*   [uthash (⭐4.8k)](https://github.com/troydhanson/uthash) - C macros for hash tables and more. \[BSD-3-Clause]
+
+### Game Engine
+
+*   [Axmol (⭐1.5k)](https://github.com/axmolengine/axmol) - Open-source C++ game engine with Lua for 2D and 3D games across mobile, desktop, WebAssembly, and Xbox (UWP). \[MIT] [website](https://axmol.dev/)
+
 ### Serialization
 
 *   [Apache Arrow (⭐17k)](https://github.com/apache/arrow) - A collection of libraries and tools for high-performance, in-memory data processing and interchange, with zero-copy reads and native support for multiple languages and platforms. \[Apache2]
@@ -1381,10 +1393,6 @@ A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny
 
 ## [May 13 - May 19, 2024](/content/2024/20/README.md)
 
-### Game Engine
-
-*   [Axmol Engine (⭐1.5k)](https://github.com/axmolengine/axmol) - A cross-platform game engine for desktop, mobile, and XBOX (UWP), derived from Cocos2d-x-4.0. \[MIT] [website](https://axmol.dev/)
-
 ### Integrated Development Environment
 
 *   [C Playground - Online C Programming IDE](https://programiz.pro/ide/c) - An online IDE to practice C Programming where you can write, edit, and run code online.
@@ -2240,7 +2248,7 @@ A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny
 
 ### Machine Learning
 
-*   [ONNX runtime](https://github.com/microsoft/onnxruntime) - C and C++ library for training and inference ONNX models. ONNX is a standard that AI models can be converted into, regardless of the library they are trained with. \[MIT] [website](https://onnxruntime.ai/)
+*   [ONNX runtime (⭐79)](https://github.com/microsoft/onnxruntime) - C and C++ library for training and inference ONNX models. ONNX is a standard that AI models can be converted into, regardless of the library they are trained with. \[MIT] [website](https://onnxruntime.ai/)
 
 ## [May 16 - May 22, 2022](/content/2022/20/README.md)
 

@@ -6,6 +6,12 @@ Awesome list of GraphQL
 
 [ [Daily](/content/chentsulin/awesome-graphql/README.md) / Weekly / [Overview](/content/chentsulin/awesome-graphql/readme/README.md) ]
 
+## [Dec 14 - Dec 20, 2026](/content/2026/50/README.md)
+
+### .NET Examples / React
+
+*   [Clean GraphQL API (⭐14)](https://github.com/LeanMeanCleanApps/CleanGraphQLApi) - A `dotnet new` template for a Hot Chocolate GraphQL API on .NET 10 with Clean Architecture solution structure.
+
 ## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
 
 ### Java / React
@@ -27,7 +33,7 @@ Awesome list of GraphQL
 
 ### Clients
 
-*   [HyperFetch (⭐1.3k)](https://github.com/BetterTyped/hyper-fetch) - Type-safe data fetching framework whose GraphQL adapter sends typed queries and mutations over HTTP and subscriptions over WebSocket, with caching, retries, and React hooks.
+*   [HyperFetch (⭐1.4k)](https://github.com/BetterTyped/hyper-fetch) - Type-safe data fetching framework whose GraphQL adapter sends typed queries and mutations over HTTP and subscriptions over WebSocket, with caching, retries, and React hooks.
 
 ## [Nov 16 - Nov 22, 2026](/content/2026/46/README.md)
 
@@ -52,7 +58,7 @@ Awesome list of GraphQL
 
 ### iOS / React
 
-*   [Baton (⭐47)](https://github.com/shergin/baton) - Relay-style GraphQL client for SwiftUI and Jetpack Compose, with a fragment beside each view and a normalized store the UI observes.
+*   [Baton (⭐63)](https://github.com/shergin/baton) - Relay-style GraphQL client for SwiftUI and Jetpack Compose, with a fragment beside each view and a normalized store the UI observes.
 
 ## [Oct 05 - Oct 11, 2026](/content/2026/40/README.md)
 
@@ -95,11 +101,11 @@ Awesome list of GraphQL
 
 ### Java / React
 
-*   [spring-graphql-common (⭐134)](https://github.com/yandooo/spring-graphql-common) - Spring Framework GraphQL Library.
+*   [spring-graphql-common (⭐135)](https://github.com/yandooo/spring-graphql-common) - Spring Framework GraphQL Library.
 
 ### Go / React
 
-*   [Thunder (⭐121)](https://github.com/Protocol-Lattice/thunder) - Scalable microservices framework powered by Go, gRPC-Gateway, Prisma, and Kubernetes that exposes REST, gRPC, and GraphQL.
+*   [Thunder (⭐123)](https://github.com/Protocol-Lattice/thunder) - Scalable microservices framework powered by Go, gRPC-Gateway, Prisma, and Kubernetes that exposes REST, gRPC, and GraphQL.
 
 ### .NET / React
 
@@ -129,7 +135,7 @@ Awesome list of GraphQL
 ### Tools - Developer Extensions / React
 
 *   [GraphQL Network Inspector](https://chromewebstore.google.com/detail/graphql-network-inspector/ndlbedplllcgconngcnfmkadhokfaaln) - A simple and clean chrome dev-tools extension for GraphQL network inspection.
-*   [js-graphql-intellij-plugin (⭐898)](https://github.com/JetBrains/js-graphql-intellij-plugin) - GraphQL language support for IntelliJ IDEA and WebStorm, including Relay.QL tagged templates in JavaScript and TypeScript.
+*   [js-graphql-intellij-plugin (⭐899)](https://github.com/JetBrains/js-graphql-intellij-plugin) - GraphQL language support for IntelliJ IDEA and WebStorm, including Relay.QL tagged templates in JavaScript and TypeScript.
 *   [graphql-autocomplete (⭐46)](https://github.com/nicolaslopezj/atom-graphql-autocomplete) - Autocomplete and lint from a GraphQL endpoint in Atom.
 
 ### Tools - Docs / React
@@ -219,7 +225,7 @@ Awesome list of GraphQL
 
 ### Java / React
 
-*   [java-dataloader (⭐525)](https://github.com/graphql-java/java-dataloader) - DataLoader implementation that provides batching and caching to avoid N+1 data-fetching problems.
+*   [java-dataloader (⭐524)](https://github.com/graphql-java/java-dataloader) - DataLoader implementation that provides batching and caching to avoid N+1 data-fetching problems.
 *   [Spring for GraphQL](https://spring.io/projects/spring-graphql) - Official Spring integration for applications built on GraphQL Java.
 *   [MicroProfile GraphQL (⭐102)](https://github.com/microprofile/microprofile-graphql) - Specification for developing portable, code-first GraphQL services with Enterprise Java.
 *   [SmallRye GraphQL (⭐177)](https://github.com/smallrye/smallrye-graphql) - Implementation of MicroProfile GraphQL with server, client, and tooling support.
@@ -276,15 +282,15 @@ Awesome list of GraphQL
 
 ### Clients
 
-*   [zodql (⭐2)](https://github.com/mattiasahlsen/zodql) - Type-safe GraphQL client that uses Zod schemas as the single source of truth to build queries, infer response types, and validate responses at runtime.
+*   [zodql (⭐3)](https://github.com/mattiasahlsen/zodql) - Type-safe GraphQL client that uses Zod schemas as the single source of truth to build queries, infer response types, and validate responses at runtime.
 
 ### Databases & ORMs / React
 
-*   [Simfinity.js (⭐11)](https://github.com/simtlix/simfinity.js) - Generates GraphQL queries, mutations, relationships, and MongoDB or PostgreSQL storage from GraphQL object types.
+*   [Simfinity.js (⭐12)](https://github.com/simtlix/simfinity.js) - Generates GraphQL queries, mutations, relationships, and MongoDB or PostgreSQL storage from GraphQL object types.
 
 ### JavaScript Examples / React
 
-*   [Apollo React example for GitHub GraphQL API (⭐113)](https://github.com/katopz/react-apollo-graphql-github-example) - Example using Apollo React with the GitHub GraphQL API and Create React App.
+*   [Apollo React example for GitHub GraphQL API (⭐114)](https://github.com/katopz/react-apollo-graphql-github-example) - Example using Apollo React with the GitHub GraphQL API and Create React App.
 
 ### PHP / React
 
@@ -315,8 +321,8 @@ Awesome list of GraphQL
 
 ### Ballerina / React
 
-*   [GraphQL (⭐140)](https://github.com/ballerina-platform/module-ballerina-graphql) - Standard Ballerina library providing GraphQL client and server implementations with built-in subscription support.
-*   [GraphQL CLI (⭐109)](https://github.com/ballerina-platform/graphql-tools) - A CLI tool to generate Ballerina code from GraphQL schema and GraphQL schema from Ballerina code. It also provides functionality to generate usage-specific GraphQL clients using GraphQL schemas and documents.
+*   [GraphQL (⭐144)](https://github.com/ballerina-platform/module-ballerina-graphql) - Standard Ballerina library providing GraphQL client and server implementations with built-in subscription support.
+*   [GraphQL CLI (⭐112)](https://github.com/ballerina-platform/graphql-tools) - A CLI tool to generate Ballerina code from GraphQL schema and GraphQL schema from Ballerina code. It also provides functionality to generate usage-specific GraphQL clients using GraphQL schemas and documents.
 
 ### Tools - API Clients & Workbenches / React
 
@@ -377,7 +383,7 @@ Awesome list of GraphQL
 
 ### Tools - Testing, Prototyping & Mocking / React
 
-*   [mockd (⭐155)](https://github.com/getmockd/mockd) - Multi-protocol mock server with GraphQL schema mocking, resolver configuration, and query validation. Also supports HTTP, gRPC, WebSocket, MQTT, and SOAP.
+*   [mockd (⭐157)](https://github.com/getmockd/mockd) - Multi-protocol mock server with GraphQL schema mocking, resolver configuration, and query validation. Also supports HTTP, gRPC, WebSocket, MQTT, and SOAP.
 
 ## [Jan 12 - Jan 18, 2026](/content/2026/2/README.md)
 
@@ -416,7 +422,7 @@ Awesome list of GraphQL
 
 ### Go / React
 
-*   [grpc-graphql-gateway (⭐425)](https://github.com/ysugimoto/grpc-graphql-gateway) - Protoc plugin that generates GraphQL execution code from Protocol Buffers.
+*   [grpc-graphql-gateway (⭐426)](https://github.com/ysugimoto/grpc-graphql-gateway) - Protoc plugin that generates GraphQL execution code from Protocol Buffers.
 
 ## [May 12 - May 18, 2025](/content/2025/19/README.md)
 
@@ -473,7 +479,7 @@ Awesome list of GraphQL
 
 ### Servers / React
 
-*   [pylon (⭐376)](https://github.com/getcronit/pylon) - Write full-feature APIs with just functions. No more boilerplate code, no more setup. Just write functions and deploy.
+*   [pylon (⭐377)](https://github.com/getcronit/pylon) - Write full-feature APIs with just functions. No more boilerplate code, no more setup. Just write functions and deploy.
 
 ### Tutorials / React
 
@@ -483,13 +489,13 @@ Awesome list of GraphQL
 
 ### Tools - API Clients & Workbenches / React
 
-*   [Bruno (⭐48k)](https://github.com/usebruno/bruno) - Fast, open source API client, which stores collections offline-only in a Git-friendly plain text markup language.
+*   [Bruno (⭐49k)](https://github.com/usebruno/bruno) - Fast, open source API client, which stores collections offline-only in a Git-friendly plain text markup language.
 
 ## [Feb 19 - Feb 25, 2024](/content/2024/8/README.md)
 
 ### Clients
 
-*   [genql (⭐980)](https://github.com/remorses/genql) - Type safe TypeScript client for any GraphQL API.
+*   [genql (⭐979)](https://github.com/remorses/genql) - Type safe TypeScript client for any GraphQL API.
 
 ### Code Generation & Typed Documents / React
 
@@ -515,13 +521,13 @@ Awesome list of GraphQL
 
 ### Go / React
 
-*   [graphql-go-tools (⭐839)](https://github.com/wundergraph/graphql-go-tools) - GraphQL router and API gateway framework written in Go, focused on correctness, extensibility, and performance.
+*   [graphql-go-tools (⭐844)](https://github.com/wundergraph/graphql-go-tools) - GraphQL router and API gateway framework written in Go, focused on correctness, extensibility, and performance.
 
 ## [Oct 30 - Nov 05, 2023](/content/2023/44/README.md)
 
 ### Tools - Security / React
 
-*   [GraphQLer (⭐175)](https://github.com/omar2535/GraphQLer) - Dependency-aware dynamic GraphQL testing tool.
+*   [GraphQLer (⭐176)](https://github.com/omar2535/GraphQLer) - Dependency-aware dynamic GraphQL testing tool.
 
 ## [Oct 02 - Oct 08, 2023](/content/2023/40/README.md)
 
@@ -551,7 +557,7 @@ Awesome list of GraphQL
 
 ### Ballerina Samples / React
 
-*   [Ballerina GraphQL Examples (⭐140)](https://github.com/ballerina-platform/module-ballerina-graphql/tree/master/examples) - Sample implementations of GraphQL services in Ballerina.
+*   [Ballerina GraphQL Examples (⭐144)](https://github.com/ballerina-platform/module-ballerina-graphql/tree/master/examples) - Sample implementations of GraphQL services in Ballerina.
 *   [Convert Weather REST API to GraphQL API (⭐3)](https://github.com/ThisaruGuruge/weather-rest-api-to-graphql) - Example demonstrating REST API conversion to GraphQL.
 
 ### GraphQL Platforms & Backends / React
@@ -566,7 +572,7 @@ Awesome list of GraphQL
 
 ### Tools - Security / React
 
-*   [GraphQL Cop (⭐700)](https://github.com/dolevf/graphql-cop) - Security audit utility for GraphQL.
+*   [GraphQL Cop (⭐703)](https://github.com/dolevf/graphql-cop) - Security audit utility for GraphQL.
 
 ### Tools - Low-Code & App Builders / React
 
@@ -619,7 +625,7 @@ Awesome list of GraphQL
 
 ### Tools - Security / React
 
-*   [graphql-armor (⭐589)](https://github.com/Escape-Technologies/graphql-armor) - An instant security layer for production GraphQL Endpoints.
+*   [graphql-armor (⭐591)](https://github.com/Escape-Technologies/graphql-armor) - An instant security layer for production GraphQL Endpoints.
 
 ## [Jan 23 - Jan 29, 2023](/content/2023/4/README.md)
 
@@ -700,13 +706,13 @@ Awesome list of GraphQL
 
 ### Haskell / React
 
-*   [morpheus-graphql (⭐414)](https://github.com/morpheusgraphql/morpheus-graphql) - Haskell GraphQL Api, Client and Tools.
+*   [morpheus-graphql (⭐415)](https://github.com/morpheusgraphql/morpheus-graphql) - Haskell GraphQL Api, Client and Tools.
 
 ## [Aug 08 - Aug 14, 2022](/content/2022/32/README.md)
 
 ### Python / React
 
-*   [graphql-core (⭐535)](https://github.com/graphql-python/graphql-core) - Python port of the GraphQL.js reference implementation.
+*   [graphql-core (⭐536)](https://github.com/graphql-python/graphql-core) - Python port of the GraphQL.js reference implementation.
 
 ### .NET / React
 
@@ -727,19 +733,19 @@ Awesome list of GraphQL
 
 ### Tools - Security / React
 
-*   [GraphCrawler - The all-in-one GraphQL Security toolkit (⭐336)](https://github.com/gsmith257-cyber/GraphCrawler) - Automated penetration testing toolkit for GraphQL, written in Python.
+*   [GraphCrawler - The all-in-one GraphQL Security toolkit (⭐335)](https://github.com/gsmith257-cyber/GraphCrawler) - Automated penetration testing toolkit for GraphQL, written in Python.
 
 ## [Jul 04 - Jul 10, 2022](/content/2022/27/README.md)
 
 ### Tools - API Clients & Workbenches / React
 
-*   [Escape GraphMan (⭐252)](https://github.com/Escape-Technologies/graphman) - Generate a complete Postman collection from a GraphQL endpoint.
+*   [Escape GraphMan (⭐251)](https://github.com/Escape-Technologies/graphman) - Generate a complete Postman collection from a GraphQL endpoint.
 
 ## [Jun 06 - Jun 12, 2022](/content/2022/23/README.md)
 
 ### Tools - API Clients & Workbenches / React
 
-*   [gqt (⭐468)](https://github.com/eerimoq/gqt) - Build and execute GraphQL queries in the terminal.
+*   [gqt (⭐469)](https://github.com/eerimoq/gqt) - Build and execute GraphQL queries in the terminal.
 
 ## [May 30 - Jun 05, 2022](/content/2022/22/README.md)
 
@@ -751,7 +757,7 @@ Awesome list of GraphQL
 ### Tools - Security / React
 
 *   [Escape - The GraphQL Security Scanner](https://graphql.security/) - One-click security scan of your GraphQL endpoints. Free, no login required.
-*   [Escape Graphinder - GraphQL Subdomain Enumeration (⭐228)](https://github.com/Escape-Technologies/graphinder) - Blazing fast GraphQL endpoint finder using subdomain enumeration, script analysis, and brute force.
+*   [Escape Graphinder - GraphQL Subdomain Enumeration (⭐229)](https://github.com/Escape-Technologies/graphinder) - Blazing fast GraphQL endpoint finder using subdomain enumeration, script analysis, and brute force.
 
 ## [May 23 - May 29, 2022](/content/2022/21/README.md)
 
@@ -767,7 +773,7 @@ Awesome list of GraphQL
 
 ### Miscellaneous / React
 
-*   [microfiber (⭐40)](https://github.com/anvilco/graphql-introspection-tools) - Query and manipulate GraphQL introspection query results in useful ways.
+*   [microfiber (⭐41)](https://github.com/anvilco/graphql-introspection-tools) - Query and manipulate GraphQL introspection query results in useful ways.
 
 ## [May 02 - May 08, 2022](/content/2022/18/README.md)
 
@@ -803,7 +809,7 @@ Awesome list of GraphQL
 
 ### Tools - Data Access & ORMs / React
 
-*   [Typetta (⭐115)](https://github.com/twinlogix/typetta) - Node.js ORM written in TypeScript for type lovers and the GraphQL, Node.js, and TypeScript stack.
+*   [Typetta (⭐116)](https://github.com/twinlogix/typetta) - Node.js ORM written in TypeScript for type lovers and the GraphQL, Node.js, and TypeScript stack.
 
 ## [Feb 28 - Mar 06, 2022](/content/2022/9/README.md)
 
@@ -822,7 +828,7 @@ Awesome list of GraphQL
 ### Python / React
 
 *   [turms (⭐76)](https://github.com/jhnnsrs/turms) - Pythonic GraphQL code generator built around graphql-core and Pydantic.
-*   [rath (⭐12)](https://github.com/jhnnsrs/rath) - Apollo-like GraphQL client with asynchronous and synchronous interfaces.
+*   [rath (⭐13)](https://github.com/jhnnsrs/rath) - Apollo-like GraphQL client with asynchronous and synchronous interfaces.
 
 ## [Jan 03 - Jan 09, 2022](/content/2022/1/README.md)
 
@@ -848,7 +854,7 @@ Awesome list of GraphQL
 ### Specifications
 
 *   [GraphQL (⭐15k)](https://github.com/graphql/graphql-spec) - Working draft of the specification for GraphQL.
-*   [GraphQL over HTTP (⭐430)](https://github.com/graphql/graphql-over-http) - Working draft of "GraphQL over HTTP" specification.
+*   [GraphQL over HTTP (⭐431)](https://github.com/graphql/graphql-over-http) - Working draft of "GraphQL over HTTP" specification.
 *   [GraphQL Relay](https://relay.dev/docs/guides/graphql-server-specification/) - Relay-compliant GraphQL server specification.
 *   [OpenCRUD (⭐391)](https://github.com/opencrud/opencrud) - CRUD API specification for GraphQL databases.
 
@@ -903,7 +909,7 @@ Awesome list of GraphQL
 
 ### Frontend Framework Integrations
 
-*   [svelte-apollo (⭐942)](https://github.com/timhall/svelte-apollo) - Svelte integration for Apollo GraphQL.
+*   [svelte-apollo (⭐941)](https://github.com/timhall/svelte-apollo) - Svelte integration for Apollo GraphQL.
 *   [ember-apollo-client (⭐279)](https://github.com/ember-graphql/ember-apollo-client) - An ember-cli addon for Apollo Client and GraphQL.
 *   [apollo-elements (⭐423)](https://github.com/apollo-elements/apollo-elements) - GraphQL web components that work in any frontend framework.
 
@@ -920,7 +926,7 @@ Awesome list of GraphQL
 *   [apollo-server (⭐14k)](https://github.com/apollographql/apollo-server) - A spec-compliant, production-ready JavaScript GraphQL server for schema-first development with standalone and web framework integrations.
 *   [hapi-graphql (⭐112)](https://github.com/SimonDegraeve/hapi-graphql) - Create a GraphQL HTTP server with Hapi.
 *   [hapi-plugin-graphiql (⭐21)](https://github.com/rse/hapi-plugin-graphiql) - HAPI plugin for GraphiQL integration.
-*   [graphql-api-koa (⭐52)](https://github.com/jaydenseric/graphql-api-koa) - GraphQL Koa middleware that implements GraphQL.js from scratch and supports native ESM.
+*   [graphql-api-koa (⭐53)](https://github.com/jaydenseric/graphql-api-koa) - GraphQL Koa middleware that implements GraphQL.js from scratch and supports native ESM.
 *   [graphql-koa-scripts (⭐2)](https://github.com/ryanhs/graphql-koa-scripts) - GraphQL Koa 1 file simplified. Useful for quick test.
 *   [gql (⭐205)](https://github.com/deno-libs/gql) - Universal GraphQL HTTP middleware for Deno.
 *   [mercurius (⭐2.5k)](https://github.com/mercurius-js/mercurius) - GraphQL plugin for Fastify.
@@ -945,17 +951,17 @@ Awesome list of GraphQL
 *   [graphql-tag (⭐2.3k)](https://github.com/apollographql/graphql-tag) - A JavaScript template literal tag that parses GraphQL queries.
 *   [graphql-compose (⭐1.2k)](https://github.com/graphql-compose/graphql-compose) - Tool for constructing flexible GraphQL schemas from different data sources via plugins.
 *   [graphql-shield (⭐3.6k)](https://github.com/maticzav/graphql-shield) - Library for creating a permission layer for a GraphQL API.
-*   [graphql-let (⭐452)](https://github.com/piglovesyou/graphql-let) - Webpack loader for importing type-protected code generation results directly from GraphQL documents.
+*   [graphql-let (⭐453)](https://github.com/piglovesyou/graphql-let) - Webpack loader for importing type-protected code generation results directly from GraphQL documents.
 *   [graphql-cli (⭐2k)](https://github.com/urigo/graphql-cli) - A command line tool for common GraphQL development workflows.
 *   [graphql-toolkit (⭐166)](https://github.com/ardatan/graphql-toolkit) - A set of utils for faster development of GraphQL tools (Schema and documents loading, Schema merging and more).
-*   [graphback (⭐408)](https://github.com/aerogear/graphback) - Framework and CLI to add a GraphQLCRUD API layer to a GraphQL server using data models.
+*   [graphback (⭐407)](https://github.com/aerogear/graphback) - Framework and CLI to add a GraphQLCRUD API layer to a GraphQL server using data models.
 *   [graphql-middleware (⭐1.1k)](https://github.com/maticzav/graphql-middleware) - Split up your GraphQL resolvers in middleware functions.
 *   [graphql-relay-js (⭐1.5k)](https://github.com/graphql/graphql-relay-js) - A library to help construct a graphql-js server supporting react-relay.
 *   [graphql-normalizr (⭐196)](https://github.com/monojack/graphql-normalizr) - Normalize GraphQL responses for persisting in the client cache/state.
 *   [babel-plugin-graphql (⭐64)](https://github.com/ooflorent/babel-plugin-graphql) - Babel plugin that compiles GraphQL tagged template strings.
 *   [eslint-plugin-graphql (⭐1.2k)](https://github.com/apollographql/eslint-plugin-graphql) - An ESLint plugin that checks your GraphQL strings against a schema.
 *   [graphql-ws (⭐1.9k)](https://github.com/enisdenjo/graphql-ws) - Coherent, zero-dependency, lazy, simple, GraphQL over WebSocket Protocol compliant server and client.
-*   [graphql-live-query (⭐444)](https://github.com/n1ru4l/graphql-live-query) - Realtime GraphQL Live Queries with JavaScript.
+*   [graphql-live-query (⭐445)](https://github.com/n1ru4l/graphql-live-query) - Realtime GraphQL Live Queries with JavaScript.
 
 ### JavaScript Examples / React
 
@@ -971,19 +977,19 @@ Awesome list of GraphQL
 
 *   [graphql-ruby (⭐5.4k)](https://github.com/rmosolgo/graphql-ruby) - Ruby implementation of GraphQL with tools for defining schemas, executing queries, and serving subscriptions.
 *   [graphql-batch (⭐1.4k)](https://github.com/Shopify/graphql-batch) - Query batching executor for the GraphQL Ruby gem.
-*   [graphql-auth (⭐25)](https://github.com/o2web/graphql-auth) - A JWT auth wrapper working with devise.
+*   [graphql-auth (⭐24)](https://github.com/o2web/graphql-auth) - A JWT auth wrapper working with devise.
 *   [agoo (⭐934)](https://github.com/ohler55/agoo) - High-performance Ruby web server with GraphQL support.
 *   [GQLi (⭐210)](https://github.com/contentful-labs/gqli.rb) - A GraphQL client and DSL for writing queries in native Ruby.
 
 ### Ruby Examples / React
 
 *   [graphql-ruby-demo (⭐215)](https://github.com/rmosolgo/graphql-ruby-demo) - Use graphql-ruby to expose a Rails app.
-*   [github-graphql-rails-example (⭐275)](https://github.com/github/github-graphql-rails-example) - Example Rails app using GitHub's GraphQL API.
+*   [github-graphql-rails-example (⭐274)](https://github.com/github/github-graphql-rails-example) - Example Rails app using GitHub's GraphQL API.
 *   [relay-on-rails (⭐43)](https://github.com/nethsix/relay-on-rails) - Barebones starter kit for Relay application with Rails GraphQL server.
 *   [relay-rails-blog (⭐138)](https://github.com/gauravtiwari/relay-rails-blog) - Demo weblog powered by GraphQL, Relay, and a standard Rails application.
 *   [to\_eat\_app (⭐13)](https://github.com/jcdavison/to_eat_app) - Sample GraphQL, Rails, and Relay application with a related three-part article series.
 *   [agoo-demo (⭐934)](https://github.com/ohler55/agoo/tree/develop/example/graphql) - Use of the Agoo server to demonstrate a simple GraphQL application.
-*   [rails-devise-graphql (⭐284)](https://github.com/zauberware/rails-devise-graphql) - Rails 6 boilerplate with Devise, GraphQL, and JWT authentication.
+*   [rails-devise-graphql (⭐282)](https://github.com/zauberware/rails-devise-graphql) - Rails 6 boilerplate with Devise, GraphQL, and JWT authentication.
 
 ### PHP / React
 
@@ -991,9 +997,9 @@ Awesome list of GraphQL
 *   [graphql-relay-php (⭐269)](https://github.com/ivome/graphql-relay-php) - Relay helpers for webonyx/graphql-php implementation of GraphQL.
 *   [lighthouse (⭐3.5k)](https://github.com/nuwave/lighthouse) - A PHP package that allows to serve a GraphQL endpoint from your Laravel application.
 *   [graphql-laravel (⭐2.2k)](https://github.com/rebing/graphql-laravel) - Laravel package for building GraphQL APIs with webonyx/graphql-php.
-*   [overblog/graphql-bundle (⭐795)](https://github.com/overblog/GraphQLBundle) - This bundle provides tools to build a complete GraphQL server in your Symfony App. Supports react-relay.
+*   [overblog/graphql-bundle (⭐794)](https://github.com/overblog/GraphQLBundle) - This bundle provides tools to build a complete GraphQL server in your Symfony App. Supports react-relay.
 *   [wp-graphql (⭐3.8k)](https://github.com/wp-graphql/wp-graphql) - GraphQL API for WordPress.
-*   [graphqlite (⭐576)](https://github.com/thecodingmachine/graphqlite) - Framework agnostic library that allows you to write GraphQL server by annotating your PHP classes.
+*   [graphqlite (⭐577)](https://github.com/thecodingmachine/graphqlite) - Framework agnostic library that allows you to write GraphQL server by annotating your PHP classes.
 *   [siler (⭐1.1k)](https://github.com/leocavalcante/siler) - Plain-old functions providing a declarative API for GraphQL servers with Subscriptions support.
 
 ### Python / React
@@ -1008,7 +1014,7 @@ Awesome list of GraphQL
 *   [python-graphjoiner (⭐2)](https://github.com/healx/python-graphjoiner) - Create GraphQL APIs using joins, SQL or otherwise.
 *   [graphene-django (⭐4.4k)](https://github.com/graphql-python/graphene-django) - A Django integration for Graphene.
 *   [tartiflette (⭐1)](https://github.com/dailymotion/tartiflette) - Schema-first asynchronous GraphQL engine for Python.
-*   [Ariadne (⭐2.3k)](https://github.com/mirumee/ariadne) - Library for implementing GraphQL servers using a schema-first approach. Asynchronous query execution, batteries included for ASGI, WSGI and popular web frameworks with comprehensive documentation.
+*   [Ariadne (⭐2.4k)](https://github.com/mirumee/ariadne) - Library for implementing GraphQL servers using a schema-first approach. Asynchronous query execution, batteries included for ASGI, WSGI and popular web frameworks with comprehensive documentation.
 *   [django-graphql-auth (⭐331)](https://github.com/PedroBern/django-graphql-auth) - Django registration and authentication with GraphQL.
 *   [strawberry (⭐4.7k)](https://github.com/strawberry-graphql/strawberry) - Python GraphQL library that uses type annotations to define schemas.
 
@@ -1024,7 +1030,7 @@ Awesome list of GraphQL
 *   [gaphql-java-type-generator (⭐34)](https://github.com/graphql-java/graphql-java-type-generator) - Automatically generates types for use with GraphQL Java.
 *   [schemagen-graphql (⭐49)](https://github.com/bpatters/schemagen-graphql) - Schema generation and execution package that turns POJO's into a GraphQL Java queryable set of objects. Enables exposing any service as a GraphQL service using Annotations.
 *   [graphql-java-annotations (⭐394)](https://github.com/Enigmatis/graphql-java-annotations) - Provides annotations-based syntax for schema definition with GraphQL Java.
-*   [graphql-java-tools (⭐824)](https://github.com/graphql-java-kickstart/graphql-java-tools) - Schema-first graphql-java convenience library that makes it easy to bring your own implementations as data resolvers, inspired by graphql-tools for JS.
+*   [graphql-java-tools (⭐823)](https://github.com/graphql-java-kickstart/graphql-java-tools) - Schema-first graphql-java convenience library that makes it easy to bring your own implementations as data resolvers, inspired by graphql-tools for JS.
 *   [graphql-java-codegen-maven-plugin (⭐17)](https://github.com/kobylynskyi/graphql-java-codegen-maven-plugin) - Schema-first Maven plugin for generating Java types and resolver interfaces. Works with graphql-java-tools and was inspired by swagger-codegen-maven-plugin.
 *   [graphql-java-codegen-gradle-plugin (⭐19)](https://github.com/kobylynskyi/graphql-java-codegen-gradle-plugin) - Schema-first Gradle plugin for generating Java types and resolver interfaces. Works with graphql-java-tools and was inspired by gradle-swagger-generator-plugin.
 *   [graphql-java-servlet (⭐228)](https://github.com/graphql-java-kickstart/graphql-java-servlet) - A framework-agnostic java servlet for exposing graphql-java query endpoints with GET, POST, and multipart uploads.
@@ -1045,7 +1051,7 @@ Awesome list of GraphQL
 
 *   [graphql-spqr-samples (⭐105)](https://github.com/leangen/graphql-spqr-samples) - An example GraphQL server written with Spring MVC and GraphQL-SPQR.
 *   [manifold-graphql sample (⭐20)](https://github.com/manifold-systems/manifold-sample-graphql-app) - A simple application, both client and server, demonstrating the Manifold GraphQL library.
-*   [graphql-java-kickstart\_samples (⭐123)](https://github.com/graphql-java-kickstart/samples) - Samples for using the GraphQL Java Kickstart projects.
+*   [graphql-java-kickstart\_samples (⭐124)](https://github.com/graphql-java-kickstart/samples) - Samples for using the GraphQL Java Kickstart projects.
 
 ### Kotlin Examples / React
 
@@ -1055,7 +1061,7 @@ Awesome list of GraphQL
 
 *   [libgraphqlparser (⭐1.1k)](https://github.com/graphql/libgraphqlparser) - A GraphQL query parser in C++ with C and C++ APIs.
 *   [agoo-c (⭐154)](https://github.com/ohler55/agoo-c) - High-performance GraphQL server written in C with published benchmarks.
-*   [cppgraphqlgen (⭐351)](https://github.com/Microsoft/cppgraphqlgen) - C++ GraphQL schema service generator.
+*   [cppgraphqlgen (⭐352)](https://github.com/Microsoft/cppgraphqlgen) - C++ GraphQL schema service generator.
 *   [CaffQL (⭐29)](https://github.com/caffeinetv/CaffQL) - Generates C++ client types and request/response serialization from a GraphQL introspection query.
 
 ### Go / React
@@ -1063,7 +1069,7 @@ Awesome list of GraphQL
 *   [graphql-go (⭐4.8k)](https://github.com/graph-gophers/graphql-go) - GraphQL server with a focus on ease of use.
 *   [gqlgen (⭐11k)](https://github.com/99designs/gqlgen) - Go generate-based GraphQL server library.
 *   [graphql-relay-go (⭐423)](https://github.com/graphql-go/relay) - A Go/Golang library to help construct a server supporting react-relay.
-*   [graphjin (⭐3.2k)](https://github.com/dosco/graphjin) - Instant GraphQL-to-SQL compiler for building APIs quickly.
+*   [graphjin (⭐3.3k)](https://github.com/dosco/graphjin) - Instant GraphQL-to-SQL compiler for building APIs quickly.
 
 ### Go Examples / React
 
@@ -1112,7 +1118,7 @@ Awesome list of GraphQL
 
 ### Elm / React
 
-*   [elm-graphql (⭐790)](https://github.com/dillonkearns/elm-graphql) - GraphQL for Elm.
+*   [elm-graphql (⭐791)](https://github.com/dillonkearns/elm-graphql) - GraphQL for Elm.
 
 ### Clojure / React
 
@@ -1126,11 +1132,11 @@ Awesome list of GraphQL
 
 ### Swift / React
 
-*   [GraphQL (⭐958)](https://github.com/GraphQLSwift/GraphQL) - The Swift implementation for GraphQL.
+*   [GraphQL (⭐959)](https://github.com/GraphQLSwift/GraphQL) - The Swift implementation for GraphQL.
 
 ### OCaml / React
 
-*   [ocaml-graphql-server (⭐617)](https://github.com/andreas/ocaml-graphql-server) - GraphQL servers in OCaml.
+*   [ocaml-graphql-server (⭐618)](https://github.com/andreas/ocaml-graphql-server) - GraphQL servers in OCaml.
 
 ### Android Examples / React
 
@@ -1148,7 +1154,7 @@ Awesome list of GraphQL
 
 ### ClojureScript / React
 
-*   [re-graph (⭐466)](https://github.com/oliyh/re-graph) - A GraphQL client for ClojureScript with bindings for re-frame applications.
+*   [re-graph (⭐465)](https://github.com/oliyh/re-graph) - A GraphQL client for ClojureScript with bindings for re-frame applications.
 
 ### ReasonML / React
 
@@ -1171,12 +1177,12 @@ Awesome list of GraphQL
 
 ### R (Rstat) / React
 
-*   [ghql (⭐151)](https://github.com/ropensci/ghql) - General purpose GraphQL R client.
+*   [ghql (⭐152)](https://github.com/ropensci/ghql) - General purpose GraphQL R client.
 *   [gqlr (⭐61)](https://github.com/schloerke/gqlr) - R GraphQL Implementation.
 
 ### Crystal / React
 
-*   [graphql-crystal (⭐212)](https://github.com/ziprandom/graphql-crystal) - Library inspired by graphql-ruby, go-graphql, and graphql-parser.
+*   [graphql-crystal (⭐211)](https://github.com/ziprandom/graphql-crystal) - Library inspired by graphql-ruby, go-graphql, and graphql-parser.
 *   [crystal-gql (⭐6)](https://github.com/itsezc/crystal-gql) - GraphQL client shard inspired by Apollo client.
 
 ### Tools - IDEs & Schema Explorers / React
@@ -1199,7 +1205,7 @@ Awesome list of GraphQL
 ### Tools - Testing, Prototyping & Mocking / React
 
 *   [GraphQL Faker (⭐2.7k)](https://github.com/APIs-guru/graphql-faker) - 🎲 Mock or extend your GraphQL API with faked data. No coding required.
-*   [json-graphql-server (⭐1.9k)](https://github.com/marmelab/json-graphql-server) - Get a full fake GraphQL API with zero coding in less than 30 seconds, based on a JSON data file.
+*   [json-graphql-server (⭐2k)](https://github.com/marmelab/json-graphql-server) - Get a full fake GraphQL API with zero coding in less than 30 seconds, based on a JSON data file.
 
 ### Tools - Security / React
 

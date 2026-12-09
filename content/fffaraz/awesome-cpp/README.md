@@ -6,6 +6,20 @@ A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny
 
 [ Daily / [Weekly](/content/fffaraz/awesome-cpp/week/README.md) / [Overview](/content/fffaraz/awesome-cpp/readme/README.md) ]
 
+## [Dec 09, 2026](/content/2026/12/09/README.md)
+
+### Concurrency
+
+*   [eventpp (⭐1.7k)](https://github.com/wqking/eventpp) - Event Dispatcher and callback list for C++. \[Apache2]
+
+### Containers
+
+*   [uthash (⭐4.8k)](https://github.com/troydhanson/uthash) - C macros for hash tables and more. \[BSD-3-Clause]
+
+### Game Engine
+
+*   [Axmol (⭐1.5k)](https://github.com/axmolengine/axmol) - Open-source C++ game engine with Lua for 2D and 3D games across mobile, desktop, WebAssembly, and Xbox (UWP). \[MIT] [website](https://axmol.dev/)
+
 ## [Dec 07, 2026](/content/2026/12/07/README.md)
 
 ### Serialization
@@ -1524,12 +1538,6 @@ A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny
 
 *   [Pistache](https://pistacheio.github.io/pistache/) - Pistache is a C++ REST framework written in pure C++11 with no external dependency. \[Apache2]
 
-## [May 18, 2024](/content/2024/05/18/README.md)
-
-### Game Engine
-
-*   [Axmol Engine (⭐1.5k)](https://github.com/axmolengine/axmol) - A cross-platform game engine for desktop, mobile, and XBOX (UWP), derived from Cocos2d-x-4.0. \[MIT] [website](https://axmol.dev/)
-
 ## [May 16, 2024](/content/2024/05/16/README.md)
 
 ### Integrated Development Environment
@@ -2524,7 +2532,7 @@ A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny
 
 ### Machine Learning
 
-*   [ONNX runtime](https://github.com/microsoft/onnxruntime) - C and C++ library for training and inference ONNX models. ONNX is a standard that AI models can be converted into, regardless of the library they are trained with. \[MIT] [website](https://onnxruntime.ai/)
+*   [ONNX runtime (⭐79)](https://github.com/microsoft/onnxruntime) - C and C++ library for training and inference ONNX models. ONNX is a standard that AI models can be converted into, regardless of the library they are trained with. \[MIT] [website](https://onnxruntime.ai/)
 
 ## [May 21, 2022](/content/2022/05/21/README.md)
 

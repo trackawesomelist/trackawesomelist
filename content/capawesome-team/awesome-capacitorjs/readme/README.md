@@ -2,7 +2,7 @@
 
 ⚡️ A curated list of awesome things related to Capacitor.
 
-[🏠 Home](/README.md) · [🔥 Feed](https://www.trackawesomelist.com/capawesome-team/awesome-capacitorjs/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 capawesome-team/awesome-capacitorjs](https://github.com/capawesome-team/awesome-capacitorjs) · ⭐ 209 · 🏷️ Platforms
+[🏠 Home](/README.md) · [🔥 Feed](https://www.trackawesomelist.com/capawesome-team/awesome-capacitorjs/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 capawesome-team/awesome-capacitorjs](https://github.com/capawesome-team/awesome-capacitorjs) · ⭐ 210 · 🏷️ Platforms
 
 [ [Daily](/content/capawesome-team/awesome-capacitorjs/README.md) / [Weekly](/content/capawesome-team/awesome-capacitorjs/week/README.md) / Overview ]
 
@@ -348,6 +348,7 @@ Maintained by the [Capawesome](https://capawesome.io/) team. See the [full SDK l
 *   [@capawesome/capacitor-android-battery-optimization](https://capawesome.io/docs/sdks/capacitor/android-battery-optimization/) - Manage battery optimization and Doze exemptions.
 *   [@capawesome/capacitor-android-edge-to-edge-support](https://capawesome.io/docs/sdks/capacitor/android-edge-to-edge-support/) - Enable edge-to-edge display and style the system bars.
 *   [@capawesome/capacitor-android-intent-launcher](https://capawesome.io/docs/sdks/capacitor/android-intent-launcher/) - Launch arbitrary Android intents, start activities, and read their results.
+*   [@capawesome/capacitor-android-restore-credentials](https://capawesome.io/docs/sdks/capacitor/android-restore-credentials/) - Zero-tap sign-in restoration on a new device via the Restore Credentials API.
 *   [@capawesome/capacitor-android-sms-retriever](https://capawesome.io/docs/sdks/capacitor/android-sms-retriever/) - OTP autofill via the SMS User Consent and Phone Number Hint APIs.
 *   [@capawesome/capacitor-light-sensor](https://capawesome.io/docs/sdks/capacitor/light-sensor/) - Read real-time ambient light illuminance in lux via event listeners.
 *   [@capawesome/capacitor-managed-configurations](https://capawesome.io/docs/sdks/capacitor/managed-configurations/) - Read MDM-managed app configuration settings.
@@ -391,17 +392,17 @@ Maintained by the [Capawesome](https://capawesome.io/) team. See the [full SDK l
 
 ### Capacitor Community
 
-*   [@capacitor-community/admob (⭐302)](https://github.com/capacitor-community/admob) - Community plugin for using Google AdMob.
+*   [@capacitor-community/admob (⭐304)](https://github.com/capacitor-community/admob) - Community plugin for using Google AdMob.
 *   [@capacitor-community/app-icon (⭐102)](https://github.com/capacitor-community/app-icon) - Capacitor plugin for managing an iOS app's icon.
 *   [@capacitor-community/apple-sign-in (⭐166)](https://github.com/capacitor-community/apple-sign-in) - Sign in with Apple Support.
-*   [@capacitor-community/background-geolocation (⭐250)](https://github.com/capacitor-community/background-geolocation) - Capacitor plugin which lets you receive geolocation updates even while the app is backgrounded.
-*   [@capacitor-community/bluetooth-le (⭐358)](https://github.com/capacitor-community/bluetooth-le) - Capacitor plugin for Bluetooth Low Energy.
+*   [@capacitor-community/background-geolocation (⭐251)](https://github.com/capacitor-community/background-geolocation) - Capacitor plugin which lets you receive geolocation updates even while the app is backgrounded.
+*   [@capacitor-community/bluetooth-le (⭐359)](https://github.com/capacitor-community/bluetooth-le) - Capacitor plugin for Bluetooth Low Energy.
 *   [@capacitor-community/camera-preview (⭐229)](https://github.com/capacitor-community/camera-preview) - Capacitor plugin that allows camera interaction from HTML code.
 *   [@capacitor-community/contacts (⭐145)](https://github.com/capacitor-community/contacts) - Contacts Plugin for Capacitor.
 *   [@capacitor-community/date-picker (⭐95)](https://github.com/capacitor-community/date-picker) - Native DateTime Picker Plugin for Capacitor Apps.
 *   [@capacitor-community/electron (⭐399)](https://github.com/capacitor-community/electron) - Capacitor plugin to run Capacitor apps on Electron.
 *   [@capacitor-community/facebook-login (⭐115)](https://github.com/capacitor-community/facebook-login) - Facebook Login support.
-*   [@capacitor-community/google-maps (⭐162)](https://github.com/capacitor-community/google-maps) - Capacitor Plugin using native Google Maps SDK for Android and iOS.
+*   [@capacitor-community/google-maps (⭐163)](https://github.com/capacitor-community/google-maps) - Capacitor Plugin using native Google Maps SDK for Android and iOS.
 *   [@capacitor-community/intercom (⭐71)](https://github.com/capacitor-community/intercom) - Enable Intercom for Capacitor apps.
 *   [@capacitor-community/keep-awake (⭐176)](https://github.com/capacitor-community/keep-awake) - Capacitor plugin to prevent devices from dimming or locking the screen.
 *   [@capacitor-community/media (⭐135)](https://github.com/capacitor-community/media) - Capacitor plugin to activate extra media features.
@@ -412,7 +413,7 @@ Maintained by the [Capawesome](https://capawesome.io/) team. See the [full SDK l
 *   [@capacitor-community/safe-area (⭐178)](https://github.com/capacitor-community/safe-area) - A plugin to expose the safe area insets from the native iOS/Android device to your web project.
 *   [@capacitor-community/screen-brightness (⭐30)](https://github.com/capacitor-community/screen-brightness) - Capacitor community plugin for controlling screen brightness on iOS and Android devices.
 *   [@capacitor-community/speech-recognition (⭐129)](https://github.com/capacitor-community/speech-recognition) - Capacitor community plugin for speech recognition.
-*   [@capacitor-community/sqlite (⭐666)](https://github.com/capacitor-community/sqlite) - Community plugin for native & electron SQLite databases.
+*   [@capacitor-community/sqlite (⭐671)](https://github.com/capacitor-community/sqlite) - Community plugin for native & electron SQLite databases.
 *   [@capacitor-community/stripe (⭐249)](https://github.com/capacitor-community/stripe) - Stripe Mobile SDK wrapper for Capacitor.
 *   [@capacitor-community/text-to-speech (⭐130)](https://github.com/capacitor-community/text-to-speech) - Capacitor plugin for synthesizing speech from text.
 *   [@capacitor-community/vue-cli-plugin-capacitor (⭐134)](https://github.com/capacitor-community/vue-cli-plugin-capacitor) - A Vue CLI 3/4 Plugin for Capacitor.
@@ -424,7 +425,7 @@ Maintained by the [Capawesome](https://capawesome.io/) team. See the [full SDK l
 *   [@capgo/capacitor-flash (⭐25)](https://github.com/Cap-go/capacitor-flash) - Switch the Flashlight / Torch of your device.
 *   [@capgo/capacitor-mute (⭐16)](https://github.com/Cap-go/capacitor-mute) - Detect silent mode and mute audio.
 *   [@capgo/capacitor-screen-recorder (⭐29)](https://github.com/Cap-go/capacitor-screen-recorder) - Record screen and save to pelicule.
-*   [@capgo/capacitor-updater (⭐891)](https://github.com/Cap-go/capacitor-updater) - Live update for capacitor app.
+*   [@capgo/capacitor-updater (⭐892)](https://github.com/Cap-go/capacitor-updater) - Live update for capacitor app.
 *   [@capgo/inappbrowser (⭐136)](https://github.com/Cap-go/capacitor-inappbrowser) - Browser In app browser with urlChangeEvent.
 *   [@capgo/native-audio (⭐79)](https://github.com/Cap-go/capacitor-native-audio) - Capacitor plugin for native audio engine (fork).
 *   [@capgo/native-market (⭐18)](https://github.com/Cap-go/capacitor-native-market) - Capacitor community plugin for native market for Play Store/App Store.
@@ -447,16 +448,16 @@ Maintained by the [Capawesome](https://capawesome.io/) team. See the [full SDK l
 *   [capacitor-app-attest (⭐4)](https://github.com/ludufre/capacitor-app-attest) - Apple Attest with Ionic Capacitor.
 *   [capacitor-live-activities (⭐19)](https://github.com/ludufre/capacitor-live-activities) - Capacitor plugin to use Live Activities on iOS 16.2+.
 *   [capacitor-lottie-splash-screen (⭐21)](https://github.com/ludufre/capacitor-lottie-splash-screen) - Capacitor plugin to use Lottie animations as splash screen.
-*   [capacitor-screenshot (⭐18)](https://github.com/ludufre/capacitor-screenshot) - Capacitor plugin to take screenshots.
+*   [capacitor-screenshot (⭐17)](https://github.com/ludufre/capacitor-screenshot) - Capacitor plugin to take screenshots.
 
 ### Other Creators
 
 *   [@cartona/capacitor-google-play-availability (⭐2)](https://github.com/cartona/capacitor-google-play-availability) - Capacitor plugin to verify that Google Play services is installed and enabled, and request enabling Google Play services on device.
 *   [@codetrix-studio/capacitor-google-auth (⭐335)](https://github.com/CodetrixStudio/CapacitorGoogleAuth) - Capacitor plugin for Google Auth.
 *   [@ebarooni/capacitor-calendar (⭐89)](https://github.com/ebarooni/capacitor-calendar) - Capacitor plugin for interacting with calendar and reminders.
-*   [@erkamyaman/capacitor-foldable (⭐52)](https://github.com/erkamyaman/capacitor-foldable) - Capacitor plugin for foldable phones: fold state, posture, hinge angle, size classes and a Device Posture and Viewport Segments polyfill.
+*   [@erkamyaman/capacitor-foldable (⭐54)](https://github.com/erkamyaman/capacitor-foldable) - Capacitor plugin for foldable phones: fold state, posture, hinge angle, size classes and a Device Posture and Viewport Segments polyfill.
 *   [@hotcodepush/capacitor-live-updates (⭐1)](https://github.com/hotcodepush-team/capacitor-live-updates) - Capacitor plugin that delivers over-the-air updates from HotCodePush and rolls back a failed update automatically.
-*   [@revenuecat/purchases-capacitor (⭐234)](https://github.com/RevenueCat/purchases-capacitor) - Capacitor in-app purchases and subscriptions made easy with RevenueCat.
+*   [@revenuecat/purchases-capacitor (⭐235)](https://github.com/RevenueCat/purchases-capacitor) - Capacitor in-app purchases and subscriptions made easy with RevenueCat.
 *   [@smartcompanion/native-audio-player (⭐6)](https://github.com/smartcompanion-app/native-audio-player) - Play audio that keeps playing in the background, player is shown in system controls, audio output can be switched between speaker/earpiece.
 *   [@teamhive/capacitor-video-recorder (⭐60)](https://github.com/TeamMaestro/capacitor-video-recorder) - Video recorder plugin for Capacitor.
 *   [@wahr/capacitor-websocket-client (⭐51)](https://github.com/OrdinarySF/capacitor-websocket-client) - Capacitor WebSocket Client Plugin.
@@ -504,7 +505,7 @@ Everything related to using Firebase in a Capacitor app. See the [Firebase plugi
 Free and open source Capacitor starter apps.
 
 *   [capacitor-testapp (⭐41)](https://github.com/ionic-team/capacitor-testapp) - The Capacitor TestApp is used to develop new features and verify bug fixes in Capacitor and the official plugins.
-*   [capacitor-plugin-demo (⭐128)](https://github.com/capawesome-team/capacitor-plugin-demo) - Simple Ionic Angular app to demonstrate the use of certain Capacitor plugins.
+*   [capacitor-plugin-demo (⭐129)](https://github.com/capawesome-team/capacitor-plugin-demo) - Simple Ionic Angular app to demonstrate the use of certain Capacitor plugins.
 *   [capacitor-mlkit-plugin-demo (⭐52)](https://github.com/capawesome-team/capacitor-mlkit-plugin-demo) - Simple Ionic Angular app to demonstrate the use of certain Capacitor ML Kit plugins.
 *   [ionic-capacitor-barcode-scanner-demo (⭐16)](https://github.com/capawesome-team/ionic-capacitor-barcode-scanner-demo) - Simple Ionic Angular app to demonstrate the use of the Capacitor ML Kit Barcode Scanning plugin.
 *   [capacitor-sqlite-angular-demo (⭐2)](https://github.com/capawesome-team/capacitor-sqlite-angular-demo) - Simple Ionic Angular app to demonstrate the use of the Capacitor SQLite plugin.
@@ -517,7 +518,7 @@ Free and open source Capacitor starter apps.
 *   [capacitor-audio-recorder-demo (⭐0)](https://github.com/capawesome-team/capacitor-audio-recorder-demo) - Simple Capacitor app to demonstrate the use of the Audio Recorder plugin.
 *   [capacitor-privacy-screen-demo (⭐1)](https://github.com/capawesome-team/capacitor-privacy-screen-demo) - Simple demo app to demonstrate the use of the Capacitor Privacy Screen plugin.
 *   [capacitor-live-update-demo (⭐6)](https://github.com/capawesome-team/capacitor-live-update-demo) - Simple Ionic app to demonstrate the use of the Capacitor Live Update plugin.
-*   [capacitor-angular-starter-guide-demo (⭐8)](https://github.com/capawesome-team/capacitor-angular-starter-guide-demo) - Simple Ionic Angular app, built as part of the Capawesome starter guide.
+*   [capacitor-angular-starter-guide-demo (⭐9)](https://github.com/capawesome-team/capacitor-angular-starter-guide-demo) - Simple Ionic Angular app, built as part of the Capawesome starter guide.
 
 ## Tools
 
@@ -541,7 +542,7 @@ Free and open source Capacitor starter apps.
 Production apps whose use of Capacitor is publicly documented.
 
 *   [AAA](https://ionic.io/resources/case-studies/american-automobile-association) - Member services app of the American Automobile Association, migrated to Capacitor.
-*   [AI Gist (⭐918)](https://github.com/yarin-zhang/AI-Gist) - Open-source, local-first AI prompt manager for desktop and mobile, built with Vue, Ionic, and Capacitor.
+*   [AI Gist (⭐927)](https://github.com/yarin-zhang/AI-Gist) - Open-source, local-first AI prompt manager for desktop and mobile, built with Vue, Ionic, and Capacitor.
 *   [BBC Games](https://ionic.io/resources/case-studies/bbc-games) - Children's games from the BBC, shipped to the app stores as PWAs wrapped with Capacitor.
 *   [Bestinvest](https://ionic.io/resources/case-studies/bestinvest) - Investment platform that wrapped its existing web app with Capacitor for iOS and Android.
 *   [DayClocks Agenda](https://ionic.io/resources/case-studies/dayclocks) - Family agenda app that moved from Cordova to Capacitor.

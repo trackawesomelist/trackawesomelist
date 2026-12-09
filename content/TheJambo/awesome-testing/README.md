@@ -6,11 +6,11 @@ A curated list of testing resources
 
 [ Daily / [Weekly](/content/TheJambo/awesome-testing/week/README.md) / [Overview](/content/TheJambo/awesome-testing/readme/README.md) ]
 
-## [Dec 08, 2026](/content/2026/12/08/README.md)
+## [Dec 09, 2026](/content/2026/12/09/README.md)
 
-### Software / Security Testing
+### Software / Visual Testing
 
-*   [shipvet (⭐0)](https://github.com/bradley0710/shipvet) - Local-first zero-dependency pre-flight security gate CLI, 10-tool read-only MCP server, GitHub Action, and VS Code/Cursor extension that catches hardcoded secrets, BiDi/invisible Unicode prompt injections, 7-ecosystem slopsquatted packages, OpenAPI/IaC flaws, and copyleft licenses before deploy.
+*   [lookci (⭐2)](https://github.com/ychetra/lookci) - Open-source (Apache-2.0) CLI and MCP server for visual review of real iOS and Android app screens. It captures screens with Maestro, diffs them against baselines a person accepted, and flags accessibility issues.
 
 ## [Dec 07, 2026](/content/2026/12/07/README.md)
 
@@ -253,7 +253,7 @@ A curated list of testing resources
 
 ### Software / Test Automation Frameworks
 
-*   [Cerulion (⭐122)](https://github.com/cerulion-inc/cerulion) - Open-source robot runtime that records each run and re-executes supported native recordings against new code, exiting 1 with the name of the topic that changed, so a recorded robot run becomes a CI regression test.
+*   [Cerulion (⭐146)](https://github.com/cerulion-inc/cerulion) - Open-source robot runtime that records each run and re-executes supported native recordings against new code, exiting 1 with the name of the topic that changed, so a recorded robot run becomes a CI regression test.
 
 ## [Nov 05, 2026](/content/2026/11/05/README.md)
 
@@ -356,7 +356,7 @@ A curated list of testing resources
 *   [Proxy QA Browser (⭐1)](https://github.com/UbaidBinWaris/proxy_browser) - Free, open-source desktop app to test your own web forms by US location, emulated device and browser, with recorded scenarios, consent and accessibility checks, and a CI runner.
 *   [vibe-testing (⭐18)](https://github.com/AishwaryShrivastav/vibe-testing) - Open-source MCP server and CLI that scans web app routes and forms, runs browser checks with Playwright, and produces HTML QA reports.
 *   [VibeView](https://vibeview.io/) - Run & test iOS, Android, Apple TV and Android TV apps right in your browser, with Roku in beta. Build tests by recording a flow or write steps in plain English, flows can be ran cross-platform, and wired into pull requests. When a step fails - AI agent takes over so the rest of the run still completes, and the report tells you what changed based on failed steps and visual diff.
-*   [assay (⭐110)](https://github.com/awss1i/assay) - Deterministic command-line QA tool that serves a local web page, drives every control it finds in Chromium through Playwright. No tests to write and no LLM, with a Python API, an HTML report, and a plugin for AI coding agent. MIT, Python.
+*   [assay (⭐109)](https://github.com/awss1i/assay) - Deterministic command-line QA tool that serves a local web page, drives every control it finds in Chromium through Playwright. No tests to write and no LLM, with a Python API, an HTML report, and a plugin for AI coding agent. MIT, Python.
 *   [Device Changer](https://deviceschanger.org) - Applies device models, build fingerprints and identifiers to rooted Android test devices to reproduce device-specific bugs.
 
 ### Software / Test Report Diagnostics

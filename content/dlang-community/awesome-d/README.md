@@ -2,9 +2,19 @@
 
   A curated list of awesome D documents, frameworks, libraries and software. Inspired by awesome-python.
 
-[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/dlang-community/awesome-d/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 dlang-community/awesome-d](https://github.com/dlang-community/awesome-d) · ⭐ 768 · 🏷️ Programming Languages
+[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/dlang-community/awesome-d/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 dlang-community/awesome-d](https://github.com/dlang-community/awesome-d) · ⭐ 772 · 🏷️ Programming Languages
 
 [ Daily / [Weekly](/content/dlang-community/awesome-d/week/README.md) / [Overview](/content/dlang-community/awesome-d/readme/README.md) ]
+
+## [Dec 09, 2026](/content/2026/12/09/README.md)
+
+### Build Tools / Status page
+
+*   [Makefile (⭐21)](https://github.com/agenturix/MakefileForD) - Makefile template for D projects
+
+### CLI Applications / Status page
+
+*   [brainfuck-cli](https://codeberg.org/GuineaPigUuhh/brainfuck-cli) - A simple CLI for Brainfuck-D.
 
 ## [Oct 28, 2026](/content/2026/10/28/README.md)
 
@@ -16,7 +26,7 @@
 
 ### Programming Languages / Status page
 
-*   [Ever (⭐5)](https://github.com/evrlang/ever) - A High-Level Programming Language for Low-Level Purposes
+*   [Ever (⭐7)](https://github.com/evrlang/ever) - A High-Level Programming Language for Low-Level Purposes
 
 ## [Oct 05, 2026](/content/2026/10/05/README.md)
 
@@ -49,7 +59,7 @@
 
 ### CLI Applications / Status page
 
-*   [websitino (⭐96)](https://github.com/trikko/websitino) - Single-binary static file server for local development, with directory listing, Markdown rendering and https.
+*   [websitino (⭐98)](https://github.com/trikko/websitino) - Single-binary static file server for local development, with directory listing, Markdown rendering and https.
 
 ### GUI Applications / Status page
 
@@ -92,11 +102,11 @@
 
 ### Programming Languages / Status page
 
-*   [arsd.script (⭐569)](https://github.com/adamdruppe/arsd/blob/master/script.d) - A small script interpreter that builds on *arsd.jsvar* to be easily embedded inside and to have easy two-way interop with the host D program.
+*   [arsd.script (⭐571)](https://github.com/adamdruppe/arsd/blob/master/script.d) - A small script interpreter that builds on *arsd.jsvar* to be easily embedded inside and to have easy two-way interop with the host D program.
 
 ### Game Libraries / Status page
 
-*   [PixmapPresenter (⭐569)](https://github.com/adamdruppe/arsd/blob/master/pixmappresenter.d) - High-level display library for blitting fully-rendered frames to the screen (→ software-rendering, retro graphics).
+*   [PixmapPresenter (⭐571)](https://github.com/adamdruppe/arsd/blob/master/pixmappresenter.d) - High-level display library for blitting fully-rendered frames to the screen (→ software-rendering, retro graphics).
 
 ### Games / Status page
 
@@ -104,31 +114,31 @@
 
 ### Image Processing / Status page
 
-*   [PixmapPaint (⭐569)](https://github.com/adamdruppe/arsd/blob/master/pixmappaint.d) - Pixmap image manipulation library for software-rendering purposes.
+*   [PixmapPaint (⭐571)](https://github.com/adamdruppe/arsd/blob/master/pixmappaint.d) - Pixmap image manipulation library for software-rendering purposes.
 
 ### Configuration / Language Processing
 
-*   [arsd.ini (⭐569)](https://github.com/adamdruppe/arsd/blob/master/ini.d) - A configurable INI parser with support for multiple “dialects” of the format.
+*   [arsd.ini (⭐571)](https://github.com/adamdruppe/arsd/blob/master/ini.d) - A configurable INI parser with support for multiple “dialects” of the format.
 
 ### Blog Engine / Language Processing
 
-*   [adrdox (⭐48)](https://github.com/adamdruppe/adrdox) - A documentation generator that can also be used for blogging. (Used by the *This Week in ARSD* blog.)
+*   [adrdox (⭐49)](https://github.com/adamdruppe/adrdox) - A documentation generator that can also be used for blogging. (Used by the *This Week in ARSD* blog.)
 
 ### Dependency Injection / Language Processing
 
-*   [arsd.di (⭐569)](https://github.com/adamdruppe/arsd/blob/master/di.d) - A single-file lightweight dependency injection framework.
+*   [arsd.di (⭐571)](https://github.com/adamdruppe/arsd/blob/master/di.d) - A single-file lightweight dependency injection framework.
 
 ## [Jun 17, 2026](/content/2026/06/17/README.md)
 
 ### Programming Languages / Status page
 
-*   [brainfuck-d](https://codeberg.org/GuineaPigUuhh/brainfuck-d) - Brainfuck interpreter, compiler and REPL written in D.
+*   [brainfuck-d](https://codeberg.org/GuineaPigUuhh/brainfuck-d) - A Brainfuck parser, interpreter, and compiler written in D.
 
 ## [Feb 08, 2026](/content/2026/02/08/README.md)
 
 ### GUI Libraries / Status page
 
-*   [minigui](https://arsd-official.dpldocs.info/arsd.minigui.html) - A smallish GUI widget library, aiming to be on par with at least HTML4 forms and a few other expected gui components. It's part of the [arsd libraries (⭐569)](https://github.com/adamdruppe/arsd/blob/master/minigui.d).
+*   [minigui](https://arsd-official.dpldocs.info/arsd.minigui.html) - A smallish GUI widget library, aiming to be on par with at least HTML4 forms and a few other expected gui components. It's part of the [arsd libraries (⭐571)](https://github.com/adamdruppe/arsd/blob/master/minigui.d).
 
 ### Game Libraries / Status page
 
@@ -168,7 +178,7 @@
 
 ### Lexers, Parsers & Generators / Status page
 
-*   [Pegged (⭐549)](https://github.com/dlang-community/Pegged) - A Parsing Expression Grammar (PEG) module written in D.
+*   [Pegged (⭐547)](https://github.com/dlang-community/Pegged) - A Parsing Expression Grammar (PEG) module written in D.
 
 ### Operating Systems / Status page
 
@@ -176,7 +186,7 @@
 
 ### CLI Applications / Status page
 
-*   [Soulfind (⭐49)](https://github.com/soulfind-dev/soulfind) - Soulseek server implementation in D.
+*   [Soulfind (⭐50)](https://github.com/soulfind-dev/soulfind) - Soulseek server implementation in D.
 
 ### GUI Libraries / Status page
 
@@ -184,7 +194,7 @@
 
 ### Game Bindings / Status page
 
-*   [sokol-d (⭐28)](https://github.com/floooh/sokol-d) - D bindings for the sokol headers.
+*   [sokol-d (⭐30)](https://github.com/floooh/sokol-d) - D bindings for the sokol headers.
 
 ### Configuration / Language Processing
 
@@ -212,28 +222,28 @@
 
 ### Compilers / Status page
 
-*   [DMD (⭐3.3k)](https://github.com/dlang/dmd) - The reference compiler for the D programming language. Stable, builds insanely fast, very good for learning and rapid prototyping/development. Currently the frontend is implemented in D, and shared between dmd, ldc and gdc, the backend is implemented in C++.
+*   [DMD (⭐3.4k)](https://github.com/dlang/dmd) - The reference compiler for the D programming language. Stable, builds insanely fast, very good for learning and rapid prototyping/development. Currently the frontend is implemented in D, and shared between dmd, ldc and gdc, the backend is implemented in C++.
 *   [LDC (⭐1.4k)](https://github.com/ldc-developers/ldc) - The LLVM-based D compiler. Uses the DMD frontend and LLVM backend. Builds slower than dmd, but generates more optimized code than DMD. It supports all the target platforms of LLVM.
-*   [GDC (⭐359)](https://github.com/D-Programming-GDC/GDC) - GNU D Compiler. Use DMD frontend and GCC backend. Currently targets the most platforms due to the use of GCC. Generated code runs faster than DMD in most cases, on par with LDC. In the process of integration with the official GCC toolchain.
+*   [GDC (⭐358)](https://github.com/D-Programming-GDC/GDC) - GNU D Compiler. Use DMD frontend and GCC backend. Currently targets the most platforms due to the use of GCC. Generated code runs faster than DMD in most cases, on par with LDC. In the process of integration with the official GCC toolchain.
 
 ### Alternative / WIP Compilers / Status page
 
-*   [SDC (⭐272)](https://github.com/snazzy-d/SDC) - The Snazzy D Compiler. Written in D. Grows Smarter every day.
+*   [SDC (⭐273)](https://github.com/snazzy-d/SDC) - The Snazzy D Compiler. Written in D. Grows Smarter every day.
 *   [OpenD](https://opendlang.org/index.html) - A fork of the D language focused on practical and incremental improvements.
 
 ### Cryptography / Language Processing
 
 *   [Botan (⭐91)](https://github.com/etcimon/botan) - Block & stream ciphers, public key crypto, hashing, KDF, MAC, PKCS, TLS, ASN.1, BER/DER, etc.
 *   [OpenSSL (⭐48)](https://github.com/D-Programming-Deimos/openssl) - D version of the C headers for OpenSSL.
-*   [Crypto (⭐32)](https://github.com/shove70/crypto) - A D Library of encryption, decryption, encode, hash, and message digital signatures.
+*   [Crypto (⭐33)](https://github.com/shove70/crypto) - A D Library of encryption, decryption, encode, hash, and message digital signatures.
 
 ## [Jul 14, 2025](/content/2025/07/14/README.md)
 
 ### Core Utilities / Status page
 
-*   [NuMem (⭐38)](https://github.com/Inochi2D/numem) - No-GC memory management utilities for DLang.
-*   [NuLib (⭐16)](https://github.com/Inochi2D/nulib) - D "standard" library built ontop of numem.
-*   [Joka (⭐36)](https://github.com/Kapendev/joka) - A nogc utility library.
+*   [NuMem (⭐37)](https://github.com/Inochi2D/numem) - No-GC memory management utilities for DLang.
+*   [NuLib (⭐17)](https://github.com/Inochi2D/nulib) - D "standard" library built ontop of numem.
+*   [Joka (⭐37)](https://github.com/Kapendev/joka) - A nogc utility library.
 
 ### Web Frameworks / Status page
 
@@ -250,23 +260,23 @@
 
 ### GUI Applications / Status page
 
-*   [Inochi Session (⭐409)](https://github.com/Inochi2D/inochi-session) - Application that allows streaming with Inochi2D puppets.
+*   [Inochi Session (⭐413)](https://github.com/Inochi2D/inochi-session) - Application that allows streaming with Inochi2D puppets.
 
 ### Game Bindings / Status page
 
-*   [raylib-d (⭐96)](https://github.com/schveiguy/raylib-d) - D bindings for raylib.
+*   [raylib-d (⭐97)](https://github.com/schveiguy/raylib-d) - D bindings for raylib.
 *   [DAllegro5 (⭐45)](https://github.com/SiegeLord/DAllegro5) - D binding/wrapper to Allegro 5, a modern game programming library.
-*   [BindBC](https://github.com/BindBC) - Bindings compatible with `-betterC` and `@nogc`, using [bindbc-loader (⭐29)](https://github.com/BindBC/bindbc-loader).
+*   [BindBC](https://github.com/BindBC) - Bindings compatible with `-betterC` and `@nogc`, using [bindbc-loader (⭐30)](https://github.com/BindBC/bindbc-loader).
     *   [OpenGL (⭐44)](https://github.com/BindBC/bindbc-opengl) - Graphics API
     *   [GLFW 3 (⭐42)](https://github.com/BindBC/bindbc-glfw) - Window/Input library
-    *   [SDL 2 (⭐132)](https://github.com/BindBC/bindbc-sdl) - Multimedia library
+    *   [SDL 2 (⭐137)](https://github.com/BindBC/bindbc-sdl) - Multimedia library
     *   [SDL2\_gfx (⭐1)](https://github.com/aferust/bindbc-sdlgfx) - Drawing primitives for SDL2
     *   [SFML 2 (⭐12)](https://github.com/BindBC/bindbc-sfml) - Multimedia library
     *   [Imgui (⭐25)](https://github.com/Inochi2D/i2d-imgui) - Immediate mode GUI
-    *   [Nuklear (⭐46)](https://github.com/Timu5/bindbc-nuklear) - Immediate mode GUI
+    *   [Nuklear (⭐45)](https://github.com/Timu5/bindbc-nuklear) - Immediate mode GUI
     *   [raylib3 (⭐16)](https://github.com/o3o/bindbc-raylib3) - Game library
     *   [bgfx (⭐21)](https://github.com/GoaLitiuM/bindbc-bgfx) - Cross-Platform renderer
-    *   [WebGPU (⭐33)](https://github.com/DLangGamedev/bindbc-wgpu) - Modern GPU API
+    *   [WebGPU (⭐34)](https://github.com/DLangGamedev/bindbc-wgpu) - Modern GPU API
     *   [Zstandard (⭐2)](https://github.com/ZILtoid1991/bindbc-zstandard) - Fast compression
     *   [nanomsg-next-gen (⭐1)](https://github.com/darkridder/bindbc-nng) - Messaging library
     *   [OpenAL (⭐9)](https://github.com/BindBC/bindbc-openal) - Audio library
@@ -283,9 +293,9 @@
 
 ### Game Libraries / Status page
 
-*   [InMath (⭐11)](https://github.com/Inochi2D/inmath) - Games math library for D.
+*   [InMath (⭐12)](https://github.com/Inochi2D/inmath) - Games math library for D.
 *   [PixelPerfectEngine (⭐105)](https://github.com/ZILtoid1991/pixelperfectengine) - 2D graphics engine written in D.
-*   [HipremeEngine (⭐144)](https://github.com/MrcSnm/HipremeEngine) - Cross Platform D-Lang Game Engine with scripting support.
+*   [HipremeEngine (⭐145)](https://github.com/MrcSnm/HipremeEngine) - Cross Platform D-Lang Game Engine with scripting support.
 
 ### Games / Status page
 
@@ -305,7 +315,7 @@
 
 ### Game Libraries / Status page
 
-*   [Parin (⭐145)](https://github.com/Kapendev/parin) - A delightfully simple 2D game engine.
+*   [Parin (⭐153)](https://github.com/Kapendev/parin) - A delightfully simple 2D game engine.
 
 ## [Jan 15, 2024](/content/2024/01/15/README.md)
 
@@ -338,7 +348,7 @@
 
 ### Web Frameworks / Status page
 
-*   [serverino (⭐80)](https://github.com/trikko/serverino) - Small and ready-to-go http server, in D
+*   [serverino (⭐81)](https://github.com/trikko/serverino) - Small and ready-to-go http server, in D
 
 ## [Mar 20, 2023](/content/2023/03/20/README.md)
 
@@ -348,7 +358,7 @@
 
 ### CLI Applications / Status page
 
-*   [Literate (⭐918)](https://github.com/zyedidia/Literate) - A literate programming tool for any language.
+*   [Literate (⭐923)](https://github.com/zyedidia/Literate) - A literate programming tool for any language.
 *   [onedrive (⭐13k)](https://github.com/abraunegg/onedrive) - #1 Free OneDrive Client for Linux.
 
 ## [Mar 09, 2023](/content/2023/03/09/README.md)
@@ -410,13 +420,13 @@
 
 ### Game Bindings / Status page
 
-*   [Godot-D (⭐211)](https://github.com/godot-d/godot-d) - D language bindings for the Godot Engine's GDNative API.
+*   [Godot-D (⭐212)](https://github.com/godot-d/godot-d) - D language bindings for the Godot Engine's GDNative API.
 
 ## [Dec 05, 2021](/content/2021/12/05/README.md)
 
 ### Game Libraries / Status page
 
-*   [Dagon (⭐416)](https://github.com/gecko0307/dagon) - 3D game engine for D. See: <https://gecko0307.github.io/dagon/>
+*   [Dagon (⭐429)](https://github.com/gecko0307/dagon) - 3D game engine for D. See: <https://gecko0307.github.io/dagon/>
 
 ## [Nov 10, 2021](/content/2021/11/10/README.md)
 
@@ -428,7 +438,7 @@
 
 ### GitHub Actions / Status page
 
-*   [setup-dlang (⭐48)](https://github.com/dlang-community/setup-dlang) - Install D compilers & DUB inside GitHub Actions
+*   [setup-dlang (⭐49)](https://github.com/dlang-community/setup-dlang) - Install D compilers & DUB inside GitHub Actions
 *   [dub-upgrade (⭐1)](https://github.com/WebFreak001/dub-upgrade) - Run `dub upgrade` trying to repeat on network failure and using package cache on GitHub Actions
 
 ### Testing Frameworks / Status page
@@ -444,13 +454,13 @@
 
 ### Web Frameworks / Status page
 
-*   [DSSG (⭐22)](https://github.com/kambrium/dssg) - A static site generator with a different approach.
+*   [DSSG (⭐21)](https://github.com/kambrium/dssg) - A static site generator with a different approach.
 
 ## [Mar 20, 2021](/content/2021/03/20/README.md)
 
 ### Data Serialization / Status page
 
-*   arsd [dom.d (⭐569)](https://github.com/adamdruppe/arsd/blob/master/dom.d) - an xml/html DOM based on what Javascript provides in browsers
+*   arsd [dom.d (⭐571)](https://github.com/adamdruppe/arsd/blob/master/dom.d) - an xml/html DOM based on what Javascript provides in browsers
 
 ### Internationalization / Status page
 
@@ -483,7 +493,7 @@
 
 ### Organizations / Status page
 
-*   [Symmetry Investments](https://symmetryinvestments.com/) - Symmetry Investments LP is an investment management company with approximately US$4.7 billion in assets under management as of 31 December 2018. Main sponsor of the [Symmetry Autumn of Code](https://saoc.io/). Have sponsored the development of [excel-d](https://blog.dlang.org/2017/05/31/project-highlight-excel-d/), [dpp (⭐245)](https://github.com/atilaneves/dpp), [autowrap (⭐82)](https://github.com/symmetryinvestments/autowrap), [mir-algorithm (⭐180)](https://github.com/libmir/mir-algorithm), and various other projects.
+*   [Symmetry Investments](https://symmetryinvestments.com/) - Symmetry Investments LP is an investment management company with approximately US$4.7 billion in assets under management as of 31 December 2018. Main sponsor of the [Symmetry Autumn of Code](https://saoc.io/). Have sponsored the development of [excel-d](https://blog.dlang.org/2017/05/31/project-highlight-excel-d/), [dpp (⭐245)](https://github.com/atilaneves/dpp), [autowrap (⭐82)](https://github.com/symmetryinvestments/autowrap), [mir-algorithm (⭐181)](https://github.com/libmir/mir-algorithm), and various other projects.
 
 ### Books / Status page
 
@@ -515,15 +525,15 @@
 
 *   [scons-d](https://scons.org/) - Scons has built-in support for building D projects, thanks to Russel Winder.
 *   [button](https://jasonwhite.io/button/) - A universal build system to build your software at the push of a button.
-*   [wild (⭐6)](https://github.com/Vild/Wild) - Wild build system, used to build the [PowerNex (⭐506)](https://github.com/PowerNex/PowerNex) kernel
+*   [wild (⭐6)](https://github.com/Vild/Wild) - Wild build system, used to build the [PowerNex (⭐507)](https://github.com/PowerNex/PowerNex) kernel
 
 ### IDEs & Editors / Status page
 
 *   [IntelliJ D Language](https://intellij-dlanguage.github.io/) - Support for the D programming language within IntelliJ IDEA.
 *   [Dexed](https://gitlab.com/basile.b/dexed) - IDE for the D programming language, its compilers, tools and libraries.
 *   [code-d](https://marketplace.visualstudio.com/items?itemName=webfreak.code-d) <sup>\[[open-vsx](https://open-vsx.org/extension/webfreak/code-d)]</sup> - Visual Studio Code extension using serve-d
-*   [DCD (⭐365)](https://github.com/dlang-community/DCD) - Independent auto-complete program for the D programming language. Could be used with editors like vim, emacs, sublime text, textadept, and zeus. See [editors support (⭐365)](https://github.com/dlang-community/DCD/wiki/IDEs-and-Editors-with-DCD-support).
-*   [serve-d (⭐272)](https://github.com/Pure-D/serve-d) - Language Server Protocol (LSP) implementation for D. Adds modern IDE features to any editor with LSP support (VSCode, Atom, Vim/Neovim and others)
+*   [DCD (⭐369)](https://github.com/dlang-community/DCD) - Independent auto-complete program for the D programming language. Could be used with editors like vim, emacs, sublime text, textadept, and zeus. See [editors support (⭐369)](https://github.com/dlang-community/DCD/wiki/IDEs-and-Editors-with-DCD-support).
+*   [serve-d (⭐279)](https://github.com/Pure-D/serve-d) - Language Server Protocol (LSP) implementation for D. Adds modern IDE features to any editor with LSP support (VSCode, Atom, Vim/Neovim and others)
 
 ### Lexers, Parsers & Generators / Status page
 
@@ -531,8 +541,8 @@
 
 ### Operating Systems / Status page
 
-*   [PowerNex (⭐506)](https://github.com/PowerNex/PowerNex) - A kernel written in D
-*   [Trinix (⭐109)](https://github.com/Rikarin/Trinix) - Hybrid operating system for x64 PC written in D
+*   [PowerNex (⭐507)](https://github.com/PowerNex/PowerNex) - A kernel written in D
+*   [Trinix (⭐108)](https://github.com/Rikarin/Trinix) - Hybrid operating system for x64 PC written in D
 
 ### Bare Metal / Kernel Development / Status page
 
@@ -543,7 +553,7 @@
 
 ### General Containers / Status page
 
-*   [EMSI containers (⭐111)](https://github.com/dlang-community/containers) - Containers that do not use the GC
+*   [EMSI containers (⭐110)](https://github.com/dlang-community/containers) - Containers that do not use the GC
 
 ### Web Frameworks / Status page
 
@@ -562,7 +572,7 @@
 
 ### CLI Libraries / Status page
 
-*   [commandr (⭐45)](https://github.com/robik/commandr) - A modern, powerful command line argument parser.
+*   [commandr (⭐46)](https://github.com/robik/commandr) - A modern, powerful command line argument parser.
 *   [d-colorize](https://code.dlang.org/packages/colorize) - A port of the ruby library [colorize (⭐1.3k)](https://github.com/fazibear/colorize). It add some methods to set color, background color and text effect on console easier using ANSI escape sequences.
 
 ### GUI Libraries / Status page
@@ -611,8 +621,8 @@
 
 ### Dev Tools / Status page
 
-*   [D-Scanner (⭐258)](https://github.com/dlang-community/D-Scanner) - Swiss-army knife for D source code (linting, static analysis, D code parsing, etc.)
-*   [dfmt (⭐221)](https://github.com/dlang-community/dfmt) - formatter for D source code
+*   [D-Scanner (⭐260)](https://github.com/dlang-community/D-Scanner) - Swiss-army knife for D source code (linting, static analysis, D code parsing, etc.)
+*   [dfmt (⭐224)](https://github.com/dlang-community/dfmt) - formatter for D source code
 
 ### IDEs & Editors / Status page
 
@@ -633,9 +643,9 @@
 *   [hunt (⭐98)](https://github.com/huntlabs/hunt) - A refined core library for D programming language. The module has concurrency / collection / event / io / logging / text / serialize and more.
 *   [hunt-time (⭐2)](https://github.com/huntlabs/hunt-time) - A time library and similar to Joda-time and Java.time api.
 *   [hunt-validation (⭐3)](https://github.com/huntlabs/hunt-validation) - A data validation library for DLang based on hunt library.
-*   [hunt-net (⭐20)](https://github.com/huntlabs/hunt-net) - High-performance network library for D programming language, event-driven asynchonous implemention(IOCP / kqueue / epoll).
+*   [hunt-net (⭐19)](https://github.com/huntlabs/hunt-net) - High-performance network library for D programming language, event-driven asynchonous implemention(IOCP / kqueue / epoll).
 *   [hunt-http (⭐31)](https://github.com/huntlabs/hunt-http) - HTTP/1 and HTTP/2 protocol library for D.
-*   [Hunt Framework (⭐301)](https://github.com/huntlabs/hunt-framework/) - Hunt is a high-level D Programming Language Web framework that encourages rapid development and clean, pragmatic design. It lets you build high-performance Web applications quickly and easily.
+*   [Hunt Framework (⭐302)](https://github.com/huntlabs/hunt-framework/) - Hunt is a high-level D Programming Language Web framework that encourages rapid development and clean, pragmatic design. It lets you build high-performance Web applications quickly and easily.
 *   [grpc (⭐45)](https://github.com/huntlabs/grpc-dlang) - Grpc for D programming language, hunt-http library based.
 *   [kissrpc (⭐41)](https://github.com/huntlabs/kissrpc) - Fast and light, flatbuffers based rpc framework.
 *   [hunt-gossip (⭐0)](https://github.com/huntlabs/hunt-gossip) - A Apache V2 gossip protocol implementation for D programming language.
@@ -679,15 +689,15 @@
 
 ### Parallel Computing / Status page
 
-*   [DCompute (⭐143)](https://github.com/libmir/dcompute) - [GPGPU with Native D for OpenCL and CUDA](https://blog.dlang.org/2017/07/17/dcompute-gpgpu-with-native-d-for-opencl-and-cuda/)
-*   [DerelictCUDA (⭐17)](https://github.com/DerelictOrg/DerelictCUDA) - Dynamic bindings to the CUDA library for the D Programming Language.
+*   [DCompute (⭐144)](https://github.com/libmir/dcompute) - [GPGPU with Native D for OpenCL and CUDA](https://blog.dlang.org/2017/07/17/dcompute-gpgpu-with-native-d-for-opencl-and-cuda/)
+*   [DerelictCUDA (⭐18)](https://github.com/DerelictOrg/DerelictCUDA) - Dynamic bindings to the CUDA library for the D Programming Language.
 *   [DerelictCL (⭐7)](https://github.com/DerelictOrg/DerelictCL) - Dynamic bindings to the OpenCL library for the D Programming Language.
 
 ## [Aug 26, 2017](/content/2017/08/26/README.md)
 
 ### Operating Systems / Status page
 
-*   [XOmB (⭐2)](https://github.com/xomboverlord/xomb) - An exokernel operating system written in D
+*   [XOmB (⭐4)](https://github.com/xomboverlord/xomb) - An exokernel operating system written in D
 
 ## [Aug 20, 2017](/content/2017/08/20/README.md)
 
@@ -735,11 +745,11 @@
 
 ### Build Tools / Status page
 
-*   [dub (⭐742)](https://github.com/dlang/dub) - De facto official package and build management system for D. Will be included officially soon.
+*   [dub (⭐745)](https://github.com/dlang/dub) - De facto official package and build management system for D. Will be included officially soon.
 
 ### IDEs & Editors / Status page
 
-*   [Visual D (⭐309)](https://github.com/dlang/visuald) - Visual Studio extension for the D programming language.
+*   [Visual D (⭐310)](https://github.com/dlang/visuald) - Visual Studio extension for the D programming language.
 
 ## [May 28, 2016](/content/2016/05/28/README.md)
 
@@ -756,7 +766,7 @@
 ### Image Processing / Status page
 
 *   [dlib.image (⭐231)](https://github.com/gecko0307/dlib) - image processing (8 and 16 bits per channel, floating point operations, filtering, FFT, HDRI, graphics formats support including JPEG and PNG)
-*   [color.d (⭐569)](https://github.com/adamdruppe/arsd/blob/master/color.d) + [bmp.d (⭐569)](https://github.com/adamdruppe/arsd/blob/master/bmp.d), [jpg.d (⭐569)](https://github.com/adamdruppe/arsd/blob/master/jpg.d), [png.d (⭐569)](https://github.com/adamdruppe/arsd/blob/master/png.d) - basic color struct, HSL functions and reading and writing image files
+*   [color.d (⭐571)](https://github.com/adamdruppe/arsd/blob/master/color.d) + [bmp.d (⭐571)](https://github.com/adamdruppe/arsd/blob/master/bmp.d), [jpg.d (⭐571)](https://github.com/adamdruppe/arsd/blob/master/jpg.d), [png.d (⭐571)](https://github.com/adamdruppe/arsd/blob/master/png.d) - basic color struct, HSL functions and reading and writing image files
 
 ### Logging / Language Processing
 
@@ -779,8 +789,7 @@
 ### Build Tools / Status page
 
 *   [premake (⭐3)](https://github.com/premake/premake-dlang) - Premake has built-in support for D projects
-*   [reggae (⭐190)](https://github.com/atilaneves/reggae) - meta build system in D
-*   [Makefile (⭐20)](https://github.com/bioinfornatics/MakefileForD) - Makefile template for D projects
+*   [reggae (⭐189)](https://github.com/atilaneves/reggae) - meta build system in D
 *   [cmake-d (⭐68)](https://github.com/dcarp/cmake-d) - CMake D Projects
 
 ### Data Serialization / Status page
@@ -804,7 +813,7 @@
 
 ### CLI Libraries / Status page
 
-*   [Argon (⭐16)](https://github.com/markuslaker/Argon) - A processor for command-line arguments, an alternative to Getopt, written in D.
+*   [Argon (⭐17)](https://github.com/markuslaker/Argon) - A processor for command-line arguments, an alternative to Getopt, written in D.
 
 ## [Mar 03, 2016](/content/2016/03/03/README.md)
 
@@ -823,7 +832,7 @@
 
 ### GUI Libraries / Status page
 
-*   [DLangUI (⭐870)](https://github.com/buggins/dlangui) - Cross Platform GUI for D programming language. My personal favorite, because it is written in D(not a binding), and is cross platform. DLangUI also has a good showcase in the IDE [DLangIDE (⭐493)](https://github.com/buggins/dlangide).
+*   [DLangUI (⭐873)](https://github.com/buggins/dlangui) - Cross Platform GUI for D programming language. My personal favorite, because it is written in D(not a binding), and is cross platform. DLangUI also has a good showcase in the IDE [DLangIDE (⭐493)](https://github.com/buggins/dlangide).
 *   [dqml (⭐42)](https://github.com/filcuc/dqml) - Qt Qml bindings for the D programming language.
 
 ### Games / Status page
@@ -863,7 +872,7 @@
 
 ### Preprocesors / Status page
 
-*   [warp (⭐529)](https://github.com/facebookarchive/warp) - A fast preprocessor for C and C++ used in Facebook infrastructure. Written by Walter Bright.
+*   [warp (⭐528)](https://github.com/facebookarchive/warp) - A fast preprocessor for C and C++ used in Facebook infrastructure. Written by Walter Bright.
 
 ### Database Clients / Status page
 
@@ -873,7 +882,7 @@
 
 ### Programming Languages / Status page
 
-*   [higgs (⭐881)](https://github.com/higgsjs/Higgs) - Higgs JavaScript Virtual Machine, implemented in D.
+*   [higgs (⭐885)](https://github.com/higgsjs/Higgs) - Higgs JavaScript Virtual Machine, implemented in D.
 
 ## [Aug 03, 2015](/content/2015/08/03/README.md)
 
@@ -896,7 +905,7 @@
 
 ### Web Frameworks / Status page
 
-*   [libasync (⭐148)](https://github.com/etcimon/libasync) - Cross-platform event loop library of asynchronous objects
+*   [libasync (⭐147)](https://github.com/etcimon/libasync) - Cross-platform event loop library of asynchronous objects
 *   [libhttp2 (⭐35)](https://github.com/etcimon/libhttp2) - HTTP/2 library in D, translated from nghttp2
 
 ## [Apr 10, 2015](/content/2015/04/10/README.md)
@@ -909,11 +918,11 @@
 
 ### CLI Libraries / Status page
 
-*   [terminal.d (⭐569)](https://github.com/adamdruppe/arsd/blob/master/terminal.d) - Part of Adam Ruppe's [arsd (⭐569)](https://github.com/adamdruppe/arsd) library supporting cursor and color manipulation on the console.
+*   [terminal.d (⭐571)](https://github.com/adamdruppe/arsd/blob/master/terminal.d) - Part of Adam Ruppe's [arsd (⭐571)](https://github.com/adamdruppe/arsd) library supporting cursor and color manipulation on the console.
 
 ### Image Processing / Status page
 
-*   [ArmageddonEngine (⭐177)](https://github.com/CyberShadow/ae/tree/master/utils/graphics) - Vladimir Panteleev's ae library has a package for image processing in functional style, which is described in the article [Functional Image Processing in D](https://blog.cy.md/2014/03/21/functional-image-processing-in-d/).
+*   [ArmageddonEngine (⭐176)](https://github.com/CyberShadow/ae/tree/master/utils/graphics) - Vladimir Panteleev's ae library has a package for image processing in functional style, which is described in the article [Functional Image Processing in D](https://blog.cy.md/2014/03/21/functional-image-processing-in-d/).
 
 ## [Aug 08, 2014](/content/2014/08/08/README.md)
 
@@ -931,7 +940,7 @@
 
 ### Tutorials / Status page
 
-*   [D Template Tutorial (⭐234)](https://github.com/PhilippeSigaud/D-templates-tutorial) - A tutorial dedicated to D Templates. Very good explanation about templates. Has pdf version. by Philippe Sigaud.
+*   [D Template Tutorial (⭐233)](https://github.com/PhilippeSigaud/D-templates-tutorial) - A tutorial dedicated to D Templates. Very good explanation about templates. Has pdf version. by Philippe Sigaud.
 
 ### Blogs / Status page
 
@@ -941,7 +950,7 @@
 
 ### Organizations / Status page
 
-*   [Circular Studios](https://github.com/Circular-Studios) - We are a group of game developers at Rochester Institute of Technology building games and game tech. Hosts [Dash (⭐425)](https://github.com/Circular-Studios/Dash), a 3D game engine written in D, and other related libs.
+*   [Circular Studios](https://github.com/Circular-Studios) - We are a group of game developers at Rochester Institute of Technology building games and game tech. Hosts [Dash (⭐422)](https://github.com/Circular-Studios/Dash), a 3D game engine written in D, and other related libs.
 
 ## [Jul 18, 2014](/content/2014/07/18/README.md)
 
@@ -952,15 +961,15 @@
 
 ### Database Clients / Status page
 
-*   [arsd (⭐569)](https://github.com/adamdruppe/arsd) - Adam D. Ruppe's library; in addition to a Web backend, it also has support for database access with database.d, sqlite.d, mysql.d and postgres.d.
+*   [arsd (⭐571)](https://github.com/adamdruppe/arsd) - Adam D. Ruppe's library; in addition to a Web backend, it also has support for database access with database.d, sqlite.d, mysql.d and postgres.d.
 *   [hibernated (⭐84)](https://github.com/buggins/hibernated) - HibernateD is an ORM for D (similar to [Hibernate](https://hibernate.org/)).
 *   [ddb (⭐37)](https://github.com/pszturmaj/ddb) - Database access for D2. Currently only supports PostgreSQL.
-*   [ddbc (⭐81)](https://github.com/buggins/ddbc) - DDBC is a DB Connector for D language (similar to JDBC). HibernateD (see below) uses ddbc for database abstraction.
-*   [dvorm (⭐17)](https://github.com/rikkimax/Dvorm) - An ORM for D with Vibe support. Works with vibe.d and mysql-d, giving it the ability to access MongoDB and MySQL.
+*   [ddbc (⭐82)](https://github.com/buggins/ddbc) - DDBC is a DB Connector for D language (similar to JDBC). HibernateD (see below) uses ddbc for database abstraction.
+*   [dvorm (⭐16)](https://github.com/rikkimax/Dvorm) - An ORM for D with Vibe support. Works with vibe.d and mysql-d, giving it the ability to access MongoDB and MySQL.
 
 ### GUI Libraries / Status page
 
-*   [GtkD (⭐327)](https://github.com/gtkd-developers/GtkD) - GtkD is a D binding and OO wrapper of GTK+. GtkD is actively maintained and is currently the most stable GUI lib for D.
+*   [GtkD (⭐326)](https://github.com/gtkd-developers/GtkD) - GtkD is a D binding and OO wrapper of GTK+. GtkD is actively maintained and is currently the most stable GUI lib for D.
 *   [tkD (⭐117)](https://github.com/nomad-software/tkd) - GUI toolkit for the D programming language based on Tcl/Tk.
 
 ## [Jul 08, 2014](/content/2014/07/08/README.md)
