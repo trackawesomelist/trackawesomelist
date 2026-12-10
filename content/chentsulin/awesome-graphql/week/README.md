@@ -12,6 +12,10 @@ Awesome list of GraphQL
 
 *   [Clean GraphQL API (⭐14)](https://github.com/LeanMeanCleanApps/CleanGraphQLApi) - A `dotnet new` template for a Hot Chocolate GraphQL API on .NET 10 with Clean Architecture solution structure.
 
+### Tools - Docs / React
+
+*   [SelfDocHub](https://selfdochub.com) - Self-hosted portal that publishes GraphQL schemas (SDL or introspection) together with OpenAPI, AsyncAPI and OpenRPC specifications, with version history and a change log.
+
 ## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
 
 ### Java / React

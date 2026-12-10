@@ -6,6 +6,12 @@ Awesome list of GraphQL
 
 [ Daily / [Weekly](/content/chentsulin/awesome-graphql/week/README.md) / [Overview](/content/chentsulin/awesome-graphql/readme/README.md) ]
 
+## [Dec 10, 2026](/content/2026/12/10/README.md)
+
+### Tools - Docs / React
+
+*   [SelfDocHub](https://selfdochub.com) - Self-hosted portal that publishes GraphQL schemas (SDL or introspection) together with OpenAPI, AsyncAPI and OpenRPC specifications, with version history and a change log.
+
 ## [Dec 09, 2026](/content/2026/12/09/README.md)
 
 ### .NET Examples / React

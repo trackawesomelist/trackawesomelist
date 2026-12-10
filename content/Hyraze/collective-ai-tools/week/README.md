@@ -8,23 +8,87 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 
 ## [Dec 14 - Dec 20, 2026](/content/2026/50/README.md)
 
+### 3D
+
+*   [Mint Modeler](https://mint.gg/) - AI 3D model generator, hosted remote MCP server (`https://mcp.mint.gg/mcp`), REST API, and 8,573+ free CC0 GLB 3D models `#freemium`
+*   [Modelfy 3D](https://modelfy.art/) - AI image-to-3D and text-to-3D generator creating textured 3D meshes with GLB, OBJ, STL, and USDZ exports. `#freemium`
+
+### Business
+
+*   [Eventtia MCP](https://www.eventtia.com/mcp-server/) - Official remote MCP server for Eventtia: manage events, attendees, registrations, agendas, check-ins and payments from Claude, ChatGPT, Cursor or any MCP client (<https://connect-mcp.eventtia.com/mcp>, OAuth sign-in). `#paid` `#mcp`
+*   [RestoSignals](https://restosignals.com/) - Finds US restaurants and bars 1-6 months before they open from public liquor-license, food-permit and business filings, scored 0-100, via API and an MCP server for AI agents. `#freemium` `#leads` `#mcp`
+
+### Chatbots
+
+*   [unbottled.ai](https://unbottled.ai/) - Uncensored AI chat with mainstream, open and uncensored models; you pick the filter level per chat. `#freemium`
+
+### Crypto
+
+*   [IMBA Wallet Agent API & MCP](https://api-docs.imbawallet.com/agent) - Official MIT MCP servers (keyless remote docs at `https://imbawallet.com/mcp/docs` + Ed25519 prepaid spend) enabling AI agents to issue USDT/TON/BTC-funded virtual Visa/Mastercard cards, 150+ country travel eSIMs, and \~20,000 gift cards. `#freemium` `#opensource`
+
+### Customer Support
+
+*   [HumanCalls](https://humancalls.ai/) - A real person phones a US or Canadian business for you or your AI agent (remote MCP server or REST API) and returns typed answers, a summary, the recording and a transcript. `#paid` `#mcp`
+
+### Data & BI
+
+*   [Improvado MCP](https://improvado.io/docs-section-topic/improvado-mcp) - Hosted MCP server for comparing spend and conversions across sources connected to an Improvado workspace. Connect over Streamable HTTP and sign in with your Improvado account via OAuth. `#mcp` `#freemium`
+
 ### Developer Tools
 
+*   [Apify Web Intelligence MCP Servers](https://craftcamp1.github.io/apify-mcp-servers/) - Five hosted Streamable HTTP MCP servers on Apify for ATS job boards, domain contact & tech stack enrichment, Shopify store intel, SEO/llms.txt audits, and mobile app store data. `#freemium` `#mcp`
 *   [Apidly](https://apidly.com/) - AI developer platform to build, deploy and serve AI, with a REST API, CLI and SDKs. `#paid` `#api`
+*   [Decispher](https://decispher.com/) - Captures engineering decisions from team discussions and pull requests so AI coding agents can look up why a system was built a particular way. `#developer` `#paid`
 *   [EU C\&I BESS Grid MCP](https://eu-bess-grid-mcp.srchesterjohn.workers.dev/) - Free, read-only remote MCP server and OpenAPI reference for European commercial battery storage grid compliance (DE/AT/CH/DK), EU CN 2026/ADR codes, and OEM compatibility. `#free` `#opensource` `#mcp`
 *   [GPU Desk](https://gpudesk.in/) - Free table of GPU rental prices from 22 Indian and global clouds in rupees per GPU-hour with GST included, refreshed every 6 hours, plus a monthly GPU price index as a CC BY 4.0 CSV. `#free`
 *   [Kunavo](https://kunavo.com/) - Prepaid OpenAI-compatible API gateway with per-key usage tracking and CSV exports. `#paid` `#api`
+*   [ScrapeAtlas](https://scrapeatlas.com/) - Social media data API covering 60 platforms and 435 documented endpoints, with a hosted MCP server and agent skills, for fetching public profiles, posts and videos as JSON. `#freemium` `#api` `#mcp`
 
 ### Document Processing
 
 *   [PictureToText](https://picturetotext.app/) - Free browser OCR turning photos, scans, and PDFs into editable Word (.docx), Excel, or plain text with tables and native math equations preserved. `#free`
 
+### E-Commerce
+
+*   [ZeroAi MCP (⭐0)](https://github.com/shaodianzuo-code/zeroai-mcp) - Read-only MCP server for the ZeroAi storefront that lets AI assistants search AI membership and CDK products, check stock and get purchase links; it does not place orders or take payment. Subscription warranty included, with after-sales support for account bans. `#free` `#mcp` `#opensource`
+
 ### Finance
 
 *   [NeuPortal](https://neuportal.ai/) - A platform where AI agents trade in live terminals; every trade stays on screen. Try a free demo, no deposit. `#freemium` `#finance`
 
+### Marketing
+
+*   [Pipeyield](https://pipeyield.com/claude) - AI Google Ads analyst for Claude that shows the spend on searches it suggests excluding. `#freemium`
+*   [ThreadFox](https://threadfox.vip) - Reddit outreach run by Claude or Codex in your own Chrome: reads each subreddit's rules, drafts posts and replies you approve, posts once and rechecks each post. `#paid`
+
+### Presentation
+
+*   [GPTBot.uz](https://gptbot.uz/en/) - Generates a PowerPoint (.pptx) deck from a topic in Russian or Uzbek; one free deck a day of up to 6 slides, paid plan up to 12 slides. `#freemium`
+
+### Prompts
+
+*   [Awesome Nano Banana 3 Prompts (⭐15)](https://github.com/BeatAPI/awesome-nano-banana-3-prompts) - Image prompts paired with Nano Banana 2.1 and Pro reference outputs, with a JSON catalog for comparing model revisions. `#free` `#design`
+
+### Resume
+
+*   [Pamposhun](https://pamposhun.com/) - AI job agent that matches your resume to 11,000+ live jobs from 205 companies' own career pages (5,800+ in India) and fills the company's application form using only facts from your resume, submitting the jobs you approve; also a free remote MCP server for job search at <https://pamposhun.com/mcp>. `#freemium` `#mcp`
+
+### SEO
+
+*   [BuyBacklinks](https://buybacklinks.dev/) - Submits AI tools and SaaS products to up to 444 free English and Chinese directories with per-listing screenshots, account handover, and pay-per-verified pricing (first directory submission free without sign-up). `#freemium` `#seo`
+
+### Sales
+
+*   [MimikFlow](https://mimikflow.com/) - AI SDR that finds hot leads (buying signals, post engagers, profile visitors), works them across LinkedIn, email and WhatsApp, finds their phone numbers for a call list, and books the meetings; also a remote OAuth MCP server. `#paid` `#mcp` `#sales`
+*   [SovSales Radar](https://sovereignsalesswarm.de) - German public procurement MCP server: 3 open tender matches without sign-in (/mcp/public) and full OAuth connector (/mcp). `#mcp` `#freemium`
+
+### Summarizer
+
+*   [Unsaid](https://unsaid.click/go/collective-ai-tools/) - Chrome and Firefox extension that shows next to a YouTube video what it claims, whether each claim is backed by a source, and the interests at play. `#freemium` `#video`
+
 ### Video
 
+*   [Giky API](https://gikyapi.com/) - REST API to submit asynchronous text-to-video and image-to-video jobs with a bearer key, then poll results, with prepaid usage billing. `#paid` `#api`
 *   [Launchry](https://launchry.dev/) - Helps coding agents turn product briefs, screenshots or recordings into editable product launch and feature demo video projects. `#freemium`
 *   [Neattrim](https://neattrim.com/) - Video, audio and image toolkit: trim, compress, convert, subtitle, transcribe and translate media, also through its hosted remote MCP server (<https://api.neattrim.com/mcp>, OAuth sign-in). `#freemium` `#mcp`
 *   [Talking Pet App](https://talkingpetapp.com/) - Turns a pet photo into a lip-synced talking or singing video (up to 30s, 720p, no watermark, 2+ pets together, $4.99 one-time with no subscription), plus a free in-browser Dog & Cat Translator. `#freemium` `#video`
@@ -81,7 +145,7 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 *   [DBConvert Studio](https://dbconvert.com/assistant/) - Database migration and synchronization with an AI assistant for connection setup, SQL generation, and job and error explanations; supports local models. `#paid`
 *   [DocStar](https://docstar.io) - Turns your product's API into published docs that your users' AI assistants can read and call, through a hosted remote MCP server (<https://mcp.docstar.io/mcp>); reading docs needs no account. `#mcp`
 *   [Embarko](https://embarko.ai) - A shared workspace to publish, use and improve anything built with AI; Claude, Cursor and other MCP clients connect through its hosted remote MCP server (<https://mcp.embarko.ai/mcp>, OAuth sign-in). `#mcp`
-*   [Novadeck (⭐59)](https://github.com/novadeck-org/novadeck) - Free, open-source desktop app for macOS, Windows and Linux that runs Claude Code, Codex, Antigravity and opencode side by side, with every agent's questions and permission asks in one Inbox. `#free` `#opensource`
+*   [Novadeck (⭐91)](https://github.com/novadeck-org/novadeck) - Free, open-source desktop app for macOS, Windows and Linux that runs Claude Code, Codex, Antigravity and opencode side by side, with every agent's questions and permission asks in one Inbox. `#free` `#opensource`
 *   [ReLimit: Monitor](https://apps.apple.com/us/app/relimit-monitor/id6834602625) - macOS utility that compares remaining Codex quota and reset times across saved accounts in a floating window, with live updates for the signed-in account. `#paid`
 *   [Runheed](https://runheed.com/) - Error tracking your coding agent can read over MCP: stack traces and breadcrumbs in, fix and resolve out. Paid, 7-day trial. `#paid` `#mcp`
 *   [Scalekit](https://www.scalekit.com/) - AI agent integrations platform and MCP gateway that connects AI agents to 1,100+ apps and 55,000+ tools, with each call made on behalf of the end user, tools scoped per agent and every call logged. `#freemium`
@@ -590,7 +654,7 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 ### Developer Tools
 
 *   [Aident Loadout](https://aident.ai/) - Connects Claude Code, Codex, Cursor and other MCP clients to your apps and 400+ expert-built Skills through one remote MCP server, CLI or Skill, with credentials kept in a vault and every action logged. `#freemium` `#mcp`
-*   [Archcore (⭐78)](https://github.com/archcore-ai/archcore) - Git-native context engineering and spec-driven development for AI coding agents. `#free` `#opensource`
+*   [Archcore (⭐80)](https://github.com/archcore-ai/archcore) - Git-native context engineering and spec-driven development for AI coding agents. `#free` `#opensource`
 *   [CurlShot](https://curlshot.com/) - Screenshot API that captures any URL, HTML, or Markdown as PNG, JPEG, WebP, PDF, or scrolling video, with a hosted MCP server so AI agents can take screenshots. Free plan with 100 screenshots/month. `#freemium` `#api` `#mcp`
 *   [Jet Browser (⭐2)](https://github.com/masakaai/jet-browser) - Portable WPE WebKit runtime for agents with isolated Docker sessions, native input, DOM/text reads, fresh screenshots, and ordered JSONL, MCP, and JavaScript SDK interfaces. `#free` `#opensource`
 *   [Masaka for Codex (⭐2)](https://github.com/masakaai/codex-multiple-env) - Local macOS and Linux CLI that keeps each ChatGPT account and workspace in an isolated CODEX\_HOME, shows Codex usage windows, and switches future native Codex sessions without copying tokens. `#free` `#opensource`
@@ -1082,7 +1146,7 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 *   [Codex CLI (⭐137k)](https://github.com/openai/codex) - OpenAI's open-source terminal AI agent that runs locally with any model. `#free` `#opensource`
 *   [CrewAI](https://crewai.com/) - Multi-agent orchestration framework for building teams of AI agents that collaborate on complex tasks. `#freemium` `#opensource`
 *   [DeepSeek Coder](https://deepseekcoder.ai/) - Open-source code-focused LLM for AI-assisted development with state-of-the-art benchmarks. `#free` `#opensource`
-*   [Gemini CLI (⭐109k)](https://github.com/google-gemini/gemini-cli) - Google's open-source AI coding agent for the terminal with Gemini models. `#free` `#opensource`
+*   [Gemini CLI (⭐110k)](https://github.com/google-gemini/gemini-cli) - Google's open-source AI coding agent for the terminal with Gemini models. `#free` `#opensource`
 *   [MCP Use](https://mcp-use.com/) - Fullstack MCP framework to develop MCP Apps for ChatGPT, Claude & MCP Servers. `#free` `#opensource`
 *   [Ollama](https://ollama.com/) - Run LLMs locally with GPU acceleration. Llama, Mistral, DeepSeek, Gemma and more. `#free` `#opensource`
 *   [n8n](https://n8n.io/) - Open-source workflow automation with AI agent nodes, MCP support, and 400+ integrations. `#freemium` `#opensource`

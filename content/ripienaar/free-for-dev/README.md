@@ -6,6 +6,12 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 [ Daily / [Weekly](/content/ripienaar/free-for-dev/week/README.md) / [Overview](/content/ripienaar/free-for-dev/readme/README.md) ]
 
+## [Dec 10, 2026](/content/2026/12/10/README.md)
+
+### APIs, Data, and ML
+
+*   [Revecto](https://revecto.dev) - HTML to PDF API. Includes 500 PDFs/month, 2 templates.
+
 ## [Dec 08, 2026](/content/2026/12/08/README.md)
 
 ### APIs, Data, and ML
@@ -469,7 +475,7 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 ### Generative AI
 
-*   [evalship](https://evalship.com) - Tests, monitors and optimizes every AI call your product makes, and notifies you when one fails. Free for 1 private repo for 2 users, 5,000 events a month, 30 days of history. Free for public repos.
+*   [evalship](https://evalship.com) - Catches issues in your AI prompts and responses: simple monitoring and evals for shipping AI-powered features daily. Free for 1 private repo for 2 users, 250,000 events a month, 30 days of history. Free for public repos.
 
 ### PaaS
 

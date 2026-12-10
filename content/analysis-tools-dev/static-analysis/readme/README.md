@@ -511,7 +511,7 @@ Also check out the sister project, [awesome-dynamic-analysis (⭐1.1k)](https://
 
 *   [test](https://pkg.go.dev/testing) — Show location of test failures from the stdlib testing module.
 
-*   [unconvert (⭐389)](https://github.com/mdempsky/unconvert) — Detect redundant type conversions.
+*   [unconvert (⭐391)](https://github.com/mdempsky/unconvert) — Detect redundant type conversions.
 
 *   [unparam (⭐579)](https://github.com/mvdan/unparam) — Find unused function parameters.
 
@@ -1607,6 +1607,8 @@ Also check out the sister project, [awesome-dynamic-analysis (⭐1.1k)](https://
     Automatically fixes 50+ issues including accessibility violations, hydration errors,
     React 19/Next.js 16 migrations, and configuration updates. Features 5-step fail-safe
     orchestration to ensure zero breaking changes. Specialized for React, Next.js, and TypeScript projects.
+
+*   [Nyx](https://getnyx.io) — A local-first security scanner for Python, JavaScript, TypeScript, Go, Java, PHP, Ruby and Rust, with C and C++ in preview. It follows untrusted data across files and functions to find issues such as SQL injection and missing ownership checks, and can confirm eligible findings by running them in a sandbox. Review findings in a local browser UI, or export JSON or SARIF for CI. No cloud or account needed.
 
 *   [oclint](http://oclint.org) — A static source code analysis tool to improve quality and reduce defects for C, C++ and Objective-C.
 

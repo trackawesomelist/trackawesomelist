@@ -6,6 +6,12 @@
 
 [ [Daily](/content/analysis-tools-dev/static-analysis/README.md) / Weekly / [Overview](/content/analysis-tools-dev/static-analysis/readme/README.md) ]
 
+## [Dec 14 - Dec 20, 2026](/content/2026/50/README.md)
+
+### Multiple languages / [Other](#other-1)
+
+*   [Nyx](https://getnyx.io) — A local-first security scanner for Python, JavaScript, TypeScript, Go, Java, PHP, Ruby and Rust, with C and C++ in preview. It follows untrusted data across files and functions to find issues such as SQL injection and missing ownership checks, and can confirm eligible findings by running them in a sandbox. Review findings in a local browser UI, or export JSON or SARIF for CI. No cloud or account needed.
+
 ## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
 
 ### Programming Languages / [Other](#other-1)
@@ -185,7 +191,7 @@
 *   **effective\_dart** :warning: — Linter rules corresponding to the guidelines in Effective Dart
 *   **sobelow** :warning: — Security-focused static analysis for the Phoenix Framework.
 *   **Primitive Erlang Security Tool (PEST)** :warning: — A tool to do a basic scan of Erlang source code and report any function calls that may cause Erlang source code to be insecure.
-*   [unconvert (⭐389)](https://github.com/mdempsky/unconvert) — Detect redundant type conversions.
+*   [unconvert (⭐391)](https://github.com/mdempsky/unconvert) — Detect redundant type conversions.
 *   **deadcode** :warning: — Finds unused code.
 *   **dogsled** :warning: — Finds assignments/declarations with too many blank identifiers.
 *   **golint** :warning: — Prints out coding style mistakes in Go source code.
