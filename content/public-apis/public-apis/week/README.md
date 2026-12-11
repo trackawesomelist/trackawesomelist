@@ -6,6 +6,415 @@ A collective list of free APIs
 
 [ [Daily](/content/public-apis/public-apis/README.md) / Weekly / [Overview](/content/public-apis/public-apis/readme/README.md) ]
 
+## [Dec 14 - Dec 20, 2026](/content/2026/50/README.md)
+
+### APILayer APIs
+
+- Name: [CrowdWisdom Trading](https://www.crowdwisdomtrading.com/x402)
+
+  Description: Crowd sentiment score (-100 to +100) and pro trader count for stocks, ETFs, crypto, futures and FX
+
+  Auth: No
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/com.crowdwisdomtrading.api/crowd-wisdom-trading)
+
+
+- Name: [ipvolt Proxy Toolkit (⭐0)](https://github.com/ipvolt/proxy-toolkit-mcp)
+
+  Description: Search proxy guides, generate tested client configs and diagnose proxy errors, no account needed
+
+  Auth: No
+
+  Transport: `stdio`, `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/servers/ipvolt/proxy-toolkit-mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.ipvolt/proxy-toolkit)
+
+
+- Name: [KWeather](https://api.kweather.co.kr/guides/weather-mcp)
+
+  Description: Korean neighborhood weather, fine dust, warnings and world/model forecasts
+
+  Auth: `apiKey`
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/kr.co.kweather.api/weather) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=kr.co.kweather.api)
+
+
+- Name: [Scigantic](https://scigantic.com/blog/scigantic-mcp-server)
+
+  Description: Search 8,000+ public scientific datasets, read schema cards and loading code, query patent chemistry
+
+  Auth: No
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/com.scigantic/mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.scigantic/mcp)
+
+
+
+### Anime
+
+- API: [AniBG](https://anibg.com/developers/)
+
+  Description: Anime background images without characters, searchable by place and time of day
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [One Piece](https://www.onepieceapi.com/documentation)
+
+  Description: One Piece characters, devil fruits, bounties, ships, islands and crews, with an OpenAPI spec
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Art & Design
+
+- API: [favicons (⭐183)](https://github.com/peleda-app/favicons/blob/main/docs/API.md)
+
+  Description: Any website's icon as a sandboxed 128x128 SVG with light/dark theme colors, plus 17 icon packs
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Books
+
+- API: [Al Montaka](https://content.mofeed.org/Api/api-documentation)
+
+  Description: Islamic research content, subject categories, metadata, and filters
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
+
+- API: [Bayan Al-Islam](https://www.byenah.com/swagger/index.html)
+
+  Description: Multilingual educational content and resources about Islam
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
+
+- API: [IslamHouse](https://developers.islamhouse.com/)
+
+  Description: Multilingual Islamic books, articles, fatwas, audio, and video
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Business
+
+- API: [Govseer](https://govseer.com/docs/api)
+
+  Description: EU CLP hazard label elements from a safety data sheet PDF, in the 24 official EU languages
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+- API: [Kontoros](https://www.kontoros.lt/api)
+
+  Description: Lithuanian company register: search by name or code, VAT codes, addresses, employees, financials
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Calendar
+
+- API: [Markets Open](https://marketsopen.today/datasets)
+
+  Description: Trading days, holidays and half days for 24 markets incl. China futures and Stock Connect
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Cryptocurrency
+
+- API: [ChainK9](https://api.chaink9.com)
+
+  Description: Honeypot and hidden-tax checks for BSC, Ethereum, Base and Arc tokens; free verdict endpoint, no key
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [Crypto Cycle Index](https://cryptocycleindex.com/data/)
+
+  Description: Daily Bitcoin market-cycle index (0–100) with phase history and Hash Ribbons series, CSV/JSON
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Development
+
+- API: [base64hub](https://base64hub.com/docs/api/)
+
+  Description: Encode, decode and validate Base64, standard and URL-safe, with no key and no sign-up
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [RemoteDraw](https://remotedraw.com/docs/api)
+
+  Description: Turn a phone into a drawing pad for another screen via QR; strokes stream into your app. Free tier
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+
+### Documents & Productivity
+
+- API: [DocMint](https://docmint.app.mintapis.com/docs)
+
+  Description: Fill Word, Excel and PowerPoint templates from JSON and get the Office file or a PDF back; free tier
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+
+### Email
+
+- API: [Transmitly](https://transmitly.io/docs/api-reference)
+
+  Description: Transactional email API and SMTP relay with inbound inboxes and delivery states
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
+
+
+### Entertainment
+
+- API: [GiggleTime](https://www.giggletime.app/en/widget)
+
+  Description: Family-friendly joke of the day in 26 languages, with translated labels
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Events
+
+- API: [Sabaki Dance](https://sabaki.dance/developers)
+
+  Description: Salsa, bachata and kizomba parties, workshops and festivals in Europe and worldwide
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Geocoding
+
+- API: [Geocoding Info](https://geocoding.info/geocoding-api.aspx)
+
+  Description: Forward and reverse geocoding based on OpenStreetMap data
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+
+### Government
+
+- API: [FreeTender](https://freetender.net/developers)
+
+  Description: Open public tenders and grants from 200+ countries as JSON Feed, RSS and ICS
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Health
+
+- API: [WIMSTA Formula Registry](https://wimsta.com/registry/)
+
+  Description: Source-verified body-composition and energy formulas (BMI, body fat, BMR) as JSON
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Open Data
+
+- API: [Palimpsest](https://www.palimpsest.info)
+
+  Description: Revision-safe China economic observations and censorship measurement datasets with keyless MCP
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
+
+
+### Test Data
+
+- API: [Hello World](https://vorodev.com/api/helloworld)
+
+  Description: Multi-language "Hello World" greetings in JSON with typographic variants
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Tracking
+
+- API: [ShipmentTracking](https://shipmenttrackingapi.com/docs)
+
+  Description: Free USPS, UPS, FedEx and DHL package tracking, normalized to nine statuses
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Transportation
+
+- API: [Transportli](https://transportli.com/auto-transport/car-shipping-api/)
+
+  Description: Car shipping price ranges and carrier bids (price ranges need no key)
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Vehicle
+
+- API: [GetFreeCarCheck](https://getfreecarcheck.co.uk/developers/docs)
+
+  Description: UK car reliability, MOT faults, mileage norms, recalls and CO2 by model from DVSA MOT tests
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Video
+
+- API: [Vertov](https://vertov.app/docs/api)
+
+  Description: List and upload workspace videos, get share links, and subscribe to video events
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Weather
+
+- API: [KWeather](https://api.kweather.co.kr/docs/kw-current)
+
+  Description: Korean neighborhood-level weather, forecasts, fine dust and warnings
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+
 ## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
 
 ### APILayer APIs

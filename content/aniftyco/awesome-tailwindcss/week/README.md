@@ -6,12 +6,18 @@
 
 [ [Daily](/content/aniftyco/awesome-tailwindcss/README.md) / Weekly / [Overview](/content/aniftyco/awesome-tailwindcss/readme/README.md) ]
 
+## [Dec 14 - Dec 20, 2026](/content/2026/50/README.md)
+
+### UI libraries, components & templates
+
+*   🧩 [MicroKit UI](https://microkit.co) - Copy-paste microinteractions for React and CSS, with Tailwind CSS variants.
+
 ## [Nov 02 - Nov 08, 2026](/content/2026/44/README.md)
 
 ### Tools
 
 *   🎨🌍🔧 [GradientDeck](https://gradientdeck.com) - Generators for Tailwind CSS gradients, palettes, shadows, glass effects, patterns & more.
-*   🌍🔧 [tailwind-dictionary (⭐1)](https://github.com/prosazhin/tailwind-dictionary) - Tailwind CSS theme generator from design tokens.
+*   🌍🔧 [tailwind-dictionary (⭐18)](https://github.com/prosazhin/tailwind-dictionary) - Tailwind CSS theme generator from design tokens.
 
 ## [Aug 17 - Aug 23, 2026](/content/2026/33/README.md)
 
@@ -29,7 +35,7 @@
 
 ### Plugins
 
-*   💼 [tw-fade (⭐104)](https://github.com/petekp/tw-fade) - Adds `fade-t`/`-b`/`-x`/`-y` utilities that enable scroll-aware edge fading.
+*   💼 [tw-fade (⭐120)](https://github.com/petekp/tw-fade) - Adds `fade-t`/`-b`/`-x`/`-y` utilities that enable scroll-aware edge fading.
 
 ## [Jun 15 - Jun 21, 2026](/content/2026/24/README.md)
 
@@ -41,7 +47,7 @@
 
 ### Plugins
 
-*   💼 [tailwind-hitslop (⭐11)](https://github.com/Jubstaaa/tailwind-hitslop) - Adds `hit-slop` utilities to invisibly expand touch targets, like React Native's `hitSlop`.
+*   💼 [tailwind-hitslop (⭐12)](https://github.com/Jubstaaa/tailwind-hitslop) - Adds `hit-slop` utilities to invisibly expand touch targets, like React Native's `hitSlop`.
 
 ## [Apr 20 - Apr 26, 2026](/content/2026/16/README.md)
 
@@ -85,14 +91,14 @@
 *   💙📁 [Catalyst](https://tailwindcss.com/plus/ui-kit) - Beautiful, accessible application UI kit for React.
 *   🧩 [shadcn UI](https://ui.shadcn.com) - Re-usable components built using Radix UI and Tailwind CSS.
 *   🧩 [Ripple UI](https://www.ripple-ui.com) - Clean, modern and beautiful Tailwind CSS components.
-*   🧩 [Xtend UI (⭐451)](https://github.com/xtendui/xtendui) - Tailwind CSS components with advanced interactions and animations.
-*   📚 [Date picker (⭐147)](https://github.com/themesberg/tailwind-datepicker) - Adds a datepicker component built with Tailwind CSS and vanilla JavaScript.
+*   🧩 [Xtend UI (⭐452)](https://github.com/xtendui/xtendui) - Tailwind CSS components with advanced interactions and animations.
+*   📚 [Date picker (⭐146)](https://github.com/themesberg/tailwind-datepicker) - Adds a datepicker component built with Tailwind CSS and vanilla JavaScript.
 *   📁 [Built at lightspeed](https://www.builtatlightspeed.com/) - Massive directory of 500+ Tailwind templates, starters and UI kits.
 
 ### Plugins
 
 *   💼 [Bootstrap grid (⭐189)](https://github.com/karolis-sh/tailwind-bootstrap-grid) - Generates Bootstrap's style flexbox grid system.
-*   💼 [Dot & grid backgrounds (⭐41)](https://github.com/TheNaubit/tailwind-dot-grid-backgrounds) - Adds `bg-grid` and `bg-dot` classes to add easy-to-customize grid and dot pattern backgrounds with just CSS.
+*   💼 [Dot & grid backgrounds (⭐42)](https://github.com/TheNaubit/tailwind-dot-grid-backgrounds) - Adds `bg-grid` and `bg-dot` classes to add easy-to-customize grid and dot pattern backgrounds with just CSS.
 *   💼 [px to viewport (⭐27)](https://github.com/the-lemonboy/tailwindcss-px-to-viewport) - Adds utilities to automatically convert px to vw / vh.
 
 ## [May 12 - May 18, 2025](/content/2025/19/README.md)
@@ -145,7 +151,7 @@
 
 ### UI libraries, components & templates
 
-*   📁 [Astro Template Dante (⭐519)](https://github.com/JustGoodUI/dante-astro-theme) - Tailwind CSS & Astro blog/portfolio template.
+*   📁 [Astro Template Dante (⭐526)](https://github.com/JustGoodUI/dante-astro-theme) - Tailwind CSS & Astro blog/portfolio template.
 
 ## [Dec 25 - Dec 31, 2023](/content/2023/52/README.md)
 
@@ -160,7 +166,7 @@
 
 ### Plugins
 
-*   🧩 [Debug screens (⭐672)](https://github.com/jorenvanhee/tailwindcss-debug-screens) - Adds a component that shows the currently active screen (responsive breakpoint).
+*   🧩 [Debug screens (⭐669)](https://github.com/jorenvanhee/tailwindcss-debug-screens) - Adds a component that shows the currently active screen (responsive breakpoint).
 
 ## [Oct 23 - Oct 29, 2023](/content/2023/43/README.md)
 
@@ -178,7 +184,7 @@
 
 ### UI libraries, components & templates
 
-*   📁 [Astro Template Cactus (⭐1.7k)](https://github.com/chrismwilliams/astro-theme-cactus) - Tailwind CSS Astro starter template.
+*   📁 [Astro Template Cactus (⭐1.8k)](https://github.com/chrismwilliams/astro-theme-cactus) - Tailwind CSS Astro starter template.
 
 ## [Jul 17 - Jul 23, 2023](/content/2023/29/README.md)
 
@@ -192,7 +198,7 @@
 
 ### IDE extensions
 
-*   [LSP support for Emacs (⭐223)](https://github.com/merrickluo/lsp-tailwindcss) - Provides IntelliSense in Emacs.
+*   [LSP support for Emacs (⭐224)](https://github.com/merrickluo/lsp-tailwindcss) - Provides IntelliSense in Emacs.
 
 ### Tools
 
@@ -220,7 +226,7 @@
 
 ### UI libraries, components & templates
 
-*   📁 [Admin One React (⭐589)](https://github.com/justboil/admin-one-react-tailwind) - Free React.js Tailwind CSS admin template with Next.js & TypeScript.
+*   📁 [Admin One React (⭐584)](https://github.com/justboil/admin-one-react-tailwind) - Free React.js Tailwind CSS admin template with Next.js & TypeScript.
 
 ## [Dec 27 - Jan 02, 2021](/content/2021/52/README.md)
 
@@ -244,7 +250,7 @@
 
 ### Plugins
 
-*   💼 [Scrollbar Hide (⭐314)](https://github.com/reslear/tailwind-scrollbar-hide) - Adds `scrollbar-hide` class for visual hide scrollbar.
+*   💼 [Scrollbar Hide (⭐316)](https://github.com/reslear/tailwind-scrollbar-hide) - Adds `scrollbar-hide` class for visual hide scrollbar.
 
 ## [Jan 25 - Jan 31, 2021](/content/2021/4/README.md)
 
@@ -297,14 +303,14 @@
 ### Useful links
 
 *   💙 [Website](https://tailwindcss.com) - Official Tailwind CSS website.
-*   💙 [Repository (⭐98k)](https://github.com/tailwindcss/tailwindcss) - Official Tailwind CSS repository.
+*   💙 [Repository (⭐99k)](https://github.com/tailwindcss/tailwindcss) - Official Tailwind CSS repository.
 *   💙 [Heroicons](https://heroicons.com/) - Beautiful, hand-crafted SVG icons.
 *   [Tailwind Weekly](https://tailwindweekly.com/) - Weekly newsletter about all things Tailwind CSS.
 
 ### Tools
 
 *   🎨🌍🔧 [Tailwind Color Shades](https://javisperez.github.io/tailwindcolorshades) - Color shades generator for Tailwind CSS.
-*   🔼 [RustyWind (⭐634)](https://github.com/avencera/rustywind) - CLI tool for sorting Tailwind CSS classes.
+*   🔼 [RustyWind (⭐635)](https://github.com/avencera/rustywind) - CLI tool for sorting Tailwind CSS classes.
 *   🚀 [Maizzle](https://maizzle.com/) - Framework for rapid email prototyping with Tailwind CSS.
 
 ### UI libraries, components & templates

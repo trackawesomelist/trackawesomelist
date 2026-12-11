@@ -8,10 +8,11 @@
 
 ## [Dec 14 - Dec 20, 2026](/content/2026/50/README.md)
 
-### ⏱️ Productivity (349) / ✏️ Text (17)
+### ⏱️ Productivity (353) / ✏️ Text (17)
 
 *   [DictaZero (⭐53)](https://github.com/nasadunadu/TypeZero) - Free MIT open-source native Swift/C++ AI voice dictation app with 121 ms latency, BYOK zero-subscription cloud ASR/LLM polish, and 886 MB offline SenseVoice fallback. ([Website](https://dictazero.mykkai.com/en/)) — `Swift` `C++`
 *   [Meeting Me (⭐5)](https://github.com/Zonghang-FU/Meeting-Me) - Free native Swift macOS meeting assistant with local MLX GPU and Apple Speech transcription, live bilingual captions, context-aware Q\&A, Keychain-secured credentials, and window sharing protection. — `Swift`
+*   [Native AI Coordinator (⭐5)](https://github.com/hejiaz/native-ai-coordinator) - Stop copy-pasting between your AI apps: a planner you pick hands whole sessions to ChatGPT, Claude, Gemini, Grok, Kimi, GLM, DeepSeek and coding agents, and passes results as files. No API keys. ([Website (⭐5)](https://github.com/hejiaz/native-ai-coordinator)) — `TypeScript`
 *   [Resonant (⭐49)](https://github.com/tohmsc/resonant-community) - Free, MIT open-source local voice dictation and bot-free meeting transcription for macOS with an 11-tool MCP server. ([Website](https://www.onresonant.com)) — `Swift` `Rust` `TypeScript`
 *   [Corder (⭐8)](https://github.com/halinskiy/Corder) - Meeting recorder that saves your mic and the system audio as two tracks and transcribes them on the Mac with Whisper, without a bot joining the call. ([Website](https://getcorder.com)) — `Swift`
 *   [meetily (⭐33k)](https://github.com/Zackriya-Solutions/meetily) - Privacy-first AI meeting note taker for Windows, macOS and Linux. ([Website](https://meetily.ai)) — `Rust` `TypeScript` `C++`
@@ -22,6 +23,7 @@
 *   [Laylakqor (⭐4)](https://github.com/Abbos29/laylakqor) - Snow on the desktop that settles on your windows, can follow the real weather and grows a drift as a focus timer, with a New Year garland and a snowman. — `Swift`
 *   [Flowie (⭐13)](https://github.com/wesleyel/flowie) - Keyboard-first outliner with backlinks, live mirrors and natively rendered LaTeX math, storing notes locally. ([Website](https://flowie.org/)) ([App Store](https://apps.apple.com/app/id6835913837?platform=mac)) — `Rust`
 *   [Tisty (⭐19)](https://github.com/rgdevment/Tisty) - Local-first workspace for plain Markdown notes, documents and tasks, with optional encrypted sync and a local MCP server. ([Website](https://www.tisty.app/)) — `Rust` `TypeScript`
+*   [StageDeck (⭐7)](https://github.com/srdjankotarlic/stagedeck) - Cue desk for PowerPoint and PDF at live events, with fullscreen slides and Presenter View on separate displays. ([Website](https://srdjankotarlic.github.io/stagedeck/)) — `JavaScript` `Objective-C`
 
 ### 🎨 Graphics (25) / ✏️ Text (17)
 
@@ -32,11 +34,25 @@
 
 *   [Kagan (⭐10)](https://github.com/kagan-sh/kagan) - Open-source desktop IDE for coding agents, with an isolated git worktree for every thread and the diff review in the same window. ([Website](https://kagan.sh)) — `Rust`
 
-### 🎵 Audio (130)
+### 🎧 Music (39) / ✏️ Text (17)
+
+*   [Azzurro (⭐325)](https://github.com/jzbz/azzurro) - Open-source desktop controller for BluOS audio players (Bluesound, NAD, and PSB), written in Rust with Slint. ([Website](https://azzurro.blue/)) — `Rust`
+*   [trill (⭐5)](https://github.com/junaydirfan/trill) - A lean Spotify client for the terminal that plays through Spotify's own player, with synced lyrics, album art and suggestions worked out locally. — `Rust`
+
+### 🎵 Audio (133)
 
 *   [Cog (⭐1.1k)](https://github.com/losnoco/Cog) - A free and open-source audio player for macOS and iOS. ([Website](https://cogx.org/)) — `C` `C++`
 
-### 🛠️ Utilities (484) / ✏️ Text (17)
+### 🎬 Video (64) / ✏️ Text (17)
+
+*   [Patina (⭐529)](https://github.com/jzbz/patina) - Media player powered by mpv with built-in Jellyfin and YouTube clients, written in Rust with Slint. ([Website](https://patina.video/)) — `Rust`
+*   [Plays (⭐14)](https://github.com/velocityzen/Plays) - Video and audio player for macOS and Linux that plays many files at once, side by side, each in a block of its own, with HDR and Dolby Vision, hardware decoding, streams, every kind of subtitle, and casting to Chromecast, DLNA and AirPlay. — `Rust` `Lua`
+*   [Beam (⭐7)](https://github.com/eyadsibai/beam-tv) - Menu-bar remote for LG, Samsung and Android/Google TVs: power, volume, a D-pad and touchpad, YouTube, and casting your own videos with subtitles. ([Website (⭐7)](https://github.com/eyadsibai/beam-tv)) — `Swift` `Python` `Shell`
+*   [Hongguo Drama (⭐2.9k)](https://github.com/jackotom/hongguo-drama) - Desktop client for discovering, streaming, tracking, and downloading short dramas with episode merging and multi-source playback. ([Website (⭐2.9k)](https://github.com/jackotom/hongguo-drama)) — `JavaScript`
+*   [AgentCut (⭐9)](https://github.com/AmirS2411/agentcut) - Screen recorder for AI agents that turns one take into a polished video and a step-by-step guide. ([Website (⭐9)](https://github.com/AmirS2411/agentcut)) — `Swift`
+*   [Avatar Studio (⭐3)](https://github.com/keellab-dev/avatar-studio) - Local Apple Silicon screen recorder and video editor with 60Hz auto-zoom, 3D VRM/Live2D avatars, invisible teleprompter, offline speech text editing, and AI CLI. — `Swift` `JavaScript`
+
+### 🛠️ Utilities (488) / ✏️ Text (17)
 
 *   [Sony Hub (⭐5)](https://github.com/gst537/SonyHub) - Menu bar and desktop controller for Sony wireless headphones and earbuds with ANC, hardware EQ, listening modes, and multipoint switching. ([Website](https://gst537.github.io/SonyHub/)) — `Swift` `C++`
 *   [YesPlayMusic (⭐34k)](https://github.com/qier222/YesPlayMusic) - All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support. ([Website](https://yesplaymusic.0xtangerine.com)) — `Dart` `C`
@@ -49,6 +65,7 @@
 *   [OmniGet (⭐15k)](https://github.com/tonhowtf/omniget) - The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts. ([Website](https://getomniget.com/)) — `Rust` `TypeScript`
 *   [Koodo Reader (⭐29k)](https://github.com/koodo-reader/koodo-reader) - A modern ebook manager and reader with sync and backup capacities for Windows, macOS, Linux, Android, iOS and Web. ([Website](https://koodoreader.com)) — `JavaScript` `TypeScript`
 *   [NotFinder (⭐8)](https://github.com/PendelinP/NotFinder) - Fast, GPU-rendered Finder alternative for Windows switchers, with cut and paste, an Explorer-style folder tree and keymap, split panes, fuzzy search, and Android (MTP) and SFTP browsing. ([Website](https://notfinder.app)) — `Rust` `Swift`
+*   [DualSenseMac (⭐20)](https://github.com/samuelsluiter-cyber/DualSenseMac) - Native macOS app for PS5 DualSense and DualShock 4 controllers with full Mac control, custom Adaptive Triggers, live Audio-to-Haptics over USB-C, and Wine/CrossOver support. ([Website (⭐20)](https://github.com/samuelsluiter-cyber/DualSenseMac)) — `Swift`
 *   [MyHomeGames (⭐6)](https://github.com/myhomegames/myhomegames-server) - Self-hosted web application for organizing a personal video game collection with libraries, collections, ratings, search, and optional IGDB metadata. ([Website](https://myhomegames.vige.it)) — `TypeScript` `JavaScript` `React`
 *   [shadPS4 (⭐34k)](https://github.com/shadps4-emu/shadPS4) - PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++. ([Website](https://shadps4.net/)) — `C++`
 *   [InvokeAI (⭐29k)](https://github.com/invoke-ai/InvokeAI) - Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven. ([Website](https://invoke.ai)) — `TypeScript` `Python`
@@ -56,6 +73,7 @@
 *   [Seven (⭐41)](https://github.com/crismakes/Seven) - Menu bar app that translates text directly on screenshots, with annotation and on-device text recognition. — `Swift`
 *   [🖼️ ImageGlass (⭐15k)](https://github.com/d2phap/ImageGlass) - 🏞 A fast, open-source, modern image viewer for 90+ formats – including WEBP, GIF, SVG, AVIF, JXL, HEIC and more – built for smooth browsing across Windows, macOS, and Linux. ([Website](https://imageglass.org)) — `C#`
 *   [BetterDisplay (⭐35k)](https://github.com/waydabber/BetterDisplay) - Unlock your displays on your Mac. Flexible HiDPI scaling, XDR/HDR extra brightness, virtual screens, DDC control, image adjustments, PIP/streaming, EDID override. More info - betterdisplay.pro/guide. ([Website](https://betterdisplay.pro))
+*   [BrowserOS (⭐15k)](https://github.com/browseros-ai/BrowserOS) - 🌐 The browser built for your agents. ([Website](https://BrowserOS.com)) — `Rust` `TypeScript` `Python`
 *   [Easydict (⭐15k)](https://github.com/tisfeng/Easydict) - Easydict is a concise and easy-to-use translation dictionary macOS App that allows you to easily and elegantly look up words or translate text. — `Swift` `Python` `Objective-C`
 *   [Fannic (⭐2)](https://github.com/HanryYu/Fannic) - Native macOS fan controller for predictable Mac cooling with custom temperature curves, thermal-aware menu bar overrides, and a fail-safe XPC helper. — `Swift`
 *   [Filee (⭐35k)](https://github.com/KnifeLemon/Filee) - Free, open-source file converter. Convert 263 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed. ([Website](https://filee.sh)) — `C#`
@@ -68,9 +86,11 @@
 *   [tokei (⭐15k)](https://github.com/XAMPPRocky/tokei) - Count your code, quickly. — `Rust`
 *   [vorssaint-utils (⭐38k)](https://github.com/vorssaint/vorssaint-utils) - Free and open-source macOS menu bar toolkit. ([Website](https://vorssaint.com)) — `Swift`
 *   [xtool (⭐17k)](https://github.com/xtool-org/xtool) - Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS. ([Website](https://xtool.sh)) — `Swift`
+*   [Zapret2Mac (⭐2)](https://github.com/ProxedService/zapret2-mac) - Menu bar app that restores YouTube and Discord when an ISP filters them with DPI, using the zapret2 engine without a VPN. — `Swift` `C`
 *   [cool-retro-term (⭐27k)](https://github.com/Swordfish90/cool-retro-term) - A good looking terminal emulator which mimics the old cathode display... — `Qml` `C++` `Glsl`
 *   [Freshen (⭐15)](https://github.com/depthsky2016/freshen) - Checks every installed app for updates at once, installs them with one click, rolls back for 3 days and uninstalls apps with their leftovers. ([Website](https://freshen.gatheon.com)) — `Swift`
 *   [Oralo (⭐5)](https://github.com/CH563/oralo) - AI teleprompter for macOS that follows your voice on-device, with a floating prompt window near the camera for presentations and recordings. ([Website](https://oralo.fun)) — `Swift`
+*   [Shotbox (⭐10)](https://github.com/depthsky2016/shotbox) - Menu bar screenshot tool that recognizes text on-device, so you can find any screenshot again by a word in it. ([Website](https://box.gatheon.com)) — `Python`
 *   [Wave Terminal (⭐23k)](https://github.com/wavetermdev/waveterm) - An open-source, AI-integrated, cross-platform terminal for seamless workflows. ([Website](https://www.waveterm.dev)) — `Go` `TypeScript`
 *   [duf (⭐15k)](https://github.com/muesli/duf) - Disk Usage/Free Utility - a better 'df' alternative. — `Go`
 *   [Glances (⭐34k)](https://github.com/nicolargo/glances) - Glances an Eye on your system. A top/htop alternative for GNU/Linux, BSD, macOS and Windows operating systems. — `Python`
@@ -78,22 +98,25 @@
 *   [Mirrorcord (⭐12)](https://github.com/az-13/mirrorcord) - Show and control a USB-connected iPhone in a window: click to tap, swipe with the trackpad, type, and hear the iPhone's sound. Works on Macs that can't run iPhone Mirroring, such as Intel Macs without a T2 chip. ([Website](https://az-13.github.io/mirrorcord/)) — `Swift`
 *   [windows95 (⭐24k)](https://github.com/felixrieseberg/windows95) - Windows 95 in an app. Runs on macOS, Linux, and Windows. — `TypeScript`
 
-### ▶️ Player (21) / ✏️ Text (17)
+### ▶️ Player (22) / ✏️ Text (17)
 
 *   [Unabridged (⭐15)](https://github.com/hk-vk/unabridged) - Open-source Audible audiobook player that streams or downloads your library, syncs your place with your phone and transcribes narration on-device to read along. ([Website](https://unabridged.hari.works)) — `Rust`
 
-### 🔒 Security (39) / ✏️ Text (17)
+### 🔒 Security (40) / ✏️ Text (17)
 
 *   [kopia (⭐15k)](https://github.com/kopia/kopia) - Cross-platform backup tool for Windows, macOS & Linux with fast, incremental backups, client-side end-to-end encryption, compression and data deduplication. CLI and GUI included. ([Website](https://kopia.io)) — `Go`
 *   [Passlet (⭐23)](https://github.com/ParetoSecurity/passlet) - Gives coding agents short-lived GitHub tokens scoped to the repositories and permissions you approve with Touch ID. ([Website](https://passlet.dev)) — `Go` `Swift`
 *   [Rowel (⭐1k)](https://github.com/fwdai/rowel) - Local-first password and secrets manager with an encrypted on-device vault, passkeys and optional sync through your own cloud. ([Website](https://rowel.app)) — `Rust` `TypeScript`
+*   [rPGP (⭐286)](https://github.com/jzbz/rpgp) - OpenPGP certificate and key manager built with Rust, Sequoia PGP, and Slint, with smartcard support. ([Website](https://rpgp.app/)) — `Rust`
 
-### 🌐 Browser (26)
+### 🌐 Browser (28)
 
 *   [Cra (⭐742)](https://github.com/VictorKildahl/cra) `(macOS 14.0+)` - Open-source native browser on Chromium that keeps Arc's way of working, with spaces, pinned tabs, Peek, Little Windows, split view and one-step Arc sidebar import. ([Website](https://crabrowser.app)) — `Swift`
 *   [Donut Browser (⭐4.9k)](https://github.com/donutbrowser/donutbrowser) - Anti-detect browser that gives each profile its own fingerprint, cookies and proxy, with no account and no telemetry. ([Website](https://donutbrowser.com)) — `Rust` `TypeScript`
+*   [Lun (⭐7)](https://github.com/petterblaasmo/lun) `(macOS 14.0+)` - Small, quiet browser built on WebKit, with tabs down the side, spaces, Split View, Chrome extensions and Arc import. ([Website](https://lunbrowser.com)) — `Swift`
+*   [Search (⭐4.6k)](https://github.com/driceroland/Search) - Small, fast and quiet WebKit browser for macOS with tabs down the left, a built-in ad blocker and reading mode. ([Website](https://searchbrowser.app)) — `Swift`
 
-### 📊 Menubar (406) / ✏️ Text (17)
+### 📊 Menubar (411) / ✏️ Text (17)
 
 *   [Bellcote (⭐5)](https://github.com/ahmetmemiguven/Bellcote) - Unofficial native menu bar client for WhatsApp Web, built in SwiftUI with a Liquid Glass popover. ([Website](https://kutiworks.com/apps/bellcote)) — `Swift`
 *   [Clawdbar (⭐7)](https://github.com/theDeviser/clawdbar) - Shows Claude Code's live status, plan usage limits and permission buttons on the MacBook Pro Touch Bar. ([Website](https://thedeviser.github.io/clawdbar/)) — `Swift`
@@ -137,10 +160,14 @@
 
 *   [Explorer for Mac (⭐2)](https://github.com/vp-k/explorer-for-mac) - Native file manager that works like Windows 11 File Explorer: Enter opens, F2 renames, real cut and paste, and an address bar you can type a path into. — `Swift`
 
-### 🎮 Games (20) / ✏️ Text (17)
+### 🎮 Games (21) / ✏️ Text (17)
 
 *   [0 A.D.](https://gitea.wildfiregames.com/0ad/0ad) - Real-time strategy game of ancient warfare ([Website](https://play0ad.com)) — `C++` `JavaScript`
 *   [Boxer (⭐483)](https://github.com/MaddTheSane/Boxer) - The DOS game emulator that's fit for your Mac. — `Objective-C` `C`
+
+### ⚙️ System (102) / ✏️ Text (17)
+
+*   [Activity Switchboard (⭐14)](https://github.com/hugocomunica/activity-switchboard) - Lightweight menu bar system monitor for Apple silicon with CPU, memory, temperature, app cleanup and manual fan control. — `Swift`
 
 ### 🪟 Window Management (45) / ✏️ Text (17)
 
@@ -157,12 +184,6 @@
 
 *   [Theo Notes (⭐11)](https://github.com/jankutschera/theonotes) - Markdown notes for Mac, iPhone, iPad and Apple Watch with iCloud sync and a built-in MCP server for AI agents. ([Website](https://theonotes.app)) — `Swift`
 
-### 🎬 Video (61) / ✏️ Text (17)
-
-*   [Hongguo Drama (⭐2.9k)](https://github.com/jackotom/hongguo-drama) - Desktop client for discovering, streaming, tracking, and downloading short dramas with episode merging and multi-source playback. ([Website (⭐2.9k)](https://github.com/jackotom/hongguo-drama)) — `JavaScript`
-*   [AgentCut (⭐9)](https://github.com/AmirS2411/agentcut) - Screen recorder for AI agents that turns one take into a polished video and a step-by-step guide. ([Website (⭐9)](https://github.com/AmirS2411/agentcut)) — `Swift`
-*   [Avatar Studio (⭐3)](https://github.com/keellab-dev/avatar-studio) - Local Apple Silicon screen recorder and video editor with 60Hz auto-zoom, 3D VRM/Live2D avatars, invisible teleprompter, offline speech text editing, and AI CLI. — `Swift` `JavaScript`
-
 ### 🖥️ Wallpaper (15) / ✏️ Text (17)
 
 *   [Reefglass (⭐14)](https://github.com/opethlike/reefglass-aquarium) - Offline saltwater coral reef simulator for macOS, iPhone, Apple TV, and desktop browsers with 552 fish species, 108 invertebrates, and a living Mac desktop wallpaper mode. ([Website](https://opethlike.github.io/reefglass-aquarium/)) — `Swift` `JavaScript`
@@ -170,7 +191,7 @@
 
 ## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
 
-### 📊 Menubar (406) / ✏️ Text (17)
+### 📊 Menubar (411) / ✏️ Text (17)
 
 *   [Agent Companion (⭐5)](https://github.com/Insourcia/agent-companion) - Menu bar app that lists every Claude Code session on your Mac with its state and usage quotas, and puts idle sessions to sleep to free memory. ([Website](https://agentcompanion.app)) — `Swift`
 *   [ClickSound (⭐5)](https://github.com/bananapie228/click-sound) - Menu bar app that plays real mechanical keyboard switch recordings as you type, with per-app mute and automatic mute during calls. — `Swift`
@@ -191,12 +212,12 @@
 
 *   [CresoEdit (⭐3)](https://github.com/cresohq/cresoedit) - GPU-rendered code editor with Git, a terminal, and built-in chat for Claude Code, Codex, Cursor, and other coding agents. — `Rust`
 
-### 🤖 AI (17)
+### 🤖 AI (18)
 
 *   [dashAI (⭐513)](https://github.com/DashAISoftware/dashAI) - Train, evaluate, compare and explain machine learning models on tabular, text, image and time series data without writing code, with local LLM chat, RAG and image generation. ([Website](https://www.dash-ai.com/)) — `Python` `JavaScript`
 *   [MLXL3 (⭐10)](https://github.com/0xZKnw/mlxl3) - Run EXL3-quantized LLMs locally on Apple Silicon, with an agent that works in your folders, image generation and an OpenAI-compatible server. ([Website](https://mlxl3.0xzknw.tech/)) — `Rust` `Swift`
 
-### 🛠️ Utilities (484) / ✏️ Text (17)
+### 🛠️ Utilities (488) / ✏️ Text (17)
 
 *   [GravityBox (⭐148)](https://github.com/Enzoo404/gravitybox) - Zero-patch Google Antigravity companion with floating HUD, quota and token tracking, account switching, and local network routing. ([Website (⭐148)](https://github.com/Enzoo404/gravitybox)) — `JavaScript` `TypeScript` `Swift`
 *   [iRemote (⭐8)](https://github.com/jono-shaw/iRemote) - Turns the first-generation Apple TV Siri Remote into a push-to-talk dictation microphone and trackpad, with on-device transcription by whisper.cpp. — `Swift` `Objective-C` `C`
@@ -223,7 +244,7 @@
 *   [Plenty (⭐5)](https://github.com/klar-run/plenty) - Honest Mac cleaner that measures disk, memory and CPU with real numbers instead of a score, fixes only what's actually wrong, and moves what it cleans to the Trash so every cleanup can be undone. ([Website](https://plenty.klar.run)) — `Swift`
 *   [Squeeze7z (⭐2)](https://github.com/Camponotus-vagus/Squeeze7z) - Packs folders and repacks zip, rar, tar and 7z archives into smaller 7z files, picking a 7-Zip method for each file type and checking every file before keeping the result. — `Swift`
 
-### ⏱️ Productivity (349) / ✏️ Text (17)
+### ⏱️ Productivity (353) / ✏️ Text (17)
 
 *   [Krewbot (⭐7)](https://github.com/krewbot-organization/LocalMuse) - Open-source Muse alternative that runs on your Mac instead of Meta's servers: mail, calendar and browser errands, with memory kept as local Markdown files. ([Website](https://www.krewbot.com)) — `Swift` `TypeScript`
 *   [Larynx (⭐5)](https://github.com/StopBanning/larynx) - Free, fully offline push-to-talk dictation on the Neural Engine that types clean text in any app and learns your words. ([Website](https://larynx.cc)) — `Swift`
@@ -236,15 +257,15 @@
 *   [Perch (⭐37)](https://github.com/mossfinch/perch) - Shows coding agent status in the MacBook notch and suggests 30-second stretches while agents work. ([Website (⭐37)](https://github.com/mossfinch/perch)) — `Swift`
 *   [Zapthen (⭐15)](https://github.com/depthsky2016/zapthen) - Menu bar app with a selection action bar, searchable clipboard history, a hold-right-click launcher and menu bar icon hiding. ([Website](https://zapthen.com)) — `Swift`
 
-### 🎧 Music (37) / ✏️ Text (17)
+### 🎧 Music (39) / ✏️ Text (17)
 
 *   [AMR (⭐9)](https://github.com/1orgar/amr) - Bit-perfect Apple Music server with automatic DAC sample-rate switching, 64-bit DSD256/PCM DSP, room Auto-PEQ, and phone/tablet remote control. ([Website](https://amraudio.app)) — `Swift`
 
-### 🎵 Audio (130)
+### 🎵 Audio (133)
 
 *   [Volume-Control (⭐288)](https://github.com/alberti42/Volume-Control) - This app allows you to control the iTunes volume using volume up and volume down hotkeys. — `Objective-C`
 
-### 🌐 Browser (26)
+### 🌐 Browser (28)
 
 *   [Zigzag (⭐401)](https://github.com/ZigaoWang/zigzag) - Lightweight native browser built on WebKit, with sidebar tabs organized into spaces, split view, Arc import, and Chrome and Firefox extensions. ([Website](https://zigzagbrowser.com)) — `Swift`
 
@@ -289,11 +310,11 @@
 
 *   [BetterTabMac (⭐7)](https://github.com/manuelkuhlin/bettertabmac) - Windows-style Alt+Tab that lists every window and your recently used browser tabs. ([Website (⭐7)](https://github.com/manuelkuhlin/bettertabmac)) — `Swift`
 
-### ⚙️ System (101) / ✏️ Text (17)
+### ⚙️ System (102) / ✏️ Text (17)
 
 *   [LidKeeper (⭐7)](https://github.com/hufuman/LidKeeper) - Menu bar app that keeps your MacBook awake with the lid closed, so AI agents like Claude Code are not paused by sleep, and puts it to sleep before it overheats. ([Website](https://dotapps.dev/en/lidkeeper/)) — `Swift`
 
-### 🎬 Video (61) / ✏️ Text (17)
+### 🎬 Video (64) / ✏️ Text (17)
 
 *   [Tuvora (⭐6)](https://github.com/paradox-kush/TuvoraDesktop) - IPTV player for your own M3U, Xtream Codes and Stalker playlists, with an EPG guide, catch-up, movies and series. ([Website](https://tuvora.co)) — `Kotlin`
 *   [OpenCaptions (⭐21)](https://github.com/leogaudin/opencaptions) - Animated, word-by-word captions for your videos, transcribed on the Mac with Whisper or Parakeet, with nothing uploaded. ([Website](https://opencaptions.app)) — `Swift` `Rust`
@@ -305,7 +326,7 @@
 
 ## [Nov 30 - Dec 06, 2026](/content/2026/48/README.md)
 
-### 🛠️ Utilities (484) / ✏️ Text (17)
+### 🛠️ Utilities (488) / ✏️ Text (17)
 
 *   [Voxt (⭐927)](https://github.com/hehehai/voxt) - Voice input for macOS on local models: transcribe, translate and rewrite by voice in any app. ([Website](https://voxt.actnow.dev/)) — `Go` `Swift`
 *   [hark (⭐25)](https://github.com/PhantomYdn/hark) - Capture microphone, system or per-app audio and transcribe it on-device from a single native CLI. ([Website (⭐25)](https://github.com/PhantomYdn/hark)) — `Swift`
@@ -332,7 +353,7 @@
 *   [Glim (⭐59)](https://github.com/NeoPanic/Glim) - Free, open-source macOS file viewer for Markdown, PDFs, images, JSON, CSV and source code in one workspace. ([Website (⭐58)](https://github.com/glimapp/glim)) — `Rust` `Swift`
 *   [MD QuickLook (⭐19)](https://github.com/armamut/md-quicklook) - Native Quick Look extension for Markdown with GFM, syntax highlighting, math, Mermaid diagrams and Finder thumbnails, without a web engine. ([Website (⭐19)](https://github.com/armamut/md-quicklook)) — `Swift` `Rust`
 *   [Mythpen (⭐117)](https://github.com/niyongsheng/mythpen) - Open-source AI-assisted novel writing desktop app with chapter management, world-building, characters, and timeline. The AI agent writes directly into your project. ([Website](https://mythpen.looplooptech.com/index.html)) — `TypeScript` `Rust` `JavaScript`
-*   [FinderRight (⭐72)](https://github.com/funny-dog/FinderRight) - Finder extension that adds new file, open in terminal, copy path, and cut & paste to the right-click menu, featuring a beautiful, modern interface. ([Website](https://finderright.erhutech.com/)) — `Swift`
+*   [FinderRight (⭐83)](https://github.com/funny-dog/FinderRight) - Finder extension that adds new file, open in terminal, copy path, and cut & paste to the right-click menu, featuring a beautiful, modern interface. ([Website](https://finderright.erhutech.com/)) — `Swift`
 *   [Folderglass (⭐34)](https://github.com/justadityaraj/folderglass) - Quick Look extension for folders: real size including subfolders, file-type breakdown, largest and newest files, git branch and status, and the README rendered inline. Also previews zip contents and Markdown. ([Website](https://adityarajsingh.com/folderglass/)) — `Swift`
 *   [FreeMacDroid (⭐6)](https://github.com/abolfazl-moeini/FreeMacDroid) - Mount Android phones directly in Finder over USB without USB debugging. ([Website (⭐6)](https://github.com/abolfazl-moeini/FreeMacDroid)) — `Swift`
 *   [Kumquat (⭐31)](https://github.com/iandifilippo/Kumquat) - Convert or edit any file mid-drag: tap Shift and drop it on a ring of formats and tools. ([Website](https://iandifilippo.github.io/Kumquat/)) — `Swift`
@@ -356,7 +377,7 @@
 *   [Baa (⭐20)](https://github.com/selviarora/baa) - Menu bar app that finds and frees RAM your apps and AI agents left running, and warns you before you run out. ([Website (⭐20)](https://github.com/selviarora/baa)) — `Swift`
 *   [BatteryTray (⭐24)](https://github.com/qu1ncky/BatteryTray) - Battery level of wireless headsets, mice, keyboards, game controllers and AirPods in the menu bar, with low battery reminders and no vendor software. ([Website](https://qu1ncky.github.io/BatteryTray/)) — `Swift` `Rust`
 *   [BlueNap (⭐13)](https://github.com/jorchford/BlueNap) - Sleeping Mac, Silent Bluetooth & Intelligent Auto-WiFi manager. ([Website](https://www.needai.top/app/bluenap)) — `Swift`
-*   [Boost (⭐27)](https://github.com/Kernel-Hunter/boost) - Menu bar app for memory and disk that shows what is really using your memory, keeps a week of history, pauses apps instead of quitting them, and only cleans caches that rebuild themselves. ([Website](https://kernel-hunter.github.io/boost/)) — `Swift`
+*   [Boost (⭐31)](https://github.com/Kernel-Hunter/boost) - Menu bar app for memory and disk that shows what is really using your memory, keeps a week of history, pauses apps instead of quitting them, and only cleans caches that rebuild themselves. ([Website](https://kernel-hunter.github.io/boost/)) — `Swift`
 *   [CablePeek (⭐85)](https://github.com/diegobruegger-prog/cablepeek) - Shows the USB-C link speed or charging wattage at the screen edge next to the port when you plug something in, with an eject button. ([Website](https://cablepeek.pages.dev)) — `Swift`
 *   [CalmMouse (⭐17)](https://github.com/Malik1942/CalmMouse) - Menu bar app that stops the Magic Mouse scrolling the page every time you click, with straight-line scrolling, tap to click and per-app rules; it also smooths scroll-wheel mice and turns a game controller into a mouse. ([Website](https://calmmouse.malikzhang.com)) — `Swift`
 *   [Claude Accounts (⭐10)](https://github.com/jomonkj/claude-accounts) - Menu bar app that switches the Claude desktop app between your accounts with one click, without losing sessions. — `Swift` `Python`
@@ -393,7 +414,7 @@
 *   [OpenNaga (⭐22)](https://github.com/Zer0codestuff/OpenNaga) - Menu bar app for the Razer Naga V2 HyperSpeed: remaps the 12 side buttons, saves profiles to the mouse, sets DPI and polling rate. ([Website (⭐22)](https://github.com/Zer0codestuff/OpenNaga)) — `Swift`
 *   [Pokelet (⭐7)](https://github.com/smcnab1/pokelet) - Lightweight native macOS app with animated cursor characters, click effects and optional sounds. ([Website](https://smcnab1.github.io/pokelet/)) — `Swift`
 *   [PurrCore (⭐5)](https://github.com/alexandryasukaitisss-cmd/purrcore) - Lightweight native macOS menu bar CPU, RAM, and per-core monitor with an animated running cat and zero idle wakeups. ([Website (⭐5)](https://github.com/alexandryasukaitisss-cmd/purrcore)) — `Swift`
-*   [Relaycat (⭐1)](https://github.com/krutikJain/relaycat) - Menu bar app that switches the Claude desktop app between accounts in one click, brings chats along and shows each account's session and weekly limits. ([Website (⭐1)](https://github.com/krutikJain/relaycat)) — `Swift`
+*   [Relaycat (⭐11)](https://github.com/krutikJain/relaycat) - Menu bar app that switches the Claude desktop app between accounts in one click, brings chats along and shows each account's session and weekly limits. ([Website (⭐11)](https://github.com/krutikJain/relaycat)) — `Swift`
 *   [Rover (⭐9)](https://github.com/aluz123/rover) - Fast file search that understands plain English, typos and dates, with Quick Look, move/undo and a free-up-space view. ([Website](https://getrover.dev)) — `Swift`
 *   [sigstop (⭐16)](https://github.com/Mohamed-Elshesheny/sigstop) - Menu bar break reminder that infers what you are doing and holds the break during calls, with zero permissions. ([Website](https://sigstop-app.vercel.app)) — `Swift`
 *   [SmartClip (⭐10)](https://github.com/reathloo/smartClip) - Private clipboard history for macOS with encrypted local storage, sensitive-content protection, search, and quick paste. ([Website (⭐10)](https://github.com/reathloo/smartClip)) — `Swift`
@@ -477,7 +498,7 @@
 *   [Unison UI for macOS (⭐11)](https://github.com/bcourbage/unison-ui-mac) - Native macOS GUI for the Unison file synchronizer, with two-way sync over SSH and conflict review. ([Website](https://bcourbage.github.io/unison-ui-mac/)) — `Swift`
 *   [WhimsyDesk (⭐14)](https://github.com/Electrofist/WhimsyDesk) - Real-feeling desktop objects that hold your files: a fridge, a drawer, a post box and a vending machine. ([Website](https://whimsydesk.art)) — `Swift`
 
-### ⏱️ Productivity (349) / ✏️ Text (17)
+### ⏱️ Productivity (353) / ✏️ Text (17)
 
 *   [Amical (⭐1.7k)](https://github.com/amicalhq/amical) - AI dictation and note-taking app that types into any app and formats the text for the app you are in, with local Whisper or Parakeet models. ([Website](https://amical.ai)) — `TypeScript`
 *   [Carbon (⭐11)](https://github.com/AlexDemzz/carbon) - Menu bar app that transcribes your meetings on device and saves each one as a Markdown file, with no bot and no cloud. ([Website](https://carbon.alexandrejoly.me)) — `Swift`
@@ -567,7 +588,7 @@
 *   [OpenIntelligence (⭐31)](https://github.com/Gunnarguy/OpenIntelligence) - Chat with your own PDFs, notes and scans using Apple Intelligence, with retrieval on the device, offline use and a cited page for every answer. ([Website](https://openintelligence.me)) — `Swift`
 *   [Rapid Reader (⭐42)](https://github.com/Zer0codestuff/Rapid-Reader) - RSVP speed reader for EPUB, PDF, DOCX, Markdown and web articles, with a full-text view. ([Website (⭐42)](https://github.com/Zer0codestuff/Rapid-Reader)) — `Swift`
 
-### 📊 Menubar (406) / ✏️ Text (17)
+### 📊 Menubar (411) / ✏️ Text (17)
 
 *   [AudioAnchor (⭐15)](https://github.com/wata/AudioAnchor) - Menu bar app that keeps your sound output on the device you choose, like your AirPods, and switches it back whenever macOS moves it somewhere else. ([Website (⭐15)](https://github.com/wata/AudioAnchor)) — `Swift`
 *   [AudioSync (⭐19)](https://github.com/yassersutojoyo/audiosync) - Play your Mac's audio on AirPlay, Google Cast and local speakers at once, with a delay per speaker so they stay in sync. — `Swift` `Rust`
@@ -606,19 +627,19 @@
 *   [Frost (⭐45)](https://github.com/frostbar/frost) - Menu bar manager that shows icons hidden by the MacBook notch in a drop-down panel. — `Swift`
 *   [SpotAsk (⭐25)](https://github.com/shiquda/SpotAsk) - One hotkey to ask any AI from the Mac menu bar: in-app answers with your own API key, or smart routing to web AI, CLI agents and desktop apps. ([Website](https://shiquda.github.io/SpotAsk/)) — `Swift`
 
-### 🎵 Audio (130)
+### 🎵 Audio (133)
 
 *   [AudioEnhancerMAX (⭐8)](https://github.com/sev7enITA/AudioEnhancerMAX) - Audio editor with local processing, reviewable non-destructive edits, and traceable processing reports. ([Website](https://www.fabriziodegni.com/AudioEnhancerMAX/)) — `Python` `JavaScript`
 *   [AudioSmith (⭐270)](https://github.com/hehehai/AudioSmith) - Offline voice studio for Apple silicon: text to speech, voice cloning, audiobooks, video dubbing and transcripts with speakers. ([Website](https://actnow.dev/audiosmith)) — `Go` `Swift`
-*   [VoiceInk (⭐7.2k)](https://github.com/Beingpax/VoiceInk) - Open-source macOS dictation with on-device speech recognition and app-specific modes. ([Website](https://tryvoiceink.com/)) — `Swift`
+*   [VoiceInk (⭐7.3k)](https://github.com/Beingpax/VoiceInk) - Open-source macOS dictation with on-device speech recognition and app-specific modes. ([Website](https://tryvoiceink.com/)) — `Swift`
 
-### ▶️ Player (21) / ✏️ Text (17)
+### ▶️ Player (22) / ✏️ Text (17)
 
 *   [BitSpring (⭐15)](https://github.com/crash2bash/bitspring) - Bit-perfect music player: native DSD, each track at its own sample rate up to 768 kHz, exclusive (hog) mode, gapless playback, and an optional parametric EQ with AutoEQ headphone profiles, crossfeed and upsampling. ([Website](https://bitspring.app)) — `Rust` `TypeScript`
 *   [iCanHazMusic (⭐36)](https://github.com/deseven/iCanHazMusic) `(macOS 15.4+)` - Old-school music player with gapless playback, CUE sheets, huge playlists, Subsonic-compatible servers, scrobbling and lyrics. ([Website](https://icanhazapps.d7.wtf/music)) — `Swift`
 *   [Vibe (⭐55)](https://github.com/cmicali/vibe) - Fast, minimal music file player with a seekable waveform, a turntable-style pitch fader, DJ FX, and bit-perfect output. ([Website](https://vibeplayer.app)) — `Objective-C`
 
-### 🎧 Music (37) / ✏️ Text (17)
+### 🎧 Music (39) / ✏️ Text (17)
 
 *   [LazyTune (⭐5)](https://github.com/Vic3z/LazyTune) - Lightweight menu bar per-app audio mixer and universal media key controller (F7/F8/F9) for web browsers and desktop media players. ([Website (⭐5)](https://github.com/Vic3z/LazyTune)) — `Swift`
 *   [Melodyshaper (⭐7)](https://github.com/hollowbit-dev/melodyshaper) - Free, offline music maker for beginners that turns a hummed tune into real instruments, with chords, drums, guitar input and MIDI export. ([Website](https://hollowbit.dev/melodyshaper/)) — `JavaScript`
@@ -632,7 +653,7 @@
 *   [NotchMuse (⭐12)](https://github.com/Xiye88/NotchMuse) - Synced lyrics for Spotify, Apple Music, NetEase Cloud Music, QQ Music and Soda Music in the macOS menu bar, beside the notch, or above the Dock. ([Website](https://notchmuse.com)) — `Swift`
 *   [RAVE LIVE (⭐6)](https://github.com/jedbrnth-eng/rave-live) - Festival light show for your Mac that locks to the beat of whatever you're playing, with stage lights, lasers and MilkDrop presets. — `Swift`
 
-### 🎬 Video (61) / ✏️ Text (17)
+### 🎬 Video (64) / ✏️ Text (17)
 
 *   [LocalScribe (⭐30)](https://github.com/maddylaneeee/ShengJi) - On-device speech-to-text for microphone, system audio and media files using Apple Speech, Whisper, SenseVoice or Parakeet, with floating live captions, a subtitle editor, offline translation and subtitle burn-in. ([Website](https://lixinchen.ca/docs/localscribe/)) — `Swift`
 *   [Tomoru (⭐625)](https://github.com/ACAne0320/Tomoru) - Live bilingual subtitles for streams, anime, games, and meetings, plus instant screen text translation — works offline on your Mac or in the cloud, with glossaries that keep character names right. ([Website](https://tomoru.acane.dev)) — `Go` `Swift`
@@ -665,7 +686,7 @@
 *   [ShotMap (⭐11)](https://github.com/ixiehao/ShotMap) - Turn videos into storyboard images with smart frame selection, manual refinement, and local PNG/JPG export. ([Website](https://ixiehao.github.io/ShotMap/)) — `Swift`
 *   [Takes (⭐44)](https://github.com/marvtub/takes-public) - Teleprompter and recorder for talking-head videos. An AI agent (Claude Code, Codex or pi) cuts the edit and drafts the posts. ([Website](https://gettakes.app)) — `Swift`
 
-### 🌐 Browser (26)
+### 🌐 Browser (28)
 
 *   [Brk (⭐24)](https://github.com/cyang2020/brk) - A native Swift and AppKit rebuild of the Arc browser on Chromium, with a Raycast-style command bar and AI on your own Claude Code or Codex and local models. ([Website (⭐24)](https://github.com/cyang2020/brk)) — `Swift`
 *   [camber (⭐23)](https://github.com/yuvrajangadsingh/camber) - Browser with Arc's sidebar, spaces, pinned tabs and command bar that imports your Arc spaces. ([Website](https://www.yuvrajangadsingh.com/camber)) — `JavaScript`
@@ -727,7 +748,7 @@
 *   [REA (⭐489k)](https://github.com/morluto/rea) - Local CLI and MCP server for inspecting Mach-O binaries and packaged apps with supporting evidence. ([Website](https://rea.tools/)) — `TypeScript`
 *   [StoneSVN (⭐14)](https://github.com/firzen/StoneSVN) - Open-source SVN desktop client with working-copy switching, diff review, selective commits and local shelving. ([Website](https://stonesvn.github.io/en/)) — `Rust` `TypeScript`
 
-### 🔒 Security (39) / ✏️ Text (17)
+### 🔒 Security (40) / ✏️ Text (17)
 
 *   [IPA-Decrypt (⭐34)](https://github.com/Re13orn/IPA-Decrypt) - Download App Store and TestFlight IPAs and decrypt them locally with FairPlay, with credential management for iOS devices. ([Website (⭐34)](https://github.com/Re13orn/IPA-Decrypt)) — `Go` `Swift`
 *   [Mudroom (⭐22)](https://github.com/Kernel-Hunter/mudroom) - Runs coding agents in a Linux micro-VM on a copy-on-write clone of your project and lets you review and apply their changes like a pull request. ([Website (⭐22)](https://github.com/Kernel-Hunter/mudroom)) — `Swift`
@@ -736,7 +757,7 @@
 *   [bodycam (⭐9)](https://github.com/omlahore/bodycam) - Menu bar app and CLI that record what AI coding agents do on your Mac, including the files and secrets they read. ([Website](https://omlahore.github.io/bodycam/)) — `Go` `Swift`
 *   [Clipward (⭐7)](https://github.com/ypankovych/clipward) - Private clipboard manager with AES-256 encrypted history, auto-clearing clipboard and support for every data type. Works on macOS 10.13+. ([Website (⭐7)](https://github.com/ypankovych/clipward)) — `Swift`
 
-### ⚙️ System (101) / ✏️ Text (17)
+### ⚙️ System (102) / ✏️ Text (17)
 
 *   [LD Manager (⭐33)](https://github.com/roeehrl/ldmanager) - launchd manager and CLI that shows every LaunchAgent and LaunchDaemon, explains why a job isn't running, and edits plists losslessly with diffs and backups. ([Website](https://codonic.dev/apps/ldmanager)) — `Swift`
 *   [Devtop (⭐8)](https://github.com/islandboymv/devtop) - Developer-focused activity monitor that shows every dev server, port, project, container, database and coding agent, and lets you start, stop or fix them. ([Website](https://devtop.islandboy.xyz/)) — `Swift`
@@ -819,15 +840,15 @@
 
 ### 📝 Editors (26) / 📐 TeX (2)
 
-*   [Oleafly (⭐1.3k)](https://github.com/Oleafly/Oleafly) - Desktop editor for writing research papers, theses, reports and resumes in LaTeX, Typst and Markdown, with a built-in LaTeX engine and live PDF preview. ([Website](https://oleafly.com)) — `Rust` `TypeScript`
+*   [Oleafly (⭐1.4k)](https://github.com/Oleafly/Oleafly) - Desktop editor for writing research papers, theses, reports and resumes in LaTeX, Typst and Markdown, with a built-in LaTeX engine and live PDF preview. ([Website](https://oleafly.com)) — `Rust` `TypeScript`
 
 ### 🔍 Finder (36) / ✏️ Text (17)
 
 *   [Filetor (⭐20)](https://github.com/davidpraznik/Filetor) - Dual-pane file manager for UX/UI designers with project templates, Finder tags and search by sentence. ([Website (⭐20)](https://github.com/davidpraznik/Filetor)) — `Swift`
-*   [Shark - Better Finder (⭐35)](https://github.com/andronasef/shark) - Native file manager with tabs, split panes, a built-in terminal, and hover previews. ([Website](https://andronasef.com/p/shark/)) — `Swift`
+*   [Shark - Better Finder (⭐44)](https://github.com/andronasef/shark) - Native file manager with tabs, split panes, a built-in terminal, and hover previews. ([Website](https://andronasef.com/p/shark/)) — `Swift`
 *   [Treewise (⭐9)](https://github.com/mag243/treewise) - A file manager that works like Windows Explorer: a folder tree, cut and paste, and two windows side by side. ([Website](https://treewise.m-domain.me)) — `Swift`
 
-### 🎮 Games (20) / ✏️ Text (17)
+### 🎮 Games (21) / ✏️ Text (17)
 
 *   [Orbit Play (⭐68)](https://github.com/saawant12/orbit-play-ps5) - Remote Play client for jailbroken PS5 consoles that streams at home or over the internet without a PSN sign-in. ([Website](https://orbitplay.dev)) — `Python` `C` `Rust`
 *   [Pragma Chess (⭐10)](https://github.com/francescobianco/pragma-chess) - Chess database for studying, training and playing, with an engine that explains on the board why a move is good or bad. ([Website](https://yafb.net/pragma-chess/)) — `C++`
@@ -913,7 +934,7 @@
 
 ## [Nov 02 - Nov 08, 2026](/content/2026/44/README.md)
 
-### ⏱️ Productivity (349) / ✏️ Text (17)
+### ⏱️ Productivity (353) / ✏️ Text (17)
 
 *   [akou (⭐25)](https://github.com/GeiserX/akou) - Records calls and meetings, transcribes them on-device with speaker labels, and lets Claude Code or Codex question a call over MCP. ([Website](https://geiserx.github.io/akou/)) — `TypeScript` `Rust`
 *   [Earshot (⭐21)](https://github.com/Bouliw/earshot) - Live on-device transcription of any app you pick, with speaker names in Microsoft Teams. — `Swift`
@@ -930,7 +951,7 @@
 *   [Anki Miner (⭐147)](https://github.com/0xzerolight/anki_miner) - Desktop app for automated Anki language vocabulary card creation from video, audio, manga and books, in 32 languages. — `Python`
 *   [Posato (⭐5)](https://github.com/dees91/posato) - Blocks the websites and apps you choose for a timed pause, now or on a schedule, with optional end-to-end encrypted sync to iPhone through iCloud. ([Website](https://posato.app)) — `Kotlin` `Swift`
 
-### 🎵 Audio (130)
+### 🎵 Audio (133)
 
 *   [JackMate (⭐6)](https://github.com/zinc75/JackMate) - JackMate is a native macOS app to start, configure and patch the JACK audio server, with a visual patchbay, saved studios and a menu bar mode. ([Website](https://jackmate.app)) — `Swift`
 
@@ -938,7 +959,7 @@
 
 *   [KeyEcho (⭐887)](https://github.com/ZacharyL2/KeyEcho) - Plays recorded mechanical keyboard sounds as you type. ([Website](https://keyecho.app)) — `Rust` `TypeScript`
 
-### 📊 Menubar (406) / ✏️ Text (17)
+### 📊 Menubar (411) / ✏️ Text (17)
 
 *   [Local Transcriber (⭐12)](https://github.com/teconomix/local-transcriber) - Menu bar app that records meetings and calls and transcribes them locally with Whisper and pyannote speaker recognition, with dictation into any app. ([Website](https://transcriber.teconomix.net)) — `Swift` `Python`
 *   [TICS (⭐9)](https://github.com/yestoall/tics) - Menu bar app that plays mechanical keyboard sounds as you type, and mouse sounds as you click, drag and scroll. ([Website](https://www.yestoall.com/tics/en)) — `Swift`
@@ -954,7 +975,7 @@
 
 *   [Alchemist Coder (⭐12)](https://github.com/Alekla0126/alchemist-coder) - Desktop app for Claude Code and Codex that shows every agent and subagent live, searches your coding-agent history and runs agents on local models. ([Website](https://coder.alekla.com)) — `TypeScript`
 
-### 🛠️ Utilities (484) / ✏️ Text (17)
+### 🛠️ Utilities (488) / ✏️ Text (17)
 
 *   [CC Switch (⭐158k)](https://github.com/farion1231/cc-switch) - Cross-platform desktop assistant for switching API providers in one click and managing MCP servers, skills and prompts for Claude Code, Codex, Gemini CLI, OpenCode and other AI coding agents. ([Website](https://ccswitch.io)) — `Rust` `TypeScript`
 *   [Cellar (⭐12)](https://github.com/tuhage/Cellar) - Homebrew manager for formulae, casks, and services that previews what brew will change before it runs. ([Website (⭐12)](https://github.com/tuhage/Cellar)) — `Swift`
@@ -997,11 +1018,11 @@
 
 *   [Volt (⭐38)](https://github.com/LeulAria/VOLT) - Open-source AI code editor built on VS Code (Code - OSS) that runs Claude Code, Codex, OpenCode and Kimi over ACP, with hunk-level keep/undo of agent edits. ([Website](https://getvolt.dev)) — `TypeScript`
 
-### 🔒 Security (39) / ✏️ Text (17)
+### 🔒 Security (40) / ✏️ Text (17)
 
 *   [Copy 2FA (⭐18)](https://github.com/stanczykwyatt/copy-2fa) - Copies the newest 2FA code from Mail or Messages with one shortcut, and includes a Touch ID authenticator for TOTP and HOTP codes. ([Website](https://stanczykwyatt.github.io/copy-2fa/)) — `Swift`
 
-### ⚙️ System (101) / ✏️ Text (17)
+### ⚙️ System (102) / ✏️ Text (17)
 
 *   [FanPilot (⭐7)](https://github.com/zyvren/FanPilot) - Fan control and temperature monitor for Apple Silicon Macs, with Auto Boost rules, custom curves, a fail-safe helper and a CLI. — `Swift`
 *   [ftop (⭐452)](https://github.com/Nongfsq/ftop) - Floating system monitor for Apple Silicon that adapts its layout to any window size, showing per-core usage and frequency, GPU, memory pressure, and network. ([Website (⭐452)](https://github.com/Nongfsq/ftop)) — `Swift`
@@ -1011,7 +1032,7 @@
 *   [LayoutKeeper (⭐39)](https://github.com/tumingke0/LayoutKeeper) - Remembers window layouts per external monitor and restores position, size and Space (macOS 26+) on reconnect, with DDC brightness keys on Apple Silicon. — `Swift`
 *   [Show Desktop (⭐6)](https://github.com/stanczykwyatt/show-desktop) - Hides every window with one click or a shortcut to show the Desktop, then brings them all back exactly as they were. ([Website](https://stanczykwyatt.github.io/show-desktop/)) — `Swift`
 
-### 🎬 Video (61) / ✏️ Text (17)
+### 🎬 Video (64) / ✏️ Text (17)
 
 *   [Content Factory (⭐13)](https://github.com/jutsuhq/content-factory) - Faceless video generator for TikTok, YouTube Shorts and Reels: a script becomes a vertical video with AI frames, voiceover and subtitles. ([Website](https://jutsustudio.com/content-factory/)) — `Python` `TypeScript` `Rust`
 *   [Jutsu Studio (⭐40)](https://github.com/jutsuhq/jutsu-studio) - Unofficial Higgsfield client for creating AI videos and images with Seedance, Kling and Genjutsu, with every result kept on your disk. ([Website](https://jutsustudio.com/)) — `Swift`
@@ -1019,13 +1040,13 @@
 
 ## [Oct 26 - Nov 01, 2026](/content/2026/43/README.md)
 
-### 🛠️ Utilities (484) / ✏️ Text (17)
+### 🛠️ Utilities (488) / ✏️ Text (17)
 
 *   [Audio Priority Bar (⭐60)](https://github.com/camguillory/Audio-Priority-Bar) - Native macOS menu bar app that automatically switches to your highest-priority connected headphones, speakers, and microphone. ([Website (⭐60)](https://github.com/camguillory/Audio-Priority-Bar)) — `Swift`
 *   [OpenVoiceFlow (⭐22)](https://github.com/shimoverse/openvoiceflow) - On-device voice dictation for macOS with local transcription and optional text cleanup. ([Website](https://openvoiceflow.com)) — `Swift` `Objective-C` `Python` `Shell`
 *   [FilesNest (⭐5)](https://github.com/moontechs/files-nest) - One-way, resumable sync of macOS Photos libraries to self-hosted or local storage. — `Swift` `Go`
 *   [BrowBro (⭐20)](https://github.com/tiagomoraes/browbro) - Keyboard-first macOS menu bar app to open clicked links in the right browser or profile. ([Website](https://browbro.tiagomoraes.cloud)) — `Swift`
-*   [Device Hub Pro (⭐192)](https://github.com/gitemre/device-hub-pro) - Mirror, control and test Android emulators and phones, iOS simulators and iPhones side by side. ([Website (⭐192)](https://github.com/gitemre/device-hub-pro)) — `Swift`
+*   [Device Hub Pro (⭐205)](https://github.com/gitemre/device-hub-pro) - Mirror, control and test Android emulators and phones, iOS simulators and iPhones side by side. ([Website (⭐205)](https://github.com/gitemre/device-hub-pro)) — `Swift`
 *   [Devie AI Quota Tracker (⭐19)](https://github.com/mathdevie/devie-ai-quota-tracker) - Dashboard and macOS menu bar for tracking AI subscription quotas in one place (Claude Code, Codex, Gemini CLI, GitHub Copilot, and Cursor). Supports multi-accounts, notifications, and session-timer start optimization. — `Rust` `TypeScript`
 *   [KyttoMCP (⭐12)](https://github.com/heyitsjakub/KyttoMCP) - Manage MCP servers across Claude Desktop, Claude Code, Cursor, VS Code and Codex in one matrix, with health checks, a tool safety scan and local config backups. ([Website](https://kytto.jakubhecht.sk/)) — `Swift`
 *   [Lunavect (⭐49)](https://github.com/lovach/Lunavect) - Menu bar app for Claude Code and Codex: live status of every session, weekly and five-hour usage limits, desktop widgets and activity statistics. ([Website](https://lovach.github.io/Lunavect/)) — `Swift`
@@ -1037,7 +1058,7 @@
 *   [AirStats (⭐538)](https://github.com/byrencheema/airstats) - Menu bar system monitor for CPU, memory, GPU, network, disk, battery, temperature, and processes, with a desktop widget. ([Website](https://airstats.app)) — `Swift`
 *   [Aman Disk (⭐22)](https://github.com/MidZai/aman_disk) - S.M.A.R.T. health, temperature history and performance test for your Mac's internal drives. ([Website (⭐22)](https://github.com/MidZai/aman_disk)) — `Swift`
 *   [Atalaya (⭐7)](https://github.com/neural-beat/atalaya) - Watch and maintain Linux servers over SSH: live dashboard, Docker containers, systemd services, your own scripts, package updates and files over SFTP, with nothing installed on the server. ([Website (⭐7)](https://github.com/neural-beat/atalaya)) — `Swift`
-*   [BannerHither (⭐19)](https://github.com/KJeon10/BannerHither) - Menu bar app that moves macOS notification banners to the display you are looking at: the screen under the mouse pointer, the screen of the active window, or a fixed display. ([Website (⭐19)](https://github.com/KJeon10/BannerHither)) — `Swift`
+*   [BannerHither (⭐20)](https://github.com/KJeon10/BannerHither) - Menu bar app that moves macOS notification banners to the display you are looking at: the screen under the mouse pointer, the screen of the active window, or a fixed display. ([Website (⭐20)](https://github.com/KJeon10/BannerHither)) — `Swift`
 *   [Candela (⭐51)](https://github.com/Rydersel/Candela) - Protects your displays from OLED burn-in and wear: panel health history, a checkup for defects, and the everyday brightness, volume, and scaling controls macOS leaves out. ([Website](https://candela.fyi)) — `Swift`
 *   [Clipboard Router (⭐14)](https://github.com/ibrolord/clipboard-router) - Native macOS clipboard manager with searchable history, text transforms, paste queues, reviewed actions, and an encrypted Vault. ([Website](https://ibrolord.github.io/clipboard-router-releases/)) — `Swift`
 *   [Crisp (⭐2.6k)](https://github.com/didriksg/Crisp) - Menu bar app for external displays: HiDPI scaling, DDC brightness and volume, presets and virtual displays. ([Website](https://crispmac.app/)) — `Swift`
@@ -1063,7 +1084,7 @@
 *   [reminal (⭐312)](https://github.com/harshalgajjar/Reminal) - Streams every window and terminal to any browser with input; software closed-lid mode keeps the Mac awake headlessly. ([Website](https://reminal.app)) — `Go` `Swift`
 *   [SquirrelDisk (⭐2.4k)](https://github.com/adileo/squirreldisk) - Disk usage analyzer with animated sunburst and treemap views that can also scan SSH servers and cloud storage via rclone. ([Website](https://www.squirreldisk.com)) — `Rust`
 
-### ⏱️ Productivity (349) / ✏️ Text (17)
+### ⏱️ Productivity (353) / ✏️ Text (17)
 
 *   [Dictámelo (⭐10)](https://github.com/sarrazola/dictamelo) - Voice dictation with downloadable local speech models, optional cloud providers and a configurable push-to-talk shortcut. ([Website](https://www.dictamelo.com/en)) — `Rust` `JavaScript`
 *   [Earnote (⭐21)](https://github.com/louiskl/Earnote) - Records lectures, meetings and calls, transcribes them locally with Whisper and writes structured notes with an on-device AI model. ([Website](https://earnote.dev)) — `Swift`
@@ -1086,11 +1107,11 @@
 *   [Whisk (⭐38)](https://github.com/nathan-poncet/whisk) - Clipboard manager with a Paste-style panel, pins, search operators, paste stack and rich previews. ([Website](https://nathan-poncet.github.io/whisk/)) — `Swift`
 *   [Posnic (⭐45)](https://github.com/Posnic/POS) - Offline-first open source POS and billing software for retail shops and restaurants. ([Website](https://www.posnic.com/)) — `JavaScript`
 
-### 🎧 Music (37) / ✏️ Text (17)
+### 🎧 Music (39) / ✏️ Text (17)
 
 *   [Lyrimuse (⭐537)](https://github.com/Yudaotor/lyrimuse) - Word-synced desktop lyrics for Apple Music, Spotify, QQ Music, NetEase Cloud Music, Kugou and YouTube Music / Spotify Web in the browser, with translation, romanization and Last.fm scrobbling. ([Website](https://yudaotor.github.io/lyrimuse/)) — `Swift` `Go`
 
-### 🎬 Video (61) / ✏️ Text (17)
+### 🎬 Video (64) / ✏️ Text (17)
 
 *   [Mooziac (⭐161)](https://github.com/shirkeharsh/mooziac) - Native macOS 4K YouTube video and menu bar music player with hardware acceleration, Hero Player mode, SponsorBlock, and trackpad gestures. ([Website](https://mooziac.pages.dev)) — `Swift`
 *   [BitMatch (⭐19)](https://github.com/BitmatchApp/Bitmatch) - Offloads camera cards to several drives and verifies every copy with SHA-256 before the card is erased. ([Website](https://bitmatchapp.github.io)) — `Swift`
@@ -1100,11 +1121,11 @@
 *   [Mac Classic Player (⭐57)](https://github.com/piro0919/mac-classic-player) - Keyboard-driven media player for macOS, in the spirit of Media Player Classic. ([Website](https://mcp.kkweb.io/)) — `Rust` `TypeScript`
 *   [Wave Subs (⭐35)](https://github.com/jason-jm/wavesubs) - Generates SRT/ASS subtitles from any video with local AI and auto-translates them, fully offline. ([Website](https://wavesubs.com)) — `TypeScript`
 
-### 🎵 Audio (130)
+### 🎵 Audio (133)
 
 *   [NoMicSwitch (⭐15)](https://github.com/marks-zyz/NoMicSwitch) - Pins the default audio input to the Mac's built-in microphone and locks the input volume, so AirPods never take it over. ([Website (⭐15)](https://github.com/marks-zyz/NoMicSwitch)) — `Swift`
 
-### 📊 Menubar (406) / ✏️ Text (17)
+### 📊 Menubar (411) / ✏️ Text (17)
 
 *   [Plainsay (⭐27)](https://github.com/conrader/plainsay) - Free MIT-licensed Mac dictation with on-device Whisper and Parakeet (Apple silicon, macOS 14+). ([Website](https://plainsay.app/)) — `Swift`
 *   [Reprise (⭐5)](https://github.com/nikiomori/reprise) - Call recorder that notices calls in Zoom, Meet, Teams, FaceTime and more, and records both sides, and the screen if you want, to plain files. — `Swift`
@@ -1115,11 +1136,11 @@
 *   [Translate Like Me (⭐20)](https://github.com/wiltodelta/translate-like-me) - Menu bar translator that replaces the selected text in any app, in your own writing style, via Claude, ChatGPT or Grok. ([Website (⭐20)](https://github.com/wiltodelta/translate-like-me)) — `Swift`
 *   [TuckBar (⭐10)](https://github.com/lelanddutcher/TuckBar) - Hides the menu bar on the displays you choose, covering it with your live wallpaper to reduce OLED burn-in. ([Website](https://tuckbar.com)) — `Swift`
 
-### ▶️ Player (21) / ✏️ Text (17)
+### ▶️ Player (22) / ✏️ Text (17)
 
 *   [Vespertine (⭐43)](https://github.com/szeremeta1/Vespertine) - Bit-perfect music player that switches the DAC to each track's native format, plays DSD, Dolby Atmos, TrueHD and DTS, and detects fake hi-res files. — `Swift` `C`
 
-### 🌐 Browser (26)
+### 🌐 Browser (28)
 
 *   [Dao Browser (⭐9)](https://github.com/msgbyte/dao-browser) - An open-source Chromium-based, Arc-like browser for macOS with a content-first UI, BYOK AI, and MCP support. ([Website](https://dao.msgbyte.com)) — `C++` `TypeScript`
 *   [Vane (⭐43)](https://github.com/notnaki/vane) - Native WebKit browser with sidebar tabs, Spaces, and Split View, in early development for macOS 26 or later. ([Website](https://vane.so/)) — `Swift`
@@ -1150,7 +1171,7 @@
 
 *   [JustMD (⭐12)](https://github.com/yuraist/just-md) - Native Markdown editor with hidden syntax, a rendered reading mode, and PDF export. ([Website](https://justmd.istomin.app/)) — `Swift`
 
-### 🎮 Games (20) / ✏️ Text (17)
+### 🎮 Games (21) / ✏️ Text (17)
 
 *   [Quest for Duskara (⭐14)](https://github.com/Dbhardwaj99/Quest-For-Duskara) - Single-player island strategy game where you build a town, trade, raise an army, and conquer a 15-city archipelago. ([Website](https://dbhardwaj99.github.io/Quest-For-Duskara/)) — `Swift`
 *   [Soju (⭐94)](https://github.com/BCD1210/soju) - Run Battle.net, Diablo II: Resurrected and Steam games on Apple Silicon Macs with a fully free Wine stack built from GPL sources; one-line installer. ([Website (⭐94)](https://github.com/BCD1210/soju)) — `Python` `Shell`
@@ -1173,11 +1194,11 @@
 *   [Tungsten Edge (⭐698)](https://github.com/moonbai-studio/tungsten-edge) - Per-window taskbar and Dock replacement: every open window gets its own place on the bar, one click away. ([Website](https://tungstenedge.app)) — `Swift`
 *   [WindowHop (⭐28)](https://github.com/martonpaulo/windowhop) - Window switcher that gives every open window its own tile and switches to the exact one you pick, across Spaces and displays. ([Website](https://windowhop.martonpaulo.com/)) — `Swift`
 
-### ⚙️ System (101) / ✏️ Text (17)
+### ⚙️ System (102) / ✏️ Text (17)
 
 *   [MacFanPro (⭐19)](https://github.com/macfanpro/macfanpro) - Fan control for Apple Silicon Macs with a menu bar app, smart temperature curves and a CLI. ([Website (⭐19)](https://github.com/macfanpro/macfanpro)) — `Swift`
 
-### 🔒 Security (39) / ✏️ Text (17)
+### 🔒 Security (40) / ✏️ Text (17)
 
 *   [Recall (⭐10)](https://github.com/cnazk/recall-mac) - Local-first clipboard manager with on-device semantic search, two-factor codes, and credentials that delete themselves. ([Website (⭐10)](https://github.com/cnazk/recall-mac)) — `Swift`
 *   [Ravenpass (⭐17)](https://github.com/dortanes/ravenpass) - Local-first password manager with native autofill, passkeys, and two-factor codes, with no account required. ([Website](https://ravenpass.org)) — `Go` `TypeScript` `Swift`
@@ -1194,11 +1215,11 @@
 
 ### 🔐 VPN & Proxy (18) / ✏️ Text (17)
 
-*   [Vortix (⭐805)](https://github.com/Harry-kp/vortix) - Terminal UI for WireGuard and OpenVPN with multi-tunnel control, real-time telemetry, and leak guarding. ([Website (⭐805)](https://github.com/Harry-kp/vortix)) — `Rust`
+*   [Vortix (⭐813)](https://github.com/Harry-kp/vortix) - Terminal UI for WireGuard and OpenVPN with multi-tunnel control, real-time telemetry, and leak guarding. ([Website (⭐813)](https://github.com/Harry-kp/vortix)) — `Rust`
 
 ## [Oct 19 - Oct 25, 2026](/content/2026/42/README.md)
 
-### ⏱️ Productivity (349) / ✏️ Text (17)
+### ⏱️ Productivity (353) / ✏️ Text (17)
 
 *   [Blurt (⭐86)](https://github.com/AssemblyAI/blurt) - Free, open-source dictation for macOS: hold a key, talk, and polished text lands in whatever app you're typing in. Powered by AssemblyAI speech-to-text (bring your own API key). ([Website](https://www.assemblyai.com/blurt)) — `Swift`
 *   [nastro (⭐35)](https://github.com/scaccogatto/nastro) - Terminal call recorder for macOS that captures system audio and mic (no bot joins the call) and transcribes on-device with speaker diarization, via TUI or headless CLI. ([Website (⭐35)](https://github.com/scaccogatto/nastro)) — `Go` `Swift`
@@ -1217,11 +1238,11 @@
 *   [OpenHabitTracker (⭐313)](https://github.com/Jinjinov/OpenHabitTracker) - Take notes, plan tasks, track habits. Free, open source, all data stays on your device. ([Website](https://openhabittracker.net)) — `C#`
 *   [Tameo (⭐11)](https://github.com/supergodak/tameo) - Privacy-first clipboard manager with history search, on-device image OCR, and snippets. ([Website](https://tameo.ati-mirai.co.jp)) — `Swift`
 
-### 🎵 Audio (130)
+### 🎵 Audio (133)
 
 *   [EnviousWispr (⭐233)](https://github.com/saurabhav88/EnviousWispr) - Free on-device AI dictation for macOS with Whisper and Parakeet speech models on Apple Silicon. ([Website](https://enviouswispr.com/)) — `Swift`
 
-### 📊 Menubar (406) / ✏️ Text (17)
+### 📊 Menubar (411) / ✏️ Text (17)
 
 *   [Fader (⭐96)](https://github.com/pantafive/fader) - Menu bar volume mixer with per-app volume, one-click audio output switching, and Bluetooth headphone control. ([Website](https://fader.pantafive.dev)) — `Swift`
 *   [Lurar (⭐11)](https://github.com/lsjoberg/lurar) - Menu-bar parametric EQ for headphones. Loads the AutoEq catalog and applies it system-wide via Apple's Core Audio Process Tap — no virtual audio driver. ([Website](https://lurar.app/)) — `Swift`
@@ -1232,11 +1253,11 @@
 *   [TopOff (⭐104)](https://github.com/ihazgithub/TopOff) - Menu bar app for Homebrew — a full beer mug when packages are fresh, half a mug when it's time to refill. ([Website (⭐104)](https://github.com/ihazgithub/TopOff)) — `Swift`
 *   [Vuvuzela (⭐6)](https://github.com/TadelUnso/vuvuzela) - FIFA World Cup 2026 desktop widget with live scores, group standings, and the knockout bracket. ([Website (⭐6)](https://github.com/TadelUnso/vuvuzela)) — `Swift`
 
-### 🎧 Music (37) / ✏️ Text (17)
+### 🎧 Music (39) / ✏️ Text (17)
 
 *   [Petrichor (⭐1.8k)](https://github.com/kushalpandya/Petrichor) - Offline music player for macOS with library management, smart playlists, synced lyrics and an equalizer. ([Website](https://petrichor.page)) — `Swift`
 
-### 🛠️ Utilities (484) / ✏️ Text (17)
+### 🛠️ Utilities (488) / ✏️ Text (17)
 
 *   [Qwen Scribe (⭐225)](https://github.com/VladUZH/qwen-scribe) - Private, local transcription and system-wide dictation for Apple Silicon, powered by Qwen3-ASR on MLX. ([Website (⭐225)](https://github.com/VladUZH/qwen-scribe)) — `Python` `Objective-C`
 *   [Rekody (⭐35)](https://github.com/rekody/rekody) - Voice dictation CLI for macOS: hold a hotkey, speak, and on-device transcription types the text at the cursor in any app. ([Website](https://rekody.com)) — `Rust`
@@ -1295,7 +1316,7 @@
 *   [DevProjex (⭐51)](https://github.com/Avazbek22/DevProjex) - Cross-platform macOS codebase-context app for Intel and Apple Silicon, with GUI, TUI, CLI, live preview, redaction, and a built-in read-only MCP server. ([Website (⭐51)](https://github.com/Avazbek22/DevProjex)) — `C#`
 *   [Llamaport (⭐9)](https://github.com/smkamranqadri/llamaport) - Run local GGUF models with llama-server. Reads model headers directly for real quantisation and context length, shows the full launch command before starting, reports live token rates and memory pressure, and downloads models from Hugging Face with resume that survives a kill. ([Website (⭐9)](https://github.com/smkamranqadri/llamaport)) — `Rust` `TypeScript`
 
-### 🌐 Browser (26)
+### 🌐 Browser (28)
 
 *   [Safari MCP (⭐251)](https://github.com/achiya-automation/safari-mcp) - Native Safari browser automation for AI agents on macOS, exposing 98 tools via AppleScript and JavaScript. — `JavaScript`
 
@@ -1348,13 +1369,13 @@
 
 *   [Core-Monitor (⭐125)](https://github.com/offyotto/Core-Monitor) - Open-source macOS system monitor with menu bar stats, a full dashboard, optional fan control, and Touch Bar widgets. ([Website (⭐125)](https://github.com/offyotto/Core-Monitor)) — `Swift` `Python`
 
-### 🔒 Security (39) / ✏️ Text (17)
+### 🔒 Security (40) / ✏️ Text (17)
 
 *   [Holeberry (⭐110)](https://github.com/pedrovieira/Holeberry) - A native and modern macOS menu bar app to monitor and control your Pi-hole instances. ([Website (⭐110)](https://github.com/pedrovieira/Holeberry)) — `Swift`
 *   [MakLock (⭐175)](https://github.com/dutkiewiczmaciej/MakLock) - Free macOS menu bar app that locks applications with Touch ID, Apple Watch proximity, or password using a full-screen blur overlay. ([Website](https://dutkiewiczmaciej.github.io/MakLock/)) — `Swift`
 *   [ClearanceKit (⭐57)](https://github.com/craigjbass/clearancekit) - File-access control for macOS that protects sensitive user data from supply-chain attacks using Endpoint Security. ([Website](https://craigjbass.github.io/clearancekit/)) — `Swift`
 
-### ⚙️ System (101) / ✏️ Text (17)
+### ⚙️ System (102) / ✏️ Text (17)
 
 *   [Mole Widget (⭐86)](https://github.com/TadelUnso/mole-widget) - Lightweight macOS desktop system monitor with live CPU, memory, disk, network, battery, and process metrics, managed from the menu bar. ([Website (⭐86)](https://github.com/TadelUnso/mole-widget)) — `Swift`
 *   [Performance Monitor (⭐20)](https://github.com/inequitas/performancemonitor) - Lightweight menu bar system monitor: CPU, memory, network, disk, GPU, per-sensor temperatures, SSD wear, and battery health. No telemetry. ([Website](https://perfmon.knhome.nl)) — `Swift`
@@ -1363,7 +1384,7 @@
 
 *   [Phosphene (⭐958)](https://github.com/kageroumado/phosphene) - Use any video as your macOS wallpaper on the desktop and the lock screen, picked directly from System Settings. ([Website](https://kagerou.glass/phosphene/)) — `Swift`
 
-### 🎬 Video (61) / ✏️ Text (17)
+### 🎬 Video (64) / ✏️ Text (17)
 
 *   [Kaset (⭐2.7k)](https://github.com/sozercan/kaset) - Native macOS client for YouTube Music and YouTube, built with Swift and SwiftUI. ([Website (⭐2.7k)](https://github.com/sozercan/kaset)) — `Swift`
 
@@ -1381,7 +1402,7 @@
 
 ## [Sep 14 - Sep 20, 2026](/content/2026/37/README.md)
 
-### 🛠️ Utilities (484) / ✏️ Text (17)
+### 🛠️ Utilities (488) / ✏️ Text (17)
 
 *   [Mocker (⭐371)](https://github.com/us/mocker) - Docker-compatible container CLI for macOS, built on Apple's Containerization framework. ([Website (⭐371)](https://github.com/us/mocker)) — `Swift`
 *   [markdown-quicklook (⭐14)](https://github.com/ruspg/markdown-quicklook) - Rendered Markdown Quick Look preview with syntax highlighting, YAML front matter, configurable fonts/colors, and a menu bar toggle. ([Website (⭐14)](https://github.com/ruspg/markdown-quicklook)) — `Swift`
@@ -1396,7 +1417,7 @@
 
 ## [Sep 07 - Sep 13, 2026](/content/2026/36/README.md)
 
-### 🛠️ Utilities (484) / ✏️ Text (17)
+### 🛠️ Utilities (488) / ✏️ Text (17)
 
 *   [HomeRec (⭐17)](https://github.com/melissa-pereira-deel/home-rec) - Lightweight native macOS app for recording system audio as high-quality WAV files using ScreenCaptureKit. — `Swift`
 *   [Dorothy (⭐358)](https://github.com/Charlie85270/Dorothy) - Desktop app to orchestrate multiple AI CLI agents simultaneously with automations, Kanban management, and remote control via Telegram. ([Website](https://dorothyai.app)) — `TypeScript`
@@ -1411,7 +1432,7 @@
 
 *   [OnionShare (⭐7.3k)](https://github.com/onionshare/onionshare) - Securely and anonymously share files, host websites, and chat with friends using the Tor network. ([Website](https://onionshare.org/)) — `Python` `JavaScript`
 
-### ⏱️ Productivity (349) / ✏️ Text (17)
+### ⏱️ Productivity (353) / ✏️ Text (17)
 
 *   [Shark (⭐7)](https://github.com/SSBun/Shark) - Cursor IDE workspace manager for macOS. ([Website](https://ssbun.github.io/Shark/)) — `Swift`
 
@@ -1423,24 +1444,24 @@
 
 *   [LangSwitcher (⭐37)](https://github.com/reg2005/langSwitcher) - Open-source keyboard layout text converter for macOS. ([Website](https://reg2005.github.io/langSwitcher/)) — `Swift`
 
-### ⚙️ System (101) / ✏️ Text (17)
+### ⚙️ System (102) / ✏️ Text (17)
 
 *   [ClearDisk (⭐773)](https://github.com/bysiber/cleardisk) - Visualize and clean developer caches to reclaim disk space on macOS. ([Website](https://bysiber.github.io/cleardisk/)) — `Swift`
 
 ## [Mar 02 - Mar 08, 2026](/content/2026/9/README.md)
 
-### ⚙️ System (101) / ✏️ Text (17)
+### ⚙️ System (102) / ✏️ Text (17)
 
 *   [MacNTop (⭐17)](https://github.com/CorvidLabs/MacNTop) - macOS menu bar system monitor with retro CRT aesthetics. ([Website (⭐17)](https://github.com/CorvidLabs/MacNTop)) — `Swift`
 
 ## [Feb 23 - Mar 01, 2026](/content/2026/8/README.md)
 
-### 🎵 Audio (130)
+### 🎵 Audio (133)
 
 *   [LyricGlow (⭐47)](https://github.com/ateymoori/lyricglow) - macOS application displaying synchronized lyrics with animated word-by-word glow effects for Spotify, Apple Music, and YouTube Music. — `JavaScript`
 *   [Pulp (⭐116)](https://github.com/bazalp/pulp) - Audio Sample manager. — `Rust` `TypeScript`
 
-### 🎧 Music (37) / ✏️ Text (17)
+### 🎧 Music (39) / ✏️ Text (17)
 
 *   [StargateDAW (⭐892)](https://github.com/stargatedaw/stargate) - An all-in-one digital audio workstation (DAW) and plugin suite — `C` `Python`
 
@@ -1467,7 +1488,7 @@
 *   [Zed (⭐96k)](https://github.com/zed-industries/zed) - Zed is an open source, high-performance, and multiplayer code editor ([Website](https://zed.dev)) — `Rust`
 *   [VSCodium (⭐34k)](https://github.com/VSCodium/vscodium) - Binary releases of VS Code without MS branding/telemetry/licensing. ([Website](https://vscodium.com/)) — `Shell` `Xslt`
 
-### 🛠️ Utilities (484) / ✏️ Text (17)
+### 🛠️ Utilities (488) / ✏️ Text (17)
 
 *   [Gridfy (⭐37)](https://github.com/Slllava/gridfy) - Quickly calculate column widths and get correct results for your grid. — `JavaScript` `TypeScript`
 *   [LocationSimulator (⭐3.2k)](https://github.com/Schlaubischlump/LocationSimulator) - Application to spoof your iOS or iPhoneSimulator location. ([Website](https://schlaubischlump.github.io/LocationSimulator/)) — `Swift`
@@ -1501,7 +1522,7 @@
 *   [JustTags (⭐21)](https://github.com/kaphacius/just-tags) - JustTags in a macOS app for working with BERTLV EMV tags. ([Website](https://kaphacius.github.io/just-tags/)) — `Swift`
 *   [M-Courtyard (⭐183)](https://github.com/Mcourtyard/m-courtyard) - Desktop app for fine-tuning LLMs on Apple Silicon Macs with zero code. Import documents, generate training datasets with AI, LoRA fine-tune, test, and export to Ollama — entirely offline. ([Website (⭐183)](https://github.com/Mcourtyard/m-courtyard)) — `TypeScript` `Rust` `Python`
 
-### ⏱️ Productivity (349) / ✏️ Text (17)
+### ⏱️ Productivity (353) / ✏️ Text (17)
 
 *   [Clendar (⭐747)](https://github.com/vinhnx/Clendar) - Clendar is an universal calendar app. Written in SwiftUI. ([App Store](https://apps.apple.com/us/app/clendar-a-calendar-app/id1548102041)) — `Swift`
 *   [BibDesk](https://sourceforge.net/projects/bibdesk/) - Use BibDesk to edit and manage your bibliography ([Website](https://bibdesk.sourceforge.io)) — `Objective-C`
@@ -1523,7 +1544,7 @@
 *   [Notesnook (⭐15k)](https://github.com/streetwriters/notesnook) - A fully open source and end-to-end encrypted note taking alternative to Evernote. ([Website](https://notesnook.com)) — `JavaScript` `TypeScript`
 *   [Stik (⭐278)](https://github.com/0xMassi/stik_app) - Instant thought capture for macOS. Global hotkey summons a post-it note, type and close. Notes stored as plain markdown files. ([Website](https://www.stik.ink/)) — `Rust` `TypeScript`
 
-### 🎬 Video (61) / ✏️ Text (17)
+### 🎬 Video (64) / ✏️ Text (17)
 
 *   [Yape (⭐17)](https://github.com/leonspok/Yape) - Yet Another PiP Extension. Finds all HTML5 videos on a webpage and allows you to play them in Picture-in-Picture mode from the Safari toolbar. — `Swift`
 
@@ -1531,7 +1552,7 @@
 
 *   [muCommander (⭐1.3k)](https://github.com/mucommander/mucommander) - A lightweight, cross-platform file manager with a dual-pane interface. ([Website](https://www.mucommander.com/)) — `Java`
 
-### 🎮 Games (20) / ✏️ Text (17)
+### 🎮 Games (21) / ✏️ Text (17)
 
 *   [Sabaki (⭐2.8k)](https://github.com/SabakiHQ/Sabaki) - An elegant Go board and SGF editor for a more civilized age. ([Website](https://sabaki.yichuanshen.de/)) — `JavaScript`
 
@@ -1540,7 +1561,7 @@
 *   [LibreCAD (⭐6.7k)](https://github.com/LibreCAD/LibreCAD) - LibreCAD is a free Open Source CAD application for Windows, Apple and Linux. Support and documentation are free from our large, dedicated community of users, contributors and developers. ([Website](https://librecad.org)) — `C++` `C`
 *   [Nugget (⭐835)](https://github.com/cartesiancs/nugget-app) - Video editing software designed for motion effects and versatility. — `TypeScript`
 
-### 📊 Menubar (406) / ✏️ Text (17)
+### 📊 Menubar (411) / ✏️ Text (17)
 
 *   [app-menu (⭐97)](https://github.com/barseghyanartur/app-menu) - The missing Applications Menu for macOS. — `Swift`
 
@@ -1566,7 +1587,7 @@
 
 ## [Dec 15 - Dec 21, 2025](/content/2025/50/README.md)
 
-### 🛠️ Utilities (484) / ✏️ Text (17)
+### 🛠️ Utilities (488) / ✏️ Text (17)
 
 *   [Bye-AppQuit (⭐94)](https://github.com/designsbymuzeer/Bye-Mac-App) - A minimal native macOS app to quickly view and Bulk kill running processes. ([Website (⭐94)](https://github.com/designsbymuzeer/Bye-Mac-App)) — `Swift`
 
@@ -1580,13 +1601,13 @@
 
 *   [Requestly (⭐6.8k)](https://github.com/requestly/requestly) - A lightweight open-source API Development, Testing & Mocking platform ([Website](https://requestly.com)) — `JavaScript`
 
-### 🛠️ Utilities (484) / ✏️ Text (17)
+### 🛠️ Utilities (488) / ✏️ Text (17)
 
 *   [MiddleDrag (⭐247)](https://github.com/NullPointerDepressiveDisorder/MiddleDrag) - Three-finger trackpad gestures for middle-click and middle-drag. — `Swift`
 
 ## [Dec 01 - Dec 07, 2025](/content/2025/48/README.md)
 
-### 🎵 Audio (130)
+### 🎵 Audio (133)
 
 *   [Audacity (⭐19k)](https://github.com/audacity/audacity) - Free, open source, cross-platform audio software ([Website](https://www.audacityteam.org/)) — `C`
 *   [AutoMute (⭐284)](https://github.com/yonilevy/automute) - Automatically mute the sound when headphones disconnect / Mac awake from sleep. ([Website](https://yoni.ninja/automute/)) — `Objective-C`
@@ -1607,7 +1628,7 @@
 *   [Tuner (⭐63)](https://github.com/billthefarmer/ctuner) - Musical instrument strobe tuner. — `C++` `C` `Swift`
 *   [waveSDR (⭐237)](https://github.com/getoffmyhack/waveSDR) - macOS native desktop Software Defined Radio app. — `Swift`
 
-### 🎧 Music (37) / ✏️ Text (17)
+### 🎧 Music (39) / ✏️ Text (17)
 
 *   [Karaoke Forever (⭐940)](https://github.com/bhj/KaraokeEternal) - Host awesome karaoke parties where everyone can queue songs from their phone's browser. Plays MP3+G and MP4 with WebGL visualizations. ([Website](https://www.karaoke-eternal.com/)) — `JavaScript`
 *   [Carol (⭐140)](https://github.com/AnaghSharma/Carol) - A minimal and beautiful lyrics app that stays in the menu bar of macOS. — `Swift`
@@ -1617,7 +1638,7 @@
 *   [Spotify-Cli-Mac (⭐189)](https://github.com/ersel/spotify-cli-mac) - Control Spotify without leaving your terminal. :notes: — `JavaScript`
 *   [YouTube-Music (⭐2.8k)](https://github.com/steve228uk/YouTube-Music) - macOS wrapper for music.youtube.com. — `Swift`
 
-### 🎬 Video (61) / ✏️ Text (17)
+### 🎬 Video (64) / ✏️ Text (17)
 
 *   [LosslessCut (⭐46k)](https://github.com/mifi/lossless-cut) - The swiss army knife of lossless video/audio editing without re-encoding. ([Website](https://losslesscut.app/)) — `TypeScript`
 *   [MPV (⭐39k)](https://github.com/mpv-player/mpv) - Lightweight, highly configurable media player. ([Website](https://mpv.io)) — `C`
@@ -1631,7 +1652,7 @@
 *   [VLC (⭐21k)](https://github.com/videolan/vlc) - VLC is a free and open source cross-platform multimedia player ([Website](https://www.videolan.org/vlc/)) — `C`
 *   [WebTorrent Desktop (⭐10k)](https://github.com/webtorrent/webtorrent-desktop) - Streaming torrent app. For Mac, Windows, and Linux. — `JavaScript`
 
-### 🛠️ Utilities (484) / ✏️ Text (17)
+### 🛠️ Utilities (488) / ✏️ Text (17)
 
 *   [MonitorControl (⭐35k)](https://github.com/MonitorControl/MonitorControl) - Control your external monitor brightness, contrast or volume directly from a menulet or with keyboard native keys. — `Swift` `Objective-C`
 *   [NoiseBuddy (⭐731)](https://github.com/insidegui/NoiseBuddy) - Control the listening mode on your AirPods Pro in the Touch Bar or Menu Bar. — `Swift`
@@ -1696,7 +1717,7 @@
 
 *   [Mackup (⭐15k)](https://github.com/lra/mackup) - Backup and keep your application settings in sync. — `Python`
 
-### 📊 Menubar (406) / ✏️ Text (17)
+### 📊 Menubar (411) / ✏️ Text (17)
 
 *   [shallow-backup (⭐1.3k)](https://github.com/alichtman/shallow-backup) - Easily create lightweight documentation of installed applications, dotfiles, and more. — `Python`
 *   [Airpass (⭐592)](https://github.com/alvesjtiago/airpass) - Status bar Mac application to overcome time constrained WiFi networks. — `JavaScript`
@@ -1717,7 +1738,7 @@
 *   [SwiftBar (⭐4.8k)](https://github.com/swiftbar/SwiftBar) - Powerful macOS menu bar customization tool. ([Website](https://swiftbar.app)) — `Swift`
 *   [xbar (⭐18k)](https://github.com/matryer/xbar) - Put the output from any script or program into your macOS Menu Bar. — `Objective-C`
 
-### 🌐 Browser (26)
+### 🌐 Browser (28)
 
 *   [Brave Browser (⭐24k)](https://github.com/brave/brave-browser) - Brave browser for Desktop and Laptop computers running Windows, macOS, and Linux. ([Website](https://brave.com)) — `JavaScript`
 *   [Chromium](https://chromium.googlesource.com/chromium/src/) - Chromium is an open-source browser project that aims to build a safer, faster, and more stable way for all users to experience the web. ([Website](https://www.chromium.org/)) — `JavaScript` `C++` `C`
@@ -1727,7 +1748,7 @@
 *   [otter-browser (⭐2k)](https://github.com/OtterBrowser/otter-browser) - Otter Browser aims to recreate the best aspects of the classic Opera (12.x) UI using Qt5. — `C++`
 *   [seb-mac (⭐155)](https://github.com/SafeExamBrowser/seb-mac) - Safe Exam Browser for macOS and iOS. — `C`
 
-### ⏱️ Productivity (349) / ✏️ Text (17)
+### ⏱️ Productivity (353) / ✏️ Text (17)
 
 *   [Pennywise (⭐3.9k)](https://github.com/kamranahmedse/pennywise) - Pennywise opens any website or media in a small floating window that remains on top of all other applications. It's a great alternative to Helium. — `JavaScript`
 *   [sqlectron (⭐4.8k)](https://github.com/sqlectron/sqlectron-gui) - A simple and lightweight SQL client desktop/terminal with cross database and platform support. ([Website](https://sqlectron.github.io/)) — `TypeScript`
@@ -1761,7 +1782,7 @@
 *   [Watson (⭐2.6k)](https://github.com/TailorDev/Watson) - A CLI application for time tracking. — `Python`
 *   [Whale (⭐284)](https://github.com/1000ch/whale) - Unofficial Trello app :whale. ([Website (⭐284)](https://github.com/1000ch/whale/releases)) — `TypeScript`
 
-### 🔒 Security (39) / ✏️ Text (17)
+### 🔒 Security (40) / ✏️ Text (17)
 
 *   [Privacy Redirect for Safari (⭐185)](https://github.com/smmr-software/privacy-redirect-safari) - Redirect Twitter, YouTube, Reddit, Google Maps, Google Search, and Google Translate to privacy friendly alternatives. — `Swift`
 *   [Pareto Security (⭐469)](https://github.com/paretoSecurity/pareto-mac/) - A MenuBar app to automatically audit your Mac for basic security hygiene. ([Website](https://paretosecurity.com/)) — `Swift`
@@ -1981,7 +2002,7 @@
 *   [OpenInCode (⭐920)](https://github.com/sozercan/OpenInCode) - Finder toolbar app to open current folder in Visual Studio Code. — `Objective-C`
 *   [Quick Look plugins (⭐19k)](https://github.com/sindresorhus/quick-look-plugins) - List of useful Quick Look plugins for developers. — `Objective-C` `C`
 
-### 🎮 Games (20) / ✏️ Text (17)
+### 🎮 Games (21) / ✏️ Text (17)
 
 *   [Battle for Wesnoth (⭐7k)](https://github.com/wesnoth/wesnoth) - Turn-based tactical strategy game, featuring both single-player and online multiplayer combat. ([Website](https://www.wesnoth.org/)) — `C++` `Lua` `Python`
 *   [Chess](https://opensource.apple.com/source/Chess/Chess-410.4.1/) - The chess app that comes with macOS. ([Website](https://www.apple.com/)) — `Objective-C`
@@ -2037,7 +2058,7 @@
 *   [SwiftyBeaver (⭐6k)](https://github.com/SwiftyBeaver/SwiftyBeaver) - Convenient logging during development & release in Swift. — `Swift`
 *   [syncthing-macosx (⭐4.1k)](https://github.com/syncthing/syncthing-macos) - Frugal nativemacOS macOS Syncthing application bundle. — `Objective-C`
 
-### ▶️ Player (21) / ✏️ Text (17)
+### ▶️ Player (22) / ✏️ Text (17)
 
 *   [IINA (⭐47k)](https://github.com/iina/iina) - The modern video player for macOS. ([Website](https://iina.io)) — `Swift`
 *   [MPlayerX (⭐1k)](https://github.com/niltsh/MPlayerX) - Media player on macOS. — `Objective-C`
@@ -2078,7 +2099,7 @@
 *   [Quail (⭐57)](https://github.com/1000ch/quail) - Unofficial [esa](https://esa.io) app. — `JavaScript`
 *   [RedditOS (⭐4k)](https://github.com/Dimillian/RedditOS) - A SwiftUI Reddit client for macOS. — `Swift`
 
-### ⚙️ System (101) / ✏️ Text (17)
+### ⚙️ System (102) / ✏️ Text (17)
 
 *   [Apple Juice (⭐522)](https://github.com/raphaelhanneken/apple-juice) - Advanced battery gauge for macOS. — `Swift`
 *   [AppPolice (⭐1.1k)](https://github.com/AppPolice/AppPolice) - App for macOS with a minimalistic UI which lets you quickly throttle down the CPU usage of any running process. — `Objective-C` `C`

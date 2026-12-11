@@ -6,6 +6,36 @@
 
 [ Daily / [Weekly](/content/awesome-css-group/awesome-css/week/README.md) / [Overview](/content/awesome-css-group/awesome-css/readme/README.md) ]
 
+## [Dec 11, 2026](/content/2026/12/11/README.md)
+
+### Introduction / Complementary Resources
+
+*   [CSS @ Frontend Dogma](https://frontenddogma.com/topics/css/) - CSS news and news archive.
+
+### Parsers :mag: / Editor's Draft :black_nib:
+
+*   [Lightning CSS](https://lightningcss.dev) - CSS parser, transformer, bundler, and minifier.
+
+### Miscellaneous / Editor's Draft :black_nib:
+
+*   [CodeFronts](https://codefronts.com/) - A free reference of hand-coded, copy-paste CSS components, layouts, and motion effects, each with a live in-browser playground.
+*   [CodePen](https://codepen.io/) - Online HTML/CSS/JS editor with live preview for building and sharing front-end demos.
+*   [CSS Unit Converter](https://cssunitconverter.com/) – A simple pixel converter tool to convert pixels to REM, EM, PT, Inches, CM, and more for web design & other forms of designing.
+*   [DevTools CSS Gradient Generator](https://devtools.davrapps.dev/en/gradient-generator) - Visual CSS gradient generator with linear, radial, and conic support. Outputs CSS and Tailwind classes. 100% client-side.
+*   [Norito CSS Tools](https://norito.in/design/) - Free CSS and SVG generators: gradients, box-shadow, border-radius, clamp(), easing curves, filters, tileable patterns, blob shapes, and noise textures. Copy the CSS, nothing uploaded.
+*   [Pacgie Tools](https://www.pacgie.com) - Collection of free CSS generators.
+*   [SwatchAtlas OKLCH & WCAG Tools](https://swatchatlas.com/oklch-converter/) - W3C CSS Color 4 OKLCH converter, 50-950 shade scale generator, and WCAG 2.2 contrast checker.
+*   [Your Color Picker](https://yourcolorpicker.com) - Free browser-based tool for picking colors from images, converting between HEX, RGB, and HSL, and checking WCAG contrast ratios, with no uploads and offline support.
+
+### Books :books: / 2015
+
+*   [Acing the Frontend Interview](https://www.manning.com/books/acing-the-frontend-interview) – Stand out from the crowd in frontend interviews.
+*   [Vanilla Web](https://www.manning.com/books/vanilla-web) – A guide to building serious web applications using the tools built right into the browser.
+
+### Tutorials :clapper: / 2015
+
+*   [Deoit](https://deoit.js.org) - Free browser-based code editor with interactive CSS lessons (flexbox, grid, animations, responsive design).
+
 ## [Nov 24, 2026](/content/2026/11/24/README.md)
 
 ### Miscellaneous / Editor's Draft :black_nib:
@@ -20,7 +50,7 @@
 
 ## [Oct 14, 2024](/content/2024/10/14/README.md)
 
-### Preprocessors :pill: / Editor's Draft :black_nib:
+### CSS in JS / Editor's Draft :black_nib:
 
 *   [Vanilla Extract](https://vanilla-extract.style/) - Generate static CSS using Typescript. Write type‑safe, locally scoped classes, variables and themes.
 
@@ -56,8 +86,8 @@
 
 ### CSS Working Group / Editor's Draft :black_nib:
 
-*   [W3c/csswg-drafts (⭐4.9k)](https://github.com/w3c/csswg-drafts) - Mirror of CSS WG Editor Draft repository.
 *   [W3c/css-houdini-drafts (⭐1.9k)](https://github.com/w3c/css-houdini-drafts) - Mirror of Houdini WG Editor repository.
+*   [W3c/csswg-drafts (⭐4.9k)](https://github.com/w3c/csswg-drafts) - Mirror of CSS WG Editor Draft repository.
 
 ### Parsers :mag: / Editor's Draft :black_nib:
 
@@ -72,8 +102,8 @@
 
 ### Reset and Normalize / Editor's Draft :black_nib:
 
-*   [Normalize-OpenType (⭐777)](https://github.com/kennethormandy/normalize-opentype.css) - Adds OpenType features—ligatures, kerning, and more—to Normalize.css.
 *   [Normalize (⭐53k)](https://github.com/necolas/normalize.css) - A set of CSS rules that provide better cross-browser consistency in the default styling of HTML elements.
+*   [Normalize-OpenType (⭐777)](https://github.com/kennethormandy/normalize-opentype.css) - Adds OpenType features—ligatures, kerning, and more—to Normalize.css.
 *   [Reset.css](https://meyerweb.com/eric/tools/css/reset/) - CSS Tools: Reset CSS.
 *   [Reseter.css (⭐1.3k)](https://github.com/krishdevdb/reseter.css) - A Futuristic CSS Reset/Normalizer. That Redifines Instead Of Preserving.
 *   [Sanitize.css (⭐5.3k)](https://github.com/jonathantneal/sanitize.css/) - A set of CSS rules that style with today’s best practices out-of-the-box.
@@ -86,7 +116,7 @@
 ### Code Style Guidelines :book: / Editor's Draft :black_nib:
 
 *   [Code Guide](http://codeguide.co/) by [Mark Otto](https://twitter.com/mdo)
-*   [CSS Styleguide (⭐418)](https://github.com/grvcoelho/css) by [Guilherme Rv Coelho](https://github.com/grvcoelho)
+*   [CSS Styleguide (⭐417)](https://github.com/grvcoelho/css) by [Guilherme Rv Coelho](https://github.com/grvcoelho)
 *   [Dropbox (S)CSS Style Guide (⭐1.2k)](https://github.com/dropbox/css-style-guide) by Dropbox
 *   [Google HTML/CSS Style Guide](https://google.github.io/styleguide/htmlcssguide.html) by Google
 *   [Idiomatic CSS (⭐6.6k)](https://github.com/necolas/idiomatic-css) by [Nicolas Gallagher](https://twitter.com/necolas)
@@ -100,10 +130,10 @@
 
 ### Style Guide Generators :slot_machine: / Editor's Draft :black_nib:
 
+*   [Sc5-styleguide (⭐1.2k)](https://github.com/SC5/sc5-styleguide)
 *   [Styledoc (⭐7)](https://github.com/Joony/styledoc/)
 *   [Styledocco (⭐1.1k)](https://github.com/jacobrask/styledocco)
-*   [Styledown (⭐666)](https://github.com/styledown/styledown)
-*   [Sc5-styleguide (⭐1.2k)](https://github.com/SC5/sc5-styleguide)
+*   [Styledown (⭐664)](https://github.com/styledown/styledown)
 
 ### Naming conventions & Methodologies :bulb: / Editor's Draft :black_nib:
 
@@ -120,31 +150,30 @@
 *   [Babel-plugin-css-in-js (⭐294)](https://github.com/martinandert/babel-plugin-css-in-js)
 *   [Classy (⭐23)](https://github.com/inturn/classy)
 *   [Csjs (⭐571)](https://github.com/rtsao/csjs)
-*   [Css-loader (⭐4.3k)](https://github.com/webpack/css-loader)
 *   [React-styled (⭐38)](https://github.com/bloodyowl/react-styled)
 *   [React-with-styles (⭐1.7k)](https://github.com/airbnb/react-with-styles)
-*   [Styled-jsx (⭐7.8k)](https://github.com/zeit/styled-jsx)
 *   [Styled-components (⭐41k)](https://github.com/styled-components/styled-components)
+*   [Styled-jsx (⭐7.8k)](https://github.com/zeit/styled-jsx)
 *   [Stylin (⭐180)](https://github.com/sultan99/stylin)
 
 ### CSS Polyfills / Editor's Draft :black_nib:
 
+*   [Fixed-sticky (⭐1.5k)](https://github.com/filamentgroup/fixed-sticky) - A CSS position:sticky polyfill.
 *   [Polyfill.js (⭐296)](https://github.com/philipwalton/polyfill/) - A library to make creating CSS polyfills much easier.
 *   [Prefixfree (⭐3.8k)](https://github.com/LeaVerou/prefixfree) - Break free from CSS prefix hell.
-*   [Fixed-sticky (⭐1.5k)](https://github.com/filamentgroup/fixed-sticky) - A CSS position:sticky polyfill.
 *   [Selectivizr (⭐1.7k)](https://github.com/keithclark/selectivizr) - A JavaScript utility that emulates CSS3 pseudo-classes and attribute selectors in Internet Explorer 6-8.
 
 ### Miscellaneous / Editor's Draft :black_nib:
 
+*   [Css-loader (⭐4.3k)](https://github.com/webpack/css-loader)
 *   [Flexbox Patterns](https://flexboxpatterns.com/) by cjcenizal
 *   [Single Div Project (⭐1.6k)](https://github.com/ManrajGrover/SingleDivProject) - One `<div>`. Many possibilities.
-*   [You Might Not Need JS](http://youmightnotneedjs.com/) - CSS alternatives for common JS UI components.
 *   [Xpath-to-selector (⭐14)](https://github.com/steambap/xpath-to-selector) - Convert xpath to css selector.
+*   [You Might Not Need JS](http://youmightnotneedjs.com/) - CSS alternatives for common JS UI components.
 
 ### Podcasts :radio: / Editor's Draft :black_nib:
 
 *   [CSS Podcast](https://thecsspodcast.libsyn.com/) - Una Kravets and Adam Argyle,and development.
-*   [Non Breaking Space Show](http://goodstuff.fm/nbsp) - Seeking out the best,and smartest creative people on digital art,and the accompanying blog,and UX.
 *   [Shop Talk Show](http://shoptalkshow.com/) - A live podcast with Chris Coyier and Dave Rupert about front-end web design,hosted by Anna Debenham and Brad Frost.
 *   [Style Guide Podcast](http://styleguides.io/podcast/index.html) - A small batch series of interviews on style guides,art direction,brightest,content strategy,design,Developer Advocates from Google,development,gleefully breakdown complex aspects of CSS into digestible episodes covering everything from accessibility to z-index.
 *   [Syntax](https://syntax.fm/) - A Tasty Treats Podcast for Web Developers.,typography,web technology
@@ -161,17 +190,13 @@
 *   [CSS Animation](https://twitter.com/cssanimation)
 *   [Daniel Glazman](https://twitter.com/glazou) - W3C CSS Working Group Co-chairman, entrepreneur, software engineer, geek, father of two, polyglot, duck lover. Nah. Tweets are strictly mine.
 *   [Dave McFarland](https://twitter.com/davemcfarland) - Web developer, author of CSS: The Missing Manual, JavaScript & jQuery.
-*   [Donovan Hutchinson](https://twitter.com/donovanh) - Designer, developer, writer. Occasionally blogs at <http://Hop.ie>, and currently building @cssanimation.
 *   [Eric Bidelman](https://twitter.com/ebidel) - Engineer at Google working on Chrome, web components, and Polymer.
 *   [Evangelina Ferreira](https://twitter.com/evaferreira92) - Web Designer. Professor at @multimedial\_utn HTML5 & CSS Freak. Ocassional Translator.
 *   [Guy Routledge](https://twitter.com/guyroutledge) - Front-end dev, Teacher @GA\_London, Screencaster at <http://www.atozcss.com>, property snob, Foodie.
-*   [Heydon Pickering](https://twitter.com/heydonworks) - Moderate consumer of rice. Also a UX designer, author, @smashingmag editor and programmer.
-*   [Jonathan Snook](https://twitter.com/snookca) - Designer, Developer, Writer, Speaker. I make stuff on the web. I wrote SMACSS.
 *   [Kitty Giraudel](https://twitter.com/KittyGiraudel) - Non-binary accessibility & diversity advocate, frontend developer, author.
 *   [L. David Baron](https://twitter.com/davidbaron) - Mozilla developer, CSS and W3C standards diplomat.
 *   [Mark Otto](https://twitter.com/mdo) - GitHub and Bootstrap. Formerly at Twitter. Huge nerd.
 *   [Maxime Thirouin](https://twitter.com/MoOx) - Freelance front-end vigilante, UI/UX developer.
-*   [Natalie Weizenbaum](https://twitter.com/nex3) - Trans coder lady. Lead designer/developer of @SassCSS, working for @google on @dart\_lang.
 *   [Nicolas Gallagher](https://twitter.com/necolas) - Software Engineer at @twitter.
 *   [Paul Lewis](https://twitter.com/aerotwist) - Googler who noodles with code and design.
 *   [Phil Walton](https://twitter.com/philwalton) - Engineer at Google • Open Source Advocate • Developer • Designer • Writer.
@@ -184,14 +209,10 @@
 *   [Zoe M. Gillenwater](https://twitter.com/zomigi) - Web designer/developer specializing in CSS, RWD, UX, & accessibility.
 *   [앗킨스 탭](https://twitter.com/tabatkins) - Literally Jenn Schiffer's Mom.
 
-### Videos :tv: / 2015
-
-*   [Mdo-ular CSS](http://jqueryuk.com/2015/videos.php?s=mdo-ular-css) :watch: `30:06` - Mark Otto @ jQuery UK.
-
 ### Books :books: / 2015
 
-*   [CSS: The Missing Manual](http://shop.oreilly.com/product/0636920036357.do) – Really Helpful in Advancing your Design Skills to a whole new Level
 *   [CSS Secrets](http://shop.oreilly.com/product/0636920031123.do) – Better Solutions to Everyday Web Design Problems
+*   [CSS: The Missing Manual](http://shop.oreilly.com/product/0636920036357.do) – Really Helpful in Advancing your Design Skills to a whole new Level
 
 ### Tutorials :clapper: / 2015
 
@@ -203,9 +224,9 @@
 
 ## [Mar 04, 2022](/content/2022/03/04/README.md)
 
-### Reset and Normalize / Editor's Draft :black_nib:
+### Miscellaneous / Editor's Draft :black_nib:
 
-*   [CSS Checker (⭐588)](https://github.com/ruilisi/css-checker) - Find and Reduce Similar & Duplicated CSS Scripts.
+*   [CSS Checker (⭐587)](https://github.com/ruilisi/css-checker) - Find and Reduce Similar & Duplicated CSS Scripts.
 
 ## [Oct 14, 2021](/content/2021/10/14/README.md)
 
@@ -227,10 +248,6 @@
 
 ## [Jul 13, 2021](/content/2021/07/13/README.md)
 
-### Miscellaneous / Editor's Draft :black_nib:
-
-*   [Glassmorphism CSS Generator](https://ui.glass/generator/) - Generate CSS for glassmorphism.
-
 ### Twitter :satellite: / Editor's Draft :black_nib:
 
 *   [Zoltán Szőgyényi](https://twitter.com/zoltanszogyenyi) - Web developer, Co-founder at Themesberg. I'm building Glass UI.
@@ -246,12 +263,6 @@
 ### Books :books: / 2015
 
 *   [Every Layout: Relearn CSS Layout](https://every-layout.dev/) – Solving responsive layout problems using algorithmic design.
-
-## [Jul 15, 2020](/content/2020/07/15/README.md)
-
-### Frameworks :art: / Editor's Draft :black_nib:
-
-*   [Numl](https://numl.design) - An HTML-based language and design system that lets you create responsive and accessible high-quality web interfaces with any look.
 
 ## [Jul 08, 2020](/content/2020/07/08/README.md)
 
@@ -281,18 +292,18 @@
 
 ### Parsers :mag: / Editor's Draft :black_nib:
 
-*   [CSSOM (⭐758)](https://github.com/NV/CSSOM) - CSS Object Model implemented in pure JavaScript.
+*   [CSSOM (⭐759)](https://github.com/NV/CSSOM) - CSS Object Model implemented in pure JavaScript.
 *   [CSSTree (⭐2.1k)](https://github.com/csstree/csstree) - Detailed CSS parser with syntax validator.
 *   [Gonzales PE (⭐327)](https://github.com/tonyganch/gonzales-pe) - CSS parser with support for preprocessors.
-*   [ParserLib (⭐293)](https://github.com/CSSLint/parser-lib) - CSSLint/parser-lib.
-*   [Rework (⭐2.7k)](https://github.com/reworkcss/rework) - Plugin framework for CSS preprocessing in Node.js.
-*   [Stylecow (⭐164)](https://github.com/stylecow/stylecow) - Modern CSS for all browsers.
+*   [ParserLib (⭐292)](https://github.com/CSSLint/parser-lib) - CSSLint/parser-lib.
 
 ### Preprocessors :pill: / Editor's Draft :black_nib:
 
 *   [PostCSS (⭐29k)](https://github.com/postcss/postcss) - Transforming CSS with JS plugins.
 *   [LESS (⭐17k)](https://github.com/less/less.js) - Backwards compatible with CSS, and the extra features it adds use existing CSS syntax.
+*   [Rework (⭐2.7k)](https://github.com/reworkcss/rework) - Plugin framework for CSS preprocessing in Node.js.
 *   [Sass (⭐15k)](https://github.com/sass/sass) - Mature, stable, and powerful professional-grade CSS extension language.
+*   [Stylecow (⭐164)](https://github.com/stylecow/stylecow) - Modern CSS for all browsers.
 *   [STYLIS (⭐1.8k)](https://github.com/thysultan/stylis.js) - Light-weight CSS preprocessor.
 *   [Stylus](http://learnboost.github.io/stylus/) - Expressive, robust, feature-rich CSS language built for NodeJs.
 
@@ -304,7 +315,6 @@
 *   [Chota](https://jenil.github.io/chota/) - A responsive, customizable micro-framework (3kb) with helpful utilities and a grid system.
 *   [Cirrus](https://spiderpig86.github.io/Cirrus/) - A fully responsive and comprehensive CSS framework with beautiful controls and simplistic structure.
 *   [Foundation](http://foundation.zurb.com/) - advanced responsive front-end framework.
-*   [Gralig](http://gralig.com/) - A modest, grayish CSS library.
 *   [Hasser CSS (⭐5)](https://github.com/HeavenMercy/HasserCSS) - A lightweight (12k, not minified) but useful CSS framework with flexible Grid, Hero and more.
 *   [Materialize](http://materializecss.com/) - A modern responsive front-end framework based on Material Design.
 *   [Milligram](http://milligram.io) - A minimalist CSS framework.
@@ -324,11 +334,8 @@
 
 ### CSS Development at Large-Scale Websites / Editor's Draft :black_nib:
 
-*   [Bugsnag's CSS Architecture](http://blog.bugsnag.com/bugsnags-css-architecture) by [Max Luster](https://twitter.com/maxluster)
 *   [CSS at BBC Sport](https://medium.com/@shaunbent/css-at-bbc-sport-part-1-bab546184e66) by Shaun Bent
 *   [CSS AT HOOTSUITE](http://code.hootsuite.com/css-at-hootsuite/) by Steve Mynett
-*   [GitHub's CSS](http://markdotto.com/2014/07/23/githubs-css/) by [Mark Otto](https://twitter.com/mdo)
-*   [How we do CSS at Ghost](https://dev.ghost.org/css-at-ghost/) by Paul Davis
 *   [Lonely Planet](http://ianfeather.co.uk/css-at-lonely-planet/) by [Ian Feather](https://twitter.com/ianfeather)
 *   [Medium’s CSS is actually pretty good.](https://medium.com/@fat/mediums-css-is-actually-pretty-fucking-good-b8e2a6c78b06) by [Jacob Thornton](https://twitter.com/fat)
 *   [Refining The Way We Structure Our CSS At Trello](http://blog.trello.com/refining-the-way-we-structure-our-css-at-trello/) by [Bobby Grace](https://twitter.com/bobbygrace)
@@ -342,20 +349,14 @@
 ### Style Guide / Editor's Draft :black_nib:
 
 *   [AUI](http://docs.atlassian.com/aui/latest/docs) by Atlassian Design
-*   [Design Elements](http://rizzo.lonelyplanet.com/styleguide/design-elements/colours) by lonely planet
 *   [GitHub CSS Style Guide](https://primer.github.io/) by Github
-*   [Patterns](https://ux.mailchimp.com/patterns) by MailChimp
-*   [Style Guide](https://www.starbucks.com/static/reference/styleguide/) by Starbucks
 *   [Website Style Guide Resources](http://styleguides.io/examples.html) by Awesome people
 
 ### Naming conventions & Methodologies :bulb: / Editor's Draft :black_nib:
 
 *   [Atomic OOBEMITSCSS](https://www.sitepoint.com/atomic-oobemitscss/)
 *   [BEM](https://en.bem.info/)
-*   [Kickoff CSS](http://trykickoff.com/learn/css.html#namingscheme)
 *   [MaintainableCSS](http://maintainablecss.com)
-*   [NCSS](https://ncss.io)
-*   [RSCSS](https://rscss.io/)
 
 ### CSS in JS / Editor's Draft :black_nib:
 
@@ -369,11 +370,7 @@
 
 *   [Can I use](https://caniuse.com/) - Browser support for CSS, HTML5 and other front-end web technologies.
 *   [Live editor for CSS and LESS (⭐318)](https://github.com/webextensions/live-css-editor) - Magic CSS extension for Chrome, Firefox and Edge.
-*   [RevengeCSS (⭐879)](https://github.com/Heydon/REVENGE.CSS) - A CSS bookmarklet that uses selectors to find bad markup, displaying ugly pink error messages in comic sans serif wherever you write bad HTML
-
-### Podcasts :radio: / Editor's Draft :black_nib:
-
-*   [The Web Ahead](http://5by5.tv/webahead/) - Conversations with world experts on changing technologies and future of the web.
+*   [RevengeCSS (⭐880)](https://github.com/Heydon/REVENGE.CSS) - A CSS bookmarklet that uses selectors to find bad markup, displaying ugly pink error messages in comic sans serif wherever you write bad HTML
 
 ### Twitter :satellite: / Editor's Draft :black_nib:
 
@@ -434,7 +431,7 @@
 ### Style Guide Generators :slot_machine: / Editor's Draft :black_nib:
 
 *   [Hologram (⭐2.2k)](https://github.com/trulia/hologram)
-*   [mdcss (⭐675)](https://github.com/jonathantneal/mdcss)
+*   [mdcss (⭐674)](https://github.com/jonathantneal/mdcss)
 
 ### Videos :tv: / 2015
 

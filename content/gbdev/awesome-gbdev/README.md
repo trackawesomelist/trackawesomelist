@@ -6,6 +6,14 @@ A curated list of Game Boy development resources such as tools, docs, emulators,
 
 [ Daily / [Weekly](/content/gbdev/awesome-gbdev/week/README.md) / [Overview](/content/gbdev/awesome-gbdev/readme/README.md) ]
 
+## [Dec 11, 2026](/content/2026/12/11/README.md)
+
+### Tools / Development tools
+
+*   [GB ROM layout explorer](https://codeberg.org/ISSOtm/gb-rom-layout-explorer) - A Rust program that lets you explore your RGBDS ROM's layout interactively.
+*   [rgbenv (⭐12)](https://github.com/gbdev/rgbenv) - A version manager for RGBDS. Lets you switch between multiple versions of RGBDS to suit different projects.
+*   [rgbobj (⭐7)](https://github.com/gbdev/rgbobj) - A Rust program that allows examining RGBDS object files ("RGB objects") in a human-friendly manner.
+
 ## [Dec 08, 2026](/content/2026/12/08/README.md)
 
 ### Assemblers / Misc
@@ -178,7 +186,7 @@ A curated list of Game Boy development resources such as tools, docs, emulators,
 
 ### Tools / Development tools
 
-*   [opcode\_count (⭐2)](https://github.com/rondnelson99/opcode_count) - Generates statistics on which CPU instructions are run the most often using Python and Emulicious
+*   [opcode\_count (⭐2)](https://github.com/rondnelson99/opcode_count) - Generates statistics on which CPU instructions are run the most often using Python and Emulicious.
 
 ## [Apr 12, 2023](/content/2023/04/12/README.md)
 

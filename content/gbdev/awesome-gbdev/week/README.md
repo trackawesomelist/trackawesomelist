@@ -21,6 +21,12 @@ A curated list of Game Boy development resources such as tools, docs, emulators,
 *   [bsnes (⭐2k)](https://github.com/bsnes-emu/bsnes) - A multi-platform emulator Super Nintendo (Super Famicom) emulator with true Super Game Boy emulation (using the SameBoy core).
 *   [higan (⭐1.4k)](https://github.com/higan-emu/higan) - A multi-system emulator that includes proper Super Game Boy emulation.
 
+### Tools / Development tools
+
+*   [GB ROM layout explorer](https://codeberg.org/ISSOtm/gb-rom-layout-explorer) - A Rust program that lets you explore your RGBDS ROM's layout interactively.
+*   [rgbenv (⭐12)](https://github.com/gbdev/rgbenv) - A version manager for RGBDS. Lets you switch between multiple versions of RGBDS to suit different projects.
+*   [rgbobj (⭐7)](https://github.com/gbdev/rgbobj) - A Rust program that allows examining RGBDS object files ("RGB objects") in a human-friendly manner.
+
 ## [Oct 19 - Oct 25, 2026](/content/2026/42/README.md)
 
 ### Emulator Development / Misc
@@ -172,7 +178,7 @@ A curated list of Game Boy development resources such as tools, docs, emulators,
 
 ### Tools / Development tools
 
-*   [opcode\_count (⭐2)](https://github.com/rondnelson99/opcode_count) - Generates statistics on which CPU instructions are run the most often using Python and Emulicious
+*   [opcode\_count (⭐2)](https://github.com/rondnelson99/opcode_count) - Generates statistics on which CPU instructions are run the most often using Python and Emulicious.
 
 ## [Apr 10 - Apr 16, 2023](/content/2023/15/README.md)
 

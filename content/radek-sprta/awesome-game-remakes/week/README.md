@@ -6,6 +6,16 @@ Actively maintained open-source game remakes.
 
 [ [Daily](/content/radek-sprta/awesome-game-remakes/README.md) / Weekly / [Overview](/content/radek-sprta/awesome-game-remakes/readme/README.md) ]
 
+## [Dec 14 - Dec 20, 2026](/content/2026/50/README.md)
+
+### FPS
+
+*   [ETGold (⭐4)](https://github.com/krazyjakee/etgold) - Modern Rust and Bevy client and dedicated server for Wolfenstein: Enemy Territory (Protocol 84) for Windows, macOS, and Linux.
+
+### Strategy
+
+*   [OpenCan (⭐2)](https://github.com/krazyjakee/OpenCan) - Modern Rust port and faithful engine reimplementation of Worms 2 (1997) for Windows, macOS, and Linux.
+
 ## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
 
 ### Action
@@ -905,7 +915,7 @@ Actively maintained open-source game remakes.
 *   [OpenRCT2 (⭐17k)](https://github.com/OpenRCT2/OpenRCT2) - Recreation of RollerCoaster Tycoon 2.
 *   [OpenSAGE (⭐1.7k)](https://github.com/OpenSAGE/OpenSAGE) - C# reimplementation of SAGE, the game engine used by a bunch of EA Pacific games, including Command & Conquer: Generals and Battle for Middle Earth.
 *   [OpenSC2K (⭐5.4k)](https://github.com/nicholas-ochoa/OpenSC2K) - Remake of SimCity 2000 by Maxis in Godot engine.
-*   [OpenTTD (⭐8.5k)](https://github.com/OpenTTD/OpenTTD) - OpenTTD is a transport simulation game based upon the popular game Transport Tycoon Deluxe, written by Chris Sawyer. :flower\_playing\_cards:
+*   [OpenTTD (⭐8.6k)](https://github.com/OpenTTD/OpenTTD) - OpenTTD is a transport simulation game based upon the popular game Transport Tycoon Deluxe, written by Chris Sawyer. :flower\_playing\_cards:
 *   [OpenXcom (⭐2.3k)](https://github.com/SupSuper/OpenXcom) - Clone of UFO: Enemy Unknown and X-COM: Terror From the Deep.
 *   [OutpostHD (⭐149)](https://github.com/OutpostUniverse/OPHD) - Remake of Sierra On-Line's Outpost.
 *   [Race into Space (⭐239)](https://github.com/raceintospace/raceintospace) - Version of Interplay's Buzz Aldrin's Race into Space.

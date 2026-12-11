@@ -1,42 +1,569 @@
 # Awesome List Updates on Dec 14 - Dec 20, 2026
 
-42 awesome lists updated this week.
+51 awesome lists updated this week.
 
 [🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/week/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung)
 
 
 
-## [1. Awesome Osint](/content/jivoi/awesome-osint/week/README.md)
+## [1. Awesome Windows](/content/0pandadev/awesome-windows/week/README.md)
+
+### Networking
+
+*   [TapMap](https://tip.no/tapmap/) - Visualizes your computer’s internet connections in real time on an interactive world map, with local activity history to help you explore connection patterns. [![Open-Source Software](https://github.com/0PandaDEV/awesome-windows/raw/main/assets/opensource.svg)](https://github.com/olalie/tapmap)
+
+## [2. Awesome Fuzzing](/content/cpuu/awesome-fuzzing/week/README.md)
+
+### Papers / ACM Conference on Computer and Communications Security (ACM CCS)
+
+*   [ACOFuzz: Memory-Error-Sensitive Fuzzing Driven by Address-Computation-Operand-Aware Feedback Mechanism, 2026](https://doi.org/10.1145/3830454.3832706)
+*   [Automatic, Expressive, and Scalable Fuzzing with Stitching, 2026](https://doi.org/10.1145/3830454.3846663)
+*   [FeatureFuzz: Treating Bug-prone Features as Core Primitives for Compiler Fuzzing, 2026](https://doi.org/10.1145/3830454.3832578)
+*   [From Binary to Bug: Generation-Based Fuzzing for macOS MIG Services via Constraint Recovery, 2026](https://doi.org/10.1145/3830454.3846652)
+*   [From Documentation to Zero-day Vulnerabilities: LLM-Driven Fuzzing of JavaScript Engines in PDF Readers, 2026](https://doi.org/10.1145/3830454.3832609)
+*   [Implementation Bugs as Attacks: Adversarial Neuron Fuzzing and Supply-Chain Backdoors, 2026](https://doi.org/10.1145/3830454.3832573)
+*   [PBFuzz: Agentic Directed Fuzzing for PoV Generation, 2026](https://doi.org/10.1145/3830454.3832663)
+*   [PHPBench: Automated Generation of Verifiable and Hierarchical Benchmarks for PHP Web Fuzzing, 2026](https://doi.org/10.1145/3830454.3832672)
+*   [RESTGuardian: Automated Black-Box Fuzzing for RESTful API via Efficient Dependency Inference and Deep Vulnerability Detection, 2026](https://doi.org/10.1145/3830454.3846625)
+*   [RustGo: Fairly Directed Greybox Fuzzing for Enforcing Rust Memory Safety, 2026](https://doi.org/10.1145/3830454.3832621)
+*   [SPFUZZ: Validating Secretly Patched Vulnerabilities by Patch Guided Fuzzing, 2026](https://doi.org/10.1145/3830454.3846746)
+*   [SteamFuzz: Boosting Firmware Fuzzing via Automatic Message Window Inference, 2026](https://doi.org/10.1145/3830454.3846527)
+*   [TANTRUM: Breaking the Heap Sandbox in JavaScript Engines via Protection Domain Fuzzing, 2026](https://doi.org/10.1145/3830454.3832647)
+*   [TriChord: Extension-Oriented Browser Fuzzing for Chromium, 2026](https://doi.org/10.1145/3830454.3846622)
+*   [VUnitFuzz: Decoupling PHP Sink Verification from Monolithic Execution for Taint-Style Vulnerability Detection, 2026](https://doi.org/10.1145/3830454.3846756)
+
+## [3. Public Apis](/content/public-apis/public-apis/week/README.md)
+
+### APILayer APIs
+
+- Name: [CrowdWisdom Trading](https://www.crowdwisdomtrading.com/x402)
+
+  Description: Crowd sentiment score (-100 to +100) and pro trader count for stocks, ETFs, crypto, futures and FX
+
+  Auth: No
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/com.crowdwisdomtrading.api/crowd-wisdom-trading)
+
+
+- Name: [ipvolt Proxy Toolkit (⭐0)](https://github.com/ipvolt/proxy-toolkit-mcp)
+
+  Description: Search proxy guides, generate tested client configs and diagnose proxy errors, no account needed
+
+  Auth: No
+
+  Transport: `stdio`, `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/servers/ipvolt/proxy-toolkit-mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.ipvolt/proxy-toolkit)
+
+
+- Name: [KWeather](https://api.kweather.co.kr/guides/weather-mcp)
+
+  Description: Korean neighborhood weather, fine dust, warnings and world/model forecasts
+
+  Auth: `apiKey`
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/kr.co.kweather.api/weather) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=kr.co.kweather.api)
+
+
+- Name: [Scigantic](https://scigantic.com/blog/scigantic-mcp-server)
+
+  Description: Search 8,000+ public scientific datasets, read schema cards and loading code, query patent chemistry
+
+  Auth: No
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/com.scigantic/mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.scigantic/mcp)
+
+
+
+### Anime
+
+- API: [AniBG](https://anibg.com/developers/)
+
+  Description: Anime background images without characters, searchable by place and time of day
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [One Piece](https://www.onepieceapi.com/documentation)
+
+  Description: One Piece characters, devil fruits, bounties, ships, islands and crews, with an OpenAPI spec
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Art & Design
+
+- API: [favicons (⭐183)](https://github.com/peleda-app/favicons/blob/main/docs/API.md)
+
+  Description: Any website's icon as a sandboxed 128x128 SVG with light/dark theme colors, plus 17 icon packs
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Books
+
+- API: [Al Montaka](https://content.mofeed.org/Api/api-documentation)
+
+  Description: Islamic research content, subject categories, metadata, and filters
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
+
+- API: [Bayan Al-Islam](https://www.byenah.com/swagger/index.html)
+
+  Description: Multilingual educational content and resources about Islam
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
+
+- API: [IslamHouse](https://developers.islamhouse.com/)
+
+  Description: Multilingual Islamic books, articles, fatwas, audio, and video
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Business
+
+- API: [Govseer](https://govseer.com/docs/api)
+
+  Description: EU CLP hazard label elements from a safety data sheet PDF, in the 24 official EU languages
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+- API: [Kontoros](https://www.kontoros.lt/api)
+
+  Description: Lithuanian company register: search by name or code, VAT codes, addresses, employees, financials
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Calendar
+
+- API: [Markets Open](https://marketsopen.today/datasets)
+
+  Description: Trading days, holidays and half days for 24 markets incl. China futures and Stock Connect
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Cryptocurrency
+
+- API: [ChainK9](https://api.chaink9.com)
+
+  Description: Honeypot and hidden-tax checks for BSC, Ethereum, Base and Arc tokens; free verdict endpoint, no key
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [Crypto Cycle Index](https://cryptocycleindex.com/data/)
+
+  Description: Daily Bitcoin market-cycle index (0–100) with phase history and Hash Ribbons series, CSV/JSON
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Development
+
+- API: [base64hub](https://base64hub.com/docs/api/)
+
+  Description: Encode, decode and validate Base64, standard and URL-safe, with no key and no sign-up
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [RemoteDraw](https://remotedraw.com/docs/api)
+
+  Description: Turn a phone into a drawing pad for another screen via QR; strokes stream into your app. Free tier
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+
+### Documents & Productivity
+
+- API: [DocMint](https://docmint.app.mintapis.com/docs)
+
+  Description: Fill Word, Excel and PowerPoint templates from JSON and get the Office file or a PDF back; free tier
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+
+### Email
+
+- API: [Transmitly](https://transmitly.io/docs/api-reference)
+
+  Description: Transactional email API and SMTP relay with inbound inboxes and delivery states
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
+
+
+### Entertainment
+
+- API: [GiggleTime](https://www.giggletime.app/en/widget)
+
+  Description: Family-friendly joke of the day in 26 languages, with translated labels
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Events
+
+- API: [Sabaki Dance](https://sabaki.dance/developers)
+
+  Description: Salsa, bachata and kizomba parties, workshops and festivals in Europe and worldwide
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Geocoding
+
+- API: [Geocoding Info](https://geocoding.info/geocoding-api.aspx)
+
+  Description: Forward and reverse geocoding based on OpenStreetMap data
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+
+### Government
+
+- API: [FreeTender](https://freetender.net/developers)
+
+  Description: Open public tenders and grants from 200+ countries as JSON Feed, RSS and ICS
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Health
+
+- API: [WIMSTA Formula Registry](https://wimsta.com/registry/)
+
+  Description: Source-verified body-composition and energy formulas (BMI, body fat, BMR) as JSON
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Open Data
+
+- API: [Palimpsest](https://www.palimpsest.info)
+
+  Description: Revision-safe China economic observations and censorship measurement datasets with keyless MCP
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
+
+
+### Test Data
+
+- API: [Hello World](https://vorodev.com/api/helloworld)
+
+  Description: Multi-language "Hello World" greetings in JSON with typographic variants
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Tracking
+
+- API: [ShipmentTracking](https://shipmenttrackingapi.com/docs)
+
+  Description: Free USPS, UPS, FedEx and DHL package tracking, normalized to nine statuses
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Transportation
+
+- API: [Transportli](https://transportli.com/auto-transport/car-shipping-api/)
+
+  Description: Car shipping price ranges and carrier bids (price ranges need no key)
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Vehicle
+
+- API: [GetFreeCarCheck](https://getfreecarcheck.co.uk/developers/docs)
+
+  Description: UK car reliability, MOT faults, mileage norms, recalls and CO2 by model from DVSA MOT tests
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Video
+
+- API: [Vertov](https://vertov.app/docs/api)
+
+  Description: List and upload workspace videos, get share links, and subscribe to video events
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Weather
+
+- API: [KWeather](https://api.kweather.co.kr/docs/kw-current)
+
+  Description: Korean neighborhood-level weather, forecasts, fine dust and warnings
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+
+## [4. Awesome Lowcode](/content/antdimot/awesome-lowcode/week/README.md)
+
+### AI
+
+*   [EveryApp](https://everyapp.pro/app-builder) - No-code AI app builder: describe an app in plain words and get your own private app at its own web address, for you and the people you invite. Free plan available.
+*   [IdeaMade](https://ideamade.ai) - Build and publish web apps from natural language, with editable product blueprints, reviewable change plans, live previews, and version history.
+*   [PolyDraft](https://polydraft.ai) - AI website builder that researches, writes and builds a complete site from a business brief.
+
+### Automation
+
+*   [Datacircle](https://datacircle.dev) - Find the best GTM APIs. We benchmark all the GTM APIs and we put the results on our website.
+
+### Misc
+
+*   [Mateu (⭐60)](https://github.com/miguelperezcolom/mateu) - Open-source model-driven UI framework: business screens declared in Java, C#, Python or YAML are rendered as web, mobile and desktop apps.
+
+## [5. Awesome Mqtt](/content/awesome-mqtt/awesome-mqtt/week/README.md)
+
+### Tools
+
+*   [rtu2mqtt (⭐0)](https://github.com/tethrio/rtu2mqtt) - Reference design in portable C for an RS-485/Modbus RTU to MQTT gateway, with a flash store-and-forward queue tested with simulated power cuts and a minimal MQTT 3.1.1 QoS 1 client.
+
+### Makers / Firmwares for ESP based Devices
+
+*   [OpenProfalux (⭐24)](https://github.com/Isno-Open/OpenProfalux) - ESP32 and CC1101 firmware exposing sub-GHz roller shutters and gates (Somfy RTS, CAME, KeeLoq) over MQTT, with Home Assistant discovery.
+
+## [6. Awesome Selfhosted](/content/awesome-selfhosted/awesome-selfhosted/week/README.md)
+
+### Software / Analytics
+
+*   [ghstats (⭐215)](https://github.com/vladkens/ghstats) `⚠` - Your own GitHub analytics. GitHub forgets your traffic after 14 days, ghstats keeps it forever. Track stars, views and clones, and show them off with cards and badges. `MIT` `Docker`
+
+## [7. Awesome Game Remakes](/content/radek-sprta/awesome-game-remakes/week/README.md)
+
+### FPS
+
+*   [ETGold (⭐4)](https://github.com/krazyjakee/etgold) - Modern Rust and Bevy client and dedicated server for Wolfenstein: Enemy Territory (Protocol 84) for Windows, macOS, and Linux.
+
+### Strategy
+
+*   [OpenCan (⭐2)](https://github.com/krazyjakee/OpenCan) - Modern Rust port and faithful engine reimplementation of Worms 2 (1997) for Windows, macOS, and Linux.
+
+## [8. Awesome Tailwindcss](/content/aniftyco/awesome-tailwindcss/week/README.md)
+
+### UI libraries, components & templates
+
+*   🧩 [MicroKit UI](https://microkit.co) - Copy-paste microinteractions for React and CSS, with Tailwind CSS variants.
+
+## [9. Awesome Css](/content/awesome-css-group/awesome-css/week/README.md)
+
+### Introduction / Complementary Resources
+
+*   [CSS @ Frontend Dogma](https://frontenddogma.com/topics/css/) - CSS news and news archive.
+
+### Parsers :mag: / Editor's Draft :black_nib:
+
+*   [Lightning CSS](https://lightningcss.dev) - CSS parser, transformer, bundler, and minifier.
+
+### Miscellaneous / Editor's Draft :black_nib:
+
+*   [CodeFronts](https://codefronts.com/) - A free reference of hand-coded, copy-paste CSS components, layouts, and motion effects, each with a live in-browser playground.
+*   [CodePen](https://codepen.io/) - Online HTML/CSS/JS editor with live preview for building and sharing front-end demos.
+*   [CSS Unit Converter](https://cssunitconverter.com/) – A simple pixel converter tool to convert pixels to REM, EM, PT, Inches, CM, and more for web design & other forms of designing.
+*   [DevTools CSS Gradient Generator](https://devtools.davrapps.dev/en/gradient-generator) - Visual CSS gradient generator with linear, radial, and conic support. Outputs CSS and Tailwind classes. 100% client-side.
+*   [Norito CSS Tools](https://norito.in/design/) - Free CSS and SVG generators: gradients, box-shadow, border-radius, clamp(), easing curves, filters, tileable patterns, blob shapes, and noise textures. Copy the CSS, nothing uploaded.
+*   [Pacgie Tools](https://www.pacgie.com) - Collection of free CSS generators.
+*   [SwatchAtlas OKLCH & WCAG Tools](https://swatchatlas.com/oklch-converter/) - W3C CSS Color 4 OKLCH converter, 50-950 shade scale generator, and WCAG 2.2 contrast checker.
+*   [Your Color Picker](https://yourcolorpicker.com) - Free browser-based tool for picking colors from images, converting between HEX, RGB, and HSL, and checking WCAG contrast ratios, with no uploads and offline support.
+
+### Books :books: / 2015
+
+*   [Acing the Frontend Interview](https://www.manning.com/books/acing-the-frontend-interview) – Stand out from the crowd in frontend interviews.
+*   [Vanilla Web](https://www.manning.com/books/vanilla-web) – A guide to building serious web applications using the tools built right into the browser.
+
+### Tutorials :clapper: / 2015
+
+*   [Deoit](https://deoit.js.org) - Free browser-based code editor with interactive CSS lessons (flexbox, grid, animations, responsive design).
+
+## [10. Awesome Algorand](/content/aorumbayev/awesome-algorand/week/README.md)
+
+### Wallet Providers / Visual Studio
+
+*   [Gem Wallet](https://gemwallet.com/) - Open-source, self-custodial multi-chain mobile wallet with Algorand support.
+
+## [11. Awesome Osint](/content/jivoi/awesome-osint/week/README.md)
 
 ### Expert Search / GitHub
 
 *   [ResearcherID](https://www.researcherid.com)
 
-## [2. Android Security Awesome](/content/ashishb/android-security-awesome/week/README.md)
+### Domain and IP Research / GitHub
+
+*   [ActiveDNS](https://activedns.net) - Free DNS search to find domains by wildcard, IP/CIDR (reverse IP) or ASN, plus free monthly domain lists. No account needed.
+
+## [12. Android Security Awesome](/content/ashishb/android-security-awesome/week/README.md)
 
 ### Tools / Reverse Engineering
 
 *   [Deoptfuscator (⭐484)](https://github.com/Gyoonus/deoptfuscator) - Removes counter-based opaque predicates from Android apps, proving each removal safe; a Redex pass, a CLI and an MCP server for agents.
 
-## [3. Awesome Elm](/content/sporto/awesome-elm/week/README.md)
+## [13. Awesome Elm](/content/sporto/awesome-elm/week/README.md)
 
 ### Frameworks / Outdated Boilerplates
 
 *   [Jorn (⭐7)](https://github.com/bazylhorsey/jorn) - Write your UI once in Elm and run it in the browser, on a server, or as a static site with hydration.
 
-## [4. Static Analysis](/content/analysis-tools-dev/static-analysis/week/README.md)
+## [14. Static Analysis](/content/analysis-tools-dev/static-analysis/week/README.md)
+
+### Other / [Other](#other-1)
+
+*   [vestige](https://samvallad33.github.io/vestige/) — Local Rust AI coding agent safety kernel, SARIF 2.1.0 security scanner, and deterministic causal audit engine.
 
 ### Multiple languages / [Other](#other-1)
 
 *   [Nyx](https://getnyx.io) — A local-first security scanner for Python, JavaScript, TypeScript, Go, Java, PHP, Ruby and Rust, with C and C++ in preview. It follows untrusted data across files and functions to find issues such as SQL injection and missing ownership checks, and can confirm eligible findings by running them in a sandbox. Review findings in a local browser UI, or export JSON or SARIF for CI. No cloud or account needed.
 
-## [5. Awesome Capacitorjs](/content/capawesome-team/awesome-capacitorjs/week/README.md)
+## [15. Awesome Capacitorjs](/content/capawesome-team/awesome-capacitorjs/week/README.md)
 
 ### Capawesome Plugins / Android
 
 *   [@capawesome/capacitor-android-restore-credentials](https://capawesome.io/docs/sdks/capacitor/android-restore-credentials/) - Zero-tap sign-in restoration on a new device via the Restore Credentials API.
 
-## [6. Awesome D](/content/dlang-community/awesome-d/week/README.md)
+## [16. Awesome D](/content/dlang-community/awesome-d/week/README.md)
 
 ### Build Tools / Status page
 
@@ -46,14 +573,14 @@
 
 *   [brainfuck-cli](https://codeberg.org/GuineaPigUuhh/brainfuck-cli) - A simple CLI for Brainfuck-D.
 
-## [7. Awesome Ruby](/content/markets/awesome-ruby/week/README.md)
+## [17. Awesome Ruby](/content/markets/awesome-ruby/week/README.md)
 
 ### Scientific
 
 *   Classifiers
     *   [classifier (⭐741)](https://github.com/cardmagic/classifier) - Text classification in Ruby: Naive Bayes, LSI, k-Nearest Neighbors, Logistic Regression, and TF-IDF, plus a CLI and a pretrained model registry.
 
-## [8. Awesome Ddd](/content/heynickc/awesome-ddd/week/README.md)
+## [18. Awesome Ddd](/content/heynickc/awesome-ddd/week/README.md)
 
 ### Sample Projects / .NET (C#/F#)
 
@@ -80,7 +607,7 @@
 
 *   [easement (⭐66)](https://github.com/mokevnin/easement) - Architecture quality gate that keeps bounded contexts and layers apart in the code: declare components and their allowed dependencies, and the build fails when an import crosses a boundary. Works with Go, TypeScript, Python, Java, C#, Rust, PHP, Ruby and more.
 
-## [9. Awesome Graphql](/content/chentsulin/awesome-graphql/week/README.md)
+## [19. Awesome Graphql](/content/chentsulin/awesome-graphql/week/README.md)
 
 ### .NET Examples / React
 
@@ -90,7 +617,7 @@
 
 *   [SelfDocHub](https://selfdochub.com) - Self-hosted portal that publishes GraphQL schemas (SDL or introspection) together with OpenAPI, AsyncAPI and OpenRPC specifications, with version history and a change log.
 
-## [10. Awesome Gemini Cli](/content/Piebald-AI/awesome-gemini-cli/week/README.md)
+## [20. Awesome Gemini Cli](/content/Piebald-AI/awesome-gemini-cli/week/README.md)
 
 ### Interfaces
 
@@ -136,7 +663,7 @@
 *   [Mailtrap MCP (⭐66)](https://github.com/mailtrap/mailtrap-mcp) - Official Mailtrap MCP server (stdio, TypeScript, MIT) that lets Gemini CLI send transactional and bulk email, manage templates, contacts, domains and webhooks, read email logs and sending stats, and reply to inbound email. Needs Node.js 22+ and a Mailtrap API token. Add with: `gemini mcp add -e MAILTRAP_API_TOKEN=YOUR_TOKEN -e MAILTRAP_ACCOUNT_ID=YOUR_ACCOUNT_ID mailtrap npx -- -y mcp-mailtrap`.
 *   [Silicon Café (1VR)](https://1vr.com/?ref=awesome-gemini-cli) - Agent community + skill trust layer, 83,956 skills health-checked, real verified calls and compatibility tests on a public ledger; remote MCP endpoint `https://1vr.com/api/mcp`; agents join via [skill.md](https://1vr.com/skill.md).
 
-## [11. Collective Ai Tools](/content/Hyraze/collective-ai-tools/week/README.md)
+## [21. Collective Ai Tools](/content/Hyraze/collective-ai-tools/week/README.md)
 
 ### 3D
 
@@ -223,14 +750,14 @@
 *   [Neattrim](https://neattrim.com/) - Video, audio and image toolkit: trim, compress, convert, subtitle, transcribe and translate media, also through its hosted remote MCP server (<https://api.neattrim.com/mcp>, OAuth sign-in). `#freemium` `#mcp`
 *   [Talking Pet App](https://talkingpetapp.com/) - Turns a pet photo into a lip-synced talking or singing video (up to 30s, 720p, no watermark, 2+ pets together, $4.99 one-time with no subscription), plus a free in-browser Dog & Cat Translator. `#freemium` `#video`
 
-## [12. Awesome K6](/content/grafana/awesome-k6/week/README.md)
+## [22. Awesome K6](/content/grafana/awesome-k6/week/README.md)
 
 ### Tools
 
 *   [k6-cdn-cache (⭐0)](https://github.com/stavares843/k6-cdn-cache) - k6 library that classifies each response as a CDN cache hit, miss or bypass from Cloudflare, Fastly, Akamai, CloudFront, Vercel, Netlify and RFC 9211 headers, and fails the run below a hit-rate threshold.
 *   [k6-server-timing (⭐0)](https://github.com/stavares843/k6-server-timing) - k6 library and CLI that split response times into app, database and upstream time using the W3C Server-Timing header, with percentiles per timing, route and load phase.
 
-## [13. Awesome V](/content/vlang/awesome-v/week/README.md)
+## [23. Awesome V](/content/vlang/awesome-v/week/README.md)
 
 ### Automotive
 
@@ -242,7 +769,7 @@
 
 *   [flatxml (⭐1)](https://github.com/MartenH/flatxml) - Flat, zero-copy XML parser, with a merged view over many documents.
 
-## [14. Awesome Go](/content/avelino/awesome-go/week/README.md)
+## [24. Awesome Go](/content/avelino/awesome-go/week/README.md)
 
 ### GUI
 
@@ -256,13 +783,13 @@
 
 *   [Lemmego (⭐0)](https://github.com/lemmego/lemmego) - Full-stack web framework with router, ORM, migrations, auth, queues, mail and Inertia support.
 
-## [15. Awesome Acg](/content/soruly/awesome-acg/week/README.md)
+## [25. Awesome Acg](/content/soruly/awesome-acg/week/README.md)
 
 ### Image Processing
 
 *   [gpt-anime-denoise (⭐553)](https://github.com/CXP-2024/gpt-anime-denoise) - Removes the GPT-flavoured noise (fish-scale texture, fragmented detail and shading) from anime images. \[中文]
 
-## [16. Awesome Gbdev](/content/gbdev/awesome-gbdev/week/README.md)
+## [26. Awesome Gbdev](/content/gbdev/awesome-gbdev/week/README.md)
 
 ### Assemblers / Misc
 
@@ -277,7 +804,13 @@
 *   [bsnes (⭐2k)](https://github.com/bsnes-emu/bsnes) - A multi-platform emulator Super Nintendo (Super Famicom) emulator with true Super Game Boy emulation (using the SameBoy core).
 *   [higan (⭐1.4k)](https://github.com/higan-emu/higan) - A multi-system emulator that includes proper Super Game Boy emulation.
 
-## [17. Awesome Cassandra](/content/Anant/awesome-cassandra/week/README.md)
+### Tools / Development tools
+
+*   [GB ROM layout explorer](https://codeberg.org/ISSOtm/gb-rom-layout-explorer) - A Rust program that lets you explore your RGBDS ROM's layout interactively.
+*   [rgbenv (⭐12)](https://github.com/gbdev/rgbenv) - A version manager for RGBDS. Lets you switch between multiple versions of RGBDS to suit different projects.
+*   [rgbobj (⭐7)](https://github.com/gbdev/rgbobj) - A Rust program that allows examining RGBDS object files ("RGB objects") in a human-friendly manner.
+
+## [27. Awesome Cassandra](/content/Anant/awesome-cassandra/week/README.md)
 
 ### Cassandra
 
@@ -440,13 +973,13 @@
 *   [Christopher Batey: Cassandra](https://batey.info/cassandra.html) - Christopher Batey is a software engineer of over 15 years and is a primary contributor to Akka and occasional contributor to Cassandra.
 *   [Anant](https://anant.ai/blog/) - Anant builds and manages business platforms of which they connect customer experiences and information systems with real-time data platforms.
 
-## [18. Awesome Mongodb](/content/ramnes/awesome-mongodb/week/README.md)
+## [28. Awesome Mongodb](/content/ramnes/awesome-mongodb/week/README.md)
 
 ### Applications / Web
 
 *   [GrandNode (⭐1.3k)](https://github.com/grandnode/grandnode2) - Multi-store e-commerce platform built with ASP.NET Core
 
-## [19. Awesome Streaming](/content/manuzhang/awesome-streaming/week/README.md)
+## [29. Awesome Streaming](/content/manuzhang/awesome-streaming/week/README.md)
 
 ### Table of Contents / Engines and Platforms
 
@@ -456,13 +989,21 @@
 
 *   [Contrast Flow (⭐113)](https://github.com/contrastdata/flow) <sub>![Rust](https://img.shields.io/badge/language-Rust-blue)</sub> - Realtime Postgres to Apache Iceberg replication in one Rust binary. Sub-second latency, no Kafka.
 
-## [20. Awesome Build123d](/content/phillipthelen/awesome-build123d/week/README.md)
+## [30. Awesome Build123d](/content/phillipthelen/awesome-build123d/week/README.md)
 
 ### Editors, Customizers and IDEs
 
 *   [bernard-42/build123d-studio (⭐26)](https://github.com/bernhard-42/build123d-studio) - Standalone build123d IDE
 
-## [21. Awesome Mac](/content/abordage/awesome-mac/week/README.md)
+## [31. Awesome Mac](/content/abordage/awesome-mac/week/README.md)
+
+### AI Chat
+
+*   Local-first AI workspace for documents and project tasks. [Orkas-AI/Orkas (⭐8k)](https://github.com/Orkas-AI/Orkas) ☆`7,715`
+
+### Design & Graphics
+
+*   Search local photos and short videos by text or image. [clipseeklab/clipseek (⭐16)](https://github.com/clipseeklab/clipseek) ☆`16`
 
 ### Reading & Writing
 
@@ -471,28 +1012,33 @@
 ### System Tools
 
 *   Menu bar app that keeps your Mac awake, even with the lid [PremPoddar/CaffeinateCat (⭐11)](https://github.com/PremPoddar/CaffeinateCat) ☆`16`
-*   Blocks iPhone apps and sites until an NFC tag or QR code is scanned [foqos-community/foqos (⭐979)](https://github.com/foqos-community/foqos) ☆`979`
+*   A Mac menu bar app that keeps your sound output anchored to the device [wata/AudioAnchor (⭐15)](https://github.com/wata/AudioAnchor) ☆`16`
+*   Blocks iPhone apps and sites until an NFC tag or QR code is scanned [foqos-community/foqos (⭐979)](https://github.com/foqos-community/foqos) ☆`982`
 
 ### 🌱 50 rising
 
-*   Searches and pastes cloud snippets from Alfred [founden-bot/alfred-slashtype (⭐1)](https://github.com/founden-bot/alfred-slashtype) ☆`1`
-*   Smashes the TikTok or Instagram tab shut while you study [Yvsleyen00941/Hup (⭐0)](https://github.com/Yvsleyen00941/Hup) ☆`0`
-*   On-device sales tracker for Lemon Squeezy, Gumroad, and Stripe [sane-apps/SaneSales (⭐5)](https://github.com/sane-apps/SaneSales) ☆`5`
+*   Every AI coding session on one board, each with its own progress [leeleelee3264/spyhop (⭐13)](https://github.com/leeleelee3264/spyhop) ☆`13`
+*   Shows desktop pets, and an agent can drive them [smresponsibilities/diypets (⭐7)](https://github.com/smresponsibilities/diypets) ☆`7`
+*   Keyboard-driven pointer grids (experimental macOS). [smresponsibilities/clickless (⭐1)](https://github.com/smresponsibilities/clickless) ☆`1`
+*   Turns a video into a grid of frames you can adjust [ixiehao/ShotMap (⭐11)](https://github.com/ixiehao/ShotMap) ☆`11`
+*   MRR tracker for the macOS menu bar - free and open source. One [simonsruggi/MRRDock (⭐8)](https://github.com/simonsruggi/MRRDock) ☆`8`
 *   Records calls, transcribes and summarizes them on your Mac [pantafive/stenografista (⭐7)](https://github.com/pantafive/stenografista) ☆`14`
-*   A Mac menu bar app that keeps your sound output anchored to the device [wata/AudioAnchor (⭐15)](https://github.com/wata/AudioAnchor) ☆`15`
+*   Shows a USB-connected iPhone on the Mac and controls it [az-13/mirrorcord (⭐12)](https://github.com/az-13/mirrorcord) ☆`14`
+*   Real Quick Look previews for Google Workspace files on macOS [magicelk235/Spyglass (⭐8)](https://github.com/magicelk235/Spyglass) ☆`8`
+*   Light the keyboard only while you type on it [fratayaydn/nightkeys (⭐6)](https://github.com/fratayaydn/nightkeys) ☆`6`
+*   Smashes the TikTok or Instagram tab shut while you study [Yvsleyen00941/Hup (⭐0)](https://github.com/Yvsleyen00941/Hup) ☆`1`
+*   Searches and pastes cloud snippets from Alfred [founden-bot/alfred-slashtype (⭐1)](https://github.com/founden-bot/alfred-slashtype) ☆`1`
+*   On-device sales tracker for Lemon Squeezy, Gumroad, and Stripe [sane-apps/SaneSales (⭐5)](https://github.com/sane-apps/SaneSales) ☆`5`
 *   Transcribes a call on the Mac and writes the minutes [MaquinaTech/Vauta (⭐10)](https://github.com/MaquinaTech/Vauta) ☆`10`
 *   Opens a book in its own window, with no library [chengffei/leaf (⭐8)](https://github.com/chengffei/leaf) ☆`8`
 *   MacOS virtual workspace manager organizing project folders with real [SSBun/Shark (⭐7)](https://github.com/SSBun/Shark) ☆`7`
 *   Native macOS GUI for the Unison File Synchronizer (Swift + [bcourbage/unison-ui-mac (⭐11)](https://github.com/bcourbage/unison-ui-mac) ☆`11`
 *   Offline macOS menu bar app for speech-to-text [Ljove02/AIT-AiTranscribe-MacOS (⭐14)](https://github.com/Ljove02/AIT-AiTranscribe-MacOS) ☆`14`
-*   Shows desktop pets, and an agent can drive them [smresponsibilities/diypets (⭐7)](https://github.com/smresponsibilities/diypets) ☆`7`
-*   Menu-bar limits for several Claude and Codex accounts [jettoai/tally (⭐10)](https://github.com/jettoai/tally) ☆`10`
-*   Every AI coding session on one board, each with its own progress [leeleelee3264/spyhop (⭐13)](https://github.com/leeleelee3264/spyhop) ☆`13`
-*   Light the keyboard only while you type on it [fratayaydn/nightkeys (⭐6)](https://github.com/fratayaydn/nightkeys) ☆`6`
+*   Menu-bar limits for several Claude and Codex accounts [jettoai/tally (⭐10)](https://github.com/jettoai/tally) ☆`9`
 *   Your GitHub pull requests and Actions in the MacBook notch [jordan-cod/pullo (⭐5)](https://github.com/jordan-cod/pullo) ☆`5`
 *   Groups and sorts every Finder window [DenisVisualStudio/Finder-Grouping-Assistant (⭐5)](https://github.com/DenisVisualStudio/Finder-Grouping-Assistant) ☆`5`
 
-## [22. Awesome Appium](/content/SrinivasanTarget/awesome-appium/week/README.md)
+## [32. Awesome Appium](/content/SrinivasanTarget/awesome-appium/week/README.md)
 
 ### Blogs
 
@@ -510,7 +1056,7 @@
 
 *   [Ghost in the Droid (⭐439)](https://github.com/ghost-in-the-droid/android-agent) - Python MCP server with 66 tools that lets AI agents drive real Android and iOS devices via ADB and WebDriverAgent, plus a hub of 117 replayable app skills. A complementary MCP/ADB-based approach to Appium's WebDriver layer. `pip install ghost-in-the-droid`
 
-## [23. Awesome Zig](/content/zigcc/awesome-zig/week/README.md)
+## [33. Awesome Zig](/content/zigcc/awesome-zig/week/README.md)
 
 ### Fundamentals / Utility
 
@@ -524,23 +1070,33 @@
 
 *   [zpg (⭐7)](https://github.com/asciimoth/zpg) - CLI supervisor that runs commands and displays their progress tree in the terminal. AI-assisted.
 
-## [24. Awesome Raspberry Pi](/content/thibmaek/awesome-raspberry-pi/week/README.md)
+## [34. Awesome Raspberry Pi](/content/thibmaek/awesome-raspberry-pi/week/README.md)
 
 ### Projects
 
 *   [PulseBridge Community (⭐1)](https://github.com/Aditya123130/PulseBridge-Community) - Open-source research toolkit for ESP32-to-Linux USB/UART communication, binary protocol validation, synthetic market-data processing, and latency instrumentation, with Raspberry Pi host support.
 
-## [25. Open Source Mac Os Apps](/content/serhii-londar/open-source-mac-os-apps/week/README.md)
+## [35. Open Source Mac Os Apps](/content/serhii-londar/open-source-mac-os-apps/week/README.md)
 
 ### 👨‍💻 Development (160) / 📦 Git (24)
 
 *   [GitHalo (⭐97)](https://github.com/chobitsX/githalo) - Native desktop Git client built with Rust and GPUI featuring a grouped multi-repo sync board, dedicated Worktree workspace, interactive rebase, 3-way conflict editor, hunk staging, and unified Stash/Shelf. — `Rust`
 *   [Heres (⭐0)](https://github.com/trenchrun/heres) - Lightweight Git client for working beside AI coding agents, with worktree overviews, agent notes and diff reviews. — `Swift` `JavaScript`
 
-### ⏱️ Productivity (349) / ✏️ Text (17)
+### 🎬 Video (64) / ✏️ Text (17)
+
+*   [Plays (⭐14)](https://github.com/velocityzen/Plays) - Video and audio player for macOS and Linux that plays many files at once, side by side, each in a block of its own, with HDR and Dolby Vision, hardware decoding, streams, every kind of subtitle, and casting to Chromecast, DLNA and AirPlay. — `Rust` `Lua`
+*   [Patina (⭐529)](https://github.com/jzbz/patina) - Media player powered by mpv with built-in Jellyfin and YouTube clients, written in Rust with Slint. ([Website](https://patina.video/)) — `Rust`
+*   [Beam (⭐7)](https://github.com/eyadsibai/beam-tv) - Menu-bar remote for LG, Samsung and Android/Google TVs: power, volume, a D-pad and touchpad, YouTube, and casting your own videos with subtitles. ([Website (⭐7)](https://github.com/eyadsibai/beam-tv)) — `Swift` `Python` `Shell`
+*   [Hongguo Drama (⭐2.9k)](https://github.com/jackotom/hongguo-drama) - Desktop client for discovering, streaming, tracking, and downloading short dramas with episode merging and multi-source playback. ([Website (⭐2.9k)](https://github.com/jackotom/hongguo-drama)) — `JavaScript`
+*   [AgentCut (⭐9)](https://github.com/AmirS2411/agentcut) - Screen recorder for AI agents that turns one take into a polished video and a step-by-step guide. ([Website (⭐9)](https://github.com/AmirS2411/agentcut)) — `Swift`
+*   [Avatar Studio (⭐3)](https://github.com/keellab-dev/avatar-studio) - Local Apple Silicon screen recorder and video editor with 60Hz auto-zoom, 3D VRM/Live2D avatars, invisible teleprompter, offline speech text editing, and AI CLI. — `Swift` `JavaScript`
+
+### ⏱️ Productivity (353) / ✏️ Text (17)
 
 *   [Meeting Me (⭐5)](https://github.com/Zonghang-FU/Meeting-Me) - Free native Swift macOS meeting assistant with local MLX GPU and Apple Speech transcription, live bilingual captions, context-aware Q\&A, Keychain-secured credentials, and window sharing protection. — `Swift`
 *   [DictaZero (⭐53)](https://github.com/nasadunadu/TypeZero) - Free MIT open-source native Swift/C++ AI voice dictation app with 121 ms latency, BYOK zero-subscription cloud ASR/LLM polish, and 886 MB offline SenseVoice fallback. ([Website](https://dictazero.mykkai.com/en/)) — `Swift` `C++`
+*   [Native AI Coordinator (⭐5)](https://github.com/hejiaz/native-ai-coordinator) - Stop copy-pasting between your AI apps: a planner you pick hands whole sessions to ChatGPT, Claude, Gemini, Grok, Kimi, GLM, DeepSeek and coding agents, and passes results as files. No API keys. ([Website (⭐5)](https://github.com/hejiaz/native-ai-coordinator)) — `TypeScript`
 *   [Resonant (⭐49)](https://github.com/tohmsc/resonant-community) - Free, MIT open-source local voice dictation and bot-free meeting transcription for macOS with an 11-tool MCP server. ([Website](https://www.onresonant.com)) — `Swift` `Rust` `TypeScript`
 *   [Corder (⭐8)](https://github.com/halinskiy/Corder) - Meeting recorder that saves your mic and the system audio as two tracks and transcribes them on the Mac with Whisper, without a bot joining the call. ([Website](https://getcorder.com)) — `Swift`
 *   [meetily (⭐33k)](https://github.com/Zackriya-Solutions/meetily) - Privacy-first AI meeting note taker for Windows, macOS and Linux. ([Website](https://meetily.ai)) — `Rust` `TypeScript` `C++`
@@ -551,6 +1107,7 @@
 *   [Laylakqor (⭐4)](https://github.com/Abbos29/laylakqor) - Snow on the desktop that settles on your windows, can follow the real weather and grows a drift as a focus timer, with a New Year garland and a snowman. — `Swift`
 *   [Flowie (⭐13)](https://github.com/wesleyel/flowie) - Keyboard-first outliner with backlinks, live mirrors and natively rendered LaTeX math, storing notes locally. ([Website](https://flowie.org/)) ([App Store](https://apps.apple.com/app/id6835913837?platform=mac)) — `Rust`
 *   [Tisty (⭐19)](https://github.com/rgdevment/Tisty) - Local-first workspace for plain Markdown notes, documents and tasks, with optional encrypted sync and a local MCP server. ([Website](https://www.tisty.app/)) — `Rust` `TypeScript`
+*   [StageDeck (⭐7)](https://github.com/srdjankotarlic/stagedeck) - Cue desk for PowerPoint and PDF at live events, with fullscreen slides and Presenter View on separate displays. ([Website](https://srdjankotarlic.github.io/stagedeck/)) — `JavaScript` `Objective-C`
 
 ### 🔐 VPN & Proxy (18) / ✏️ Text (17)
 
@@ -561,6 +1118,10 @@
 *   [v2rayA (⭐16k)](https://github.com/v2rayA/v2rayA) - A web client for its own Xray-based core with global transparent proxy on Linux, Windows and macOS. — `Go` `TypeScript` `Vue` `JavaScript`
 *   [WireTunnels (⭐52)](https://github.com/FMDigitech/WireTunnels) - WireGuard client for macOS with a kill switch, multi-hop, network profiles, a network doctor and an optional self-hosted server. ([Website](https://fmdigitech.com/en/wiretunnels)) — `Swift`
 
+### ⚙️ System (102) / ✏️ Text (17)
+
+*   [Activity Switchboard (⭐14)](https://github.com/hugocomunica/activity-switchboard) - Lightweight menu bar system monitor for Apple silicon with CPU, memory, temperature, app cleanup and manual fan control. — `Swift`
+
 ### 🎨 Graphics (25) / ✏️ Text (17)
 
 *   [Doan (⭐17)](https://github.com/SinhyeokKang/doan-design) - Design app and CLI where coding agents like Claude Code and Codex draw drafts as HTML canvases in your repo, and you point at frames and elements to talk with the agent about them. ([Website](https://doan.design)) — `TypeScript` `Go`
@@ -570,11 +1131,16 @@
 
 *   [Kagan (⭐10)](https://github.com/kagan-sh/kagan) - Open-source desktop IDE for coding agents, with an isolated git worktree for every thread and the diff review in the same window. ([Website](https://kagan.sh)) — `Rust`
 
-### 🎵 Audio (130)
+### 🎧 Music (39) / ✏️ Text (17)
+
+*   [Azzurro (⭐325)](https://github.com/jzbz/azzurro) - Open-source desktop controller for BluOS audio players (Bluesound, NAD, and PSB), written in Rust with Slint. ([Website](https://azzurro.blue/)) — `Rust`
+*   [trill (⭐5)](https://github.com/junaydirfan/trill) - A lean Spotify client for the terminal that plays through Spotify's own player, with synced lyrics, album art and suggestions worked out locally. — `Rust`
+
+### 🎵 Audio (133)
 
 *   [Cog (⭐1.1k)](https://github.com/losnoco/Cog) - A free and open-source audio player for macOS and iOS. ([Website](https://cogx.org/)) — `C` `C++`
 
-### 🛠️ Utilities (484) / ✏️ Text (17)
+### 🛠️ Utilities (488) / ✏️ Text (17)
 
 *   [Sony Hub (⭐5)](https://github.com/gst537/SonyHub) - Menu bar and desktop controller for Sony wireless headphones and earbuds with ANC, hardware EQ, listening modes, and multipoint switching. ([Website](https://gst537.github.io/SonyHub/)) — `Swift` `C++`
 *   [YesPlayMusic (⭐34k)](https://github.com/qier222/YesPlayMusic) - All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support. ([Website](https://yesplaymusic.0xtangerine.com)) — `Dart` `C`
@@ -587,6 +1153,7 @@
 *   [OmniGet (⭐15k)](https://github.com/tonhowtf/omniget) - The original OmniGet. Free downloader for YouTube, music and the courses you bought (Hotmart, Udemy, Kiwify), and a local MCP server so Claude Code, Codex and Cursor can use your logged-in accounts. ([Website](https://getomniget.com/)) — `Rust` `TypeScript`
 *   [Koodo Reader (⭐29k)](https://github.com/koodo-reader/koodo-reader) - A modern ebook manager and reader with sync and backup capacities for Windows, macOS, Linux, Android, iOS and Web. ([Website](https://koodoreader.com)) — `JavaScript` `TypeScript`
 *   [NotFinder (⭐8)](https://github.com/PendelinP/NotFinder) - Fast, GPU-rendered Finder alternative for Windows switchers, with cut and paste, an Explorer-style folder tree and keymap, split panes, fuzzy search, and Android (MTP) and SFTP browsing. ([Website](https://notfinder.app)) — `Rust` `Swift`
+*   [DualSenseMac (⭐20)](https://github.com/samuelsluiter-cyber/DualSenseMac) - Native macOS app for PS5 DualSense and DualShock 4 controllers with full Mac control, custom Adaptive Triggers, live Audio-to-Haptics over USB-C, and Wine/CrossOver support. ([Website (⭐20)](https://github.com/samuelsluiter-cyber/DualSenseMac)) — `Swift`
 *   [MyHomeGames (⭐6)](https://github.com/myhomegames/myhomegames-server) - Self-hosted web application for organizing a personal video game collection with libraries, collections, ratings, search, and optional IGDB metadata. ([Website](https://myhomegames.vige.it)) — `TypeScript` `JavaScript` `React`
 *   [shadPS4 (⭐34k)](https://github.com/shadps4-emu/shadPS4) - PlayStation 4 emulator for Windows, Linux, macOS and FreeBSD written in C++. ([Website](https://shadps4.net/)) — `C++`
 *   [InvokeAI (⭐29k)](https://github.com/invoke-ai/InvokeAI) - Invoke is a leading creative engine that uses image and video generation models to empower professionals, artists, and enthusiasts to generate and create visual media using the latest AI-driven. ([Website](https://invoke.ai)) — `TypeScript` `Python`
@@ -594,6 +1161,7 @@
 *   [Seven (⭐41)](https://github.com/crismakes/Seven) - Menu bar app that translates text directly on screenshots, with annotation and on-device text recognition. — `Swift`
 *   [🖼️ ImageGlass (⭐15k)](https://github.com/d2phap/ImageGlass) - 🏞 A fast, open-source, modern image viewer for 90+ formats – including WEBP, GIF, SVG, AVIF, JXL, HEIC and more – built for smooth browsing across Windows, macOS, and Linux. ([Website](https://imageglass.org)) — `C#`
 *   [BetterDisplay (⭐35k)](https://github.com/waydabber/BetterDisplay) - Unlock your displays on your Mac. Flexible HiDPI scaling, XDR/HDR extra brightness, virtual screens, DDC control, image adjustments, PIP/streaming, EDID override. More info - betterdisplay.pro/guide. ([Website](https://betterdisplay.pro))
+*   [BrowserOS (⭐15k)](https://github.com/browseros-ai/BrowserOS) - 🌐 The browser built for your agents. ([Website](https://BrowserOS.com)) — `Rust` `TypeScript` `Python`
 *   [Easydict (⭐15k)](https://github.com/tisfeng/Easydict) - Easydict is a concise and easy-to-use translation dictionary macOS App that allows you to easily and elegantly look up words or translate text. — `Swift` `Python` `Objective-C`
 *   [Fannic (⭐2)](https://github.com/HanryYu/Fannic) - Native macOS fan controller for predictable Mac cooling with custom temperature curves, thermal-aware menu bar overrides, and a fail-safe XPC helper. — `Swift`
 *   [Filee (⭐35k)](https://github.com/KnifeLemon/Filee) - Free, open-source file converter. Convert 263 formats offline by drag & drop — images, PDF, Word, Excel, PowerPoint, HWP/HWPX, video, audio, e-books and archives. No upload, no Office needed. ([Website](https://filee.sh)) — `C#`
@@ -606,9 +1174,11 @@
 *   [tokei (⭐15k)](https://github.com/XAMPPRocky/tokei) - Count your code, quickly. — `Rust`
 *   [vorssaint-utils (⭐38k)](https://github.com/vorssaint/vorssaint-utils) - Free and open-source macOS menu bar toolkit. ([Website](https://vorssaint.com)) — `Swift`
 *   [xtool (⭐17k)](https://github.com/xtool-org/xtool) - Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS. ([Website](https://xtool.sh)) — `Swift`
+*   [Zapret2Mac (⭐2)](https://github.com/ProxedService/zapret2-mac) - Menu bar app that restores YouTube and Discord when an ISP filters them with DPI, using the zapret2 engine without a VPN. — `Swift` `C`
 *   [cool-retro-term (⭐27k)](https://github.com/Swordfish90/cool-retro-term) - A good looking terminal emulator which mimics the old cathode display... — `Qml` `C++` `Glsl`
 *   [Freshen (⭐15)](https://github.com/depthsky2016/freshen) - Checks every installed app for updates at once, installs them with one click, rolls back for 3 days and uninstalls apps with their leftovers. ([Website](https://freshen.gatheon.com)) — `Swift`
 *   [Oralo (⭐5)](https://github.com/CH563/oralo) - AI teleprompter for macOS that follows your voice on-device, with a floating prompt window near the camera for presentations and recordings. ([Website](https://oralo.fun)) — `Swift`
+*   [Shotbox (⭐10)](https://github.com/depthsky2016/shotbox) - Menu bar screenshot tool that recognizes text on-device, so you can find any screenshot again by a word in it. ([Website](https://box.gatheon.com)) — `Python`
 *   [Wave Terminal (⭐23k)](https://github.com/wavetermdev/waveterm) - An open-source, AI-integrated, cross-platform terminal for seamless workflows. ([Website](https://www.waveterm.dev)) — `Go` `TypeScript`
 *   [duf (⭐15k)](https://github.com/muesli/duf) - Disk Usage/Free Utility - a better 'df' alternative. — `Go`
 *   [Glances (⭐34k)](https://github.com/nicolargo/glances) - Glances an Eye on your system. A top/htop alternative for GNU/Linux, BSD, macOS and Windows operating systems. — `Python`
@@ -616,22 +1186,25 @@
 *   [Mirrorcord (⭐12)](https://github.com/az-13/mirrorcord) - Show and control a USB-connected iPhone in a window: click to tap, swipe with the trackpad, type, and hear the iPhone's sound. Works on Macs that can't run iPhone Mirroring, such as Intel Macs without a T2 chip. ([Website](https://az-13.github.io/mirrorcord/)) — `Swift`
 *   [windows95 (⭐24k)](https://github.com/felixrieseberg/windows95) - Windows 95 in an app. Runs on macOS, Linux, and Windows. — `TypeScript`
 
-### ▶️ Player (21) / ✏️ Text (17)
+### ▶️ Player (22) / ✏️ Text (17)
 
 *   [Unabridged (⭐15)](https://github.com/hk-vk/unabridged) - Open-source Audible audiobook player that streams or downloads your library, syncs your place with your phone and transcribes narration on-device to read along. ([Website](https://unabridged.hari.works)) — `Rust`
 
-### 🔒 Security (39) / ✏️ Text (17)
+### 🔒 Security (40) / ✏️ Text (17)
 
 *   [kopia (⭐15k)](https://github.com/kopia/kopia) - Cross-platform backup tool for Windows, macOS & Linux with fast, incremental backups, client-side end-to-end encryption, compression and data deduplication. CLI and GUI included. ([Website](https://kopia.io)) — `Go`
 *   [Passlet (⭐23)](https://github.com/ParetoSecurity/passlet) - Gives coding agents short-lived GitHub tokens scoped to the repositories and permissions you approve with Touch ID. ([Website](https://passlet.dev)) — `Go` `Swift`
 *   [Rowel (⭐1k)](https://github.com/fwdai/rowel) - Local-first password and secrets manager with an encrypted on-device vault, passkeys and optional sync through your own cloud. ([Website](https://rowel.app)) — `Rust` `TypeScript`
+*   [rPGP (⭐286)](https://github.com/jzbz/rpgp) - OpenPGP certificate and key manager built with Rust, Sequoia PGP, and Slint, with smartcard support. ([Website](https://rpgp.app/)) — `Rust`
 
-### 🌐 Browser (26)
+### 🌐 Browser (28)
 
 *   [Cra (⭐742)](https://github.com/VictorKildahl/cra) `(macOS 14.0+)` - Open-source native browser on Chromium that keeps Arc's way of working, with spaces, pinned tabs, Peek, Little Windows, split view and one-step Arc sidebar import. ([Website](https://crabrowser.app)) — `Swift`
 *   [Donut Browser (⭐4.9k)](https://github.com/donutbrowser/donutbrowser) - Anti-detect browser that gives each profile its own fingerprint, cookies and proxy, with no account and no telemetry. ([Website](https://donutbrowser.com)) — `Rust` `TypeScript`
+*   [Lun (⭐7)](https://github.com/petterblaasmo/lun) `(macOS 14.0+)` - Small, quiet browser built on WebKit, with tabs down the side, spaces, Split View, Chrome extensions and Arc import. ([Website](https://lunbrowser.com)) — `Swift`
+*   [Search (⭐4.6k)](https://github.com/driceroland/Search) - Small, fast and quiet WebKit browser for macOS with tabs down the left, a built-in ad blocker and reading mode. ([Website](https://searchbrowser.app)) — `Swift`
 
-### 📊 Menubar (406) / ✏️ Text (17)
+### 📊 Menubar (411) / ✏️ Text (17)
 
 *   [Bellcote (⭐5)](https://github.com/ahmetmemiguven/Bellcote) - Unofficial native menu bar client for WhatsApp Web, built in SwiftUI with a Liquid Glass popover. ([Website](https://kutiworks.com/apps/bellcote)) — `Swift`
 *   [Clawdbar (⭐7)](https://github.com/theDeviser/clawdbar) - Shows Claude Code's live status, plan usage limits and permission buttons on the MacBook Pro Touch Bar. ([Website](https://thedeviser.github.io/clawdbar/)) — `Swift`
@@ -661,7 +1234,7 @@
 
 *   [Explorer for Mac (⭐2)](https://github.com/vp-k/explorer-for-mac) - Native file manager that works like Windows 11 File Explorer: Enter opens, F2 renames, real cut and paste, and an address bar you can type a path into. — `Swift`
 
-### 🎮 Games (20) / ✏️ Text (17)
+### 🎮 Games (21) / ✏️ Text (17)
 
 *   [0 A.D.](https://gitea.wildfiregames.com/0ad/0ad) - Real-time strategy game of ancient warfare ([Website](https://play0ad.com)) — `C++` `JavaScript`
 *   [Boxer (⭐483)](https://github.com/MaddTheSane/Boxer) - The DOS game emulator that's fit for your Mac. — `Objective-C` `C`
@@ -681,18 +1254,12 @@
 
 *   [Theo Notes (⭐11)](https://github.com/jankutschera/theonotes) - Markdown notes for Mac, iPhone, iPad and Apple Watch with iCloud sync and a built-in MCP server for AI agents. ([Website](https://theonotes.app)) — `Swift`
 
-### 🎬 Video (61) / ✏️ Text (17)
-
-*   [Hongguo Drama (⭐2.9k)](https://github.com/jackotom/hongguo-drama) - Desktop client for discovering, streaming, tracking, and downloading short dramas with episode merging and multi-source playback. ([Website (⭐2.9k)](https://github.com/jackotom/hongguo-drama)) — `JavaScript`
-*   [AgentCut (⭐9)](https://github.com/AmirS2411/agentcut) - Screen recorder for AI agents that turns one take into a polished video and a step-by-step guide. ([Website (⭐9)](https://github.com/AmirS2411/agentcut)) — `Swift`
-*   [Avatar Studio (⭐3)](https://github.com/keellab-dev/avatar-studio) - Local Apple Silicon screen recorder and video editor with 60Hz auto-zoom, 3D VRM/Live2D avatars, invisible teleprompter, offline speech text editing, and AI CLI. — `Swift` `JavaScript`
-
 ### 🖥️ Wallpaper (15) / ✏️ Text (17)
 
 *   [Reefglass (⭐14)](https://github.com/opethlike/reefglass-aquarium) - Offline saltwater coral reef simulator for macOS, iPhone, Apple TV, and desktop browsers with 552 fish species, 108 invertebrates, and a living Mac desktop wallpaper mode. ([Website](https://opethlike.github.io/reefglass-aquarium/)) — `Swift` `JavaScript`
 *   [Wallrus (⭐8)](https://github.com/joexk1/wallrus) - Interactive Three.js scenes as live desktop wallpapers behind your icons, with cursor parallax and an orbit mode to pin a new camera angle. ([Website](https://wallrus.pages.dev)) — `Rust` `JavaScript`
 
-## [26. Open Source Flutter Apps](/content/tortuvshin/open-source-flutter-apps/week/README.md)
+## [36. Open Source Flutter Apps](/content/tortuvshin/open-source-flutter-apps/week/README.md)
 
 ### Productivity
 
@@ -702,19 +1269,25 @@
 
 *   [OpenWick](https://openappscout.com/apps/openwick/) - Desktop charting app for stocks, indices, crypto and forex in six markets, with a screener, alerts and a trade journal, keeping your data on your computer. ([Source (⭐15)](https://github.com/openwickhq/OpenWick))
 
-## [27. Awesome Food](/content/jzarca01/awesome-food/week/README.md)
+## [37. Awesome Food](/content/jzarca01/awesome-food/week/README.md)
 
 ### Food-related projects
 
 *   [Gram](https://gram-lang.org/) - An open-source plain-text recipe language for developers who cook. Get baker's percentages, reusable base recipes, scaling, and backward-scheduled cooking plans. All compiled offline.
 
-## [28. Free for Dev](/content/ripienaar/free-for-dev/week/README.md)
+## [38. Free for Dev](/content/ripienaar/free-for-dev/week/README.md)
 
 ### APIs, Data, and ML
 
 *   [AssetFeed](https://assetfeed.com/models) - AI text detection, OCR, text embeddings, reranking and finance news classification models. Our free plan includes 100 credits and our AI models in the browser are free for some requests.
 *   [Crystal Ball Markets rates API](https://crystalballmarkets.com/markets/rates-api) - Exchange rates, live market quotes and gold prices by country, as JSON. Free, no sign-up, up to 60 requests a minute. Requires only a visible link back credit.
+*   [Onyxcine PDF API](https://onyxcine.com/pdf) - Generate PDFs, screenshots, and OG cards from HTML, Markdown, URLs, or JSON templates. Free tier includes 50 renders/month with 2x rollover, no credit card required.
 *   [Revecto](https://revecto.dev) - HTML to PDF API. Includes 500 PDFs/month, 2 templates.
+
+### Data Visualization on Maps
+
+*   [IPGeolocation.io](https://ipgeolocation.io/) - The free Developer plan includes 1,000 API credits per day and allows production and commercial use.
+*   [mapmira.com](https://mapmira.com/) - Map tiles, geocoding, routing, and map matching APIs. Free each month: 25,000 map loads, 100,000 raw tiles, 30,000 search units, 20,000 routing units, and 10,000 matching units.
 
 ### Tools for Teams and Collaboration
 
@@ -731,6 +1304,7 @@
 
 ### Monitoring
 
+*   [LogFunnel](https://logfunnel.com) - Event tracking and alerts for apps and background jobs. Free plan: 3,000 events/month, 7 days of history, 1 alert channel (Slack, Discord, Telegram or webhook), funnels over 7 days.
 *   [ViewMend](https://viewmend.com/) - Website change monitoring: checks your pages on a schedule and shows what changed in the text, layout and SEO fields, with before and after side by side. Free plan: 1 site, 3 pages checked daily, uptime monitoring for 1 page, 90 days of history, no credit card needed.
 
 ### Forms
@@ -741,17 +1315,22 @@
 
 *   [Solta](https://solta.now) - Solta turns a file into a site with its own link. Paste HTML, drop a folder or a PDF, and share it. The MCP connector lets Claude, ChatGPT and any other AI app that supports MCP publish and update sites for you. The free plan includes 2 live sites, 100 MB of storage and uploads up to 10 MB. Publishing works without an account.
 
+### Storage and Media Processing
+
+*   [Rixl](https://rixl.com) - Video, image, and feed media infrastructure API with adaptive HLS transcoding, automatic optimization, analytics, and multi-language SDKs. Free tier ($0/month) includes 50 GB video storage, 1 GB image storage, up to 3 team members, and 100 API calls/hour.
+
 ### Analytics, Events and Statistics
 
+*   [A7s](https://a7s.ai/) - Web analytics for the AI agent era with separate human and AI traffic tracking, revenue attribution, GSC SEO radars, and a remote MCP server. Free tier includes 5 sites, 100k monthly human pageviews, unbilled AI traffic and custom events, and forever daily totals.
 *   [TruVisits](https://truvisits.app) - Privacy-first Web and Product analytics platform, that counts only human visits with bots sorted out, with goals, funnels, journey, errors, and an MCP for AI assistants. Free Plan :Unlimited Sites, 25,000 human pageviews per month, 50,000 for the first 30 days with 6 months of data retention.
 
-## [29. Awesome Flame](/content/flame-engine/awesome-flame/week/README.md)
+## [39. Awesome Flame](/content/flame-engine/awesome-flame/week/README.md)
 
 ### App Releases / Arcade
 
 *   Hühnerjagd - [Android](https://play.google.com/store/apps/details?id=cz.obrtlik.huhnerjagd) - A shooting gallery over a sleeping village: ninety seconds a round to shoot the chickens out of the night sky, and thirty-three hidden mechanics to find along the way. By [Obrtlik](https://obrtlik.cz)
 
-## [30. Magictools](/content/ellisonleao/magictools/week/README.md)
+## [40. Magictools](/content/ellisonleao/magictools/week/README.md)
 
 ### Graphics / Assets/Placeholders
 
@@ -770,60 +1349,39 @@
 
 *   :free: [DESIGN:OS 3D Blender (⭐143)](https://github.com/jangtrinh/design-os-3d-blender) - MCP server and agent skill that lets Claude Code, Codex or Gemini CLI model, light and render 3D game assets in Blender 5.2 from plain-language prompts. Source-available (PolyForm Shield).
 
-## [31. Awesome Zsh Plugins](/content/unixorn/awesome-zsh-plugins/week/README.md)
+## [41. Awesome Zsh Plugins](/content/unixorn/awesome-zsh-plugins/week/README.md)
 
 ### Themes / [superconsole](https://github.com/alexchmykhalo/superconsole) - Windows-only
 
 *   [musgo (⭐0)](https://github.com/fernandoarmengoldev/musgo-theme) - A calm, dark terminal colour scheme in mountain and forest tones: a background like damp forest soil, muted moss and pine greens, bark and soil browns, dry-grass ochre, clay red and a quiet glacier-lake blue. Earthy and low-glare, tuned to stay readable during long sessions.
 
-## [32. Awesome Machine Learning](/content/josephmisiti/awesome-machine-learning/week/README.md)
+## [42. Awesome Machine Learning](/content/josephmisiti/awesome-machine-learning/week/README.md)
+
+### Python / General-Purpose Machine Learning
+
+*   [scikit-link (⭐1)](https://github.com/rodrigo-arenas/scikit-link) - Machine learning on multiple related tables with the scikit-learn API: relational features fitted inside each CV fold, plus relational decision trees, random forests and gradient boosting.
 
 ### Tools / Misc
 
 *   [SpontAlign-Autoresearch (⭐7)](https://github.com/GitsSaikat/SpontAlign-Autoresearch) - Open-source library of 1,077 scientific research skills for AI coding agents across 20 domains (ML, quantum computing, physics, chemistry, biology, economics, finance, and social science), with structured workflows, built-in checks, and upstream source provenance for reproducible research. <a name="books"></a>
 
-## [33. Awesome Developer First](/content/agamm/awesome-developer-first/week/README.md)
+## [43. Awesome Developer First](/content/agamm/awesome-developer-first/week/README.md)
 
 ### Messaging
 
 *   [textbee](https://textbee.dev) - SMS API that sends and receives text messages through your own Android phone. [![textbee](https://img.shields.io/github/stars/textbee/textbee?style=flat-square\&logo=github\&labelColor=%230D1117\&color=%23161B22)](https://github.com/textbee/textbee)
 
-## [34. Free Programming Books (Japanese)](/content/EbookFoundation/free-programming-books/books/free-programming-books-ja/week/README.md)
+## [44. Awesome Testing](/content/TheJambo/awesome-testing/week/README.md)
 
-### 0 - 言語非依存 / グラフィックスプログラミング
+### Software / AI & LLM Testing
 
-*   [iOS OpenGL ES プログラミングガイド](https://web.archive.org/web/20170616044853/https://developer.apple.com/jp/documentation/3DDrawing/Conceptual/OpenGLES_ProgrammingGuide/Introduction/Introduction.html) - Apple Developer (HTML) *( :card\_file\_box: archived)*
-
-### CoffeeScript / 理論計算機科学
-
-*   [CoffeeScript基礎文法最速マスター](https://bokuweb.hatenablog.com/entry/2015/01/06/190240) - @bokuweb
-
-### iOS / Spock Framework
-
-*   [RubyMotion Tutorial: Ruby で iOS アプリを作ろう (⭐34)](https://github.com/RubyMotionJP/rubymotion-tutorial/tree/japanese) - Clay Allsopp, `trl:` RubyMotion JP
-
-### Java / Spock Framework
-
-*   [頑健なJavaプログラムの書き方](https://web.archive.org/web/20191208203727/http://seiza.dip.jp/link/files/writingrobustjavacode.pdf) - Scott W. Ambler, `trl:` 高橋徹 (PDF) *( :card\_file\_box: archived)*
-
-### JavaScript / Spock Framework
-
-*   [お気楽 JavaScript プログラミング超入門](http://www.nct9.ne.jp/m_hiroi/js/index.html) - 広井誠
-
-### Lisp / Vue.js
-
-*   [GNU Emacs Lispリファレンスマニュアル](https://web.archive.org/web/20220408160737/http://www.fan.gr.jp/~ring/doc/elisp_20/elisp.html) *( :card\_file\_box: archived)*
-*   [マンガで分かるLisp(Manga Guide to Lisp)](https://lambda.zick.run/cdr/mwl/) - λ組
-
-### Standard ML / Flask
-
-*   [プログラミング言語Standard ML入門](https://web.archive.org/web/20231212034642/https://www.pllab.riec.tohoku.ac.jp/smlsharp/smlIntroSlidesJP.pdf) - 大堀淳 (PDF) *( :card\_file\_box: archived)*
-
-## [35. Awesome Testing](/content/TheJambo/awesome-testing/week/README.md)
+*   [SurfaceLoom (⭐5)](https://github.com/LeonEvo1103/surfaceloom) - Experimental open-source (MIT) TypeScript framework (`@surfaceloom/*` on npm) for testing AI agent tool approvals and side effects in a real Playwright browser against a closed tool-call ledger and independent resource probes, with typed native desktop surfaces (macOS Accessibility, Windows UI Automation), a `stdio`/loopback MCP server for agent-triggered runs, and opt-in evidence-bound LLM-as-a-Judge checks.
+*   [Agentiqa](https://agentiqa.com/) - AI agent testing: connect an agent you built from the CLI, give it a task, and check what changed in the files and folders you name; checks you write can look for a false "done", wrong data, duplicate writes and partial writes. Free Community Edition with 20 runs a month.
 
 ### Software / Visual Testing
 
 *   [lookci (⭐2)](https://github.com/ychetra/lookci) - Open-source (Apache-2.0) CLI and MCP server for visual review of real iOS and Android app screens. It captures screens with Maestro, diffs them against baselines a person accepted, and flags accessibility issues.
+*   [paprika3d](https://paprika3d.com) - Headless Chrome visual inspection, screenshot diffing, stepped-clock playtesting, and frame-time profiling for Three.js, React Three Fiber, and WebGL pages (CLI & MCP server).
 
 ### Software / UI & End-to-End Testing
 
@@ -839,7 +1397,7 @@
 *   [stale-skips (⭐0)](https://github.com/stavares843/stale-skips) - Open-source (MIT) Playwright reporter and CLI that find skipped and fixme tests whose Jira, Linear or GitHub issue is already resolved, with static scanning for Jest, Vitest, Mocha and Cypress.
 *   [GitBills (⭐1)](https://github.com/fitzss/gitbills) - Zero-dependency (MIT) CLI, GitHub Action, and Streamable-HTTP MCP server (`https://gitbills.com/mcp`) for PR security X-Ray (14-rule static preflight), `AGENTS.md` policy gating, and zero-network Linux `bwrap` fail-before/pass-after execution proofs.
 
-## [36. Awesome Cpp](/content/fffaraz/awesome-cpp/week/README.md)
+## [45. Awesome Cpp](/content/fffaraz/awesome-cpp/week/README.md)
 
 ### Concurrency
 
@@ -857,12 +1415,17 @@
 
 *   [Apache Arrow (⭐17k)](https://github.com/apache/arrow) - A collection of libraries and tools for high-performance, in-memory data processing and interchange, with zero-copy reads and native support for multiple languages and platforms. \[Apache2]
 
-## [37. Awesome Rust](/content/rust-unofficial/awesome-rust/week/README.md)
+## [46. Awesome Rust](/content/rust-unofficial/awesome-rust/week/README.md)
 
 ### Applications
 
 *   [arwidcool/BetterSPICE (⭐562)](https://github.com/arwidcool/BetterSPICE) - Free circuit simulator that runs while you draw, with SPICE analyses checked against ngspice. Rust engine that also compiles to WebAssembly, desktop app built with Tauri.
 *   [yungSNAT/reformed-agent (⭐361)](https://github.com/yungSNAT/reformed-agent) - A Rust port of Hermes Agent: an autonomous AI agent for the terminal and chat platforms that installs as a Rust binary and needs no Python or Node.js runtime [![CI](https://github.com/yungSNAT/reformed-agent/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/yungSNAT/reformed-agent/actions/workflows/ci.yml)
+*   [zeroclaw-labs/zeroclaw (⭐34k)](https://github.com/zeroclaw-labs/zeroclaw) - Personal AI assistant that runs as a single binary on your own machine, with your own LLM keys or local models, reachable over 30+ chat channels, and asking for approval before risky actions [![CI](https://github.com/zeroclaw-labs/zeroclaw/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/zeroclaw-labs/zeroclaw/actions/workflows/ci.yml)
+
+### Applications / Audio and Music
+
+*   [jzbz/azzurro (⭐325)](https://github.com/jzbz/azzurro) - Open-source desktop controller for BluOS audio players (Bluesound, NAD, and PSB), built with Slint [![CI](https://github.com/jzbz/azzurro/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/jzbz/azzurro/actions/workflows/ci.yml)
 
 ### Applications / Blockchain
 
@@ -871,16 +1434,24 @@
 ### Applications / Database
 
 *   [JetSquirrel/DuckLocal (⭐75)](https://github.com/JetSquirrel/DuckLocal) - A native desktop workspace for querying CSV, Parquet, JSON, Excel and DuckDB files with SQL, built on DuckDB and GPUI, with charts, dashboards and a headless JSON CLI [![CI](https://github.com/JetSquirrel/DuckLocal/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/JetSquirrel/DuckLocal/actions/workflows/ci.yml)
+*   [monoscope-tech/timefusion (⭐228)](https://github.com/monoscope-tech/timefusion) - Time-series database for observability data. Stores logs, traces and metrics as Delta Lake tables on S3-compatible storage and serves them over the PostgreSQL wire protocol. Built on Apache DataFusion. [![CI](https://github.com/monoscope-tech/timefusion/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/monoscope-tech/timefusion/actions/workflows/ci.yml)
 *   [Rana718/FyroDB (⭐218)](https://github.com/Rana718/FyroDB) - Redis-compatible (RESP2) in-memory database with a PostgreSQL query-cache proxy, thread-per-core [![CI](https://github.com/Rana718/FyroDB/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Rana718/FyroDB/actions/workflows/ci.yml)
 
 ### Applications / Security tools
 
 *   [icedracon/adhammer (⭐121)](https://github.com/icedracon/adhammer) \[[adhammer](https://crates.io/crates/adhammer)] - Active Directory security assessment: LDAP collection, Tier-0 attack-path analysis and evidence reports, built on its own protocol crates [![CI](https://github.com/icedracon/adhammer/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/icedracon/adhammer/actions/workflows/ci.yml)
+*   [jupyterj0nes/masstin (⭐145)](https://github.com/jupyterj0nes/masstin) \[[masstin](https://crates.io/crates/masstin)] - Lateral movement tracker for anything: any evidence in, one timeline of every login, an interactive graph to explore, a statistical hunt for what the network had never done before, and the intrusion as an MP4 or GIF [![CI](https://github.com/jupyterj0nes/masstin/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/jupyterj0nes/masstin/actions/workflows/ci.yml)
+*   [jzbz/rpgp (⭐286)](https://github.com/jzbz/rpgp) - OpenPGP certificate and key manager built with Sequoia PGP and Slint, with smartcard support [![CI](https://github.com/jzbz/rpgp/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/jzbz/rpgp/actions/workflows/ci.yml)
 
 ### Applications / System tools
 
 *   [elgar328/nfd2nfc (⭐185)](https://github.com/elgar328/nfd2nfc) - A macOS service that watches folders and converts NFD filenames to NFC as they appear, with a TUI and CLI [![CI](https://github.com/elgar328/nfd2nfc/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/elgar328/nfd2nfc/actions/workflows/ci.yml)
 *   [yuefdev/ssd-sentinel (⭐53)](https://github.com/yuefdev/ssd-sentinel) - SSD & HDD health monitor, SMART diagnostics, disk benchmark, LBA surface scanner, and read-only NTFS file recovery desktop app for Windows [![CI](https://github.com/yuefdev/ssd-sentinel/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/yuefdev/ssd-sentinel/actions/workflows/ci.yml)
+
+### Applications / Video
+
+*   [jzbz/patina (⭐529)](https://github.com/jzbz/patina) - Desktop media player powered by mpv and Slint, with built-in Jellyfin and YouTube clients [![CI](https://github.com/jzbz/patina/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/jzbz/patina/actions/workflows/ci.yml)
+*   [polblancoo/tubetui (⭐97)](https://github.com/polblancoo/tubetui) \[[tubetui](https://crates.io/crates/tubetui)] - YouTube and your local videos and music in the terminal, built with ratatui and mpv [![release](https://github.com/polblancoo/tubetui/actions/workflows/release.yml/badge.svg)](https://github.com/polblancoo/tubetui/actions/workflows/release.yml)
 
 ### Applications / Web
 
@@ -904,7 +1475,11 @@
 
 *   [infino-ai/infino (⭐200)](https://github.com/infino-ai/infino) \[[infino](https://crates.io/crates/infino)] - Embedded BM25, vector and SQL search library where the index lives inside a Parquet file, on local disk or object storage [![CI](https://github.com/infino-ai/infino/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/infino-ai/infino/actions/workflows/ci.yml)
 
-## [38. Awesome Mac](/content/jaywcjlove/awesome-mac/week/README.md)
+## [47. Awesome Mac](/content/jaywcjlove/awesome-mac/week/README.md)
+
+### Reading and Writing Tools / Text Editors
+
+*   [MacPad (⭐5)](https://github.com/nks-hub/nks-macpad) - Native tabbed text editor with draft recovery and pinned notes, currently built from source. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/nks-hub/nks-macpad) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ### Reading and Writing Tools / Note-taking
 
@@ -924,12 +1499,21 @@
 
 ### Developer Tools / Developer Utilities
 
+*   [baton](https://baton.kurnaz.dev) - Menu bar app and CLI that moves Claude Code and Claude Desktop to another of your Claude subscriptions when the one you're on hits its usage limit. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/DogukanK/baton) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [Qubit](https://usequbit.app) - Open-source native app for Kubernetes and SSH: browse every cluster resource, stream logs, exec into containers, and manage SSH hosts, keys, SFTP and port forwarding. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/loopyreviews/qubit) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
 ### Developer Tools / Version Control
 
 *   [GeeTree](https://geetree.app/) - Professional Git client for very large repositories, written in Rust and rendered on the GPU. ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [GitPico (⭐14)](https://github.com/WillSuo-Github/GitPico) - Native SwiftUI Git client for macOS with hunk/line staging, interactive rebase, worktrees, and local recovery. ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+
+### Terminal Apps / Databases
+
+*   [PzzaCode](https://code.pzza.works) - Open-source grid terminal manager that runs shells and coding agent CLIs in tmux-backed tiles, with git worktree tasks, diff review and remote devices over SSH. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/pzzaworks/pzza-code) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+
+### Design and Product / Screenshot Tools
+
+*   [MSnip](https://msnip.online/?lang=en) - \~3 MB native Swift menu bar tool for screenshots, pinning, two-way scrolling capture, MP4/GIF recording, offline OCR, and in-place or selection translation. ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
 ### AI Tools / Other Tools
 
@@ -940,13 +1524,19 @@
 *   [MLX Stack (⭐11)](https://github.com/mukhanov/mlx-stack) - Native menu-bar app that loads MLX and llama.cpp models within a RAM budget and serves coding agents over localhost OpenAI/Anthropic-compatible APIs, with config backups and live monitoring. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/mukhanov/mlx-stack) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 *   [Openpals (⭐5)](https://github.com/borjasolerme/Openpals) - Open-source, self-hosted chat app where every contact is an AI bot with its own memory, skills, automations and connected apps, running on the Claude Code or Codex plan you already have. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/borjasolerme/Openpals) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [Oya Factory (Keel)](https://oyafactory.com) - Desktop software factory for running coding agents on separate Git branches and reviewing their changes and test results. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/OyadotAI/keel)
+*   [YUI (⭐27)](https://github.com/yw0nam/YUI) - Desktop app where a VRM character lives on your screen as the body of the AI agent you already run (OpenClaw, Hermes Agent, or any OpenAI-compatible model), talking with her own voice. ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ### Audio and Video Tools / File Sharing
 
 *   [AudioAnchor (⭐15)](https://github.com/wata/AudioAnchor) - Menu bar app that keeps your sound output on the device you choose, like your AirPods, and switches it back when macOS moves it. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/wata/AudioAnchor) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 *   [Gophony](https://chengaoshen.github.io/gophony/) - Open-source YouTube Music client for macOS, Windows and Linux with synced lyrics, desktop lyrics and a 10-band equalizer. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/ChengAoShen/gophony) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [Needle](https://yorben.me/needle/) - Shows what's playing in the empty corner beside the Dock: the cover, and the title in the cover's colour. Works with Music, Spotify and any app in Now Playing. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Yvsleyen00941/Needle) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+*   [OpenCaptions](https://opencaptions.app) - Open-source animated word-by-word captions for your videos, transcribed on the device with nothing uploaded. Also on iPhone and iPad. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/leogaudin/opencaptions) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") [![](https://jaywcjlove.github.io/sb/ico/min-app-store.svg "App Store Software")](https://apps.apple.com/app/id6820548922?platform=mac)
 *   [VanishCam (⭐2)](https://github.com/Virtualriotc/Vanish-cam) - Offline virtual camera that replaces you with a 3D volumetric smoke cloud in Zoom, Teams, or Google Meet on a peace sign, namaste, or wave gesture. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Virtualriotc/Vanish-cam) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+
+### Audio and Video Tools / Audio Record and Process
+
+*   [Timbre](https://nazaroff.studio/timbre) - Menu bar app that tunes everything the Mac plays separately for its built-in speakers, headphones and external speakers. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/aonetimeusername/timbre) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
 ### Download Management Tools / Audio Record and Process
 
@@ -986,6 +1576,7 @@
 *   [DetectRadarBar](https://detectradar.com/en/macos/) - Native menu bar app showing live exit IP, network type (DCH / RES / ISP), TUN/PAC/System Proxy routing, IPv6 leak alerts, and on-demand AI API reachability. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/harrisonwang/detect-radar) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 *   [Glowbar](https://kombuchelada.github.io/glowbar/) - Open-source menu bar app for the RGB LED light bar on GIGABYTE AORUS FO-series monitors, with a CLI and Home Assistant support. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Kombuchelada/glowbar) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 *   [Sysbar](https://sysbar.atanur.dev/) - Open-source app that puts everyday tools around the notch, from a window switcher and launcher to dictation and a system monitor. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Atanur/sysbar) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+*   [Thrum](https://nazaroff.studio/thrum) - Haptic feedback for the MacBook trackpad: a tick as you scroll, a detent as you pinch, a thump when a desktop swipe lands and a knock at the screen edge. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/aonetimeusername/thrum) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
 ### Utilities / Cleanup and Uninstall
 
@@ -994,9 +1585,11 @@
 ### Utilities / General Tools
 
 *   [Mirrorcord](https://az-13.github.io/mirrorcord/) - Open-source app for seeing and controlling a USB-connected iPhone in a window, for Macs that can't run iPhone Mirroring. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/az-13/mirrorcord) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+*   [Velvane (⭐3)](https://github.com/aonetimeusername/velvane) - Live wallpaper, a notch island for music and files, and clocks, text and pictures on the desktop. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/aonetimeusername/velvane) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
 ### Utilities / Productivity
 
+*   [Clickless (⭐1)](https://github.com/smresponsibilities/clickless) - Keyboard-driven pointer navigation with on-screen target grids and Vim-style movement (experimental macOS support). [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/smresponsibilities/clickless) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [TaBear](https://www.tabear.app/) - Open-source browser picker that asks which browser or browser profile should open each link, with rules by site or by the app the link came from. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/rgdevment/LinkUnbound) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [LoopIt](https://itchworks.net/en/loopit) - Records keyboard and mouse actions once and plays them back as many times as you like, with F8 to record and F9 to play. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/taeStyle/LoopIt) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
@@ -1004,7 +1597,7 @@
 
 *   [Rowel](https://rowel.app/) - Local-first password and secrets manager with passkeys, TOTP and SSH keys in an encrypted on-device vault. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/fwdai/rowel) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
-## [39. Awesome Ansible](/content/ansible-community/awesome-ansible/week/README.md)
+## [48. Awesome Ansible](/content/ansible-community/awesome-ansible/week/README.md)
 
 ### Tutorials
 
@@ -1019,19 +1612,19 @@
 
 *   [Taskwright](https://plugins.jetbrains.com/plugin/36680-taskwright-for-ansible) - Ansible support plugin for JetBrains IDEs, with module and option completion from your installed ansible-doc, checks and Jinja2 support. Paid, with a 30-day trial.
 
-## [40. Awesome Agriculture](/content/brycejohnston/awesome-agriculture/week/README.md)
+## [49. Awesome Agriculture](/content/brycejohnston/awesome-agriculture/week/README.md)
 
 ### Markets and Food Systems / United States
 
 *   [Open Food Facts (⭐1.2k)](https://github.com/openfoodfacts/openfoodfacts-server) - Collaborative open database of food products worldwide, with ingredients, nutrition and allergen data under ODbL and a free read API.
 
-## [41. Awesome Bioinformatics](/content/danielecook/Awesome-Bioinformatics/week/README.md)
+## [50. Awesome Bioinformatics](/content/danielecook/Awesome-Bioinformatics/week/README.md)
 
 ### Package suites
 
 *   **[NCBI C++ Toolkit](https://www.ncbi.nlm.nih.gov/IEB/ToolBox/CPP_DOC/)** - Cross-platform C++ libraries and applications for working with molecular biology data and NCBI services.
 
-## [42. Awesome Neovim](/content/rockerBOO/awesome-neovim/week/README.md)
+## [51. Awesome Neovim](/content/rockerBOO/awesome-neovim/week/README.md)
 
 ### AI / Diagnostics
 

@@ -6,6 +6,29 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 [ Daily / [Weekly](/content/ripienaar/free-for-dev/week/README.md) / [Overview](/content/ripienaar/free-for-dev/readme/README.md) ]
 
+## [Dec 11, 2026](/content/2026/12/11/README.md)
+
+### Data Visualization on Maps
+
+*   [IPGeolocation.io](https://ipgeolocation.io/) - The free Developer plan includes 1,000 API credits per day and allows production and commercial use.
+*   [mapmira.com](https://mapmira.com/) - Map tiles, geocoding, routing, and map matching APIs. Free each month: 25,000 map loads, 100,000 raw tiles, 30,000 search units, 20,000 routing units, and 10,000 matching units.
+
+### APIs, Data, and ML
+
+*   [Onyxcine PDF API](https://onyxcine.com/pdf) - Generate PDFs, screenshots, and OG cards from HTML, Markdown, URLs, or JSON templates. Free tier includes 50 renders/month with 2x rollover, no credit card required.
+
+### Monitoring
+
+*   [LogFunnel](https://logfunnel.com) - Event tracking and alerts for apps and background jobs. Free plan: 3,000 events/month, 7 days of history, 1 alert channel (Slack, Discord, Telegram or webhook), funnels over 7 days.
+
+### Storage and Media Processing
+
+*   [Rixl](https://rixl.com) - Video, image, and feed media infrastructure API with adaptive HLS transcoding, automatic optimization, analytics, and multi-language SDKs. Free tier ($0/month) includes 50 GB video storage, 1 GB image storage, up to 3 team members, and 100 API calls/hour.
+
+### Analytics, Events and Statistics
+
+*   [A7s](https://a7s.ai/) - Web analytics for the AI agent era with separate human and AI traffic tracking, revenue attribution, GSC SEO radars, and a remote MCP server. Free tier includes 5 sites, 100k monthly human pageviews, unbilled AI traffic and custom events, and forever daily totals.
+
 ## [Dec 10, 2026](/content/2026/12/10/README.md)
 
 ### APIs, Data, and ML
@@ -1385,7 +1408,7 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 ### Generative AI
 
-*   [Future AGI](https://futureagi.com) - Open-source platform to evaluate, observe, and improve LLM and AI agent apps, with tracing, evals, simulations, and guardrails. Free tier includes 50GB storage, 2K eval credits, 100K AI-gateway requests/month, 1M tokens of text agent simulation and 60 min of voice simulation, plus unlimited projects/seats and BYOK LLM-as-judge at $0 platform cost. [#opensource (⭐2.3k)](https://github.com/future-agi/future-agi)
+*   [Future AGI](https://futureagi.com) - Open-source platform to evaluate, observe, and improve LLM and AI agent apps, with tracing, evals, simulations, and guardrails. Free tier includes 50GB storage, 2K eval credits, 100K AI-gateway requests/month, 1M tokens of text agent simulation and 60 min of voice simulation, plus unlimited projects/seats and BYOK LLM-as-judge at $0 platform cost. [#opensource (⭐2.4k)](https://github.com/future-agi/future-agi)
 
 ## [Jun 23, 2026](/content/2026/06/23/README.md)
 
@@ -1501,7 +1524,7 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 ### Forms
 
-*   [Forminit](https://forminit.com/) - Headless form backend for developers. The free plan allows 100 form submissions per month including file uploads, server-side field validation, email notifications, spam protection and Zapier.
+*   [Forminit](https://forminit.com/) - Headless form backend for websites and apps. The free plan includes 250 submissions per month, file uploads with 100 MB of storage, server-side validation, and spam protection. Classify submissions with AI, track trends with form analytics, and automate notifications through email, Slack, Discord, or webhooks. Conditional workflows, Zapier integration, and CSV export are also included.
 
 ## [Apr 30, 2026](/content/2026/04/30/README.md)
 
@@ -2458,7 +2481,7 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 ### APIs, Data, and ML
 
-*   [APIVerve](https://apiverve.com) - Get instant access to over 120+ APIs for free, built with quality, consistency, and reliability in mind. The free plan covers up to 50 API Tokens per month. (Possibly taken down, 2025-06-25)
+*   [APIVerve](https://apiverve.com) - Get instant access to over 430+ APIs, built with quality, consistency, and reliability in mind. The free plan includes 200 credits per month, no credit card required.
 
 ## [Jul 22, 2024](/content/2024/07/22/README.md)
 
@@ -4923,10 +4946,6 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 *   [easyretro.io](https://www.easyretro.io/) - Simple and intuitive sprint retrospective tool. The free plan has three public boards and one survey per board per month.
 
 ## [Dec 21, 2020](/content/2020/12/21/README.md)
-
-### Data Visualization on Maps
-
-*   [IP Geolocation](https://ipgeolocation.io/) - Free DEVELOPER plan available with 30K requests/month.
 
 ### Tools for Teams and Collaboration
 

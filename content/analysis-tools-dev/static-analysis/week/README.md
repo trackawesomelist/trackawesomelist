@@ -8,6 +8,10 @@
 
 ## [Dec 14 - Dec 20, 2026](/content/2026/50/README.md)
 
+### Other / [Other](#other-1)
+
+*   [vestige](https://samvallad33.github.io/vestige/) — Local Rust AI coding agent safety kernel, SARIF 2.1.0 security scanner, and deterministic causal audit engine.
+
 ### Multiple languages / [Other](#other-1)
 
 *   [Nyx](https://getnyx.io) — A local-first security scanner for Python, JavaScript, TypeScript, Go, Java, PHP, Ruby and Rust, with C and C++ in preview. It follows untrusted data across files and functions to find issues such as SQL injection and missing ownership checks, and can confirm eligible findings by running them in a sandbox. Review findings in a local browser UI, or export JSON or SARIF for CI. No cloud or account needed.

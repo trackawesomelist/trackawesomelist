@@ -6,6 +6,12 @@
 
 [ Daily / [Weekly](/content/jivoi/awesome-osint/week/README.md) / [Overview](/content/jivoi/awesome-osint/readme/README.md) ]
 
+## [Dec 11, 2026](/content/2026/12/11/README.md)
+
+### Domain and IP Research / GitHub
+
+*   [ActiveDNS](https://activedns.net) - Free DNS search to find domains by wildcard, IP/CIDR (reverse IP) or ASN, plus free monthly domain lists. No account needed.
+
 ## [Dec 10, 2026](/content/2026/12/10/README.md)
 
 ### Expert Search / GitHub

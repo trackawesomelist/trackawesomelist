@@ -12,6 +12,10 @@
 
 *   [ResearcherID](https://www.researcherid.com)
 
+### Domain and IP Research / GitHub
+
+*   [ActiveDNS](https://activedns.net) - Free DNS search to find domains by wildcard, IP/CIDR (reverse IP) or ASN, plus free monthly domain lists. No account needed.
+
 ## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
 
 ### Email Search / Email Check / GitHub
