@@ -18,6 +18,10 @@ A curated list of awesome V frameworks, libraries, software and resources.
 
 *   [flatxml (⭐1)](https://github.com/MartenH/flatxml) - Flat, zero-copy XML parser, with a merged view over many documents.
 
+### Editor plugins / Zed
+
+*   [zed-vlang (⭐0)](https://github.com/metif12/zed-vlang) - V language support for Zed: syntax highlighting, VLS language server, snippets and tasks.
+
 ## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
 
 ### Command-line
@@ -764,7 +768,7 @@ A curated list of awesome V frameworks, libraries, software and resources.
 
 ### Automation
 
-*   [vrobot (⭐53)](https://github.com/eioo/vrobot) - Desktop automation for V. Only supports Windows.
+*   [vrobot (⭐53)](https://github.com/eioo/vrobot) - Desktop automation for V.
 
 ### Command line interface (CLI) / Terminal / Shell
 

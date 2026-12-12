@@ -8,6 +8,10 @@ A curated list of awesome Machine Learning frameworks, libraries and software.
 
 ## [Dec 14 - Dec 20, 2026](/content/2026/50/README.md)
 
+### Python / Natural Language Processing
+
+*   [Lipi (⭐5)](https://github.com/A35-777/lipi) - Offline language identification and word-span code-mixing library for 22 scheduled Indian languages (native and Romanized) and English, with Python and JS/TS SDKs.
+
 ### Python / General-Purpose Machine Learning
 
 *   [scikit-link (⭐1)](https://github.com/rodrigo-arenas/scikit-link) - Machine learning on multiple related tables with the scikit-learn API: relational features fitted inside each CV fold, plus relational decision trees, random forests and gradient boosting.

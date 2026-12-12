@@ -58,6 +58,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 *   [funapi](https://funapi.dev) - A free mock REST API service designed for practicing API testing, automation, and integration with realistic scenarios and endpoints.
 *   [SolidPing (⭐64)](https://github.com/fclairamb/solidping) - Open-source (AGPL-3.0) uptime and API monitoring with a free hosted tier. Runs HTTP, gRPC, WebSocket and custom JS checks on a schedule and alerts when an endpoint fails.
 *   [BestJSON JSON Diff](https://bestjson.com/json-diff) - Free browser tool for comparing saved JSON API responses by structure, with explicit array-order and record-ID matching rules.
+*   [500Toolbox JSON Formatter](https://www.500toolbox.com/tools/developer/json-formatter) - Free browser tool for formatting and validating JSON API payloads, with a tree view, exact error locations, auto repair and payload comparison. Processing is client-side.
 *   [Kunavo API Error Diagnoser](https://kunavo.com/tools/api-error-diagnoser) - Free browser tool for classifying saved AI API responses and SSE errors without sending requests.
 *   [Kerno](https://kerno.io) - The AI Backend Runtime QA Engineer. Runs locally inside your coding agent's loop through MCP and tests each change against your running app and its real databases, queues and services.
 *   [OpenAPI Breaking Change Checker](https://martingruner.com/tools/openapi-breaking-change-checker) - Free browser tool that compares two Swagger 2.0 or OpenAPI 3.0/3.1 descriptions (JSON or YAML) and sorts each change into likely breaking, review-needed or compatible; the files stay in the browser.
@@ -95,12 +96,13 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 *   [judge-check (⭐0)](https://github.com/dylanpulver/judge-check) - Checks whether an LLM judge can tell good output from bad by mixing planted decoys and known-good answers into its real inputs, then reporting how often the decoys pass. Zero dependencies, with an offline demo.
 *   [agentest (⭐53)](https://github.com/srpadmanabhuni/agentest) - Open-source CLI that runs 130 deterministic checks on recorded OpenTelemetry GenAI traces, A2A agent cards and MCP tool lists, offline and without an LLM judge, and exports JUnit or SARIF for CI.
 *   [EvalShift (⭐18)](https://github.com/evalshift/evalshift-cli) - Open-source CLI for regression testing LLM apps and agents before a model change: replays the same cases on two models and reports which outputs and tool calls regressed.
-*   [Apex verify (⭐4)](https://github.com/apex-engine-dev/apex-verify) - Checks whether an AI coding agent's change does what was asked: a second model writes checks from the task without seeing the change, proves they fail on the old code, and gives a verdict with evidence. CLI and GitHub Action, Apache-2.0.
+*   [Apex verify (⭐5)](https://github.com/apex-engine-dev/apex-verify) - Checks whether an AI coding agent's change does what was asked: a second model writes checks from the task without seeing the change, proves they fail on the old code, and gives a verdict with evidence. CLI and GitHub Action, Apache-2.0.
 *   [100x Engineer Skill (⭐707)](https://github.com/DeadInternetStudios/100x-engineer-skill) - Skill and CLI that makes a coding agent state formal properties before building, checks them, and records second-model review evidence before the work can be called done.
 *   [PlumbCheck (⭐1)](https://github.com/stepan4002/plumbcheck) - Open-source unit tests for AI agents' tool calls: replays tool responses from fixtures, fails on forbidden or unapproved calls, adds prompt-injection variants, and reports as JUnit/HTML in CI (JS, Python, MCP, GitHub Action).
 *   [Open QA Protocol (OQP) (⭐18)](https://github.com/OrangeproAI/open-qa-protocol) - An OpenAPI 3.1 standard for agentic software verification. Discover capabilities, query business rules, assess release risk, and execute autonomous testing workflows.
 *   [SurfaceLoom (⭐5)](https://github.com/LeonEvo1103/surfaceloom) - Experimental open-source (MIT) TypeScript framework (`@surfaceloom/*` on npm) for testing AI agent tool approvals and side effects in a real Playwright browser against a closed tool-call ledger and independent resource probes, with typed native desktop surfaces (macOS Accessibility, Windows UI Automation), a `stdio`/loopback MCP server for agent-triggered runs, and opt-in evidence-bound LLM-as-a-Judge checks.
 *   [Agentiqa](https://agentiqa.com/) - AI agent testing: connect an agent you built from the CLI, give it a task, and check what changed in the files and folders you name; checks you write can look for a false "done", wrong data, duplicate writes and partial writes. Free Community Edition with 20 runs a month.
+*   [pi-coding-harness (⭐0)](https://github.com/0xZeus1111/pi-coding-harness) - Constraints and verification layer that turns a coding agent's "done" into a machine verdict: exit-code gates as the only completion criterion, a human-confirmation gate that blocks source edits until a human replies, enforced red-green TDD, and read-only review subagents. Built for the pi harness, portable by design; zero dependencies, MIT.
 
 ### Service Virtualization
 
@@ -202,8 +204,8 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 *   [Device Changer](https://deviceschanger.org) - Applies device models, build fingerprints and identifiers to rooted Android test devices to reproduce device-specific bugs.
 *   [ShipShape (⭐0)](https://github.com/Shadysmetools/shipshape) - Open-source (MIT) Claude Code plugin that turns a plain-language goal into Playwright browser tests, runs each scenario twice to flag flaky results, and writes an offline HTML report with recorded video.
 *   [sitelooper (⭐6)](https://github.com/restspace/sitelooper) - Open-source (MIT) CLI that records a browser flow from plain-English steps with an LLM agent, then compiles it into a standalone Playwright spec that runs in CI with no model, and repairs the spec when the app changes.
-*   [Chromium Builds (⭐2)](https://github.com/holtdroid/chromium-builds) - Unofficial Chromium browser and Android WebView APKs for every milestone since 83, for x86\_64 emulators and arm64 devices, to test a web page or a WebView app on a specific browser version. Open source (MIT or Apache-2.0).
-*   [Selenia (⭐3)](https://github.com/penielny/selenia) - Open-source (MIT) Python library that finds Selenium elements from plain-English descriptions with a 24 MB model that runs on CPU. No LLM or API key; it raises an error instead of guessing when no element, or two elements, fit.
+*   [Chromium Builds (⭐3)](https://github.com/holtdroid/chromium-builds) - Unofficial Chromium browser and Android WebView APKs for every milestone since 83, for x86\_64 emulators and arm64 devices, to test a web page or a WebView app on a specific browser version. Open source (MIT or Apache-2.0).
+*   [Selenia (⭐6)](https://github.com/penielny/selenia) - Open-source (MIT) Python library that finds Selenium elements from plain-English descriptions with a 24 MB model that runs on CPU. No LLM or API key; it raises an error instead of guessing when no element, or two elements, fit.
 *   [TWD](https://twd.dev) - Open-source (MIT) in-browser test runner that runs frontend tests inside your real dev app, with a live sidebar and built-in API mocking. Works with React, Vue, Angular, Solid and more, and a CLI runs the same tests headlessly in CI.
 
 ### Test Execution Infrastructure
@@ -226,7 +228,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 *   [skipper (⭐3)](https://github.com/get-skipper/skipper) - Real-time test execution control via Google Spreadsheet, enabling instant toggle without code changes.
 *   [TestLink (⭐1.6k)](https://github.com/TestLinkOpenSourceTRMS/testlink-code) - Open-source test case management system.
 *   [Testomatio](https://testomat.io/) - Modern TCMS allowing sync of manual and automated tests.
-*   [wardenIQ (⭐18)](https://github.com/adlerqa/wardeniq) - Open-source (MIT), self-hosted test intelligence: generates test cases from requirement documents with an LLM and checks the real code against them for coverage.
+*   [wardenIQ (⭐21)](https://github.com/adlerqa/wardeniq) - Open-source (MIT), self-hosted test intelligence: generates test cases from requirement documents with an LLM and checks the real code against them for coverage.
 
 ### Test Data Management
 

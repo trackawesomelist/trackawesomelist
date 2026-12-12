@@ -6,6 +6,12 @@ A curated list of awesome places to learn and/or practice algorithms.
 
 [ Daily / [Weekly](/content/tayllan/awesome-algorithms/week/README.md) / [Overview](/content/tayllan/awesome-algorithms/readme/README.md) ]
 
+## [Dec 12, 2026](/content/2026/12/12/README.md)
+
+### Beginner-Friendly / Interactive Learning & Visualization
+
+*   [pseudoscope (⭐1)](https://github.com/GritHat/pseudoscope) - Runs your own pseudocode in the terminal step by step, forwards and backwards, drawing arrays, lists and trees as they change; reads Cormen-style (CLRS) pseudocode and several other dialects, and translates it to seven languages.
+
 ## [Nov 16, 2026](/content/2026/11/16/README.md)
 
 ### Cheat Sheet / YouTube Playlist
@@ -22,7 +28,7 @@ A curated list of awesome places to learn and/or practice algorithms.
 
 ### Beginner-Friendly / Interactive Learning & Visualization
 
-*   [leetcode-py (⭐148)](https://github.com/wislertt/leetcode-py) - Generates local LeetCode practice environments in Python, with Graphviz diagrams of trees, linked lists, and graphs in Jupyter and a parametrized pytest suite per problem.
+*   [leetcode-py (⭐151)](https://github.com/wislertt/leetcode-py) - Generates local LeetCode practice environments in Python, with Graphviz diagrams of trees, linked lists, and graphs in Jupyter and a parametrized pytest suite per problem.
 
 ## [Feb 08, 2026](/content/2026/02/08/README.md)
 
@@ -68,7 +74,7 @@ A curated list of awesome places to learn and/or practice algorithms.
 
 ### Related Awesome List / YouTube Playlist
 
-*   [Theoretical Computer Science (⭐1.2k)](https://github.com/mostafatouny/awesome-theoretical-computer-science/) - The interdisciplinary of Mathematics and Computer Science, distinguished by its emphasis on mathematical technique and rigour.
+*   [Theoretical Computer Science (⭐1.3k)](https://github.com/mostafatouny/awesome-theoretical-computer-science/) - The interdisciplinary of Mathematics and Computer Science, distinguished by its emphasis on mathematical technique and rigour.
 
 ## [Jul 14, 2025](/content/2025/07/14/README.md)
 

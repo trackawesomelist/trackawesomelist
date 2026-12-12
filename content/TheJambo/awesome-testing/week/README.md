@@ -8,10 +8,15 @@ A curated list of testing resources
 
 ## [Dec 14 - Dec 20, 2026](/content/2026/50/README.md)
 
+### Software / API Testing
+
+*   [500Toolbox JSON Formatter](https://www.500toolbox.com/tools/developer/json-formatter) - Free browser tool for formatting and validating JSON API payloads, with a tree view, exact error locations, auto repair and payload comparison. Processing is client-side.
+
 ### Software / AI & LLM Testing
 
 *   [SurfaceLoom (⭐5)](https://github.com/LeonEvo1103/surfaceloom) - Experimental open-source (MIT) TypeScript framework (`@surfaceloom/*` on npm) for testing AI agent tool approvals and side effects in a real Playwright browser against a closed tool-call ledger and independent resource probes, with typed native desktop surfaces (macOS Accessibility, Windows UI Automation), a `stdio`/loopback MCP server for agent-triggered runs, and opt-in evidence-bound LLM-as-a-Judge checks.
 *   [Agentiqa](https://agentiqa.com/) - AI agent testing: connect an agent you built from the CLI, give it a task, and check what changed in the files and folders you name; checks you write can look for a false "done", wrong data, duplicate writes and partial writes. Free Community Edition with 20 runs a month.
+*   [pi-coding-harness (⭐0)](https://github.com/0xZeus1111/pi-coding-harness) - Constraints and verification layer that turns a coding agent's "done" into a machine verdict: exit-code gates as the only completion criterion, a human-confirmation gate that blocks source edits until a human replies, enforced red-green TDD, and read-only review subagents. Built for the pi harness, portable by design; zero dependencies, MIT.
 
 ### Software / Visual Testing
 
@@ -89,7 +94,7 @@ A curated list of testing resources
 ### Software / AI & LLM Testing
 
 *   [EvalShift (⭐18)](https://github.com/evalshift/evalshift-cli) - Open-source CLI for regression testing LLM apps and agents before a model change: replays the same cases on two models and reports which outputs and tool calls regressed.
-*   [Apex verify (⭐4)](https://github.com/apex-engine-dev/apex-verify) - Checks whether an AI coding agent's change does what was asked: a second model writes checks from the task without seeing the change, proves they fail on the old code, and gives a verdict with evidence. CLI and GitHub Action, Apache-2.0.
+*   [Apex verify (⭐5)](https://github.com/apex-engine-dev/apex-verify) - Checks whether an AI coding agent's change does what was asked: a second model writes checks from the task without seeing the change, proves they fail on the old code, and gives a verdict with evidence. CLI and GitHub Action, Apache-2.0.
 *   [100x Engineer Skill (⭐707)](https://github.com/DeadInternetStudios/100x-engineer-skill) - Skill and CLI that makes a coding agent state formal properties before building, checks them, and records second-model review evidence before the work can be called done.
 
 ### Software / Visual Testing
@@ -99,13 +104,13 @@ A curated list of testing resources
 ### Software / UI & End-to-End Testing
 
 *   [Agentic Test Explorer (⭐39)](https://github.com/srbarrios/agentic-test-explorer) - Open-source (MIT) AI exploratory testing framework: LangGraph persona agents drive a real browser through a deterministic Playwright engine, and every bug found becomes a reproducible Playwright spec. Can generate test missions from a GitHub pull request.
-*   [Chromium Builds (⭐2)](https://github.com/holtdroid/chromium-builds) - Unofficial Chromium browser and Android WebView APKs for every milestone since 83, for x86\_64 emulators and arm64 devices, to test a web page or a WebView app on a specific browser version. Open source (MIT or Apache-2.0).
-*   [Selenia (⭐3)](https://github.com/penielny/selenia) - Open-source (MIT) Python library that finds Selenium elements from plain-English descriptions with a 24 MB model that runs on CPU. No LLM or API key; it raises an error instead of guessing when no element, or two elements, fit.
+*   [Chromium Builds (⭐3)](https://github.com/holtdroid/chromium-builds) - Unofficial Chromium browser and Android WebView APKs for every milestone since 83, for x86\_64 emulators and arm64 devices, to test a web page or a WebView app on a specific browser version. Open source (MIT or Apache-2.0).
+*   [Selenia (⭐6)](https://github.com/penielny/selenia) - Open-source (MIT) Python library that finds Selenium elements from plain-English descriptions with a 24 MB model that runs on CPU. No LLM or API key; it raises an error instead of guessing when no element, or two elements, fit.
 
 ### Software / Test Management
 
 *   [Gitoza (⭐4)](https://github.com/gitoza-io/gitoza) - Open-source desktop test and task management that stores tickets, wiki, cases, and runs as Markdown in Git.
-*   [wardenIQ (⭐18)](https://github.com/adlerqa/wardeniq) - Open-source (MIT), self-hosted test intelligence: generates test cases from requirement documents with an LLM and checks the real code against them for coverage.
+*   [wardenIQ (⭐21)](https://github.com/adlerqa/wardeniq) - Open-source (MIT), self-hosted test intelligence: generates test cases from requirement documents with an LLM and checks the real code against them for coverage.
 
 ### Software / Browser Extensions & Utilities
 

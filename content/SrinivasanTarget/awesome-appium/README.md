@@ -6,6 +6,12 @@ A curated list of delightful Appium resources.
 
 [ Daily / [Weekly](/content/SrinivasanTarget/awesome-appium/week/README.md) / [Overview](/content/SrinivasanTarget/awesome-appium/readme/README.md) ]
 
+## [Dec 12, 2026](/content/2026/12/12/README.md)
+
+### Test Frameworks
+
+*   [appium-manina-plugin (⭐0)](https://github.com/Manina-AI/appium-manina-plugin) - Appium plugin that finds iOS and Android elements from a plain-language description with a vision model (`driver.find_element("-manina", "blue Login button")`), for screens without a usable element tree such as Flutter, Unity, WebViews and games.
+
 ## [Dec 08, 2026](/content/2026/12/08/README.md)
 
 ### Blogs

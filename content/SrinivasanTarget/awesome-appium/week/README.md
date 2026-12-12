@@ -22,6 +22,7 @@ A curated list of delightful Appium resources.
 
 ### Test Frameworks
 
+*   [appium-manina-plugin (⭐0)](https://github.com/Manina-AI/appium-manina-plugin) - Appium plugin that finds iOS and Android elements from a plain-language description with a vision model (`driver.find_element("-manina", "blue Login button")`), for screens without a usable element tree such as Flutter, Unity, WebViews and games.
 *   [Ghost in the Droid (⭐439)](https://github.com/ghost-in-the-droid/android-agent) - Python MCP server with 66 tools that lets AI agents drive real Android and iOS devices via ADB and WebDriverAgent, plus a hub of 117 replayable app skills. A complementary MCP/ADB-based approach to Appium's WebDriver layer. `pip install ghost-in-the-droid`
 
 ## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)

@@ -11,7 +11,7 @@ This is list of discounts on software (SaaS, PaaS, IaaS, etc.) and other offerin
 # discount-for-student-dev [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
 
 This is list of discounts on software (SaaS, PaaS, IaaS, etc.) and other offerings for developers who happen to be students.
-This list is greatly inspired by the [free-for-dev list (⭐143k)](https://github.com/ripienaar/free-for-dev).
+This list is greatly inspired by the [free-for-dev list (⭐145k)](https://github.com/ripienaar/free-for-dev).
 
 You can help by sending Pull Requests to add more services. Please read the [contribution guidelines](https://github.com/AchoArnold/discount-for-student-dev/blob/master/README.md/contributing.md) first.
 Once I have a good set of links in this README file, I'll look into a better layout for the information and links (help with that is appreciated too).
@@ -95,6 +95,8 @@ If you're not inclined to make PRs you can tweet me at [@acho\_arnold](https://t
 
 *   [Perch: Coding Agent Monitor](https://perch.run/students) \[DISCOUNT] - Mac menu bar app that shows every Claude Code, Codex, Cursor and other AI coding agent session, and lets you approve their requests from your iPhone. Students get 50% off the one-time licence ($14.50 instead of $29) with a code sent to their school email address.
 
+*   [Seqora](https://seqora.dev/education/) \[FREE] - Desktop database client for PostgreSQL, MySQL, MariaDB, SQLite and SQL Server. Pro is free for one year for students and teachers: apply by email from a school address or with a student ID.
+
 ## Version Control
 
 *   [Tower](https://www.git-tower.com/students/windows) \[FREE] -  Tower for Students provides free access to Tower "Pro" as a student. If you're enrolled as a student, you can use Tower "Pro" for free! Apply with your school email address.
@@ -130,6 +132,8 @@ If you're not inclined to make PRs you can tweet me at [@acho\_arnold](https://t
 *   [InterServer](https://www.interserver.net/webhosting/student-webhosting.html/) \[FREE] - Standard Web Hosting Package for Free for the first year for students.
 
 *   [Simafri VPS for Students](https://www.simafri.com/en/free-vps-for-students/) \[FREE] - Free VPS (1 vCPU, 2 GB RAM, 20 GB NVMe, root SSH) for 10 months for students whose school partners with Fondation Simafri; the school confirms enrollment.
+
+*   [Liite](https://liite.co/education) \[DISCOUNT] - Website and link-in-bio builder for portfolios, class and club pages. Students and educators get 60% off yearly Pro and Business, verified with a school email.
 
 ## Design and Photo Editing
 
@@ -190,6 +194,8 @@ If you're not inclined to make PRs you can tweet me at [@acho\_arnold](https://t
 *   [Remote Frontend Jobs](https://www.remotefrontendjobs.com/junior) \[FREE] - Every remote junior and internship developer job from dozens of job boards in one place, with junior email alerts. Sign up with your school email and Pro is free for 2 months: jobs 24 hours early, daily picks with the reasons they match, and AI search. Also for [backend](https://www.remotebackendjobs.com/junior) and [Java](https://www.remotejavajobs.com/junior).
 
 *   [Recordist](https://recordist.app/students?from=edu) \[DISCOUNT] - Records and transcribes lectures and calls on your own devices, and recording, transcription and search stay free. Confirm a college or university email for 14 days of Pro and a student discount on Pro.
+
+*   [PDF Office](https://pdfoffice.giantrock.org/students) \[FREE] - Private PDF editor and converter that runs on your own device (Android, Windows and web). Students get 1 year of Premium free by signing in with a verified .ac.in, .edu or .edu.xx email; no card, no auto-renewal.
 
 ## PaaS
 
@@ -356,6 +362,8 @@ If you're not inclined to make PRs you can tweet me at [@acho\_arnold](https://t
 *   [freEDU](https://www.freedu.net/) \[FREE] - Directory of 147 free and discounted student offers (software, hosting, domains, learning tools), each checked and linked to the step-by-step way to claim it.
 
 *   [Student AI Deals](https://aifree.dev/student-ai-deals) \[FREE] - A verified list of AI tools and credits students can get free with a student email or GitHub Education, such as Copilot Pro, Azure for Students and JetBrains, with the exact requirements for each.
+
+*   *   [DevDeals Student Discounts](https://devdeals.dev/student-discounts) - Index of student offers for 29 AI and developer tools, each read on the vendor's official page and dated. Also lists the tools that state they have no student discount.
 
 ## Learning Resources
 

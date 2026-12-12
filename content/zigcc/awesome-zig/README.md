@@ -6,6 +6,16 @@ A collaborative list of awesome Zig libraries and resources.
 
 [ Daily / [Weekly](/content/zigcc/awesome-zig/week/README.md) / [Overview](/content/zigcc/awesome-zig/readme/README.md) ]
 
+## [Dec 12, 2026](/content/2026/12/12/README.md)
+
+### Fundamentals / Utility
+
+*   [im-ng/failsafe.zig (⭐1)](https://github.com/im-ng/failsafe.zig) - Resilience patterns for Zig function executions to make them failsafe as possible, configure directly or through json. AI-assisted.
+
+### Multimedia & Graphics / Audio Processing
+
+*   [7czl/zvgm](https://codeberg.org/7czl/zvgm) - Sega Mega Drive/Genesis sound-chip emulator and VGM player written in Zig, with a browser player and reusable library. AI-assisted.
+
 ## [Dec 08, 2026](/content/2026/12/08/README.md)
 
 ### Fundamentals / Utility
@@ -1551,7 +1561,7 @@ A collaborative list of awesome Zig libraries and resources.
 
 *   [vrischmann/zig-cassandra (⭐16)](https://github.com/vrischmann/zig-cassandra) - Client for Cassandra 2.1+.
 *   [speed2exe/myzql (⭐83)](https://github.com/speed2exe/myzql) - MySQL and MariaDB driver in native Zig.
-*   [karlseguin/pg.zig (⭐606)](https://github.com/karlseguin/pg.zig) - Native PostgreSQL driver / client for Zig.
+*   [karlseguin/pg.zig (⭐610)](https://github.com/karlseguin/pg.zig) - Native PostgreSQL driver / client for Zig.
 *   [karlseguin/zuckdb.zig (⭐193)](https://github.com/karlseguin/zuckdb.zig) - A DuckDB driver for Zig.
 
 ## [Mar 08, 2024](/content/2024/03/08/README.md)
@@ -1974,7 +1984,7 @@ A collaborative list of awesome Zig libraries and resources.
 *   [JonSnowbd/ZT (⭐116)](https://github.com/JonSnowbd/ZT) - A Zig based Imgui Application framework.
 *   [craftlinks/zig\_learn\_opengl (⭐157)](https://github.com/craftlinks/zig_learn_opengl) - Follow the Learn-OpenGL book using Zig.
 *   [ashpil/moonshine (⭐147)](https://github.com/ashpil/moonshine) - A general purpose ray traced renderer built with Zig + Vulkan.
-*   [fabioarnold/nanovg-zig (⭐248)](https://github.com/fabioarnold/nanovg-zig) - [NanoVG (⭐5.7k)](https://github.com/memononen/nanovg) - Zig Version. A small anti-aliased hardware-accelerated vector graphics library. [fabioarnold.github.io/nanovg-zig/](https://fabioarnold.github.io/nanovg-zig/).
+*   [fabioarnold/nanovg-zig (⭐248)](https://github.com/fabioarnold/nanovg-zig) - [NanoVG (⭐5.8k)](https://github.com/memononen/nanovg) - Zig Version. A small anti-aliased hardware-accelerated vector graphics library. [fabioarnold.github.io/nanovg-zig/](https://fabioarnold.github.io/nanovg-zig/).
 *   [fubark/cosmic (⭐361)](https://github.com/fubark/cosmic) - A platform for computing and creating applications. [cosmic.ooo](https://www.cosmic.ooo/).
 *   [renerocksai/slides (⭐60)](https://github.com/renerocksai/slides) - This project is both a case study and also marks my first steps in the programming language Zig, towards creating a simple but powerful [imgui (⭐77k)](https://github.com/ocornut/imgui/wiki#about-the-imgui-paradigm) based, OpenGL-rendered slideshow app in Zig.
 *   [TinyVG/sdk (⭐304)](https://github.com/TinyVG/sdk) - TinyVG software development kit. [tinyvg.tech/](https://tinyvg.tech/).

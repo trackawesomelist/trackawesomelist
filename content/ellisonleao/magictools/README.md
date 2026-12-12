@@ -6,6 +6,40 @@
 
 [ Daily / [Weekly](/content/ellisonleao/magictools/week/README.md) / [Overview](/content/ellisonleao/magictools/readme/README.md) ]
 
+## [Dec 12, 2026](/content/2026/12/12/README.md)
+
+### Graphics / Assets/Placeholders
+
+*   :money\_with\_wings: [Pixel Borough](https://pixel-borough.itch.io/) - Connected 16x16 cozy coastal RPG pixel-art ecosystem (town exteriors, interiors, shopkeeping, animated 16x24 villagers, farming, 9-slice UI, 64 item icons, plus Godot 4, Unity 6, and Tiled exports) with a free Corner Lot Starter pack and live browser demo. Built with deterministic procedural pixel-art pipelines and AI-assisted tooling.
+
+### Graphics / Spritesheet Tools
+
+*   :free: [IconSlice Sprite Sheet Splitter](https://iconslice.com/sprite-sheet-splitter/) - Browser tool that cuts sprite sheets into frames by grid, tile size or auto-detected sprites, previews the animation, and exports PNG frames as ZIP, a GIF, or a repacked sheet with JSON atlas or Sparrow XML. Also turns GIFs and videos into sprite sheets. Files stay on your device.
+
+### Graphics / Vector/Image Editor
+
+*   :free: [MotifSmith Pixel Art Dithering Tool](https://motifsmith.com/pixel-art-dithering-tool) - Browser-based pixel-art dithering tool supporting Bayer 2x2/4x4/8x8, checkerboard, Atkinson, Floyd-Steinberg, and Sierra Lite algorithms with Game Boy, 1-bit, adaptive, and custom palettes; transparent PNG export, files stay on your device except optional phone scans (which pass briefly through a server and delete within 15 minutes), no account required.
+
+### Graphics / Modeling
+
+*   :free: [Mint Collision Mesh Generator](https://mint.gg/collision-mesh-generator) - Make game collision from a GLB, OBJ, FBX or STL in the browser: convex hulls, boxes, spheres or capsules, with Unreal (UCX\_) or Godot names or a JSON; free, no signup, nothing uploaded.
+
+### AI / Voxel Editors
+
+*   :money\_with\_wings: [Multiplayer Agent](https://multiplayeragent.com/?utm_source=magictools\&utm_medium=directory) - Hosted multiplayer backend for browser games: one script tag and a key add rooms, shared state, saves, leaderboards and server-side rules, with no server to write. Its MCP server needs no account, so Claude Code, Codex or Cursor can make a game multiplayer and publish it at a share link. Free tier, paid plans.
+
+### Blogs and Portals / Voxel Editors
+
+*   [WEBQ3 Gaming](https://webq3.games/for-creators) - Publish HTML5/WebAssembly browser games for free, with a game page, creator profile and playtest rounds.
+
+### Project Management / Voxel Editors
+
+*   :money\_with\_wings: [Dioba](https://dioba.app/) - Revenue-share calculator for indie game teams: splits monthly revenue with recoupment, caps and flat fees, and makes a statement for each person. Free in the browser, no account.
+
+### General Game Development / Voxel Editors
+
+*   :free: [Vehicle Fundamentals](https://vehicle-fundamentals.prototypeeverything.com/) - Free documentation on raycast car physics for games: suspension, tires, steering, drivetrain and driving assists, with interactive demos and TypeScript code that ports to any engine.
+
 ## [Dec 10, 2026](/content/2026/12/10/README.md)
 
 ### AI / Voxel Editors
@@ -327,7 +361,7 @@
 
 ### AI / Voxel Editors
 
-*   :tada: [AI Art Engine (⭐292)](https://github.com/Justin-sky/ai-art-engine) - Node-based AI game asset studio for generating and refining sprites, Spine 2D/DragonBones/Live2D rigs, 3D models, PBR materials, shaders and SFX, with MCP agent control and Unity/Godot/Cocos export.
+*   :tada: [AI Art Engine (⭐313)](https://github.com/Justin-sky/ai-art-engine) - Node-based AI game asset studio for generating and refining sprites, Spine 2D/DragonBones/Live2D rigs, 3D models, PBR materials, shaders and SFX, with MCP agent control and Unity/Godot/Cocos export.
 
 ## [Nov 10, 2026](/content/2026/11/10/README.md)
 
@@ -1390,7 +1424,7 @@
 *   :tada: [Doom (⭐20k)](https://github.com/id-Software/DOOM)
 *   :tada: [Doom 3 (⭐3.6k)](https://github.com/id-Software/DOOM-3)
 *   :tada: [NetHack (⭐4k)](https://github.com/NetHack/NetHack)
-*   :tada: [OpenTTD (⭐8.5k)](https://github.com/OpenTTD/OpenTTD)
+*   :tada: [OpenTTD (⭐8.6k)](https://github.com/OpenTTD/OpenTTD)
 *   :tada: [Prince of Persia (⭐6.9k)](https://github.com/jmechner/Prince-of-Persia-Apple-II)
 *   :tada: [Quake (⭐6.2k)](https://github.com/id-Software/Quake)
 *   :tada: [Quake 2 (⭐3.4k)](https://github.com/id-Software/Quake-2)

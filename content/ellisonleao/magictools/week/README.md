@@ -11,23 +11,43 @@
 ### Graphics / Assets/Placeholders
 
 *   :free: [Grab3D](https://grab3d.com) - 3,000+ free CC0 3D models for games with GLB, FBX, OBJ, BLEND and USDZ downloads, including themed kits that share one style and scale and 90 rigged characters with walk and run cycles. No account required. Some of the high-detail models are generated with a 3D AI model and cleaned up in Blender.
+*   :money\_with\_wings: [Pixel Borough](https://pixel-borough.itch.io/) - Connected 16x16 cozy coastal RPG pixel-art ecosystem (town exteriors, interiors, shopkeeping, animated 16x24 villagers, farming, 9-slice UI, 64 item icons, plus Godot 4, Unity 6, and Tiled exports) with a free Corner Lot Starter pack and live browser demo. Built with deterministic procedural pixel-art pipelines and AI-assisted tooling.
 *   :money\_with\_wings: [TerraKit](https://khanglvm.github.io/terrakit/) - 12 hydraulically eroded 16-bit terrain biomes (2017x2017 and 4033x4033 PNG and .r16 heightmaps, RGBA splatmaps, tangent normal maps, and elevation JSON) for Unreal Engine 5, Unity, Godot 4, and Blender, with a browser WebGL2 terrain explorer and 3 free MIT-licensed starter biomes.
 
 ### Graphics / Spritesheet Tools
 
+*   :free: [IconSlice Sprite Sheet Splitter](https://iconslice.com/sprite-sheet-splitter/) - Browser tool that cuts sprite sheets into frames by grid, tile size or auto-detected sprites, previews the animation, and exports PNG frames as ZIP, a GIF, or a repacked sheet with JSON atlas or Sparrow XML. Also turns GIFs and videos into sprite sheets. Files stay on your device.
 *   :free: [Image Splitter: Sprite Sheet Splitter](https://www.image-splitter.com/sprite-sheet-splitter/) - Browser tool that cuts a regular sprite sheet into numbered transparent PNG frames by tile width and height, with offset and spacing controls, a live frame preview and ZIP download. Files stay on your device.
 
 ### Graphics / Texture Tools
 
 *   :money\_with\_wings: [SkyboxMaker](https://skyboxmaker.com) - Procedural space and sky skyboxes in the browser (nebulae, galaxies, planets, atmosphere), exported as panorama or cubemap in PNG, HDR or EXR for Godot, Unity, Unreal and Roblox. Free editor and 2K exports, paid HD packs. Code written with Claude.
 
+### Graphics / Vector/Image Editor
+
+*   :free: [MotifSmith Pixel Art Dithering Tool](https://motifsmith.com/pixel-art-dithering-tool) - Browser-based pixel-art dithering tool supporting Bayer 2x2/4x4/8x8, checkerboard, Atkinson, Floyd-Steinberg, and Sierra Lite algorithms with Game Boy, 1-bit, adaptive, and custom palettes; transparent PNG export, files stay on your device except optional phone scans (which pass briefly through a server and delete within 15 minutes), no account required.
+
 ### Graphics / Modeling
 
+*   :free: [Mint Collision Mesh Generator](https://mint.gg/collision-mesh-generator) - Make game collision from a GLB, OBJ, FBX or STL in the browser: convex hulls, boxes, spheres or capsules, with Unreal (UCX\_) or Godot names or a JSON; free, no signup, nothing uploaded.
 *   :money\_with\_wings: [Modelfy 3D](https://modelfy.art/) - Browser-based AI Image-to-3D and Text-to-3D generator that exports textured GLB/OBJ/USDZ game assets and print-ready STL files.
 
 ### AI / Voxel Editors
 
 *   :free: [DESIGN:OS 3D Blender (⭐143)](https://github.com/jangtrinh/design-os-3d-blender) - MCP server and agent skill that lets Claude Code, Codex or Gemini CLI model, light and render 3D game assets in Blender 5.2 from plain-language prompts. Source-available (PolyForm Shield).
+*   :money\_with\_wings: [Multiplayer Agent](https://multiplayeragent.com/?utm_source=magictools\&utm_medium=directory) - Hosted multiplayer backend for browser games: one script tag and a key add rooms, shared state, saves, leaderboards and server-side rules, with no server to write. Its MCP server needs no account, so Claude Code, Codex or Cursor can make a game multiplayer and publish it at a share link. Free tier, paid plans.
+
+### Blogs and Portals / Voxel Editors
+
+*   [WEBQ3 Gaming](https://webq3.games/for-creators) - Publish HTML5/WebAssembly browser games for free, with a game page, creator profile and playtest rounds.
+
+### Project Management / Voxel Editors
+
+*   :money\_with\_wings: [Dioba](https://dioba.app/) - Revenue-share calculator for indie game teams: splits monthly revenue with recoupment, caps and flat fees, and makes a statement for each person. Free in the browser, no account.
+
+### General Game Development / Voxel Editors
+
+*   :free: [Vehicle Fundamentals](https://vehicle-fundamentals.prototypeeverything.com/) - Free documentation on raycast car physics for games: suspension, tires, steering, drivetrain and driving assists, with interactive demos and TypeScript code that ports to any engine.
 
 ## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
 
@@ -227,7 +247,7 @@
 
 ### AI / Voxel Editors
 
-*   :tada: [AI Art Engine (⭐292)](https://github.com/Justin-sky/ai-art-engine) - Node-based AI game asset studio for generating and refining sprites, Spine 2D/DragonBones/Live2D rigs, 3D models, PBR materials, shaders and SFX, with MCP agent control and Unity/Godot/Cocos export.
+*   :tada: [AI Art Engine (⭐313)](https://github.com/Justin-sky/ai-art-engine) - Node-based AI game asset studio for generating and refining sprites, Spine 2D/DragonBones/Live2D rigs, 3D models, PBR materials, shaders and SFX, with MCP agent control and Unity/Godot/Cocos export.
 *   :moneybag: [Buildaloo](https://buildaloo.com/?utm_source=magictools\&utm_medium=directory) - AI game maker for kids 5–12: a kid says a game idea out loud and plays the game in the browser. Parent account, no ads, no stranger chat.
 *   :money\_with\_wings: [PlayDrop](https://www.playdrop.ai/create) - Make a browser game by describing it, or publish one your AI app made, and share it with a link.
 
@@ -1203,7 +1223,7 @@
 *   :tada: [Doom (⭐20k)](https://github.com/id-Software/DOOM)
 *   :tada: [Doom 3 (⭐3.6k)](https://github.com/id-Software/DOOM-3)
 *   :tada: [NetHack (⭐4k)](https://github.com/NetHack/NetHack)
-*   :tada: [OpenTTD (⭐8.5k)](https://github.com/OpenTTD/OpenTTD)
+*   :tada: [OpenTTD (⭐8.6k)](https://github.com/OpenTTD/OpenTTD)
 *   :tada: [Prince of Persia (⭐6.9k)](https://github.com/jmechner/Prince-of-Persia-Apple-II)
 *   :tada: [Quake (⭐6.2k)](https://github.com/id-Software/Quake)
 *   :tada: [Quake 2 (⭐3.4k)](https://github.com/id-Software/Quake-2)

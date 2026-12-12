@@ -12,6 +12,10 @@ Awesome list of GraphQL
 
 *   [Clean GraphQL API (⭐14)](https://github.com/LeanMeanCleanApps/CleanGraphQLApi) - A `dotnet new` template for a Hot Chocolate GraphQL API on .NET 10 with Clean Architecture solution structure.
 
+### Tools - API Clients & Workbenches / React
+
+*   [Voiden (⭐2k)](https://github.com/VoidenHQ/voiden) - Offline, open-source API client with GraphQL support that keeps requests as plain-text files in Git.
+
 ### Tools - Docs / React
 
 *   [SelfDocHub](https://selfdochub.com) - Self-hosted portal that publishes GraphQL schemas (SDL or introspection) together with OpenAPI, AsyncAPI and OpenRPC specifications, with version history and a change log.
@@ -43,7 +47,7 @@ Awesome list of GraphQL
 
 ### Tools - API Clients & Workbenches / React
 
-*   [Gostman (⭐93)](https://github.com/kunalgoesbyken/gostman) - Open source desktop and web API client with a schema browser, query validation, file uploads and subscriptions over WebSocket or server-sent events, plus REST, gRPC and more.
+*   [Gostman (⭐105)](https://github.com/kunalgoesbyken/gostman) - Open source desktop and web API client with a schema browser, query validation, file uploads and subscriptions over WebSocket or server-sent events, plus REST, gRPC and more.
 
 ## [Nov 02 - Nov 08, 2026](/content/2026/44/README.md)
 

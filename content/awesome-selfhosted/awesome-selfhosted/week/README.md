@@ -12,6 +12,10 @@ A list of Free Software network services and web applications which can be hoste
 
 *   [ghstats (⭐215)](https://github.com/vladkens/ghstats) `⚠` - Your own GitHub analytics. GitHub forgets your traffic after 14 days, ghstats keeps it forever. Track stars, views and clones, and show them off with cards and badges. `MIT` `Docker`
 
+### Software / Software Development - Project Management
+
+*   [Pagure](https://forge.fedoraproject.org/apps/pagure) - Lightweight, powerful, and flexible git-centric forge with features laying the foundation for federated and decentralized development. ([Demo](https://pagure.io/)) `GPL-2.0` `Docker/Python/deb`
+
 ## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
 
 ### Software / Analytics
@@ -2781,10 +2785,6 @@ A list of Free Software network services and web applications which can be hoste
 
 *   [ITFlow](https://itflow.org) - Client IT documentation, ticketing, invoicing and accounting for MSPs (Managed Service Providers). ([Demo](https://demo.itflow.org), [Source Code (⭐1.1k)](https://github.com/itflow-org/itflow)) `GPL-3.0` `PHP`
 
-### Software / Time Tracking
-
-*   [Traggo](https://traggo.net/) - Tag-based time tracking tool. In Traggo there are no tasks, only tagged time spans. ([Source Code (⭐1.6k)](https://github.com/traggo/server)) `GPL-3.0` `Docker/Go`
-
 ## [Dec 05 - Dec 11, 2022](/content/2022/49/README.md)
 
 ### Software / Communication - Custom Communication Systems
@@ -4317,12 +4317,6 @@ A list of Free Software network services and web applications which can be hoste
 ### Software / Feed Readers
 
 *   [reader (⭐563)](https://github.com/lemon24/reader) - Feed reader web app and library (so you can use it to build your own), with only standard library and pure-Python dependencies. `BSD-3-Clause` `Python`
-
-## [Jul 06 - Jul 12, 2020](/content/2020/27/README.md)
-
-### Software / Software Development - Project Management
-
-*   [Pagure](https://pagure.io/pagure) - Lightweight, powerful, and flexible git-centric forge with features laying the foundation for federated and decentralized development. ([Demo](https://pagure.io/)) `GPL-2.0` `Docker/Python/deb`
 
 ## [Jun 29 - Jul 05, 2020](/content/2020/26/README.md)
 

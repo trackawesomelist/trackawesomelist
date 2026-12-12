@@ -6,6 +6,24 @@ This is list of discounts on software (SaaS, PaaS, IaaS, etc.) and other offerin
 
 [ Daily / [Weekly](/content/AchoArnold/discount-for-student-dev/week/README.md) / [Overview](/content/AchoArnold/discount-for-student-dev/readme/README.md) ]
 
+## [Dec 12, 2026](/content/2026/12/12/README.md)
+
+### IDE and Code Editing
+
+*   [Seqora](https://seqora.dev/education/) \[FREE] - Desktop database client for PostgreSQL, MySQL, MariaDB, SQLite and SQL Server. Pro is free for one year for students and teachers: apply by email from a school address or with a student ID.
+
+### Web Hosting
+
+*   [Liite](https://liite.co/education) \[DISCOUNT] - Website and link-in-bio builder for portfolios, class and club pages. Students and educators get 60% off yearly Pro and Business, verified with a school email.
+
+### SaaS
+
+*   [PDF Office](https://pdfoffice.giantrock.org/students) \[FREE] - Private PDF editor and converter that runs on your own device (Android, Windows and web). Students get 1 year of Premium free by signing in with a verified .ac.in, .edu or .edu.xx email; no card, no auto-renewal.
+
+### Software Packs
+
+*   *   [DevDeals Student Discounts](https://devdeals.dev/student-discounts) - Index of student offers for 29 AI and developer tools, each read on the vendor's official page and dated. Also lists the tools that state they have no student discount.
+
 ## [Dec 02, 2026](/content/2026/12/02/README.md)
 
 ### IDE and Code Editing

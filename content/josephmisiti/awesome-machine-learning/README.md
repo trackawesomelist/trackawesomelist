@@ -6,6 +6,12 @@ A curated list of awesome Machine Learning frameworks, libraries and software.
 
 [ Daily / [Weekly](/content/josephmisiti/awesome-machine-learning/week/README.md) / [Overview](/content/josephmisiti/awesome-machine-learning/readme/README.md) ]
 
+## [Dec 12, 2026](/content/2026/12/12/README.md)
+
+### Python / Natural Language Processing
+
+*   [Lipi (⭐5)](https://github.com/A35-777/lipi) - Offline language identification and word-span code-mixing library for 22 scheduled Indian languages (native and Romanized) and English, with Python and JS/TS SDKs.
+
 ## [Dec 11, 2026](/content/2026/12/11/README.md)
 
 ### Python / General-Purpose Machine Learning

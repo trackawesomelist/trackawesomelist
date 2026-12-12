@@ -231,7 +231,7 @@ A curated list of awesome V frameworks, libraries, software and resources.
 ### Automation
 
 *   [v-webdriver (⭐25)](https://github.com/quaesitor-scientiam/v-webdriver) - A V language implementation of the W3C WebDriver protocol for browser automation.
-*   [vrobot (⭐53)](https://github.com/eioo/vrobot) - Desktop automation for V. Only supports Windows.
+*   [vrobot (⭐53)](https://github.com/eioo/vrobot) - Desktop automation for V.
 
 ### Command line interface (CLI) / Terminal / Shell
 
@@ -484,6 +484,7 @@ A curated list of awesome V frameworks, libraries, software and resources.
 #### Zed
 
 *   [zed-v (⭐44)](https://github.com/lv37/zed-v) - Support for V syntax highlighting in Zed.
+*   [zed-vlang (⭐0)](https://github.com/metif12/zed-vlang) - V language support for Zed: syntax highlighting, VLS language server, snippets and tasks.
 
 ### Forums
 

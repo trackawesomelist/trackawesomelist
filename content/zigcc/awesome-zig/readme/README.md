@@ -198,6 +198,7 @@ A collaborative list of awesome Zig libraries and resources.
 *   [BRATAN-CORP/clap (⭐9)](https://github.com/BRATAN-CORP/clap) - Command-line frontend for C/C++ that provisions a pinned, checksum-verified Zig toolchain and supports CMake and Ninja. AI-assisted.
 *   [im-ng/zf (⭐0)](https://github.com/im-ng/zf) - Neofetch-inspired system info CLI application featuring a modular design for easy tool integration. AI-assisted.
 *   [im-ng/cronz (⭐5)](https://github.com/im-ng/cronz) - Crontab notation scheduler to repeat one or more Zig functions with pre-allocation. It supports second's level configuration. AI-assisted.
+*   [im-ng/failsafe.zig (⭐1)](https://github.com/im-ng/failsafe.zig) - Resilience patterns for Zig function executions to make them failsafe as possible, configure directly or through json. AI-assisted.
 
 ### Linker
 
@@ -588,7 +589,7 @@ A collaborative list of awesome Zig libraries and resources.
 *   [kristoff-it/zig-okredis (⭐295)](https://github.com/kristoff-it/zig-okredis) - Zero-allocation Client for Redis 6+.
 *   [vrischmann/zig-cassandra (⭐16)](https://github.com/vrischmann/zig-cassandra) - Client for Cassandra 2.1+.
 *   [speed2exe/myzql (⭐83)](https://github.com/speed2exe/myzql) - MySQL and MariaDB driver in native Zig.
-*   [karlseguin/pg.zig (⭐606)](https://github.com/karlseguin/pg.zig) - Native PostgreSQL driver / client for Zig.
+*   [karlseguin/pg.zig (⭐610)](https://github.com/karlseguin/pg.zig) - Native PostgreSQL driver / client for Zig.
 *   [karlseguin/zuckdb.zig (⭐193)](https://github.com/karlseguin/zuckdb.zig) - A DuckDB driver for Zig.
 *   [thanos/couchbase-zig-client (⭐2)](https://github.com/thanos/couchbase-zig-client) - A wrapper around Couchbase's c library libcoucbase.
 *   [mailmug/zentropy (⭐53)](https://github.com/mailmug/zentropy) - High-performance, lightweight key-value store (Redis alternative).
@@ -700,7 +701,7 @@ A collaborative list of awesome Zig libraries and resources.
 *   [JonSnowbd/ZT (⭐116)](https://github.com/JonSnowbd/ZT) - A Zig based Imgui Application framework.
 *   [craftlinks/zig\_learn\_opengl (⭐157)](https://github.com/craftlinks/zig_learn_opengl) - Follow the Learn-OpenGL book using Zig.
 *   [ashpil/moonshine (⭐147)](https://github.com/ashpil/moonshine) - A general purpose ray traced renderer built with Zig + Vulkan.
-*   [fabioarnold/nanovg-zig (⭐248)](https://github.com/fabioarnold/nanovg-zig) - [NanoVG (⭐5.7k)](https://github.com/memononen/nanovg) - Zig Version. A small anti-aliased hardware-accelerated vector graphics library. [fabioarnold.github.io/nanovg-zig/](https://fabioarnold.github.io/nanovg-zig/).
+*   [fabioarnold/nanovg-zig (⭐248)](https://github.com/fabioarnold/nanovg-zig) - [NanoVG (⭐5.8k)](https://github.com/memononen/nanovg) - Zig Version. A small anti-aliased hardware-accelerated vector graphics library. [fabioarnold.github.io/nanovg-zig/](https://fabioarnold.github.io/nanovg-zig/).
 *   [fubark/cosmic (⭐361)](https://github.com/fubark/cosmic) - A platform for computing and creating applications. [cosmic.ooo](https://www.cosmic.ooo/).
 *   [renerocksai/slides (⭐60)](https://github.com/renerocksai/slides) - This project is both a case study and also marks my first steps in the programming language Zig, towards creating a simple but powerful [imgui (⭐77k)](https://github.com/ocornut/imgui/wiki#about-the-imgui-paradigm) based, OpenGL-rendered slideshow app in Zig.
 *   [TinyVG/sdk (⭐304)](https://github.com/TinyVG/sdk) - TinyVG software development kit. [tinyvg.tech/](https://tinyvg.tech/).
@@ -794,6 +795,7 @@ A collaborative list of awesome Zig libraries and resources.
 *   [orhun/linuxwave (⭐667)](https://github.com/orhun/linuxwave) - Generate music from the entropy of Linux 🐧🎵. [orhun.dev/linuxwave/](https://orhun.dev/linuxwave/).
 *   [hexops/mach-sysaudio (⭐33)](https://github.com/hexops/mach-sysaudio) - Cross-platform low-level audio IO in Zig.
 *   [Hejsil/zig-midi (⭐39)](https://github.com/Hejsil/zig-midi) - Zig-midi.
+*   [7czl/zvgm](https://codeberg.org/7czl/zvgm) - Sega Mega Drive/Genesis sound-chip emulator and VGM player written in Zig, with a browser player and reusable library. AI-assisted.
 
 ### Image and Video Processing
 

@@ -6,6 +6,12 @@ A curated list of awesome V frameworks, libraries, software and resources.
 
 [ Daily / [Weekly](/content/vlang/awesome-v/week/README.md) / [Overview](/content/vlang/awesome-v/readme/README.md) ]
 
+## [Dec 12, 2026](/content/2026/12/12/README.md)
+
+### Editor plugins / Zed
+
+*   [zed-vlang (⭐0)](https://github.com/metif12/zed-vlang) - V language support for Zed: syntax highlighting, VLS language server, snippets and tasks.
+
 ## [Dec 08, 2026](/content/2026/12/08/README.md)
 
 ### Automotive
@@ -797,7 +803,7 @@ A curated list of awesome V frameworks, libraries, software and resources.
 
 ### Automation
 
-*   [vrobot (⭐53)](https://github.com/eioo/vrobot) - Desktop automation for V. Only supports Windows.
+*   [vrobot (⭐53)](https://github.com/eioo/vrobot) - Desktop automation for V.
 
 ### Command line interface (CLI) / Terminal / Shell
 

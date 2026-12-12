@@ -6,6 +6,12 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 [ Daily / [Weekly](/content/ripienaar/free-for-dev/week/README.md) / [Overview](/content/ripienaar/free-for-dev/readme/README.md) ]
 
+## [Dec 12, 2026](/content/2026/12/12/README.md)
+
+### Artifact Repos
+
+*   [Ravenstash](https://ravenstash.com) - Private registry for PyPI, npm, Maven, Docker images, and Helm charts, with a protected mirror that blocks known malware and holds back brand-new public releases. Free plan: 1 repository, 1 GB storage, 5,000 artifact reads/month, and unlimited bandwidth for individual developers.
+
 ## [Dec 11, 2026](/content/2026/12/11/README.md)
 
 ### Data Visualization on Maps
@@ -44,7 +50,7 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 ### Tools for Teams and Collaboration
 
-*   [specgit](https://specgit.com/) - Visual editor with real-time collaboration rooms so your whole team and their agents can write docs, specs, and boards right beside the code in GitHub, across browser, Obsidian, and MCP. Connects editing, inline comments, approvals, and publishing to how GitHub works natively, via commits, review threads, and merges, saving only what you changed. Free for 1 repository with unlimited collaborators, live editing, and draft commits, plus 5 publishes to main/month.
+*   [specgit](https://specgit.com/) - Visual editor with real-time collaboration rooms so your whole team and their agents can write docs, specs, and boards right beside the code in GitHub, across browser, Obsidian, and MCP. Connects editing, inline comments, approvals, and publishing to how GitHub works natively, via commits, review threads, and merges, saving only what you changed. Free for 1 repository with unlimited collaborators, live editing, and draft commits, plus 5 publishes to main/week.
 
 ### Testing
 

@@ -20,9 +20,13 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 *   [IPGeolocation.io](https://ipgeolocation.io/) - The free Developer plan includes 1,000 API credits per day and allows production and commercial use.
 *   [mapmira.com](https://mapmira.com/) - Map tiles, geocoding, routing, and map matching APIs. Free each month: 25,000 map loads, 100,000 raw tiles, 30,000 search units, 20,000 routing units, and 10,000 matching units.
 
+### Artifact Repos
+
+*   [Ravenstash](https://ravenstash.com) - Private registry for PyPI, npm, Maven, Docker images, and Helm charts, with a protected mirror that blocks known malware and holds back brand-new public releases. Free plan: 1 repository, 1 GB storage, 5,000 artifact reads/month, and unlimited bandwidth for individual developers.
+
 ### Tools for Teams and Collaboration
 
-*   [specgit](https://specgit.com/) - Visual editor with real-time collaboration rooms so your whole team and their agents can write docs, specs, and boards right beside the code in GitHub, across browser, Obsidian, and MCP. Connects editing, inline comments, approvals, and publishing to how GitHub works natively, via commits, review threads, and merges, saving only what you changed. Free for 1 repository with unlimited collaborators, live editing, and draft commits, plus 5 publishes to main/month.
+*   [specgit](https://specgit.com/) - Visual editor with real-time collaboration rooms so your whole team and their agents can write docs, specs, and boards right beside the code in GitHub, across browser, Obsidian, and MCP. Connects editing, inline comments, approvals, and publishing to how GitHub works natively, via commits, review threads, and merges, saving only what you changed. Free for 1 repository with unlimited collaborators, live editing, and draft commits, plus 5 publishes to main/week.
 
 ### Testing
 

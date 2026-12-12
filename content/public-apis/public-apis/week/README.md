@@ -43,6 +43,28 @@ A collective list of free APIs
   Install: [Glama](https://glama.ai/mcp/connectors/kr.co.kweather.api/weather) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=kr.co.kweather.api)
 
 
+- Name: [OpenShorts](https://openshorts.io/api)
+
+  Description: Turn video links into captioned vertical clips with a free tier
+
+  Auth: `apiKey`
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/io.openshorts/openshorts)
+
+
+- Name: [Sapling](https://sapling.ai/docs/mcp/)
+
+  Description: Grammar checking, AI-generated text detection, paraphrasing and other writing tools for agents
+
+  Auth: `apiKey`
+
+  Transport: `stdio`, `HTTP`
+
+  Install: [npm](https://www.npmjs.com/package/@saplingai/mcp-server)
+
+
 - Name: [Scigantic](https://scigantic.com/blog/scigantic-mcp-server)
 
   Description: Search 8,000+ public scientific datasets, read schema cards and loading code, query patent chemistry
@@ -52,6 +74,17 @@ A collective list of free APIs
   Transport: `HTTP`
 
   Install: [Glama](https://glama.ai/mcp/connectors/com.scigantic/mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.scigantic/mcp)
+
+
+- Name: [ShortSync](https://www.shortsync.app/docs/mcp)
+
+  Description: Draft, schedule and publish posts to TikTok, YouTube, Instagram and more, with analytics and replies
+
+  Auth: `OAuth`
+
+  Transport: `HTTP`
+
+  Install: [Anthropic](https://claude.ai/directory/shortsync) · [Glama](https://glama.ai/mcp/connectors/app.shortsync/shortsync) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=app.shortsync/shortsync)
 
 
 
@@ -129,6 +162,17 @@ A collective list of free APIs
   CORS: Yes
 
 
+- API: [QuranEnc](https://quranenc.com/en/home/api)
+
+  Description: Multilingual Quran verse translations, explanations, and audio
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
 
 ### Business
 
@@ -193,6 +237,28 @@ A collective list of free APIs
   CORS: Yes
 
 
+- API: [PerpGuard](https://perpguard.com/partners#free-feed)
+
+  Description: Hyperliquid open interest near its liquidation price, by asset, with sample coverage
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [TronEnergyFrog](https://api.tronenergyfrog.com/v1/docs)
+
+  Description: TRON Energy rental prices with 7-day history and the TRX burn they replace
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: No
+
+
 
 ### Development
 
@@ -207,9 +273,31 @@ A collective list of free APIs
   CORS: Yes
 
 
+- API: [Horizon Pulse](https://horizonpulse.dev/docs)
+
+  Description: Pay-per-call APIs for AI agents via x402, with no signup or API key
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
 - API: [RemoteDraw](https://remotedraw.com/docs/api)
 
   Description: Turn a phone into a drawing pad for another screen via QR; strokes stream into your app. Free tier
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+- API: [Serpent](https://apiserpent.com/docs)
+
+  Description: Google and Bing search results as JSON, plus News, Images and Maps; 10 free calls to start
 
   Auth: `apiKey`
 
@@ -234,6 +322,17 @@ A collective list of free APIs
 
 
 ### Email
+
+- API: [Fake Email](https://fake-email.pro/api/docs)
+
+  Description: Disposable inboxes for email tests: long-poll for a message, get its OTP code and confirm link
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
 
 - API: [Transmitly](https://transmitly.io/docs/api-reference)
 
@@ -275,6 +374,61 @@ A collective list of free APIs
 
 
 
+### Finance
+
+- API: [Zahab Today](https://www.zahabtoday.com/api-docs)
+
+  Description: Live gold price per gram (24k, 22k, 21k, 18k) in the six Gulf states, Egypt and Jordan
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+  : 
+
+
+
+### Food & Drink
+
+- API: [Medhya Recipes](https://nourish.getmedhya.com/developers)
+
+  Description: Photographed recipes with nutrition, allergen and low-FODMAP filters, swaps and meal plans
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [Vietnamese Food (⭐1)](https://github.com/dangduycuong/vietnamese-food-api)
+
+  Description: Free JSON API of traditional Vietnamese foods, drinks, ingredients, and recipes
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Games & Comics
+
+- API: [ServerRoam](https://serverroam.com/developers/api)
+
+  Description: Live player counts, votes and tags of Minecraft, FiveM and RedM servers
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
 ### Geocoding
 
 - API: [Geocoding Info](https://geocoding.info/geocoding-api.aspx)
@@ -302,14 +456,75 @@ A collective list of free APIs
   CORS: Yes
 
 
+- API: [Registry Pages](https://registrypages.com/developers)
+
+  Description: Companies in the official registers of France, the UK and Norway: lookup, name search, VAT check
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [SAM Gov](https://samgovapi.io/docs)
+
+  Description: SAM.gov entities, contract opportunities, exclusions and USAspending awards as JSON, free tier
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
 
 ### Health
+
+- API: [Reachout](https://reachout.kurtrasmussen.com/api/v1/docs)
+
+  Description: Recovery meetings of every fellowship (AA, NA, Al-Anon and more), worldwide, with a secular score
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
 
 - API: [WIMSTA Formula Registry](https://wimsta.com/registry/)
 
   Description: Source-verified body-composition and energy formulas (BMI, body fat, BMR) as JSON
 
   Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Machine Learning
+
+- API: [TrustedRouter](https://trustedrouter.com/docs)
+
+  Description: OpenAI-compatible gateway to hundreds of LLMs from many vendors, with a free model and free tier
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### News
+
+- API: [Daily Digest](https://dailydigest.com/developers/)
+
+  Description: News stories grouped across outlets, with outlet counts, owners, coverage speed and timelines
+
+  Auth: `apiKey`
 
   HTTPS: Yes
 
@@ -331,13 +546,130 @@ A collective list of free APIs
 
 
 
+### Photography
+
+- API: [remove.ac](https://remove.ac/api-info)
+
+  Description: Remove image backgrounds up to 50 MP with a remove.bg-compatible REST API
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Security
+
+- API: [Who Got Hacked](https://whogothacked.com/developers)
+
+  Description: Breach records from US regulator filings and Have I Been Pwned, by organization or domain
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Shopping
+
+- API: [Glowjakt](https://glowjakt.se/openapi.json)
+
+  Description: Beauty product prices from stores in Sweden, Norway, Denmark, Finland and Germany, matched by EAN
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Social
+
+- API: [ShortSync](https://www.shortsync.app/docs/api)
+
+  Description: Publish and schedule videos, images and posts to TikTok, YouTube, Instagram, Snapchat and more
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
+
+
+### Sports & Fitness
+
+- API: [AsianScore (⭐1)](https://github.com/AIYIXIU/asianscore-xg-ledger-dataset)
+
+  Description: Pre-match football and NBA win probabilities locked with SHA-256 hashes and Brier scores
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [Basketlog](https://basketlog-app.com/en/app/donnees)
+
+  Description: Pre-game NBA win probabilities and projected scores for every game, plus season CSV history
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [Totality Exercise](https://totality360.com.au/api.html)
+
+  Description: Gym exercises with setup steps, coaching cues, muscles, equipment and animated videos
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
 ### Test Data
+
+- API: [DevSeed](https://www.devseedapi.com/)
+
+  Description: Mock users, e-commerce and SaaS data with relations, simulated writes and error simulation
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
 
 - API: [Hello World](https://vorodev.com/api/helloworld)
 
   Description: Multi-language "Hello World" greetings in JSON with typographic variants
 
   Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Text Analysis
+
+- API: [Sapling](https://sapling.ai/docs/)
+
+  Description: Grammar and spell checking, AI-generated text detection, paraphrasing and other writing APIs
+
+  Auth: `apiKey`
 
   HTTPS: Yes
 
@@ -361,6 +693,17 @@ A collective list of free APIs
 
 ### Transportation
 
+- API: [SSCC Pro Vision](https://pormenores.net/sscc/sscc-api-guide.html)
+
+  Description: GS1 SSCC-18 validation, check digit calculation, and multi-format EDIFACT/IDoc extraction
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
 - API: [Transportli](https://transportli.com/auto-transport/car-shipping-api/)
 
   Description: Car shipping price ranges and carrier bids (price ranges need no key)
@@ -373,7 +716,32 @@ A collective list of free APIs
 
 
 
+### URL Shorteners
+
+- API: [siz.la](https://siz.la/docs)
+
+  Description: URL shortener with QR codes, link-in-bio pages and click stats
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
 ### Vehicle
+
+- API: [Brazilian License Plate Reader](https://placas.caldeiralab.dev.br/docs)
+
+  Description: Read Brazilian license plates, old and Mercosul, from a car photo, with the likeliest readings
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: No
+
 
 - API: [GetFreeCarCheck](https://getfreecarcheck.co.uk/developers/docs)
 

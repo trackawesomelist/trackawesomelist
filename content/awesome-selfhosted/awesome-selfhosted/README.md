@@ -6,6 +6,12 @@ A list of Free Software network services and web applications which can be hoste
 
 [ Daily / [Weekly](/content/awesome-selfhosted/awesome-selfhosted/week/README.md) / [Overview](/content/awesome-selfhosted/awesome-selfhosted/readme/README.md) ]
 
+## [Dec 12, 2026](/content/2026/12/12/README.md)
+
+### Software / Software Development - Project Management
+
+*   [Pagure](https://forge.fedoraproject.org/apps/pagure) - Lightweight, powerful, and flexible git-centric forge with features laying the foundation for federated and decentralized development. ([Demo](https://pagure.io/)) `GPL-2.0` `Docker/Python/deb`
+
 ## [Dec 11, 2026](/content/2026/12/11/README.md)
 
 ### Software / Analytics
@@ -3030,12 +3036,6 @@ A list of Free Software network services and web applications which can be hoste
 
 *   [OpenBudgeteer (⭐977)](https://github.com/TheAxelander/OpenBudgeteer) - Budgeting app based on the Bucket Budgeting Principle. `AGPL-3.0` `Docker/C#`
 
-## [Dec 14, 2022](/content/2022/12/14/README.md)
-
-### Software / Time Tracking
-
-*   [Traggo](https://traggo.net/) - Tag-based time tracking tool. In Traggo there are no tasks, only tagged time spans. ([Source Code (⭐1.6k)](https://github.com/traggo/server)) `GPL-3.0` `Docker/Go`
-
 ## [Dec 13, 2022](/content/2022/12/13/README.md)
 
 ### Software / Ticketing
@@ -4700,12 +4700,6 @@ A list of Free Software network services and web applications which can be hoste
 ### Software / Feed Readers
 
 *   [reader (⭐563)](https://github.com/lemon24/reader) - Feed reader web app and library (so you can use it to build your own), with only standard library and pure-Python dependencies. `BSD-3-Clause` `Python`
-
-## [Jun 29, 2020](/content/2020/06/29/README.md)
-
-### Software / Software Development - Project Management
-
-*   [Pagure](https://pagure.io/pagure) - Lightweight, powerful, and flexible git-centric forge with features laying the foundation for federated and decentralized development. ([Demo](https://pagure.io/)) `GPL-2.0` `Docker/Python/deb`
 
 ## [Jun 25, 2020](/content/2020/06/25/README.md)
 
