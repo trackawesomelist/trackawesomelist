@@ -19,6 +19,7 @@ This is list of discounts on software (SaaS, PaaS, IaaS, etc.) and other offerin
 ### SaaS
 
 *   [PDF Office](https://pdfoffice.giantrock.org/students) \[FREE] - Private PDF editor and converter that runs on your own device (Android, Windows and web). Students get 1 year of Premium free by signing in with a verified .ac.in, .edu or .edu.xx email; no card, no auto-renewal.
+*   [Rokvault](https://rokvault.giantrock.org/students/) \[FREE] - Zero-knowledge, post-quantum password manager with passkeys, 2FA codes and developer secrets. Students with a verified .ac.in, .edu or .edu.xx email get 1 year of Premium free; it starts automatically at first sign-in, once per email.
 
 ### Software Packs
 

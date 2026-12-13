@@ -6,6 +6,12 @@ This is list of discounts on software (SaaS, PaaS, IaaS, etc.) and other offerin
 
 [ Daily / [Weekly](/content/AchoArnold/discount-for-student-dev/week/README.md) / [Overview](/content/AchoArnold/discount-for-student-dev/readme/README.md) ]
 
+## [Dec 13, 2026](/content/2026/12/13/README.md)
+
+### SaaS
+
+*   [Rokvault](https://rokvault.giantrock.org/students/) \[FREE] - Zero-knowledge, post-quantum password manager with passkeys, 2FA codes and developer secrets. Students with a verified .ac.in, .edu or .edu.xx email get 1 year of Premium free; it starts automatically at first sign-in, once per email.
+
 ## [Dec 12, 2026](/content/2026/12/12/README.md)
 
 ### IDE and Code Editing

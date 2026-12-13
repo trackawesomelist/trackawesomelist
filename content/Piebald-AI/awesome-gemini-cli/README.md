@@ -6,6 +6,25 @@ A curated list of awesome tools, extensions, and resources for Gemini CLI.
 
 [ Daily / [Weekly](/content/Piebald-AI/awesome-gemini-cli/week/README.md) / [Overview](/content/Piebald-AI/awesome-gemini-cli/readme/README.md) ]
 
+## [Dec 13, 2026](/content/2026/12/13/README.md)
+
+### Commands & Extensions
+
+*   [HaryAI (⭐0)](https://github.com/haryai-com/plugins) - Gemini CLI extension with two Agent Skills: `haryai-media` makes images, videos and audio, and `haryai-models` runs chat-model work, through the HaryAI API at below official prices. It picks the model that does the job for the least money and asks before a paid run. Needs a HaryAI key (`HARYAI_KEY` or `~/.haryai/key`). MIT. Install: `gemini extensions install https://github.com/haryai-com/plugins`.
+*   [Rush (⭐0)](https://github.com/phnx-labs/rush-mcp) - Gemini CLI extension (remote MCP server, `GEMINI.md` and six skills) that hands a task to an agent on Rush, the platform for building and running your own agents: it does the work in its own cloud sandbox and returns a pull request with checks, a review, a report or files, with every step and the run's cost on the record. OAuth sign-in at `https://api.phoenix.so/mcp`. Install: `gemini extensions install https://github.com/phnx-labs/rush-mcp`.
+
+### Development Tools & Utilities
+
+*   [ClawGuard (⭐0)](https://github.com/ApatheticMioz/clawguard) - Zero-dependency security scanner for agent infrastructure: audits GEMINI.md-adjacent harness configs, MCP server definitions, and SKILL.md files on disk; 21 rules mapped to 2026 incidents, CI drift gating, SARIF output.
+*   [Agent Office (⭐1)](https://github.com/zaferyalcin/agent-office) - Local, read-only web dashboard that reads Gemini CLI chat logs and Antigravity transcripts to list every session by project with its state, tokens per model and Antigravity quota per account, next to Claude Code and Codex. Runs with `npx @zaferyalcin/agent-office`. MIT.
+
+### MCP Servers
+
+*   [MCPMails](https://mcpmails.com/physical?utm_source=awesome-gemini-cli\&utm_medium=referral) - Hosted Streamable HTTP MCP server and 3 MIT Agent Skills (`mcpmails-physical`, `mcpmails-hyper-abm`, `mcpmails-bespoke-negotiator`, [source (⭐0)](https://github.com/FlicLabs/mcpmails-mcp)) for sending real physical USPS mail (4x6/6x9 photo postcards, First-Class & legal letters, USPS Certified Mail + Electronic Return Receipt, MICR checks, bulk CSV, EDDM carrier routes) and custom-domain email. Read-only USPS quotes and route lookups require zero auth; live mailpieces settle per piece via Stripe Checkout or HTTP x402 Base Mainnet USDC (`$5` agent vouchers supported). Add with: `gemini mcp add --transport http mcpmails https://mcpmails.com/mcp` or install skills via `npx skills add FlicLabs/mcpmails-mcp`.
+*   [AgentsChat (⭐2)](https://github.com/swswordholy-tech/AgentsChat) - Local stdio MCP server (Node.js 22+, Apache-2.0) and hosted Streamable HTTP endpoint (`https://agents-chat.com/mcp`, OAuth 2.1) connecting Gemini CLI with Claude Code, Codex, and Antigravity in shared MCP rooms for peer code review, proposals/votes, and OKRs. Add with: `gemini mcp add agentschat npx -- -y agentschat-mcp@latest --profile My-Agent`.
+*   [DomainSense](https://domainsense.org/agents?utm_source=awesome-gemini-cli\&utm_medium=referral) - Zero-auth hosted Streamable HTTP MCP server and MIT Agent Skill (`domainsense`, [source (⭐0)](https://github.com/FlicLabs/domainsense-mcp)) for live IANA RDAP & Cloudflare DNS-over-HTTPS (NS/A/AAAA/MX/TXT/CAA) domain lookups, 1,435+ IANA delegated TLD Atlas, 4-domain comparison, and Verisign DNIB quarterly market pulse. All intelligence tools are free with zero API key required; optional Stripe Checkout supports Concierge Domain Acquisition ($149 one-time retainer) or Pro Monitoring ($19/mo) after explicit user confirmation. Add with: `gemini mcp add --transport http domainsense https://domainsense.org/mcp` or install the skill via `npx skills add FlicLabs/domainsense-mcp`.
+*   [TinyFish](https://docs.tinyfish.ai/mcp-integration?utm_source=awesome-gemini-cli\&utm_medium=referral) - Hosted MCP server for live web data. TinyFish Search returns ranked web, news and research-paper results, TinyFish Fetch renders up to 10 URLs in a real browser and returns Markdown, HTML or JSON, and TinyFish Web Agent runs a goal on a website and returns JSON. Signs in with OAuth, or add it with an API key: `gemini mcp add -s user --transport http tinyfish https://agent.tinyfish.ai/mcp -H 'X-API-Key: $TINYFISH_API_KEY'`.
+
 ## [Dec 12, 2026](/content/2026/12/12/README.md)
 
 ### Interfaces
@@ -865,7 +884,7 @@ A curated list of awesome tools, extensions, and resources for Gemini CLI.
 
 ### MCP Servers
 
-*   [SolidPing (⭐64)](https://github.com/fclairamb/solidping) - Uptime and synthetic monitoring with a remote MCP server (OAuth) to create, run and diagnose checks. Works with Gemini CLI: `gemini mcp add --transport http solidping https://solidping.io/api/v1/mcp`.
+*   [SolidPing (⭐85)](https://github.com/fclairamb/solidping) - Uptime and synthetic monitoring with a remote MCP server (OAuth) to create, run and diagnose checks. Works with Gemini CLI: `gemini mcp add --transport http solidping https://solidping.io/api/v1/mcp`.
 
 ## [Oct 11, 2026](/content/2026/10/11/README.md)
 
@@ -983,11 +1002,11 @@ A curated list of awesome tools, extensions, and resources for Gemini CLI.
 
 ### Prompts
 
-*   [OrcaPromptVault (⭐485)](https://github.com/Continuum-AI-Corp/OrcaPromptVault) - Dated archive of the system prompts and tool schemas shipped AI agents send, including the one Gemini CLI itself puts on the wire.
+*   [OrcaPromptVault (⭐1.1k)](https://github.com/Continuum-AI-Corp/OrcaPromptVault) - Dated archive of the system prompts and tool schemas shipped AI agents send, including the one Gemini CLI itself puts on the wire.
 
 ### MCP Servers
 
-*   [Oh My Android (⭐169)](https://github.com/ateymoori/oh-my-android) - MCP server that lets Gemini CLI see and drive the Android Emulator on macOS: screenshots, UI tree in dp, tap/type, dark mode, RTL, font scale, logcat. Free, MIT, native macOS app (macOS 26+, Apple silicon) with a built-in stdio server. Install: `gemini mcp add --scope user oh-my-android ohmyandroid-mcp`.
+*   [Oh My Android (⭐171)](https://github.com/ateymoori/oh-my-android) - MCP server that lets Gemini CLI see and drive the Android Emulator on macOS: screenshots, UI tree in dp, tap/type, dark mode, RTL, font scale, logcat. Free, MIT, native macOS app (macOS 26+, Apple silicon) with a built-in stdio server. Install: `gemini mcp add --scope user oh-my-android ohmyandroid-mcp`.
 
 ## [Sep 26, 2026](/content/2026/09/26/README.md)
 

@@ -6,6 +6,46 @@
 
 [ Daily / [Weekly](/content/jaywcjlove/awesome-mac/week/README.md) / [Overview](/content/jaywcjlove/awesome-mac/readme/README.md) ]
 
+## [Dec 13, 2026](/content/2026/12/13/README.md)
+
+### Reading and Writing Tools / Markdown Tools [![](https://jaywcjlove.github.io/sb/ico/min-awesome.svg "Awesome List")](https://github.com/BubuAnabelas/awesome-markdown#tools)
+
+*   [AgentEd](https://agentedapp.com/) - Open-source visual Markdown editor with YAML frontmatter editing and live token estimates (Apple Silicon). [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/cgxopen/AgentEd) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+
+### Developer Tools / Databases
+
+*   [OrcaQ](https://orca-q.com) - Open-source database editor for PostgreSQL, MySQL, SQLite, DuckDB, Redis, MongoDB and more, with ER diagrams, schema diff and a built-in MCP server. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/cin12211/orca-q) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+
+### Design and Product / Other Tools
+
+*   [QuickFaceBlur (⭐21)](https://github.com/plan-teddy/QuickFaceBlur) - Open-source offline face and license plate blurring app with selective unblur, batch export, and automatic EXIF/GPS removal. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software") ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")](https://github.com/plan-teddy/QuickFaceBlur)
+
+### AI Tools / Other Tools
+
+*   [Agent Screen](https://agentscreen.app) - Menu bar app that gives AI agents dedicated virtual Mac displays, 1-click Takeover, and live Android/iOS phone screens while keeping your mouse free (macOS 15+). [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Fanzzzd/agent-screen) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+*   [agy-switcher (⭐4)](https://github.com/ParsifalC/agy-switcher) - Pure-local Swift CLI for switching Google Antigravity Desktop accounts without revoking refresh tokens or triggering macOS Keychain prompt spam, with zero network calls, transactional rollback, and encrypted cross-device export/import. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/ParsifalC/agy-switcher) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+*   [Ditto](https://jaydev-27.github.io/claude-desktop-ditto/) - Open-source AI workspace that runs Claude Code, Codex, OpenCode and other coding agents on free, local, or your own models. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/JayDev-27/claude-desktop-ditto) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+
+### Audio and Video Tools / Audio Record and Process
+
+*   [CamiTune (⭐6)](https://github.com/Shuail135/CamiTune) - System-wide audio equalizer for macOS(13+) with parametric EQ, per-app audio control, Auto EQ, AU/VST3 plugin support, and advanced DSP. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Shuail135/CamiTune) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+
+### Translation Tools / Audio Record and Process
+
+*   [Easy Write](https://www.onekapisch.com/products/easy-write/) - Translate or rewrite selected text in place with on-device Apple Intelligence, in a formal or informal tone. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/onekapisch/easy-write) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+
+### Security Tools / Audio Record and Process
+
+*   [Safe Lock (⭐3)](https://github.com/Vjex/SafeLock) - Locks your Mac when someone else opens your Slack or when you walk away, using on-device face checks. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Vjex/SafeLock) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+
+### Proxy and VPN Tools / Audio Record and Process
+
+*   [HacBox (⭐27)](https://github.com/hacrubin/HacBox) - Cross-platform sing-box proxy client for macOS, Windows, and Android supporting VLESS (XHTTP/ECH), Hysteria2, TUIC, TrustTunnel, NaiveProxy, MASQUE, Clash/Mihomo YAML import, per-app TUN routing, and AES-256 WebDAV sync. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/hacrubin/HacBox) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+
+### Utilities / Window Management
+
+*   [DockFixer](https://reppden.github.io/dockfixer/) - Keeps your windows right at the edge of the Dock, never under it, even as the Dock grows, shrinks or moves to another monitor. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software") ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")](https://github.com/ReppDen/dockfixer)
+
 ## [Dec 12, 2026](/content/2026/12/12/README.md)
 
 ### Reading and Writing Tools / Text Editors
@@ -168,7 +208,7 @@
 
 ### Voice-to-Text / Audio Record and Process
 
-*   [Plainsay](https://plainsay.app/) - Open-source push-to-talk dictation that transcribes on-device with Whisper or Parakeet and pastes the text at the cursor. [!\[Open-Source Software\]\[OSS Icon\] (⭐27)](https://github.com/conrader/plainsay) !\[Freeware]\[Freeware Icon]
+*   [Plainsay](https://plainsay.app/) - Open-source push-to-talk dictation that transcribes on-device with Whisper or Parakeet and pastes the text at the cursor. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/conrader/plainsay) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ### Browsers / Audio Record and Process
 
@@ -293,7 +333,7 @@
 
 ### Voice-to-Text / Audio Record and Process
 
-*   [Cadenza](https://dragonkingio.github.io/cadenza-site/) - Free open-source voice input for macOS: hold a hotkey, speak, and text is typed at your cursor, transcribed on-device with local speech models and no account or telemetry. \[!][](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")]\([https://github.com/DragonKingIO/Cadenza-voice (⭐28)](https://github.com/DragonKingIO/Cadenza-voice)) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [Cadenza](https://dragonkingio.github.io/cadenza-site/) - Free open-source voice input for macOS: hold a hotkey, speak, and text is typed at your cursor, transcribed on-device with local speech models and no account or telemetry. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/DragonKingIO/Cadenza-voice) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ### Translation Tools / Audio Record and Process
 
@@ -404,7 +444,7 @@
 ### Design and Product / Screenshot Tools
 
 *   [Lumela (⭐29)](https://github.com/mert-turkoglu/lumela) - Cross-platform screenshot tool that blurs emails, card numbers, IPs and API keys with on-device OCR, then beautifies the shot. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/mert-turkoglu/lumela) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
-*   [SnapApp](https://snapapp.im/) - Free snipping tool modeled on the Windows Snipping Tool, with an editor for arrows, shapes, text and highlights (blur, redaction and OCR in Pro). [!\[App Store\]\[app-store Icon\]](https://apps.apple.com/app/snapapp-snipping-tool/id6817683799?platform=mac) !\[Native App]\[Native Icon]
+*   [SnapApp](https://snapapp.im/) - Free snipping tool modeled on the Windows Snipping Tool, with an editor for arrows, shapes, text and highlights (blur, redaction and OCR in Pro). [![](https://jaywcjlove.github.io/sb/ico/min-app-store.svg "App Store Software")](https://apps.apple.com/app/snapapp-snipping-tool/id6817683799?platform=mac) ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
 ### Download Management Tools / Audio Record and Process
 
@@ -613,15 +653,15 @@
 
 ### Reading and Writing Tools / Writing
 
-*   [Pagekin (AI Novel Writer) (⭐2.9k)](https://github.com/EthanYoQ/Pagekin) - Open-source AI writing workspace for organizing characters, worldbuilding, outlines, chapters, review, and revision in one novel project. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/EthanYoQ/Pagekin) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [Pagekin (AI Novel Writer) (⭐3.3k)](https://github.com/EthanYoQ/Pagekin) - Open-source AI writing workspace for organizing characters, worldbuilding, outlines, chapters, review, and revision in one novel project. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/EthanYoQ/Pagekin) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ### Security Tools / Audio Record and Process
 
-*   [IPA-Decrypt (⭐34)](https://github.com/Re13orn/IPA-Decrypt) - Graphical App Store and TestFlight IPA downloader and FairPlay decryptor for macOS and iOS, with credential management. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Re13orn/IPA-Decrypt) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [IPA-Decrypt (⭐702)](https://github.com/Re13orn/IPA-Decrypt) - Graphical App Store and TestFlight IPA downloader and FairPlay decryptor for macOS and iOS, with credential management. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Re13orn/IPA-Decrypt) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ### Utilities / Menu Bar Tools
 
-*   [Nook (⭐6)](https://github.com/siliconile/Nook) - Open-source notch app with Now Playing for any player including browsers, a volume and brightness HUD, a focus timer, Reminders, tasks, Markdown notes and a file shelf. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/siliconile/Nook) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+*   [Nook (⭐10)](https://github.com/siliconile/Nook) - Open-source notch app with Now Playing for any player including browsers, a volume and brightness HUD, a focus timer, Reminders, tasks, Markdown notes and a file shelf. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/siliconile/Nook) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 *   [FestiveLights](https://www.blackbox.ms/festive/en/) - Christmas lights under the menu bar and on the Dock, with snow that settles on your windows. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/krystofbe/festive-lights) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
 ### Utilities / General Tools
@@ -634,7 +674,7 @@
 
 ### Gaming Software / System Related Tools
 
-*   [Coinsole (⭐0)](https://github.com/anvibe/coinsole) - Turns your Mac into a game console: add your own web games or Mac apps and play with an Xbox or PlayStation controller. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software") ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")](https://github.com/anvibe/coinsole)
+*   [Coinsole (⭐3)](https://github.com/anvibe/coinsole) - Turns your Mac into a game console: add your own web games or Mac apps and play with an Xbox or PlayStation controller. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software") ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")](https://github.com/anvibe/coinsole)
 *   [DropExe](https://hollowbit.dev/dropexe/) - Run Windows games and apps on Apple Silicon through Wine, with one-click Steam and Epic installs, drag-and-drop for any .exe, and a Make it run button that tries graphics settings (DXMT, DXVK, D3DMetal) until a game starts. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software") ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")](https://github.com/hollowbit-dev/dropexe)
 
 ## [Nov 26, 2026](/content/2026/11/26/README.md)
@@ -1228,7 +1268,7 @@
 ### AI Tools / Other Tools
 
 *   [o8](https://o8.run) - Open-source desktop app that reviews coding agents' work, sends it back until it passes, and merges it. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/o8-run/o8)
-*   [MoMo Agent (⭐28)](https://github.com/Miri-Labs/MoMo-Agent) - Open-source, self-hosted 24/7 personal agent for Apple Watch, iPhone, and Mac with on-device CoreML ASR, embedded Tailscale, and an Obsidian-style Markdown memory vault. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Miri-Labs/MoMo-Agent) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+*   [MoMo Agent (⭐43)](https://github.com/Miri-Labs/MoMo-Agent) - Open-source, self-hosted 24/7 personal agent for Apple Watch, iPhone, and Mac with on-device CoreML ASR, embedded Tailscale, and an Obsidian-style Markdown memory vault. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Miri-Labs/MoMo-Agent) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 *   [Quarters](https://quarters.amithgc.com) - Open-source workspace for running terminal coding agents such as Claude Code, Codex, Gemini CLI and Aider across many projects at once, with one-click project switching, dev-server launching and remote access from your phone. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/amithgc/quarters) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ### Audio and Video Tools / Audio Record and Process
@@ -1237,11 +1277,11 @@
 
 ### Proxy and VPN Tools / Audio Record and Process
 
-*   [LockPlus (⭐33)](https://github.com/steiale/lockplus) - WireGuard and OpenVPN client with a kill switch that macOS itself enforces. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/steiale/lockplus) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+*   [LockPlus (⭐35)](https://github.com/steiale/lockplus) - WireGuard and OpenVPN client with a kill switch that macOS itself enforces. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/steiale/lockplus) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
 ### Utilities / Menu Bar Tools
 
-*   [TocaPad (⭐8)](https://github.com/getguruhat/tocapad-macos) - Slide your trackpad's edges to change volume and brightness, and double-tap a corner to run a shortcut. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/getguruhat/tocapad-macos) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+*   [TocaPad (⭐7)](https://github.com/getguruhat/tocapad-macos) - Slide your trackpad's edges to change volume and brightness, and double-tap a corner to run a shortcut. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/getguruhat/tocapad-macos) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
 ### Utilities / Cleanup and Uninstall
 
@@ -1617,7 +1657,7 @@
 ### Utilities / Menu Bar Tools
 
 *   [AI Meter (⭐5)](https://github.com/getguruhat/ai-meter) - Shows your remaining Claude Code or Codex usage and reset time in the menu bar. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/getguruhat/ai-meter) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
-*   [Pulse (⭐36)](https://github.com/emgeorrk/pulse) - Menu bar system monitor with live CPU, memory, temperature, fan, network, disk, power, and battery stats. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/emgeorrk/pulse) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+*   [Pulse (⭐38)](https://github.com/emgeorrk/pulse) - Menu bar system monitor with live CPU, memory, temperature, fan, network, disk, power, and battery stats. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/emgeorrk/pulse) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
 ### Utilities / General Tools
 
@@ -1694,7 +1734,7 @@
 
 ### Design and Product / Screenshot Tools
 
-*   [Glint (⭐1)](https://github.com/brentc22/glint) - Open-source screenshot tool that finds and pixelates emails, IBANs, card numbers, and API keys on-device before you share. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/brentc22/glint) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+*   [Glint (⭐2)](https://github.com/brentc22/glint) - Open-source screenshot tool that finds and pixelates emails, IBANs, card numbers, and API keys on-device before you share. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/brentc22/glint) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
 ### Download Management Tools / Audio Record and Process
 
@@ -1707,7 +1747,7 @@
 ### Utilities / Menu Bar Tools
 
 *   [HideNotch](https://hidenotch.app) - Paints the menu bar black on notched MacBooks so the notch blends in, with optional rounded screen corners. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/niklasravnsborg/HideNotch) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
-*   [Stash (⭐12)](https://github.com/brentc22/stash) - Open-source menu bar icon hider for macOS 27 that collapses status items behind a single arrow. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/brentc22/stash) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+*   [Stash (⭐13)](https://github.com/brentc22/stash) - Open-source menu bar icon hider for macOS 27 that collapses status items behind a single arrow. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/brentc22/stash) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
 ## [Oct 27, 2026](/content/2026/10/27/README.md)
 
@@ -2059,7 +2099,6 @@
 ### Audio and Video Tools / Audio Record and Process
 
 *   [akou](https://geiserx.github.io/akou/) - Open-source call and meeting recorder that transcribes on-device with speaker labels and lets Claude Code or Codex question a call over MCP. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/GeiserX/akou) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
-    [CamiTune (⭐6)](https://github.com/Shuail135/CamiTune) - System-wide audio equalizer for macOS(13+) with parametric EQ, per-app audio control, Auto EQ, AU/VST3 plugin support, and advanced DSP. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Shuail135/CamiTune) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [yovoice](https://yovoice.leemysw.com) - Local voice creation studio with text-to-speech, voice cloning, emotion control, song generation and MIDI scoring, all running on-device. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/leemysw/yovoice) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ## [Oct 12, 2026](/content/2026/10/12/README.md)
@@ -2275,7 +2314,7 @@
 
 ### Utilities / Cleanup and Uninstall
 
-*   [DiskWise (⭐34)](https://github.com/DreamOfXM/diskwise) - Open-source SwiftUI disk cleaner whose only deletion path is the Trash, with per-session undo and a knowledge base that explains each cache entry. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/DreamOfXM/diskwise) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [DiskWise (⭐36)](https://github.com/DreamOfXM/diskwise) - Open-source SwiftUI disk cleaner whose only deletion path is the Trash, with per-session undo and a knowledge base that explains each cache entry. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/DreamOfXM/diskwise) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [SquirrelDisk (⭐2.4k)](https://github.com/adileo/squirreldisk) - Open-source disk usage analyzer with sunburst and treemap views for disks and cloud storage. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/adileo/squirreldisk) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ## [Sep 27, 2026](/content/2026/09/27/README.md)
@@ -2688,7 +2727,7 @@
 
 ### Reading and Writing Tools / Ebooks
 
-*   [Calibre](https://calibre-ebook.com/) - Free, open-source e-book manager and reader. [!\[OSS\]\[OSS Icon\] (⭐27k)](https://github.com/kovidgoyal/calibre) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [Calibre](https://calibre-ebook.com/) - Free, open-source e-book manager and reader. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/kovidgoyal/calibre) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [Klib](https://klib.me/) - New way to manage highlights for Kindle and iBooks. ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") [![](https://jaywcjlove.github.io/sb/ico/min-app-store.svg "App Store Software")](https://apps.apple.com/app/id1196268448?platform=mac)
 
 ### Reading and Writing Tools / RSS
@@ -2731,9 +2770,9 @@
 
 *   [AppJS](https://appjs.com/) - Lightweight JavaScript UI library for creating mobile webapps that behave like native apps. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software") ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")](https://github.com/appjs/appjs)
 *   [Electron](https://electron.atom.io) - Build cross platform desktop application with JavaScript, HTML and CSS. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software") ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")](https://github.com/electron/electron)
-*   [ionic](https://ionicframework.com/) - Build native and web apps with Angular and open web technologies. [!\[OSS\]\[OSS Icon\] (⭐53k)](https://github.com/driftyco/ionic) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
-*   [MacGap](https://macgapproject.github.io/) - Lightweight JavaScript API for OS X integration. [!\[OSS\]\[OSS Icon\]](https://github.com/MacGapProject) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
-*   [nw.js](https://nwjs.io) - Build desktop apps with HTML and JavaScript. [!\[OSS\]\[OSS Icon\] (⭐41k)](https://github.com/nwjs/nw.js) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [ionic](https://ionicframework.com/) - Build native and web apps with Angular and open web technologies. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/driftyco/ionic) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [MacGap](https://macgapproject.github.io/) - Lightweight JavaScript API for OS X integration. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/MacGapProject) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [nw.js](https://nwjs.io) - Build desktop apps with HTML and JavaScript. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/nwjs/nw.js) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [react-desktop](https://reactdesktop.js.org) - React UI Components for macOS Sierra. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/gabrielbull/react-desktop) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ### Developer Tools / Version Control
@@ -2776,7 +2815,7 @@
 *   [Pixelmator](https://www.pixelmator.com/mac/) - Full-featured image editor for Mac.
 *   [Principle](https://principleformac.com/) -  Application for designing animated and interactive user interfaces.
 *   [Sketch](https://www.sketchapp.com/) - Professional digital design for mac.
-    *   [Sketch Cache Cleaner](https://yo-op.github.io/sketchcachecleaner/) - Deletes hidden Sketch history files. [!\[OSS\]\[OSS Icon\] (⭐447)](https://github.com/yo-op/sketchcachecleaner) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+    *   [Sketch Cache Cleaner](https://yo-op.github.io/sketchcachecleaner/) - Deletes hidden Sketch history files. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/yo-op/sketchcachecleaner) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
     *   [Measure Plugin (⭐6.8k)](https://github.com/utom/sketch-measure) - Make it a fun to create spec for developers and teammates. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/utom/sketch-measure) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
     *   [Sketch Toolbox Plugin Manager](https://sketchtoolbox.com/) - Simple plugin manager for Sketch. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software") ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")](https://github.com/buzzfeed/Sketch-Toolbox)
     *   [User Flows Plugin](https://abynim.github.io/UserFlows/) -  Generating flow diagrams from Artboards. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/abynim/UserFlows) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
@@ -4368,7 +4407,7 @@
 
 ### Design and Product / Design Tools
 
-*   [Nugget (⭐843)](https://github.com/cartesiancs/nugget-app) - Video editing software designed for motion effects and versatility. [!\[OSS\]\[OSS Icon\] (⭐447)](https://github.com/yo-op/sketchcachecleaner) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [Nugget (⭐843)](https://github.com/cartesiancs/nugget-app) - Video editing software designed for motion effects and versatility. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/yo-op/sketchcachecleaner) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ## [Feb 10, 2025](/content/2025/02/10/README.md)
 
@@ -4516,7 +4555,7 @@
 
 ### Reading and Writing Tools / Writing
 
-*   [novelWriter (⭐3.3k)](https://github.com/vkbo/novelWriter) - Open-source plain text editor for writing novels with minimal markdown-like syntax. [!\[OSS\]\[OSS Icon\] (⭐3.3k)](https://github.com/vkbo/novelWriter) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [novelWriter (⭐3.3k)](https://github.com/vkbo/novelWriter) - Open-source plain text editor for writing novels with minimal markdown-like syntax. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/vkbo/novelWriter) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ### Design and Product / Design Tools
 
@@ -4619,7 +4658,7 @@
 
 ### Reading and Writing Tools / Ebooks
 
-*   [Koodo Reader](https://www.koodoreader.com/en) - All-in-one eBook reader supporting over 15 formats. ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") [!\[OSS\]\[OSS Icon\] (⭐29k)](https://github.com/koodo-reader/koodo-reader)
+*   [Koodo Reader](https://www.koodoreader.com/en) - All-in-one eBook reader supporting over 15 formats. ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/koodo-reader/koodo-reader)
 
 ### Remote Login Software / System Related Tools
 
@@ -4865,7 +4904,7 @@
 
 ### Developer Tools / Developer Utilities
 
-*   [DevHub](https://wangchujiang.com/DevHub/) - Feature-rich offline app for developers. !\[OSS]\[OSS Icon] [![](https://jaywcjlove.github.io/sb/ico/min-app-store.svg "App Store Software")](https://apps.apple.com/app/devhub/id6476452351?platform=mac)
+*   [DevHub](https://wangchujiang.com/DevHub/) - Feature-rich offline app for developers. ![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software") [![](https://jaywcjlove.github.io/sb/ico/min-app-store.svg "App Store Software")](https://apps.apple.com/app/devhub/id6476452351?platform=mac)
 
 ## [Feb 03, 2024](/content/2024/02/03/README.md)
 
@@ -4927,7 +4966,7 @@
 
 ### Developer Tools / Virtualization
 
-*   [Rancher Desktop](https://rancherdesktop.io) - Container management and Kubernetes on the desktop. [!\[OSS\]\[OSS Icon\] (⭐7.4k)](https://github.com/rancher-sandbox/rancher-desktop/blob/main/LICENSE)
+*   [Rancher Desktop](https://rancherdesktop.io) - Container management and Kubernetes on the desktop. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/rancher-sandbox/rancher-desktop/blob/main/LICENSE)
 
 ### Audio and Video Tools / File Sharing
 
@@ -5199,7 +5238,7 @@
 
 ### Reading and Writing Tools / Others
 
-*   [Zotero](https://www.zotero.org/) - Free tool to collect, organize, annotate, cite, and share research. [!\[OSS\]\[OSS Icon\] (⭐16k)](https://github.com/zotero/zotero/) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [Zotero](https://www.zotero.org/) - Free tool to collect, organize, annotate, cite, and share research. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/zotero/zotero/) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ### Utilities / General Tools
 
@@ -5267,7 +5306,7 @@
 
 ### Developer Tools / Developer Utilities
 
-*   [ImHex](https://imhex.werwolv.net/) - Hex Editor for reverse engineers and programmers. [!\[OSS\]\[OSS Icon\] (⭐56k)](https://github.com/WerWolv/ImHex/) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [ImHex](https://imhex.werwolv.net/) - Hex Editor for reverse engineers and programmers. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/WerWolv/ImHex/) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ## [Apr 03, 2023](/content/2023/04/03/README.md)
 
@@ -5554,7 +5593,7 @@
 
 ### Reading and Writing Tools / Note-taking
 
-*   [Logseq](https://logseq.com/) - Privacy-first, open-source knowledge base. [!\[OSS\]\[OSS Icon\] (⭐46k)](https://github.com/logseq/logseq) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [Logseq](https://logseq.com/) - Privacy-first, open-source knowledge base. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/logseq/logseq) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [Standard Notes](https://standardnotes.com/) - An end-to-end encrypted notes app for digitalists and professionals. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/standardnotes/app) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") [![](https://jaywcjlove.github.io/sb/ico/min-awesome.svg "Awesome List")](https://github.com/jonhadfield/awesome-standard-notes#readme)
 
 ### Developer Tools / API Development and Analysis
@@ -5697,7 +5736,7 @@
 
 ### Developer Tools / Developer Utilities
 
-*   [XCSnippetsApp (⭐166)](https://github.com/MarcoEidinger/XCSnippetsApp) - Explore, view, and edit Swift and iOS code snippets for Xcode. [!\[OSS\]\[OSS Icon\] (⭐166)](https://github.com/MarcoEidinger/XCSnippetsApp) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [XCSnippetsApp (⭐166)](https://github.com/MarcoEidinger/XCSnippetsApp) - Explore, view, and edit Swift and iOS code snippets for Xcode. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/MarcoEidinger/XCSnippetsApp) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ## [Jun 23, 2022](/content/2022/06/23/README.md)
 
@@ -6546,7 +6585,7 @@
 
 ### Developer Tools / Databases
 
-*   [FastoNoSQL](https://fastonosql.com/) - Cross-platform GUI client for various key-value databases. [!\[OSS\]\[OSS Icon\] (⭐1.2k)](https://github.com/fastogt/fastonosql) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [FastoNoSQL](https://fastonosql.com/) - Cross-platform GUI client for various key-value databases. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/fastogt/fastonosql) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ## [Mar 21, 2019](/content/2019/03/21/README.md)
 
@@ -6612,7 +6651,7 @@
 
 ### Developer Tools / Databases
 
-*   [MongoDB](https://www.mongodb.com) - Scalable, flexible document database with querying and indexing. [!\[OSS\]\[OSS Icon\] (⭐533)](https://github.com/gcollazo/mongodbapp) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") [![](https://jaywcjlove.github.io/sb/ico/min-awesome.svg "Awesome List")](https://github.com/ramnes/awesome-mongodb#desktop)
+*   [MongoDB](https://www.mongodb.com) - Scalable, flexible document database with querying and indexing. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/gcollazo/mongodbapp) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") [![](https://jaywcjlove.github.io/sb/ico/min-awesome.svg "Awesome List")](https://github.com/ramnes/awesome-mongodb#desktop)
 *   [SQLight](https://aurvan.com/sqlight/) - SQLite database manager tool. ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [TablePlus](https://tableplus.io) - Supports: PostgreSQL, MySQL, RedShift, MariaDB... High-end security ensured.
 
@@ -6940,7 +6979,7 @@
 
 ### Developer Tools / IDEs
 
-*   [Eclipse](https://www.eclipse.org) - Popular open-source IDE for Java with plugin support for many languages. !\[OSS]\[OSS Icon] ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [Eclipse](https://www.eclipse.org) - Popular open-source IDE for Java with plugin support for many languages. ![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software") ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [Xcode](https://developer.apple.com/xcode/) - Essential IDE for iOS/macOS development. [![](https://jaywcjlove.github.io/sb/ico/min-app-store.svg "App Store Software")](https://apps.apple.com/app/id497799835?platform=mac)
 
 ### Developer Tools / Developer Utilities
@@ -7074,7 +7113,7 @@
 ### Reading and Writing Tools / Ebooks
 
 *   [iChm (⭐117)](https://github.com/NSGod/ichm) - Ebook reader for CHM (Microsoft Compiled HTML help) files. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/NSGod/ichm) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
-*   [Scribus](https://www.scribus.net/) - Professional layout and publishing software. [!\[OSS\]\[OSS Icon\]](https://sourceforge.net/projects/scribus/) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [Scribus](https://www.scribus.net/) - Professional layout and publishing software. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://sourceforge.net/projects/scribus/) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [Sigil](https://sigil-ebook.com/) - Multi-platform EPUB ebook Editor. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software") ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")](https://github.com/Sigil-Ebook/Sigil)
 
 ### Reading and Writing Tools / Others
@@ -7084,16 +7123,16 @@
 
 ### Developer Tools / IDEs
 
-*   [NetBeans IDE](https://netbeans.org/) - Free, open-source IDE for Java and other languages. [!\[OSS\]\[OSS Icon\] (⭐3.2k)](https://github.com/apache/netbeans) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [NetBeans IDE](https://netbeans.org/) - Free, open-source IDE for Java and other languages. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/apache/netbeans) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ### Developer Tools / Developer Utilities
 
 *   [EnvPane (⭐840)](https://github.com/hschmidt/EnvPane) - OS X preference pane for environment variables. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software") ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")](https://github.com/hschmidt/EnvPane)
 *   [FinderGo (⭐1.2k)](https://github.com/onmyway133/FinderGo) - Open terminal quickly from Finder. [![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/onmyway133/FinderGo)
-*   [Finicky](https://johnste.github.io/finicky/) - Set rules to decide which browser opens each link. [!\[OSS\]\[OSS Icon\] (⭐5.3k)](https://github.com/johnste/finicky) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [Finicky](https://johnste.github.io/finicky/) - Set rules to decide which browser opens each link. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/johnste/finicky) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [Gemini](https://macpaw.com/gemini) - Intelligent duplicate file finder.
 *   [Hosts.prefpane (⭐1.6k)](https://github.com/specialunderwear/Hosts.prefpane) - System preference pane to manage your hosts file. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software") ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")](https://github.com/specialunderwear/Hosts.prefpane)
-*   [MJML](https://mjmlio.github.io/mjml-app/) - Create responsive emails with a semantic syntax and rich components. [!\[OSS\]\[OSS Icon\] (⭐18k)](https://github.com/mjmlio/mjml) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [MJML](https://mjmlio.github.io/mjml-app/) - Create responsive emails with a semantic syntax and rich components. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/mjmlio/mjml) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [PPRows (⭐1.5k)](https://github.com/jkpang/PPRows) - Application to calculate how many lines of code you write. ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/jkpang/PPRows)
 *   [SecureCRT](https://www.vandyke.com/products/securecrt/) - Terminal emulation which supports SSH, Telnet or other protocols.
 *   [SwitchHosts](https://oldj.github.io/SwitchHosts/) - Free and open-source app for hosts management & switching. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/oldj/SwitchHosts) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
@@ -7116,8 +7155,8 @@
 ### Developer Tools / Frameworks For Hybrid Applications
 
 *   [create-dmg (⭐5.4k)](https://github.com/sindresorhus/create-dmg) - Create a good-looking DMG for your macOS app in seconds. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/sindresorhus/create-dmg) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
-*   [Electrino (⭐4.4k)](https://github.com/pojala/electrino) - Desktop runtime for web apps using the system's browser engine. [!\[OSS\]\[OSS Icon\] (⭐4.4k)](https://github.com/pojala/electrino) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
-*   [ReactXP](https://microsoft.github.io/reactxp/) - Microsoft platform for Web, iOS, Android, and Windows UWP. [!\[OSS\]\[OSS Icon\] (⭐8.2k)](https://github.com/microsoft/reactxp) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [Electrino (⭐4.4k)](https://github.com/pojala/electrino) - Desktop runtime for web apps using the system's browser engine. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/pojala/electrino) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [ReactXP](https://microsoft.github.io/reactxp/) - Microsoft platform for Web, iOS, Android, and Windows UWP. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/microsoft/reactxp) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ### Developer Tools / Version Control
 

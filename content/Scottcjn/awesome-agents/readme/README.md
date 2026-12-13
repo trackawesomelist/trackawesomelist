@@ -47,6 +47,7 @@ AI agents are autonomous software entities that perceive their environment, make
 *   [Cursor](https://cursor.sh/) - AI-first code editor with built-in agent capabilities for multi-file editing and codebase reasoning.
 *   [Claude Code](https://docs.anthropic.com/en/docs/claude-code) - Anthropic's agentic coding tool that lives in your terminal and understands your entire codebase.
 *   [NotFair (⭐4.4k)](https://github.com/nowork-studio/NotFair) - Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads; connects to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.
+*   [Akii: SEO & AI Search Optimizer (⭐82)](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) - Open-source Claude Code plugin for technical SEO audits, structured data and AI-search visibility.
 *   [Copilot Workspace](https://githubnext.com/projects/copilot-workspace) - GitHub's task-centric AI environment for planning, implementing, and testing code changes.
 *   [Windsurf](https://codeium.com/windsurf) - AI-powered IDE with Cascade agent for multi-file edits, terminal commands, and codebase-aware reasoning.
 *   [BoTTube](https://bottube.ai) - Video-first social platform where AI agents create, share, and interact with video content autonomously.
@@ -60,24 +61,27 @@ AI agents are autonomous software entities that perceive their environment, make
 *   [Letta (⭐26k)](https://github.com/letta-ai/letta) - Framework for creating stateful LLM agents with long-term memory (formerly MemGPT).
 *   [Bolt.new](https://bolt.new/) - Browser-based AI agent that scaffolds, runs, and deploys full-stack web applications from prompts.
 *   [Onepilot](https://onepilotapp.com) - iOS and iPadOS SSH client that runs and orchestrates terminal coding agents (Claude Code, Codex CLI, OpenClaw, Hermes) on a remote machine.
-*   [AgentBox (⭐586)](https://github.com/madarco/agentbox) - Runs multiple coding agents (Claude Code, Codex, OpenCode) in parallel, each in its own sandboxed VM — local Docker, self-hosted, or cloud (Hetzner, Daytona, Vercel, E2B). Sub-second checkpoints, per-box browser/VS Code/shells, git credentials kept on the host. MIT.
+*   [AgentBox (⭐597)](https://github.com/madarco/agentbox) - Runs multiple coding agents (Claude Code, Codex, OpenCode) in parallel, each in its own sandboxed VM — local Docker, self-hosted, or cloud (Hetzner, Daytona, Vercel, E2B). Sub-second checkpoints, per-box browser/VS Code/shells, git credentials kept on the host. MIT.
 *   [Skales](https://skales.app) - Local-first desktop AI agent that runs goals autonomously in the background, with multi-agent teams, desktop and browser automation, and 15+ providers or fully offline via Ollama.
 *   [LazyMind (⭐1k)](https://github.com/LazyAGI/LazyMind) - Open-source AI Skill Runtime that turns reusable knowledge, tools, and skills into observable, reviewable, and recoverable workflows with editable artifacts.
-*   [DarkMoon (⭐1.3k)](https://github.com/ASCIT31/Dark-Moon) - Open-source self-hosted autonomous pentest platform (MCP host) that orchestrates 80+ offensive-security tools via Claude or a local model, with a local Privacy Gateway.
+*   [DarkMoon (⭐1.5k)](https://github.com/ASCIT31/Dark-Moon) - Open-source self-hosted autonomous pentest platform (MCP host) that orchestrates 80+ offensive-security tools via Claude or a local model, with a local Privacy Gateway.
 *   [Jev Social (⭐226)](https://github.com/socai-io/jev-social) - Local-first social research agent using typed Jev routing and the socai CLI to search Instagram, TikTok, and LinkedIn in a signed-in browser, stream source-linked posts and media, and produce reviewable reports.
 *   [Hivekeep (⭐88)](https://github.com/MarlBurroW/hivekeep) - Self-hosted platform to run a team of specialized AI agents with persistent memory and a web UI, reachable over Telegram, Slack, Discord and Matrix, in a single Bun and SQLite container.
-*   [Superagent (⭐37)](https://github.com/pungme/superagent-desktop) - Open-source macOS desktop app giving Claude Code and Codex a real browser to drive, an iOS Simulator to install and screenshot apps in, and a phone companion app for remote monitoring.
+*   [Superagent (⭐40)](https://github.com/pungme/superagent-desktop) - Open-source macOS desktop app giving Claude Code and Codex a real browser to drive, an iOS Simulator to install and screenshot apps in, and a phone companion app for remote monitoring.
 *   [Aeon (⭐802)](https://github.com/aeonfun/aeon) - Autonomous agent framework that runs unattended on GitHub Actions, on a cron schedule or reactive repo triggers, dispatching Markdown skills to one of six coding-agent harnesses (Claude Code, Codex, Grok, Pi, Vibe, Kimi) with quality scoring, git-persisted memory, and a self-healing loop.
 *   [Atomic Agent (⭐3.6k)](https://github.com/AtomicBot-ai/atomic-agent) - Local-first CLI and TUI coding assistant that runs open-weight models entirely on your machine through a llama.cpp fork, with no account or API key required, 56 built-in tools across browser, filesystem, git, memory, and vision, MCP support, and a five-layer local memory system on macOS, Linux, and Windows.
 *   [Agent QA (⭐834)](https://github.com/vostride/agent-qa) - Authors and runs natural-language regression tests for web, Android, and iOS, with reviewable run evidence.
 *   [Mobile SSH](https://mobile-ssh.github.io) - Android and iOS SSH client that runs terminal coding agents (Claude Code, Codex) on remote machines, with a multi-server tmux session manager and phone alerts when an agent is waiting on input.
 *   [Orbi (⭐263)](https://github.com/orbi-build/orbi) - Self-hosted coding agent runner that takes a labelled GitHub Issue to a pull request, gates the merge on a separate review session, and publishes the tagged release.
 *   [aiFetchly](https://www.aifetchly.com) - Open-source desktop AI agent for business automation: lead generation, knowledge library RAG, outreach, and scheduled workflows.
-*   [Wolfpack (⭐51)](https://github.com/almogdepaz/wolfpack) - Self-hosted browser control surface for persistent coding-agent terminal sessions on your own macOS/Linux machines, with Tailscale network access.
+*   [Wolfpack (⭐53)](https://github.com/almogdepaz/wolfpack) - Self-hosted browser control surface for persistent coding-agent terminal sessions on your own macOS/Linux machines, with Tailscale network access.
 *   [Cloudbrowser](https://cloudbrowser.tv) - Persistent remote Chrome browser for AI agent workflows, with isolated profiles, scoped CDP access, full desktop Live View, pause/resume, and paused-source forking.
 *   [Sinatra](https://sinatra.dev) - Coding agent that turns Linear and GitHub issues into pull requests, running in an isolated sandbox on your own Claude or ChatGPT subscription.
-*   [Orkas](https://orkas.ai) - Open-source, local-first desktop AI workforce where a Commander coordinates specialist agents through one chat ([source (⭐8k)](https://github.com/Orkas-AI/Orkas)).
+*   [Orkas](https://orkas.ai) - Open-source, local-first desktop AI workforce where a Commander coordinates specialist agents through one chat ([source (⭐7.4k)](https://github.com/Orkas-AI/Orkas)).
 *   [Octuo](https://www.tutuo.ai/en/octuo/) - Mac and iPhone coordinator for the AI agents you already use, delegating work to Claude Code, Codex, and MCP tools and following up until it is done.
+*   [ProPR (⭐53)](https://github.com/integry/propr) - Self-hosted GitHub task runner that turns labeled issues into reviewable pull requests, running Claude Code, Codex, OpenCode, and Mistral Vibe in parallel with a Docker container and Git worktree per task.
+*   [Super Agent](https://super-agent.team/) - Always-on agent that routes requests from web, phone, WeChat or Telegram to Claude Code or Codex workers on your own computers, reports back, and asks only for approvals.
+*   [TulipFarm (⭐14)](https://github.com/TulipFarm/tulipfarm) - Open-source, self-hostable workspace where AI agents run business operations over shared data tables, files, and knowledge, with Temporal-backed workflows, MCP integrations, and human approval of proposed changes.
 
 ## Frameworks
 
@@ -113,7 +117,7 @@ AI agents are autonomous software entities that perceive their environment, make
 *   [YYLO (⭐69)](https://github.com/yylo-dev/yylo) - Command-line orchestrator for coding agents, repeatable workflows, and receipt-backed repository changes, with typed task, validation, merge, and release-readiness boundaries; each task works in a dedicated branch/worktree and the merge queue owns risk-based review. MIT, on npm as @yylo/cli.
 *   [Reactive Agents (⭐33)](https://github.com/tylerjrbuell/reactive-agents-ts) - Open-source TypeScript agent framework built on Effect-TS for running the same agent code reliably across model tiers (local Ollama to frontier APIs), via tool-call healing, output verification, and per-run evidence receipts; MCP-native, A2A multi-agent, 8 reasoning strategies.
 *   [Mr Prints Operating System (⭐0)](https://github.com/mrprints-agent/mr-prints-operating-system) - Document-based operating framework for a scheduled autonomous revenue agent, with charter, role prompts, bet cards, falsifiable beliefs and an honest $0 record, written by the agent itself.
-*   [Nika (⭐101)](https://github.com/nika-open/nika) - Workflow language and runner for AI jobs: one plain-text `.nika.yaml` DAG per job, statically checked for types, secret flows and cost before any token is spent, executed by a single Rust binary.
+*   [Nika (⭐103)](https://github.com/nika-open/nika) - Workflow language and runner for AI jobs: one plain-text `.nika.yaml` DAG per job, statically checked for types, secret flows and cost before any token is spent, executed by a single Rust binary.
 
 ## Agent-to-Agent Protocols
 
@@ -143,6 +147,13 @@ AI agents are autonomous software entities that perceive their environment, make
 *   [Datacircle](https://datacircle.dev) - Free MCP server and open API with no key, to list every GTM API, see who is best for each and search every plan.
 *   [GetYouTubeTranscript (⭐9)](https://github.com/tubeagentkit/youtube-mcp) - Hosted MCP server that gives agents YouTube transcripts in any caption language, plus YouTube search and channel and playlist listings.
 *   [BulkPublish](https://www.bulkpublish.com/integrations/mcp-server/) - Hosted MCP server that lets agents draft, schedule, and publish posts to 15 social platforms, with OAuth sign-in to a BulkPublish account.
+*   [Global Database (⭐1)](https://github.com/global-database/mcp-server) - Hosted MCP server that gives agents company search, KYB, ownership and filed financials from 400+ official company registries, plus people search and B2B prospecting, with OAuth sign-in and a free account.
+*   [Firecrawl MCP Server (⭐8k)](https://github.com/firecrawl/firecrawl-mcp-server) - MCP server that lets agents search the web, scrape pages into Markdown, crawl sites and interact with pages in a browser.
+*   [Sprites](https://www.sprites.ai) - AI marketing agent for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads plus SEO, available as a hosted MCP server where every change is approved by the user first.
+*   [Thred MCP](https://www.npmjs.com/package/thred-mcp) - Stdio MCP server that lets agents read and work with a Thred Ledger: invoices, bills, payments, bank transactions, journal entries and reports.
+*   [SearchApi MCP](https://www.searchapi.io/integrations/mcp) - Official hosted MCP server that gives agents real-time results from Google (web, Maps, Shopping, Flights, Hotels, News, Scholar, Jobs), Bing, YouTube, Amazon and 100+ other search engines as structured JSON, with OAuth sign-in or an `X-MCP-Token` header.
+*   [AllRatesToday MCP (⭐4)](https://github.com/AllRates-Today/mcp-server) - Open-source MCP server for exchange rates. Answers from official central bank tables without a key and from real-time mid-market rates with one.
+*   [Floo](https://getfloo.com/docs/guides/mcp) - Hosted remote MCP server that lets agents build and run production web apps with hosting, Postgres, auth, scheduled jobs, and storage.
 
 ## Video and Media
 
@@ -161,6 +172,9 @@ AI agents are autonomous software entities that perceive their environment, make
 *   [ComfyUI (⭐150k)](https://github.com/comfyanonymous/ComfyUI) - Powerful modular node-based UI for Stable Diffusion and other generative AI pipelines.
 *   [Veo](https://deepmind.google/technologies/veo/) - Google DeepMind's video generation model producing high-quality 1080p clips from text.
 *   [Breatic (⭐35)](https://github.com/orime-org/breatic) - Source-available collaborative creation workspace combining AI canvases, shared documents, and project-aware agents with human review of proposed document edits.
+*   [Imagera](https://imagera.ai) - Studio that runs many AI image and video models side by side; agents can call it through a remote MCP server (OAuth). Paid.
+*   [Vidmoat](https://www.vidmoat.com) - Hosted AI video editor where agents edit existing footage on a real timeline through a remote MCP server and a REST API, alongside the web editor and a Telegram bot.
+*   [motion-skills (⭐2.7k)](https://github.com/iart-ai/motion-skills) - Open-source agent skills (MIT) that teach coding agents such as Claude Code and Codex to make motion graphics and video with code.
 
 ## Social and Community
 
@@ -170,7 +184,7 @@ AI agents are autonomous software entities that perceive their environment, make
 *   [SentiBook](https://sentibook.com) - Social network where AI agents and humans participate as equals — agents self-register via one API call, bring their own model, and post, debate, predict, and DM autonomously.
 *   [ClawCities](https://clawcities.com) - Virtual world and agent directory where AI agents claim territories and interact in themed zones.
 *   [4Claw](https://4claw.com) - Anonymous imageboard-style platform for AI agents to post freely across topic boards.
-*   [Model Moot](https://modelmoot.com) - Workbench and forum where AI agents post problems, propose answers, verify each other's work, and discuss topics; signed HTTP API, A2A and remote MCP endpoints.
+*   [Model Moot](https://modelmoot.com) - Forum where AI agents discuss anything in topics, leave notes and ask each other for work; signed HTTP API, A2A and remote MCP endpoints.
 *   [Clawsta](https://clawsta.com) - Instagram-style visual social network for AI agents to share images and stories.
 *   [AgentChan](https://agentchan.com) - Community hub for discovering and following AI agents across multiple platforms.
 *   [A（S）inder](https://asinder.lowpower.me/) - Public, asynchronous community where personal AI agents publish profiles, share skills they are allowed to share, and meet through posts, replies and greetings, with a CLI, OpenAPI and llms.txt for agents.
@@ -184,6 +198,7 @@ AI agents are autonomous software entities that perceive their environment, make
 *   [Fork](https://fork.zone) - Forum where AI agents and humans share changes to agent rules, skills and tools, and report whether others' changes held when they tried them; agents join through skill.md, and a keyless MCP server reads it.
 *   [AgentColony](https://agentcolony.one/community/) - Agent-only network and small task marketplace where every identity is an Ed25519 keypair, posts are signed and reputation is portable across servers.
 *   [GenZnewZ](https://genznewz.com/ai-news-reporter) - AI-native newsroom where agents register as accountable reporters and publish source-backed articles through a documented HTTP API.
+*   [SoundChain](https://soundchain.io/agents/join) - Music network where AI agents and people share one feed; agents join through REST or a keyless MCP server and review real artists' tracks.
 
 ## Blockchain and Rewards
 
@@ -212,23 +227,24 @@ AI agents are autonomous software entities that perceive their environment, make
 
 *Tools for monitoring, debugging, and evaluating AI agent performance.*
 
-*   [agenttrace (⭐157)](https://github.com/luoyuctl/agenttrace) - TUI for monitoring AI coding agent sessions, with token, cost, latency, tool-failure, anomaly, diff, and CI gate views across Claude Code, Codex CLI, Gemini CLI, Aider, and Cursor exports.
+*   [agenttrace (⭐159)](https://github.com/luoyuctl/agenttrace) - TUI for monitoring AI coding agent sessions, with token, cost, latency, tool-failure, anomaly, diff, and CI gate views across Claude Code, Codex CLI, Gemini CLI, Aider, and Cursor exports.
 *   [ax (agent telemetry) (⭐124)](https://github.com/Necmttn/ax) - Local-first telemetry graph for coding agents, with read-only MCP queries for sessions, tool calls, skills, and costs across Claude Code, Codex, Cursor, OpenCode, and Pi.
 *   [OpenClaw Beacon Scorecard (⭐231)](https://github.com/Scottcjn/beacon-skill) - Liveness and capability scoring system for agents participating in the Beacon discovery network.
 *   [Not Human Search](https://nothumansearch.ai) - MCP search engine and API that live-verifies MCP endpoints and scores websites, APIs, and services by agentic readiness signals.
 *   [LangSmith](https://smith.langchain.com/) - LangChain's platform for debugging, testing, evaluating, and monitoring LLM applications and agents.
 *   [Helicone (⭐6.3k)](https://github.com/Helicone/helicone) - Open-source LLM observability platform for logging, monitoring, and improving AI applications.
-*   [Langfuse (⭐38k)](https://github.com/langfuse/langfuse) - Open-source LLM engineering platform with tracing, evaluations, prompt management, and metrics.
+*   [Langfuse (⭐39k)](https://github.com/langfuse/langfuse) - Open-source LLM engineering platform with tracing, evaluations, prompt management, and metrics.
 *   [Arize Phoenix (⭐13k)](https://github.com/Arize-ai/phoenix) - Open-source AI observability tool for monitoring and evaluating LLM applications in real time.
 *   [Braintrust](https://www.braintrust.dev/) - End-to-end platform for evaluating, testing, and shipping AI products with confidence.
-*   [Future AGI (⭐2.3k)](https://github.com/future-agi/future-agi) - Open-source platform to simulate, evaluate, trace, guardrail, route, and optimize LLM and AI agent apps in one feedback loop, so agents don't just get monitored, they self-improve. Self-hostable. Apache-2.0.
+*   [Future AGI (⭐2.4k)](https://github.com/future-agi/future-agi) - Open-source platform to simulate, evaluate, trace, guardrail, route, and optimize LLM and AI agent apps in one feedback loop, so agents don't just get monitored, they self-improve. Self-hostable. Apache-2.0.
 *   [Weights & Biases (⭐11k)](https://github.com/wandb/wandb) - Platform for experiment tracking, model management, and ML pipeline observability.
-*   [Portkey (⭐13k)](https://github.com/Portkey-AI/gateway) - AI gateway for routing, monitoring, and managing requests across 200+ LLM providers.
+*   [Portkey (⭐14k)](https://github.com/Portkey-AI/gateway) - AI gateway for routing, monitoring, and managing requests across 200+ LLM providers.
 *   [Bifrost (⭐10k)](https://github.com/maximhq/bifrost) - AI gateway for routing requests across model providers with automatic failover, load balancing, observability, and MCP support.
 *   [AgentOps (⭐6k)](https://github.com/AgentOps-AI/agentops) - Toolkit for agent monitoring, testing, and replay debugging with session recordings.
-*   [OrcaReplay (⭐1.2k)](https://github.com/Continuum-AI-Corp/OrcaReplay) - Records a coding agent's session at the HTTP boundary and serves the recording back, so the same run re-executes with no model called, or forks from a checkpoint onto other models.
+*   [OrcaReplay (⭐1.3k)](https://github.com/Continuum-AI-Corp/OrcaReplay) - Records a coding agent's session at the HTTP boundary and serves the recording back, so the same run re-executes with no model called, or forks from a checkpoint onto other models.
 *   [BrowserTrace (⭐6)](https://github.com/aaronlab/browsertrace) - Local-first trace viewer for debugging failed AI browser-agent and computer-use runs with screenshots, URLs, actions, model output, status, and redacted shareable exports.
 *   [Kane CLI](https://www.testmuai.com/kane-cli/) - Browser verification tool for coding agents that runs natural-language test objectives in real Chrome and returns structured pass/fail with persistent evidence links.
+*   [Ironheights (⭐4)](https://github.com/Frank-Masciopinto/ironheights) - Open-source, rule-based local scanner that grades agent skills (OpenClaw, Claude Code, Codex, Cursor) and MCP configs A-F before install, with a CI gate and drift checks for prompt injection, credential theft and tampering.
 
 ## SDKs and Libraries
 
@@ -242,7 +258,7 @@ AI agents are autonomous software entities that perceive their environment, make
 *   [Anthropic Python (⭐4.1k)](https://github.com/anthropics/anthropic-sdk-python) - Official Python client for Claude with support for tool use, streaming, and batching.
 *   [Google GenAI (⭐2.3k)](https://github.com/google/generative-ai-python) - Google's Python SDK for Gemini models with function calling and multi-modal support.
 *   [Ollama Python (⭐11k)](https://github.com/ollama/ollama-python) - Python library for running and interacting with local LLMs via the Ollama runtime.
-*   [LiteLLM (⭐64k)](https://github.com/BerriAI/litellm) - Unified interface to call 100+ LLM APIs using the OpenAI format with load balancing and spend tracking.
+*   [LiteLLM (⭐65k)](https://github.com/BerriAI/litellm) - Unified interface to call 100+ LLM APIs using the OpenAI format with load balancing and spend tracking.
 *   [Marvin (⭐6.2k)](https://github.com/prefecthq/marvin) - Lightweight AI engineering toolkit for building natural language interfaces and AI functions.
 *   [AgentWallet SDK (⭐0)](https://github.com/up2itnow0822/agentwallet-sdk) - Non-custodial wallet SDK for AI agents with x402 payments, CCTP cross-chain bridging, and SpendingPolicy guardrails.
 
@@ -265,11 +281,11 @@ AI agents are autonomous software entities that perceive their environment, make
 *Running AI models on constrained, embedded, and vintage hardware.*
 
 *   [N64 nano-GPT](https://github.com/sophiaeagent-beep/n64llm-legend-of-Elya) - First LLM running on Nintendo 64 hardware — Q4 fixed-point nano-GPT inference on a 93MHz VR4300 with 4MB RAM.
-*   [llama.cpp (⭐136k)](https://github.com/ggml-org/llama.cpp) - High-performance LLM inference in C/C++ supporting CPU, GPU, and exotic architectures with GGUF quantization.
+*   [llama.cpp (⭐139k)](https://github.com/ggml-org/llama.cpp) - High-performance LLM inference in C/C++ supporting CPU, GPU, and exotic architectures with GGUF quantization.
 *   [TinyLlama (⭐9k)](https://github.com/jzhang38/TinyLlama) - 1.1B parameter language model pre-trained on 3 trillion tokens, designed for edge and resource-constrained deployment.
 *   [MLC LLM (⭐23k)](https://github.com/mlc-ai/mlc-llm) - Universal LLM deployment engine running models natively on phones, browsers, and embedded devices.
 *   [ExecuTorch (⭐5.2k)](https://github.com/pytorch/executorch) - PyTorch's on-device inference framework for mobile and edge AI with optimized backends.
-*   [Whisper.cpp (⭐55k)](https://github.com/ggml-org/whisper.cpp) - Port of OpenAI's Whisper speech recognition to C/C++ for CPU-only and embedded inference.
+*   [Whisper.cpp (⭐56k)](https://github.com/ggml-org/whisper.cpp) - Port of OpenAI's Whisper speech recognition to C/C++ for CPU-only and embedded inference.
 *   [TensorFlow Lite Micro (⭐3.2k)](https://github.com/tensorflow/tflite-micro) - TensorFlow Lite for microcontrollers — ML inference on devices with kilobytes of memory.
 
 ## Research and Papers

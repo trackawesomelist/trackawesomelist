@@ -8,6 +8,11 @@ A collection of android security related resources
 
 ## [Dec 14 - Dec 20, 2026](/content/2026/50/README.md)
 
+### Tools / Static Analysis Tools
+
+*   [DexSect (⭐3)](https://github.com/moAbdulqader/dexsect) - Open-source, cross-platform Android APK/XAPK unpacking, catalog-driven static reverse-engineering, and binary inspection toolkit with zero mandatory Python dependencies.
+*
+
 ### Tools / Reverse Engineering
 
 *   [Deoptfuscator (⭐484)](https://github.com/Gyoonus/deoptfuscator) - Removes counter-based opaque predicates from Android apps, proving each removal safe; a Redex pass, a CLI and an MCP server for agents.
@@ -20,7 +25,7 @@ A collection of android security related resources
 
 ### Tools / Misc Tools
 
-*   [rasp (⭐10)](https://github.com/Ostorlab/rasp) - Open-source RASP runtime that protects a built APK or AAB without source changes: root, debugger, Frida and hook, emulator and app-cloning checks
+*   [rasp (⭐11)](https://github.com/Ostorlab/rasp) - Open-source RASP runtime that protects a built APK or AAB without source changes: root, debugger, Frida and hook, emulator and app-cloning checks
 *   [BakaBlocker](https://gitlab.com/YKupriyanov/BakaBlocker) - Open-source autonomous on-device Android debloater and 24/7 OEM spyware/telemetry shield (`Background Jail`) using a local Wireless ADB bridge without PC or Root.
 *   [Null Messenger](https://gitlab.com/YKupriyanov/NullMessenger) - Open-source serverless, zero-storage RAM-only (`4 KB mlock`) ephemeral P2P messenger for Android over the BitTorrent Mainline DHT (`BEP-44`) with a built-in C++ OpenGL RAM keyboard, 20s message ash burn, 60s room coordinate teleportation, and 0.1ms accelerometer snatch-wipe.
 
@@ -43,11 +48,11 @@ A collection of android security related resources
 
 ### Tools / App Vulnerability Scanners
 
-*   [FlutterGuard (⭐34)](https://github.com/anasfik/FlutterGuard) - Offline on-device scanner for released Flutter APKs: manifest policy, libraries, endpoints, exposed strings and dependency clues, with local reports.
+*   [FlutterGuard (⭐36)](https://github.com/anasfik/FlutterGuard) - Offline on-device scanner for released Flutter APKs: manifest policy, libraries, endpoints, exposed strings and dependency clues, with local reports.
 
 ### Tools / Misc Tools
 
-*   [MobShield (⭐16)](https://github.com/Inforaam/MobShield-Android) - Modular, open-source RASP library for Android with weighted, tunable threat scoring for root, hooking frameworks (Frida, Xposed), debuggers, emulators and app tampering. Detect-only by default; no telemetry.
+*   [MobShield (⭐18)](https://github.com/Inforaam/MobShield-Android) - Modular, open-source RASP library for Android with weighted, tunable threat scoring for root, hooking frameworks (Frida, Xposed), debuggers, emulators and app tampering. Detect-only by default; no telemetry.
 
 ## [Nov 02 - Nov 08, 2026](/content/2026/44/README.md)
 

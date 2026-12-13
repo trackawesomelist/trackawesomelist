@@ -6,12 +6,18 @@
 
 [ Daily / [Weekly](/content/markets/awesome-ruby/week/README.md) / [Overview](/content/markets/awesome-ruby/readme/README.md) ]
 
+## [Dec 13, 2026](/content/2026/12/13/README.md)
+
+### RSS
+
+*   [html2rss (⭐172)](https://github.com/html2rss/html2rss) - Build RSS feeds for any website, automatically or with a few CSS selectors.
+
 ## [Dec 09, 2026](/content/2026/12/09/README.md)
 
 ### Scientific
 
 *   Classifiers
-    *   [classifier (⭐741)](https://github.com/cardmagic/classifier) - Text classification in Ruby: Naive Bayes, LSI, k-Nearest Neighbors, Logistic Regression, and TF-IDF, plus a CLI and a pretrained model registry.
+    *   [classifier (⭐747)](https://github.com/cardmagic/classifier) - Text classification in Ruby: Naive Bayes, LSI, k-Nearest Neighbors, Logistic Regression, and TF-IDF, plus a CLI and a pretrained model registry.
 
 ## [Nov 12, 2026](/content/2026/11/12/README.md)
 
@@ -1149,7 +1155,7 @@
 
 ### Machine Learning
 
-*   [rumale (⭐920)](https://github.com/yoshoku/rumale) - A machine learning library with interfaces similar to Scikit-Learn.
+*   [rumale (⭐922)](https://github.com/yoshoku/rumale) - A machine learning library with interfaces similar to Scikit-Learn.
 
 ## [Sep 30, 2020](/content/2020/09/30/README.md)
 

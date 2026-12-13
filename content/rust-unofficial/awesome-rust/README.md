@@ -6,6 +6,16 @@ A curated list of Rust code and resources.
 
 [ Daily / [Weekly](/content/rust-unofficial/awesome-rust/week/README.md) / [Overview](/content/rust-unofficial/awesome-rust/readme/README.md) ]
 
+## [Dec 13, 2026](/content/2026/12/13/README.md)
+
+### Applications
+
+*   [adramelech/MyXterm (⭐75)](https://github.com/adramelech/MyXterm) - Cross-platform SSH, SFTP, RDP, telnet and serial workstation with a saved-sessions tree, in the style of MobaXterm, built with GPUI [![CI](https://github.com/adramelech/MyXterm/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/adramelech/MyXterm/actions/workflows/ci.yml)
+
+### Libraries / Date and time
+
+*   [JinyangWang27/lunar-lite-rs (⭐7)](https://github.com/JinyangWang27/lunar-lite-rs) \[[lunar-lite](https://crates.io/crates/lunar-lite)] - Chinese lunar calendar library: two-way date conversion, leap months, stem-branch years and the four pillars [![CI](https://github.com/JinyangWang27/lunar-lite-rs/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/JinyangWang27/lunar-lite-rs/actions/workflows/ci.yml)
+
 ## [Dec 12, 2026](/content/2026/12/12/README.md)
 
 ### Applications / Audio and Music
@@ -258,23 +268,23 @@ A curated list of Rust code and resources.
 
 ### Applications
 
-*   [geek-fun/dockit (⭐1.1k)](https://github.com/geek-fun/dockit) - Cross-platform Tauri desktop client for Elasticsearch, OpenSearch, DynamoDB, MongoDB, and EasySearch with Monaco editors, visual query tools, and an optional agentic AI assistant. [![CI](https://github.com/geek-fun/dockit/actions/workflows/node.yml/badge.svg?branch=master)](https://github.com/geek-fun/dockit/actions/workflows/node.yml)
+*   [geek-fun/dockit (⭐1.2k)](https://github.com/geek-fun/dockit) - Cross-platform Tauri desktop client for Elasticsearch, OpenSearch, DynamoDB, MongoDB, and EasySearch with Monaco editors, visual query tools, and an optional agentic AI assistant. [![CI](https://github.com/geek-fun/dockit/actions/workflows/node.yml/badge.svg?branch=master)](https://github.com/geek-fun/dockit/actions/workflows/node.yml)
 
 ### Applications / Audio and Music
 
-*   [miskibin/synkopa (⭐172)](https://github.com/miskibin/synkopa) - Open-source DAW with an FL Studio-style workflow (patterns, Channel Rack, piano roll, mixer, vocal tuning) and a CLI for scripting, built with Tauri [![build badge](https://github.com/miskibin/synkopa/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/miskibin/synkopa/actions/workflows/ci.yml)
+*   [miskibin/synkopa (⭐322)](https://github.com/miskibin/synkopa) - Open-source DAW with an FL Studio-style workflow (patterns, Channel Rack, piano roll, mixer, vocal tuning) and a CLI for scripting, built with Tauri [![build badge](https://github.com/miskibin/synkopa/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/miskibin/synkopa/actions/workflows/ci.yml)
 
 ### Applications / Database
 
-*   [geek-fun/sqlkit (⭐309)](https://github.com/geek-fun/sqlkit) - Agentic cross-platform SQL database GUI for 70+ engines (PostgreSQL, MySQL, Oracle, ClickHouse, JDBC, and more), built with Tauri and a Rust connection and agent backend. [![CI](https://github.com/geek-fun/sqlkit/actions/workflows/node.yml/badge.svg?branch=master)](https://github.com/geek-fun/sqlkit/actions/workflows/node.yml)
+*   [geek-fun/sqlkit (⭐257)](https://github.com/geek-fun/sqlkit) - Agentic cross-platform SQL database GUI for 70+ engines (PostgreSQL, MySQL, Oracle, ClickHouse, JDBC, and more), built with Tauri and a Rust connection and agent backend. [![CI](https://github.com/geek-fun/sqlkit/actions/workflows/node.yml/badge.svg?branch=master)](https://github.com/geek-fun/sqlkit/actions/workflows/node.yml)
 
 ### Applications / Web
 
-*   [SandeepAi369/SearchWala (⭐52)](https://github.com/SandeepAi369/SearchWala) \[[searchwala](https://crates.io/crates/searchwala)] - Private self-hosted meta-search engine, web scraper, and zero-dependency MCP server across 19 web, news, and scholarly engines with cross-engine consensus ranking, domain controls, and optional BYOK LLM synthesis. [![CI](https://github.com/SandeepAi369/SearchWala/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/SandeepAi369/SearchWala/actions/workflows/ci.yml)
+*   [SandeepAi369/SearchWala (⭐57)](https://github.com/SandeepAi369/SearchWala) \[[searchwala](https://crates.io/crates/searchwala)] - Private self-hosted meta-search engine, web scraper, and zero-dependency MCP server across 19 web, news, and scholarly engines with cross-engine consensus ranking, domain controls, and optional BYOK LLM synthesis. [![CI](https://github.com/SandeepAi369/SearchWala/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/SandeepAi369/SearchWala/actions/workflows/ci.yml)
 
 ### Libraries / Compression
 
-*   [aperiodic-io/tparquet (⭐57)](https://github.com/aperiodic-io/tparquet) \[[tparquet](https://crates.io/crates/tparquet)] - Parquet with a pcodec codec for numeric columns: trade and tick files at about half their ZSTD size, lossless and still readable as Parquet [![build badge](https://github.com/aperiodic-io/tparquet/actions/workflows/rust.yml/badge.svg?branch=main)](https://github.com/aperiodic-io/tparquet/actions/workflows/rust.yml)
+*   [aperiodic-io/tparquet (⭐62)](https://github.com/aperiodic-io/tparquet) \[[tparquet](https://crates.io/crates/tparquet)] - Parquet with a pcodec codec for numeric columns: trade and tick files at about half their ZSTD size, lossless and still readable as Parquet [![build badge](https://github.com/aperiodic-io/tparquet/actions/workflows/rust.yml/badge.svg?branch=main)](https://github.com/aperiodic-io/tparquet/actions/workflows/rust.yml)
 
 ## [Nov 26, 2026](/content/2026/11/26/README.md)
 
@@ -487,7 +497,7 @@ A curated list of Rust code and resources.
 
 ### Applications / Video
 
-*   [yuxino/mimi (⭐989)](https://github.com/yuxino/mimi) - Live bilingual subtitle overlay for videos and streams, built with Rust and Tauri. [![CI](https://github.com/yuxino/mimi/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/yuxino/mimi/actions/workflows/ci.yml)
+*   [yuxino/mimi (⭐1.2k)](https://github.com/yuxino/mimi) - Live bilingual subtitle overlay for videos and streams, built with Rust and Tauri. [![CI](https://github.com/yuxino/mimi/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/yuxino/mimi/actions/workflows/ci.yml)
 
 ## [Nov 11, 2026](/content/2026/11/11/README.md)
 
@@ -643,7 +653,7 @@ A curated list of Rust code and resources.
 
 ### Applications / Utilities
 
-*   [FortoGraphy/prism-download-manager (⭐2.2k)](https://github.com/FortoGraphy/prism-download-manager) - A cross-platform download manager built with Tauri that splits files into up to 32 parallel connections, with browser integration, video downloads, BitTorrent and crash-safe resume. [![CI](https://github.com/FortoGraphy/prism-download-manager/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/FortoGraphy/prism-download-manager/actions/workflows/ci.yml)
+*   [FortoGraphy/prism-download-manager (⭐4.4k)](https://github.com/FortoGraphy/prism-download-manager) - A cross-platform download manager built with Tauri that splits files into up to 32 parallel connections, with browser integration, video downloads, BitTorrent and crash-safe resume. [![CI](https://github.com/FortoGraphy/prism-download-manager/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/FortoGraphy/prism-download-manager/actions/workflows/ci.yml)
 
 ## [Oct 27, 2026](/content/2026/10/27/README.md)
 
@@ -843,7 +853,7 @@ A curated list of Rust code and resources.
 
 ### Applications
 
-*   [Aster-Privacy/Aster-Mail (⭐129)](https://github.com/Aster-Privacy/Aster-Mail) - Private, end-to-end encrypted email with post-quantum protection, PGP, aliases, and custom domains. Desktop app built with Tauri.
+*   [Aster-Privacy/Aster-Mail (⭐142)](https://github.com/Aster-Privacy/Aster-Mail) - Private, end-to-end encrypted email with post-quantum protection, PGP, aliases, and custom domains. Desktop app built with Tauri.
 *   [HaseebKhalid1507/SynapsCLI (⭐61)](https://github.com/HaseebKhalid1507/SynapsCLI) \[[synaps](https://crates.io/crates/synaps)] - A terminal-native AI agent runtime with a ratatui TUI, parallel subagents, MCP servers, and plugins in any language [![CI](https://github.com/HaseebKhalid1507/SynapsCLI/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/HaseebKhalid1507/SynapsCLI/actions/workflows/ci.yml)
 
 ### Applications / Productivity
@@ -4042,7 +4052,7 @@ A curated list of Rust code and resources.
 
 ### Applications / Utilities
 
-*   [str4d/rage (⭐3.8k)](https://github.com/str4d/rage) \[[rage](https://crates.io/crates/rage)] - Rust implementation of [age (⭐24k)](https://github.com/FiloSottile/age).
+*   [str4d/rage (⭐3.8k)](https://github.com/str4d/rage) \[[rage](https://crates.io/crates/rage)] - Rust implementation of [age (⭐25k)](https://github.com/FiloSottile/age).
 
 ## [Mar 05, 2024](/content/2024/03/05/README.md)
 
@@ -4103,7 +4113,7 @@ A curated list of Rust code and resources.
 
 ### Applications / Text editors
 
-*   [zed (⭐96k)](https://github.com/zed-industries/zed) - A high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.
+*   [zed (⭐97k)](https://github.com/zed-industries/zed) - A high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.
 
 ### Development tools / Profiling
 
@@ -5467,7 +5477,7 @@ A curated list of Rust code and resources.
 
 ### Applications
 
-*   [zellij (⭐36k)](https://github.com/zellij-org/zellij) - A terminal multiplexer (workspace) with batteries included
+*   [zellij (⭐37k)](https://github.com/zellij-org/zellij) - A terminal multiplexer (workspace) with batteries included
 
 ## [Jan 10, 2022](/content/2022/01/10/README.md)
 

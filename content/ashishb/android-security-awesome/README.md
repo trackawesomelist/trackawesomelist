@@ -6,6 +6,13 @@ A collection of android security related resources
 
 [ Daily / [Weekly](/content/ashishb/android-security-awesome/week/README.md) / [Overview](/content/ashishb/android-security-awesome/readme/README.md) ]
 
+## [Dec 13, 2026](/content/2026/12/13/README.md)
+
+### Tools / Static Analysis Tools
+
+*   [DexSect (⭐3)](https://github.com/moAbdulqader/dexsect) - Open-source, cross-platform Android APK/XAPK unpacking, catalog-driven static reverse-engineering, and binary inspection toolkit with zero mandatory Python dependencies.
+*
+
 ## [Dec 10, 2026](/content/2026/12/10/README.md)
 
 ### Tools / Reverse Engineering
@@ -27,7 +34,7 @@ A collection of android security related resources
 
 ### Tools / Misc Tools
 
-*   [rasp (⭐10)](https://github.com/Ostorlab/rasp) - Open-source RASP runtime that protects a built APK or AAB without source changes: root, debugger, Frida and hook, emulator and app-cloning checks
+*   [rasp (⭐11)](https://github.com/Ostorlab/rasp) - Open-source RASP runtime that protects a built APK or AAB without source changes: root, debugger, Frida and hook, emulator and app-cloning checks
 
 ## [Nov 19, 2026](/content/2026/11/19/README.md)
 
@@ -53,11 +60,11 @@ A collection of android security related resources
 
 ### Tools / App Vulnerability Scanners
 
-*   [FlutterGuard (⭐34)](https://github.com/anasfik/FlutterGuard) - Offline on-device scanner for released Flutter APKs: manifest policy, libraries, endpoints, exposed strings and dependency clues, with local reports.
+*   [FlutterGuard (⭐36)](https://github.com/anasfik/FlutterGuard) - Offline on-device scanner for released Flutter APKs: manifest policy, libraries, endpoints, exposed strings and dependency clues, with local reports.
 
 ### Tools / Misc Tools
 
-*   [MobShield (⭐16)](https://github.com/Inforaam/MobShield-Android) - Modular, open-source RASP library for Android with weighted, tunable threat scoring for root, hooking frameworks (Frida, Xposed), debuggers, emulators and app tampering. Detect-only by default; no telemetry.
+*   [MobShield (⭐18)](https://github.com/Inforaam/MobShield-Android) - Modular, open-source RASP library for Android with weighted, tunable threat scoring for root, hooking frameworks (Frida, Xposed), debuggers, emulators and app tampering. Detect-only by default; no telemetry.
 
 ## [Nov 01, 2026](/content/2026/11/01/README.md)
 

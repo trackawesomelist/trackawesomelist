@@ -8,10 +8,14 @@
 
 ## [Dec 14 - Dec 20, 2026](/content/2026/50/README.md)
 
+### RSS
+
+*   [html2rss (⭐172)](https://github.com/html2rss/html2rss) - Build RSS feeds for any website, automatically or with a few CSS selectors.
+
 ### Scientific
 
 *   Classifiers
-    *   [classifier (⭐741)](https://github.com/cardmagic/classifier) - Text classification in Ruby: Naive Bayes, LSI, k-Nearest Neighbors, Logistic Regression, and TF-IDF, plus a CLI and a pretrained model registry.
+    *   [classifier (⭐747)](https://github.com/cardmagic/classifier) - Text classification in Ruby: Naive Bayes, LSI, k-Nearest Neighbors, Logistic Regression, and TF-IDF, plus a CLI and a pretrained model registry.
 
 ## [Nov 16 - Nov 22, 2026](/content/2026/46/README.md)
 
@@ -1128,7 +1132,7 @@
 
 ### Machine Learning
 
-*   [rumale (⭐920)](https://github.com/yoshoku/rumale) - A machine learning library with interfaces similar to Scikit-Learn.
+*   [rumale (⭐922)](https://github.com/yoshoku/rumale) - A machine learning library with interfaces similar to Scikit-Learn.
 
 ## [Oct 05 - Oct 11, 2020](/content/2020/40/README.md)
 

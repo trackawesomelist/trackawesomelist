@@ -35,6 +35,7 @@ A curated list of awesome V frameworks, libraries, software and resources.
     *   [Utilities](#utilities)
     *   [Web](#web)
 *   [Libraries](#libraries)
+    *   [Artificial intelligence](#artificial-intelligence)
     *   [Audio](#audio)
     *   [Automation](#automation)
     *   [Command line interface (CLI) / Terminal / Shell](#command-line-interface-cli--terminal--shell)
@@ -48,6 +49,7 @@ A curated list of awesome V frameworks, libraries, software and resources.
     *   [IRC](#irc)
     *   [Networking](#networking)
     *   [Operating system](#operating-system)
+    *   [Quantum computing](#quantum-computing)
     *   [Scientific computing](#scientific-computing)
     *   [Serial Communications](#serial-communications)
     *   [Telecommunications](#telecommunications)
@@ -222,6 +224,10 @@ A curated list of awesome V frameworks, libraries, software and resources.
 
 ## Libraries
 
+### Artificial intelligence
+
+*   [langchainv (⭐3)](https://github.com/vlang-science/langchainv) - Composable language model application framework for V, targeting LangChainGo feature parity.
+
 ### Audio
 
 *   [miniaudio (⭐54)](https://github.com/larpon/miniaudio) - Bindings for the excellent miniaudio C audio library.
@@ -304,8 +310,8 @@ A curated list of awesome V frameworks, libraries, software and resources.
 *   [voronoi (⭐3)](https://github.com/larpon/voronoi) - V wrapper of [JCash/voronoi (⭐742)](https://github.com/JCash/voronoi).
 *   [vqoi (⭐16)](https://github.com/Le0Developer/vqoi) - V: QOI - The "Quite OK Image" format for fast, lossless image compression.
 *   [vsdl2 (⭐48)](https://github.com/nsauzede/vsdl2) - A libSDL2 wrapper.
-*   [vsl.vcl (⭐408)](https://github.com/vlang/vsl/tree/main/vcl#readme) - VCL is a high level way of writing programs with OpenCL using V. These are highly opinionated OpenCL bindings for V. It tries to make GPU computing easy, with some sugar abstraction, V's concurrency and channels.
-*   [vsl.plot (⭐408)](https://github.com/vlang/vsl/tree/main/plot#readme) - Plotting module for VSL with 85+ examples. Create line charts, scatter plots, 3D surfaces, bar charts, box plots, histograms, heatmaps, and more.
+*   [vsl.vcl (⭐411)](https://github.com/vlang-science/vsl/tree/main/vcl#readme) - VCL is a high level way of writing programs with OpenCL using V. These are highly opinionated OpenCL bindings for V. It tries to make GPU computing easy, with some sugar abstraction, V's concurrency and channels.
+*   [vsl.plot (⭐411)](https://github.com/vlang-science/vsl/tree/main/plot#readme) - Plotting module for VSL with 85+ examples. Create line charts, scatter plots, 3D surfaces, bar charts, box plots, histograms, heatmaps, and more.
 
 ### Interoperability
 
@@ -333,18 +339,25 @@ A curated list of awesome V frameworks, libraries, software and resources.
 *   [vlipboard (⭐12)](https://github.com/asvvvad/vlipboard) - An easy to use wrapper of clipboard with Wayland and Termux support.
 *   [winreg (⭐5)](https://github.com/ldedev/WindowsRegistry) - MS Windows Registry API. (WIP)
 
+### Quantum computing
+
+*   [vql (⭐1)](https://github.com/vlang-science/vql) - V Quantum Library: pure-V quantum circuits, state-vector/density-matrix/Clifford simulators, QIS metrics, and QEC.
+
 ### Scientific computing
 
 *   [vplot (⭐16)](https://github.com/erdetn/vplot) - V wrapper for GNU Plot (`gnuplot_i`).
-*   [vsl (⭐408)](https://github.com/vlang/vsl) - A Scientific Library with a great variety of different modules. Although most modules offer pure-V definitions, it also provides modules that wrap known C libraries among other backends that allow high performance computing as an alternative. Also provides opinionated wrappers for OpenBLAS, LAPACKE, MPI, OpenCL among other libraries.
-*   [vsl.fft (⭐408)](https://github.com/vlang/vsl/tree/main/fft#readme) - Fast Fourier Transform module for VSL. Includes real and complex FFT with multiple backend options.
-*   [vsl.ml (⭐408)](https://github.com/vlang/vsl/tree/main/ml#readme) - Machine Learning module for VSL with K-means, KNN, linear/logistic regression, SVM, decision trees, random forest, and more.
-*   [vsl.quaternion (⭐408)](https://github.com/vlang/vsl/tree/main/quaternion#readme) - Quaternion math module for VSL. Supports 3D rotations, spherical linear interpolation (slerp), and Julia fractal generation.
+*   [vsl (⭐411)](https://github.com/vlang-science/vsl) - A Scientific Library with a great variety of different modules. Although most modules offer pure-V definitions, it also provides modules that wrap known C libraries among other backends that allow high performance computing as an alternative. Also provides opinionated wrappers for OpenBLAS, LAPACKE, MPI, OpenCL among other libraries.
+*   [vsl.fft (⭐411)](https://github.com/vlang-science/vsl/tree/main/fft#readme) - Fast Fourier Transform module for VSL. Includes real and complex FFT with multiple backend options.
+*   [vsl.ml (⭐411)](https://github.com/vlang-science/vsl/tree/main/ml#readme) - Machine Learning module for VSL with K-means, KNN, linear/logistic regression, SVM, decision trees, random forest, and more.
+*   [vsl.quaternion (⭐411)](https://github.com/vlang-science/vsl/tree/main/quaternion#readme) - Quaternion math module for VSL. Supports 3D rotations, spherical linear interpolation (slerp), and Julia fractal generation.
 *   [vstats (⭐5)](https://github.com/rodabt/vstats) - A dependency-free Linear Algebra, Statistics, and Machine Learning library written from scratch in V.
-*   [vtl (⭐175)](https://github.com/vlang/vtl) - The V Tensor Library is a numerical computing library supporting n-dimensional data structure, backed by VSL.
-*   [vtl.autograd (⭐175)](https://github.com/vlang/vtl/tree/main/autograd#readme) - Automatic differentiation module for VTL. Enables gradient computation for machine learning and optimization.
-*   [vtl.datasets (⭐175)](https://github.com/vlang/vtl/tree/main/datasets#readme) - Datasets module for VTL providing built-in datasets for ML benchmarking and tutorials.
-*   [vtl.nn (⭐175)](https://github.com/vlang/vtl/tree/main/nn#readme) - Neural Networks module for VTL. Build and train deep learning models with layers, activations, and optimizers.
+*   [vtl (⭐176)](https://github.com/vlang-science/vtl) - The V Tensor Library is a numerical computing library supporting n-dimensional data structure, backed by VSL.
+*   [vtl.autograd (⭐176)](https://github.com/vlang-science/vtl/tree/main/autograd#readme) - Automatic differentiation module for VTL. Enables gradient computation for machine learning and optimization.
+*   [vtl.datasets (⭐176)](https://github.com/vlang-science/vtl/tree/main/datasets#readme) - Datasets module for VTL providing built-in datasets for ML benchmarking and tutorials.
+*   [vtl.nn (⭐176)](https://github.com/vlang-science/vtl/tree/main/nn#readme) - Neural Networks module for VTL. Build and train deep learning models with layers, activations, and optimizers.
+*   [vdl (⭐0)](https://github.com/vlang-science/vdl) - V Data Library: columnar Series/DataFrames, Arrow IPC, Parquet subset, lazy queries, and vector tables in pure V.
+*   [vsciml (⭐0)](https://github.com/vlang-science/vsciml) - Scientific Machine Learning (PINNs, Neural ODEs, FNO/DeepONet, SINDy, UQ) in pure V on top of VSL and VTL.
+*   [vsim (⭐0)](https://github.com/vlang-science/vsim) - Physics, robotics, optimal control, and RL simulation in pure V (simulation-only default safety gate).
 *   [NeuralNetworks-V-Module (⭐30)](https://github.com/Eliyaan/NeuralNetworks-V-Module) - This is a V module to create neural networks.
 
 ### Serial Communications
@@ -409,6 +422,7 @@ A curated list of awesome V frameworks, libraries, software and resources.
 *   [vhs (⭐5)](https://github.com/KevinDaSilvaS/vhs) - Haskell prelude list functions(zip, zipwith, head, etc) implemented in V.
 *   [VInstall (⭐45)](https://github.com/malisipi/VInstall) - A cross-platform installer creator.
 *   [votp (⭐19)](https://github.com/OdaiGH/votp) - TOTP and HOTP implementation in v.
+*   [vpqc (⭐0)](https://github.com/vlang-science/vpqc) - V Post-Quantum Cryptography: pure-V FIPS 203 ML-KEM, FIPS 204/205, X25519+ML-KEM-768 hybrid, and NIST IR 8547 migration tooling.
 
 ### Web
 
@@ -502,6 +516,7 @@ A curated list of awesome V frameworks, libraries, software and resources.
 
 ### IDEs with V
 
+*   [studio (⭐1)](https://github.com/vlang-science/studio)
 *   [Vide (⭐140)](https://github.com/IsaiahPatton/Vide)
 
 ### Online IDEs with V
