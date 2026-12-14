@@ -6,6 +6,18 @@ A collaborative list of awesome Zig libraries and resources.
 
 [ Daily / [Weekly](/content/zigcc/awesome-zig/week/README.md) / [Overview](/content/zigcc/awesome-zig/readme/README.md) ]
 
+## [Dec 14, 2026](/content/2026/12/14/README.md)
+
+### Systems Programming / Compilers and Interpreters
+
+*   [fola (⭐0)](https://github.com/kamalogudah/fola) - A Ruby-like programming language implemented in Zig. AI-assisted.
+
+### Data & Science / Database
+
+*   [im-ng/cassandra.zig (⭐0)](https://github.com/im-ng/cassandra.zig) - A minimal Cassandra (CQL) client module written in Zig. AI-assisted.
+*   [im-ng/mongodb.zig (⭐0)](https://github.com/im-ng/mongodb.zig) - A minimal and native MongoDB driver for Zig. AI-assisted.
+*   [im-ng/mysql.zig (⭐0)](https://github.com/im-ng/mysql.zig) - A minimal and native MySQL driver for Zig. AI-assisted.
+
 ## [Dec 12, 2026](/content/2026/12/12/README.md)
 
 ### Fundamentals / Utility

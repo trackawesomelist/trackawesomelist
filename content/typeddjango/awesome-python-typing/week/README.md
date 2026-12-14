@@ -6,6 +6,12 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 
 [ [Daily](/content/typeddjango/awesome-python-typing/README.md) / Weekly / [Overview](/content/typeddjango/awesome-python-typing/readme/README.md) ]
 
+## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
+
+### Stub packages
+
+*   [types-lxml (⭐85)](https://github.com/abelcheung/types-lxml) - Stubs for [lxml](https://lxml.de).
+
 ## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
 
 ### Tools / Working with types
@@ -64,7 +70,7 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 
 ### Static type checkers
 
-*   [ty (⭐20k)](https://github.com/astral-sh/ty) - An extremely fast Python type checker, written in Rust, from the creators of Ruff and uv.
+*   [ty (⭐21k)](https://github.com/astral-sh/ty) - An extremely fast Python type checker, written in Rust, from the creators of Ruff and uv.
 
 ### Articles / Third-party articles
 
@@ -113,7 +119,7 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 
 ### Tools / Linters
 
-*   [Ruff (⭐51k)](https://github.com/astral-sh/ruff/) - Extremely fast linter which supports lint rules from many other lint tools, such as flake8.
+*   [Ruff (⭐52k)](https://github.com/astral-sh/ruff/) - Extremely fast linter which supports lint rules from many other lint tools, such as flake8.
 
 ## [Apr 08 - Apr 14, 2024](/content/2024/15/README.md)
 
@@ -333,12 +339,6 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 
 *   [The state of type hints in Python](https://bernat.tech/posts/the-state-of-type-hints-in-python/) - As of May 2018.
 
-## [Mar 22 - Mar 28, 2021](/content/2021/12/README.md)
-
-### Stub packages
-
-*   [lxml-stubs (⭐51)](https://github.com/lxml/lxml-stubs) - Stubs for [lxml](https://lxml.de).
-
 ## [Mar 08 - Mar 14, 2021](/content/2021/10/README.md)
 
 ### Tools / Linters
@@ -421,7 +421,7 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 
 ### Stub packages
 
-*   [django-stubs (⭐2k)](https://github.com/typeddjango/django-stubs) - Stubs for [Django (⭐92k)](https://github.com/django/django).
+*   [django-stubs (⭐2k)](https://github.com/typeddjango/django-stubs) - Stubs for [Django (⭐91k)](https://github.com/django/django).
 *   [djangorestframework-stubs (⭐543)](https://github.com/typeddjango/djangorestframework-stubs) - Stubs for [DRF (⭐30k)](https://github.com/encode/django-rest-framework).
 
 ### Tools / Linters
@@ -451,5 +451,5 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 
 ### Related / Third-party articles
 
-*   [awesome-python (⭐337k)](https://github.com/vinta/awesome-python) - Curated list of awesome Python frameworks, libraries, software and resources.
+*   [awesome-python (⭐340k)](https://github.com/vinta/awesome-python) - Curated list of awesome Python frameworks, libraries, software and resources.
 *   [python-typecheckers (⭐77)](https://github.com/ethanhs/python-typecheckers) - List of Python type checkers: static and runtime.

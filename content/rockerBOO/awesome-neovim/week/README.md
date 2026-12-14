@@ -6,6 +6,16 @@ Collections of awesome neovim plugins.
 
 [ [Daily](/content/rockerBOO/awesome-neovim/README.md) / Weekly / [Overview](/content/rockerBOO/awesome-neovim/readme/README.md) ]
 
+## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
+
+### LSP
+
+*   [SmiteshP/nvim-navbuddy (⭐881)](https://github.com/SmiteshP/nvim-navbuddy) - A simple popup display that provides breadcrumbs like navigation features using LSP.
+
+### AI / Diagnostics
+
+*   [MikeClintonAI/zeroshot.nvim (⭐1)](https://github.com/MikeClintonAI/zeroshot.nvim) - Rewrite visual selections in place using 996 tone and style presets (ZeroShot writing lenses) via Telescope, `fzf-lua`, or `vim.ui.select`, with optional local Ollama support.
+
 ## [Dec 14 - Dec 20, 2026](/content/2026/50/README.md)
 
 ### AI / Diagnostics
@@ -417,10 +427,6 @@ Collections of awesome neovim plugins.
 
 ## [Sep 14 - Sep 20, 2026](/content/2026/37/README.md)
 
-### Plugin Manager
-
-*   [alyxshang/nuwa.nvim](https://github.com/alyxshang/nuwa.nvim) - A light package manager.
-
 ### AI / Diagnostics
 
 *   [coder/claudecode.nvim (⭐3.2k)](https://github.com/coder/claudecode.nvim) - Claude Code integration using the WebSocket-based MCP protocol, with selection and diagnostics context sharing plus inline diffs.
@@ -685,7 +691,6 @@ Collections of awesome neovim plugins.
 
 ### LSP
 
-*   [hasansujon786/nvim-navbuddy (⭐87)](https://github.com/hasansujon786/nvim-navbuddy) - A simple popup display that provides breadcrumbs like navigation feature but in keyboard centric manner, inspired by the `ranger` file manager.
 *   [Zeioth/none-ls-autoload.nvim (⭐27)](https://github.com/Zeioth/none-ls-autoload.nvim) - Auto-load/unload `none-ls` sources installed with `mason`, with support for built-in and external sources.
 *   [Crysthamus/nvim-file-operations (⭐25)](https://github.com/Crysthamus/nvim-file-operations) - Add support for workspace file operations using built-in LSPs.
 
@@ -4727,7 +4732,6 @@ Collections of awesome neovim plugins.
 *   [nvim-neorg/neorg (⭐7.5k)](https://github.com/nvim-neorg/neorg) - Modernity meets insane extensibility. The future of organizing your life.
 *   [nvim-orgmode/orgmode (⭐4k)](https://github.com/nvim-orgmode/orgmode) - Org-mode clone written in Lua.
 *   [jbyuki/venn.nvim (⭐1.2k)](https://github.com/jbyuki/venn.nvim) - Draw ASCII diagrams.
-*   [chrsm/impulse.nvim](https://github.com/chrsm/impulse.nvim) - Read Notion.so notes.
 
 ### Utility / Cursorline
 
@@ -5067,10 +5071,6 @@ Collections of awesome neovim plugins.
 
 ## [May 09 - May 15, 2022](/content/2022/19/README.md)
 
-### Colorscheme / Markdown and LaTeX
-
-*   [chrsm/paramount-ng.nvim](https://github.com/chrsm/paramount-ng.nvim) - ***`[TS][Lua]`*** A dark color scheme written using Lush. Tree-sitter supported.
-
 ### Editing Support / Scrollbar
 
 *   [nvim-treesitter/nvim-treesitter-context (⭐3.2k)](https://github.com/nvim-treesitter/nvim-treesitter-context) - Shows floating hover with the current function/block context.
@@ -5199,7 +5199,7 @@ Collections of awesome neovim plugins.
 
 ### Git / Quickfix
 
-*   [AckslD/nvim-gfold.lua (⭐32)](https://github.com/AckslD/nvim-gfold.lua) - Plugin using [gfold (⭐405)](https://github.com/nickgerace/gfold) to switch repo and have statusline component.
+*   [AckslD/nvim-gfold.lua (⭐32)](https://github.com/AckslD/nvim-gfold.lua) - Plugin using [gfold (⭐404)](https://github.com/nickgerace/gfold) to switch repo and have statusline component.
 
 ## [Feb 21 - Feb 27, 2022](/content/2022/8/README.md)
 

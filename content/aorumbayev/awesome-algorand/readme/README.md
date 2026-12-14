@@ -231,6 +231,7 @@ A curated list of production-grade Algorand tools, Post-Quantum security librari
 *   [Folks Finance](https://folks.finance/) - Leading decentralized capital markets and lending protocol on Algorand.
 *   [Folks Finance JS SDK (⭐42)](https://github.com/Folks-Finance/folks-finance-js-sdk) - Official Folks Finance Algorand Protocol SDK.
 *   [Folks Router (⭐15)](https://github.com/Folks-Finance/folks-router) - Swap aggregation and routing SDK on Algorand by Folks Finance.
+*   [fry.farm](https://fry.farm/) - Algorand DeFi and DePIN platform offering ASA staking, liquidity-pool farming, on-chain vaults, and swap aggregation.
 *   [Haystack](https://hay.app/) - Algorand trading app and router for buying, selling, and swapping ALGO and ASAs.
 *   [Lofty](https://www.lofty.ai/) - Tokenized real estate marketplace built on Algorand.
 *   [Pact](https://www.pact.fi/) - Decentralized Automated Market Maker (AMM) built on Algorand.

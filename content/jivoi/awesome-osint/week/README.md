@@ -6,6 +6,20 @@
 
 [ [Daily](/content/jivoi/awesome-osint/README.md) / Weekly / [Overview](/content/jivoi/awesome-osint/readme/README.md) ]
 
+## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
+
+### Speciality Search Engines
+
+*   [Vulmon Recon](https://recon.vulmon.com/) - External attack surface management that maps an organization's domains, IPs, ports, websites and certificates and flags the CVEs, misconfigurations and expiring certificates attackers find first. Free self-hosted edition available.
+
+### Company Research / GitHub
+
+*   [Hong Kong Corporate Search (86hc.com)](https://www.86hc.com/en/) - Daily-updated search for 3.94M+ live and dissolved Hong Kong corporations (Cap. 622), 8-digit Business Registration Numbers (BRN), 32 statutory regulatory licensing registries (SFC, HKMA, TCSP, MSO), and High Court litigation records.
+
+### Other Tools / GitHub
+
+*   [BasedRecon (⭐18)](https://github.com/iblamemateus/basedrecon) - Modular Ruby OSINT toolkit with 16 modules for individual and corporate recon, network discovery and file metadata forensics, with a visual HUD and a Metasploit-style console.
+
 ## [Dec 14 - Dec 20, 2026](/content/2026/50/README.md)
 
 ### Expert Search / GitHub
@@ -125,7 +139,7 @@
 
 ### Geospatial Research and Mapping Tools / GitHub
 
-*   [Aleph (⭐956)](https://github.com/Belluxx/Aleph) - Download satellite imagery, Street View photos, 3D models, buildings and elevation for any area or point on Earth. No API keys required.
+*   [Aleph (⭐1k)](https://github.com/Belluxx/Aleph) - Download satellite imagery, Street View photos, 3D models, buildings and elevation for any area or point on Earth. No API keys required.
 
 ### Privacy and Encryption Tools / GitHub
 
@@ -185,7 +199,7 @@
 
 ### Google Dorks Tools
 
-*   [DorkEye (⭐165)](https://github.com/xPloits3c/DorkEye) - Automated Google dorking tool that generates thousands of advanced queries per second from a file to find exposed files, thanks to CAPTCHA bypass and ban avoidance. It also tests for vulnerabilities, runs multi-agent analysis, and extracts metadata.
+*   [DorkEye (⭐169)](https://github.com/xPloits3c/DorkEye) - Automated Google dorking tool that generates thousands of advanced queries per second from a file to find exposed files, thanks to CAPTCHA bypass and ban avoidance. It also tests for vulnerabilities, runs multi-agent analysis, and extracts metadata.
 
 ### Speciality Search Engines
 
@@ -193,8 +207,8 @@
 
 ### Social Media Tools / Telegram
 
-*   [Telegram-Archive (⭐260)](https://github.com/GeiserX/Telegram-Archive) - Self-hosted backup of a Telegram account's chats and media that runs on a schedule, keeps edits and deleted messages, and has a local web viewer with search across every chat.
-*   [tg-chat-dump (⭐7)](https://github.com/renkagod/tg-chat-dump) - Archives a whole Telegram group, channel or forum into a searchable SQLite database and per-topic text and JSONL files, at 100k+ messages a minute in Telegram's export mode. Filters by date, author and message type.
+*   [Telegram-Archive (⭐267)](https://github.com/GeiserX/Telegram-Archive) - Self-hosted backup of a Telegram account's chats and media that runs on a schedule, keeps edits and deleted messages, and has a local web viewer with search across every chat.
+*   [tg-chat-dump (⭐13)](https://github.com/renkagod/tg-chat-dump) - Archives a whole Telegram group, channel or forum into a searchable SQLite database and per-topic text and JSONL files, at 100k+ messages a minute in Telegram's export mode. Filters by date, author and message type.
 *   [TGScope](https://tgscope.io/) - Search engine and catalog of 3M+ public Telegram channels by topic, language and size, with per-channel stats and event pages that collect posts mentioning places, companies and people.
 *   [TGScope Channel Creation Date](https://tgscope.io/tools/telegram-channel-creation-date) - Web tool that tells when a Telegram channel or supergroup was created from its username, t.me link or numeric ID.
 *   [Tme-s (⭐2)](https://github.com/axmaier/tme-s) - Reads public Telegram channels through the logged-out t.me/s/ web preview: no API key, no phone number, no account. Keyword filter, JSON output, Python stdlib only.
@@ -2647,7 +2661,7 @@
 
 ### Username Check / GitHub
 
-*   [Sherlock (⭐119k)](https://github.com/sherlock-project/sherlock) - Search for a username in multiple platforms/websites.
+*   [Sherlock (⭐123k)](https://github.com/sherlock-project/sherlock) - Search for a username in multiple platforms/websites.
 
 ### Browsers / GitHub
 

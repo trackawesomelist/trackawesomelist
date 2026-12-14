@@ -6,6 +6,23 @@ A curated list of awesome tools, extensions, and resources for Gemini CLI.
 
 [ [Daily](/content/Piebald-AI/awesome-gemini-cli/README.md) / Weekly / [Overview](/content/Piebald-AI/awesome-gemini-cli/readme/README.md) ]
 
+## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
+
+### Commands & Extensions
+
+*   [The SEO Agent (⭐0)](https://github.com/jeremy665/theseoagent-mcp) - Gemini CLI extension for site audits, keyword research and article drafts through MCP. Requires a paid account and an API key.
+*   [humanizer-omni (⭐3)](https://github.com/AISoltani/humanizer-omni) - Agent Skill (`SKILL.md`) and local stdio MCP server that rewrite AI-sounding text so it reads like a person wrote it, without changing any name, number or citation. Detects the genre (academic, email, social, technical) and 13 languages on its own; the MCP tools score, audit, clean and fact-check text offline with no API key. Python standard library only. MIT. Install: run `python3 install.py` from the release ZIP, which puts the skill in `~/.gemini/skills`; add `--mcp` to register the server in `~/.gemini/settings.json`.
+*   [Rankmaxxing (⭐1)](https://github.com/justrank/seo-geo-rankmaxxing) - SEO and GEO skills: get your business listed, cited and found by search and AI engines.
+*   [Trustabl Agent Reliability Analyzer (⭐94)](https://github.com/trustabl/agent-reliability-analyzer) - Gemini CLI extension (`gemini-extension.json` and `GEMINI.md`) that loads the `trustabl-scan` and `trustabl-enrich` skills, so Gemini scans agent, tool and MCP server code it writes with Trustabl's deterministic static analyzer and offers to apply the fixes. Needs the `trustabl` binary (`brew install trustabl/tap/trustabl`) and its local MCP server (`trustabl mcp`). Apache-2.0. Install: `gemini extensions install https://github.com/trustabl/agent-reliability-analyzer`.
+
+### Development Tools & Utilities
+
+*   [Dogoyoko](https://dogoyoko.com/) - Paid native desktop pet for macOS and Windows that sits on the Dock or taskbar and shows Gemini CLI (and other coding agents) thinking, using tools, and finishing, with a "Done!" bark when the task ends. Closed source, one-time purchase.
+
+### MCP Servers
+
+*   [Crawler](https://gitlab.com/YKupriyanov/Crawler) - Read-only stdio MCP server and CLI that answers a code lookup in one call: a folder map of classes and functions with line numbers, one method with every call site, or an exact line range, instead of a grep plus opening every matching file. Native C++ for macOS 11+ on Apple Silicon, GPLv3. Install with Homebrew, then add `"crawler": { "command": "crawler", "args": ["--mcp"] }` under `mcpServers` in `~/.gemini/settings.json`.
+
 ## [Dec 14 - Dec 20, 2026](/content/2026/50/README.md)
 
 ### Interfaces
@@ -849,7 +866,7 @@ A curated list of awesome tools, extensions, and resources for Gemini CLI.
 
 ### Agent Orchestration & CLI Tools
 
-*   [hcom (⭐678)](https://github.com/aannoo/hcom) - Let AI agents message, watch, and spawn each other across terminals. First-class Gemini CLI support with hooks integration and PTY wrapper. Also works with Claude Code, Codex, and OpenCode.
+*   [hcom (⭐708)](https://github.com/aannoo/hcom) - Let AI agents message, watch, and spawn each other across terminals. First-class Gemini CLI support with hooks integration and PTY wrapper. Also works with Claude Code, Codex, and OpenCode.
 
 ## [Jan 19 - Jan 25, 2026](/content/2026/3/README.md)
 

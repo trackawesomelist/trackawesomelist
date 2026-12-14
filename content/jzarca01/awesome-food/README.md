@@ -2,9 +2,15 @@
 
 A curated list of food related projects on Github
 
-[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/jzarca01/awesome-food/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 jzarca01/awesome-food](https://github.com/jzarca01/awesome-food) · ⭐ 254 · 🏷️ Miscellaneous
+[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/jzarca01/awesome-food/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 jzarca01/awesome-food](https://github.com/jzarca01/awesome-food) · ⭐ 256 · 🏷️ Miscellaneous
 
 [ Daily / [Weekly](/content/jzarca01/awesome-food/week/README.md) / [Overview](/content/jzarca01/awesome-food/readme/README.md) ]
+
+## [Dec 14, 2026](/content/2026/12/14/README.md)
+
+### Food-related projects
+
+*   [delivery-app-photo-specs (⭐0)](https://github.com/codeaustral-oss/delivery-app-photo-specs) - Open CC-BY-4.0 JSON & CSV dataset of menu photo dimensions, aspect ratios, file limits, and AI-image policies across 24 global food delivery platforms.
 
 ## [Dec 08, 2026](/content/2026/12/08/README.md)
 
@@ -46,22 +52,22 @@ A curated list of food related projects on Github
 
 *   [Tandoor Recipes (⭐8.8k)](https://github.com/TandoorRecipes/recipes) - Self-hosted recipe manager with meal planning, shopping lists, and cookbook organization.
 *   [grocy (⭐9.7k)](https://github.com/grocy/grocy) - Web-based self-hosted groceries and household management solution with recipe and meal planning features.
-*   [Nextcloud Cookbook (⭐655)](https://github.com/nextcloud/cookbook) - Recipe management app for the Nextcloud platform.
+*   [Nextcloud Cookbook (⭐656)](https://github.com/nextcloud/cookbook) - Recipe management app for the Nextcloud platform.
 *   [Recipya (⭐414)](https://github.com/reaper47/recipya) - A clean, simple and powerful self-hosted recipe manager.
 *   [Open Food Facts (⭐1.2k)](https://github.com/openfoodfacts/openfoodfacts-server) - A collaborative, free and open database of food products from around the world.
 *   [Veganify (⭐69)](https://github.com/frontendnetwork/veganify) - A web app to scan EAN barcodes and check if a product is vegan-friendly, with a database of over 3 million products.
 
 ### Cookbooks
 
-*   [HowToCook (⭐104k)](https://github.com/Anduin2017/HowToCook) - A programmer's guide to cooking at home with step-by-step recipes (Simplified Chinese).
-*   [the-sourdough-framework (⭐3.6k)](https://github.com/hendricius/the-sourdough-framework) - Open source book dedicated to helping you make the best possible sourdough bread at home.
+*   [HowToCook (⭐105k)](https://github.com/Anduin2017/HowToCook) - A programmer's guide to cooking at home with step-by-step recipes (Simplified Chinese).
+*   [the-sourdough-framework (⭐3.7k)](https://github.com/hendricius/the-sourdough-framework) - Open source book dedicated to helping you make the best possible sourdough bread at home.
 
 ### Plant-Based
 
 *   [vegan\_recipes (⭐48)](https://github.com/rochacbruno/vegan_recipes) - A collection of 100% vegan recipes.
 *   [recipes (⭐48)](https://github.com/hrs/recipes) - Actual food recipes in Markdown. All vegetarian, mostly vegan.
 *   [recipes (⭐34)](https://github.com/mathias/recipes) - A collection of mostly vegan recipes. Creative Commons licensed.
-*   [awesome-veganism (⭐88)](https://github.com/sdassow/awesome-veganism) - A curated list of resources, pointers, and tips related to veganism.
+*   [awesome-veganism (⭐90)](https://github.com/sdassow/awesome-veganism) - A curated list of resources, pointers, and tips related to veganism.
 
 ### Things to read / Forums and chat groups
 
@@ -84,12 +90,12 @@ A curated list of food related projects on Github
 
 ### Food-related projects
 
-*   [RasPiBrew (⭐192)](https://github.com/steve71/RasPiBrew) - Raspberry Pi Temperature Controller for homebrewing and sous vide cooking.
+*   [RasPiBrew (⭐191)](https://github.com/steve71/RasPiBrew) - Raspberry Pi Temperature Controller for homebrewing and sous vide cooking.
 
 ### Cookbooks
 
 *   [El Fuego Viviente Chili Open Sauce (⭐1.7k)](https://github.com/aweijnitz/recipe-el_fuego_viviente) - Fermented Chili "Open Sauce".
-*   [Chowdown (⭐672)](https://github.com/clarklab/chowdown) - A simple, plaintext markdown recipe database for hackers.
+*   [Chowdown (⭐673)](https://github.com/clarklab/chowdown) - A simple, plaintext markdown recipe database for hackers.
 *   [Cooking-Recipes (⭐31)](https://github.com/Donearm/Cooking-Recipes) - Mostly italian recipes.
 *   [bagels (⭐29)](https://github.com/andrewkern/bagels) - open source bagel recipe; let's raise the quality of bagels worldwide !
 
@@ -210,7 +216,7 @@ A curated list of food related projects on Github
 
 ### Cookbooks
 
-*   [the-bread-code (⭐4.1k)](https://github.com/hendricius/the-bread-code) - Learn how to master the art of baking the programmer way.
+*   [the-bread-code (⭐4.2k)](https://github.com/hendricius/the-bread-code) - Learn how to master the art of baking the programmer way.
 *   [1337-Noms-The-Hacker-Cookbook (⭐251)](https://github.com/DEAD10C5/1337-Noms-The-Hacker-Cookbook) - The goal of this repo is to collect recipes for an eclectic mix of dishes from around the hacker community.
 *   [Vegan-chocolate-seduction-cookbook (⭐0)](https://github.com/the-domains/vegan-chocolate-seduction-cookbook) - Several great vegan chocolate recipes.
 
@@ -232,7 +238,7 @@ A curated list of food related projects on Github
 ### Food-related projects
 
 *   [is-vegan (⭐491)](https://github.com/hmontazeri/is-vegan) - Is-Vegan helps you to find out which food ingredients are vegan / non-vegan.
-*   [FoodTrucks (⭐438)](https://github.com/prakhar1989/FoodTrucks) - San Francisco's finger-licking street food now at your fingertips.
+*   [FoodTrucks (⭐439)](https://github.com/prakhar1989/FoodTrucks) - San Francisco's finger-licking street food now at your fingertips.
 *   [Growstuff (⭐477)](https://github.com/Growstuff/growstuff) - Open data project for small-scale food growers.
 *   [myfood-app](https://github.com/MickaelGandecki/myfood-app) - Smart Greenhouse Management.
 

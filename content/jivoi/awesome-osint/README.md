@@ -6,6 +6,20 @@
 
 [ Daily / [Weekly](/content/jivoi/awesome-osint/week/README.md) / [Overview](/content/jivoi/awesome-osint/readme/README.md) ]
 
+## [Dec 14, 2026](/content/2026/12/14/README.md)
+
+### Speciality Search Engines
+
+*   [Vulmon Recon](https://recon.vulmon.com/) - External attack surface management that maps an organization's domains, IPs, ports, websites and certificates and flags the CVEs, misconfigurations and expiring certificates attackers find first. Free self-hosted edition available.
+
+### Company Research / GitHub
+
+*   [Hong Kong Corporate Search (86hc.com)](https://www.86hc.com/en/) - Daily-updated search for 3.94M+ live and dissolved Hong Kong corporations (Cap. 622), 8-digit Business Registration Numbers (BRN), 32 statutory regulatory licensing registries (SFC, HKMA, TCSP, MSO), and High Court litigation records.
+
+### Other Tools / GitHub
+
+*   [BasedRecon (⭐18)](https://github.com/iblamemateus/basedrecon) - Modular Ruby OSINT toolkit with 16 modules for individual and corporate recon, network discovery and file metadata forensics, with a visual HUD and a Metasploit-style console.
+
 ## [Dec 11, 2026](/content/2026/12/11/README.md)
 
 ### Domain and IP Research / GitHub
@@ -149,7 +163,7 @@
 
 ### Geospatial Research and Mapping Tools / GitHub
 
-*   [Aleph (⭐956)](https://github.com/Belluxx/Aleph) - Download satellite imagery, Street View photos, 3D models, buildings and elevation for any area or point on Earth. No API keys required.
+*   [Aleph (⭐1k)](https://github.com/Belluxx/Aleph) - Download satellite imagery, Street View photos, 3D models, buildings and elevation for any area or point on Earth. No API keys required.
 
 ## [Oct 25, 2026](/content/2026/10/25/README.md)
 
@@ -215,13 +229,13 @@
 
 ### Social Media Tools / Telegram
 
-*   [Telegram-Archive (⭐260)](https://github.com/GeiserX/Telegram-Archive) - Self-hosted backup of a Telegram account's chats and media that runs on a schedule, keeps edits and deleted messages, and has a local web viewer with search across every chat.
+*   [Telegram-Archive (⭐267)](https://github.com/GeiserX/Telegram-Archive) - Self-hosted backup of a Telegram account's chats and media that runs on a schedule, keeps edits and deleted messages, and has a local web viewer with search across every chat.
 
 ## [Oct 10, 2026](/content/2026/10/10/README.md)
 
 ### Google Dorks Tools
 
-*   [DorkEye (⭐165)](https://github.com/xPloits3c/DorkEye) - Automated Google dorking tool that generates thousands of advanced queries per second from a file to find exposed files, thanks to CAPTCHA bypass and ban avoidance. It also tests for vulnerabilities, runs multi-agent analysis, and extracts metadata.
+*   [DorkEye (⭐169)](https://github.com/xPloits3c/DorkEye) - Automated Google dorking tool that generates thousands of advanced queries per second from a file to find exposed files, thanks to CAPTCHA bypass and ban avoidance. It also tests for vulnerabilities, runs multi-agent analysis, and extracts metadata.
 
 ### Image Analysis / GitHub
 
@@ -239,7 +253,7 @@
 
 ### Social Media Tools / Telegram
 
-*   [tg-chat-dump (⭐7)](https://github.com/renkagod/tg-chat-dump) - Archives a whole Telegram group, channel or forum into a searchable SQLite database and per-topic text and JSONL files, at 100k+ messages a minute in Telegram's export mode. Filters by date, author and message type.
+*   [tg-chat-dump (⭐13)](https://github.com/renkagod/tg-chat-dump) - Archives a whole Telegram group, channel or forum into a searchable SQLite database and per-topic text and JSONL files, at 100k+ messages a minute in Telegram's export mode. Filters by date, author and message type.
 
 ## [Oct 06, 2026](/content/2026/10/06/README.md)
 
@@ -2790,7 +2804,7 @@
 
 ### Username Check / GitHub
 
-*   [Sherlock (⭐119k)](https://github.com/sherlock-project/sherlock) - Search for a username in multiple platforms/websites.
+*   [Sherlock (⭐123k)](https://github.com/sherlock-project/sherlock) - Search for a username in multiple platforms/websites.
 
 ## [Oct 09, 2020](/content/2020/10/09/README.md)
 

@@ -2,7 +2,7 @@
 
 A curated list of food related projects on Github
 
-[🏠 Home](/README.md) · [🔥 Feed](https://www.trackawesomelist.com/jzarca01/awesome-food/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 jzarca01/awesome-food](https://github.com/jzarca01/awesome-food) · ⭐ 254 · 🏷️ Miscellaneous
+[🏠 Home](/README.md) · [🔥 Feed](https://www.trackawesomelist.com/jzarca01/awesome-food/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 jzarca01/awesome-food](https://github.com/jzarca01/awesome-food) · ⭐ 256 · 🏷️ Miscellaneous
 
 [ [Daily](/content/jzarca01/awesome-food/README.md) / [Weekly](/content/jzarca01/awesome-food/week/README.md) / Overview ]
 
@@ -34,7 +34,7 @@ A curated list of food related projects on Github
 ## Food-related projects
 
 *   [is-vegan (⭐491)](https://github.com/hmontazeri/is-vegan) - Is-Vegan helps you to find out which food ingredients are vegan / non-vegan.
-*   [FoodTrucks (⭐438)](https://github.com/prakhar1989/FoodTrucks) - San Francisco's finger-licking street food now at your fingertips.
+*   [FoodTrucks (⭐439)](https://github.com/prakhar1989/FoodTrucks) - San Francisco's finger-licking street food now at your fingertips.
 *   [Growstuff (⭐477)](https://github.com/Growstuff/growstuff) - Open data project for small-scale food growers.
 *   [myfood-app](https://github.com/MickaelGandecki/myfood-app) - Smart Greenhouse Management.
 *   [dominosjp (⭐15)](https://github.com/inket/dominosjp) - Domino's Pizza Japan CLI.
@@ -53,23 +53,24 @@ A curated list of food related projects on Github
 *   [Tandoor Recipes (⭐8.8k)](https://github.com/TandoorRecipes/recipes) - Self-hosted recipe manager with meal planning, shopping lists, and cookbook organization.
 *   [grocy (⭐9.7k)](https://github.com/grocy/grocy) - Web-based self-hosted groceries and household management solution with recipe and meal planning features.
 *   [Usuals (⭐4)](https://github.com/vitofico/usuals) - Offline Android shopping list that remembers quantities from past trips and supports shared lists through an optional self-hosted server.
-*   [Nextcloud Cookbook (⭐655)](https://github.com/nextcloud/cookbook) - Recipe management app for the Nextcloud platform.
+*   [Nextcloud Cookbook (⭐656)](https://github.com/nextcloud/cookbook) - Recipe management app for the Nextcloud platform.
 *   [Recipya (⭐414)](https://github.com/reaper47/recipya) - A clean, simple and powerful self-hosted recipe manager.
 *   [Open Food Facts (⭐1.2k)](https://github.com/openfoodfacts/openfoodfacts-server) - A collaborative, free and open database of food products from around the world.
 *   [ShrinkWatch EU (⭐1)](https://github.com/emirmrkaljevic/shrinkwatch-eu) - Firefox extension that shows the price per kg or litre on EU grocery shops and warns when a pack shrinks for the same price.
 *   [Cheese Database](https://cheese-database.com) - Cheese reference encyclopedia by name, milk type, style, and country.
 *   [Pasta Database](https://pastadatabase.com) - Pasta shapes with dimensions, cook times, sauce pairings, and substitutes.
 *   [Veganify (⭐69)](https://github.com/frontendnetwork/veganify) - A web app to scan EAN barcodes and check if a product is vegan-friendly, with a database of over 3 million products.
-*   [RasPiBrew (⭐192)](https://github.com/steve71/RasPiBrew) - Raspberry Pi Temperature Controller for homebrewing and sous vide cooking.
+*   [RasPiBrew (⭐191)](https://github.com/steve71/RasPiBrew) - Raspberry Pi Temperature Controller for homebrewing and sous vide cooking.
 *   [Cooklang](https://cooklang.org) - Cooklang is a simple text format for recipes that both cooks and computers understand. Get shopping lists, scaling and timers — from plain files you own forever.
 *   [Recall Kitchen](https://recallkitchen.com/) - Free web app to search government recall notices (CPSC, FDA, USDA FSIS, NHTSA, Health Canada) by keyword, UPC, product name, make and model, or photo (beta), and save what you own to see new matches.
 *   [DoughPlan (⭐0)](https://github.com/SaschaHeyer/doughplan) - Bake-day planning engine for sourdough & micro bakeries: scales baker's-percentage formulas, builds a time-reversed bake schedule, and aggregates a shopping list. Zero-dependency Node library + CLI.
 *   [Gram](https://gram-lang.org/) - An open-source plain-text recipe language for developers who cook. Get baker's percentages, reusable base recipes, scaling, and backward-scheduled cooking plans. All compiled offline.
+*   [delivery-app-photo-specs (⭐0)](https://github.com/codeaustral-oss/delivery-app-photo-specs) - Open CC-BY-4.0 JSON & CSV dataset of menu photo dimensions, aspect ratios, file limits, and AI-image policies across 24 global food delivery platforms.
 
 ## Cookbooks
 
 *   [tasty-cooking (⭐9)](https://github.com/douvy/tasty-cooking) - A collection of high-quality and easy-to-follow recipes with best-in-class minimalist responsive design, focused on speed, accessibility, and visual appeal.
-*   [the-bread-code (⭐4.1k)](https://github.com/hendricius/the-bread-code) - Learn how to master the art of baking the programmer way.
+*   [the-bread-code (⭐4.2k)](https://github.com/hendricius/the-bread-code) - Learn how to master the art of baking the programmer way.
 *   [1337-Noms-The-Hacker-Cookbook (⭐251)](https://github.com/DEAD10C5/1337-Noms-The-Hacker-Cookbook) - The goal of this repo is to collect recipes for an eclectic mix of dishes from around the hacker community.
 *   [Vegan-chocolate-seduction-cookbook (⭐0)](https://github.com/the-domains/vegan-chocolate-seduction-cookbook) - Several great vegan chocolate recipes.
 *   [food-recipes (⭐59)](https://github.com/obfuscurity/food-recipes) - Honest-to-goodness "real food" recipes.
@@ -81,11 +82,11 @@ A curated list of food related projects on Github
 *   [lactofermentation (⭐5)](https://github.com/tirimia/lactofermentation) - Experiments with wild lactobacillus.
 *   [bread (⭐61)](https://github.com/dgryski/bread) - Notes on bread baking.
 *   [El Fuego Viviente Chili Open Sauce (⭐1.7k)](https://github.com/aweijnitz/recipe-el_fuego_viviente) - Fermented Chili "Open Sauce".
-*   [Chowdown (⭐672)](https://github.com/clarklab/chowdown) - A simple, plaintext markdown recipe database for hackers.
+*   [Chowdown (⭐673)](https://github.com/clarklab/chowdown) - A simple, plaintext markdown recipe database for hackers.
 *   [Cooking-Recipes (⭐31)](https://github.com/Donearm/Cooking-Recipes) - Mostly italian recipes.
 *   [bagels (⭐29)](https://github.com/andrewkern/bagels) - open source bagel recipe; let's raise the quality of bagels worldwide !
-*   [HowToCook (⭐104k)](https://github.com/Anduin2017/HowToCook) - A programmer's guide to cooking at home with step-by-step recipes (Simplified Chinese).
-*   [the-sourdough-framework (⭐3.6k)](https://github.com/hendricius/the-sourdough-framework) - Open source book dedicated to helping you make the best possible sourdough bread at home.
+*   [HowToCook (⭐105k)](https://github.com/Anduin2017/HowToCook) - A programmer's guide to cooking at home with step-by-step recipes (Simplified Chinese).
+*   [the-sourdough-framework (⭐3.7k)](https://github.com/hendricius/the-sourdough-framework) - Open source book dedicated to helping you make the best possible sourdough bread at home.
 *   [OneTapRecipes](https://onetaprecipes.com/) - Visual recipe card website with 20,000+ tested recipes across 20 categories — browse by ingredient, cuisine, and dietary need.
 
 ## Plant-Based
@@ -93,7 +94,7 @@ A curated list of food related projects on Github
 *   [vegan\_recipes (⭐48)](https://github.com/rochacbruno/vegan_recipes) - A collection of 100% vegan recipes.
 *   [recipes (⭐48)](https://github.com/hrs/recipes) - Actual food recipes in Markdown. All vegetarian, mostly vegan.
 *   [recipes (⭐34)](https://github.com/mathias/recipes) - A collection of mostly vegan recipes. Creative Commons licensed.
-*   [awesome-veganism (⭐88)](https://github.com/sdassow/awesome-veganism) - A curated list of resources, pointers, and tips related to veganism.
+*   [awesome-veganism (⭐90)](https://github.com/sdassow/awesome-veganism) - A curated list of resources, pointers, and tips related to veganism.
 
 ## Addresses
 

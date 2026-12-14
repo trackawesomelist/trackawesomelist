@@ -6,6 +6,12 @@
 
 [ [Daily](/content/aorumbayev/awesome-algorand/README.md) / Weekly / [Overview](/content/aorumbayev/awesome-algorand/readme/README.md) ]
 
+## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
+
+### DeFi & Ecosystem Applications / DeFi & Real-World Assets
+
+*   [fry.farm](https://fry.farm/) - Algorand DeFi and DePIN platform offering ASA staking, liquidity-pool farming, on-chain vaults, and swap aggregation.
+
 ## [Dec 14 - Dec 20, 2026](/content/2026/50/README.md)
 
 ### Core Resources / Official Resources

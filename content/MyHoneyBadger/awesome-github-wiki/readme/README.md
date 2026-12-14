@@ -2,7 +2,7 @@
 
 :neckbeard: Awesome list GitHub Wikis
 
-[🏠 Home](/README.md) · [🔥 Feed](https://www.trackawesomelist.com/MyHoneyBadger/awesome-github-wiki/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 MyHoneyBadger/awesome-github-wiki](https://github.com/MyHoneyBadger/awesome-github-wiki) · ⭐ 502 · 🏷️ Miscellaneous
+[🏠 Home](/README.md) · [🔥 Feed](https://www.trackawesomelist.com/MyHoneyBadger/awesome-github-wiki/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 MyHoneyBadger/awesome-github-wiki](https://github.com/MyHoneyBadger/awesome-github-wiki) · ⭐ 504 · 🏷️ Miscellaneous
 
 [ [Daily](/content/MyHoneyBadger/awesome-github-wiki/README.md) / [Weekly](/content/MyHoneyBadger/awesome-github-wiki/week/README.md) / Overview ]
 
@@ -26,17 +26,17 @@ Every repository on [GitHub.com](https://github.com/) comes equipped with a sect
 Wiki should be detail, up to date and well structured. It should be easy to find required information and navigate through the pages. Use rich possibilities of Markdown in Wiki formatting. Wiki doesn't fully repeat information which is already presented at README. The following list of examples represents mentioned good practices:
 
 *   [Netflix/Hystrix (⭐24k)](https://github.com/Netflix/Hystrix/wiki)
-*   [AWS/aws-parallelcluster (⭐886)](https://github.com/aws/aws-parallelcluster/wiki)
+*   [AWS/aws-parallelcluster (⭐885)](https://github.com/aws/aws-parallelcluster/wiki)
 *   [facebook/hhvm (⭐19k)](https://github.com/facebook/hhvm/wiki)
 *   [thinkaurelius/titan (⭐5.2k)](https://github.com/thinkaurelius/titan/wiki)
 *   [guard/guard (⭐6.4k)](https://github.com/guard/guard/wiki/Guard-2.10.3-exits-when-Guardfile-is-changed)
 *   [apple/foundationdb (⭐17k)](https://github.com/apple/foundationdb/wiki)
 *   [google/guava (⭐52k)](https://github.com/google/guava/wiki)
-*   [hyperledger-cacti/cacti (⭐413)](https://github.com/hyperledger-cacti/cacti/wiki)
+*   [hyperledger-cacti/cacti (⭐414)](https://github.com/hyperledger-cacti/cacti/wiki)
 *   [uber/NullAway (⭐4.1k)](https://github.com/uber/NullAway/wiki)
 *   [internetarchive/openlibrary (⭐7k)](https://github.com/internetarchive/openlibrary/wiki)
 *   [JustArchiNET/ArchiSteamFarm (⭐14k)](https://github.com/JustArchiNET/ArchiSteamFarm/wiki)
-*   [GyulyVGC/sniffnet (⭐43k)](https://github.com/GyulyVGC/sniffnet/wiki)
+*   [GyulyVGC/sniffnet (⭐44k)](https://github.com/GyulyVGC/sniffnet/wiki)
 *   [Isthimius/Gondwana (⭐21)](https://github.com/Isthimius/Gondwana/wiki)
 
 ## Useful links with tips & tricks
@@ -58,6 +58,7 @@ Wiki should be detail, up to date and well structured. It should be easy to find
 *   [How to Use GitHub as a Wiki: Examples & Templates](https://almanac.io/blog/github-wiki-examples-templates)
 *   [GitHub Wiki Action. Keep your dev docs in sync with your code](https://github.com/marketplace/actions/github-wiki-action)
 *   [GitHub repository on documenting REST APIs for the GitHub wiki (⭐13)](https://github.com/binkley/wiki-docs)
+*   [GitHub Wiki AI Agent: How It Works and Use Cases](https://www.getguru.com/reference/github-wiki-ai-agent)
 
 ## Useful Stack Overflow questions & answers
 
@@ -85,7 +86,7 @@ Wiki should be detail, up to date and well structured. It should be easy to find
 
 *   [CodeWiki (Google)](https://codewiki.google/)
 *   [DeepWiki](https://docs.devin.ai/work-with-devin/deepwiki)
-*   [RepoWiki (⭐312)](https://github.com/he-yufeng/RepoWiki)
+*   [RepoWiki (⭐323)](https://github.com/he-yufeng/RepoWiki)
 *   [LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)
 *   [Github Wiki Generator (⭐13)](https://github.com/Satttoshi/github-wiki-generator)
 *   [OpenDeepWiki (⭐3.7k)](https://github.com/AIDotNet/OpenDeepWiki)

@@ -2,9 +2,15 @@
 
 :neckbeard: Awesome list GitHub Wikis
 
-[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/MyHoneyBadger/awesome-github-wiki/week/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 MyHoneyBadger/awesome-github-wiki](https://github.com/MyHoneyBadger/awesome-github-wiki) · ⭐ 502 · 🏷️ Miscellaneous
+[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/MyHoneyBadger/awesome-github-wiki/week/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 MyHoneyBadger/awesome-github-wiki](https://github.com/MyHoneyBadger/awesome-github-wiki) · ⭐ 504 · 🏷️ Miscellaneous
 
 [ [Daily](/content/MyHoneyBadger/awesome-github-wiki/README.md) / Weekly / [Overview](/content/MyHoneyBadger/awesome-github-wiki/readme/README.md) ]
+
+## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
+
+### Useful links with tips & tricks
+
+*   [GitHub Wiki AI Agent: How It Works and Use Cases](https://www.getguru.com/reference/github-wiki-ai-agent)
 
 ## [Nov 30 - Dec 06, 2026](/content/2026/48/README.md)
 
@@ -30,7 +36,7 @@
 
 *   [CodeWiki (Google)](https://codewiki.google/)
 *   [DeepWiki](https://docs.devin.ai/work-with-devin/deepwiki)
-*   [RepoWiki (⭐312)](https://github.com/he-yufeng/RepoWiki)
+*   [RepoWiki (⭐323)](https://github.com/he-yufeng/RepoWiki)
 *   [LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f)
 *   [Github Wiki Generator (⭐13)](https://github.com/Satttoshi/github-wiki-generator)
 *   [OpenDeepWiki (⭐3.7k)](https://github.com/AIDotNet/OpenDeepWiki)
@@ -39,13 +45,13 @@
 
 ### Examples
 
-*   [hyperledger-cacti/cacti (⭐413)](https://github.com/hyperledger-cacti/cacti/wiki)
+*   [hyperledger-cacti/cacti (⭐414)](https://github.com/hyperledger-cacti/cacti/wiki)
 
 ## [Feb 09 - Feb 15, 2026](/content/2026/6/README.md)
 
 ### Examples
 
-*   [GyulyVGC/sniffnet (⭐43k)](https://github.com/GyulyVGC/sniffnet/wiki)
+*   [GyulyVGC/sniffnet (⭐44k)](https://github.com/GyulyVGC/sniffnet/wiki)
 
 ### Useful links with tips & tricks
 
@@ -55,7 +61,7 @@
 
 ### Examples
 
-*   [AWS/aws-parallelcluster (⭐886)](https://github.com/aws/aws-parallelcluster/wiki)
+*   [AWS/aws-parallelcluster (⭐885)](https://github.com/aws/aws-parallelcluster/wiki)
 
 ## [Apr 28 - May 04, 2025](/content/2025/17/README.md)
 

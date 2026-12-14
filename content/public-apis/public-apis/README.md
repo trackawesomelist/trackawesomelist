@@ -6,6 +6,434 @@ A collective list of free APIs
 
 [ Daily / [Weekly](/content/public-apis/public-apis/week/README.md) / [Overview](/content/public-apis/public-apis/readme/README.md) ]
 
+## [Dec 14, 2026](/content/2026/12/14/README.md)
+
+### APILayer APIs
+
+- Name: [VoltPlan](https://voltplan.app/wiring-diagram-mcp)
+
+  Description: 12V/24V/48V wiring diagrams and wire, fuse, battery, solar, inverter sizing for campers and boats
+
+  Auth: No
+
+  Transport: `stdio`, `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/io.github.YUZU-Hub/wiring-diagram-mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.YUZU-Hub/wiring-diagram-mcp) · [npm](https://www.npmjs.com/package/wiring-diagram-mcp)
+
+
+
+### Animals
+
+- API: [Dog Image](https://dogimage.dev/docs)
+
+  Description: AI-generated images of nearly 300 dog breeds in the same nine views, free previews without a key
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Calendar
+
+- API: [PublicHolidaysEU](https://www.publicholidayseu.com/sources#api)
+
+  Description: Public holidays for 27 European countries, 2025-2028, from primary government sources
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [US Holiday Reference](https://api.usefulgoodsco.com/)
+
+  Description: US federal holidays, observances, and daylight saving dates as free JSON
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Development
+
+- API: [Common Crawl](https://index.commoncrawl.org/)
+
+  Description: Query petabytes of web crawl data by URL across monthly crawl indexes
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [JSON Diff](https://jsondiff.tools/json-diff/#json-diff-api)
+
+  Description: Compare two JSON documents semantically, ignoring key order and formatting
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [Project Noosphere](https://projectnoosphere.org/api-docs)
+
+  Description: Open CC0 commons of fixes for software problems, each with reports of whether it worked
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+- API: [SearchApi](https://www.searchapi.io/docs/google)
+
+  Description: Google, Bing, YouTube, Amazon and Google Maps search results as structured JSON
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [Some Systems Operational](https://somesystemsoperational.com/api)
+
+  Description: Live status and open incidents for 250+ internet services, read from their official status pages
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Dictionaries
+
+- API: [Open Dictionary](https://opendictionary.dev/docs/)
+
+  Description: English definitions, IPA, audio, etymologies and translations from Wiktionary
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Email
+
+- API: [BounceLayer](https://bouncelayer.com/docs)
+
+  Description: Verify emails with a plain-English reason: invalid, disposable, role-based, catch-all
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Finance
+
+- API: [Narwhal](https://narwhalapi.com/docs)
+
+  Description: Sourced figures across economics, markets, companies and calendars, over REST and MCP
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
+
+- API: [PipAtlas](https://pipatlas.com/api-docs)
+
+  Description: Forex economic calendar JSON from the ForexFactory feed: time, currency, impact, forecast, previous
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Food & Drink
+
+- API: [WhatMoved](https://api.whatmoved.co.uk/docs)
+
+  Description: Daily changes to UK food businesses and hygiene ratings: openings, takeovers, closures
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+
+### Games & Comics
+
+- API: [HytaleONE](https://hytale.one/developers)
+
+  Description: Hytale server search, live player counts and uptime history
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [MC-Status](https://www.mc-status.com/en/api-docs)
+
+  Description: Live Minecraft Java & Bedrock server status, players, MOTD, latency and 30-day uptime
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [NewMinecraftServers](https://newminecraftservers.net/minecraft-api)
+
+  Description: Minecraft server directory: search, address lookup, player-count history and service status
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [Zenless Zone Zero Codes](https://zenlesscodes.com/about/#api)
+
+  Description: Active and expired Zenless Zone Zero redemption codes with rewards and dates
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Geocoding
+
+- API: [WhatIsMyIPer](https://whatismyiper.com/api)
+
+  Description: IP geolocation, ASN, Tor/VPN/iCloud Private Relay checks, each field with its source and date
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Jobs
+
+- API: [SkillzDunya (⭐0)](https://github.com/Skillzdunya/jobs-api)
+
+  Description: Government and private jobs in Pakistan with BPS grade, age limit, qualification and last date
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Machine Learning
+
+- API: [ParalonCloud GPU Prices](https://paraloncloud.com/resources/free-gpu-price-api)
+
+  Description: Live GPU rental prices per machine and per GPU, on-demand or spot, in stock or not, every 30 s
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [Voicedex](https://voicedex.dev/docs)
+
+  Description: Speech-to-text and text-to-speech models from 120+ providers: prices, languages and shutdown dates
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### News
+
+- API: [Monitor the Situation](https://monitor-the-situation.com/developers)
+
+  Description: Live world events geolocated from news, agencies and X posts, with severity and sources
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Open Data
+
+- API: [BatchData](https://developer.batchdata.com)
+
+  Description: Property, owner and skip-trace data for 169 million+ U.S. parcels; free sandbox API key
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
+
+- API: [RateDeed City Home Facts](https://www.ratedeed.com/developers/city-data)
+
+  Description: Housing age, heating, climate, trade wages, licensing and permit offices for 724 US cities
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Personality
+
+- API: [Sagius Philosophy Quotes](https://sagius.app/developers)
+
+  Description: Philosophy quotes in 5 languages with quote of the day, misattributions filtered
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Phone
+
+- API: [prefixkit Phone Lookup](https://prefixkit.com/api-docs/)
+
+  Description: Country, number type, operator and region for any phone number from world numbering plans
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Photography
+
+- API: [Profile Photo Specs](https://narkis.ai/developers)
+
+  Description: Profile picture sizes, file limits and formats for 28 platforms and passports, with sources
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [Upscale Media](https://www.upscale-media.ai/api-docs)
+
+  Description: Upscale photos and images up to 4x, rebuilding detail instead of stretching pixels
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+
+### Security
+
+- API: [Fencer Intel](https://intel.fencer.dev/docs)
+
+  Description: Free merged CVE, GHSA and OSV feed, with RSS, JSON, and a lockfile or SBOM check
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Test Data
+
+- API: [Narkis Avatars](https://narkis.ai/developers/avatars)
+
+  Description: Seedable placeholder avatars: realistic AI faces of people who don't exist, any size
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Vehicle
+
+- API: [RevvedUpCars](https://revvedupcars.com/developers)
+
+  Description: Monthly cost to own 440+ new US cars: loan, insurance, maintenance and fuel, ranked
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Weather
+
+- API: [Nimbo Weather](https://nimboweather.com/api)
+
+  Description: Minute-by-minute rain nowcast for Europe, next 3 hours at 2 km
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
 ## [Dec 12, 2026](/content/2026/12/12/README.md)
 
 ### APILayer APIs
@@ -4815,7 +5243,7 @@ A collective list of free APIs
   CORS: Yes
 
 
-- API: [Buku Indonesia (⭐2)](https://github.com/khrlanamm/buku-indonesia#api)
+- API: [Buku Indonesia (⭐3)](https://github.com/khrlanamm/buku-indonesia#api)
 
   Description: Open data for Indonesian books by ISBN, author, and category
 
@@ -7304,7 +7732,7 @@ A collective list of free APIs
 
 ### APILayer APIs
 
-- Name: [crawlbrulee (⭐1)](https://github.com/crawlbrulee/crawlbrulee-mcp)
+- Name: [crawlbrulee (⭐3)](https://github.com/crawlbrulee/crawlbrulee-mcp)
 
   Description: EU-native web scraping for AI agents & developers: turn any page into markdown, screenshots and more
 
@@ -9628,7 +10056,7 @@ A collective list of free APIs
   Install: [Glama](https://glama.ai/mcp/servers/TheHiddenPandaDev/catastro_gps_mcp)
 
 
-- Name: [Edgepedia (⭐3)](https://github.com/EdgePlat/edgepedia-mcp)
+- Name: [Edgepedia (⭐4)](https://github.com/EdgePlat/edgepedia-mcp)
 
   Description: Search and read Edgepedia, a free and growing encyclopedia with citations
 
