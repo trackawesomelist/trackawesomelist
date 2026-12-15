@@ -6,6 +6,16 @@ A curated list of Polars talks, tools, examples & articles. Contributions welcom
 
 [ [Daily](/content/ddotta/awesome-polars/README.md) / Weekly / [Overview](/content/ddotta/awesome-polars/readme/README.md) ]
 
+## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
+
+### Polars plugins / Image / Computer Vision
+
+*   [polars-cv (⭐1)](https://github.com/heshamdar/polars-cv) - Polars plugin for image processing as expressions: decode, resize, filter and analyse images in a DataFrame column, lazily and in parallel, in Rust, by [@heshamdar](https://github.com/heshamdar).
+
+### Tools Built with Polars / Miscellaneous
+
+*   [datui (⭐140)](https://github.com/derekwisong/datui) - Explore, filter, and chart Polars DataFrames and LazyFrames interactively in the terminal with `datui.view(frame)`.
+
 ## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
 
 ### Official documentation
@@ -14,7 +24,7 @@ A curated list of Polars talks, tools, examples & articles. Contributions welcom
 
 ### Polars plugins / Data Manipulation
 
-*   [freshdata (⭐6)](https://github.com/FreshCode-Org/freshdata) - Writes a reviewable cleaning plan (impute, clip, dedupe, rename) and applies it to a Polars LazyFrame as native expressions, without collecting, by [@JohnnyWilson16](https://github.com/JohnnyWilson16).
+*   [freshdata (⭐6)](https://github.com/FreshCode-Org/freshdata) - Writes a reviewable cleaning plan (impute, clip, dedupe, rename) through a `lf.freshdata` namespace and applies it to a Polars LazyFrame as native expressions, without collecting, by [@JohnnyWilson16](https://github.com/JohnnyWilson16).
 
 ## [Nov 30 - Dec 06, 2026](/content/2026/48/README.md)
 
@@ -35,7 +45,7 @@ A curated list of Polars talks, tools, examples & articles. Contributions welcom
 
 ### Polars plugins / Finance
 
-*   [fin-primitives (⭐18)](https://github.com/Mattbusel/fin-primitives) - Trading indicators from a Rust core with a `pl.col(...).fp` expression namespace (SMA, EMA, RSI, MACD, works per group with `.over()`) and a `df.fp` DataFrame namespace (ATR, MACD, Bollinger Bands) by [@Mattbusel](https://github.com/Mattbusel).
+*   [fin-primitives (⭐19)](https://github.com/Mattbusel/fin-primitives) - Trading indicators from a Rust core with a `pl.col(...).fp` expression namespace (SMA, EMA, RSI, MACD, works per group with `.over()`) and a `df.fp` DataFrame namespace (ATR, MACD, Bollinger Bands) by [@Mattbusel](https://github.com/Mattbusel).
 
 ## [Nov 09 - Nov 15, 2026](/content/2026/45/README.md)
 
@@ -103,7 +113,7 @@ A curated list of Polars talks, tools, examples & articles. Contributions welcom
 
 ### Tools Built with Polars / Miscellaneous
 
-*   [Ciaren (⭐37)](https://github.com/ciaren-labs/Ciaren) - A local-first visual ETL and ML workflow builder with optional AI-assisted flow creation and standalone Polars or lazy Polars export, by [@ciaren-labs](https://github.com/ciaren-labs).
+*   [Ciaren (⭐38)](https://github.com/ciaren-labs/Ciaren) - A local-first visual ETL and ML workflow builder with optional AI-assisted flow creation and standalone Polars or lazy Polars export, by [@ciaren-labs](https://github.com/ciaren-labs).
 
 ## [Sep 21 - Sep 27, 2026](/content/2026/38/README.md)
 
@@ -329,7 +339,7 @@ A curated list of Polars talks, tools, examples & articles. Contributions welcom
 
 ### Polars plugins / Miscellaneous
 
-*   [polars-bio](http://biodatageeks.org/polars-bio/) - [Polars plugin (⭐212)](https://github.com/biodatageeks/polars-bio) for large-scale genomic analyses which is easy to use and considerably faster and more scalable than existing alternatives by [@biodatageeks](https://github.com/biodatageeks).
+*   [polars-bio](http://biodatageeks.org/polars-bio/) - [Polars plugin (⭐214)](https://github.com/biodatageeks/polars-bio) for large-scale genomic analyses which is easy to use and considerably faster and more scalable than existing alternatives by [@biodatageeks](https://github.com/biodatageeks).
 
 ## [Dec 01 - Dec 07, 2025](/content/2025/48/README.md)
 
@@ -777,7 +787,7 @@ A curated list of Polars talks, tools, examples & articles. Contributions welcom
 
 ### Polars plugins / Machine Learning & Data Science
 
-*   [polars-candle (⭐31)](https://github.com/wdoppenberg/polars-candle) - Polars plugin for running [candle (⭐21k)](https://github.com/huggingface/candle) ML models on Polars DataFrames by [@wdoppenberg](https://github.com/wdoppenberg).
+*   [polars-candle (⭐31)](https://github.com/wdoppenberg/polars-candle) - Polars plugin for running [candle (⭐22k)](https://github.com/huggingface/candle) ML models on Polars DataFrames by [@wdoppenberg](https://github.com/wdoppenberg).
 
 ### Blog posts / Miscellaneous
 

@@ -6,6 +6,24 @@
 
 [ Daily / [Weekly](/content/aorumbayev/awesome-algorand/week/README.md) / [Overview](/content/aorumbayev/awesome-algorand/readme/README.md) ]
 
+## [Dec 15, 2026](/content/2026/12/15/README.md)
+
+### AI & Agentic Infrastructure / Auditing & Formal Verification
+
+*   [VibeKit (⭐27)](https://github.com/initlabsai/vibekit) - CLI and MCP server giving AI coding assistants the skills and tools to build on Algorand.
+
+### Development & Tools / Smart Contract Languages & Frameworks
+
+*   [TEALScript (⭐53)](https://github.com/algorandfoundation/TEALScript) - TypeScript-based smart contract compiler for Algorand.
+
+### Development & Tools / Official & Community SDKs
+
+*   [algonaut (⭐71)](https://github.com/manuelmauro/algonaut) - Community Rust SDK for Algorand.
+
+### Wallets, Explorers & Identity / Wallets & Authentication
+
+*   [Pera Wallet](https://perawallet.app/) - Open-source, community-driven Algorand wallet for mobile and web with post-quantum Falcon account support ([GitHub](https://github.com/perawallet)).
+
 ## [Dec 14, 2026](/content/2026/12/14/README.md)
 
 ### DeFi & Ecosystem Applications / DeFi & Real-World Assets
@@ -32,7 +50,7 @@
 ### Post-Quantum Cryptography & Security / Post-Quantum Protocol & Libraries
 
 *   [Algorand Post-Quantum Track Record](https://algorand.co/post-quantum-track-record-algorand) - Overview of Algorand's post-quantum security roadmap, State Proofs, and enterprise quantum-safe infrastructure.
-*   [falcon (⭐51)](https://github.com/algorand/falcon) - Official Go implementation of the NIST-selected Falcon post-quantum signature scheme used by Algorand.
+*   [falcon (⭐51)](https://github.com/algorand/falcon) - Official C implementation (with Go bindings) of the NIST-selected Falcon post-quantum signature scheme used by Algorand.
 *   [falcon-py (⭐1)](https://github.com/algorandfoundation/falcon-py) - Python bindings for Algorand Falcon-1024 post-quantum signatures.
 *   [falcon-ts-wasm (⭐2)](https://github.com/algorandfoundation/falcon-ts-wasm) - TypeScript and WebAssembly library for Falcon-1024 post-quantum signing in browsers and Node.js.
 *   [Post-Quantum Accounts Guide](https://dev.algorand.co/concepts/accounts/post-quantum/) - Official developer documentation for native Falcon-1024 post-quantum accounts on Algorand.
@@ -45,15 +63,11 @@
 *   [xchain-accounts (⭐18)](https://github.com/algorandfoundation/xchain-accounts) - EVM account abstraction on Algorand via ECDSA signature verification.
 *   [xHD-Wallet-API-ts (⭐6)](https://github.com/algorandfoundation/xHD-Wallet-API-ts) - TypeScript implementation of BIP32-Ed25519 hierarchical deterministic keys for ARC-52.
 
-### Post-Quantum Cryptography & Security / Auditing & Formal Verification
-
-*   [Vantage Point Security](https://www.vpsec.io/) - Smart contract, wallet, and penetration testing audits for the Algorand ecosystem ([published reports (⭐3)](https://github.com/vantagepointreports/releases)).
-
 ### AI & Agentic Infrastructure / Auditing & Formal Verification
 
 *   [AC2 (⭐21)](https://github.com/algorandfoundation/ac2) - Agentic Communication and Control Protocol by the Algorand Foundation for user-controlled AI agent authorization and signing boundaries.
 *   [algorand-agent-skills (⭐34)](https://github.com/algorandfoundation/algorand-agent-skills) - Canonical collection of Agent Skills for AI-assisted development on Algorand.
-*   [presign-guard-wallet](https://www.npmjs.com/package/presign-guard-wallet) - AI agent wallet with spending limits and pre-sign risk checks for x402 USDC payments on Algorand.
+*   [presign-guard-wallet](https://www.npmjs.com/package/presign-guard-wallet) - Multi-chain AI agent wallet (Algorand, EVM, Solana) with spending limits and pre-sign risk checks for x402 payments.
 *   [WAD-26-x402-demo (⭐8)](https://github.com/algorandfoundation/WAD-26-x402-demo) - Reference x402-gated API demo with React client, Express merchant server, and custom Algorand facilitator.
 *   [x402 on Algorand](https://x402-doctor.fizzl.eu/algorand) - Daily-checked status index of x402 endpoints accepting USDC on Algorand with seller and per-call pricing.
 *   [x402-demo (⭐14)](https://github.com/algorandfoundation/x402-demo) - Official Algorand Foundation reference implementation of the x402 payment protocol on Algorand.
@@ -145,7 +159,7 @@
 
 ### AI & Agentic Infrastructure / Auditing & Formal Verification
 
-*   [OnchainPulse ASA Safety Scanner](https://onchainpulse.theaslangroupllc.com) - Automated ASA token-safety scanner returning CLEAR/CAUTION/AVOID verdicts per call via x402 in Algorand USDC.
+*   [OnchainPulse ASA Safety Scanner](https://onchainpulse.theaslangroupllc.com) - Automated Algorand ASA pre-trade safety scanner (`/api/asatoken`) returning CLEAR/CAUTION/AVOID verdicts via x402 micropayments (USDC on Base).
 
 ### Infrastructure & Consensus / Bridges, Oracles & Telemetry
 
@@ -160,12 +174,6 @@
 ### Learning & Community / Community Utilities
 
 *   [Algorand Mempool Visualizer](https://mempool.algorand.ing/) - Real-time visualization of transactions entering the Algorand mempool.
-
-## [Feb 09, 2026](/content/2026/02/09/README.md)
-
-### AI & Agentic Infrastructure / Auditing & Formal Verification
-
-*   [VibeKit (⭐27)](https://github.com/gabrielkuettel/vibekit) - CLI and MCP server giving AI coding assistants the skills and tools to build on Algorand.
 
 ## [Oct 04, 2025](/content/2025/10/04/README.md)
 
@@ -242,7 +250,7 @@
 
 ### Wallets, Explorers & Identity / SSI, DID & Verifiable Credentials
 
-*   [GoPlausible](https://goplausible.com) - Provides the [PLAUSIBLE protocol](https://github.com/GoPlausible) for W3C DIDs and Verifiable Credentials on Algorand, plus [ThisDID](https://thisdid.com) universal resolver.
+*   [GoPlausible](https://goplausible.com) - Algorand x402 facilitator and W3C DID / Verifiable Credentials tooling, plus the [ThisDID](https://thisdid.com) universal resolver ([GitHub](https://github.com/GoPlausible)).
 
 ## [Jul 29, 2024](/content/2024/07/29/README.md)
 
@@ -312,12 +320,6 @@
 
 *   [Subtopia](https://subtopia.io/) - Decentralized subscription management platform for dApps and creators accepting ALGO and ASAs.
 
-## [Apr 04, 2023](/content/2023/04/04/README.md)
-
-### Development & Tools / Smart Contract Languages & Frameworks
-
-*   [TEALScript (⭐53)](https://github.com/algorand-devrel/TEALScript) - TypeScript-based smart contract compiler for Algorand.
-
 ## [Mar 16, 2023](/content/2023/03/16/README.md)
 
 ### Development & Tools / Official & Community SDKs
@@ -368,7 +370,7 @@
 
 ### Infrastructure & Consensus / Nodes, Staking & Indexing
 
-*   [SubQuery](https://subquery.network) - Open, decentralized cross-chain data indexer supporting Algorand ([quickstart](https://academy.subquery.network/quickstart/quickstart_chains/algorand.html)).
+*   [SubQuery](https://subquery.network) - Open, decentralized cross-chain data indexer supporting Algorand ([quickstart](https://subquery.network/doc/quickstart/quickstart_chains/algorand.html)).
 
 ## [Jun 20, 2022](/content/2022/06/20/README.md)
 
@@ -382,10 +384,6 @@
 
 *   [algonaut.js (⭐10)](https://github.com/thencc/algonautjs) - Frontend-friendly TypeScript wrapper around the Algorand SDK.
 
-### Development & Tools / Testing, Debugging & Local Environments
-
-*   [irulan](https://irulan.dev/) - Open-source web app for deploying and testing Algorand smart contracts ([source (⭐4)](https://github.com/thencc/irulan)).
-
 ## [Apr 12, 2022](/content/2022/04/12/README.md)
 
 ### Core Resources / Official Resources
@@ -397,12 +395,6 @@
 ### Development & Tools / Testing, Debugging & Local Environments
 
 *   [graviton (⭐18)](https://github.com/algorand/graviton) - Blackbox testing and property verification toolkit for TEAL programs.
-
-## [Feb 28, 2022](/content/2022/02/28/README.md)
-
-### Wallets, Explorers & Identity / Wallets & Authentication
-
-*   [Pera Wallet](https://github.com/perawallet) - Open-source, community-driven Algorand wallet for mobile and web with post-quantum account support.
 
 ## [Feb 25, 2022](/content/2022/02/25/README.md)
 
@@ -420,7 +412,7 @@
 
 ### Learning & Community / Workshops & Guides
 
-*   [Algorand School (⭐82)](https://github.com/cusma/algorand-school) - Comprehensive slide deck covering Algorand protocol fundamentals.
+*   [Algorand School (⭐82)](https://github.com/cusma/algorand-school) - Community 2023-era slide deck covering Algorand protocol fundamentals.
 
 ## [Jan 27, 2022](/content/2022/01/27/README.md)
 
@@ -433,7 +425,6 @@
 ### Development & Tools / Official & Community SDKs
 
 *   [js-algorand-sdk (⭐296)](https://github.com/algorand/js-algorand-sdk) - Official Algorand JavaScript and TypeScript SDK.
-*   [rust-algorand-sdk (⭐71)](https://github.com/manuelmauro/algonaut) - Community Rust SDK for Algorand.
 
 ## [Jan 08, 2022](/content/2022/01/08/README.md)
 
@@ -445,7 +436,6 @@
 
 ### Development & Tools / Official & Community SDKs
 
-*   [dart-algorand-sdk](https://pub.dev/packages/algorand_dart) - Dart and Flutter SDK for Algorand.
 *   [unity-algorand-sdk (⭐31)](https://github.com/CareBoo/unity-algorand-sdk) - Algorand SDK for Unity games.
 
 ### Learning & Community / Community Utilities

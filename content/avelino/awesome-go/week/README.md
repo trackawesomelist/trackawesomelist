@@ -8,6 +8,14 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
+### Artificial Intelligence
+
+*   [deja-vu (⭐1.8k)](https://github.com/vshulcz/deja-vu) - Local session memory engine and MCP server indexing transcripts across coding agents with BM25 lexical search.
+
+### Continuous Integration
+
+*   [coverlint (⭐75)](https://github.com/evansims/coverlint) - GitHub Action that enforces coverage thresholds for Go, LCOV, Cobertura, Clover, and JaCoCo reports without an external service.
+
 ### Networking
 
 *   [go-routeros (⭐1)](https://github.com/Cepat-Kilat-Teknologi/go-routeros) - Client for the MikroTik RouterOS REST API and API protocol.

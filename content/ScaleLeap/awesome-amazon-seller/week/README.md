@@ -6,6 +6,33 @@ A curated list of tools and resources for Amazon sellers.
 
 [ [Daily](/content/ScaleLeap/awesome-amazon-seller/README.md) / Weekly / [Overview](/content/ScaleLeap/awesome-amazon-seller/readme/README.md) ]
 
+## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
+
+### Software and Tools
+
+*   [Apiwren Amazon Data API](https://rapidapi.com/apiwren-apiwren-default/api/amazon-data-api-search-product-reviews-best-sellers) - REST API that returns Amazon search results, product details, the offers of each seller, reviews and best sellers for 23 marketplaces as JSON. Free plan on RapidAPI.
+*   [Apps66 Amazon Flat File Checker](https://apps66.com/amazon-flat-file-checker) - Checks Seller Central flat files (XLSX, XLSM, TSV and CSV) in the browser before upload. Finds bad UPC and EAN check digits, zeros that Excel removed and broken variation links. Free up to 25 rows. [GitHub (⭐0)](https://github.com/PeakProductivity/amazon-flat-file-preflight-core)
+*   [Axivelo](https://axivelo.app/) - Android barcode scanner for Amazon UK retail arbitrage. Shows the estimated fees, profit, ROI and maximum buy price, with Keepa price history and UK VAT modes. Free plan of 10 scans a day.
+*   [CalcDial](https://calcdial.com) - Free fee and profit calculators for online sellers, including Amazon FBA, Etsy, Shopify and TikTok Shop. No sign-up.
+*   [DutyStack](https://dutystack.pages.dev/) - Free browser calculator for the landed cost of a US import: MFN and Section 301 duty, MPF, HMF and AD/CVD deposits. Shows the Amazon FBA price that keeps your margin. Also an MIT-licensed Python CLI. [GitHub (⭐0)](https://github.com/gjsdly1-star/us-import-landed-cost-calculator)
+*   [Ecommerce Data API](https://ecommercedataapi.com/en) - Read-only REST API and remote MCP server for Amazon (13 marketplaces) and multi-platform ecommerce research, plus free no-signup seller web tools including a 13-marketplace FBA fee calculator and BSR sales estimator. [GitHub (⭐1)](https://github.com/ecommercedataapi/ecommerce-data-api)
+*   [FeeSlate Amazon FBA Fee Calculator](https://feeslate.com/amazon-fba-fee-calculator/) - Free US FBA referral and fulfillment fee calculator that compares FBA with FBM, calculates the price for a target payout, and links to the official Amazon fee schedules. No sign-up.
+*   [Fix42 Amazon FBA Calculator](https://fix42.com/tools/amazon-fba-calculator/) - Free calculator for the FBA fulfillment fee, the referral fee by category, profit and margin from the price, cost, size and weight of a product. Each fee shows on its own line. No sign-up.
+*   [GreenOnion](https://greenonion.ai/amazon-listing-image-generator) - AI tool that makes a planned Amazon listing image set from one product photo: main image, infographics, lifestyle, comparison, size and A+ images. Each image can be edited or made again on its own.
+*   [HighGround](https://www.highgroundapp.com) - Amazon PPC software that judges every bid, keyword and negative by total profit and organic rank, not ACoS alone. Supports Seller Central and Vendor Central.
+*   [Profit Cyclops](https://profitcyclops.com/) - Tracks profit and loss across Amazon, Walmart, TikTok Shop, Shopify and eBay, with COGS, inventory, fee, ad and FBA reimbursement reports, an MCP connector for AI assistants, and a 7-day free trial.
+*   [ProofSKU](https://proofsku.com/tools) - Free browser tools for UPC, EAN and GTIN codes: check digit calculator, list validator, fix for leading zeros lost in Excel, GTIN to UPC converter and dimensional weight. Nothing leaves the browser.
+*   [Rainsight](https://rainsight.io) - Compares each ASIN against its own sales history each morning, and gives a short list of what changed in sales, conversion, price, Buy Box or stock, with the figures behind each item. 30-day free trial.
+*   [SellerGuards](https://sellerguards.com) - Profit analytics for FBA and FBM sellers in 13 marketplaces: fees, refunds, ad spend and FIFO product costs per day and product, plus restock planning and reimbursement claims. Free plan.
+*   [Shakbar FNSKU Label Generator](https://shakbarlabs.com/tools/fnsku-label-generator/) - Makes FNSKU labels with the product title and condition on Avery 5160 sheets or thermal rolls, as a print-ready PDF. Runs in the browser. Free, no sign-up.
+*   [ShelfRules](https://shelfrules.com/) - Checks product photos against the published image rules of Amazon and six other marketplaces, links to the rule that each photo fails, and fixes photos on a white background. The checker is free.
+*   [Z Product AI](https://zproductai.com/) - Free AI tools for product photos on a pure white background, photos on fashion models, a main image checker and listing text. No sign-up.
+
+### Product Research and Pre-Launch
+
+*   [Aurelix Amazon Best Sellers](https://apify.com/aurelix/amazon-best-sellers) - Exports the Best Sellers and New Releases top 100 of any category on 10 Amazon marketplaces: rank, ASIN, title, price, rating and review count, with the rank change and new entries since the last run. Runs on Apify, pay per result.
+*   [Nolyn](https://www.nolyn.ai/) - Research reports with sources on products, prices, competitors and creators, from Amazon, TikTok Shop and Shopee data. Free credits on sign-up.
+
 ## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
 
 ### Software and Tools
@@ -253,7 +280,6 @@ A curated list of tools and resources for Amazon sellers.
 
 *   [BQool](https://www.bqool.com/) - Scheduled repricing, compete against buy box price, comprehensive dashboard & reports, repricing history log.
 *   [FeedbackExpress](https://www.feedbackexpress.com/) - Makes it easy to improve your Amazon seller rating through effective, automated feedback requests.
-*   [Forecastly](https://www.forecast.ly/) - Predict future product demand, make fast and accurate buying decisions.
 *   [Helium10](https://www.helium10.com/) - Software suite contains over a dozen tools that help find high ranking keywords, identify trends, monitor competitors, and fully optimize product listings to increase sales.
 *   [HelloProfit](https://helloprofit.com/) - Lets you view all your sales & profit data from different merchant accounts from one dashboard.
 *   [Jungle Scout](https://www.junglescout.com/) - Track and compare key product metrics, database allows you to filter products across multiple categories by demand, price, estimated sales, rating, seasonality, dimensions and more, find out which products sell and which niches have high opportunity.

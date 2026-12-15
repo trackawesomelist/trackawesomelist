@@ -241,6 +241,7 @@ Please take a quick gander at the [contribution guidelines (⭐199k)](https://gi
 *   [crewai-go (⭐17)](https://github.com/rhgs/crewai-go) - Idiomatic Go port of CrewAI (multi-agent orchestration). Zero dependencies, stdlib only.
 *   [Cynative (⭐236)](https://github.com/cynative/cynative) - Framework for building security engineering AI agents in Go. Read-only by construction, built-in sandbox, 45 agent blueprints for AWS, GCP, Azure, K8s, GitHub & GitLab deep research.
 *   [dakera-go (⭐7)](https://github.com/dakera-ai/dakera-go) - Official Go client SDK for the Dakera self-hosted agent memory server, providing typed interfaces for memory store/recall, session management, namespace operations, and decay configuration.
+*   [deja-vu (⭐1.8k)](https://github.com/vshulcz/deja-vu) - Local session memory engine and MCP server indexing transcripts across coding agents with BM25 lexical search.
 *   [genieacs-mcp (⭐19)](https://github.com/GeiserX/genieacs-mcp) - MCP server that lets AI assistants search and manage TR-069 routers, ONTs and other CPE devices through GenieACS.
 *   [Genkit (⭐6.7k)](https://github.com/firebase/genkit) - Framework created by Google for building AI-powered and agentic applications in idiomatic Go.
 *   [gleann (⭐48)](https://github.com/tevfik/gleann) - Local vector search engine, codebase intelligence graph, and persistent memory with MCP support.
@@ -617,6 +618,7 @@ Please take a quick gander at the [contribution guidelines (⭐199k)](https://gi
 *   [abstruse (⭐963)](https://github.com/bleenco/abstruse) - Abstruse is a distributed CI platform.
 *   [Bencher](https://bencher.dev/) - A suite of continuous benchmarking tools designed to catch performance regressions in CI.
 *   [CDS (⭐4.9k)](https://github.com/ovh/cds) - Enterprise-Grade CI/CD and DevOps Automation Open Source Platform.
+*   [coverlint (⭐75)](https://github.com/evansims/coverlint) - GitHub Action that enforces coverage thresholds for Go, LCOV, Cobertura, Clover, and JaCoCo reports without an external service.
 *   [dot (⭐36)](https://github.com/opnlabs/dot) - A minimal, local first continuous integration system that uses Docker to run jobs concurrently in stages.
 *   [drone (⭐39k)](https://github.com/drone/drone) - Drone is a Continuous Integration platform built on Docker, written in Go.
 *   [gh-observer (⭐14)](https://github.com/fini-net/gh-observer) - Terminal watcher for GitHub PR checks and Actions runs that shows queue latency, runtimes, and ETAs from job history.

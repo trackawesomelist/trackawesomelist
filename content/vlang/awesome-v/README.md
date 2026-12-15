@@ -6,6 +6,100 @@ A curated list of awesome V frameworks, libraries, software and resources.
 
 [ Daily / [Weekly](/content/vlang/awesome-v/week/README.md) / [Overview](/content/vlang/awesome-v/readme/README.md) ]
 
+## [Dec 15, 2026](/content/2026/12/15/README.md)
+
+### Command-line
+
+*   [Disposable Remote Container (⭐1)](https://github.com/davlgd/drc) - Run a throwaway container of any Linux distribution on a remote host over SSH, with no shell in the way.
+*   [IETF Tools (⭐1)](https://github.com/davlgd/ietf-tools) - CLI bundling tools to fetch, cache and search IETF RFCs and query the IETF Datatracker.
+*   [JarVis (⭐15)](https://github.com/davlgd/JarVis) - Multi-platform CLI assistant.
+*   [lule (⭐75)](https://github.com/termworks/lule) - ANSI color generator for your terminal.
+*   [mrpenishot (⭐6)](https://github.com/dy-tea/mrpenishot) - Wayland screenshot utility.
+*   [valentine (⭐8)](https://github.com/Tuntii/valentine) - Crash-resilient multi-pane terminal that restores shells, folders and scrollback.
+*   [vWhois (⭐1)](https://github.com/davlgd/vWhois) - RDAP-first WHOIS client and library, with WHOIS fallback for top-level domains without RDAP.
+
+### Games
+
+*   [Vedrock (⭐77)](https://github.com/bedrock-v/Vedrock) - Lightweight Minecraft: Bedrock Edition server.
+
+### Graphics
+
+*   [picview (⭐3)](https://github.com/whiter001/picview) - Lightweight image viewer built with gg, with zoom and slideshow.
+*   [imgui (⭐5)](https://github.com/antono2/imgui) - Generated bindings for Dear ImGui and ImPlot.
+*   [V3D (⭐0)](https://github.com/trufae/v3d) - Software 3D engine that renders scenes to an RGB framebuffer.
+*   [vulkan (⭐11)](https://github.com/antono2/vulkan) - Generated Vulkan and Vulkan Video bindings.
+
+### Interpreters/Compilers
+
+*   [c2v (⭐257)](https://github.com/vlang/c2v) - Official C/C++ to V translator.
+*   [py2v (⭐74)](https://github.com/vlang/py2v) - Python to V transpiler.
+*   [vcc (lemoncmd) (⭐110)](https://github.com/lemoncmd/vcc) - Toy C compiler based on chibicc.
+*   [vcc (vanadiume) (⭐6)](https://github.com/vanadiume/vcc) - General-purpose C compiler for Linux x86-64.
+
+### Serialization
+
+*   [msgpack (⭐26)](https://github.com/vlang/msgpack) - MessagePack serialization library.
+
+### Utilities
+
+*   [coreutils (⭐206)](https://github.com/vlang/coreutils) - Programs equivalent to GNU coreutils.
+*   [ripgrep.v (⭐11)](https://github.com/vlang/ripgrep.v) - V translation of ripgrep.
+
+### Web
+
+*   [ghui (⭐24)](https://github.com/vlang/ghui) - Native GitHub issue and pull request browser built with ui2.
+*   [vox (⭐376)](https://github.com/vox-browser/vox) - Browser engine written 100% in V.
+*   [autotouch (⭐0)](https://github.com/Autotouch-AI/autotouch-v) - Official zero-dependency V SDK for the Autotouch AI B2B sales engagement REST API.
+*   [datastar-v (⭐0)](https://github.com/nunsez/datastar-v) - Datastar SDK, generating Server-Sent Events to patch DOM elements and signals.
+*   [vanilla (⭐42)](https://github.com/enghitalo/vanilla) - Minimalist, high-performance HTTP server.
+
+### Artificial intelligence
+
+*   [luroa-v (⭐0)](https://github.com/ck1387/luroa-v) - Zero-dependency V toolkit for dual-engine AI image (4K DPI) and MiniMax H3 native-audio video shot specs and A2A JSON-RPC payloads.
+
+### Automation
+
+*   [auto (⭐20)](https://github.com/islonely/auto) - Cross-platform mouse and keyboard manipulation.
+
+### Database clients
+
+*   [MongrelDB-V (⭐10)](https://github.com/visorcraft/MongrelDB-V) - Pure V client for MongrelDB, an embedded and server database with SQL, vector and full-text search.
+
+### Scientific computing
+
+*   [vframes (⭐29)](https://github.com/rodabt/vframes) - Pandas-inspired data manipulation library, built on DuckDB.
+
+### User Interface toolkits
+
+*   [gui (⭐204)](https://github.com/vlang/gui) - Official immediate mode UI framework.
+*   [v-imgui (⭐0)](https://github.com/MartenH/v-imgui) - Dear ImGui (docking branch) and ImPlot for V: the whole API generated from cimgui, an idiomatic layer, and a GLFW + OpenGL 3 host on Linux, Windows and macOS.
+*   [VTK (⭐6)](https://github.com/trufae/vtk) - Terminal UI toolkit for building windowed applications with retro-style widgets and mouse and keyboard input.
+
+### Utility
+
+*   [i18n (⭐5)](https://github.com/nepinhum/i18n) - Internationalization (i18n) translation library.
+*   [libsodium (⭐32)](https://github.com/vlang/libsodium) - Bindings for the libsodium cryptography library.
+*   [markdown (⭐64)](https://github.com/vlang/markdown) - Convert Markdown to HTML, based on md4c.
+*   [vschema (⭐2)](https://github.com/gil-silva/vschema) - Fast JSON Schema validation.
+
+### Books
+
+*   [The V Book](https://metif12.github.io/v-book/) - A complete, example-first guide to V, from the first program to memory, concurrency and shipping one binary. Every example is compiled and run, in 17 languages.
+
+### Editor plugins
+
+*   [visor (⭐5)](https://github.com/HuntedByTheIRS/visor) - Feature-rich language server for V.
+*   [vls (⭐377)](https://github.com/vlang/vls) - Official V language server.
+
+### Programming contests / Zed
+
+*   [Exercism V track (⭐17)](https://github.com/exercism/vlang) - Exercism exercises in V.
+
+### Tutorials / Zed
+
+*   [tour-of-v (⭐6)](https://github.com/metif12/tour-of-v) - Interactive tour of V, built with veb.
+*   [V Programming Comprehensive Guide (⭐9)](https://github.com/codecaine-zz/V-Programming-Comprehensive-Guide) - Zero-to-hero V tutorial, from variables to concurrency and the standard library.
+
 ## [Dec 13, 2026](/content/2026/12/13/README.md)
 
 ### Artificial intelligence
@@ -780,7 +874,6 @@ A curated list of awesome V frameworks, libraries, software and resources.
 *   [monkey\_v (⭐45)](https://github.com/Delta456/monkey_v) - Implementation of [Thorsten Ball's Monkey Language](https://interpreterbook.com/) in V.
 *   [v (⭐38k)](https://github.com/vlang/v) - The language V itself. Simple, fast, safe, compiled language for developing maintainable software.
 *   [vbf (⭐21)](https://github.com/vpervenditti/vbf) - A brainfuck interpreter/compiler.
-*   [vcc (⭐110)](https://github.com/lemoncmd/vcc) - A C compiler written in V.
 *   [Vork (⭐28)](https://github.com/Itay2805/Vork) - Alternative V compiler/interpreter written in Python.
 
 ### Operating systems/Kernels

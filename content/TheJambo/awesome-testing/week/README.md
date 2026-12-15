@@ -8,6 +8,10 @@ A curated list of testing resources
 
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
+### Software / AI & LLM Testing
+
+*   [Agnost AI](https://agnost.ai/) - Evals for AI agents in production: checks every conversation against plain-English rules with an LLM judge, turns failures into eval datasets, and runs them as a CI check on pull requests.
+
 ### Software / Visual Testing
 
 *   [UI Caliper (⭐2)](https://github.com/ShellMonster/ui-caliper) - Baseline-free visual layout and optical alignment analyzer for Web (Playwright), iOS, and Android that detects subtle pixel-rail drifts, spacing issues, overlaps, and contrast bugs via CLI or MCP.
@@ -15,6 +19,10 @@ A curated list of testing resources
 ### Software / Test Management
 
 *   [workspace-qa-base (⭐1)](https://github.com/manu6691-creator/workspace-qa-base) - Open-source QA workspace that runs AI locally with Ollama, Qwen and Playwright MCP across the full testing flow, with a Windows setup guide and sample tests.
+
+### Software / Browser Extensions & Utilities
+
+*   [Chrome Secret Menus (⭐85)](https://github.com/sparkyrider/chrome-secret-menus) - Guide to Chrome's hidden chrome:// pages, like net-internals and version, for checking browser state and debugging issues.
 
 ### Software / Accessibility & Usability Testing
 

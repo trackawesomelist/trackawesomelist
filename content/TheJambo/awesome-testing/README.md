@@ -6,6 +6,16 @@ A curated list of testing resources
 
 [ Daily / [Weekly](/content/TheJambo/awesome-testing/week/README.md) / [Overview](/content/TheJambo/awesome-testing/readme/README.md) ]
 
+## [Dec 15, 2026](/content/2026/12/15/README.md)
+
+### Software / AI & LLM Testing
+
+*   [Agnost AI](https://agnost.ai/) - Evals for AI agents in production: checks every conversation against plain-English rules with an LLM judge, turns failures into eval datasets, and runs them as a CI check on pull requests.
+
+### Software / Browser Extensions & Utilities
+
+*   [Chrome Secret Menus (⭐85)](https://github.com/sparkyrider/chrome-secret-menus) - Guide to Chrome's hidden chrome:// pages, like net-internals and version, for checking browser state and debugging issues.
+
 ## [Dec 14, 2026](/content/2026/12/14/README.md)
 
 ### Software / Visual Testing

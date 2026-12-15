@@ -102,7 +102,7 @@ A curated list of awesome things related to Ruby on Rails
 *   [rails jobs on weworkremotely.com](https://weworkremotely.com/remote-ruby-on-rails-jobs)
 *   [rails jobs on Startup Jobs](https://startup.jobs/ruby-jobs)
 
-> Tip: You can find list of remote job boards including Rails jobs on [awesome-remote-job (⭐51k)](https://github.com/lukasz-madon/awesome-remote-job#job-boards)
+> Tip: You can find list of remote job boards including Rails jobs on [awesome-remote-job (⭐56k)](https://github.com/lukasz-madon/awesome-remote-job#job-boards)
 
 [Back to top][link_toc]
 
@@ -243,6 +243,7 @@ A curated list of awesome things related to Ruby on Rails
 *   [Containerizing Ruby on Rails Applications](https://technology.doximity.com/articles/containerizing-ruby-on-rails-applications)
 *   [Behind The Scenes: Rails UJS](https://www.ombulabs.com/blog/learning/javascript/behind-the-scenes-rails-ujs.html)
 *   [Implement SSR with React + Rails (⭐95)](https://github.com/shakacode/react_on_rails_demo_ssr_hmr)
+*   [Add CAPTCHA token verification to a Rails form](https://docs.trustcomponent.com/captcha/frameworks/rails/)
 
 [Back to top][link_toc]
 
@@ -415,6 +416,7 @@ A curated list of awesome things related to Ruby on Rails
 *   [apipie-rails (⭐2.5k)](https://github.com/apipie/apipie-rails) - A REST API documentation tool. [:red\_circle:](https://rubygems.org/gems/apipie-rails)
 *   [auther (⭐23)](https://github.com/bkuhlmann/auther) - A gem to provide simple, form-based authentication. [:red\_circle:](https://rubygems.org/gems/auther)
 *   [autoprefixer-rails (⭐1.2k)](https://github.com/ai/autoprefixer-rails) - A gem to add vendor prefixes to stylesheets. [:red\_circle:](https://rubygems.org/gems/autoprefixer-rails)
+*   [autotouch (⭐0)](https://github.com/Autotouch-AI/autotouch-ruby) - A zero-dependency Ruby SDK for the Autotouch AI B2B sales engagement REST API. [:red\_circle:](https://rubygems.org/gems/autotouch)
 *   [avo (⭐1.8k)](https://github.com/avo-hq/avo) - Configuration-based, no-maintenance, extendable Ruby on Rails admin panel. [rubygems](https://rubygems.org/gems/avo)
 *   [bemi-rails (⭐95)](https://github.com/BemiHQ/bemi-rails) - A robust data change tracking and audit trail for Rails. [:red\_circle:](https://rubygems.org/gems/bemi-rails)
 *   [better\_errors (⭐6.9k)](https://github.com/BetterErrors/better_errors) - A tool to provide better error page. [:red\_circle:](https://rubygems.org/gems/better_errors)

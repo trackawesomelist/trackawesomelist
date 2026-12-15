@@ -6,6 +6,53 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 
 [ [Daily](/content/Hyraze/collective-ai-tools/README.md) / Weekly / [Overview](/content/Hyraze/collective-ai-tools/readme/README.md) ]
 
+## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
+
+### Business
+
+*   [Klarr](https://www.klarr.net/en) - AI-driven management platform for independent restaurants with a hosted remote MCP server (OAuth): manage bookings, customers, menus and opening hours from an AI assistant. `#paid`
+
+### Cooking
+
+*   [SelfMosaic](https://selfmosaic.app/try) - Type it or snap a photo. Get meal ideas. `#freemium` `#cooking`
+
+### Developer Tools
+
+*   [AI API Gateway Rankings (⭐574)](https://github.com/lmdk321321/AI-API-Gateway-Rankings) - Free reference comparing published input and output token rates across LLM API gateways. `#free`
+*   [AI News MCP](https://ainews.pcfox.cn/api/mcp) - Free remote MCP server with 8 myhot\_\* tools for AI industry news aggregation and search. `#free` `#mcp`
+*   [Free LLM API Hub (⭐197)](https://github.com/pacocartones/free-llm-api-hub) - Open dataset of LLM APIs you can try for free, with each provider's limits, card and phone requirements and official docs link, plus a read-only MCP server (free-llm-api-hub-mcp on npm) that lets Claude, Cursor or any MCP client search it. `#free` `#opensource` `#mcp`
+
+### Gaming
+
+*   [CAUSAL FABRIC](https://www.agensi.io/bundles/causal-fabric-npc-simulation-emergent-narrative-design) - Two Agensi-connected agent skills by ZÏVOT School for prototyping NPC relationships and branching encounters with inspectable logic. `#paid` `#gaming`
+
+### Meeting
+
+*   [echo99](https://www.echo99.app/) - Free AI call recorder and note taker that transcribes and summarizes meetings on your Mac. `#free`
+
+### Productivity
+
+*   [Ekamula](https://ekamula.com/) - Long-term memory for your AI that saves what matters as you work and recalls it in later chats; AI assistants connect through its hosted remote MCP server (<https://mcp.ekamula.com/mcp>, OAuth sign-in). `#mcp` `#free`
+*   [Ultra](https://www.ultramcp.com) - Team MCP and knowledge base that connects AI assistants to a team's knowledge, shared skills and work tools, with team permissions and access logs. `#mcp` `#freemium`
+
+### Resume
+
+*   [CareerBoom](https://careerboom.ai/) - AI career agent that finds jobs, tailors ATS resumes and cover letters, tracks applications, and applies with your approval. Also a hosted OAuth MCP server at <https://mcp.careerboom.ai>. `#freemium` `#mcp`
+
+### Sales
+
+*   [BeReach](https://bereach.ai/) - Describe your ideal customer in one sentence, or paste a LinkedIn post, and BeReach finds the people who match and helps you write the first message, on its own or inside Claude and ChatGPT through an MCP server. `#mcp` `#freemium`
+*   [Lead Scorer MCP](https://lead-scorer.com/mcp-server) - Connects AI agents to one B2B marketing and sales workspace over OAuth to monitor posts and comments, schedule approved LinkedIn content, qualify prospects, and track opportunities through closing. `#freemium` `#mcp` `#sales`
+
+### Social Media
+
+*   [Postgale](https://postgale.com/) - Social media API and hosted MCP server for AI agents to publish and schedule posts to Instagram, Facebook Pages, Threads, TikTok, LinkedIn, Bluesky, Mastodon, Telegram, Discord and WhatsApp Business, with optional human approval. `#paid` `#mcp`
+
+### Video
+
+*   [ClipX AI](https://clipx.io/tools/ai-video-clipper) - Turns long videos and streams into short vertical clips with captions. First export free. `#freemium`
+*   [HaryAI](https://haryai.com/) - Video, image and chat models (Seedance 2.5, HappyWan, Nano Banana, Seedream, DeepSeek, Claude) below their official prices from one pay-as-you-go balance, in the browser, in Claude Code, Codex, ComfyUI and n8n, or through an API. `#paid` `#api`
+
 ## [Dec 14 - Dec 20, 2026](/content/2026/50/README.md)
 
 ### 3D
@@ -164,7 +211,7 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 
 ### Finance
 
-*   [AlphaSift (⭐615)](https://github.com/ZhuLinsen/alphasift) - Open-source Apache-2.0 multi-market quantitative stock screener across 7 global equity markets with announcement risk checks, zero-snooping Walk-Forward validation, and a 14-tool read-only STDIO MCP server. `#opensource` `#mcp` `#free`
+*   [AlphaSift (⭐764)](https://github.com/ZhuLinsen/alphasift) - Open-source Apache-2.0 multi-market quantitative stock screener across 7 global equity markets with announcement risk checks, zero-snooping Walk-Forward validation, and a 14-tool read-only STDIO MCP server. `#opensource` `#mcp` `#free`
 
 ### Human Resources
 
@@ -209,7 +256,7 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 
 ### Video
 
-*   [CutVoke (⭐49)](https://github.com/frankShan001/CutVoke) - Local-first desktop video editor where Claude Code, Codex, Cursor or any MCP client edits the same multi-track timeline you finish by hand. `#free` `#opensource`
+*   [CutVoke (⭐66)](https://github.com/frankShan001/CutVoke) - Local-first desktop video editor where Claude Code, Codex, Cursor or any MCP client edits the same multi-track timeline you finish by hand. `#free` `#opensource`
 *   [LiveFaceSwap Pro](https://livefaceswap.pro/) - Real-time webcam face swap in the browser; no GPU or install, output to OBS for streams and video calls. `#paid`
 *   [RapVideo AI](https://rapvideoai.com/) - Turns photos into lip-synced AI rap songs, dance videos and meme effects; also works in ChatGPT, Claude, Cursor and other MCP clients through a hosted MCP server. `#paid`
 *   [Ziztu Clip Maker](https://getziztu.com/clipper) - Turns YouTube, Twitch and Kick streams (up to 10 hours) into vertical clips with word-timed captions, hook titles and facecam layouts. `#paid`
@@ -541,7 +588,7 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 
 *   [FindAIforWork](https://findaiforwork.com/) - Human-reviewed AI tools directory organized by work scenario, with a free read-only remote MCP server. `#free` `#mcp`
 *   [ml0x](https://ml0x.com/) - Open-source pipeline that wraps Claude Code in four stages (analyze, implement, test, review) with hard budget caps and quality gates that run before output is shown; MIT-licensed core, paid full system. `#freemium` `#opensource`
-*   [Oh My Android (⭐169)](https://github.com/ateymoori/oh-my-android) - Native macOS control panel for the Android Emulator and real phones, with a built-in MCP server (18 tools) so Claude Code, Codex and Cursor can see and drive the emulator. `#mcp` `#free` `#opensource`
+*   [Oh My Android (⭐171)](https://github.com/ateymoori/oh-my-android) - Native macOS control panel for the Android Emulator and real phones, with a built-in MCP server (18 tools) so Claude Code, Codex and Cursor can see and drive the emulator. `#mcp` `#free` `#opensource`
 *   [SitePatent](https://sitepatent.com/) - Discovery directory for newly launched startups, SaaS tools and online products, with a free read-only remote MCP server (<https://sitepatent.com/api/mcp>) that lets AI assistants search listings, read full profiles and find alternatives, no API key. `#free` `#mcp`
 *   [UI Verify](https://uiverify.ai/) - Visual regression testing for coding agents: screenshots your Storybook, Playwright or Vitest tests on each pull request, an AI judge labels each change, and an MCP server lets Claude Code, Cursor or Codex review the diffs. `#freemium` `#testing`
 *   [WebExtract](https://webextract.dev/) - Turns one web page into Markdown or structured JSON, as a REST API or a remote MCP server (`https://api.webextract.dev/mcp`); the first 20 calls a day per IP are free, then pay per call in USDC over x402 or with prepaid credits. `#freemium` `#api` `#mcp`
@@ -572,7 +619,7 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 
 ### Marketing
 
-*   [MarketMirror (⭐20)](https://github.com/DarkWorldCoder/market-mirror) - Tests ads, prices, emails and sales pitches on simulated buyers and returns a go / iterate / no-go report; runs locally from coding agents as an MCP server. `#free` `#opensource`
+*   [MarketMirror (⭐28)](https://github.com/DarkWorldCoder/market-mirror) - Tests ads, prices, emails and sales pitches on simulated buyers and returns a go / iterate / no-go report; runs locally from coding agents as an MCP server. `#free` `#opensource`
 
 ### Music
 
@@ -862,7 +909,7 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 ### Developer Tools
 
 *   [ModelRush](https://modelrush.ai/) - API platform for text, image, video, and audio models, with OpenAI-compatible chat access, published pricing, and request-level usage tracking. `#paid`
-*   [OrcaReplay (⭐1.2k)](https://github.com/Continuum-AI-Corp/OrcaReplay) - Records a coding-agent run and replays it back to the agent with no model called, or forks a checkpoint onto other models to compare. `#free`
+*   [OrcaReplay (⭐1.3k)](https://github.com/Continuum-AI-Corp/OrcaReplay) - Records a coding-agent run and replays it back to the agent with no model called, or forks a checkpoint onto other models to compare. `#free`
 *   [YYLO (⭐69)](https://github.com/yylo-dev/yylo) - Open-source command-line orchestrator for coding agents like Pi and Codex, with typed task, validation, merge, and release-readiness boundaries across isolated git worktrees. `#free` `#opensource`
 
 ### Education
@@ -2313,7 +2360,7 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 
 ### Productivity
 
-*   [Taskade](https://www.taskade.com/) - Taskade elegantly unifies your team tasks, notes, and mind, stripping away the noise to reveal the essence of productivity. `#freemium`
+*   [Taskade](https://www.taskade.com/) - AI workspace for team projects, custom AI agents, and automations with 100+ integrations, plus Taskade Genesis apps built from one prompt. `#freemium`
 
 ### Writing
 

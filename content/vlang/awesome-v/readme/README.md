@@ -95,20 +95,26 @@ A curated list of awesome V frameworks, libraries, software and resources.
 
 *   [amber (⭐3)](https://github.com/elliotchance/amber) - A deduplicating, versioned backup tool that compresses, verifies and restores every file to any moment in time.
 *   [crepl (⭐35)](https://github.com/l1mey112/crepl) - Compile and execute C code on the fly as you type it.
+*   [Disposable Remote Container (⭐1)](https://github.com/davlgd/drc) - Run a throwaway container of any Linux distribution on a remote host over SSH, with no shell in the way.
 *   [dupfind (⭐2)](https://github.com/gabytz777/dupfind) - Find duplicate files by content. Pure V, zero dependencies, with JSON output.
 *   [fdup (⭐8)](https://github.com/gechandesu/fdup) - Find and remove duplicate files.
 *   [github-releases (⭐8)](https://github.com/Dracks/repo-download-asset) - Cli tool to keep track of applications released as GitHub Release (or assets in workflow) and download them.
 *   [HN-top (⭐24)](https://github.com/BafS/hn-top) - A simple command to list most recent news from hacker-news.
 *   [httest (⭐3)](https://github.com/gechandesu/httest) - A CGI-enabled HTTP test server for mocking backends, inspecting requests and simulating latency and failures.
+*   [IETF Tools (⭐1)](https://github.com/davlgd/ietf-tools) - CLI bundling tools to fetch, cache and search IETF RFCs and query the IETF Datatracker.
+*   [JarVis (⭐15)](https://github.com/davlgd/JarVis) - Multi-platform CLI assistant.
 *   [klonol (⭐20)](https://github.com/hungrybluedev/klonol) - CLI tool to help you "clone all" Git repositories belonging to you. Works with GitHub and Gitea.
 *   [lsv (⭐75)](https://github.com/mike-ward/lsv) - `ls` file lister in the spirit of exa, eza, lsd, pls, natls, ls-go and others.
+*   [lule (⭐75)](https://github.com/termworks/lule) - ANSI color generator for your terminal.
 *   [minimax-v (⭐9)](https://github.com/whiter001/minimax-v) - Local AI Agent runtime implemented in the V language.
+*   [mrpenishot (⭐6)](https://github.com/dy-tea/mrpenishot) - Wayland screenshot utility.
 *   [pfjson (⭐31)](https://github.com/fleximus/pfjson) - A CLI tool to convert OpenBSD Packet Filter configuration files (`pf.conf`) to JSON and vice versa.
 *   [portctl (⭐13)](https://github.com/apoprotsky/portctl) - CLI tool to manage Docker Swarm resources using Portainer API.
 *   [runner (⭐28)](https://github.com/Naheel-Azawy/runner) - A tool that automates running/compiling code written in various programming languages.
 *   [symlinker (⭐9)](https://github.com/serkonda7/symlinker) - A small Linux tool to manage symlinks.
 *   [v-terminal-apps (⭐7)](https://github.com/cogrow4/V-Terminal-Apps) - A collection of high-quality terminal applications written in V, including job planner, calculator, notes, file browser, quiz game, budget tracker, P2P chat (WIP), and Pomodoro timer.
 *   [v\_llama\_cpp (⭐15)](https://github.com/sakana-ctf/v_llama_cpp) - Lightweight V wrapper for Llama.cpp, enabling efficient LLM execution.
+*   [valentine (⭐8)](https://github.com/Tuntii/valentine) - Crash-resilient multi-pane terminal that restores shells, folders and scrollback.
 *   [vast (⭐29)](https://github.com/lydiandy/vast) - A simple tool for vlang, generate v source file to AST json file.
 *   [vcli (⭐3)](https://github.com/changhz/vcli) - A CLI tool to generate folder structure according to the [guideline](https://blog.vlang.io/the-complete-beginners-guide-to-cli-apps-in-v/)
 *   [verve (⭐7)](https://github.com/MohammadMD1383/verve) - Simple and fast static file server.
@@ -123,6 +129,7 @@ A curated list of awesome V frameworks, libraries, software and resources.
 *   [vsnap (⭐1)](https://github.com/skandhas/vsnap) - A tiny local snapshot tool for saving and restoring files before risky edits, lighter than Git and built around explicit paths.
 *   [vspect (⭐2)](https://github.com/zakuro9715/vspect) - A tool to inspect vlang source file. ( Archived )
 *   [vsqlite (⭐9)](https://github.com/quaesitor-scientiam/vsqlite) - SQLite CLI and module replacement written in pure V.
+*   [vWhois (⭐1)](https://github.com/davlgd/vWhois) - RDAP-first WHOIS client and library, with WHOIS fallback for top-level domains without RDAP.
 *   [vzcc (⭐29)](https://github.com/malisipi/vzcc) - A CLI cross-compiling tool based on Zig CC for V.
 *   [zilch (⭐4)](https://github.com/mike-ward/zilch) - An entertaining and amusing simulation of an installer.
 
@@ -148,24 +155,29 @@ A curated list of awesome V frameworks, libraries, software and resources.
 *   [VCraft (⭐8)](https://github.com/gabytz777/vcraft) - A voxel sandbox game written entirely in V with procedural terrain, biomes, water, mining/building, and a hotbar HUD.
 *   [vchess (⭐18)](https://github.com/hedgeg0d/vchess) - Chess game written in V programming language.
 *   [v-pong (⭐13)](https://github.com/thebigsmileXD/v-pong) - A classic paddle game brought back to life through the power of V.
+*   [Vedrock (⭐77)](https://github.com/bedrock-v/Vedrock) - Lightweight Minecraft: Bedrock Edition server.
 
 ### Graphics
 
 *   [mpv-v (⭐32)](https://github.com/xjunko/mpv-v) - World's Simplest Video Player.
+*   [picview (⭐3)](https://github.com/whiter001/picview) - Lightweight image viewer built with gg, with zoom and slideshow.
 *   [vpaint (⭐88)](https://github.com/pisaiah/vpaint) - MS-Paint alternative written in V.
 *   [vRayTracer (⭐51)](https://github.com/ali-raheem/vraytracer) - A simple ray tracer written in V.
 
 ### Interpreters/Compilers
 
 *   [Aixt (⭐94)](https://github.com/fermarsan/aixt) - Programming framework for microcontrollers based on a V-based language and written in V.
+*   [c2v (⭐257)](https://github.com/vlang/c2v) - Official C/C++ to V translator.
 *   [cotowali (⭐616)](https://github.com/cotowali/cotowali) - A statically typed scripting language that transpiles into POSIX sh.
 *   [monkey\_v (⭐45)](https://github.com/Delta456/monkey_v) - Implementation of [Thorsten Ball's Monkey Language](https://interpreterbook.com/) in V.
 *   [papyrus-compiler (⭐57)](https://github.com/russo-2025/papyrus-compiler) - Open-source compiler for Bethesda's Papyrus scripting language (Skyrim SE/AE).
+*   [py2v (⭐74)](https://github.com/vlang/py2v) - Python to V transpiler.
 *   [stas (⭐60)](https://github.com/l1mey112/stas/tree/0.1.0-v-compiler) - A stack based compiled programming language. The bootstrap compiler is written in V.
 *   [v (⭐38k)](https://github.com/vlang/v) - The language V itself. Simple, fast, safe, compiled language for developing maintainable software.
 *   [vas (⭐111)](https://github.com/v420v/vas) - A simple x86-64 assembler written in V.
 *   [vbf (⭐21)](https://github.com/vpervenditti/vbf) - A brainfuck interpreter/compiler.
-*   [vcc (⭐110)](https://github.com/lemoncmd/vcc) - A C compiler written in V.
+*   [vcc (lemoncmd) (⭐110)](https://github.com/lemoncmd/vcc) - Toy C compiler based on chibicc.
+*   [vcc (vanadiume) (⭐6)](https://github.com/vanadiume/vcc) - General-purpose C compiler for Linux x86-64.
 *   [Vork (⭐28)](https://github.com/Itay2805/Vork) - Alternative V compiler/interpreter written in Python.
 
 ### Operating systems/Kernels
@@ -187,6 +199,7 @@ A curated list of awesome V frameworks, libraries, software and resources.
 
 *   [ini-v (⭐6)](https://github.com/ldedev/ini-v) - Simple and practical module for manipulating ini/cfg file.
 *   [maple (⭐10)](https://github.com/emmathemartian/maple) - A very simple key-value config format wrote in V.
+*   [msgpack (⭐26)](https://github.com/vlang/msgpack) - MessagePack serialization library.
 *   [v-toxml (⭐9)](https://github.com/radare/v-toxml) - XML Serialization library for V.
 *   [vgura (⭐21)](https://github.com/gura-conf/vgura) - Official Gura parser for V.
 *   [vlang-yaml (⭐28)](https://github.com/jdonnerstag/vlang-yaml) - A V-native YAML reader, incl. YAML-to-JSON converter.
@@ -195,13 +208,16 @@ A curated list of awesome V frameworks, libraries, software and resources.
 ### Utilities
 
 *   [boj-server (⭐4)](https://github.com/hyperpolymath/boj-server) - Unified developer tool server using V for the network adapter layer. Exposes REST (port 7700), gRPC (7701), and GraphQL (7702) from a single V codebase. 18 capability cartridges loaded via Zig FFI with Idris2-verified interfaces.
+*   [coreutils (⭐206)](https://github.com/vlang/coreutils) - Programs equivalent to GNU coreutils.
 *   [emoji-mart-desktop (⭐24)](https://github.com/ttytm/emoji-mart-desktop) - An emoji picker created with V, webview and SvelteKit.
 *   [qptorrent (⭐37)](https://github.com/qptorrent/qptorrent) - A minimal GUI/CLI BitTorrent client written in V + vlang/gui.
+*   [ripgrep.v (⭐11)](https://github.com/vlang/ripgrep.v) - V translation of ripgrep.
 *   [unix-emulators-win (⭐1)](https://github.com/Ddiidev/unix-emulators-win) - Collection of 16 UNIX utilities rewritten in V for Windows.
 *   [v-nodejs-addon (⭐7)](https://github.com/fanlia/v-nodejs-addon) - An demo of how to create a Node.js addon with V.
 
 ### Web
 
+*   [ghui (⭐24)](https://github.com/vlang/ghui) - Native GitHub issue and pull request browser built with ui2.
 *   [Gitly (⭐1.5k)](https://github.com/vlang/gitly) - A light and fast SCM alternative to GitHub/GitLab written in V.
 *   [gitval (⭐7)](https://github.com/davlgd/gitval) - A static site generator for Git repositories, written in V.
 *   [Heroku Buildpack for V (⭐2)](https://github.com/zztkm/heroku-buildpack-v) - Deploy V apps on Heroku.
@@ -219,6 +235,7 @@ A curated list of awesome V frameworks, libraries, software and resources.
 *   [Vieter (⭐11)](https://github.com/ChewingBever/vieter) - Arch Linux repository server & package build system, written in V.
 *   [Vlang Benchmarks Visualization (⭐9)](https://github.com/ArtemkaKun/VlangBenchmarksVisualization) - Fancy statistics and plots for *[Is V still fast?](https://fast.vlang.io/)*.
 *   [vorum (⭐226)](https://github.com/vlang/vorum) - Open-source blogging/forum software written in V.
+*   [vox (⭐376)](https://github.com/vox-browser/vox) - Browser engine written 100% in V.
 *   [vss (⭐43)](https://github.com/vssio/vss) - Easy-to-use static site generator.
 *   [VTik (⭐19)](https://github.com/Sharqo78/VTik) - TikTok and Twitter video downloader app (CLI / Telegram Bot).
 
@@ -227,6 +244,7 @@ A curated list of awesome V frameworks, libraries, software and resources.
 ### Artificial intelligence
 
 *   [langchainv (⭐3)](https://github.com/vlang-science/langchainv) - Composable language model application framework for V, targeting LangChainGo feature parity.
+*   [luroa-v (⭐0)](https://github.com/ck1387/luroa-v) - Zero-dependency V toolkit for dual-engine AI image (4K DPI) and MiniMax H3 native-audio video shot specs and A2A JSON-RPC payloads.
 
 ### Audio
 
@@ -236,6 +254,7 @@ A curated list of awesome V frameworks, libraries, software and resources.
 
 ### Automation
 
+*   [auto (⭐20)](https://github.com/islonely/auto) - Cross-platform mouse and keyboard manipulation.
 *   [v-webdriver (⭐25)](https://github.com/quaesitor-scientiam/v-webdriver) - A V language implementation of the W3C WebDriver protocol for browser automation.
 *   [vrobot (⭐53)](https://github.com/eioo/vrobot) - Desktop automation for V.
 
@@ -258,6 +277,7 @@ A curated list of awesome V frameworks, libraries, software and resources.
 *   [firebird (⭐6)](https://github.com/einar-hjortdal/firebird) - Client for Firebird SQL.
 *   [leveldb (⭐10)](https://github.com/vlang/leveldb) - Pure V implementation of LevelDB.
 *   [mongodb (⭐51)](https://github.com/vlang/mongo) - A MongoDB driver for V.
+*   [MongrelDB-V (⭐10)](https://github.com/visorcraft/MongrelDB-V) - Pure V client for MongrelDB, an embedded and server database with SQL, vector and full-text search.
 *   [redict (⭐10)](https://github.com/einar-hjortdal/redict) - Client for Redict, a LGPL-3.0-only fork of Redis (compatible with Redis <=7.2.4).
 *   [redis (⭐70)](https://github.com/patrickpissurno/vredis) - A Redis client for V, written in V.
 *   [vduckdb (⭐48)](https://github.com/rodabt/vduckdb) - A DuckDB client wrapper for V.
@@ -298,10 +318,12 @@ A curated list of awesome V frameworks, libraries, software and resources.
 
 ### Graphics
 
+*   [imgui (⭐5)](https://github.com/antono2/imgui) - Generated bindings for Dear ImGui and ImPlot.
 *   [sdl (⭐106)](https://github.com/vlang/sdl) - Official SDL2 & SDL3 bindings for V.
 *   [sgldraw (⭐11)](https://github.com/larpon/sgldraw) - An experimental real-time vector render V module based on `sokol.sgl`.
 *   [svgg (⭐10)](https://github.com/Avocadocs/svgg) - V module to load and resterize svg file into `gg.Image` object.
 *   [V Earcut (⭐15)](https://github.com/Larpon/earcut) - fast (real-time) polygon triangulation library based on [mapbox/Earcut (⭐2.6k)](https://github.com/mapbox/earcut) to handle holes, twisted polygons, degeneracies and self-intersections.
+*   [V3D (⭐0)](https://github.com/trufae/v3d) - Software 3D engine that renders scenes to an RGB framebuffer.
 *   [vglyph (⭐30)](https://github.com/vlang/vglyph) - High-performance text rendering engine for the V programming language, built on Pango, FreeType, and Sokol.
 *   [viup (⭐45)](https://github.com/kjlaw89/viup) - V wrapper for the C-based cross-platform UI library, IUP.
 *   [vsdl (⭐13)](https://github.com/kjlaw89/vsdl) - V wrapper for the C-based SDL library.
@@ -312,6 +334,7 @@ A curated list of awesome V frameworks, libraries, software and resources.
 *   [vsdl2 (⭐48)](https://github.com/nsauzede/vsdl2) - A libSDL2 wrapper.
 *   [vsl.vcl (⭐411)](https://github.com/vlang-science/vsl/tree/main/vcl#readme) - VCL is a high level way of writing programs with OpenCL using V. These are highly opinionated OpenCL bindings for V. It tries to make GPU computing easy, with some sugar abstraction, V's concurrency and channels.
 *   [vsl.plot (⭐411)](https://github.com/vlang-science/vsl/tree/main/plot#readme) - Plotting module for VSL with 85+ examples. Create line charts, scatter plots, 3D surfaces, bar charts, box plots, histograms, heatmaps, and more.
+*   [vulkan (⭐11)](https://github.com/antono2/vulkan) - Generated Vulkan and Vulkan Video bindings.
 
 ### Interoperability
 
@@ -345,6 +368,7 @@ A curated list of awesome V frameworks, libraries, software and resources.
 
 ### Scientific computing
 
+*   [vframes (⭐29)](https://github.com/rodabt/vframes) - Pandas-inspired data manipulation library, built on DuckDB.
 *   [vplot (⭐16)](https://github.com/erdetn/vplot) - V wrapper for GNU Plot (`gnuplot_i`).
 *   [vsl (⭐411)](https://github.com/vlang-science/vsl) - A Scientific Library with a great variety of different modules. Although most modules offer pure-V definitions, it also provides modules that wrap known C libraries among other backends that allow high performance computing as an alternative. Also provides opinionated wrappers for OpenBLAS, LAPACKE, MPI, OpenCL among other libraries.
 *   [vsl.fft (⭐411)](https://github.com/vlang-science/vsl/tree/main/fft#readme) - Fast Fourier Transform module for VSL. Includes real and complex FFT with multiple backend options.
@@ -397,12 +421,15 @@ A curated list of awesome V frameworks, libraries, software and resources.
 ### User Interface toolkits
 
 *   [bobatea (⭐26)](https://github.com/tauraamui/bobatea) - TUI framework inspired by Bubble Tea.
+*   [gui (⭐204)](https://github.com/vlang/gui) - Official immediate mode UI framework.
 *   [iUI (⭐160)](https://github.com/isaiahpatton/ui) - Isaiah's cross-platform GUI library for V. Inspired by the syntax of Java's Swing.
 *   [mui (⭐112)](https://github.com/malisipi/mui) - A Cross-Platform UI library for Windows, Linux, Android and Web.
 *   [V UI (⭐2.5k)](https://github.com/vlang/ui) - Integrated cross platform UI toolkit for Windows, macOS, Linux, Android, iOS and the web.
 *   [vgtk3 (⭐64)](https://github.com/vgtk/vgtk3) - A wrapper for GTK3 in V.
 *   [vig (⭐55)](https://github.com/nsauzede/vig) - Bindings for [Dear ImGui (⭐77k)](https://github.com/ocornut/imgui) GUI toolkit.
+*   [v-imgui (⭐0)](https://github.com/MartenH/v-imgui) - Dear ImGui (docking branch) and ImPlot for V: the whole API generated from cimgui, an idiomatic layer, and a GLFW + OpenGL 3 host on Linux, Windows and macOS.
 *   [vnk (⭐52)](https://github.com/nsauzede/vnk) - Bindings for [Nuklear (⭐14k)](https://github.com/vurtun/nuklear) GUI toolkit.
+*   [VTK (⭐6)](https://github.com/trufae/vtk) - Terminal UI toolkit for building windowed applications with retro-style widgets and mouse and keyboard input.
 *   [V-WebUI (⭐130)](https://github.com/webui-dev/v-webui) - A wrapper for WebUI. A lightweight library that allows you to use any web browser as a GUI, with V in the backend and HTML5 in the frontend.
 *   [webview (⭐83)](https://github.com/ttytm/webview) - Bindings for webview. A tiny library to build modern cross-platform GUI applications. It allows to combine V with modern web technologies to design a graphical user interface.
 
@@ -410,7 +437,10 @@ A curated list of awesome V frameworks, libraries, software and resources.
 
 *   [dialog (⭐35)](https://github.com/ttytm/dialog) - A cross-platform utility library to open system dialogs - open files, message boxes, color-pickers etc.
 *   [dotenv (⭐4)](https://github.com/einar-hjortdal/dotenv) - Loads environment variables from a .env file for development purposes.
+*   [i18n (⭐5)](https://github.com/nepinhum/i18n) - Internationalization (i18n) translation library.
 *   [json2v (⭐33)](https://github.com/ldedev/Json2V) - Convert a json to a struct in Vlang.
+*   [libsodium (⭐32)](https://github.com/vlang/libsodium) - Bindings for the libsodium cryptography library.
+*   [markdown (⭐64)](https://github.com/vlang/markdown) - Convert Markdown to HTML, based on md4c.
 *   [objc (⭐11)](https://github.com/magic003/objc) - V bindings to Objective-C runtime.
 *   [range (⭐35)](https://github.com/Delta456/range) - Functionality of Python's range() in V.
 *   [structlog (⭐2)](https://github.com/gechandesu/structlog) - Structured logs library for V.
@@ -423,10 +453,13 @@ A curated list of awesome V frameworks, libraries, software and resources.
 *   [VInstall (⭐45)](https://github.com/malisipi/VInstall) - A cross-platform installer creator.
 *   [votp (⭐19)](https://github.com/OdaiGH/votp) - TOTP and HOTP implementation in v.
 *   [vpqc (⭐0)](https://github.com/vlang-science/vpqc) - V Post-Quantum Cryptography: pure-V FIPS 203 ML-KEM, FIPS 204/205, X25519+ML-KEM-768 hybrid, and NIST IR 8547 migration tooling.
+*   [vschema (⭐2)](https://github.com/gil-silva/vschema) - Fast JSON Schema validation.
 
 ### Web
 
+*   [autotouch (⭐0)](https://github.com/Autotouch-AI/autotouch-v) - Official zero-dependency V SDK for the Autotouch AI B2B sales engagement REST API.
 *   [blobly (⭐1)](https://github.com/einar-hjortdal/blobly) - Central file server.
+*   [datastar-v (⭐0)](https://github.com/nunsez/datastar-v) - Datastar SDK, generating Server-Sent Events to patch DOM elements and signals.
 *   [jsonrpcv (⭐8)](https://github.com/Te4nick/jsonrpcv) - JSON-RPC 2.0 client+server implementation in pure V.
 *   [pico.v (⭐135)](https://github.com/S-YOU/pico.v) - A web server in V based on picoev and picohttpparser.
 *   [sessions (⭐10)](https://github.com/einar-hjortdal/sessions) - Web-framework-agnostic sessions library.
@@ -436,6 +469,7 @@ A curated list of awesome V frameworks, libraries, software and resources.
 *   [v-sm3 (⭐1)](https://github.com/deatil/v-sm3) - A SM3 hash function for vlang.
 *   [validate (⭐25)](https://github.com/endeveit/v-validate) - A simple library to validate strings in V.
 *   [valval (⭐157)](https://github.com/taojy123/valval) - Web framework written in V, improved by vweb.
+*   [vanilla (⭐42)](https://github.com/enghitalo/vanilla) - Minimalist, high-performance HTTP server.
 *   [vcurrency (⭐7)](https://github.com/mehtaarn000/vcurrency) - API wrapper (written in V) for <https://api.exchangeratesapi.io>.
 *   [veb (⭐38k)](https://github.com/vlang/v/tree/master/vlib/veb) - V's built-in web framework.
 *   [vest (⭐8)](https://github.com/alexferl/vest) - A REST client in V.
@@ -457,6 +491,7 @@ A curated list of awesome V frameworks, libraries, software and resources.
 ### Books
 
 *   [Getting Started with V Programming - Navule Pavan Kumar Rao - Packt 2021 Dec](https://www.amazon.com/Getting-Started-Programming-end-end-ebook/dp/B09FKK3JL7/ref=sr_1_1?keywords=Getting+started+with+V+programming\&qid=1639480830\&sr=8-1) - Introductory book on V.
+*   [The V Book](https://metif12.github.io/v-book/) - A complete, example-first guide to V, from the first program to memory, concurrency and shipping one binary. Every example is compiled and run, in 17 languages.
 
 ### Communities
 
@@ -465,6 +500,8 @@ A curated list of awesome V frameworks, libraries, software and resources.
 ### Editor plugins
 
 *   [tree-sitter-v (⭐4)](https://github.com/undivisible/tree-sitter-v) - Tree-sitter grammar for V language. Maintained fork with modern API, crates.io package, 244 node types.
+*   [visor (⭐5)](https://github.com/HuntedByTheIRS/visor) - Feature-rich language server for V.
+*   [vls (⭐377)](https://github.com/vlang/vls) - Official V language server.
 
 #### Atom
 
@@ -537,6 +574,7 @@ A curated list of awesome V frameworks, libraries, software and resources.
 
 *   [Advent of Code 2019 (⭐12)](https://github.com/mvlootman/aoc2019) - Solution of Advent of Code 2019 in V.
 *   [Advent of Code 2022 (⭐46)](https://github.com/vlang/adventofcode) - Solution of Advent of Code 2022 in V.
+*   [Exercism V track (⭐17)](https://github.com/exercism/vlang) - Exercism exercises in V.
 *   [Rosetta Code in V](https://rosettacode.org/wiki/Category:V_\(Vlang\)) - Solutions for Rosetta Code in V.
 *   [SoloLearn Coding Challenges (⭐15)](https://github.com/Serkonda/v-sololearn-coding-challenges) - Implementation of the SoloLearn coding challenges in V.
 
@@ -548,9 +586,11 @@ A curated list of awesome V frameworks, libraries, software and resources.
 ### Tutorials
 
 *   [Learn V in Y Minutes (⭐60)](https://github.com/v-community/learn_v_in_y_minutes)
+*   [tour-of-v (⭐6)](https://github.com/metif12/tour-of-v) - Interactive tour of V, built with veb.
 *   [V by Example (⭐179)](https://github.com/v-community/v_by_example) - V book as [GitBook](https://v-community.gitbook.io/v-by-example/).
 *   [V for Node Devs (⭐29)](https://github.com/Thigidu/vlang-for-nodejs-developers) - Vlang for node js developers.
 *   [V learning notes (⭐176)](https://github.com/lydiandy/vlang_note) - Personal learning notes in Chinese.
+*   [V Programming Comprehensive Guide (⭐9)](https://github.com/codecaine-zz/V-Programming-Comprehensive-Guide) - Zero-to-hero V tutorial, from variables to concurrency and the standard library.
 
 ### Videos
 

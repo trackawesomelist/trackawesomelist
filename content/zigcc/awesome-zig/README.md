@@ -6,6 +6,12 @@ A collaborative list of awesome Zig libraries and resources.
 
 [ Daily / [Weekly](/content/zigcc/awesome-zig/week/README.md) / [Overview](/content/zigcc/awesome-zig/readme/README.md) ]
 
+## [Dec 15, 2026](/content/2026/12/15/README.md)
+
+### Network & Web / Web Framework
+
+*   [zoda (⭐0)](https://github.com/kamalogudah/zoda) - A small Zig web toolkit inspired by Roda. AI-assisted.
+
 ## [Dec 14, 2026](/content/2026/12/14/README.md)
 
 ### Systems Programming / Compilers and Interpreters

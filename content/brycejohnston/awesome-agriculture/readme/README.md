@@ -12,9 +12,11 @@ Open source technology for agriculture, farming, and gardening
 
 > A curated list of awesome open source technology for agriculture, farming, and gardening.
 
+**Browse the list with search, activity and licence badges at [awesome-agriculture.gdf.org.au](https://awesome-agriculture.gdf.org.au/).**
+
 [Agriculture](https://en.wikipedia.org/wiki/Agriculture) is the science and art of cultivating plants and livestock for food and materials.
 
-Contributions welcome! Please follow the [contributing guidelines (⭐1.9k)](https://github.com/brycejohnston/awesome-agriculture/blob/master/contributing.md).
+Contributions welcome! Please follow the [contributing guidelines (⭐1.9k)](https://github.com/growingdatafoundation/awesome-agriculture/blob/master/contributing.md).
 
 ## Contents
 
@@ -58,6 +60,7 @@ Contributions welcome! Please follow the [contributing guidelines (⭐1.9k)](htt
 *   [Direct Beef Tools (⭐0)](https://github.com/cmhenry79/direct-beef-tools) - Browser-only worksheet for comparing another-sale net value with direct-to-customer beef break-even and target prices.
 *   [farm-calculators (⭐24)](https://github.com/brycejohnston/farm-calculators) - WordPress plugin for calculating various farming and crop related information.
 *   [flower-farm-math (⭐0)](https://github.com/SaschaHeyer/flower-farm-math) - Zero-dependency JavaScript library for flower farm and farmer-florist math: wedding stem counts, costs-up CSA bouquet pricing, and a bloom-to-sales weekly reconciliation of stems cut vs. promised by variety.
+*   [lagarlab-wine-calculators (⭐0)](https://github.com/sebas2036/lagarlab-wine-calculators) - MIT-licensed, zero-dependency JavaScript library for winemaking calculations: molecular SO₂ and metabisulfite dose from pH, Brix to specific gravity conversion, and wine alcohol (ABV).
 *   [mycro-grow (⭐0)](https://github.com/SaschaHeyer/mycro-grow) - JavaScript library and CLI for gourmet mushroom cultivation math: substrate hydration, spawn ratio, biological-efficiency yield, and batch economics.
 *   [yard-material-coverage-data (⭐1)](https://github.com/demi-valerith/yard-material-coverage-data) - Open landscape material coverage, density, and bag conversion data with a reusable calculator component.
 

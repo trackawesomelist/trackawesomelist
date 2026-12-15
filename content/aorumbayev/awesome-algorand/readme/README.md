@@ -93,7 +93,7 @@ A curated list of production-grade Algorand tools, Post-Quantum security librari
 ### Post-Quantum Protocol & Libraries
 
 *   [Algorand Post-Quantum Track Record](https://algorand.co/post-quantum-track-record-algorand) - Overview of Algorand's post-quantum security roadmap, State Proofs, and enterprise quantum-safe infrastructure.
-*   [falcon (⭐51)](https://github.com/algorand/falcon) - Official Go implementation of the NIST-selected Falcon post-quantum signature scheme used by Algorand.
+*   [falcon (⭐51)](https://github.com/algorand/falcon) - Official C implementation (with Go bindings) of the NIST-selected Falcon post-quantum signature scheme used by Algorand.
 *   [falcon-py (⭐1)](https://github.com/algorandfoundation/falcon-py) - Python bindings for Algorand Falcon-1024 post-quantum signatures.
 *   [falcon-ts-wasm (⭐2)](https://github.com/algorandfoundation/falcon-ts-wasm) - TypeScript and WebAssembly library for Falcon-1024 post-quantum signing in browsers and Node.js.
 *   [Post-Quantum Accounts Guide](https://dev.algorand.co/concepts/accounts/post-quantum/) - Official developer documentation for native Falcon-1024 post-quantum accounts on Algorand.
@@ -112,7 +112,6 @@ A curated list of production-grade Algorand tools, Post-Quantum security librari
 
 *   [avm-semantics (⭐15)](https://github.com/runtimeverification/avm-semantics) - Formal K-framework semantics of the Algorand Virtual Machine and TEAL for verification.
 *   [Runtime Verification](https://runtimeverification.com/smartcontract) - Formal verification and smart contract auditing for Algorand DeFi protocols.
-*   [Vantage Point Security](https://www.vpsec.io/) - Smart contract, wallet, and penetration testing audits for the Algorand ecosystem ([published reports (⭐3)](https://github.com/vantagepointreports/releases)).
 
 ## AI & Agentic Infrastructure
 
@@ -123,9 +122,9 @@ A curated list of production-grade Algorand tools, Post-Quantum security librari
 *   [algorand-mcp (⭐44)](https://github.com/GoPlausible/algorand-mcp) - Algorand Model Context Protocol (MCP) server and client by GoPlausible.
 *   [algorand-remote-mcp (⭐15)](https://github.com/GoPlausible/algorand-remote-mcp) - Remote SSE Algorand MCP server deployed as a Cloudflare Worker.
 *   [arcontextify (⭐8)](https://github.com/aorumbayev/arcontextify) - Algorand ARC-56 app spec to MCP server converter.
-*   [OnchainPulse ASA Safety Scanner](https://onchainpulse.theaslangroupllc.com) - Automated ASA token-safety scanner returning CLEAR/CAUTION/AVOID verdicts per call via x402 in Algorand USDC.
-*   [presign-guard-wallet](https://www.npmjs.com/package/presign-guard-wallet) - AI agent wallet with spending limits and pre-sign risk checks for x402 USDC payments on Algorand.
-*   [VibeKit (⭐27)](https://github.com/gabrielkuettel/vibekit) - CLI and MCP server giving AI coding assistants the skills and tools to build on Algorand.
+*   [OnchainPulse ASA Safety Scanner](https://onchainpulse.theaslangroupllc.com) - Automated Algorand ASA pre-trade safety scanner (`/api/asatoken`) returning CLEAR/CAUTION/AVOID verdicts via x402 micropayments (USDC on Base).
+*   [presign-guard-wallet](https://www.npmjs.com/package/presign-guard-wallet) - Multi-chain AI agent wallet (Algorand, EVM, Solana) with spending limits and pre-sign risk checks for x402 payments.
+*   [VibeKit (⭐27)](https://github.com/initlabsai/vibekit) - CLI and MCP server giving AI coding assistants the skills and tools to build on Algorand.
 *   [WAD-26-x402-demo (⭐8)](https://github.com/algorandfoundation/WAD-26-x402-demo) - Reference x402-gated API demo with React client, Express merchant server, and custom Algorand facilitator.
 *   [x402 on Algorand](https://x402-doctor.fizzl.eu/algorand) - Daily-checked status index of x402 endpoints accepting USDC on Algorand with seller and per-call pricing.
 *   [x402-demo (⭐14)](https://github.com/algorandfoundation/x402-demo) - Official Algorand Foundation reference implementation of the x402 payment protocol on Algorand.
@@ -138,14 +137,14 @@ A curated list of production-grade Algorand tools, Post-Quantum security librari
 *   [akita-sc (⭐18)](https://github.com/akita-protocol/akita-sc) - Modular Algorand TypeScript smart contract suite for ARC-58 abstracted accounts, wallet plugins, and DeFi/social primitives.
 *   [d-asa (⭐14)](https://github.com/cusma/d-asa) - Debt Algorand Standard Application reference implementations conforming to ACTUS financial standards.
 *   [tealish](https://tealish.tinyman.org/en/latest/) - Readable procedural language compiling to TEAL for fine-grained AVM control.
-*   [TEALScript (⭐53)](https://github.com/algorand-devrel/TEALScript) - TypeScript-based smart contract compiler for Algorand.
+*   [TEALScript (⭐53)](https://github.com/algorandfoundation/TEALScript) - TypeScript-based smart contract compiler for Algorand.
 
 ### Official & Community SDKs
 
+*   [algonaut (⭐71)](https://github.com/manuelmauro/algonaut) - Community Rust SDK for Algorand.
 *   [algonaut.js (⭐10)](https://github.com/thencc/algonautjs) - Frontend-friendly TypeScript wrapper around the Algorand SDK.
 *   [asa-metadata-registry-ts (⭐2)](https://github.com/algorandfoundation/asa-metadata-registry-ts) - Official TypeScript SDK for the ARC-89 ASA Metadata Registry.
 *   [conduit (⭐44)](https://github.com/algorand/conduit) - Algorand's modular Go data pipeline framework for streaming blocks and state.
-*   [dart-algorand-sdk](https://pub.dev/packages/algorand_dart) - Dart and Flutter SDK for Algorand.
 *   [defly-connect (⭐10)](https://github.com/blockshake-io/defly-connect) - JavaScript SDK for integrating Defly Wallet into web applications.
 *   [dotnet-algorand-sdk (⭐40)](https://github.com/RileyGe/dotnet-algorand-sdk) - Community Algorand .NET SDK.
 *   [go-algorand (⭐1.4k)](https://github.com/algorand/go-algorand) - Official Go implementation of the Algorand node protocol.
@@ -155,7 +154,6 @@ A curated list of production-grade Algorand tools, Post-Quantum security librari
 *   [js-algorand-sdk (⭐296)](https://github.com/algorand/js-algorand-sdk) - Official Algorand JavaScript and TypeScript SDK.
 *   [perawallet-connect (⭐70)](https://github.com/perawallet/connect) - JavaScript SDK for integrating Pera Wallet into web applications.
 *   [py-algorand-sdk (⭐275)](https://github.com/algorand/py-algorand-sdk) - Official Algorand Python SDK.
-*   [rust-algorand-sdk (⭐71)](https://github.com/manuelmauro/algonaut) - Community Rust SDK for Algorand.
 *   [tinyman-py-sdk (⭐119)](https://github.com/tinymanorg/tinyman-py-sdk) - Official Tinyman AMM Python SDK.
 *   [unity-algorand-sdk (⭐31)](https://github.com/CareBoo/unity-algorand-sdk) - Algorand SDK for Unity games.
 
@@ -166,7 +164,6 @@ A curated list of production-grade Algorand tools, Post-Quantum security librari
 *   [Algorand Sandbox (⭐240)](https://github.com/algorand/sandbox) - Docker-based local Algorand development environment.
 *   [algorand-sdk-testing (⭐21)](https://github.com/algorand/algorand-sdk-testing) - Official cross-language testing framework for Algorand SDKs.
 *   [graviton (⭐18)](https://github.com/algorand/graviton) - Blackbox testing and property verification toolkit for TEAL programs.
-*   [irulan](https://irulan.dev/) - Open-source web app for deploying and testing Algorand smart contracts ([source (⭐4)](https://github.com/thencc/irulan)).
 *   [messagepack-debugger (⭐4)](https://github.com/algorand/messagepack-debugger) - Tool for visually comparing MessagePack objects during Algorand debugging.
 *   [Official Algod Container](https://hub.docker.com/r/algorand/algod) - Official Algorand node Docker image.
 *   [Official Conduit Container](https://hub.docker.com/r/algorand/conduit) - Official Conduit data pipeline Docker image.
@@ -181,7 +178,7 @@ A curated list of production-grade Algorand tools, Post-Quantum security librari
 *   [Defly Wallet](https://defly.app/) - Algorand mobile wallet with integrated DeFi swaps and portfolio tools.
 *   [Kibisis (⭐17)](https://github.com/kibis-is/web-extension) - Open-source Algorand browser extension wallet built with React and TypeScript.
 *   [Liquid Auth (⭐34)](https://github.com/algorandfoundation/liquid-auth) - Self-hosted passkey-to-keypair authentication and P2P signaling service ([JS client (⭐6)](https://github.com/algorandfoundation/liquid-auth-js)).
-*   [Pera Wallet](https://github.com/perawallet) - Open-source, community-driven Algorand wallet for mobile and web with post-quantum account support.
+*   [Pera Wallet](https://perawallet.app/) - Open-source, community-driven Algorand wallet for mobile and web with post-quantum Falcon account support ([GitHub](https://github.com/perawallet)).
 
 ### Wallet Development
 
@@ -200,7 +197,7 @@ A curated list of production-grade Algorand tools, Post-Quantum security librari
 ### SSI, DID & Verifiable Credentials
 
 *   [did-algo (⭐21)](https://github.com/algorandfoundation/did-algo) - Official `did:algo` Decentralized Identifier method specification and tooling.
-*   [GoPlausible](https://goplausible.com) - Provides the [PLAUSIBLE protocol](https://github.com/GoPlausible) for W3C DIDs and Verifiable Credentials on Algorand, plus [ThisDID](https://thisdid.com) universal resolver.
+*   [GoPlausible](https://goplausible.com) - Algorand x402 facilitator and W3C DID / Verifiable Credentials tooling, plus the [ThisDID](https://thisdid.com) universal resolver ([GitHub](https://github.com/GoPlausible)).
 *   [Rocca (⭐6)](https://github.com/algorandfoundation/Rocca) - Algorand Foundation digital identity and verifiable credentials platform ([mobile wallet (⭐5)](https://github.com/algorandfoundation/rocca-wallet)).
 
 ## Infrastructure & Consensus
@@ -211,7 +208,7 @@ A curated list of production-grade Algorand tools, Post-Quantum security librari
 *   [nodekit (⭐56)](https://github.com/algorandfoundation/nodekit) - Official Terminal UI for installing, upgrading, and managing Algorand participation nodes.
 *   [Nodely](https://nodely.io) - Free Algorand Node/Indexer APIs, node operation guides, and daily snapshots.
 *   [reti (⭐45)](https://github.com/algorandfoundation/reti) - Contracts, node daemon, and UI for decentralized consensus staking pools on Algorand.
-*   [SubQuery](https://subquery.network) - Open, decentralized cross-chain data indexer supporting Algorand ([quickstart](https://academy.subquery.network/quickstart/quickstart_chains/algorand.html)).
+*   [SubQuery](https://subquery.network) - Open, decentralized cross-chain data indexer supporting Algorand ([quickstart](https://subquery.network/doc/quickstart/quickstart_chains/algorand.html)).
 
 ### Bridges, Oracles & Telemetry
 
@@ -250,7 +247,7 @@ A curated list of production-grade Algorand tools, Post-Quantum security librari
 ### Workshops & Guides
 
 *   [Algorand Python Workshop (⭐6)](https://github.com/algorand-devrel/algorand-python-workshop) - Hands-on workshop for building smart contracts with Algorand Python and AlgoKit.
-*   [Algorand School (⭐82)](https://github.com/cusma/algorand-school) - Comprehensive slide deck covering Algorand protocol fundamentals.
+*   [Algorand School (⭐82)](https://github.com/cusma/algorand-school) - Community 2023-era slide deck covering Algorand protocol fundamentals.
 *   [Algorand TypeScript Workshop (⭐11)](https://github.com/algorand-devrel/algorand-typescript-workshop) - Hands-on workshop for building smart contracts with Algorand TypeScript and AlgoKit.
 *   [Zero to Hero Blockchain Algorand (⭐14)](https://github.com/VKappaKV/Zero-To-Hero-blockchain-Algorand) - Curated community learning path for Algorand developers.
 

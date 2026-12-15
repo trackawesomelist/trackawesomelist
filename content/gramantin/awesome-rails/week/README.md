@@ -6,6 +6,16 @@ A curated list of awesome things related to Ruby on Rails
 
 [ [Daily](/content/gramantin/awesome-rails/README.md) / Weekly / [Overview](/content/gramantin/awesome-rails/readme/README.md) ]
 
+## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
+
+### Articles / Other external resources
+
+*   [Add CAPTCHA token verification to a Rails form](https://docs.trustcomponent.com/captcha/frameworks/rails/)
+
+### Gems / Other external resources
+
+*   [autotouch (⭐0)](https://github.com/Autotouch-AI/autotouch-ruby) - A zero-dependency Ruby SDK for the Autotouch AI B2B sales engagement REST API. [:red\_circle:](https://rubygems.org/gems/autotouch)
+
 ## [Dec 14 - Dec 20, 2026](/content/2026/50/README.md)
 
 ### Gems / Other external resources

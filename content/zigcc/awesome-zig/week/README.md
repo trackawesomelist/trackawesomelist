@@ -12,6 +12,10 @@ A collaborative list of awesome Zig libraries and resources.
 
 *   [fola (⭐0)](https://github.com/kamalogudah/fola) - A Ruby-like programming language implemented in Zig. AI-assisted.
 
+### Network & Web / Web Framework
+
+*   [zoda (⭐0)](https://github.com/kamalogudah/zoda) - A small Zig web toolkit inspired by Roda. AI-assisted.
+
 ### Data & Science / Database
 
 *   [im-ng/cassandra.zig (⭐0)](https://github.com/im-ng/cassandra.zig) - A minimal Cassandra (CQL) client module written in Zig. AI-assisted.

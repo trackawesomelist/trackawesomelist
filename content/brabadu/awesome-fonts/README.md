@@ -6,6 +6,12 @@ Curated list of fonts and everything
 
 [ Daily / [Weekly](/content/brabadu/awesome-fonts/week/README.md) / [Overview](/content/brabadu/awesome-fonts/readme/README.md) ]
 
+## [Dec 15, 2026](/content/2026/12/15/README.md)
+
+### Other / Event listeners for fonts loading on a web page
+
+*   [OneFont (⭐2)](https://github.com/recursive-ai-oss/onefont-csharp) - Font loading, OpenType shaping, subsetting and WOFF2 output for .NET in pure C#
+
 ## [Dec 02, 2026](/content/2026/12/02/README.md)
 
 ### General
@@ -30,7 +36,7 @@ Curated list of fonts and everything
 
 ### Free fonts / Fonts
 
-*   [Vazirmatn Soft (⭐2)](https://github.com/truthofmatthew/vazirmatn-soft) - A rounded Persian and Arabic typeface based on Vazirmatn, with a variable weight axis
+*   [Vazirmatn Soft (⭐6)](https://github.com/truthofmatthew/vazirmatn-soft) - A rounded Persian and Arabic typeface based on Vazirmatn, with a variable weight axis
 
 ### JavaScript libs / Programming fonts with ligatures
 
@@ -52,7 +58,7 @@ Curated list of fonts and everything
 
 ### Free fonts / Fonts
 
-*   [Open Baskerville (⭐393)](https://github.com/klepas/open-baskerville)
+*   [Open Baskerville (⭐390)](https://github.com/klepas/open-baskerville)
 
 ## [Oct 16, 2026](/content/2026/10/16/README.md)
 
@@ -129,13 +135,13 @@ Curated list of fonts and everything
 
 ### Other / Event listeners for fonts loading on a web page
 
-*   [fnt (⭐655)](https://github.com/alexmyczko/fnt) - Apt for fonts, the missing font manager for macOS/linux
+*   [fnt (⭐658)](https://github.com/alexmyczko/fnt) - Apt for fonts, the missing font manager for macOS/linux
 
 ## [Sep 29, 2022](/content/2022/09/29/README.md)
 
 ### Free fonts / Fonts
 
-*   [Urbanist (⭐574)](https://github.com/coreyhu/Urbanist) - Geometric sans-serif variable font
+*   [Urbanist (⭐579)](https://github.com/coreyhu/Urbanist) - Geometric sans-serif variable font
 
 ## [Jul 07, 2022](/content/2022/07/07/README.md)
 
@@ -153,7 +159,7 @@ Curated list of fonts and everything
 
 ### Emojis / Fonts
 
-*   [Crypto Puzzles (⭐36)](https://github.com/2d4d/crypto_puzzles)
+*   [Crypto Puzzles (⭐37)](https://github.com/2d4d/crypto_puzzles)
 
 ### Iconic fonts / Fonts
 
@@ -163,7 +169,7 @@ Curated list of fonts and everything
 
 ### JavaScript libs / Programming fonts with ligatures
 
-*   [Beatrix (⭐49)](https://github.com/funbox/beatrix) - A tool to chop off useless fonts glyphs and convert TTF/OTF into WOFF & WOFF2
+*   [Beatrix (⭐50)](https://github.com/funbox/beatrix) - A tool to chop off useless fonts glyphs and convert TTF/OTF into WOFF & WOFF2
 
 ## [Oct 05, 2020](/content/2020/10/05/README.md)
 
@@ -222,7 +228,7 @@ Curated list of fonts and everything
 
 ### Free fonts / Fonts
 
-*   [Libre Franklin (⭐428)](https://github.com/impallari/Libre-Franklin) - An interpretation and expansion based on Morris Fuller Benton’s 1912 classic
+*   [Libre Franklin (⭐429)](https://github.com/impallari/Libre-Franklin) - An interpretation and expansion based on Morris Fuller Benton’s 1912 classic
 
 ## [Oct 01, 2018](/content/2018/10/01/README.md)
 
@@ -240,13 +246,13 @@ Curated list of fonts and everything
 
 ### Free fonts / Fonts
 
-*   [Barlow (⭐839)](https://github.com/jpt/barlow) - A grotesk variable font superfamily
+*   [Barlow (⭐844)](https://github.com/jpt/barlow) - A grotesk variable font superfamily
 
 ## [Mar 06, 2018](/content/2018/03/06/README.md)
 
 ### Free fonts / Fonts
 
-*   [Amstelvar (⭐372)](https://github.com/TypeNetwork/Amstelvar) - A parametric variable font
+*   [Amstelvar (⭐374)](https://github.com/TypeNetwork/Amstelvar) - A parametric variable font
 *   [Inter (⭐20k)](https://github.com/rsms/inter) - A typeface specially designed for user interfaces
 
 ## [Mar 05, 2018](/content/2018/03/05/README.md)
@@ -287,7 +293,7 @@ Curated list of fonts and everything
 
 ### Free fonts / Collections
 
-*   [Zilla Slab (⭐461)](https://github.com/mozilla/zilla-slab) - Mozilla font
+*   [Zilla Slab (⭐462)](https://github.com/mozilla/zilla-slab) - Mozilla font
 
 ### Programming fonts / Fonts
 
@@ -344,14 +350,14 @@ Curated list of fonts and everything
 
 *   [alfred-emoji-workflow (⭐633)](https://github.com/carlosgaldino/alfred-emoji-workflow) - Alfred 2 workflow for searching emoji codes
 *   [emoji-cheat-sheet.com (⭐6.3k)](https://github.com/WebpageFX/emoji-cheat-sheet.com) - A one pager for emojis on Campfire and GitHub
-*   [emoji-data-js (⭐64)](https://github.com/mroth/emoji-data-js) - Emoji encoding swiss army knife for NodeJS
-*   [emoji-minesweeper (⭐907)](https://github.com/muan/emoji-minesweeper) - Minesweeper game made with emojis
+*   [emoji-data-js (⭐65)](https://github.com/mroth/emoji-data-js) - Emoji encoding swiss army knife for NodeJS
+*   [emoji-minesweeper (⭐906)](https://github.com/muan/emoji-minesweeper) - Minesweeper game made with emojis
 *   [emoji-regex (⭐1.9k)](https://github.com/mathiasbynens/emoji-regex) - A regular expression to match all Emoji-only symbols as per the Unicode Standard
 *   [emoji-rspec (⭐172)](https://github.com/cupakromer/emoji-rspec) - Custom Emoji Formatters for RSpec
 *   [emoji-translate (⭐1.7k)](https://github.com/notwaldorf/emoji-translate) - Translate text to emoji
 *   [emoji (⭐304)](https://github.com/leereilly/emoji) - All of the emoji supported on GitHub pull requests, issues, comments, commit messages, markdown files, etc
 *   [emoji (⭐2.3k)](https://github.com/muan/emoji) - Find the emoji that echoes your mind
-*   [emoji (⭐444)](https://github.com/wpeterson/emoji) - A gem. For Emoji. For everyone.
+*   [emoji (⭐441)](https://github.com/wpeterson/emoji) - A gem. For Emoji. For everyone.
 *   [emojidex (⭐10)](https://github.com/emojidex/emojidex) - Emoji-as-a-service provider and set of tools and assets
 *   [emojify (⭐1.6k)](https://github.com/mrowa44/emojify) - Emoji on the command line
 *   [emojilib (⭐1.8k)](https://github.com/muan/emojilib) - Emoji keyword library
@@ -365,7 +371,7 @@ Curated list of fonts and everything
 *   [mojime (⭐56)](https://github.com/JuanitoFatas/mojime) - Outputs random emojis
 *   [php-emoji (⭐1.2k)](https://github.com/iamcal/php-emoji) - A PHP Emoji conversion library
 *   [twemoji (⭐18k)](https://github.com/twitter/twemoji) - Twitter Emoji for Everyone
-*   [vim-emoji (⭐615)](https://github.com/junegunn/vim-emoji) - Emoji in Vim
+*   [vim-emoji (⭐617)](https://github.com/junegunn/vim-emoji) - Emoji in Vim
 
 ## [Mar 07, 2017](/content/2017/03/07/README.md)
 
@@ -398,7 +404,7 @@ Curated list of fonts and everything
 *   [Appa Sariicon (⭐33)](https://github.com/sariina/appa-sariicon) - 147 8-bit retro style webfont icons form web and mobile
 *   [Country Icons (⭐13k)](https://github.com/lipis/flag-icon-css) - A collection of all country flags in SVG and CSS
 *   [Font Custom (⭐3.3k)](https://github.com/FontCustom/fontcustom) - Icon font generator
-*   [font-mfizz (⭐537)](https://github.com/fizzed/font-mfizz) - Vector Icons for Technology and Software Geeks
+*   [font-mfizz (⭐536)](https://github.com/fizzed/font-mfizz) - Vector Icons for Technology and Software Geeks
 *   [FontAwesomeKit (⭐2.8k)](https://github.com/PrideChung/FontAwesomeKit) - Icon font library for iOS. Currently supports Font-Awesome, Foundation icons, Zocial, and ionicons.
 *   [fontello](http://fontello.com) - Iconic fonts scissors
     *   [brandico.font](http://fontello.github.io/brandico.font/demo.html) - Font with logos of social services & messagers
@@ -417,14 +423,14 @@ Curated list of fonts and everything
 *   [stackicons (⭐946)](https://github.com/parkerbennett/stackicons) - Icon font and Sass-based construction kit for Stackicons-Social, which supports multiple button shapes and a unique "multi-color" option in CSS for over 60 social brands
 *   [svg-icon](https://leungwensen.github.io/svg-icon/) - An ultimate SVG icons collection done right
 *   [weather-icons](http://erikflowers.github.io/weather-icons/) - 189 weather themed icons inspired by Font Awesome and ready for Bootstrap
-*   [Zocial (⭐191)](https://github.com/adamstac/zocial) - Sass and Compass CSS3 social buttons framework
+*   [Zocial (⭐192)](https://github.com/adamstac/zocial) - Sass and Compass CSS3 social buttons framework
     *   [CSS social buttons (⭐1.7k)](https://github.com/smcllns/css-social-buttons) - Entirely vector-based social buttons
 
 ### Programming fonts / Fonts
 
 *   [Adobe Fonts](https://github.com/adobe-fonts)
     *   [Source Code Pro](http://adobe-fonts.github.io/source-code-pro/)
-    *   [Source Han Serif (⭐9.8k)](https://github.com/adobe-fonts/source-han-serif)
+    *   [Source Han Serif (⭐9.9k)](https://github.com/adobe-fonts/source-han-serif)
     *   [Source Sans Pro (⭐3.8k)](https://github.com/adobe-fonts/source-sans-pro)
     *   [Source Serif Pro (⭐2.4k)](https://github.com/adobe-fonts/source-serif-pro)
 *   [Codeface (⭐6.5k)](https://github.com/chrissimpkins/codeface) - Gallery of monospaced fonts for developers
@@ -435,20 +441,20 @@ Curated list of fonts and everything
 ### Programming fonts / Programming fonts with ligatures
 
 *   [FiraCode (⭐82k)](https://github.com/tonsky/FiraCode) - Monospaced font with programming ligatures
-*   [Fixedsys Excelsior (⭐1.3k)](https://github.com/kika/fixedsys)
+    *   [FiraD2 (⭐5)](https://github.com/partrita/FiraD2) - FiraCode with Hangul glyphs from D2Coding
+*   [Fixedsys Excelsior (⭐1.4k)](https://github.com/kika/fixedsys)
 *   [Iosevka (⭐23k)](https://github.com/be5invis/Iosevka) - Spatially efficient monospace font family for programming. Built from code.
 *   [PragmataPro](https://www.fsd.it/shop/fonts/pragmatapro/) - Proprietary font with special ligatures for Haskell, Agda, APL, etc
 
 ### JavaScript libs / Programming fonts with ligatures
 
 *   [fontmin (⭐6.2k)](https://github.com/ecomfe/fontmin) - Font minifier
-*   [localFont (⭐844)](https://github.com/jaicab/localFont) - Save fonts in localStorage
-*   [opentype.js (⭐5k)](https://github.com/nodebox/opentype.js) - Parser and writer for TrueType and OpenType fonts
+*   [localFont (⭐843)](https://github.com/jaicab/localFont) - Save fonts in localStorage
+*   [opentype.js (⭐5.1k)](https://github.com/nodebox/opentype.js) - Parser and writer for TrueType and OpenType fonts
 *   [Typr.js (⭐1k)](https://github.com/photopea/Typr.js) - Parser and utility for working with fonts (TTF, OTF)
 
 ### Other / Event listeners for fonts loading on a web page
 
-*   [Font Squirrel Webfont Generator](https://www.fontsquirrel.com/tools/webfont-generator) - Upload OTF or TTF fonts, receive webfonts
 *   [FontForge (⭐8.1k)](https://github.com/fontforge/fontforge) - Cross-platform font editor
 *   [Powerline Fonts (⭐26k)](https://github.com/powerline/fonts) - Patched fonts for Powerline users
 

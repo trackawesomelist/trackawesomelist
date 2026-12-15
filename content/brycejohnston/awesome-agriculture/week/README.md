@@ -6,6 +6,12 @@ Open source technology for agriculture, farming, and gardening
 
 [ [Daily](/content/brycejohnston/awesome-agriculture/README.md) / Weekly / [Overview](/content/brycejohnston/awesome-agriculture/readme/README.md) ]
 
+## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
+
+### Calculators
+
+*   [lagarlab-wine-calculators (⭐0)](https://github.com/sebas2036/lagarlab-wine-calculators) - MIT-licensed, zero-dependency JavaScript library for winemaking calculations: molecular SO₂ and metabisulfite dose from pH, Brix to specific gravity conversion, and wine alcohol (ABV).
+
 ## [Dec 14 - Dec 20, 2026](/content/2026/50/README.md)
 
 ### Markets and Food Systems / United States
