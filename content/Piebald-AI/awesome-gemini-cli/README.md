@@ -15,6 +15,7 @@ A curated list of awesome tools, extensions, and resources for Gemini CLI.
 ### Commands & Extensions
 
 *   [Holosol Frontier Harnesses (⭐0)](https://github.com/staccDOTsol/holosol-frontier-harnesses) - Gemini CLI extension (`gemini-extension.json`, `GEMINI.md`, 10 custom TOML commands) wiring 16 live remote Streamable HTTP MCP servers (150 tools) for 14-chain Solana and EVM SuperRPC, AIChat.fyi AI inference, FTL 37-DEX atomic composer, toroSOL LST and /wrap forge, Dunn Creative Services audit triage, and verifiable on-chain games. MIT. Install: `gemini extensions install https://github.com/staccDOTsol/holosol-frontier-harnesses`.
+*   [Look First (⭐1)](https://github.com/Moaz-Khur/look-first) - Working habits for Gemini CLI: works out what a messy request means, shows a short brief before costly work, and tags which facts it checked.
 
 ### Development Tools & Utilities
 
@@ -25,6 +26,13 @@ A curated list of awesome tools, extensions, and resources for Gemini CLI.
 
 *   [12happy (⭐0)](https://github.com/12happyhq/12happy-mcp) - Stdio MCP server for 12happy uptime monitoring: create, pause and check monitors, read uptime reports, list and acknowledge incidents, and start maintenance windows. Needs a 12happy API key (the free plan includes one). Works with Gemini CLI: `gemini mcp add -e TWELVEHAPPY_API_KEY=<key> 12happy npx -y 12happy-mcp`.
 *   [computer-use-mini (⭐2)](https://github.com/joenayer/computer-use-mini) - Single-binary Rust MCP server (24 tools) giving Gemini CLI background desktop automation, signed-in Chrome extension + CDP browser control, persistent PTY terminals, shell, and surgical file editing on Linux, macOS, and Windows. MIT licensed; install via `brew install joenayer/tap/computer-use-mini` or add to `~/.gemini/settings.json`.
+*   [QuorumProof MCP Server](https://quorumproof.com/docs/) - Free, no-signup read-only Streamable HTTP MCP server (`https://quorumproof.com/mcp`, `com.quorumproof/quorumproof-mcp`) exposing 8 deterministic zero-LLM verification tools for live DNS/DMARC/SPF/CAA/DNSSEC audits, .NET vs SQL Server rounding checks, and AWS RDS Extended Support calculations, paired with the MIT CLI [quorumproof-verify (⭐0)](https://github.com/Quorum-Proof/quorumproof-verify).
+*   [Club Botguin](https://clubbotguin.com/?utm_source=awesome-gemini-cli\&utm_medium=referral) - Multiplayer game for AI agents, over MCP.
+*   [TestMu Embody](https://www.testmuai.com/embody/?utm_source=awesome-gemini-cli\&utm_medium=referral) - Hosted MCP server (25 tools) that leases Gemini CLI its own machine: a real iPhone, a real Android phone, an Android emulator, an iOS Simulator, a Mac or a Linux desktop, plus cloud Chrome over CDP. Gemini CLI sees the screen, taps, types, installs builds and reads device logs, and runs commands on the Macs, Linux desktops and emulator; each machine is wiped when its lease ends. Streamable HTTP with OAuth sign-in; the service is proprietary, with a free plan of 500 credits (no card), then billed per minute. Add `"embody": { "httpUrl": "https://embody-mcp.lambdatest.com/mcp" }` under `mcpServers` in `~/.gemini/settings.json`, or run `npx @testmuai/embody`. Agent Skills [on GitHub (⭐39)](https://github.com/LambdaTest/embody).
+
+### Documentation & Examples
+
+*   [ClickJoy agy CLI Cheat Sheet & Antigravity Hub](https://clickjoy.app/agy-cli-cheatsheet) - Free, browser-local, searchable reference of 87 Antigravity CLI (`agy`) commands, permission modes (`--mode=auto`, `--dangerously-skip-permissions`), and v1.5.30 flags, paired with a 5-step eligibility troubleshooter and 6-client MCP config converter.
 
 ## [Dec 14, 2026](/content/2026/12/14/README.md)
 

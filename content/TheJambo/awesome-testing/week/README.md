@@ -45,6 +45,10 @@ A curated list of testing resources
 
 *   [stranger-suite (⭐0)](https://github.com/RakTikoo/stranger-suite) - Tests whether a project's README and API docs work for a newcomer who has never seen the project.
 
+### Training (Includes developer training for automation testers) / Static Analysis
+
+*   [CodeKru](https://tools.codekru.com/) - Hands-on Selenium (Java, Python), Playwright and REST Assured exercises that run in the browser on real Chrome and are checked instantly, plus free online Selenium and Playwright compilers. The first lessons of each course are free.
+
 ## [Dec 14 - Dec 20, 2026](/content/2026/50/README.md)
 
 ### Software / API Testing

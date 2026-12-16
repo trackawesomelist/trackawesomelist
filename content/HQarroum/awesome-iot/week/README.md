@@ -8,6 +8,10 @@
 
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
+### Software / Miscellaneous
+
+*   [Home Twin (⭐28)](https://github.com/Alex-2t/home-twin) - Live 3D floor plan of your home for Home Assistant: draw it over a photo of your plan or let AI read the photo; lights, doors, curtains, climate and sensors live in 3D. No Blender, no YAML.
+
 ### Articles / [JavaScript on Things: Hardware for Web Developers](https://www.manning.com/books/javascript-on-things) (2018 - est.) *by [Lyza Danger Gardner](https://www.amazon.com/s/ref=dp_byline_sr_book_1?ie=UTF8&text=Lyza+Danger+Gardner&search-alias=books&field-author=Lyza+Danger+Gardner&sort=relevancerank)* [early access book]
 
 *   [RTOS vs Embedded Linux vs Bare Metal: How to Choose for a Connected Device](https://indeema.com/blog/rtos-vs-embedded-linux) - How the choice between bare metal, an RTOS and embedded Linux affects hardware cost, power, boot time and long-term security maintenance.
@@ -134,7 +138,7 @@
 ### Software / Frameworks
 
 *   [Iotellect](https://iotellect.com) - A low-code IoT platform for device integration, data collection, and real-time visualization. Supports MQTT, OPC UA, Modbus, and 50+ industrial protocols with drag-and-drop UI builder.
-*   [Jumpstarter (⭐237)](https://github.com/jumpstarter-dev/jumpstarter) - Open source hardware-in-the-loop testing framework for automated testing on real and virtual IoT hardware with CI/CD integration.
+*   [Jumpstarter (⭐239)](https://github.com/jumpstarter-dev/jumpstarter) - Open source hardware-in-the-loop testing framework for automated testing on real and virtual IoT hardware with CI/CD integration.
 
 ### Software / Miscellaneous
 

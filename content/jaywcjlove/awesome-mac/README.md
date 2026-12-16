@@ -20,21 +20,52 @@
 
 *   [0xTerm](https://0xterm.org) - Minimal GPU-drawn terminal with a file tree that follows your shell, folder search, and a Markdown and Mermaid viewer. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/allocmemory/0xTerm) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
+### Design and Product / Other Tools
+
+*   [Refbin (⭐10)](https://github.com/unreadcode/refbin) - Open-source reference library that organizes images, videos, fonts and design assets in place, with OCR and color search. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/unreadcode/refbin) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+
 ### AI Tools / Other Tools
 
 *   [frugl (⭐12)](https://github.com/ambujone/frugl) - Open-source programming language and compiler for building LLMs that plans training memory before the run and trains small models on Apple Silicon, CPU and CUDA. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/ambujone/frugl) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [Holler](https://fermium.ltd.uk/apps/holler/) - Big, loud notifications for AI agents: a chime, then the message spoken aloud and shown big on screen, through a local MCP server or HTTP API. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Fermium/holler) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+
+### Communication / Email Clients
+
+*   [Hyperbox](https://hyperbox.email) - Open-source email and calendar client written in Rust and Qt, with offline search and HTML mail drawn without a web view. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/daedlock/hyperbox) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+
+### Audio and Video Tools / File Sharing
+
+*   [Plugin Organizer (⭐3)](https://github.com/Retromadee/plugin-organizer) - Sorts FL Studio's plugin list into folders by category and manufacturer, and shows which plugins your songs use. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Retromadee/plugin-organizer) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+
+### Proxy and VPN Tools / Audio Record and Process
+
+*   [Sail (⭐50)](https://github.com/unreadcode/sail) - Native sing-box proxy client with system proxy and TUN modes, subscriptions, rule-based routing, and live traffic monitoring. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/unreadcode/sail) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
 ### Utilities / Menu Bar Tools
 
 *   [OSX Stats Nano](https://hefeicoder.github.io/osx_stats_nano/) - Ultra-lightweight system monitor that shows CPU, memory and GPU usage alongside network speeds in one menu bar item. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/hefeicoder/osx_stats_nano) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+*   [Peel Good Inc.](https://fermium.ltd.uk/apps/peel-good-inc/) - Menu bar app that prints any PDF, screenshot or SVG as a thermal printer label, with native Zebra ZPL support. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Fermium/peel-good-inc) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+*   [PanelBar (⭐1)](https://github.com/Retromadee/PanelBar) - Menu bar control panel for macOS 13 to 15 with controls you can move, resize, add and remove, plus your own Shortcuts and apps. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Retromadee/PanelBar) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
 ### Utilities / Cleanup and Uninstall
 
 *   [CleanMac (⭐7)](https://github.com/kadirmertabatay/clean-mac) - Open-source native storage assistant that finds large files, duplicates, junk and developer caches, and cleans up safely with per-app protections. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/kadirmertabatay/clean-mac) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
+### Utilities / Productivity
+
+*   [InputBridge](https://fourques.github.io/InputBridge/) - Share a Mac’s keyboard and mouse with a Linux X11 desktop and drag files between Finder and Nautilus. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Fourques/InputBridge) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+
+### Utilities / Quality of Life Improvements
+
+*   [DockTwin (⭐9)](https://github.com/docktwin356/DockTwin) - Open-source live mirror of the Dock on a second display, with the same apps, magnification, light and dark mode, and touch-monitor support. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/docktwin356/DockTwin) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+
 ### Utilities / System Related Tools
 
 *   [FixStat (⭐22)](https://github.com/Lapsely/fixstat) - Menu bar monitor and diagnostics for Mac repair: per-model sensor names, battery cell data, SSD SMART including USB drives, panic history and guided hardware tests. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Lapsely/fixstat) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+
+### Gaming Software / System Related Tools
+
+*   [DualSenseMac (⭐20)](https://github.com/samuelsluiter-cyber/DualSenseMac) - Native Swift 6 macOS app for PS5 DualSense & DualShock 4 controllers with custom Adaptive Triggers, live USB-C Audio-to-Haptics (no BlackHole), full couch Mac control, and Wine/CrossOver UDP bridge support. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software") ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")](https://github.com/samuelsluiter-cyber/DualSenseMac)
 
 ## [Dec 15, 2026](/content/2026/12/15/README.md)
 

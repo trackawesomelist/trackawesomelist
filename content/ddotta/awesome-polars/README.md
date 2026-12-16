@@ -6,6 +6,16 @@ A curated list of Polars talks, tools, examples & articles. Contributions welcom
 
 [ Daily / [Weekly](/content/ddotta/awesome-polars/week/README.md) / [Overview](/content/ddotta/awesome-polars/readme/README.md) ]
 
+## [Dec 16, 2026](/content/2026/12/16/README.md)
+
+### Official documentation
+
+*   [Announcing GeoPolars](https://pola.rs/posts/announcing-geopolars/) - GeoPolars adds geospatial support to Polars, built on the Polars plugin system.
+
+### Tools Built with Polars / Miscellaneous
+
+*   [PolarsLens](https://marketplace.visualstudio.com/items?itemName=OpenFrameLabs.polarslens) - VS Code extension to natively preview and filter Polars DataFrames, LazyFrames, and Parquet files without converting to pandas by [OpenFrameLabs](https://marketplace.visualstudio.com/publishers/OpenFrameLabs).
+
 ## [Dec 15, 2026](/content/2026/12/15/README.md)
 
 ### Polars plugins / Image / Computer Vision

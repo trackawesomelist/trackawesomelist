@@ -8,6 +8,10 @@ A curated list of Polars talks, tools, examples & articles. Contributions welcom
 
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
+### Official documentation
+
+*   [Announcing GeoPolars](https://pola.rs/posts/announcing-geopolars/) - GeoPolars adds geospatial support to Polars, built on the Polars plugin system.
+
 ### Polars plugins / Image / Computer Vision
 
 *   [polars-cv (⭐1)](https://github.com/heshamdar/polars-cv) - Polars plugin for image processing as expressions: decode, resize, filter and analyse images in a DataFrame column, lazily and in parallel, in Rust, by [@heshamdar](https://github.com/heshamdar).
@@ -15,6 +19,7 @@ A curated list of Polars talks, tools, examples & articles. Contributions welcom
 ### Tools Built with Polars / Miscellaneous
 
 *   [datui (⭐140)](https://github.com/derekwisong/datui) - Explore, filter, and chart Polars DataFrames and LazyFrames interactively in the terminal with `datui.view(frame)`.
+*   [PolarsLens](https://marketplace.visualstudio.com/items?itemName=OpenFrameLabs.polarslens) - VS Code extension to natively preview and filter Polars DataFrames, LazyFrames, and Parquet files without converting to pandas by [OpenFrameLabs](https://marketplace.visualstudio.com/publishers/OpenFrameLabs).
 
 ## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
 

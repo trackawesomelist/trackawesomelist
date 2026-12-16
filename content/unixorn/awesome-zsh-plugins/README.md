@@ -8,6 +8,10 @@ A collection of ZSH frameworks, plugins, themes and tutorials.
 
 ## [Dec 16, 2026](/content/2026/12/16/README.md)
 
+### oh-my-zsh
+
+*   [sashko-bash (⭐1)](https://github.com/strtp-org/sashko-bash) - ZSH and bash setup for macOS and Linux on Oh-My-Zsh and Starship, with short aliases for docker, git and tmux, a searchable menu of every command, 15 themes, a guided installer with backups and undo, and `ask` to send command output to a local Ollama model or an AI CLI.
+
 ### Plugins / [superconsole](https://github.com/alexchmykhalo/superconsole) - Windows-only
 
 *   [bm (⭐3)](https://github.com/Maxproto/zsh-bm) - Bookmarks directories and files. Jumps to a bookmarked directory or inserts bookmarks into the command line, using [fzf (⭐85k)](https://github.com/junegunn/fzf).

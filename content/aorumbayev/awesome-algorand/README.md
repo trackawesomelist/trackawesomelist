@@ -6,6 +6,12 @@
 
 [ Daily / [Weekly](/content/aorumbayev/awesome-algorand/week/README.md) / [Overview](/content/aorumbayev/awesome-algorand/readme/README.md) ]
 
+## [Dec 16, 2026](/content/2026/12/16/README.md)
+
+### Wallets, Explorers & Identity / Wallets & Authentication
+
+*   [Voi Wallet](https://getvoi.app/) - Open-source mobile wallet for Algorand and Voi with network switching, WalletConnect and airgapped signing ([GitHub (⭐6)](https://github.com/xarmian/voi_wallet)).
+
 ## [Dec 15, 2026](/content/2026/12/15/README.md)
 
 ### AI & Agentic Infrastructure / Auditing & Formal Verification

@@ -179,6 +179,7 @@ A curated list of production-grade Algorand tools, Post-Quantum security librari
 *   [Kibisis (⭐17)](https://github.com/kibis-is/web-extension) - Open-source Algorand browser extension wallet built with React and TypeScript.
 *   [Liquid Auth (⭐34)](https://github.com/algorandfoundation/liquid-auth) - Self-hosted passkey-to-keypair authentication and P2P signaling service ([JS client (⭐6)](https://github.com/algorandfoundation/liquid-auth-js)).
 *   [Pera Wallet](https://perawallet.app/) - Open-source, community-driven Algorand wallet for mobile and web with post-quantum Falcon account support ([GitHub](https://github.com/perawallet)).
+*   [Voi Wallet](https://getvoi.app/) - Open-source mobile wallet for Algorand and Voi with network switching, WalletConnect and airgapped signing ([GitHub (⭐6)](https://github.com/xarmian/voi_wallet)).
 
 ### Wallet Development
 
