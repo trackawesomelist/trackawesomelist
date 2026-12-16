@@ -121,13 +121,13 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 *   [npm (⭐10k)](https://github.com/npm/cli) - the package manager for JavaScript
 *   [Bower (⭐15k)](https://github.com/bower/bower) - A package manager for the web
 *   [component (⭐4.5k)](https://github.com/componentjs/component) **📦 Archived** - frontend package manager and build tool for modular web applications
-*   [spm (⭐898)](https://github.com/spmjs/spm) **📦 Archived** - Brand new static package manager.
+*   [spm (⭐897)](https://github.com/spmjs/spm) **📦 Archived** - Brand new static package manager.
 *   [jam (⭐1.5k)](https://github.com/caolan/jam) **📦 Archived** - JavaScript package manager - using a browser-focused and RequireJS compatible repository
 *   [jspm (⭐3.9k)](https://github.com/jspm/jspm) - Import Map Package Manager
 *   [Ender (⭐1.7k)](https://github.com/ender-js/Ender) **📦 Archived** - the no-library library: open module JavaScript framework
 *   [volo (⭐1.4k)](https://github.com/volojs/volo) - Create front end projects from templates, add dependencies, and automate the resulting projects
 *   [Duo (⭐3.4k)](https://github.com/duojs/duo) **📦 Archived** - A next-generation package manager for the front-end
-*   [yarn (⭐8.1k)](https://github.com/yarnpkg/berry) - Active development trunk for Yarn
+*   [yarn (⭐8.2k)](https://github.com/yarnpkg/berry) - Active development trunk for Yarn
 *   [pnpm (⭐37k)](https://github.com/pnpm/pnpm) - Fast, disk space efficient package manager
 *   [bun (⭐97k)](https://github.com/oven-sh/bun) - Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one
 
@@ -162,7 +162,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 *   [FuseBox (⭐4k)](https://github.com/fuse-box/fuse-box) **📦 Archived** - A blazing fast js bundler/loader with a comprehensive API.
 *   [Snowpack (⭐19k)](https://github.com/FredKSchott/snowpack) - ESM-powered frontend build tool. Instant, lightweight, unbundled development.
 *   [bundle (⭐916)](https://github.com/okikio/bundle) - An online tool to quickly bundle & minify your projects, while viewing the compressed gzip/brotli bundle size, all running locally on your browser.
-*   [Vite (⭐84k)](https://github.com/vitejs/vite) - Next generation frontend tooling. It's fast!
+*   [Vite (⭐85k)](https://github.com/vitejs/vite) - Next generation frontend tooling. It's fast!
 *   [browserify (⭐15k)](https://github.com/browserify/browserify) - browser-side require() the node.js way
 
 ### Minimizers
@@ -175,7 +175,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 *   [TypeScript (⭐112k)](https://github.com/microsoft/TypeScript) - A superset of JavaScript that compiles to clean JavaScript output.
 *   [Flow.js (⭐22k)](https://github.com/meta/flow) - Adds static typing to JavaScript to improve developer productivity and code quality.
 *   [Hegel (⭐2.1k)](https://github.com/JSMonk/hegel) **📦 Archived** - An advanced static type checker
-*   [TypL (⭐383)](https://github.com/getify/TypL) - The Type Linter for JS
+*   [TypL (⭐384)](https://github.com/getify/TypL) - The Type Linter for JS
 
 ## Testing and Code Quality
 
@@ -202,7 +202,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 *   [expect.js (⭐2.1k)](https://github.com/Automattic/expect.js) - Minimalistic BDD-style assertions for Node.JS and the browser.
 *   [proxyquire (⭐2.7k)](https://github.com/thlorenz/proxyquire) - Proxies nodejs require in order to allow overriding dependencies during testing.
 *   [Supertest (⭐14k)](https://github.com/forwardemail/supertest) - Super-agent driven library for testing node.js HTTP servers using a fluent API.
-*   [Pocket Mocker (⭐523)](https://github.com/tianchangNorth/pocket-mocker) - In-page HTTP controller for frontend development. Intercept, modify, and simulate API responses directly in the browser.
+*   [Pocket Mocker (⭐525)](https://github.com/tianchangNorth/pocket-mocker) - In-page HTTP controller for frontend development. Intercept, modify, and simulate API responses directly in the browser.
 *   [interface-forge (⭐104)](https://github.com/Goldziher/interface-forge) - Graceful mock-data generation using TypeScript
 
 ### Coverage
@@ -224,12 +224,12 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 *   [puppeteer (⭐96k)](https://github.com/puppeteer/puppeteer) - JavaScript API for Chrome and Firefox
 *   [webdriverio (⭐9.9k)](https://github.com/webdriverio/webdriverio) - Next-gen browser and mobile automation test framework for Node.js
 *   [taiko (⭐3.7k)](https://github.com/getgauge/taiko) - A node.js library for testing modern web applications
-*   [Playwright (⭐101k)](https://github.com/microsoft/playwright) - A framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.
+*   [Playwright (⭐103k)](https://github.com/microsoft/playwright) - A framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.
 *   [e2e (⭐15k)](https://github.com/e2e-inc/e2e) - Next generation e2e testing framework for web and mobile apps.
 
 ### QA Tools
 
-*   [prettier (⭐52k)](https://github.com/prettier/prettier) - An opinionated code formatter.
+*   [prettier (⭐53k)](https://github.com/prettier/prettier) - An opinionated code formatter.
 *   [JSHint (⭐9.1k)](https://github.com/jshint/jshint) - A tool that helps to detect errors and potential problems in your JavaScript code.
 *   [jsfmt (⭐1.7k)](https://github.com/rdio/jsfmt) - For formatting, searching, and rewriting JavaScript.
 *   [jsinspect (⭐3.6k)](https://github.com/danielstjules/jsinspect) - Detect copy-pasted and structurally similar code.
@@ -240,14 +240,14 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 *   [Pre-evaluate code at buildtime (⭐126)](https://github.com/kentcdodds/preval.macro) - Pre-evaluate code at build-time with babel-macros.
 *   [JS-Beautifier (⭐9k)](https://github.com/beautifier/js-beautify) - Beautifier for javascript.
 *   [husky (⭐35k)](https://github.com/typicode/husky) - Git hooks made easy.
-*   [Rev-dep (⭐270)](https://github.com/jayu/rev-dep) - Dependency analysis and optimization toolkit for modern JavaScript and TypeScript codebases. Enforce dependency graph hygiene and remove unused code with a very fast CLI.
-*   [fallow (⭐5.4k)](https://github.com/fallow-rs/fallow) - Codebase intelligence for TypeScript and JavaScript. Health, complexity hotspots, duplication, architecture boundaries, circular dependencies, design-system drift, and unused code, from one graph. CLI, GitHub Action, LSP, MCP, and VS Code. Rust, MIT licensed.
+*   [Rev-dep (⭐272)](https://github.com/jayu/rev-dep) - Dependency analysis and optimization toolkit for modern JavaScript and TypeScript codebases. Enforce dependency graph hygiene and remove unused code with a very fast CLI.
+*   [fallow (⭐5.5k)](https://github.com/fallow-rs/fallow) - Codebase intelligence for TypeScript and JavaScript. Health, complexity hotspots, duplication, architecture boundaries, circular dependencies, design-system drift, and unused code, from one graph. CLI, GitHub Action, LSP, MCP, and VS Code. Rust, MIT licensed.
 
 ### Benchmark
 
 *   [benchmark.js (⭐5.4k)](https://github.com/bestiejs/benchmark.js) **📦 Archived** - A benchmarking library. As used on jsPerf.com.
 *   [matcha (⭐560)](https://github.com/logicalparadox/matcha) - A caffeine driven, simplistic approach to benchmarking.
-*   [bencher (⭐938)](https://github.com/bencherdev/bencher) - Continuous Benchmarking
+*   [bencher (⭐942)](https://github.com/bencherdev/bencher) - Continuous Benchmarking
 
 ## Application Development
 
@@ -297,7 +297,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 *   [Million (⭐18k)](https://github.com/aidenybai/million) - Optimizing compiler for React.
 *   [Whatsup (⭐152)](https://github.com/whatsup/whatsup) - A frontend framework for chillout-mode development.
 *   [Remult (⭐3.2k)](https://github.com/remult/remult) - Full-stack CRUD, simplified, with SSOT TypeScript entities.
-*   [sprae (⭐213)](https://github.com/dy/sprae) - Reactive HTML attributes. No build step, signals-based, CSP-safe.
+*   [sprae (⭐219)](https://github.com/dy/sprae) - Reactive HTML attributes. No build step, signals-based, CSP-safe.
 *   [pion (⭐125)](https://github.com/pionjs/pion) - React's Hooks API implemented for web components.
 
 ### Node-Powered CMS Frameworks
@@ -306,7 +306,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 *   [Ghost (⭐56k)](https://github.com/TryGhost/Ghost) - Independent technology for modern publishing, memberships, subscriptions and newsletters.
 *   [Apostrophe (⭐4.7k)](https://github.com/apostrophecms/apostrophe) - A full-featured, open-source content management framework built with Node.js that empowers organizations by combining in-context editing and headless architecture in a full-stack JS environment.
 *   [Nodizecms (⭐172)](https://github.com/nodize/nodizecms) **📦 Archived** - A Node.js CMS written in CoffeeScript, with a user friendly backend.
-*   [Cody (⭐679)](https://github.com/jcoppieters/cody) - Javascript Content Management System running on Node.js.
+*   [Cody (⭐681)](https://github.com/jcoppieters/cody) - Javascript Content Management System running on Node.js.
 *   [PencilBlue (⭐1.6k)](https://github.com/pencilblue/pencilblue) - Business class content management for Node.js (plugins, server cluster management, data-driven pages).
 *   [Strapi (⭐74k)](https://github.com/strapi/strapi) - The leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first.
 
@@ -320,7 +320,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 *   [dustjs (⭐2.9k)](https://github.com/linkedin/dustjs) - Asynchronous Javascript templating for the browser and server.
 *   [eco (⭐1.7k)](https://github.com/sstephenson/eco) **📦 Archived** - Embedded CoffeeScript templates.
 *   [JavaScript-Templates (⭐1.7k)](https://github.com/blueimp/JavaScript-Templates) **📦 Archived** - 1KB lightweight, fast & powerful JavaScript templating engine with zero dependencies.
-*   [t.js (⭐829)](https://github.com/jasonmoo/t.js) - A tiny javascript templating framework in \~400 bytes gzipped.
+*   [t.js (⭐828)](https://github.com/jasonmoo/t.js) - A tiny javascript templating framework in \~400 bytes gzipped.
 *   [Pug (⭐22k)](https://github.com/pugjs/pug) - Robust, elegant, feature rich template engine for Node.js.
 *   [EJS (⭐8.1k)](https://github.com/mde/ejs) - Embedded JavaScript templates.
 *   [xtemplate (⭐559)](https://github.com/xtemplate/xtemplate) - eXtensible Template Engine lib for node and the browser.
@@ -334,8 +334,8 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 *   [page.js (⭐7.7k)](https://github.com/visionmedia/page.js) - Micro client-side router inspired by the Express router
 *   [pathjs (⭐1.1k)](https://github.com/mtrpcic/pathjs) - Simple, lightweight routing for web browsers
 *   [crossroads (⭐1.4k)](https://github.com/millermedeiros/crossroads.js) - JavaScript Routes
-*   [davis.js (⭐528)](https://github.com/olivernn/davis.js) - RESTful degradable JavaScript routing using pushState
-*   [navaid (⭐794)](https://github.com/lukeed/navaid) - A navigation aid (aka, router) for the browser in 850 bytes\~!
+*   [davis.js (⭐527)](https://github.com/olivernn/davis.js) - RESTful degradable JavaScript routing using pushState
+*   [navaid (⭐795)](https://github.com/lukeed/navaid) - A navigation aid (aka, router) for the browser in 850 bytes\~!
 *   [speedy-router (⭐170)](https://github.com/anonrig/router) - The TanStack Router API. Rebuilt for the hot path.
 
 ### Streaming
@@ -350,26 +350,26 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 *   [Docusaurus (⭐67k)](https://github.com/meta/docusaurus) - Easy to maintain open source documentation websites.
 *   [Next.js (⭐144k)](https://github.com/vercel/next.js) - The React Framework
 *   [Lume (⭐2.3k)](https://github.com/lumeland/lume) - Fast and flexible static site generator
-*   [Astro (⭐64k)](https://github.com/withastro/astro) - The web framework for content-driven websites.
+*   [Astro (⭐65k)](https://github.com/withastro/astro) - The web framework for content-driven websites.
 *   [Nuxt (⭐61k)](https://github.com/nuxt/nuxt) - The full-stack Vue framework.
 
 ### Game Engines
 
 *   [A-Frame (⭐18k)](https://github.com/aframevr/aframe) - Web framework for building virtual reality experiences.
 *   [Impact (⭐2.1k)](https://github.com/phoboslab/impact) - HTML5 Game Engine.
-*   [GDevelop (⭐29k)](https://github.com/4ian/GDevelop) **💰 Paid** - Open-source, cross-platform 2D/3D/multiplayer game engine designed for everyone.
+*   [GDevelop (⭐30k)](https://github.com/4ian/GDevelop) **💰 Paid** - Open-source, cross-platform 2D/3D/multiplayer game engine designed for everyone.
 *   [Kaboom.js (⭐2.7k)](https://github.com/replit/kaboom) **📦 Archived** - JavaScript game library.
 *   [Matter.js (⭐19k)](https://github.com/liabru/matter-js) - a 2D rigid body physics engine for the web.
-*   [melonJS (⭐6.5k)](https://github.com/melonjs/melonJS) - A modern & fully featured HTML5 game engine (2D & 3D) for JavaScript/TypeScript, with WebGL/WebGPU rendering, built-in physics, Tiled map & glTF support and WebAudio.
+*   [melonJS (⭐6.6k)](https://github.com/melonjs/melonJS) - A modern & fully featured HTML5 game engine (2D & 3D) for JavaScript/TypeScript, with WebGL/WebGPU rendering, built-in physics, Tiled map & glTF support and WebAudio.
 *   [Phaser (⭐41k)](https://github.com/phaserjs/phaser) - A fun, free and fast 2D game framework for making HTML5 games for desktop and mobile web browsers, supporting Canvas and WebGL rendering.
 *   [PixiJS (⭐49k)](https://github.com/pixijs/pixijs) - The HTML5 Creation Engine: Create beautiful digital content with the fastest, most flexible 2D WebGL renderer.
-*   [PlayCanvas (⭐17k)](https://github.com/playcanvas/engine) **💰 Paid** - Open-source web graphics engine built on WebGPU and WebGL2
+*   [PlayCanvas (⭐18k)](https://github.com/playcanvas/engine) **💰 Paid** - Open-source web graphics engine built on WebGPU and WebGL2
 
 ## Data Visualization
 
 *   [d3 (⭐114k)](https://github.com/d3/d3) - Bring data to life with SVG, Canvas and HTML.
 *   [metrics-graphics (⭐7.4k)](https://github.com/metricsgraphics/metrics-graphics) - A library optimized for concise and principled data graphics and layouts.
-*   [three.js (⭐119k)](https://github.com/mrdoob/three.js) - JavaScript 3D Library.
+*   [three.js (⭐121k)](https://github.com/mrdoob/three.js) - JavaScript 3D Library.
 *   [Chart.js (⭐68k)](https://github.com/chartjs/Chart.js) - Simple HTML5 Charts using the <canvas> tag.
 *   [paper.js (⭐15k)](https://github.com/paperjs/paper.js) - The Swiss Army Knife of Vector Graphics Scripting – Scriptographer ported to JavaScript and the browser, using HTML5 Canvas.
 *   [fabric.js (⭐32k)](https://github.com/fabricjs/fabric.js) - Javascript Canvas Library, SVG-to-Canvas (& canvas-to-SVG) Parser.
@@ -377,7 +377,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 *   [raphael (⭐11k)](https://github.com/DmitryBaranovskiy/raphael) - JavaScript Vector Library.
 *   [echarts (⭐68k)](https://github.com/apache/echarts) - A powerful, interactive charting and data visualization library for browser.
 *   [visjs (⭐119)](https://github.com/visjs/vis-charts) - Plug'n play replacement for the dead almende/vis.
-*   [two.js (⭐8.8k)](https://github.com/jonobr1/two.js) - A renderer agnostic two-dimensional drawing api for the web.
+*   [two.js (⭐9k)](https://github.com/jonobr1/two.js) - A renderer agnostic two-dimensional drawing api for the web.
 *   [g.raphael (⭐1.5k)](https://github.com/DmitryBaranovskiy/g.raphael) - Charts for Raphaël.
 *   [sigma.js (⭐12k)](https://github.com/jacomyal/sigma.js) - A JavaScript library aimed at visualizing graphs of thousands of nodes and edges.
 *   [arbor (⭐2.7k)](https://github.com/samizdatco/arbor) - a graph visualization library using web workers and jQuery.
@@ -392,12 +392,12 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 *   [heatmap.js (⭐6.4k)](https://github.com/pa7/heatmap.js) - JavaScript Library for HTML5 canvas based heatmaps.
 *   [jquery.sparkline (⭐1.2k)](https://github.com/gwatts/jquery.sparkline) - A plugin for the jQuery javascript library to generate small sparkline charts directly in the browser.
 *   [trianglify (⭐10k)](https://github.com/qrohlf/trianglify) - Algorithmically generated triangle art.
-*   [d3-cloud (⭐3.9k)](https://github.com/jasondavies/d3-cloud) - Create word clouds in JavaScript.
+*   [d3-cloud (⭐4k)](https://github.com/jasondavies/d3-cloud) - Create word clouds in JavaScript.
 *   [d4 (⭐429)](https://github.com/heavysixer/d4) - A friendly reusable charts DSL for D3.
 *   [dimple.js (⭐2.7k)](https://github.com/pmsi-alignalytics/dimple) - An object-oriented API for business analytics.
 *   [epoch (⭐4.9k)](https://github.com/epochjs/epoch) - A general purpose, real-time visualization library.
-*   [c3 (⭐9.4k)](https://github.com/c3js/c3) - A D3-based reusable chart library.
-*   [BabylonJS (⭐26k)](https://github.com/BabylonJS/Babylon.js) - A powerful, beautiful, simple, and open game and rendering engine packed into a friendly JavaScript framework.
+*   [c3 (⭐9.3k)](https://github.com/c3js/c3) - A D3-based reusable chart library.
+*   [BabylonJS (⭐27k)](https://github.com/BabylonJS/Babylon.js) - A powerful, beautiful, simple, and open game and rendering engine packed into a friendly JavaScript framework.
 *   [recharts (⭐28k)](https://github.com/recharts/recharts) - Redefined chart library built with React and D3.
 *   [GraphicsJS (⭐993)](https://github.com/AnyChart/GraphicsJS) - A lightweight JavaScript graphics library with the intuitive API, based on SVG/VML technology.
 *   [mxGraph (⭐6.9k)](https://github.com/jgraph/mxgraph) **📦 Archived** - A fully client side JavaScript diagramming library.
@@ -410,8 +410,8 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 *   [jointjs (⭐5.4k)](https://github.com/clientIO/joint) **💰 Paid** - A proven SVG-based JavaScript diagramming library powering exceptional UIs.
 *   [vizzu (⭐2.1k)](https://github.com/vizzuhq/vizzu-lib) - Library for animated data visualizations and data stories.
 *   [G6 (⭐12k)](https://github.com/antvis/G6) - A Graph Visualization Framework in JavaScript.
-*   [Infographic (⭐7.2k)](https://github.com/antvis/Infographic) - An Infographic Generation and Rendering Framework, bring words to life with AI!
-*   [d3-3d (⭐415)](https://github.com/Niekes/d3-3d) - 3D charts and shapes for D3.js. Projects 3D data to plain SVG or canvas, no WebGL needed. TypeScript.
+*   [Infographic (⭐7.3k)](https://github.com/antvis/Infographic) - An Infographic Generation and Rendering Framework, bring words to life with AI!
+*   [d3-3d (⭐417)](https://github.com/Niekes/d3-3d) - 3D charts and shapes for D3.js. Projects 3D data to plain SVG or canvas, no WebGL needed. TypeScript.
 *   [amCharts (⭐450)](https://github.com/amcharts/amcharts5) **💰 Paid** - The newest, fastest, and most advanced amCharts charting library for JavaScript and TypeScript apps.
 *   [Plotly.js (⭐18k)](https://github.com/plotly/plotly.js) - Open-source JavaScript charting library behind Plotly and Dash.
 
@@ -424,7 +424,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 
 *   [Handsontable (⭐22k)](https://github.com/handsontable/handsontable) **💰 Paid** - JavaScript Data Grid / Data Table with a Spreadsheet Look & Feel. Works with React, Angular, and Vue. Supported by the Handsontable team.
 *   [Luckysheet (⭐17k)](https://github.com/mengshukeji/Luckysheet) **📦 Archived** - Luckysheet upgraded to Univer.
-*   [Jspreadsheet CE (⭐7.2k)](https://github.com/jspreadsheet/ce) **💰 Paid** - A lightweight JavaScript data grid component for creating interactive data grids with advanced spreadsheet controls.
+*   [Jspreadsheet CE (⭐7.3k)](https://github.com/jspreadsheet/ce) **💰 Paid** - A lightweight JavaScript data grid component for creating interactive data grids with advanced spreadsheet controls.
 *   [RevoGrid (⭐3.5k)](https://github.com/revolist/revogrid) **💰 Paid** - Powerful virtual data table smartsheet with advanced customization. Best features from excel plus incredible performance.
 
 ### Maps
@@ -463,7 +463,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 *   [diff2html (⭐3.4k)](https://github.com/rtfpessoa/diff2html) - Pretty diff to html javascript library (diff2html)
 *   [jsPDF (⭐31k)](https://github.com/parallax/jsPDF) - Client-side JavaScript PDF generation for everyone.
 *   [PDF.js (⭐54k)](https://github.com/mozilla/pdf.js) - PDF Reader in JavaScript
-*   [File Viewer (⭐3.1k)](https://github.com/flyfish-dev/file-viewer) - Preview 275+ file formats in the browser: Office, PDF, OFD, CAD, 3D, archives. Pure frontend, no server conversion. Vue / React / Svelte / Web Components.
+*   [File Viewer (⭐3.3k)](https://github.com/flyfish-dev/file-viewer) - Preview 275+ file formats in the browser: Office, PDF, OFD, CAD, 3D, archives. Pure frontend, no server conversion. Vue / React / Svelte / Web Components.
 
 ### Functional Programming
 
@@ -477,7 +477,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 *   [rambda (⭐1.8k)](https://github.com/selfrefactor/rambda) - Typescript focused FP library similar to Remeda and Ramda
 *   [fxts (⭐1.2k)](https://github.com/marpple/FxTS) - A functional programming library for TypeScript/JavaScript
 *   [wild-wild-path (⭐727)](https://github.com/ehmicky/wild-wild-path) - Object property paths with wildcards and regexps
-*   [sweet-monads (⭐354)](https://github.com/JSMonk/sweet-monads) - The library which provides useful monads, interfaces, and lazy iterators.
+*   [sweet-monads (⭐355)](https://github.com/JSMonk/sweet-monads) - The library which provides useful monads, interfaces, and lazy iterators.
 
 ### Reactive Programming
 
@@ -521,9 +521,9 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 *   [multiline (⭐1.4k)](https://github.com/sindresorhus/multiline) **📦 Archived** - Multiline strings in JavaScript
 *   [query-string (⭐6.9k)](https://github.com/sindresorhus/query-string) - Parse and stringify URL query strings
 *   [URI.js (⭐6.2k)](https://github.com/medialize/URI.js) - Javascript URL mutation library
-*   [jsurl (⭐583)](https://github.com/Mikhus/domurl) - Lightweight URL manipulation with JavaScript
+*   [jsurl (⭐584)](https://github.com/Mikhus/domurl) - Lightweight URL manipulation with JavaScript
 *   [sprintf.js (⭐2.1k)](https://github.com/alexei/sprintf.js) - A complete open source JavaScript sprintf implementation
-*   [url-pattern (⭐586)](https://github.com/snd/url-pattern) - easier than regex string matching patterns for urls and other strings. turn strings into data or data into strings.
+*   [url-pattern (⭐585)](https://github.com/snd/url-pattern) - easier than regex string matching patterns for urls and other strings. turn strings into data or data into strings.
 *   [plexis (⭐142)](https://github.com/plexis-js/plexis) - Lo-fi, powerful, community-driven string manipulation library.
 *   [url-state-machine (⭐163)](https://github.com/anonrig/url-js) - Super fast spec-compliant URL state machine for Node.js
 
@@ -552,7 +552,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 *   [sql.js (⭐14k)](https://github.com/sql-js/sql.js) - A javascript library to run SQLite on the web.
 *   [pouchdb (⭐18k)](https://github.com/apache/pouchdb) - A pocket-sized database.
 *   [crumbsjs (⭐232)](https://github.com/nirtz89/crumbsjs) - A lightweight vanilla ES6 cookies and local storage JavaScript library
-*   [awesome-web-storage (⭐449)](https://github.com/softvar/awesome-web-storage) - Everything you need to know about Client-side Storage.
+*   [awesome-web-storage (⭐450)](https://github.com/softvar/awesome-web-storage) - Everything you need to know about Client-side Storage.
 *   [datavore (⭐252)](https://github.com/StanfordHCI/datavore) - A small, fast, in-browser database engine written in JavaScript.
 *   [Hoodie (⭐4.5k)](https://github.com/hoodiehq/hoodie) - The Offline First JavaScript Backend
 *   [NeDB (⭐14k)](https://github.com/louischatriot/nedb) - The JavaScript Database, for Node.js, nw\.js, electron and the browser
@@ -568,9 +568,9 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 *   [color (⭐4.9k)](https://github.com/Qix-/color) - Javascript color conversion and manipulation library
 *   [colors (⭐9.4k)](https://github.com/mrmrs/colors) - Smarter defaults for colors on the web.
 *   [PleaseJS (⭐2.3k)](https://github.com/Fooidge/PleaseJS) - JavaScript Library for creating random pleasing colors and color schemes
-*   [TinyColor (⭐5.2k)](https://github.com/bgrins/TinyColor) - Fast, small color manipulation and conversion for JavaScript
+*   [TinyColor (⭐5.3k)](https://github.com/bgrins/TinyColor) - Fast, small color manipulation and conversion for JavaScript
 *   [Vibrant.js (⭐4.6k)](https://github.com/jariz/vibrant.js) **📦 Archived** - Extract prominent colors from an image. JS port of Android's Palette.
-*   [color-space (⭐399)](https://github.com/colorjs/color-space) - Open collection of color spaces
+*   [color-space (⭐407)](https://github.com/colorjs/color-space) - Open collection of color spaces
 
 ### i18n And l10n
 
@@ -597,7 +597,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 *   [js-xss (⭐5.3k)](https://github.com/leizongmin/js-xss) - Sanitize untrusted HTML (to prevent XSS) with a configuration specified by a Whitelist
 *   [xss-filters (⭐1.1k)](https://github.com/YahooArchive/xss-filters) **📦 Archived** - Secure XSS Filters.
 *   [sanitize-html (⭐4.1k)](https://github.com/apostrophecms/sanitize-html) **📦 Archived** - Clean up user-submitted HTML, preserving whitelisted elements and whitelisted attributes on a per-element basis. Built on htmlparser2 for speed and tolerance
-*   [pompelmi (⭐683)](https://github.com/pompelmi/pompelmi) - ClamAV antivirus scanning for Node.js — scan file uploads with a single  function call. Zero dependencies. Typed Symbol verdicts. Local or Docker/clamd.
+*   [pompelmi (⭐681)](https://github.com/pompelmi/pompelmi) - ClamAV antivirus scanning for Node.js — scan file uploads with a single  function call. Zero dependencies. Typed Symbol verdicts. Local or Docker/clamd.
 
 ### Log
 
@@ -607,7 +607,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 *   [loglevel (⭐2.7k)](https://github.com/pimterry/loglevel) - Minimal lightweight logging for JavaScript, adding reliable log level methods to wrap any available console.log methods
 *   [minilog (⭐378)](https://github.com/mixu/minilog) - Lightweight client & server-side logging with Stream-API backends
 *   [storyboard (⭐769)](https://github.com/guigrpa/storyboard) - End-to-end, hierarchical, real-time, colorful logs and stories
-*   [LogTape (⭐2k)](https://github.com/dahlia/logtape) - Unobtrusive logging library with zero dependencies for Deno, Node.js, Bun, browsers, and edge functions
+*   [LogTape (⭐2.1k)](https://github.com/dahlia/logtape) - Unobtrusive logging library with zero dependencies for Deno, Node.js, Bun, browsers, and edge functions
 
 ### RegExp
 
@@ -647,11 +647,11 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 *   [jquery.rest (⭐610)](https://github.com/jpillora/jquery.rest) - A jQuery plugin for easy consumption of RESTful APIs
 *   [wretch (⭐5.2k)](https://github.com/elbywan/wretch) - A tiny wrapper built around fetch with an intuitive syntax.
 *   [Optic (⭐1.5k)](https://github.com/opticdev/optic) **📦 Archived** - OpenAPI linting, diffing and testing. Optic helps prevent breaking changes, publish accurate documentation and improve the design of your APIs.
-*   [SWR (⭐32k)](https://github.com/vercel/swr) - React Hooks for Data Fetching
+*   [SWR (⭐33k)](https://github.com/vercel/swr) - React Hooks for Data Fetching
 *   [React Query (⭐51k)](https://github.com/TanStack/query) - Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Query and Vue Query.
 *   [SWRV (⭐2.3k)](https://github.com/Kong/swrv) - Stale-while-revalidate data fetching for Vue
 *   [Vue Query (⭐1.1k)](https://github.com/DamianOsipiuk/vue-query) - Hooks for fetching, caching and updating asynchronous data in Vue
-*   [HyperFetch (⭐1.3k)](https://github.com/BetterTyped/hyper-fetch) - Fetching and realtime data exchange framework.
+*   [HyperFetch (⭐1.4k)](https://github.com/BetterTyped/hyper-fetch) - Fetching and realtime data exchange framework.
 
 ### SDK
 
@@ -659,7 +659,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 *   [Spotify SDK (⭐227)](https://github.com/loverajoel/spotify-sdk) - Entity and Collection oriented.
 *   [OpenAI SDK (⭐11k)](https://github.com/openai/openai-node) **💰 Paid** - Official JavaScript / TypeScript library for the OpenAI API.
 *   [Stripe Node.js SDK (⭐4.6k)](https://github.com/stripe/stripe-node) **💰 Paid** - Node.js library for the Stripe API.
-*   [Social SDK (⭐868)](https://github.com/opencoredev/social-sdk) - Typed TypeScript SDK for direct and managed social platform integrations, with capability checks, explicit outcomes, and deterministic testing.
+*   [Social SDK (⭐885)](https://github.com/opencoredev/social-sdk) - Typed TypeScript SDK for direct and managed social platform integrations, with capability checks, explicit outcomes, and deterministic testing.
 
 ### Full Text Search
 
@@ -673,12 +673,12 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 *   [Sequelize (⭐30k)](https://github.com/sequelize/sequelize) - Feature-rich ORM for modern Node.js and TypeScript, it supports PostgreSQL (with JSON and JSONB support), MySQL, MariaDB, SQLite, MS SQL Server, Snowflake, Oracle DB, DB2 and DB2 for IBM i.
 *   [Mongoose (⭐27k)](https://github.com/Automattic/mongoose) - MongoDB object modeling designed to work in an asynchronous environment.
 *   [TypeORM (⭐37k)](https://github.com/typeorm/typeorm) - TypeScript & JavaScript ORM for Node.js — supports PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, Oracle, and more.
-*   [Drizzle ORM (⭐36k)](https://github.com/drizzle-team/drizzle-orm) - Headless ORM for NodeJS, TypeScript and JavaScript.
+*   [Drizzle ORM (⭐37k)](https://github.com/drizzle-team/drizzle-orm) - Headless ORM for NodeJS, TypeScript and JavaScript.
 *   [Kysely (⭐14k)](https://github.com/kysely-org/kysely) - A type-safe TypeScript SQL query builder.
 *   [Knex (⭐20k)](https://github.com/knex/knex) - A query builder for PostgreSQL, MySQL, CockroachDB, SQL Server, SQLite3 and Oracle, designed to be flexible, portable, and fun to use.
 *   [MikroORM (⭐9.3k)](https://github.com/mikro-orm/mikro-orm) - TypeScript ORM for Node.js based on Data Mapper, Unit of Work and Identity Map patterns. Supports MongoDB, MySQL, MariaDB, MS SQL Server, PostgreSQL and SQLite/libSQL databases.
 *   [Objection.js (⭐7.3k)](https://github.com/Vincit/objection.js) - An SQL-friendly ORM for Node.js.
-*   [Reylo (⭐1.6k)](https://github.com/reylosql/reylo) - Import .sql files into TypeScript with full type inference and zero codegen.
+*   [Reylo (⭐2k)](https://github.com/reylosql/reylo) - Import .sql files into TypeScript with full type inference and zero codegen.
 
 ### WebSockets
 
@@ -715,7 +715,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 
 *   [ace (⭐27k)](https://github.com/ajaxorg/ace) - Ajax.org Cloud9 Editor.
 *   [CodeMirror 5 (⭐27k)](https://github.com/codemirror/codemirror5) **📦 Archived** - In-browser code editor (version 5, legacy).
-*   [esprima (⭐413)](https://github.com/ariya/esprima) - ECMAScript parsing infrastructure for multipurpose analysis.
+*   [esprima (⭐414)](https://github.com/ariya/esprima) - ECMAScript parsing infrastructure for multipurpose analysis.
 *   [quill (⭐47k)](https://github.com/slab/quill) - A modern WYSIWYG editor built for compatibility and extensibility.
 *   [medium-editor (⭐16k)](https://github.com/yabwe/medium-editor) - Medium.com WYSIWYG editor clone. Uses contenteditable API to implement a rich text solution.
 *   [pen (⭐4.8k)](https://github.com/sofish/pen) - enjoy live editing (+markdown).
@@ -753,7 +753,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 *   [progress.js (⭐2.3k)](https://github.com/usablica/progress.js) - A JavaScript and CSS3 library which help developers to create and manage progress bar for every objects on the page.
 *   [progressbar.js (⭐7.8k)](https://github.com/kimmobrunfeldt/progressbar.js) - Responsive and slick progress bars.
 *   [pace (⭐16k)](https://github.com/CodeByZach/pace) - Automatically add a progress bar to your site.
-*   [topbar (⭐473)](https://github.com/buunguyen/topbar) - Tiny & beautiful site-wide progress indicator.
+*   [topbar (⭐472)](https://github.com/buunguyen/topbar) - Tiny & beautiful site-wide progress indicator.
 *   [nanobar (⭐2.8k)](https://github.com/jacoborus/nanobar) - Very lightweight progress bars. No jQuery.
 *   [PageLoadingEffects (⭐638)](https://github.com/codrops/PageLoadingEffects) - Modern ways of revealing new content using SVG animations.
 *   [SpinKit (⭐19k)](https://github.com/tobiasahlin/SpinKit) - A collection of loading indicators animated with CSS.
@@ -772,7 +772,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 *   [FieldVal (⭐136)](https://github.com/FieldVal/fieldval-js) - Library allows you to easily validate data and provide readable and structured error reports.
 *   [Computed Types (⭐358)](https://github.com/neuledge/computed-types) - Joi like validations for TypeScript
 *   [vest (⭐2.7k)](https://github.com/ealush/vest) - Declarative validations framework
-*   [Zod (⭐44k)](https://github.com/colinhacks/zod) - TypeScript-first schema validation with static type inference.
+*   [Zod (⭐45k)](https://github.com/colinhacks/zod) - TypeScript-first schema validation with static type inference.
 *   [Yup (⭐24k)](https://github.com/jquense/yup) - Dead simple Object schema validation.
 *   [Hindley Milner Definitions (⭐204)](https://github.com/xodio/hm-def) - Runtime type checking for JS with Hindley Milner signatures.
 
@@ -794,7 +794,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 ### Voice Command
 
 *   [annyang (⭐6.8k)](https://github.com/TalAter/annyang) - Speech recognition for your site
-*   [voix.js (⭐579)](https://github.com/pazguille/voix) - A JavaScript library to add voice commands to your sites, apps or games.
+*   [voix.js (⭐578)](https://github.com/pazguille/voix) - A JavaScript library to add voice commands to your sites, apps or games.
 
 ### Tours And Guides
 
@@ -822,7 +822,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 ### Sliders
 
 *   [Swiper (⭐42k)](https://github.com/nolimits4web/swiper) - Most modern mobile touch slider with hardware accelerated transitions.
-*   [slick (⭐29k)](https://github.com/kenwheeler/slick) - the last carousel you'll ever need.
+*   [slick (⭐28k)](https://github.com/kenwheeler/slick) - the last carousel you'll ever need.
 *   [SlidesJS (⭐1.7k)](https://github.com/nathansearles/slidesjs) **📦 Archived** - SlidesJS is obsolete and no longer maintained.
 *   [FlexSlider (⭐4.8k)](https://github.com/woocommerce/FlexSlider) **📦 Archived** - An awesome, fully responsive jQuery slider plugin.
 *   [sly (⭐2.8k)](https://github.com/darsain/sly) - JavaScript library for one-directional scrolling with item based navigation support.
@@ -842,13 +842,13 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 ### Range Sliders
 
 *   [Ion.RangeSlider (⭐2.5k)](https://github.com/IonDen/ion.rangeSlider) - jQuery range slider plugin. Skinnable, touch-friendly, highly configurable. Works with jQuery 1.8 through 4.x.
-*   [jQRangeSlider (⭐664)](https://github.com/ghusse/jQRangeSlider) **📦 Archived** - A jquery UI range selection slider that supports dates.
+*   [jQRangeSlider (⭐665)](https://github.com/ghusse/jQRangeSlider) **📦 Archived** - A jquery UI range selection slider that supports dates.
 *   [noUiSlider (⭐5.8k)](https://github.com/leongersen/noUiSlider) - A lightweight, ARIA-accessible JavaScript range slider with multi-touch and keyboard support. It is fully GPU animated: no reflows, so it is fast; even on older devices. It also fits wonderfully in responsive designs and has no dependencies.
 *   [rangeslider.js (⭐2.1k)](https://github.com/andreruffert/rangeslider.js) **📦 Archived** - HTML5 input range slider element.
 
 ### Form Widgets
 
-*   [SurveyJS (⭐4.9k)](https://github.com/surveyjs/survey-library) **💰 Paid** - Open-source JavaScript form library for React, Angular, Vue, and plain JavaScript. Render dynamic JSON-driven forms, multi-step form wizards, surveys, quizzes, and other data-entry tools.
+*   [SurveyJS (⭐5k)](https://github.com/surveyjs/survey-library) **💰 Paid** - Open-source JavaScript form library for React, Angular, Vue, and plain JavaScript. Render dynamic JSON-driven forms, multi-step form wizards, surveys, quizzes, and other data-entry tools.
 
 #### Input
 
@@ -915,7 +915,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 *   [vex (⭐6.9k)](https://github.com/HubSpot/vex) - A modern dialog library which is highly configurable and easy to style.
 *   [bootstrap-modal (⭐4.9k)](https://github.com/jschr/bootstrap-modal) - Extends the default Bootstrap Modal class. Responsive, stackable, ajax and more.
 *   [css-modal (⭐1.8k)](https://github.com/drublic/css-modal) - A modal built with pure CSS, enhanced with JavaScript.
-*   [jquery-popup-overlay (⭐499)](https://github.com/vast-engineering/jquery-popup-overlay) - jQuery plugin for responsive and accessible modal windows and tooltips.
+*   [jquery-popup-overlay (⭐498)](https://github.com/vast-engineering/jquery-popup-overlay) - jQuery plugin for responsive and accessible modal windows and tooltips.
 *   [SweetAlert (⭐22k)](https://github.com/t4t5/sweetalert) - A beautiful replacement for JavaScript's "alert".
 *   [SweetAlert2 (⭐18k)](https://github.com/sweetalert2/sweetalert2) - A beautiful, responsive, highly customizable and accessible (WAI-ARIA) replacement for JavaScript's popup boxes. Zero dependencies.
 *   [baguetteBox.js (⭐2.5k)](https://github.com/feimosi/baguetteBox.js) - Simple and easy to use lightbox script written in pure JavaScript.
@@ -974,7 +974,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 *   [W2UI (⭐2.7k)](https://github.com/vitmalina/w2ui) - UI widgets for modern apps. Data table, forms, toolbars, sidebar, tabs, tooltips, popups. All under 120kb (gzipped).
 *   [fluidity (⭐1.1k)](https://github.com/mrmrs/fluidity) - The worlds smallest fully-responsive css framework.
 *   [DataFormsJS (⭐197)](https://github.com/dataformsjs/dataformsjs) - A minimal JavaScript Framework, standalone React and Web Components, and JSX Compiler for rapid development of high quality websites and single page applications.
-*   [EHTML (⭐313)](https://github.com/Guseyn/EHTML) - Extended HTML.
+*   [EHTML (⭐312)](https://github.com/Guseyn/EHTML) - Extended HTML.
 
 ### Boilerplates
 
@@ -1007,13 +1007,14 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 *   [FitVids.js (⭐4.7k)](https://github.com/davatron5000/FitVids.js) - A lightweight, easy-to-use jQuery plugin for fluid width video embeds.
 *   [Ion.Sound (⭐710)](https://github.com/IonDen/ion.sound) - JavaScript plugin for playing sounds and music in browsers.
 *   [photobooth-js (⭐579)](https://github.com/WolframHempel/photobooth-js) - A widget that allows users to take their avatar pictures on your site.
-*   [clappr (⭐7.5k)](https://github.com/clappr/clappr) - An extensible, plugin-oriented, HTML5-first media player for the web.
-*   [ts-audio (⭐338)](https://github.com/EvandroLG/ts-audio) - An agnostic library that makes it easy to work with AudioContext and create audio playlists in the browser.
+*   [clappr (⭐7.6k)](https://github.com/clappr/clappr) - An extensible, plugin-oriented, HTML5-first media player for the web.
+*   [ts-audio (⭐339)](https://github.com/EvandroLG/ts-audio) - An agnostic library that makes it easy to work with AudioContext and create audio playlists in the browser.
 *   [AmplitudeJS (⭐4.3k)](https://github.com/serversideup/amplitudejs) - Open Source HTML5 Web Audio Library. Design your web audio player, the way you want. No dependencies required.
 *   [Liqvid (⭐822)](https://github.com/liqvidjs/liqvid) - Library for interactive videos in React.
 *   [ffmpeg.js (⭐3.5k)](https://github.com/Kagami/ffmpeg.js) - Port of FFmpeg with Emscripten.
 *   [flv.js (⭐23k)](https://github.com/bilibili/flv.js) - HTML5 FLV Player.
 *   [hls.js (⭐17k)](https://github.com/video-dev/hls.js) - A JavaScript library that plays HLS in browsers with support for MSE.
+*   [HyperFrames (⭐98k)](https://github.com/heygen-com/hyperframes) - Open-source framework and CLI that renders HTML, CSS and JavaScript animations (GSAP, Lottie, Three.js) to MP4, with skills for AI coding agents.
 
 ### Typography
 
@@ -1023,7 +1024,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 *   [slabText (⭐1.3k)](https://github.com/freqdec/slabText) - A jQuery plugin for producing big, bold & responsive headlines
 *   [simple-text-rotator (⭐735)](https://github.com/peachananr/simple-text-rotator) - Add a super simple rotating text to your website with little to no markup
 *   [novacancy.js (⭐187)](https://github.com/chuckyglitch/novacancy.js) - Text Neon Golden effect jQuery plug-in
-*   [jquery-responsive-text (⭐121)](https://github.com/ghepting/jquery-responsive-text) **📦 Archived** - Make your text sizing responsive!
+*   [jquery-responsive-text](https://github.com/ghepting/jquery-responsive-text) **📦 Archived** - Make your text sizing responsive!
 *   [FitText.js (⭐6.7k)](https://github.com/davatron5000/FitText.js) - A jQuery plugin for inflating web type.
 *   [Lettering.js (⭐5.3k)](https://github.com/davatron5000/Lettering.js) - A lightweight, easy to use Javascript <span> injector for radical Web Typography.
 
@@ -1073,7 +1074,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 *   [lune (⭐123)](https://github.com/ryanseys/lune) - Calculate the phases of the moon.
 *   [jsemu (⭐1.9k)](https://github.com/fcambus/jsemu) - A list of emulators written in the JavaScript programming language.
 *   [rrweb (⭐21k)](https://github.com/rrweb-io/rrweb) - record and replay the web.
-*   [enum-plus (⭐207)](https://github.com/shijistar/enum-plus) - A drop-in replacement for native enum. Like native enum, but much better!
+*   [enum-plus (⭐206)](https://github.com/shijistar/enum-plus) - A drop-in replacement for native enum. Like native enum, but much better!
 
 ## Learning and References
 
@@ -1101,11 +1102,11 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 *   [gianarb/angularjs (⭐2.4k)](https://github.com/gianarb/awesome-angularjs) **📦 Archived** - A list of awesome AngularJs services, directives, utilities and resources.
 *   [addyosmani/es6-tools (⭐4k)](https://github.com/addyosmani/es6-tools) - An aggregation of tooling for using ES6 today
 *   [ericdouglas/ES6-Learning (⭐4.5k)](https://github.com/ericdouglas/ES6-Learning) - List of resources to learn ECMAScript 6!
-*   [obetomuniz/awesome-webcomponents (⭐646)](https://github.com/obetomuniz/awesome-webcomponents) - A curated list of awesome Web Components tools, articles and resources.
+*   [obetomuniz/awesome-webcomponents (⭐645)](https://github.com/obetomuniz/awesome-webcomponents) - A curated list of awesome Web Components tools, articles and resources.
 *   [willianjusten/awesome-svg (⭐4.7k)](https://github.com/willianjusten/awesome-svg) - A curated list of SVG.
 *   [davidsonfellipe/awesome-wpo (⭐9.2k)](https://github.com/davidsonfellipe/awesome-wpo) - A curated list of Web Performance Optimization.
 *   [instanceofpro/awesome-backbone (⭐408)](https://github.com/sadcitizen/awesome-backbone) - A list of resources for backbone.js
-*   [enaqx/awesome-react (⭐75k)](https://github.com/enaqx/awesome-react) - A collection of awesome things regarding React ecosystem
+*   [enaqx/awesome-react (⭐76k)](https://github.com/enaqx/awesome-react) - A collection of awesome things regarding React ecosystem
 *   [bolshchikov/js-must-watch (⭐14k)](https://github.com/bolshchikov/js-must-watch) - Must-watch videos about javascript
 *   [peterkokot/awesome-jquery (⭐982)](https://github.com/petk/awesome-jquery) - A curated list of awesome jQuery plugins, resources and other shiny things.
 *   [MaximAbramchuck/awesome-interviews (⭐86k)](https://github.com/DopplerHQ/awesome-interview-questions) **📦 Archived** - A curated awesome list of lists of interview questions. Feel free to contribute!

@@ -41,7 +41,7 @@ AI agents are autonomous software entities that perceive their environment, make
 *   [BabyAGI (⭐22k)](https://github.com/yoheinakajima/babyagi) - Task management system using OpenAI and vector databases to create and prioritize tasks autonomously.
 *   [SuperAGI (⭐18k)](https://github.com/TransformerOptimus/SuperAGI) - Dev-first open-source autonomous AI agent framework with tools, logs, and agent provisioning.
 *   [MetaGPT (⭐72k)](https://github.com/geekan/MetaGPT) - Multi-agent framework assigning different GPT roles to form collaborative software entities.
-*   [OpenHands (⭐95k)](https://github.com/All-Hands-AI/OpenHands) - Open-source platform for autonomous software engineering agents (formerly OpenDevin).
+*   [OpenHands (⭐96k)](https://github.com/All-Hands-AI/OpenHands) - Open-source platform for autonomous software engineering agents (formerly OpenDevin).
 *   [Devin](https://devin.ai/) - AI software engineer capable of planning, coding, testing, and deploying autonomously.
 *   [Replit Agent](https://replit.com/agent) - AI agent that builds entire applications from natural language descriptions inside the Replit IDE.
 *   [Cursor](https://cursor.sh/) - AI-first code editor with built-in agent capabilities for multi-file editing and codebase reasoning.
@@ -72,7 +72,7 @@ AI agents are autonomous software entities that perceive their environment, make
 *   [Atomic Agent (⭐3.6k)](https://github.com/AtomicBot-ai/atomic-agent) - Local-first CLI and TUI coding assistant that runs open-weight models entirely on your machine through a llama.cpp fork, with no account or API key required, 56 built-in tools across browser, filesystem, git, memory, and vision, MCP support, and a five-layer local memory system on macOS, Linux, and Windows.
 *   [Agent QA (⭐834)](https://github.com/vostride/agent-qa) - Authors and runs natural-language regression tests for web, Android, and iOS, with reviewable run evidence.
 *   [Mobile SSH](https://mobile-ssh.github.io) - Android and iOS SSH client that runs terminal coding agents (Claude Code, Codex) on remote machines, with a multi-server tmux session manager and phone alerts when an agent is waiting on input.
-*   [Orbi (⭐263)](https://github.com/orbi-build/orbi) - Self-hosted coding agent runner that takes a labelled GitHub Issue to a pull request, gates the merge on a separate review session, and publishes the tagged release.
+*   [Orbi (⭐270)](https://github.com/orbi-build/orbi) - Self-hosted coding agent runner that takes a labelled GitHub Issue to a pull request, gates the merge on a separate review session, and publishes the tagged release.
 *   [aiFetchly](https://www.aifetchly.com) - Open-source desktop AI agent for business automation: lead generation, knowledge library RAG, outreach, and scheduled workflows.
 *   [Wolfpack (⭐53)](https://github.com/almogdepaz/wolfpack) - Self-hosted browser control surface for persistent coding-agent terminal sessions on your own macOS/Linux machines, with Tailscale network access.
 *   [Cloudbrowser](https://cloudbrowser.tv) - Persistent remote Chrome browser for AI agent workflows, with isolated profiles, scoped CDP access, full desktop Live View, pause/resume, and paused-source forking.
@@ -82,14 +82,15 @@ AI agents are autonomous software entities that perceive their environment, make
 *   [ProPR (⭐53)](https://github.com/integry/propr) - Self-hosted GitHub task runner that turns labeled issues into reviewable pull requests, running Claude Code, Codex, OpenCode, and Mistral Vibe in parallel with a Docker container and Git worktree per task.
 *   [Super Agent](https://super-agent.team/) - Always-on agent that routes requests from web, phone, WeChat or Telegram to Claude Code or Codex workers on your own computers, reports back, and asks only for approvals.
 *   [TulipFarm (⭐14)](https://github.com/TulipFarm/tulipfarm) - Open-source, self-hostable workspace where AI agents run business operations over shared data tables, files, and knowledge, with Temporal-backed workflows, MCP integrations, and human approval of proposed changes.
+*   [kwant (⭐717)](https://github.com/alexsergivan/kwant) - Open-source, self-hosted team of AI bots in one Rust binary, with @mention handoffs, scheduled routines and approval for risky steps.
 
 ## Frameworks
 
 *Libraries and frameworks for building agent systems programmatically.*
 
-*   [LangChain (⭐150k)](https://github.com/langchain-ai/langchain) - Framework for developing applications powered by language models with chains, agents, and retrieval.
+*   [LangChain (⭐151k)](https://github.com/langchain-ai/langchain) - Framework for developing applications powered by language models with chains, agents, and retrieval.
 *   [LlamaIndex (⭐53k)](https://github.com/run-llama/llama_index) - Data framework for connecting custom data sources to large language models.
-*   [CrewAI (⭐61k)](https://github.com/crewAIInc/crewAI) - Framework for orchestrating role-playing autonomous AI agents that work together as a crew.
+*   [CrewAI (⭐62k)](https://github.com/crewAIInc/crewAI) - Framework for orchestrating role-playing autonomous AI agents that work together as a crew.
 *   [Autogen (⭐62k)](https://github.com/microsoft/autogen) - Microsoft's framework for building multi-agent conversational AI systems.
 *   [Semantic Kernel (⭐29k)](https://github.com/microsoft/semantic-kernel) - Microsoft's SDK for integrating LLMs into apps with planners, plugins, and agent patterns.
 *   [Phidata (⭐43k)](https://github.com/phidatahq/phidata) - Toolkit for building AI assistants with memory, knowledge, and tool use.
@@ -99,7 +100,7 @@ AI agents are autonomous software entities that perceive their environment, make
 *   [Smolagents (⭐31k)](https://github.com/huggingface/smolagents) - Hugging Face's minimalist library for building powerful agents in a few lines of code.
 *   [LangGraph (⭐46k)](https://github.com/langchain-ai/langgraph) - Library for building stateful, multi-actor applications with LLMs using graph-based workflows.
 *   [LightAgent (⭐1.3k)](https://github.com/wanxingai/LightAgent) - Lightweight Python framework for tool-using agents, memory-backed assistants, deterministic workflows, and multi-agent collaboration.
-*   [DSPy (⭐39k)](https://github.com/stanfordnlp/dspy) - Stanford's framework for programming with foundation models through declarative modules rather than prompting.
+*   [DSPy (⭐40k)](https://github.com/stanfordnlp/dspy) - Stanford's framework for programming with foundation models through declarative modules rather than prompting.
 *   [Rivet (⭐4.7k)](https://github.com/Ironclad/rivet) - Visual programming environment for building complex AI agent workflows with a node-based editor.
 *   [Composio (⭐31k)](https://github.com/ComposioHQ/composio) - Platform providing 250+ tool integrations for AI agents across popular frameworks.
 *   [Coinbase AgentKit (⭐1.4k)](https://github.com/coinbase/agentkit) - Toolkit for building AI agents with onchain capabilities and wallet management.
@@ -145,7 +146,7 @@ AI agents are autonomous software entities that perceive their environment, make
 *   [Vend API Merchant](https://extract.paypercall.dev) - Hosted remote MCP server exposing pay-per-call web intelligence APIs (URL to clean text/Markdown extraction, web search, IP geolocation, DNS) to agents over Streamable HTTP MCP, settled in Nano (XNO) via x402 - feeless and instant, no API keys.
 *   [API Status Check](https://apistatuscheck.com/mcp) - MCP server that reports whether a third-party API is actually down, probing 285 vendor endpoints live at call time so an agent can tell a vendor outage apart from a bug in its own code.
 *   [Datacircle](https://datacircle.dev) - Free MCP server and open API with no key, to list every GTM API, see who is best for each and search every plan.
-*   [GetYouTubeTranscript (⭐9)](https://github.com/tubeagentkit/youtube-mcp) - Hosted MCP server that gives agents YouTube transcripts in any caption language, plus YouTube search and channel and playlist listings.
+*   [GetYouTubeTranscript (⭐10)](https://github.com/tubeagentkit/youtube-mcp) - Hosted MCP server that gives agents YouTube transcripts in any caption language, plus YouTube search and channel and playlist listings.
 *   [BulkPublish](https://www.bulkpublish.com/integrations/mcp-server/) - Hosted MCP server that lets agents draft, schedule, and publish posts to 15 social platforms, with OAuth sign-in to a BulkPublish account.
 *   [Global Database (⭐1)](https://github.com/global-database/mcp-server) - Hosted MCP server that gives agents company search, KYB, ownership and filed financials from 400+ official company registries, plus people search and B2B prospecting, with OAuth sign-in and a free account.
 *   [Firecrawl MCP Server (⭐8k)](https://github.com/firecrawl/firecrawl-mcp-server) - MCP server that lets agents search the web, scrape pages into Markdown, crawl sites and interact with pages in a browser.
@@ -244,7 +245,7 @@ AI agents are autonomous software entities that perceive their environment, make
 *   [OrcaReplay (⭐1.3k)](https://github.com/Continuum-AI-Corp/OrcaReplay) - Records a coding agent's session at the HTTP boundary and serves the recording back, so the same run re-executes with no model called, or forks from a checkpoint onto other models.
 *   [BrowserTrace (⭐6)](https://github.com/aaronlab/browsertrace) - Local-first trace viewer for debugging failed AI browser-agent and computer-use runs with screenshots, URLs, actions, model output, status, and redacted shareable exports.
 *   [Kane CLI](https://www.testmuai.com/kane-cli/) - Browser verification tool for coding agents that runs natural-language test objectives in real Chrome and returns structured pass/fail with persistent evidence links.
-*   [Ironheights (⭐4)](https://github.com/Frank-Masciopinto/ironheights) - Open-source, rule-based local scanner that grades agent skills (OpenClaw, Claude Code, Codex, Cursor) and MCP configs A-F before install, with a CI gate and drift checks for prompt injection, credential theft and tampering.
+*   [Ironheights (⭐6)](https://github.com/Frank-Masciopinto/ironheights) - Open-source, rule-based local scanner that grades agent skills (OpenClaw, Claude Code, Codex, Cursor) and MCP configs A-F before install, with a CI gate and drift checks for prompt injection, credential theft and tampering.
 
 ## SDKs and Libraries
 

@@ -339,6 +339,7 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
 *   [OpenAPI3 Designer](https://openapidesigner.com/) - Visually create Open API 3 definitions for free.
 *   [OpenFingerprint](https://openfingerprint.com) - Open source browser fingerprinting and signup abuse checks, server side included. Self-host it or use the hosted API. 500 unique visitors/month free.
 *   [Orshot](https://orshot.com) - Automate Videos, PDFs and Images from templates via API, n8n, Zapier and AI Agents. Design templates in a visual editor (or import from Canva or Figma), then automate bulk generation from your data source. The free plan includes 100 render credits every month.
+*   [ogcut](https://ogcut.rjdp.space) - Screenshots and Open Graph images from a URL. 100 renders a month free, and cached repeats do not count.
 *   [Parseur](https://parseur.com) - 20 free pages/month: Extract data from PDFs, emails. AI powered. Full API access.
 *   [PDF-API.io](https://pdf-api.io) - PDF Automation API, visual template editor or HTML to PDF, dynamic data integration, and PDF rendering with an API. The free plan comes with one template, 100 PDFs/month.
 *   [PDFBolt](https://pdfbolt.com) - Developer-focused PDF generation API designed with privacy in mind. It offers Stripe-inspired documentation and includes 500 free PDF conversions per month.
@@ -596,6 +597,7 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
 *   [Checkly](https://checklyhq.com) - Code-first synthetic monitoring for modern DevOps. Monitor your APIs and apps at a fraction of the price of legacy providers. Powered by a Monitoring as Code workflow and Playwright. Generous free tier for devs.
 *   [CORS-Tester](https://cors-error.dev/cors-tester/) - A free tool for developers and API testers to check if an API is CORS-enabled for a given domain and identify gaps. Get actionable insights.
 *   [cypress.io](https://www.cypress.io/) - Fast, easy and reliable testing for anything that runs in a browser. Cypress Test Runner is always free and open-source with no restrictions and limitations. Cypress Dashboard is free for open-source projects for up to 5 users.
+*   [defectly.ai](https://defectly.ai) - AI browser tester for staging or any lower environment, which you own and pull request preview deployments, with a pass/fail check on the commit and a GitHub issue per bug. Public repositories scan free; private repositories start with free welcome credits.
 *   [Emuly](https://emuly.xyz) - Run an Android emulator for free in the cloud. It uses your free GitHub Codespaces allowance.
 *   [everystep-automation.com](https://www.everystep-automation.com/) - Records and replays all steps made in a web browser and creates scripts, free with fewer options
 *   [gridlastic.com](https://www.gridlastic.com/) - Selenium Grid testing with a free plan of up to 4 simultaneous selenium nodes/10 grid starts/4,000 test minutes/month
@@ -887,7 +889,7 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
 ## Crash and Exception Handling
 
 *   [Axiom](https://axiom.co/) - Store up to 0.5 TB of logs with 30-day retention. Includes integrations with platforms like Vercel and advanced data querying with email/Discord notifiers.
-*   [Bugsink](https://www.bugsink.com/) - Error-tracking with Sentry-SDK compatibility. Free for up to 5,000 errors/month, or unlimited use when self-hosted.
+*   [Bugsink](https://www.bugsink.com/) - Error tracking with Sentry SDKs. Free hosted plan for one user and up to 15,000 incoming errors/month. Also free to self-host.
 *   [bugsnag.com](https://www.bugsnag.com/) - Free for up to 2,000 errors/month after the initial trial
 *   [CatchJS.com](https://catchjs.com/) - JavaScript error tracking with screenshots and click trails. Free for open-source projects.
 *   [elmah.io](https://elmah.io/) - Error logging and uptime monitoring for web developers. Free Small Business subscription for open-source projects.
@@ -934,6 +936,7 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
 *   [Khan Academy](https://www.khanacademy.org/computing/computer-programming) - Free online guides for learning basic and advanced HTML/CSS, JavaScript and SQL.
 *   [LabEx](https://labex.io) - Develop skills in Linux, DevOps, Cybersecurity, Programming, Data Science, and more through interactive labs and real-world projects.
 *   [MIT OpenCourseWare](https://ocw.mit.edu/) - MIT OpenCourseWare is an online publication of materials from over 2,500 MIT courses, freely sharing knowledge with learners and educators around the world. Youtube channel can be found at [@mitocw](https://www.youtube.com/@mitocw/featured)
+*   [Ralue](https://ralue.app) - Centralized career profile syncing LinkedIn, GitHub, Credly, WordPress, and Jira, with per-job resume branching, AI job matching, document-editing assistant, cover letters, and a document-engine-based PDF/Word exporter (no canvas). Free tier includes 1 watermark-free active resume, 5 templates, and AI credits.
 *   [Reactive Resume](https://rxresu.me) - Free, open-source resume builder with dozens of templates. Exports to PDF, DOCX and also provides a publicly shareable link to the resume (opt-in).
 *   [Roadmap.sh](https://roadmap.sh) - Free learning roadmaps covering all aspects of development from Blockchain to UX Design.
 *   [SharpSkill](https://sharpskill.dev/) - Free tier of a technical interview preparation platform including cheatsheets, flashcards, tests and code review exercises in 20 technologies, plus public job market data by technology and country.
@@ -955,6 +958,7 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
 *   [Antideo](https://www.antideo.com) - 10 API requests per hour for email verification, IP, and phone number validation in the free tier. No Credit Cards are required.
 *   [Anypost](https://anypost.com) - transactional and broadcast email API. 3,000 emails/month free, then as low as 8¢ per 1k
 *   [Atomic Mail](https://atomicmail.ai) - Email built for AI agents, entirely free. Programmatic inbox creation, custom domains, and full send/receive over the open JMAP standard (RFC 8620/8621); hosted MCP server available. A real mailbox service, not disposable/temporary email.
+*   [automasend](https://automasend.com) - Custom domain email forwarding to Gmail, Outlook, Slack, Discord, Telegram, Microsoft Teams, and HMAC-SHA256 webhooks. Free tier includes 2 custom domains, unlimited aliases, 1,000 forwarded emails/month, and a 2-way masked reply proxy.
 *   [Brevo](https://www.brevo.com/) - 9,000 emails/month, 300 emails/day free
 *   [Alias Email](https://alias.email) - Free 10 Bump email addresses, one custom domain
 *   [Burnermail](https://burnermail.io/) - Free 5 Burner Email Addresses, 1 Mailbox, 7-day Mailbox History
@@ -1030,6 +1034,7 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
 *   [Tuta](https://tuta.com/) - Free secure email account service provider with built-in end-to-end encryption, no ads, no tracking. Free 1GB storage, one calendar (Tuta also have an [paid plan](https://tuta.com/pricing).). Tuta is also partially [open source (⭐8.3k)](https://github.com/tutao/tutanota), so you can self-host.
 *   [VaelMail](https://vaelmail.com) - Privacy-first webmail with deterministic 16-digit account keys and zero phone verification. Free tier includes 50 MB receive-only mailbox storage, unlimited subaddressing, and persistent @vael.pw aliases with no credit card required.
 *   [Verifalia](https://verifalia.com/email-verification-api) - Real-time email verification API with mailbox confirmation and disposable email address detector; 25 free email verifications/day.
+*   [VerificarEmails](https://www.verificaremails.com/en/) - Email verification service, you can validate each email address by form, on bulk by using forms, API or MCP in your AI service. Free without register.
 *   [verimail.io](https://verimail.io/) - Bulk and API email verification service. 100 free verifications/month
 *   [Waitlio](https://waitlio.com/) - Waitlist management software for product launches. Create branded waitlist pages, collect and verify email subscribers, manage signups with tags and analytics. Free plan includes 100 subscribers/month, 1 waitlist, and API access.
 *   [Wraps](https://wraps.dev) - Email infrastructure deployed to your own AWS account (SES), with a dashboard. Pay AWS directly for sending. Free plan covers 1 AWS account, unlimited domains and contacts.
@@ -1118,6 +1123,7 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
 *   [Arize AX](https://arize.com/) - AI observability and evaluation platform that helps teams understand, evaluate, and continuously improve AI agents and applications. Free plan includes unlimited users and evals, 25k spans and 1GB ingestion per month, 15-day retention, and Signal (10 issues per month). No credit card required. Self-hosting open-source option with Arize Phoenix.
 *   [Braintrust](https://www.braintrustdata.com/) - Evals, prompt playground, and data management for Gen AI. Free plan gives upto 1,000 private eval rows/week.
 *   [Clair](https://askclair.ai/) - Clinical AI Reference. Students have free access to the professional tool suite, which includes Open Search, Clinical Summary, Med Review, Drug Interactions, ICD-10 Codes, and Stewardship. Additionally, a free trial for the professional suite is available.
+*   [Claix](https://www.claix.dev/) - SQL firewall and scoped database access layer for AI agents over MCP and REST, supporting PostgreSQL, MySQL, MariaDB, SQL Server, and SQLite. Enforce multi-tenant row-scoped reads (Retrieve) and rule-based write checks and approvals (Guards). Free plan includes 50 retrieve calls/month, 1.000 guard checks/month, 1 database connection, and 1 workspace, no credit card required. [#opensource (⭐3)](https://github.com/claix-dev/claix-core)
 *   [Comet Opik](https://www.comet.com/site/products/opik/) - Evaluate, test, and ship LLM applications across your dev and production lifecycles. [#opensource (⭐24k)](https://github.com/comet-ml/opik/)
 *   [evalship](https://evalship.com) - Catches issues in your AI prompts and responses: simple monitoring and evals for shipping AI-powered features daily. Free for 1 private repo for 2 users, 250,000 events a month, 30 days of history. Free for public repos.
 *   [Future AGI](https://futureagi.com) - Open-source platform to evaluate, observe, and improve LLM and AI agent apps, with tracing, evals, simulations, and guardrails. Free tier includes 50GB storage, 2K eval credits, 100K AI-gateway requests/month, 1M tokens of text agent simulation and 60 min of voice simulation, plus unlimited projects/seats and BYOK LLM-as-judge at $0 platform cost. [#opensource (⭐2.4k)](https://github.com/future-agi/future-agi)
@@ -1136,6 +1142,7 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
 *   [Respan](https://www.respan.ai/) - LLM observability and gateway with one format for 200+ models. The free plan includes 100,000 logs, 1,000 scores, five datasets, two evaluators and ten prompts per month, with no credit card required.
 *   [telemetry.dev](https://telemetry.dev) - Observability for AI/LLM apps built on OpenTelemetry. Traces model calls and tool steps with tokens, cost, latency and errors; send OTLP over HTTP from any language or use the TypeScript SDKs. Free plan includes 10,000 spans/month, 7-day retention, 1 project and 2 seats, no credit card.
 *   [Transcript LOL](https://transcript.lol/) - Converts audio or video to text using AI. Generates summaries and other insights using LLMs. The free tier includes 2 transcriptions per day. You can upload files, record voice notes, or use links from YouTube, Instagram etc. The free version also supports WhatsApp, Telegram and importing files directly from cloud storages - Google Drive, Dropbox, Box and OneDrive. No API key needed. Sign up and ready to use. Also has apps for mobiles, desktops and chromebooks.
+*   [Weflayr](https://weflayr.com/) - Tracks AI cost and margin per customer for LLM apps. The SDK records the calls you make to OpenAI, Anthropic, Google and other providers, and this cost observability is always free. The OpenAI-compatible gateway is also free when you use your own provider API keys.
 *   [Zenable](https://zenable.io) - Instantly auto-fix outputs from tools like Cursor, Windsurf, and Copilot to meet your company's quality and compliance standards using guardrails built with Policy as Code. The free tier includes 100 tools calls per day to the MCP server and 25 free automated pull request reviews per day via the GitHub App.
 
 **[⬆️ Back to Top](#table-of-contents)**
@@ -1241,6 +1248,7 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
 
 *   [Alwaysdata](https://www.alwaysdata.com/) - 1 GB free web hosting with support for MySQL, PostgreSQL, RabbitMQ, .NET, Deno, Elixir, Go, Java, Lua, Node.js, PHP, Python, Ruby, Rust. Custom web servers, access via FTP, WebDAV and SSH. Mailbox, mailing list and app installer included. No custom domain on free plan.
 *   [Awardspace.com](https://www.awardspace.com) - Free web hosting + a free short domain, PHP, MySQL, App Installer, Email Sending & No Ads.
+*   [BitHut](https://bithut.app) - Smart hosting for sites, bots and scripts with one shared memory for the whole team. Deploy your work straight from your AI assistant over MCP or from GitHub and GitLab, and keep project memory as docs, a log of decisions and personal notes. Free plan: one static site with no time limit, a custom domain with HTTPS and CDN, no credit card.
 *   [boomurl](https://boomurl.com) - Publish static sites (HTML/Markdown/images/PDF or a whole folder) to an instant HTTPS URL with no account; free tier shows a small banner. Custom domains supported.
 *   [Bubble](https://bubble.io/) - Visual programming to build web and mobile apps without code, free with Bubble branding.
 *   [dAppling Network](https://www.dappling.network/) - Decentralized web hosting platform for Web3 frontends focusing on increasing uptime and security and providing an additional access point for users.
@@ -1690,6 +1698,7 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
 
 ## International Mobile Number Verification API and SDK
 
+*   [CheckThatPhone](https://checkthatphone.com) - Phone number validation and carrier lookup API for US and Canadian numbers. Free 500 API lookups/month with card on file
 *   [numverify](https://numverify.com/) - Global phone number validation and lookup JSON API. 100 API requests/month
 *   [veriphone](https://veriphone.io/) - Global phone number verification in a free, fast, reliable JSON API. 1000 requests/month
 
@@ -1763,6 +1772,7 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
 *   [thumbnail.ws](https://thumbnail.ws) - API for generating thumbnails of websites. Free 1,000 requests/month.
 *   [localscreenshot](https://localscreenshot.com) - Screenshot API that turns any public page into an image or a PDF, from 227 countries, with cookie banners, ads and chat widgets hidden. Also runs as an MCP server, so AI agents take screenshots on their own. Free plan includes 50 screenshots every month, no card required.
 *   [Shotlane](https://shotlane.dev) - Screenshots, clean Markdown and PDFs of any web page, rendered in current Chrome. Hide cookie banners, ads and other popups and many more options. A free account gives you 100 credits per month, no card required.
+*   [ScreenshotEngine](https://www.screenshotengine.com) - A different Screenshot API that returns image, scrolling video, PDF or auto-updating screenshots from a single GET request, with full-page captures, CSS-selector captures and ad/cookie-banner blocking. Free plan includes 50 screenshots per month at 5 requests/minute, no card required.
 
 **[⬆️ Back to Top](#table-of-contents)**
 

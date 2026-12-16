@@ -6,6 +6,35 @@
 
 [ Daily / [Weekly](/content/thibmaek/awesome-raspberry-pi/week/README.md) / [Overview](/content/thibmaek/awesome-raspberry-pi/readme/README.md) ]
 
+## [Dec 16, 2026](/content/2026/12/16/README.md)
+
+### OS Images
+
+*   [screenRIG Player](https://screenrig.ai/downloads/raspberry-pi?utm_source=github\&utm_medium=community\&utm_campaign=am-pi-image) - Free digital signage image for the Pi 4 and 5 that boots straight into a Player your AI agent runs.
+
+### Tools
+
+*   [amneziawg-installer (⭐1.7k)](https://github.com/bivlked/amneziawg-installer) - One-command installer for AmneziaWG 2.0, a DPI-resistant WireGuard fork, with prebuilt kernel modules for Raspberry Pi 3/4/5.
+*   [gpiodWrap (⭐2)](https://github.com/raspino-org/gpiodWrap) - Lightweight, zero-heap C++ wrapper for libgpiod v2.x with Arduino-inspired syntax for GPIO control on Raspberry Pi.
+*   [gpiodWrapV1 (⭐0)](https://github.com/raspino-org/gpiodWrapV1) - Lightweight, thread-safe, zero-heap C++17 wrapper library for libgpiod v1.6.x on Raspberry Pi.
+*   [Pi LLM Eval (⭐1)](https://github.com/monaj07/pi-llm-eval) - Benchmark of local LLMs on the Raspberry Pi 5 through Ollama: accuracy on 160 deterministic tasks, with tokens/sec, memory, swap and CPU temperature for every case.
+*   [USBAnywhere (⭐208)](https://github.com/oscarlosu-lab/USBAnywhere) - Open-source USB-over-IP server and Windows/Linux/Android client to share unlimited USB devices from a Raspberry Pi over LAN or VPN.
+
+### Projects
+
+*   [clawtouch-hid (⭐7)](https://github.com/tinqiao-oss/clawtouch-hid) - CircuitPython firmware that turns a Pico 2 into a USB keyboard and mouse driven by a program on another computer over a serial channel, with a frozen wire protocol and a host-side Python module.
+*   [Cosmic Ray Randomness Detector](https://geebs369.github.io/realaether/crrd/) - Light-sealed Raspberry Pi 5 and Camera Module 3 that records dark frames, flags particle hits, and publishes live rates next to NOAA space weather.
+*   [Fugleramme (⭐4.2k)](https://github.com/arnegiacomo/fugleramme) - Listens for birds and draws the ones it hears as 1800s natural-history illustrations, on an e-ink panel, a TV or a browser.
+*   [RPi System Info (⭐1)](https://github.com/Nkeramov/rpi_system_info) - A Flask‑based web interface for Raspberry Pi health monitoring. Displays details about the board and information for the CPU, RAM, Ethernet, Wi-Fi, Bluetooth, Disks (usage and inodes), SD card, running processes.
+*   [SortR (⭐0)](https://github.com/OutMyFocus/SortR) - Magic: The Gathering card scanner and sorting machine with a Raspberry Pi 5, Camera Module 3 and servos, plus a web app for the collection.
+*   [Streaming-Rpi (⭐5)](https://github.com/Guts1005/Streaming-Rpi) - Industrial-grade sub-300ms live video streaming, two-way audio talkback, and offline auto-sync for Raspberry Pi. ![Supports Raspberry Pi 2+](https://github.com/thibmaek/awesome-raspberry-pi/raw/main/media/badges/rpi-2+.png)
+*   [SuPi-8 (⭐2)](https://github.com/Schwendilator/SuPi-8) - A digital cartridge with a Pi Zero 2W for Super 8 Cameras. ![Supports Raspberry Pi Zero](https://github.com/thibmaek/awesome-raspberry-pi/raw/main/media/badges/rpi-0.png)
+*   [TimeNest (⭐31)](https://github.com/momenbasel/timenest) - Turns a Raspberry Pi with a USB 3 drive into a Time Capsule replacement for every Mac on your LAN. ![Supports Raspberry Pi 2+](https://github.com/thibmaek/awesome-raspberry-pi/raw/main/media/badges/rpi-2+.png)
+
+### Useful Apps / Android
+
+*   **Wardterm** - SSH, Mosh and SFTP client with live CPU, memory and disk stats beside the terminal for keeping an eye on your Pis. [Android](https://play.google.com/store/apps/details?id=com.wardterm.android), [iOS](https://apps.apple.com/app/id6831190110)
+
 ## [Dec 08, 2026](/content/2026/12/08/README.md)
 
 ### Projects
@@ -22,7 +51,7 @@
 
 *   [led-ticker (⭐2)](https://github.com/JamesAwesome/led-ticker) - Raspberry Pi toolkit for driving large RGB LED matrix signs via a TOML config, with scrolling news, weather, crypto, sports and calendar feeds, animated transitions, and a plugin system.
 *   [Murmur (⭐19)](https://github.com/nekonihq/murmur) - Turns your phone into a BLE-connected shell and AI agent for a headless Raspberry Pi, no network required on the Pi and bring your own LLM key.
-*   [RelayTV (⭐101)](https://github.com/mcgeezy/relaytv) - Turns a Raspberry Pi connected to a TV over HDMI into a local media endpoint with V4L2/HEVC hardware decoding, HDMI-CEC control, a mobile remote for Plex, Jellyfin, Emby and IPTV, and Home Assistant integration. Supports Raspberry Pi 4 and 5.
+*   [RelayTV (⭐102)](https://github.com/mcgeezy/relaytv) - Turns a Raspberry Pi connected to a TV over HDMI into a local media endpoint with V4L2/HEVC hardware decoding, HDMI-CEC control, a mobile remote for Plex, Jellyfin, Emby and IPTV, and Home Assistant integration. Supports Raspberry Pi 4 and 5.
 *   [RV565 (⭐5)](https://github.com/elixpo/rv565) - Video format and player for SPI displays: 24 FPS on a 320x240 ST7789 from a Raspberry Pi Pico 2, with the second core decoding.
 
 ## [Oct 27, 2026](/content/2026/10/27/README.md)

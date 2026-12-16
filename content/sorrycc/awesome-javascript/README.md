@@ -6,13 +6,19 @@
 
 [ Daily / [Weekly](/content/sorrycc/awesome-javascript/week/README.md) / [Overview](/content/sorrycc/awesome-javascript/readme/README.md) ]
 
+## [Dec 16, 2026](/content/2026/12/16/README.md)
+
+### Video/Audio / Image Processing
+
+*   [HyperFrames (⭐98k)](https://github.com/heygen-com/hyperframes) - Open-source framework and CLI that renders HTML, CSS and JavaScript animations (GSAP, Lottie, Three.js) to MP4, with skills for AI coding agents.
+
 ## [Dec 04, 2026](/content/2026/12/04/README.md)
 
 ### Package Managers
 
 *   [npm (⭐10k)](https://github.com/npm/cli) - the package manager for JavaScript
 *   [jspm (⭐3.9k)](https://github.com/jspm/jspm) - Import Map Package Manager
-*   [yarn (⭐8.1k)](https://github.com/yarnpkg/berry) - Active development trunk for Yarn
+*   [yarn (⭐8.2k)](https://github.com/yarnpkg/berry) - Active development trunk for Yarn
 *   [pnpm (⭐37k)](https://github.com/pnpm/pnpm) - Fast, disk space efficient package manager
 *   [bun (⭐97k)](https://github.com/oven-sh/bun) - Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one
 
@@ -25,7 +31,7 @@
 
 *   [Snowpack (⭐19k)](https://github.com/FredKSchott/snowpack) - ESM-powered frontend build tool. Instant, lightweight, unbundled development.
 *   [bundle (⭐916)](https://github.com/okikio/bundle) - An online tool to quickly bundle & minify your projects, while viewing the compressed gzip/brotli bundle size, all running locally on your browser.
-*   [Vite (⭐84k)](https://github.com/vitejs/vite) - Next generation frontend tooling. It's fast!
+*   [Vite (⭐85k)](https://github.com/vitejs/vite) - Next generation frontend tooling. It's fast!
 *   [browserify (⭐15k)](https://github.com/browserify/browserify) - browser-side require() the node.js way
 
 ### Minimizers
@@ -99,13 +105,13 @@
 
 *   [A-Frame (⭐18k)](https://github.com/aframevr/aframe) - Web framework for building virtual reality experiences.
 *   [Impact (⭐2.1k)](https://github.com/phoboslab/impact) - HTML5 Game Engine.
-*   [GDevelop (⭐29k)](https://github.com/4ian/GDevelop) **💰 Paid** - Open-source, cross-platform 2D/3D/multiplayer game engine designed for everyone.
+*   [GDevelop (⭐30k)](https://github.com/4ian/GDevelop) **💰 Paid** - Open-source, cross-platform 2D/3D/multiplayer game engine designed for everyone.
 *   [Kaboom.js (⭐2.7k)](https://github.com/replit/kaboom) **📦 Archived** - JavaScript game library.
 *   [Matter.js (⭐19k)](https://github.com/liabru/matter-js) - a 2D rigid body physics engine for the web.
-*   [melonJS (⭐6.5k)](https://github.com/melonjs/melonJS) - A modern & fully featured HTML5 game engine (2D & 3D) for JavaScript/TypeScript, with WebGL/WebGPU rendering, built-in physics, Tiled map & glTF support and WebAudio.
+*   [melonJS (⭐6.6k)](https://github.com/melonjs/melonJS) - A modern & fully featured HTML5 game engine (2D & 3D) for JavaScript/TypeScript, with WebGL/WebGPU rendering, built-in physics, Tiled map & glTF support and WebAudio.
 *   [Phaser (⭐41k)](https://github.com/phaserjs/phaser) - A fun, free and fast 2D game framework for making HTML5 games for desktop and mobile web browsers, supporting Canvas and WebGL rendering.
 *   [PixiJS (⭐49k)](https://github.com/pixijs/pixijs) - The HTML5 Creation Engine: Create beautiful digital content with the fastest, most flexible 2D WebGL renderer.
-*   [PlayCanvas (⭐17k)](https://github.com/playcanvas/engine) **💰 Paid** - Open-source web graphics engine built on WebGPU and WebGL2
+*   [PlayCanvas (⭐18k)](https://github.com/playcanvas/engine) **💰 Paid** - Open-source web graphics engine built on WebGPU and WebGL2
 
 ### Data Visualization
 
@@ -203,7 +209,7 @@
 
 *   [minilog (⭐378)](https://github.com/mixu/minilog) - Lightweight client & server-side logging with Stream-API backends
 *   [storyboard (⭐769)](https://github.com/guigrpa/storyboard) - End-to-end, hierarchical, real-time, colorful logs and stories
-*   [LogTape (⭐2k)](https://github.com/dahlia/logtape) - Unobtrusive logging library with zero dependencies for Deno, Node.js, Bun, browsers, and edge functions
+*   [LogTape (⭐2.1k)](https://github.com/dahlia/logtape) - Unobtrusive logging library with zero dependencies for Deno, Node.js, Bun, browsers, and edge functions
 
 ### RegExp
 
@@ -410,17 +416,17 @@
 
 ### API
 
-*   [HyperFetch (⭐1.3k)](https://github.com/BetterTyped/hyper-fetch) - Fetching and realtime data exchange framework.
+*   [HyperFetch (⭐1.4k)](https://github.com/BetterTyped/hyper-fetch) - Fetching and realtime data exchange framework.
 
 ### ORM
 
-*   [Reylo (⭐1.6k)](https://github.com/reylosql/reylo) - Import .sql files into TypeScript with full type inference and zero codegen.
+*   [Reylo (⭐2k)](https://github.com/reylosql/reylo) - Import .sql files into TypeScript with full type inference and zero codegen.
 
 ## [Nov 21, 2026](/content/2026/11/21/README.md)
 
 ### Data Visualization
 
-*   [d3-3d (⭐415)](https://github.com/Niekes/d3-3d) - 3D charts and shapes for D3.js. Projects 3D data to plain SVG or canvas, no WebGL needed. TypeScript.
+*   [d3-3d (⭐417)](https://github.com/Niekes/d3-3d) - 3D charts and shapes for D3.js. Projects 3D data to plain SVG or canvas, no WebGL needed. TypeScript.
 
 ## [Oct 26, 2026](/content/2026/10/26/README.md)
 
@@ -432,7 +438,7 @@
 
 ### SDK
 
-*   [Social SDK (⭐868)](https://github.com/opencoredev/social-sdk) - Typed TypeScript SDK for direct and managed social platform integrations, with capability checks, explicit outcomes, and deterministic testing.
+*   [Social SDK (⭐885)](https://github.com/opencoredev/social-sdk) - Typed TypeScript SDK for direct and managed social platform integrations, with capability checks, explicit outcomes, and deterministic testing.
 
 ## [Oct 14, 2026](/content/2026/10/14/README.md)
 
@@ -450,7 +456,7 @@
 
 ### MVC Frameworks and Libraries
 
-*   [sprae (⭐213)](https://github.com/dy/sprae) - Reactive HTML attributes. No build step, signals-based, CSP-safe.
+*   [sprae (⭐219)](https://github.com/dy/sprae) - Reactive HTML attributes. No build step, signals-based, CSP-safe.
 
 ## [Sep 02, 2026](/content/2026/09/02/README.md)
 
@@ -472,19 +478,19 @@
 
 ### Misc / Image Processing
 
-*   [enum-plus (⭐207)](https://github.com/shijistar/enum-plus) - A drop-in replacement for native enum. Like native enum, but much better!
+*   [enum-plus (⭐206)](https://github.com/shijistar/enum-plus) - A drop-in replacement for native enum. Like native enum, but much better!
 
 ## [Aug 01, 2026](/content/2026/08/01/README.md)
 
 ### Files
 
-*   [File Viewer (⭐3.1k)](https://github.com/flyfish-dev/file-viewer) - Preview 275+ file formats in the browser: Office, PDF, OFD, CAD, 3D, archives. Pure frontend, no server conversion. Vue / React / Svelte / Web Components.
+*   [File Viewer (⭐3.3k)](https://github.com/flyfish-dev/file-viewer) - Preview 275+ file formats in the browser: Office, PDF, OFD, CAD, 3D, archives. Pure frontend, no server conversion. Vue / React / Svelte / Web Components.
 
 ## [Jul 23, 2026](/content/2026/07/23/README.md)
 
 ### Color
 
-*   [color-space (⭐399)](https://github.com/colorjs/color-space) - Open collection of color spaces
+*   [color-space (⭐407)](https://github.com/colorjs/color-space) - Open collection of color spaces
 
 ## [Jul 22, 2026](/content/2026/07/22/README.md)
 
@@ -502,13 +508,13 @@
 
 ### QA Tools
 
-*   [fallow (⭐5.4k)](https://github.com/fallow-rs/fallow) - Codebase intelligence for TypeScript and JavaScript. Health, complexity hotspots, duplication, architecture boundaries, circular dependencies, design-system drift, and unused code, from one graph. CLI, GitHub Action, LSP, MCP, and VS Code. Rust, MIT licensed.
+*   [fallow (⭐5.5k)](https://github.com/fallow-rs/fallow) - Codebase intelligence for TypeScript and JavaScript. Health, complexity hotspots, duplication, architecture boundaries, circular dependencies, design-system drift, and unused code, from one graph. CLI, GitHub Action, LSP, MCP, and VS Code. Rust, MIT licensed.
 
 ## [Apr 21, 2026](/content/2026/04/21/README.md)
 
 ### QA Tools
 
-*   [Rev-dep (⭐270)](https://github.com/jayu/rev-dep) - Dependency analysis and optimization toolkit for modern JavaScript and TypeScript codebases. Enforce dependency graph hygiene and remove unused code with a very fast CLI.
+*   [Rev-dep (⭐272)](https://github.com/jayu/rev-dep) - Dependency analysis and optimization toolkit for modern JavaScript and TypeScript codebases. Enforce dependency graph hygiene and remove unused code with a very fast CLI.
 
 ### Generators
 
@@ -518,19 +524,19 @@
 
 ### Data Visualization
 
-*   [Infographic (⭐7.2k)](https://github.com/antvis/Infographic) - An Infographic Generation and Rendering Framework, bring words to life with AI!
+*   [Infographic (⭐7.3k)](https://github.com/antvis/Infographic) - An Infographic Generation and Rendering Framework, bring words to life with AI!
 
 ## [Dec 08, 2025](/content/2025/12/08/README.md)
 
 ### Assertions and Test Utilities
 
-*   [Pocket Mocker (⭐523)](https://github.com/tianchangNorth/pocket-mocker) - In-page HTTP controller for frontend development. Intercept, modify, and simulate API responses directly in the browser.
+*   [Pocket Mocker (⭐525)](https://github.com/tianchangNorth/pocket-mocker) - In-page HTTP controller for frontend development. Intercept, modify, and simulate API responses directly in the browser.
 
 ## [Dec 05, 2025](/content/2025/12/05/README.md)
 
 ### Security
 
-*   [pompelmi (⭐683)](https://github.com/pompelmi/pompelmi) - ClamAV antivirus scanning for Node.js — scan file uploads with a single  function call. Zero dependencies. Typed Symbol verdicts. Local or Docker/clamd.
+*   [pompelmi (⭐681)](https://github.com/pompelmi/pompelmi) - ClamAV antivirus scanning for Node.js — scan file uploads with a single  function call. Zero dependencies. Typed Symbol verdicts. Local or Docker/clamd.
 
 ## [Nov 24, 2025](/content/2025/11/24/README.md)
 
@@ -578,14 +584,14 @@
 
 ### Generators
 
-*   [Astro (⭐64k)](https://github.com/withastro/astro) - The web framework for content-driven websites.
+*   [Astro (⭐65k)](https://github.com/withastro/astro) - The web framework for content-driven websites.
 
 ### ORM
 
 *   [Sequelize (⭐30k)](https://github.com/sequelize/sequelize) - Feature-rich ORM for modern Node.js and TypeScript, it supports PostgreSQL (with JSON and JSONB support), MySQL, MariaDB, SQLite, MS SQL Server, Snowflake, Oracle DB, DB2 and DB2 for IBM i.
 *   [Mongoose (⭐27k)](https://github.com/Automattic/mongoose) - MongoDB object modeling designed to work in an asynchronous environment.
 *   [TypeORM (⭐37k)](https://github.com/typeorm/typeorm) - TypeScript & JavaScript ORM for Node.js — supports PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, Oracle, and more.
-*   [Drizzle ORM (⭐36k)](https://github.com/drizzle-team/drizzle-orm) - Headless ORM for NodeJS, TypeScript and JavaScript.
+*   [Drizzle ORM (⭐37k)](https://github.com/drizzle-team/drizzle-orm) - Headless ORM for NodeJS, TypeScript and JavaScript.
 *   [Kysely (⭐14k)](https://github.com/kysely-org/kysely) - A type-safe TypeScript SQL query builder.
 *   [Knex (⭐20k)](https://github.com/knex/knex) - A query builder for PostgreSQL, MySQL, CockroachDB, SQL Server, SQLite3 and Oracle, designed to be flexible, portable, and fun to use.
 *   [MikroORM (⭐9.3k)](https://github.com/mikro-orm/mikro-orm) - TypeScript ORM for Node.js based on Data Mapper, Unit of Work and Identity Map patterns. Supports MongoDB, MySQL, MariaDB, MS SQL Server, PostgreSQL and SQLite/libSQL databases.
@@ -594,7 +600,7 @@
 
 ### Validation
 
-*   [Zod (⭐44k)](https://github.com/colinhacks/zod) - TypeScript-first schema validation with static type inference.
+*   [Zod (⭐45k)](https://github.com/colinhacks/zod) - TypeScript-first schema validation with static type inference.
 
 ## [Sep 03, 2024](/content/2024/09/03/README.md)
 
@@ -610,7 +616,7 @@
 
 ### Benchmark
 
-*   [bencher (⭐938)](https://github.com/bencherdev/bencher) - Continuous Benchmarking
+*   [bencher (⭐942)](https://github.com/bencherdev/bencher) - Continuous Benchmarking
 
 ### MVC Frameworks and Libraries
 
@@ -644,7 +650,7 @@
 
 ### Functional Programming
 
-*   [sweet-monads (⭐354)](https://github.com/JSMonk/sweet-monads) - The library which provides useful monads, interfaces, and lazy iterators.
+*   [sweet-monads (⭐355)](https://github.com/JSMonk/sweet-monads) - The library which provides useful monads, interfaces, and lazy iterators.
 
 ## [Jun 21, 2023](/content/2023/06/21/README.md)
 
@@ -729,7 +735,7 @@
 
 ### Spreadsheet
 
-*   [Jspreadsheet CE (⭐7.2k)](https://github.com/jspreadsheet/ce) **💰 Paid** - A lightweight JavaScript data grid component for creating interactive data grids with advanced spreadsheet controls.
+*   [Jspreadsheet CE (⭐7.3k)](https://github.com/jspreadsheet/ce) **💰 Paid** - A lightweight JavaScript data grid component for creating interactive data grids with advanced spreadsheet controls.
 
 ### i18n And l10n
 
@@ -791,13 +797,13 @@
 
 ### Test Runners and Browser Automation
 
-*   [Playwright (⭐101k)](https://github.com/microsoft/playwright) - A framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.
+*   [Playwright (⭐103k)](https://github.com/microsoft/playwright) - A framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.
 
 ## [Nov 10, 2021](/content/2021/11/10/README.md)
 
 ### Form Widgets
 
-*   [SurveyJS (⭐4.9k)](https://github.com/surveyjs/survey-library) **💰 Paid** - Open-source JavaScript form library for React, Angular, Vue, and plain JavaScript. Render dynamic JSON-driven forms, multi-step form wizards, surveys, quizzes, and other data-entry tools.
+*   [SurveyJS (⭐5k)](https://github.com/surveyjs/survey-library) **💰 Paid** - Open-source JavaScript form library for React, Angular, Vue, and plain JavaScript. Render dynamic JSON-driven forms, multi-step form wizards, surveys, quizzes, and other data-entry tools.
 
 ## [Oct 07, 2021](/content/2021/10/07/README.md)
 
@@ -863,7 +869,7 @@
 
 ### Video/Audio / Image Processing
 
-*   [ts-audio (⭐338)](https://github.com/EvandroLG/ts-audio) - An agnostic library that makes it easy to work with AudioContext and create audio playlists in the browser.
+*   [ts-audio (⭐339)](https://github.com/EvandroLG/ts-audio) - An agnostic library that makes it easy to work with AudioContext and create audio playlists in the browser.
 *   [ffmpeg.js (⭐3.5k)](https://github.com/Kagami/ffmpeg.js) - Port of FFmpeg with Emscripten.
 *   [flv.js (⭐23k)](https://github.com/bilibili/flv.js) - HTML5 FLV Player.
 *   [hls.js (⭐17k)](https://github.com/video-dev/hls.js) - A JavaScript library that plays HLS in browsers with support for MSE.
@@ -964,7 +970,7 @@
 
 ### Storage
 
-*   [awesome-web-storage (⭐449)](https://github.com/softvar/awesome-web-storage) - Everything you need to know about Client-side Storage.
+*   [awesome-web-storage (⭐450)](https://github.com/softvar/awesome-web-storage) - Everything you need to know about Client-side Storage.
 
 ## [Oct 04, 2020](/content/2020/10/04/README.md)
 
@@ -1027,7 +1033,7 @@
 ### API
 
 *   [Optic (⭐1.5k)](https://github.com/opticdev/optic) **📦 Archived** - OpenAPI linting, diffing and testing. Optic helps prevent breaking changes, publish accurate documentation and improve the design of your APIs.
-*   [SWR (⭐32k)](https://github.com/vercel/swr) - React Hooks for Data Fetching
+*   [SWR (⭐33k)](https://github.com/vercel/swr) - React Hooks for Data Fetching
 
 ## [Aug 02, 2020](/content/2020/08/02/README.md)
 
@@ -1056,13 +1062,13 @@
 
 ### UI Frameworks / Other
 
-*   [EHTML (⭐313)](https://github.com/Guseyn/EHTML) - Extended HTML.
+*   [EHTML (⭐312)](https://github.com/Guseyn/EHTML) - Extended HTML.
 
 ## [Apr 13, 2020](/content/2020/04/13/README.md)
 
 ### Type Checkers
 
-*   [TypL (⭐383)](https://github.com/getify/TypL) - The Type Linter for JS
+*   [TypL (⭐384)](https://github.com/getify/TypL) - The Type Linter for JS
 
 ### Validation
 
@@ -1116,7 +1122,7 @@
 
 ### Routing
 
-*   [navaid (⭐794)](https://github.com/lukeed/navaid) - A navigation aid (aka, router) for the browser in 850 bytes\~!
+*   [navaid (⭐795)](https://github.com/lukeed/navaid) - A navigation aid (aka, router) for the browser in 850 bytes\~!
 
 ## [Oct 25, 2019](/content/2019/10/25/README.md)
 
@@ -1200,12 +1206,12 @@
 
 *   [KeystoneJS (⭐10k)](https://github.com/keystonejs/keystone) - The superpowered headless CMS for Node.js — built with GraphQL and React.
 *   [Nodizecms (⭐172)](https://github.com/nodize/nodizecms) **📦 Archived** - A Node.js CMS written in CoffeeScript, with a user friendly backend.
-*   [Cody (⭐679)](https://github.com/jcoppieters/cody) - Javascript Content Management System running on Node.js.
+*   [Cody (⭐681)](https://github.com/jcoppieters/cody) - Javascript Content Management System running on Node.js.
 
 ### Templating Engines
 
 *   [doT (⭐5k)](https://github.com/olado/doT) - The fastest + concise javascript template engine for nodejs and browsers. Partials, custom delimiters and more.
-*   [t.js (⭐829)](https://github.com/jasonmoo/t.js) - A tiny javascript templating framework in \~400 bytes gzipped.
+*   [t.js (⭐828)](https://github.com/jasonmoo/t.js) - A tiny javascript templating framework in \~400 bytes gzipped.
 
 ### Data Visualization
 
@@ -1228,7 +1234,7 @@
 
 ### String
 
-*   [url-pattern (⭐586)](https://github.com/snd/url-pattern) - easier than regex string matching patterns for urls and other strings. turn strings into data or data into strings.
+*   [url-pattern (⭐585)](https://github.com/snd/url-pattern) - easier than regex string matching patterns for urls and other strings. turn strings into data or data into strings.
 
 ### Number
 
@@ -1280,7 +1286,7 @@
 
 ### Range Sliders
 
-*   [jQRangeSlider (⭐664)](https://github.com/ghusse/jQRangeSlider) **📦 Archived** - A jquery UI range selection slider that supports dates.
+*   [jQRangeSlider (⭐665)](https://github.com/ghusse/jQRangeSlider) **📦 Archived** - A jquery UI range selection slider that supports dates.
 
 ### Form Widgets / File Uploader
 
@@ -1407,7 +1413,7 @@
 
 ### QA Tools
 
-*   [prettier (⭐52k)](https://github.com/prettier/prettier) - An opinionated code formatter.
+*   [prettier (⭐53k)](https://github.com/prettier/prettier) - An opinionated code formatter.
 
 ## [Apr 05, 2017](/content/2017/04/05/README.md)
 
@@ -1438,7 +1444,7 @@
 
 ### Video/Audio / Image Processing
 
-*   [clappr (⭐7.5k)](https://github.com/clappr/clappr) - An extensible, plugin-oriented, HTML5-first media player for the web.
+*   [clappr (⭐7.6k)](https://github.com/clappr/clappr) - An extensible, plugin-oriented, HTML5-first media player for the web.
 
 ## [Sep 28, 2016](/content/2016/09/28/README.md)
 
@@ -1485,7 +1491,7 @@
 ### Data Visualization
 
 *   [d3 (⭐114k)](https://github.com/d3/d3) - Bring data to life with SVG, Canvas and HTML.
-*   [c3 (⭐9.4k)](https://github.com/c3js/c3) - A D3-based reusable chart library.
+*   [c3 (⭐9.3k)](https://github.com/c3js/c3) - A D3-based reusable chart library.
 
 ### Documentation
 
@@ -1498,7 +1504,7 @@
 
 ### String
 
-*   [jsurl (⭐583)](https://github.com/Mikhus/domurl) - Lightweight URL manipulation with JavaScript
+*   [jsurl (⭐584)](https://github.com/Mikhus/domurl) - Lightweight URL manipulation with JavaScript
 
 ### Sliders
 
@@ -1558,7 +1564,7 @@
 *   [FlowType.JS (⭐4.5k)](https://github.com/simplefocus/FlowType.JS) - Web typography at its finest: font-size and line-height based on element width.
 *   [BigText (⭐877)](https://github.com/zachleat/BigText) **📦 Archived** - jQuery plugin, calculates the font-size and word-spacing needed to match a line of text to a specific width.
 *   [novacancy.js (⭐187)](https://github.com/chuckyglitch/novacancy.js) - Text Neon Golden effect jQuery plug-in
-*   [jquery-responsive-text (⭐121)](https://github.com/ghepting/jquery-responsive-text) **📦 Archived** - Make your text sizing responsive!
+*   [jquery-responsive-text](https://github.com/ghepting/jquery-responsive-text) **📦 Archived** - Make your text sizing responsive!
 
 ### Misc / Image Processing
 
@@ -1750,7 +1756,7 @@
 
 ### Modals and Popups / Other
 
-*   [jquery-popup-overlay (⭐499)](https://github.com/vast-engineering/jquery-popup-overlay) - jQuery plugin for responsive and accessible modal windows and tooltips.
+*   [jquery-popup-overlay (⭐498)](https://github.com/vast-engineering/jquery-popup-overlay) - jQuery plugin for responsive and accessible modal windows and tooltips.
 
 ### Other Awesome Lists / Image Processing
 
@@ -1766,7 +1772,7 @@
 
 ### Other Awesome Lists / Image Processing
 
-*   [enaqx/awesome-react (⭐75k)](https://github.com/enaqx/awesome-react) - A collection of awesome things regarding React ecosystem
+*   [enaqx/awesome-react (⭐76k)](https://github.com/enaqx/awesome-react) - A collection of awesome things regarding React ecosystem
 
 ## [Jul 13, 2015](/content/2015/07/13/README.md)
 
@@ -1836,7 +1842,7 @@
 
 *   [randomColor (⭐6.1k)](https://github.com/davidmerfield/randomColor) - A tiny script for generating attractive colors
 *   [chroma.js (⭐11k)](https://github.com/gka/chroma.js) - JavaScript library for all kinds of color manipulations
-*   [TinyColor (⭐5.2k)](https://github.com/bgrins/TinyColor) - Fast, small color manipulation and conversion for JavaScript
+*   [TinyColor (⭐5.3k)](https://github.com/bgrins/TinyColor) - Fast, small color manipulation and conversion for JavaScript
 
 ### Control Flow
 
@@ -1849,7 +1855,7 @@
 ### Loading Status
 
 *   [Spin.js (⭐9.2k)](https://github.com/fgnass/spin.js) - A spinning activity indicator
-*   [topbar (⭐473)](https://github.com/buunguyen/topbar) - Tiny & beautiful site-wide progress indicator.
+*   [topbar (⭐472)](https://github.com/buunguyen/topbar) - Tiny & beautiful site-wide progress indicator.
 *   [nanobar (⭐2.8k)](https://github.com/jacoborus/nanobar) - Very lightweight progress bars. No jQuery.
 
 ### Keyboard Wrappers
@@ -1867,7 +1873,7 @@
 
 ### Sliders
 
-*   [slick (⭐29k)](https://github.com/kenwheeler/slick) - the last carousel you'll ever need.
+*   [slick (⭐28k)](https://github.com/kenwheeler/slick) - the last carousel you'll ever need.
 
 ### Form Widgets / Input
 
@@ -1910,7 +1916,7 @@
 
 ### Other Awesome Lists / Image Processing
 
-*   [obetomuniz/awesome-webcomponents (⭐646)](https://github.com/obetomuniz/awesome-webcomponents) - A curated list of awesome Web Components tools, articles and resources.
+*   [obetomuniz/awesome-webcomponents (⭐645)](https://github.com/obetomuniz/awesome-webcomponents) - A curated list of awesome Web Components tools, articles and resources.
 
 ## [Jun 07, 2015](/content/2015/06/07/README.md)
 
@@ -1944,7 +1950,7 @@
 
 ### Data Visualization
 
-*   [BabylonJS (⭐26k)](https://github.com/BabylonJS/Babylon.js) - A powerful, beautiful, simple, and open game and rendering engine packed into a friendly JavaScript framework.
+*   [BabylonJS (⭐27k)](https://github.com/BabylonJS/Babylon.js) - A powerful, beautiful, simple, and open game and rendering engine packed into a friendly JavaScript framework.
 
 ## [Jan 23, 2015](/content/2015/01/23/README.md)
 
@@ -2120,7 +2126,7 @@
 ### Voice Command
 
 *   [annyang (⭐6.8k)](https://github.com/TalAter/annyang) - Speech recognition for your site
-*   [voix.js (⭐579)](https://github.com/pazguille/voix) - A JavaScript library to add voice commands to your sites, apps or games.
+*   [voix.js (⭐578)](https://github.com/pazguille/voix) - A JavaScript library to add voice commands to your sites, apps or games.
 
 ## [Jul 27, 2014](/content/2014/07/27/README.md)
 
@@ -2133,7 +2139,7 @@
 
 ### Package Managers
 
-*   [spm (⭐898)](https://github.com/spmjs/spm) **📦 Archived** - Brand new static package manager.
+*   [spm (⭐897)](https://github.com/spmjs/spm) **📦 Archived** - Brand new static package manager.
 
 ### Editors
 
@@ -2176,7 +2182,7 @@
 
 ### Data Visualization
 
-*   [three.js (⭐119k)](https://github.com/mrdoob/three.js) - JavaScript 3D Library.
+*   [three.js (⭐121k)](https://github.com/mrdoob/three.js) - JavaScript 3D Library.
 
 ### Color
 
@@ -2225,7 +2231,7 @@
 
 *   [pathjs (⭐1.1k)](https://github.com/mtrpcic/pathjs) - Simple, lightweight routing for web browsers
 *   [crossroads (⭐1.4k)](https://github.com/millermedeiros/crossroads.js) - JavaScript Routes
-*   [davis.js (⭐528)](https://github.com/olivernn/davis.js) - RESTful degradable JavaScript routing using pushState
+*   [davis.js (⭐527)](https://github.com/olivernn/davis.js) - RESTful degradable JavaScript routing using pushState
 
 ### Data Visualization
 
@@ -2336,7 +2342,7 @@
 ### Editors
 
 *   [ace (⭐27k)](https://github.com/ajaxorg/ace) - Ajax.org Cloud9 Editor.
-*   [esprima (⭐413)](https://github.com/ariya/esprima) - ECMAScript parsing infrastructure for multipurpose analysis.
+*   [esprima (⭐414)](https://github.com/ariya/esprima) - ECMAScript parsing infrastructure for multipurpose analysis.
 *   [pen (⭐4.8k)](https://github.com/sofish/pen) - enjoy live editing (+markdown).
 *   [jquery-notebook (⭐1.7k)](https://github.com/raphaelcruzeiro/jquery-notebook) - A modern, simple and elegant WYSIWYG rich text editor.
 *   [editor (⭐2.8k)](https://github.com/lepture/editor) - A markdown editor.
@@ -2353,7 +2359,7 @@
 
 *   [peity (⭐4.2k)](https://github.com/benpickles/peity) - Progressive <svg> pie, donut, bar and line charts.
 *   [raphael (⭐11k)](https://github.com/DmitryBaranovskiy/raphael) - JavaScript Vector Library.
-*   [two.js (⭐8.8k)](https://github.com/jonobr1/two.js) - A renderer agnostic two-dimensional drawing api for the web.
+*   [two.js (⭐9k)](https://github.com/jonobr1/two.js) - A renderer agnostic two-dimensional drawing api for the web.
 *   [g.raphael (⭐1.5k)](https://github.com/DmitryBaranovskiy/g.raphael) - Charts for Raphaël.
 *   [sigma.js (⭐12k)](https://github.com/jacomyal/sigma.js) - A JavaScript library aimed at visualizing graphs of thousands of nodes and edges.
 *   [arbor (⭐2.7k)](https://github.com/samizdatco/arbor) - a graph visualization library using web workers and jQuery.
@@ -2364,7 +2370,7 @@
 *   [flot (⭐5.9k)](https://github.com/flot/flot) - Attractive JavaScript charts for jQuery.
 *   [morris.js (⭐6.9k)](https://github.com/morrisjs/morris.js) - Pretty time-series line graphs.
 *   [heatmap.js (⭐6.4k)](https://github.com/pa7/heatmap.js) - JavaScript Library for HTML5 canvas based heatmaps.
-*   [d3-cloud (⭐3.9k)](https://github.com/jasondavies/d3-cloud) - Create word clouds in JavaScript.
+*   [d3-cloud (⭐4k)](https://github.com/jasondavies/d3-cloud) - Create word clouds in JavaScript.
 *   [d4 (⭐429)](https://github.com/heavysixer/d4) - A friendly reusable charts DSL for D3.
 
 ## [Jul 03, 2014](/content/2014/07/03/README.md)

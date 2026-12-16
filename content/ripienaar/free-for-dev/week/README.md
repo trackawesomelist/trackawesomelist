@@ -11,6 +11,29 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 ### APIs, Data, and ML
 
 *   [OpenFingerprint](https://openfingerprint.com) - Open source browser fingerprinting and signup abuse checks, server side included. Self-host it or use the hosted API. 500 unique visitors/month free.
+*   [ogcut](https://ogcut.rjdp.space) - Screenshots and Open Graph images from a URL. 100 renders a month free, and cached repeats do not count.
+
+### Testing
+
+*   [defectly.ai](https://defectly.ai) - AI browser tester for staging or any lower environment, which you own and pull request preview deployments, with a pass/fail check on the commit and a GitHub issue per bug. Public repositories scan free; private repositories start with free welcome credits.
+
+### Education and Career Development
+
+*   [Ralue](https://ralue.app) - Centralized career profile syncing LinkedIn, GitHub, Credly, WordPress, and Jira, with per-job resume branching, AI job matching, document-editing assistant, cover letters, and a document-engine-based PDF/Word exporter (no canvas). Free tier includes 1 watermark-free active resume, 5 templates, and AI credits.
+
+### Email
+
+*   [automasend](https://automasend.com) - Custom domain email forwarding to Gmail, Outlook, Slack, Discord, Telegram, Microsoft Teams, and HMAC-SHA256 webhooks. Free tier includes 2 custom domains, unlimited aliases, 1,000 forwarded emails/month, and a 2-way masked reply proxy.
+*   [VerificarEmails](https://www.verificaremails.com/en/) - Email verification service, you can validate each email address by form, on bulk by using forms, API or MCP in your AI service. Free without register.
+
+### Generative AI
+
+*   [Claix](https://www.claix.dev/) - SQL firewall and scoped database access layer for AI agents over MCP and REST, supporting PostgreSQL, MySQL, MariaDB, SQL Server, and SQLite. Enforce multi-tenant row-scoped reads (Retrieve) and rule-based write checks and approvals (Guards). Free plan includes 50 retrieve calls/month, 1.000 guard checks/month, 1 database connection, and 1 workspace, no credit card required. [#opensource (⭐3)](https://github.com/claix-dev/claix-core)
+*   [Weflayr](https://weflayr.com/) - Tracks AI cost and margin per customer for LLM apps. The SDK records the calls you make to OpenAI, Anthropic, Google and other providers, and this cost observability is always free. The OpenAI-compatible gateway is also free when you use your own provider API keys.
+
+### Web Hosting
+
+*   [BitHut](https://bithut.app) - Smart hosting for sites, bots and scripts with one shared memory for the whole team. Deploy your work straight from your AI assistant over MCP or from GitHub and GitLab, and keep project memory as docs, a log of decisions and personal notes. Free plan: one static site with no time limit, a custom domain with HTTPS and CDN, no credit card.
 
 ### Design and UI
 
@@ -19,6 +42,14 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 ### Data Visualization on Maps
 
 *   [mapricot.com](https://mapricot.com/) - Free map tiles, plus geocoding, places, routing, and IP lookup APIs. 250,000 free requests every 30 days.
+
+### International Mobile Number Verification API and SDK
+
+*   [CheckThatPhone](https://checkthatphone.com) - Phone number validation and carrier lookup API for US and Canadian numbers. Free 500 API lookups/month with card on file
+
+### Screenshot APIs
+
+*   [ScreenshotEngine](https://www.screenshotengine.com) - A different Screenshot API that returns image, scrolling video, PDF or auto-updating screenshots from a single GET request, with full-page captures, CSS-selector captures and ad/cookie-banner blocking. Free plan includes 50 screenshots per month at 5 requests/minute, no card required.
 
 ## [Dec 14 - Dec 20, 2026](/content/2026/50/README.md)
 
@@ -1536,7 +1567,7 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 ### Crash and Exception Handling
 
-*   [Bugsink](https://www.bugsink.com/) - Error-tracking with Sentry-SDK compatibility. Free for up to 5,000 errors/month, or unlimited use when self-hosted.
+*   [Bugsink](https://www.bugsink.com/) - Error tracking with Sentry SDKs. Free hosted plan for one user and up to 15,000 incoming errors/month. Also free to self-host.
 
 ### Education and Career Development
 

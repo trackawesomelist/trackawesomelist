@@ -2,9 +2,15 @@
 
 ⭐️ A curated list of companies that offer their services for free to Open Source projects
 
-[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/zachflower/awesome-open-source-supporters/week/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 zachflower/awesome-open-source-supporters](https://github.com/zachflower/awesome-open-source-supporters) · ⭐ 702 · 🏷️ Miscellaneous
+[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/zachflower/awesome-open-source-supporters/week/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 zachflower/awesome-open-source-supporters](https://github.com/zachflower/awesome-open-source-supporters) · ⭐ 703 · 🏷️ Miscellaneous
 
 [ [Daily](/content/zachflower/awesome-open-source-supporters/README.md) / Weekly / [Overview](/content/zachflower/awesome-open-source-supporters/readme/README.md) ]
+
+## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
+
+### Miscellaneous
+
+*   [Seqora](https://seqora.dev/education/) `requires-approval` `non-commercial` - Free one-year Pro licence of the Seqora database client for maintainers of active open-source projects.
 
 ## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
 
@@ -209,7 +215,6 @@
 
 ### Miscellaneous
 
-*   [Apiary](https://apiary.io/) `requires-approval` - API design, development, and documentation platform.
 *   [Auth0](https://auth0.com/) `requires-approval` - SSO & token-based authentication.
 *   [BrowserStack](https://www.browserstack.com/) `requires-approval` - Cross-browser testing tool.
 *   [Cloud9](https://c9.io/) - Cloud-based development environments.

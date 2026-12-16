@@ -2,9 +2,15 @@
 
 A collection of awesome resources about @storybookjs ecosystem 🎨
 
-[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/lauthieb/awesome-storybook/week/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 lauthieb/awesome-storybook](https://github.com/lauthieb/awesome-storybook) · ⭐ 426 · 🏷️ Front-End Development
+[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/lauthieb/awesome-storybook/week/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 lauthieb/awesome-storybook](https://github.com/lauthieb/awesome-storybook) · ⭐ 425 · 🏷️ Front-End Development
 
 [ [Daily](/content/lauthieb/awesome-storybook/README.md) / Weekly / [Overview](/content/lauthieb/awesome-storybook/readme/README.md) ]
+
+## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
+
+### Community resources
+
+*   [SmartUI Storybook](https://www.testmuai.com/support/docs/smart-ui-storybook/) - Visual regression testing for Storybook from TestMu AI (formerly LambdaTest): the @lambdatest/smartui-storybook CLI captures stories in Chrome, Firefox, Safari and Edge and compares them with approved baselines.
 
 ## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
 
@@ -98,7 +104,7 @@ A collection of awesome resources about @storybookjs ecosystem 🎨
 
 ### Official resources
 
-*   [Brand's materials (⭐112)](https://github.com/storybookjs/brand)
+*   [Brand's materials (⭐111)](https://github.com/storybookjs/brand)
 
 ### Blog posts
 

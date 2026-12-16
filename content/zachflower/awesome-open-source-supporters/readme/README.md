@@ -2,7 +2,7 @@
 
 ⭐️ A curated list of companies that offer their services for free to Open Source projects
 
-[🏠 Home](/README.md) · [🔥 Feed](https://www.trackawesomelist.com/zachflower/awesome-open-source-supporters/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 zachflower/awesome-open-source-supporters](https://github.com/zachflower/awesome-open-source-supporters) · ⭐ 702 · 🏷️ Miscellaneous
+[🏠 Home](/README.md) · [🔥 Feed](https://www.trackawesomelist.com/zachflower/awesome-open-source-supporters/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 zachflower/awesome-open-source-supporters](https://github.com/zachflower/awesome-open-source-supporters) · ⭐ 703 · 🏷️ Miscellaneous
 
 [ [Daily](/content/zachflower/awesome-open-source-supporters/README.md) / [Weekly](/content/zachflower/awesome-open-source-supporters/week/README.md) / Overview ]
 
@@ -110,7 +110,6 @@ A curated list of awesome companies that offer their tools and services for free
 ## Miscellaneous
 
 *   [Algolia](https://www.algolia.com/for-open-source/) - `requires-approval` Search as a service API.
-*   [Apiary](https://apiary.io/) `requires-approval` - API design, development, and documentation platform.
 *   [Atlassian](https://www.atlassian.com/software/views/open-source-license-request) `requires-approval` - Productivity tools for teams (Jira, Confluence, Bamboo, HipChat).
 *   [Auth0](https://auth0.com/) `requires-approval` - SSO & token-based authentication.
 *   [BrowserStack](https://www.browserstack.com/) `requires-approval` - Cross-browser testing tool.
@@ -124,6 +123,7 @@ A curated list of awesome companies that offer their tools and services for free
 *   [Mailman 3](https://mailman3.com/) `requires-approval` - Mailing lists for distributed teams.
 *   [Mailtrap](https://mailtrap.io/) `requires-approval` - Fake SMTP testing server.
 *   [Netlify](https://www.netlify.com) `requires-approval` - Hosting for static sites.
+*   [Seqora](https://seqora.dev/education/) `requires-approval` `non-commercial` - Free one-year Pro licence of the Seqora database client for maintainers of active open-source projects.
 *   [Sourcegraph](https://sourcegraph.com/) - Smart source code transparency.
 *   [Siteleaf](https://www.siteleaf.com/) - CMS for static sites.
 *   [testmail.app](https://testmail.app/) `requires-approval` - Automate end-to-end email tests with unlimited mailboxes and a GraphQL API.

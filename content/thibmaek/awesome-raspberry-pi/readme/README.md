@@ -8,6 +8,11 @@
 
 ---
 
+> \[!IMPORTANT]
+> I have decided to stop and archive this repository. You can read more on what drove that decision [on my blog](https://blog.thibmaek.com/ending-awesome-raspberry-pi/).
+>
+> 💌 Thank you to everyone that contributed over the years.
+
 # Awesome Raspberry Pi
 
 [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
@@ -109,6 +114,7 @@ The complete collection of (consumer) Raspberry Pi models consist of:
 *   [Rocket Show](https://rocketshow.net) - Play synced backing tracks, videos and DMX light-sequences live on stage. ![Supports Raspberry Pi 3](https://github.com/thibmaek/awesome-raspberry-pi/raw/main/media/badges/rpi-3.png)
 *   [RuneAudio](http://www.runeaudio.com/) - Free and open source OS that turns embedded hardware into Hi-Fi music players.
 *   [SamplerBox](http://www.samplerbox.org/makeitsoftware) - Drop'n'play sampler: drop .WAV samples on the SD card, and play!
+*   [screenRIG Player](https://screenrig.ai/downloads/raspberry-pi?utm_source=github\&utm_medium=community\&utm_campaign=am-pi-image) - Free digital signage image for the Pi 4 and 5 that boots straight into a Player your AI agent runs.
 *   [Twister OS](https://twisteros.com/) - Skinned version of Raspberry Pi OS with preinstalled apps like box86 and Retropie to introduce noobs to Linux and Raspberry Pi. ![Supports Raspberry Pi 3](https://github.com/thibmaek/awesome-raspberry-pi/raw/main/media/badges/rpi-3.png)
 *   [Ubuntu Core](https://ubuntu.com/download/raspberry-pi-core) - Official (minimal) Ubuntu distribution for IoT. Supports Raspberry Pi Zero 2 W. ![Supports Raspberry Pi 2+](https://github.com/thibmaek/awesome-raspberry-pi/raw/main/media/badges/rpi-2+.png)
 *   [Ubuntu Desktop](https://ubuntu.com/raspberry-pi/desktop) - Ubuntu Desktop distribution for the Raspberry Pi. Supports Raspberry Pi 4 and 5.
@@ -120,6 +126,7 @@ The complete collection of (consumer) Raspberry Pi models consist of:
 ## Tools
 
 *   [Alpha (⭐49)](https://github.com/farjump/raspberry-pi) - Remotely load, debug and test bare-metal programs using GDB with this system-level GDB server.
+*   [amneziawg-installer (⭐1.7k)](https://github.com/bivlked/amneziawg-installer) - One-command installer for AmneziaWG 2.0, a DPI-resistant WireGuard fork, with prebuilt kernel modules for Raspberry Pi 3/4/5.
 *   [ApplePi Baker](https://www.tweaking4all.com/hardware/raspberry-pi/applepi-baker-v2/) - macOS application to easily install/backup/restore images onto an SD card.
 *   [Armbian Imager](https://imager.armbian.com) - An open-source imaging tool that makes installing Armbian OS effortless.
 *   [Atlas toolkit (⭐282)](https://github.com/epeios-q37/atlas-python) - Very lightweight and easy to install toolkit to write in Python single-page web applications to pilot your RPi, without having to install a web server.
@@ -129,6 +136,8 @@ The complete collection of (consumer) Raspberry Pi models consist of:
 *   [EdgeLLM Bench](https://edgellm-bench.vercel.app) - Leaderboard of local LLM speeds (tokens/sec) on Raspberry Pi 5, 4 and CM4 compared with Jetson and RK3588 boards, each result linked to its source.
 *   [Embedible](https://embedible.io/) - AI that transforms your electronics ideas into working Raspberry Pi Pico projects.
 *   [Gearotons M17 (⭐19)](https://github.com/tomrodinger/servomotor) - Integrated servomotor with the motor, driver, motion controller and encoder in one NEMA 17 body, driven from a Pi with a Python library, several motors on one RS-485 bus.
+*   [gpiodWrap (⭐2)](https://github.com/raspino-org/gpiodWrap) - Lightweight, zero-heap C++ wrapper for libgpiod v2.x with Arduino-inspired syntax for GPIO control on Raspberry Pi.
+*   [gpiodWrapV1 (⭐0)](https://github.com/raspino-org/gpiodWrapV1) - Lightweight, thread-safe, zero-heap C++17 wrapper library for libgpiod v1.6.x on Raspberry Pi.
 *   [Hardened Kernel Builder for RPi (⭐25)](https://github.com/tschaffter/raspberry-pi-kernel-hardened) - Cross-compile the Linux kernel for Raspberry Pi with enhanced security using a single command.
 *   [HealthyPi (⭐226)](https://github.com/Protocentral/protocentral-healthypi-v3) - HAT which includes vital health monitoring like ECG, respiration, pulse oximetry and optional blood pressure & body temperature sensing. ![Supports Raspberry Pi 2+](https://github.com/thibmaek/awesome-raspberry-pi/raw/main/media/badges/rpi-2+.png)
 *   [iotwifi (⭐309)](https://github.com/cjimti/iotwifi) - Wifi AP + Client management in 8MB [Docker Container](https://hub.docker.com/r/cjimti/iotwifi/), with REST API for controlling wifi client and station modes simultaneously. ![Supports Raspberry Pi 3](https://github.com/thibmaek/awesome-raspberry-pi/raw/main/media/badges/rpi-3.png)
@@ -136,6 +145,7 @@ The complete collection of (consumer) Raspberry Pi models consist of:
 *   [nook (⭐0)](https://github.com/achevalier-dev/nook) - Turns a Pi into a shared folder and a network drive on your tailnet, both driven from another machine over SSH, with the disk offered over iSCSI or NBD.
 *   [Orangetool (⭐110)](https://github.com/Moduland/Orangetool) - Control functions for Single-Board computers in Python.
 *   [OSMC Installer](https://osmc.tv/download/) - GUI based utility to download and install OSMC on to a variety of platforms.
+*   [Pi LLM Eval (⭐1)](https://github.com/monaj07/pi-llm-eval) - Benchmark of local LLMs on the Raspberry Pi 5 through Ollama: accuracy on 160 deterministic tasks, with tokens/sec, memory, swap and CPU temperature for every case.
 *   [Pi Temperature Exporter (⭐32)](https://github.com/s-nagaev/pi-temperature-exporter) - a CPU and GPU temperature exporter for Prometheus consumption.
 *   [pi-gen (⭐3.3k)](https://github.com/RPi-Distro/pi-gen) - Tool used to create the raspberrypi.org Raspbian images. This can be used to create your own custom images with specific packages installed, etc.
 *   [Raspberry Pi GPIO Pinout](https://raspberry.tips/en/raspberry-pi-gpio-pinout) - Interactive pinout reference for all 40 GPIO pins with BCM numbers, functions, voltage specs, and HAT overlays. Updated for Pi 5 (RP1 controller).
@@ -165,6 +175,7 @@ The complete collection of (consumer) Raspberry Pi models consist of:
 *   [sdm (⭐767)](https://github.com/gitbls/sdm) - Easily and fully customize RasPiOS images. Install apps, configure settings, etc then burn SSDs/SD cards for lots of different systems from a single image, and each one boots up fully configured and ready for work. Or play.
 *   [stressberry (⭐366)](https://github.com/nschloe/stressberry) - Stress test your Raspberry Pi and plot temperatures.
 *   [TorTiPi (⭐129)](https://github.com/r0hi7/tortipi) - Shell script to automate the task of converting Raspberry Pi into a tor based wifi hotspot.
+*   [USBAnywhere (⭐208)](https://github.com/oscarlosu-lab/USBAnywhere) - Open-source USB-over-IP server and Windows/Linux/Android client to share unlimited USB devices from a Raspberry Pi over LAN or VPN.
 *   [WebStation SYSMON (⭐201)](https://github.com/t0xic0der/sysmon) - An intuitive remotely-accessible system performance monitoring and task management tool for servers  and headless Raspberry Pi setups.
 *   [WiFi config generator](https://steveedson.co.uk/tools/wpa/) - Simple tool to generate wpa\_supplicant.conf files with wifi settings
 
@@ -186,6 +197,7 @@ The complete collection of (consumer) Raspberry Pi models consist of:
 *   [Ceil (⭐50)](https://github.com/helmuthva/ceil) - Auto-provisioned RPi cluster running K8S on bare-metal. ![Supports Raspberry Pi 3](https://github.com/thibmaek/awesome-raspberry-pi/raw/main/media/badges/rpi-3.png)
 *   [CharlieBoard (⭐44)](https://github.com/tomunderwood99/CharlieBoard) - Open-source transit display using WS2812B LEDs with real-time vehicle tracking, geographically accurate PCB map, and a web control interface. ![Supports Raspberry Pi Zero](https://github.com/thibmaek/awesome-raspberry-pi/raw/main/media/badges/rpi-0.png)
 *   [Circle (⭐2.4k)](https://github.com/rsta2/circle) - A C++ bare metal environment for Raspberry Pi.
+*   [clawtouch-hid (⭐7)](https://github.com/tinqiao-oss/clawtouch-hid) - CircuitPython firmware that turns a Pico 2 into a USB keyboard and mouse driven by a program on another computer over a serial channel, with a frozen wire protocol and a host-side Python module.
 *   [Clock/Calendar Retrofit (⭐10)](https://github.com/Pakequis/Clock_PiW) - Retrofits a broken electronic clock/calendar with a Raspberry Pi Pico W, synced over Wi-Fi via NTP.
 *   [clockOS (⭐57)](https://github.com/iGerli/clockOS) - simple smart desktop clock using a Raspberry Pi display.
 *   [CookCLI (⭐1.5k)](https://github.com/cooklang/CookCLI) - Turn your Raspberry Pi into a self-hosted recipe server. Manage recipes in plain-text Cooklang format with web UI, shopping lists, and meal planning.
@@ -193,6 +205,7 @@ The complete collection of (consumer) Raspberry Pi models consist of:
 *   [CocktailTDI (⭐3)](https://github.com/SimonWaldherr/CocktailTDI) - Another cocktail machine (powered by Raspberry Pi 4, Golang, a pneumatic pump and valves).
 *   [Coder for Raspberry Pi](http://googlecreativelab.github.io/coder/) - A open source project by Googlers to turn a Raspberry Pi into a simple, tiny, personal web server and web-based development environment.
 *   [Coffee Edition (⭐8)](https://github.com/ierolsen/coffee-edition-kit) - A two-page newspaper printed every morning by a Raspberry Pi Pico W or Pico 2 W, written overnight by a Claude Code routine, checked by GitHub Actions and streamed to a network printer over IPP.
+*   [Cosmic Ray Randomness Detector](https://geebs369.github.io/realaether/crrd/) - Light-sealed Raspberry Pi 5 and Camera Module 3 that records dark frames, flags particle hits, and publishes live rates next to NOAA space weather.
 *   [DCS-BIOS (⭐443)](https://github.com/DCS-Skunkworks/dcs-bios) - Exports DCS World cockpit data (switches, lights, displays) over serial/UDP to Arduino, ESP32, or Raspberry Pi for physical panel builds.
 *   [Display\_Lib\_RPI (⭐46)](https://github.com/gavinlyonsrepo/Display_Lib_RPI) - A shared installable C++ Library to connect various electronic displays to Raspberry Pi single board computers.
 *   [DIY Arcade Machine (⭐28)](https://github.com/SimonWaldherr/DIY-Arcade-Machine) - A retro style arcade machine, based on a Raspberry Pi Pico, a Hub75 LED matrix and some other stuff (Wii Nunchucks, 3D printed parts, ...)
@@ -201,6 +214,7 @@ The complete collection of (consumer) Raspberry Pi models consist of:
 *   [Drumbooth controller with touch interface (⭐14)](https://github.com/FDelporte/DrumBoothController) - Project using Java, JavaFX, Pi4J and Arduino to control 8 relays and LED strips.
 *   [FistBump BLE Edition (⭐49)](https://github.com/eliddell1/Project-Blue-Fist/blob/master/README.md) - WPA Hash Grabbing Bluetooth Peripheral / Android App.
 *   [FruitNanny](https://ivadim.github.io/2017-08-21-fruitnanny/) - Baby monitor including custom case, server, and client source code. ![Supports Raspberry Pi 3](https://github.com/thibmaek/awesome-raspberry-pi/raw/main/media/badges/rpi-3.png)
+*   [Fugleramme (⭐4.2k)](https://github.com/arnegiacomo/fugleramme) - Listens for birds and draws the ones it hears as 1800s natural-history illustrations, on an e-ink panel, a TV or a browser.
 *   [Gaussmeter (⭐16)](https://github.com/gaussmeter/gaussmeter) - Project utilizing a Raspberry Pi Zero W, WS2812B Leds and the Tesla API to collect and display a Tesla's status. ![Supports Raspberry Pi Zero](https://github.com/thibmaek/awesome-raspberry-pi/raw/main/media/badges/rpi-0.png)
 *   [Harry Potter and the real life Daily Prophet](https://www.raspberrypi.org/blog/harry-potter-and-the-real-life-daily-prophet/) - Display mimicking the Daily Prophet from Harry Potter using a 7" Raspberry Pi display.
 *   [Haven (⭐822)](https://github.com/havenweb/haven) - Host a private blog on your Rasperry Pi instead of using Facebook.
@@ -260,11 +274,12 @@ The complete collection of (consumer) Raspberry Pi models consist of:
 *   [RaspiBolt](https://raspibolt.org/) - Beginner’s Guide to ️⚡Lightning️⚡ on a Raspberry Pi.
 *   [Receiving GOES-16 Images on a Raspberry Pi](https://gist.github.com/lxe/c1756ca659c3b78414149a3ea723eae2#file-goes16-rtlsdr-md) - An advanced project to receive weather imagery from the GOES-16 satellite using software defined radio (SDR).
 *   [Relayboard Control (⭐7)](https://github.com/leinir/relayboard-control) - A Qt application to connect a Waveshare 8-channel relay board to an MQTT server.
-*   [RelayTV (⭐101)](https://github.com/mcgeezy/relaytv) - Turns a Raspberry Pi connected to a TV over HDMI into a local media endpoint with V4L2/HEVC hardware decoding, HDMI-CEC control, a mobile remote for Plex, Jellyfin, Emby and IPTV, and Home Assistant integration. Supports Raspberry Pi 4 and 5.
+*   [RelayTV (⭐102)](https://github.com/mcgeezy/relaytv) - Turns a Raspberry Pi connected to a TV over HDMI into a local media endpoint with V4L2/HEVC hardware decoding, HDMI-CEC control, a mobile remote for Plex, Jellyfin, Emby and IPTV, and Home Assistant integration. Supports Raspberry Pi 4 and 5.
 *   [RGB-LED-Matrix (⭐11)](https://github.com/SimonWaldherr/RGB-LED-Matrix) - A 128x128 Pixel RGB LED Matrix to display images, animations, conways game of life and other stuff.
 *   [Rhasspy](https://rhasspy.readthedocs.io) - Open source, fully offline set of voice assistant services that works well with Home Assistant, Node-RED, MQTT and more.
 *   [RPi-eth-display](https://pierre-couy.dev/tinkering/2023/03/turning-rpi-into-external-monitor-driver.html) - Open source DisplayLink alternative, ethernet to HDMI adapter.
 *   [RPi Motor Library (⭐337)](https://github.com/gavinlyonsrepo/RpiMotorLib) - Python 3 library to connect various motors & servos to the Pi.
+*   [RPi System Info (⭐1)](https://github.com/Nkeramov/rpi_system_info) - A Flask‑based web interface for Raspberry Pi health monitoring. Displays details about the board and information for the CPU, RAM, Ethernet, Wi-Fi, Bluetooth, Disks (usage and inodes), SD card, running processes.
 *   [RPI tempmon (⭐88)](https://github.com/gavinlyonsrepo/raspberrypi_tempmon) - CPU GPU temperature monitor with various functions such as LED GPIO, Graph output, email, alarm limit, notifications and logging.
 *   [RV565 (⭐5)](https://github.com/elixpo/rv565) - Video format and player for SPI displays: 24 FPS on a 320x240 ST7789 from a Raspberry Pi Pico 2, with the second core decoding.
 *   [Secluso (⭐1.7k)](https://github.com/secluso/core) - A private-by-default Raspberry Pi home security camera that uses end-to-end encryption. Supports Raspberry Pi Zero 2 W. ![Supports Raspberry Pi 2+](https://github.com/thibmaek/awesome-raspberry-pi/raw/main/media/badges/rpi-2+.png)
@@ -275,12 +290,16 @@ The complete collection of (consumer) Raspberry Pi models consist of:
 *   [Smart Security Camera](https://www.pyimagesearch.com/2019/03/25/building-a-raspberry-pi-security-camera-with-opencv/) - Using OpenCV, Twilio and a WebCam/picam.
 *   [Sonic Pi (⭐12k)](https://github.com/samaaron/sonic-pi) - The Live Coding Music Synth for Everyone.
 *   [Sonus (⭐639)](https://github.com/evancohen/sonus) - Node.js voice control for your Pi (and everything else) with customizable offline hotword detection.
+*   [SortR (⭐0)](https://github.com/OutMyFocus/SortR) - Magic: The Gathering card scanner and sorting machine with a Raspberry Pi 5, Camera Module 3 and servos, plus a web app for the collection.
 *   [speed-camera (⭐1.1k)](https://github.com/pageauc/speed-camera) - Object Motion Tracking uses python, openCV, USB Cam or picamera module to record speed data.
 *   [StickTime Pi (⭐7)](https://github.com/juricabi/sticktime-pi) - Raspberry Pi 4 FPV drone simulator for analog goggles, composite out into a 5.8 GHz video transmitter, flown with a real RC radio over WiFi, USB or Bluetooth.
 *   [Stratux (⭐1.1k)](https://github.com/cyoung/stratux) - Open source ADS-B receiver which feeds weather, traffic, GPS, and AHRS data to electronic flight bag software via wifi.
+*   [Streaming-Rpi (⭐5)](https://github.com/Guts1005/Streaming-Rpi) - Industrial-grade sub-300ms live video streaming, two-way audio talkback, and offline auto-sync for Raspberry Pi. ![Supports Raspberry Pi 2+](https://github.com/thibmaek/awesome-raspberry-pi/raw/main/media/badges/rpi-2+.png)
 *   [StreamPi](https://stream-pi.com/) - A robust alternative to the Elgato Stream Deck, that can launch apps, scripts, websites and control applications like OBS.
+*   [SuPi-8 (⭐2)](https://github.com/Schwendilator/SuPi-8) - A digital cartridge with a Pi Zero 2W for Super 8 Cameras. ![Supports Raspberry Pi Zero](https://github.com/thibmaek/awesome-raspberry-pi/raw/main/media/badges/rpi-0.png)
 *   [TelePi](https://github.com/besoeasy/telepi) - Telepi allows you to monitor and control your Raspberry Pi via Telegram featuring file downloads, system monitoring, network insights, speed tests, and the ability to open web tunnels.
 *   [TeslaCam (⭐39)](https://github.com/LelandSindt/teslacam) - Project utilizing a Raspberry Pi Zero W for USB Mass storage emulation and a PiJuice to collect and archive TeslaCam video. ![Supports Raspberry Pi Zero](https://github.com/thibmaek/awesome-raspberry-pi/raw/main/media/badges/rpi-0.png)
+*   [TimeNest (⭐31)](https://github.com/momenbasel/timenest) - Turns a Raspberry Pi with a USB 3 drive into a Time Capsule replacement for every Mac on your LAN. ![Supports Raspberry Pi 2+](https://github.com/thibmaek/awesome-raspberry-pi/raw/main/media/badges/rpi-2+.png)
 *   [Tiny Film Camera (⭐21)](https://github.com/SuveenE/tiny-film-camera) - Open-source digital camera with physical controls, film-inspired looks, a 3D-printed enclosure, and a phone-friendly gallery. Supports Raspberry Pi Zero 2 W.
 *   [Ultimate DNS Shield (⭐8)](https://github.com/cherifon/Ultimate-DNS-Shield) - Self-hosted recursive DNS server using Pi-hole, Unbound and Docker on Raspberry Pi 4.
 *   [USB Proxy (⭐291)](https://github.com/AristoChen/usb-proxy) - A USB man-in-the-middle project that allow users to monitor and modify USB packets flow between host and device.
@@ -311,6 +330,7 @@ The complete collection of (consumer) Raspberry Pi models consist of:
 *   **Tubio** - Cast web videos directly to Pi. [Android](https://play.google.com/store/apps/details?id=com.aesoftware.tubio)
 *   **Turbo FTP** - A good FTP client app for accessing files on raspberry. [Android](https://play.google.com/store/apps/details?id=turbo.client)
 *   **VNC Viewer** - To remotely control Raspberry Pi desktop. [Android](https://play.google.com/store/apps/details?id=com.realvnc.viewer.android\&hl=en)
+*   **Wardterm** - SSH, Mosh and SFTP client with live CPU, memory and disk stats beside the terminal for keeping an eye on your Pis. [Android](https://play.google.com/store/apps/details?id=com.wardterm.android), [iOS](https://apps.apple.com/app/id6831190110)
 
 #### iOS
 

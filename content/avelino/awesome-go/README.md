@@ -6,6 +6,12 @@ A curated list of awesome Go frameworks, libraries and software
 
 [ Daily / [Weekly](/content/avelino/awesome-go/week/README.md) / [Overview](/content/avelino/awesome-go/readme/README.md) ]
 
+## [Dec 16, 2026](/content/2026/12/16/README.md)
+
+### DevOps Tools / Libraries for creating HTTP middlewares
+
+*   [snmp-olt-zte (⭐47)](https://github.com/Cepat-Kilat-Teknologi/snmp-olt-zte) - REST API for monitoring ZTE C320 and C300 GPON OLTs over SNMP.
+
 ## [Dec 15, 2026](/content/2026/12/15/README.md)
 
 ### Artificial Intelligence
@@ -135,7 +141,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ### Middlewares / Actual middlewares
 
-*   [gorl (⭐147)](https://github.com/AliRizaAynaci/gorl) - Modular rate limiter with in-memory and atomic Redis Lua backends, four algorithms, and HTTP/Gin/Fiber/Echo middleware.
+*   [gorl (⭐150)](https://github.com/AliRizaAynaci/gorl) - Modular rate limiter with in-memory and atomic Redis Lua backends, four algorithms, and HTTP/Gin/Fiber/Echo middleware.
 
 ## [Nov 28, 2026](/content/2026/11/28/README.md)
 
@@ -325,7 +331,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ### Utilities
 
-*   [topic (⭐3)](https://github.com/yurirocha15/topic) - Top-like terminal monitor for containers that shows CPU, memory, GPU and process usage against the container's cgroup limits.
+*   [topic (⭐5)](https://github.com/yurirocha15/topic) - Top-like terminal monitor for containers that shows CPU, memory, GPU and process usage against the container's cgroup limits.
 
 ## [Nov 14, 2026](/content/2026/11/14/README.md)
 
@@ -347,7 +353,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ### Template Engines
 
-*   [go-partial (⭐24)](https://github.com/donseba/go-partial) - Render full pages or targeted partials from one html/template tree, for htmx, Turbo and Unpoly.
+*   [go-partial (⭐25)](https://github.com/donseba/go-partial) - Render full pages or targeted partials from one html/template tree, for htmx, Turbo and Unpoly.
 
 ### Utilities
 
@@ -5635,7 +5641,7 @@ A curated list of awesome Go frameworks, libraries and software
 *   [ltsv (⭐9)](https://github.com/Wing924/ltsv) - High performance [LTSV (Labeled Tab Separated Value)](http://ltsv.org/) reader for Go.
 *   [normalize (⭐53)](https://github.com/avito-tech/normalize) - Sanitize, normalize and compare fuzzy text.
 *   [parseargs-go (⭐11)](https://github.com/nproc/parseargs-go) - string argument parser that understands quotes and backslashes.
-*   [sh (⭐9.2k)](https://github.com/mvdan/sh) - Shell parser and formatter.
+*   [sh (⭐9.3k)](https://github.com/mvdan/sh) - Shell parser and formatter.
 *   [when (⭐1.5k)](https://github.com/olebedev/when) - Natural EN and RU language date/time parser with pluggable rules.
 *   [xj2go (⭐36)](https://github.com/stackerzzq/xj2go) - Convert xml or json to go struct.
 
