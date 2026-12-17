@@ -72,6 +72,7 @@ Tools Online
 *   [csssprites](http://csssprites.com/)
 *   [css Should I Prefix](http://shouldiprefix.com/)
 *   [CSS Unit Converter](https://cssunitconverter.com/)
+*   [Animation Handbook](https://matinmonshizadeh.github.io/animation-handbook/) - 176 web animation techniques, each with a live demo, a few plain settings and a ready prompt to paste into an AI assistant. Free and open source, no sign-up.
 
 ### Image compression
 
@@ -128,7 +129,7 @@ Tools Online
 *   [fonts2u](http://www.fonts2u.com/index.html)
 *   [webfonts](http://www.fonts.com/web-fonts)
 *   [justfont](http://www.justfont.com/)
-*   [iconpark (⭐363)](https://github.com/lvwzhen/iconpark)
+*   [iconpark (⭐362)](https://github.com/lvwzhen/iconpark)
 *   [FontSquirrel](http://www.fontsquirrel.com/)
 *   [Respresso](https://respresso.io/)
 *   [Brick](https://brick.im/)

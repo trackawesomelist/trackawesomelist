@@ -2,9 +2,15 @@
 
 Awesome Hacker News: a collection of awesome Hacker News apps, libraries, resources and shiny things.
 
-[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/cheeaun/awesome-hacker-news/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 cheeaun/awesome-hacker-news](https://github.com/cheeaun/awesome-hacker-news) · ⭐ 1.4K · 🏷️ Miscellaneous
+[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/cheeaun/awesome-hacker-news/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 cheeaun/awesome-hacker-news](https://github.com/cheeaun/awesome-hacker-news) · ⭐ 1.5K · 🏷️ Miscellaneous
 
 [ Daily / [Weekly](/content/cheeaun/awesome-hacker-news/week/README.md) / [Overview](/content/cheeaun/awesome-hacker-news/readme/README.md) ]
+
+## [Dec 17, 2026](/content/2026/12/17/README.md)
+
+### API Wrappers / Nevix
+
+*   [DataRelay Hacker News Scraper](https://apify.com/datarelay/hacker-news-scraper)
 
 ## [Nov 30, 2026](/content/2026/11/30/README.md)
 
@@ -101,7 +107,7 @@ Awesome Hacker News: a collection of awesome Hacker News apps, libraries, resour
 
 ### iOS / Nevix
 
-*   [Gem for Hacker News (⭐90)](https://github.com/Livinglist/Gem)
+*   [Gem for Hacker News (⭐91)](https://github.com/Livinglist/Gem)
 
 ## [Apr 18, 2026](/content/2026/04/18/README.md)
 
@@ -165,18 +171,6 @@ Awesome Hacker News: a collection of awesome Hacker News apps, libraries, resour
 
 *   [HackerComments](http://www.hackercomments.ai)
 
-## [Nov 04, 2024](/content/2024/11/04/README.md)
-
-### Web
-
-*   [HN Push](https://www.hnpush.com)
-
-## [Aug 31, 2024](/content/2024/08/31/README.md)
-
-### Resources / Nevix
-
-*   [Hacker News Headlines](https://github.com/bodaso/hacker-news-headlines)
-
 ## [May 22, 2024](/content/2024/05/22/README.md)
 
 ### Web
@@ -203,7 +197,7 @@ Awesome Hacker News: a collection of awesome Hacker News apps, libraries, resour
 
 ### Telegram / Nevix
 
-*   [Hacker News Top 10](https://t.me/hntop10) - [Source](https://github.com/mfiro/hckrnews-top-10)
+*   [Hacker News Top 10](https://t.me/hntop10)
 
 ### API Wrappers / Nevix
 
@@ -329,7 +323,7 @@ Awesome Hacker News: a collection of awesome Hacker News apps, libraries, resour
 
 ### Resources / Nevix
 
-*   [Hacker News Undocumented Features and Behaviors (⭐3.8k)](https://github.com/minimaxir/hacker-news-undocumented)
+*   [Hacker News Undocumented Features and Behaviors (⭐3.9k)](https://github.com/minimaxir/hacker-news-undocumented)
 
 ## [Dec 18, 2021](/content/2021/12/18/README.md)
 
@@ -379,7 +373,6 @@ Awesome Hacker News: a collection of awesome Hacker News apps, libraries, resour
 
 ### Web
 
-*   [Hacker News Books](https://hackernewsbooks.com/)
 *   [Hacker News Daily](http://www.daemonology.net/hn-daily/)
 *   [Hacker News Rankings](http://hnrankings.info/)
 *   [Hacker-News.news](https://www.hacker-news.news)
@@ -408,11 +401,10 @@ Awesome Hacker News: a collection of awesome Hacker News apps, libraries, resour
 
 ### macOS / Nevix
 
-*   [HNReader (⭐196)](https://github.com/mattrighetti/HNReaderApp)
+*   [HNReader (⭐198)](https://github.com/mattrighetti/HNReaderApp)
 
 ### iOS / Nevix
 
-*   [Hacker News by Reapp](https://itunes.apple.com/us/app/hacker-news-by-reapp/id972297110)
 *   [iHNews (⭐3)](https://github.com/guidefreitas/iHNews)
 
 ### Android / Nevix
@@ -458,7 +450,6 @@ Awesome Hacker News: a collection of awesome Hacker News apps, libraries, resour
 
 ### iOS / Nevix
 
-*   [Boreal](https://itunes.apple.com/us/app/boreal-a-hacker-news-client/id925851179?ls=1\&mt=8)
 *   [HACK for Hacker News](https://itunes.apple.com/us/app/hack-for-hacker-news-developer/id1464477788?mt=8)
 *   [Hacker Feed](https://itunes.apple.com/us/app/hacker-feed/id1451386900)
 *   [SwiftHN](http://dimillian.github.io/SwiftHN/)
@@ -468,7 +459,6 @@ Awesome Hacker News: a collection of awesome Hacker News apps, libraries, resour
 
 *   [Hacker News client for Android (⭐228)](https://github.com/bishopmatthew/hackernews)
 *   [Hacker News](https://play.google.com/store/apps/details?id=com.hackernews.android)
-*   [Void News - HackerNews Dark Bulletin](https://play.google.com/store/apps/details?id=com.polymath.voidnews)
 
 ### Emacs / Nevix
 
@@ -493,10 +483,6 @@ Awesome Hacker News: a collection of awesome Hacker News apps, libraries, resour
 *   [Hacker News Mobile](http://hn.premii.com/)
 *   [HackerWeb](http://hackerwebapp.com/)
 
-### Email
-
-*   [AskHN Digest](https://askhndigest.com/)
-
 ### Desktop (Windows, macOS, Linux) / Nevix
 
 *   [HNClient](https://florian.github.io/HNClient/)
@@ -514,7 +500,6 @@ Awesome Hacker News: a collection of awesome Hacker News apps, libraries, resour
 ### Android / Nevix
 
 *   [Hews](https://leavjenn.github.io/Hews/)
-*   [Panda](https://play.google.com/store/apps/details?id=uk.co.elliotmurray.hackernews)
 
 ### Windows Phone / Nevix
 

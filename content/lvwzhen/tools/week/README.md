@@ -6,6 +6,12 @@ Tools Online
 
 [ [Daily](/content/lvwzhen/tools/README.md) / Weekly / [Overview](/content/lvwzhen/tools/readme/README.md) ]
 
+## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
+
+### CSS
+
+*   [Animation Handbook](https://matinmonshizadeh.github.io/animation-handbook/) - 176 web animation techniques, each with a live demo, a few plain settings and a ready prompt to paste into an AI assistant. Free and open source, no sign-up.
+
 ## [Nov 09 - Nov 15, 2026](/content/2026/45/README.md)
 
 ### Response
@@ -435,7 +441,7 @@ Tools Online
 *   [qiuziti](http://www.qiuziti.com/)
 *   [fonts2u](http://www.fonts2u.com/index.html)
 *   [justfont](http://www.justfont.com/)
-*   [iconpark (⭐363)](https://github.com/lvwzhen/iconpark)
+*   [iconpark (⭐362)](https://github.com/lvwzhen/iconpark)
 
 ### API Doc
 

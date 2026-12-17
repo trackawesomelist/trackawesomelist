@@ -6,6 +6,12 @@ A curated list of awesome Go frameworks, libraries and software
 
 [ Daily / [Weekly](/content/avelino/awesome-go/week/README.md) / [Overview](/content/avelino/awesome-go/readme/README.md) ]
 
+## [Dec 17, 2026](/content/2026/12/17/README.md)
+
+### Database Schema Migration
+
+*   [olympian (⭐15)](https://github.com/ichtrojan/olympian) - Database migration library with a fluent schema builder for PostgreSQL, MySQL and SQLite.
+
 ## [Dec 16, 2026](/content/2026/12/16/README.md)
 
 ### DevOps Tools / Libraries for creating HTTP middlewares
@@ -6080,7 +6086,7 @@ A curated list of awesome Go frameworks, libraries and software
 *   [pg\_timetable (⭐1.4k)](https://github.com/cybertec-postgresql/pg_timetable) - Advanced scheduling for PostgreSQL.
 *   [pgweb (⭐9.6k)](https://github.com/sosedoff/pgweb) - Web-based PostgreSQL database browser.
 *   [prep (⭐36)](https://github.com/hexdigest/prep) - Use prepared SQL statements without changing your code.
-*   [pREST (⭐4.6k)](https://github.com/prest/prest) - Simplify and accelerate development, ⚡ instant, realtime, high-performance on any Postgres application, existing or new.
+*   [pREST (⭐4.6k)](https://github.com/prest/prest) - Instant REST and MCP APIs for PostgreSQL and MySQL databases, with CRUD, custom SQL routes, auth and ACL.
 *   [rwdb (⭐21)](https://github.com/andizzle/rwdb) - rwdb provides read replica capability for multiple database servers setup.
 *   [vitess (⭐21k)](https://github.com/youtube/vitess) - vitess provides servers and tools which facilitate scaling of MySQL databases for large scale web services.
 

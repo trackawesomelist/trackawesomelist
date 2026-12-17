@@ -545,6 +545,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 *   [MJML](https://mjmlio.github.io/mjml-app/) - Create responsive emails with a semantic syntax and rich components. [![][OSS]](https://github.com/mjmlio/mjml) ![][FREE]
 *   [NameQuick](https://namequick.app) - AI-powered file renaming tool for macOS
 *   [NKS WebDev Console (⭐3)](https://github.com/nks-hub/webdev-console) - Local web development environment with Apache, per-site PHP versions, databases and local HTTPS. [![][OSS]](https://github.com/nks-hub/webdev-console) ![][FREE]
+*   [NovaCast](https://app.needai.top/app/novacast) - Menu bar bridge that keeps Xcode wireless iPhone debugging working across subnets over Tailscale, Netbird, or ZeroTier. ![][NAT]
 *   [PaintCode](https://www.paintcodeapp.com/) - Vector drawing app that generates Objective-C or Swift code in real time.
 *   [Pasteboard Viewer (⭐871)](https://github.com/sindresorhus/Pasteboard-Viewer) - Inspect the system pasteboards. [![][OSS]](https://github.com/sindresorhus/Pasteboard-Viewer) ![][FREE] [![][APP]](https://apps.apple.com/app/id1499215709?platform=mac)
 *   [Poirot (⭐218)](https://github.com/LeonardoCardoso/Poirot) - Companion app for browsing Claude Code sessions, reviewing diffs, and rerunning commands. [![][OSS]](https://github.com/LeonardoCardoso/Poirot) ![][FREE]
@@ -1071,6 +1072,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 *   [Runtime (⭐205)](https://github.com/runtime-org/runtime) - AI taskmate and take control of the web & your office tools
 *   [Sesame (⭐8)](https://github.com/qiwei66/sesame) - Open-source app that indexes the dashboards, reports, sites, PRs, and files Claude Code and Codex delivered, and reopens them when you type or say a few words. [![][OSS]](https://github.com/qiwei66/sesame) ![][FREE] ![][NAT]
 *   [Seshka](https://seshka.dev) - Open-source menu bar app that finds the dev servers, watchers, and browsers closed Claude Code sessions left running, and kills them. [![][OSS]](https://github.com/jigjoy-ai/seshka) ![][FREE] ![][NAT]
+*   [SnipToss (⭐1)](https://github.com/Moy339339/SnipToss) - Open-source app for pinning notes on images, videos or anything on screen and handing them to AI as one picture or as files Claude Code and Codex can read. [![][OSS]](https://github.com/Moy339339/SnipToss) ![][FREE]
 *   [SpecWithCode](https://specwithcode.com) - Open-source (MIT) desktop app that runs Claude Code, Codex and GitHub Copilot threads side by side, with a project coordinator and one git worktree per task. [![][OSS]](https://github.com/anton-abyzov/specwithcode) ![][FREE]
 *   [SpotAsk (⭐25)](https://github.com/shiquda/SpotAsk) - Native macOS menu bar AI assistant for quick questions: ask first, then use your own AI service for an in-app answer or send the question to another AI, app, or terminal command. [![][OSS] ![][FREE]](https://github.com/shiquda/SpotAsk)
 *   [SummonOS](https://sumonos.rohi-lab.org/) - Menu bar app and CLI that gives coding agents live Mac context over MCP and snapshots supported settings changes so they can be undone. [![][OSS]](https://github.com/RohiRIK/SummonOS) ![][FREE] ![][NAT]
@@ -1114,6 +1116,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 *   [Orchbee](https://orchbee.com) - Open-source app that runs Claude Code, Codex, Antigravity CLI and 30 more coding agents side by side, each in its own terminal, and keeps them working after you close the window. [![][OSS]](https://github.com/i-need-token/orchbee) ![][FREE]
 *   [Oya Factory (Keel)](https://oyafactory.com) - Desktop software factory for running coding agents on separate Git branches and reviewing their changes and test results. [![][OSS]](https://github.com/OyadotAI/keel)
 *   [Papilot](https://papilot.ai) - Open-source desktop app where you annotate the compiled PDF, run coding agents like Claude Code, Codex, and Cursor in isolated Git worktrees, and review rendered before-and-after PDF diffs before merging. [![][OSS]](https://github.com/PapilotAI/papilot) ![][FREE]
+*   [Pi Bot](https://pibot.space) - Open-source, local-first AI agent team that runs Claude Code, Codex, Cursor, Ollama and your own keys inside an OS sandbox, with check-first 0-token routines, MCP support and mobile approval. [![][OSS]](https://github.com/w01fb0ss/PiBot) ![][FREE]
 *   [Prevail](https://prevail.sh) - Local-first AI life OS: any model per life-domain over a plain-markdown vault on your Mac. Signed and notarized. [![][OSS]](https://github.com/fru-dev3/prevail-desktop) ![][FREE]
 *   [Pulse (⭐701)](https://github.com/qunqin24/Pulse) - Native app that shows how much Claude Code, Codex, Cursor, Copilot and 70+ other AI coding services you have left, as rings docked at the edge of your screen. [![][OSS]](https://github.com/qunqin24/Pulse) ![][FREE] ![][NAT]
 *   [Quail](https://quail-ai.app) - Local model server for GGUF and MLX models on Apple silicon, with OpenAI- and Anthropic-compatible APIs for tools like Claude Code and Codex. [![][OSS]](https://github.com/adatoo/quail) ![][FREE] ![][NAT]
@@ -1156,6 +1159,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 *   [Rambox](https://rambox.pro/) - Messaging and emailing app that combines common web applications into one. [![][OSS]](https://github.com/saenzramiro/rambox) ![][FREE]
 *   [Signal Desktop](https://signal.org/download/) - Fast, simple, secure. Privacy that fits in your pocket. [![][OSS]](https://github.com/signalapp/Signal-Desktop)
 *   [Slack](https://slack.com/downloads/mac) - Awesome tool for team collaboration and communication. ![][FREE]
+*   [Supermessage (⭐7)](https://github.com/tairabun/supermessage) - Keyboard-first client for Apple Messages with fast local search and an optional bring-your-own-model AI assistant. [![][OSS]](https://github.com/tairabun/supermessage) ![][FREE]
 *   [Teams](https://teams.live.com/) - Free online meetings and video calls
 *   [Teambition](https://www.teambition.com) - Team collaboration tool for tasks, schedules, files, and discussions. ![][FREE]
 *   [Telegram](https://desktop.telegram.org) - Messaging app with a focus on speed and security. [![][APP]](https://apps.apple.com/us/app/telegram/id747648890?platform=mac)
@@ -2191,6 +2195,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 *   [Findly](https://findly.rocavence.com) - Finder-style file drawer that slides in from any screen edge with a hotkey and slides away when you switch apps. [![][OSS]](https://github.com/rocavence/Findly-app) ![][FREE]
 *   [SaneClick](https://saneclick.com) - Finder extension that adds right-click actions for file tasks, conversion, and developer tools. [![][OSS]](https://github.com/sane-apps/SaneClick) ![][FREE]
 *   [FlowVision (⭐1.5k)](https://github.com/netdcy/FlowVision) - RWaterfall-style Image Viewer for macOS. [![][OSS] ![][FREE]](https://github.com/netdcy/FlowVision)
+*   [Lighter (⭐29)](https://github.com/416rehman/Lighter) - Open-source native Rust desktop app, Finder Services action, CLI, and local web UI to compress and convert 136 file formats offline. [![][OSS]](https://github.com/416rehman/Lighter) ![][FREE] ![][NAT]
 *   [Lokii](https://lokii.huangy.top) - Ultra-fast, lightweight native macOS instant file search tool like Everything for Mac. [![][OSS]](https://github.com/huangy7/lokii) ![][FREE] ![][NAT]
 *   [fman](https://fman.io) - The first dual-pane file manager to integrate features from Sublime Text.
 *   [ForkLift](https://binarynights.com/forklift/) - The most advanced dual pane file manager and file transfer client for macOS.
@@ -2242,6 +2247,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 *   [AirStats](https://airstats.app) - Lightweight menu bar system monitor for CPU, GPU, memory, network, disk, battery, and temperature, with a desktop widget. [![][OSS]](https://github.com/byrencheema/airstats) ![][FREE] ![][NAT]
 *   [Background Music (⭐19k)](https://github.com/kyleneideck/BackgroundMusic) - Control app volumes and record system audio. [![][OSS]](https://github.com/kyleneideck/BackgroundMusic)
 *   [Battery Hog (⭐15)](https://github.com/luke-fairbanks/BatteryHog) - Shows what is draining the battery: live watts, per-app energy, charge history, and drain insights. 100% local. [![][OSS]](https://github.com/luke-fairbanks/BatteryHog) ![][FREE]
+*   [BlueNap](https://app.needai.top/app/bluenap) - Automatically disables Bluetooth and Wi-Fi when your Mac sleeps and restores them on wake, with static IP binding per Wi-Fi SSID. [![][OSS]](https://github.com/jorchford/BlueNap) ![][FREE] ![][NAT]
 *   [coconutBattery](https://www.coconut-flavour.com/coconutbattery/) - Mac battery information and statistics.
 *   [Dayflow (⭐7.5k)](https://github.com/JerryZLiu/Dayflow) - Screen activity timeline with AI support. [![][OSS]](https://github.com/JerryZLiu/Dayflow) ![][FREE]
 *   [DockAnchor (⭐618)](https://github.com/bwya77/DockAnchor) - Lock the macOS Dock to a single screen in a multi-monitor setup. [![][OSS]](https://github.com/bwya77/DockAnchor) ![][FREE]
