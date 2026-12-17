@@ -6,6 +6,13 @@ A curated list of awesome things related to Ruby on Rails
 
 [ Daily / [Weekly](/content/gramantin/awesome-rails/week/README.md) / [Overview](/content/gramantin/awesome-rails/readme/README.md) ]
 
+## [Dec 17, 2026](/content/2026/12/17/README.md)
+
+### DevTools / Other external resources
+
+*   [rails-pro-skills (⭐0)](https://github.com/vhsoto/rails-pro-skills) - 19 free Agent Skills for AI coding agents (Claude Code, Codex, Cursor, Gemini): legacy Rails upgrades, security, migrations, performance and code review.
+*   [ORM Lens (⭐117)](https://github.com/FROWNINGdev/orm-lens) - Reads db/schema.rb without Ruby, the app or a database and prints an ER diagram (Mermaid, DBML, D2, PlantUML, DOT) with foreign keys and their on\_delete. CLI and MCP server.
+
 ## [Dec 15, 2026](/content/2026/12/15/README.md)
 
 ### Articles / Other external resources
@@ -44,7 +51,7 @@ A curated list of awesome things related to Ruby on Rails
 
 ### Open Source Rails Apps / Other external resources
 
-*   [Aixle Flow (⭐41)](https://github.com/AixleHQ/flow) - A Kanban board that runs AI coding agents (Claude Code, Codex, Gemini CLI and others) in isolated containers, one durable workflow per card (using Rails 8.1). - [:earth\_africa:](https://aixle.com/labs/flow)
+*   [Aixle Flow (⭐51)](https://github.com/AixleHQ/flow) - A Kanban board that runs AI coding agents (Claude Code, Codex, Gemini CLI and others) in isolated containers, one durable workflow per card (using Rails 8.1). - [:earth\_africa:](https://aixle.com/labs/flow)
 
 ## [Oct 29, 2026](/content/2026/10/29/README.md)
 

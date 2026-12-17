@@ -11,6 +11,7 @@ A curated list of awesome developer-first tools products.
 ### Media
 
 *   [HyperFrames](https://hyperframes.heygen.com/) - Write videos as HTML and render them to MP4 from a CLI or an AI coding agent. [![HeyGen](https://img.shields.io/github/stars/heygen-com/hyperframes?style=flat-square\&logo=github\&labelColor=%230D1117\&color=%23161B22)](https://github.com/heygen-com/hyperframes)
+*   [Magic Hour](https://magichour.ai/api) - Unified API and SDKs (Python, Node.js, Go, Rust) for AI video, image, and audio generation and editing.
 
 ### Monitoring
 

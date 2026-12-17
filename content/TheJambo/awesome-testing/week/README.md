@@ -37,6 +37,7 @@ A curated list of testing resources
 ### Software / Accessibility & Usability Testing
 
 *   [AllyCat (⭐7)](https://github.com/AllyCatHQ/allycat-core) - Open-source CLI that checks JSX/TSX, Vue, Angular and HTML source for WCAG issues with axe-core rules, without a running app, and can fail CI only on new issues.
+*   [SpokesX Caption & SRT/VTT Pacing Checker](https://www.spokesx.com/tools/short-form-video-caption-pacing-checker) - Free, no-account browser tool that checks WebVTT (.vtt) and SubRip (.srt) caption files locally for characters-per-line overflow, characters-per-second reading speed, cue dwell duration (0.8s-4.5s), mobile safe-zone width clearance, and numeric or compliance claim review without uploading files.
 
 ### Software / Test Automation Frameworks
 
@@ -95,7 +96,7 @@ A curated list of testing resources
 
 ### Software / Visual Testing
 
-*   [VisualCI (⭐1)](https://github.com/DocSpring/visualci) - Visual and snapshot testing for PDFs, screenshots and data snapshots, reviewed by coding agents over MCP.
+*   [VisualCI (⭐3)](https://github.com/DocSpring/visualci) - Visual and snapshot testing for PDFs, screenshots and data snapshots, reviewed by coding agents over MCP.
 
 ### Software / UI & End-to-End Testing
 
@@ -278,7 +279,7 @@ A curated list of testing resources
 ### Software / Service Virtualization
 
 *   [ghostwire (⭐3)](https://github.com/nanmuyao-tools/ghostwire) - Open-source Linux tool that mocks ping, TCP connections, UDP errors and DNS per target address, with delay, jitter, loss and faults controllable live through an HTTP API; no proxy to point your program at, no root needed under `exec`.
-*   [MockForge (⭐15)](https://github.com/SaaSy-Solutions/mockforge) - Open-source API mock server written in Rust for HTTP/OpenAPI, gRPC, GraphQL, WebSocket, Kafka, MQTT and AMQP, with data generation and latency/fault injection.
+*   [MockForge (⭐17)](https://github.com/SaaSy-Solutions/mockforge) - Open-source API mock server written in Rust for HTTP/OpenAPI, gRPC, GraphQL, WebSocket, Kafka, MQTT and AMQP, with data generation and latency/fault injection.
 *   [Twinbay](https://twinbay.ai) - Hosted, stateful twins of third-party APIs such as Shopify, Slack, Zendesk and QuickBooks for integration and AI agent tests. Each test run gets a private URL, and directives force states like rate limits or failed payments.
 *   [fieldtwin](https://nickgeorgeai.com/fieldtwin) - Open-source, local, stateful twins of the Jobber and QuickBooks Online APIs for integration and AI agent tests, with checkpoints, rewind, and faults on demand.
 *   [OutageFence (⭐0)](https://github.com/jn6825rsr7-afk/outagefence) - Local HTTP fault-injection CLI by Slanta Cause that checks synthetic sensitive data against declared destination rules, with positive controls and offline reports.
@@ -1001,7 +1002,7 @@ A curated list of testing resources
 
 ### Suggested Awesome Lists / Useful References
 
-*   [The Original (⭐546k)](https://github.com/sindresorhus/awesome) - The awesome list of awesome lists.
+*   [The Original (⭐554k)](https://github.com/sindresorhus/awesome) - The awesome list of awesome lists.
 *   [Application Security (⭐7.2k)](https://github.com/paragonie/awesome-appsec) - Incredibly extensive, but you'll find something to fit the bill.
 *   [Selenium (⭐1.1k)](https://github.com/christian-bromann/awesome-selenium) - Better than searching Google if you know what you want.
 *   [Security (⭐15k)](https://github.com/sbilly/awesome-security) - This is mostly focused on Infrastructure, but if you're testing a series of systems, this is very useful.

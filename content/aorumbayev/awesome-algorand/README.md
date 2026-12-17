@@ -6,6 +6,12 @@
 
 [ Daily / [Weekly](/content/aorumbayev/awesome-algorand/week/README.md) / [Overview](/content/aorumbayev/awesome-algorand/readme/README.md) ]
 
+## [Dec 17, 2026](/content/2026/12/17/README.md)
+
+### Post-Quantum Cryptography & Security / Post-Quantum Protocol & Libraries
+
+*   [Post-Quantum Blockchains: Algorand](https://balance0014.github.io/post-quantum-blockchains/chains/algorand/) - Dated, source-linked rating of Algorand's post-quantum signature status, including opt-in Falcon-1024 accounts on mainnet.
+
 ## [Dec 16, 2026](/content/2026/12/16/README.md)
 
 ### Wallets, Explorers & Identity / Wallets & Authentication

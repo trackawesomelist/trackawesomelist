@@ -6,6 +6,12 @@ A curated list of awesome developer-first tools products.
 
 [ Daily / [Weekly](/content/agamm/awesome-developer-first/week/README.md) / [Overview](/content/agamm/awesome-developer-first/readme/README.md) ]
 
+## [Dec 17, 2026](/content/2026/12/17/README.md)
+
+### Media
+
+*   [Magic Hour](https://magichour.ai/api) - Unified API and SDKs (Python, Node.js, Go, Rust) for AI video, image, and audio generation and editing.
+
 ## [Dec 15, 2026](/content/2026/12/15/README.md)
 
 ### Media

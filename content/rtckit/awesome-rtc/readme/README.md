@@ -2,7 +2,7 @@
 
 :satellite: A curated list of awesome Real Time Communications resources
 
-[🏠 Home](/README.md) · [🔥 Feed](https://www.trackawesomelist.com/rtckit/awesome-rtc/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 rtckit/awesome-rtc](https://github.com/rtckit/awesome-rtc) · ⭐ 499 · 🏷️ Networking
+[🏠 Home](/README.md) · [🔥 Feed](https://www.trackawesomelist.com/rtckit/awesome-rtc/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 rtckit/awesome-rtc](https://github.com/rtckit/awesome-rtc) · ⭐ 500 · 🏷️ Networking
 
 [ [Daily](/content/rtckit/awesome-rtc/README.md) / [Weekly](/content/rtckit/awesome-rtc/week/README.md) / Overview ]
 
@@ -53,19 +53,19 @@
 *   [Kamailio](https://www.kamailio.org/w/) - Open source SIP server for routing, registration, presence and large-scale deployments.
 *   [OpenSIPS](https://opensips.org/) - Open source SIP proxy and application server for VoIP platforms.
 *   [Routr](https://routr.io) - Cloud-native SIP proxy, registrar and location service.
-*   [Sippy B2BUA (⭐203)](https://github.com/sippy/b2bua) - Back-to-back user agent server written in Python.
-*   [Flexisip (⭐194)](https://github.com/BelledonneCommunications/flexisip) - SIP server suite comprising proxy, presence and group chat functions.
-*   [FreeSBC (⭐373)](https://github.com/rasonyang/freesbc) - Open source SIP/WebRTC edge proxy with an embedded RTP relay for FreeSWITCH and Asterisk.
-*   [P-KISS-SBC (⭐114)](https://github.com/mwolff44/pk-sbc) - Kamailio and rtpengine-based session border controller for connecting SIP trunks and PBXs.
+*   [Sippy B2BUA (⭐204)](https://github.com/sippy/b2bua) - Back-to-back user agent server written in Python.
+*   [Flexisip (⭐195)](https://github.com/BelledonneCommunications/flexisip) - SIP server suite comprising proxy, presence and group chat functions.
+*   [FreeSBC (⭐475)](https://github.com/rasonyang/freesbc) - Open source SIP/WebRTC edge proxy with an embedded RTP relay for FreeSWITCH and Asterisk.
+*   [P-KISS-SBC (⭐116)](https://github.com/mwolff44/pk-sbc) - Kamailio and rtpengine-based session border controller for connecting SIP trunks and PBXs.
 
 ### Media Servers
 
 *   [Janus](https://janus.conf.meetecho.com) - Lightweight open source, general purpose, WebRTC gateway.
-*   [LiveKit (⭐22k)](https://github.com/livekit/livekit) - Open source WebRTC server and SDK ecosystem for real-time audio, video and data.
+*   [LiveKit (⭐23k)](https://github.com/livekit/livekit) - Open source WebRTC server and SDK ecosystem for real-time audio, video and data.
 *   [RTPProxy](https://www.rtpproxy.org) - General purpose high performance RTP proxy.
 *   [rtpengine (⭐1k)](https://github.com/sipwise/rtpengine) - RTP and UDP based media traffic proxy, usable as a kernel module.
 *   [mediasoup](https://mediasoup.org) - Specialized WebRTC conferencing system.
-*   [SEMS (⭐189)](https://github.com/sems-server/sems) - Open source media and application server for SIP based VoIP services.
+*   [SEMS (⭐192)](https://github.com/sems-server/sems) - Open source media and application server for SIP based VoIP services.
 *   [Jitsi](https://jitsi.org/projects) - A collection of RTC open source projects, with a focus on conferencing software.
 *   [MediaMTX (⭐21k)](https://github.com/bluenviron/mediamtx) - Media server and proxy bridging WebRTC, RTSP, RTMP and SRT streams, with recording and playback.
 *   [go2rtc (⭐15k)](https://github.com/AlexxIT/go2rtc) - Camera streaming gateway with WebRTC viewing, RTSP restreaming and two-way audio integrations.
@@ -79,7 +79,8 @@
 
 ## Clients
 
-*   [Web SIP Phone (⭐8)](https://github.com/rasonyang/web-sip-phone) - Chrome extension maintaining SIP/WebRTC audio for server-controlled call center agents.
+*   [Web SIP Phone (⭐10)](https://github.com/rasonyang/web-sip-phone) - Chrome extension maintaining SIP/WebRTC audio for server-controlled call center agents.
+*   [webrtc-sip-softphone (⭐1)](https://github.com/AhmedElbashier/webrtc-sip-softphone) - Browser SIP softphone (JsSIP over WebSocket, WebRTC audio, DTMF and live stats) with a docker-compose Kamailio and FreeSWITCH lab for echo, IVR and phone-to-phone tests.
 *   [baresip (⭐2.3k)](https://github.com/baresip/baresip) - Modular SIP user agent with command-line controls, audio/video calls and pluggable media modules.
 
 ## Operations
@@ -87,11 +88,11 @@
 ### Monitoring
 
 *   [sngrep (⭐1.2k)](https://github.com/irontec/sngrep) - Terminal based SIP flow viewer.
-*   [sip-exporter (⭐58)](https://github.com/aibudaevv/sip-exporter) - Open-source eBPF sensor exporting Prometheus metrics and Grafana dashboards for host-observed IPv4/UDP SIP and correlated RTP/RTCP.
-*   [sipgrep (⭐180)](https://github.com/sipcapture/sipgrep) - Console tool for sniffing, capturing and exploring SIP traffic.
+*   [sip-exporter (⭐59)](https://github.com/aibudaevv/sip-exporter) - Open-source eBPF sensor exporting Prometheus metrics and Grafana dashboards for host-observed IPv4/UDP SIP and correlated RTP/RTCP.
+*   [sipgrep (⭐179)](https://github.com/sipcapture/sipgrep) - Console tool for sniffing, capturing and exploring SIP traffic.
 *   [HOMER (⭐2k)](https://github.com/sipcapture/homer) - Multi-protocol capturing and monitoring framework for RTC.
 *   [Trickle ICE](https://webrtc.github.io/samples/src/content/peerconnection/trickle-ice) - Exposes client-side NAT traversal debug data.
-*   [rtcStats (⭐47)](https://github.com/rtcstats/rtcstats) - WebRTC API trace and getStats collection, storage and feature extraction tooling.
+*   [rtcStats (⭐48)](https://github.com/rtcstats/rtcstats) - WebRTC API trace and getStats collection, storage and feature extraction tooling.
 *   [SIP3 Community Edition](https://sip3.io/docs/InstallationGuide.html) - Open source SIP/RTP capture, analysis and monitoring components with community deployment tooling.
 
 ### Testing
@@ -99,25 +100,25 @@
 *   [SIPp (⭐1.2k)](https://github.com/SIPp/sipp) - Traffic generator and scenario-based test tool for the SIP protocol.
 *   [SIPVicious (⭐1.1k)](https://github.com/EnableSecurity/sipvicious) - Suite of security tools that can be used to audit SIP based VoIP systems.
 *   [sipsak (⭐177)](https://github.com/nils-ohlmeier/sipsak) - SIP stress and diagnostics utility.
-*   [sipexer (⭐436)](https://github.com/miconda/sipexer) - Modern and flexible SIP command line tool.
+*   [sipexer (⭐438)](https://github.com/miconda/sipexer) - Modern and flexible SIP command line tool.
 *   [natcheck (⭐4)](https://github.com/1mb-dev/natcheck) - NAT diagnosis CLI that probes STUN servers and reports mapping behaviour and a WebRTC P2P forecast.
 
 ### Web/API Interfaces
 
 *   [Eqivo](https://eqivo.org) - Open source programmable-voice/telephony API platform.
-*   [Kazoo (⭐992)](https://github.com/2600hz/kazoo/tree/4.3) - Legacy open source VoIP API platform built on FreeSWITCH and Kamailio, available in the public 4.3 branch.
+*   [Kazoo (⭐993)](https://github.com/2600hz/kazoo/tree/4.3) - Legacy open source VoIP API platform built on FreeSWITCH and Kamailio, available in the public 4.3 branch.
 *   [FusionPBX](https://www.fusionpbx.com) - Multitenant system built on top of FreeSWITCH.
 *   [FreePBX](https://www.freepbx.org) - Web Manager for Asterisk.
 *   [Fonoster (⭐8.2k)](https://github.com/fonoster/fonoster) - Open source platform for programmable voice and voice AI applications.
 *   [Wazo](https://wazo-platform.org) - VoIP API platform built on top of Asterisk, Kamailio and RTPEngine.
 *   [jambonz](https://www.jambonz.org) - Open source CPaaS built for communications service providers.
-*   [IVOZ Provider (⭐228)](https://github.com/irontec/ivozprovider) - Multitenant solution for VoIP telephony providers.
-*   [Sayna (⭐318)](https://github.com/SaynaAI/sayna) - Real-time speech infrastructure for voice AI with WebSocket streaming, SIP telephony and pluggable STT/TTS providers.
-*   [AI Native Call Center (⭐666)](https://github.com/rasonyang/ai-native-callcenter) - FreeSWITCH-based call center with speech-to-speech AI, agent queues and a web interface/API.
+*   [IVOZ Provider (⭐229)](https://github.com/irontec/ivozprovider) - Multitenant solution for VoIP telephony providers.
+*   [Sayna (⭐319)](https://github.com/SaynaAI/sayna) - Real-time speech infrastructure for voice AI with WebSocket streaming, SIP telephony and pluggable STT/TTS providers.
+*   [AI Native Call Center (⭐1k)](https://github.com/rasonyang/ai-native-callcenter) - FreeSWITCH-based call center with speech-to-speech AI, agent queues and a web interface/API.
 
 ### Billing
 
-*   [CGRateS (⭐528)](https://github.com/cgrates/cgrates) - Open source rating, charging and billing engine for telecom and ISP services.
+*   [CGRateS (⭐533)](https://github.com/cgrates/cgrates) - Open source rating, charging and billing engine for telecom and ISP services.
 
 ## Developer Resources
 
@@ -134,21 +135,21 @@
 *   [adapter.js (⭐3.7k)](https://github.com/webrtcHacks/adapter) - JavaScript shim for abstracting WebRTC spec changes and inconsistencies.
 *   [JsSIP](https://jssip.net/) - Open source JavaScript SIP library with WebRTC media support.
 *   [simple-peer (⭐7.8k)](https://github.com/feross/simple-peer) - WebRTC wrapper for browser media streams and data channels.
-*   [Peerix (⭐7)](https://github.com/meefik/peerix) - TypeScript WebRTC library for peer-to-peer media and data with pluggable signalling drivers.
+*   [Peerix (⭐8)](https://github.com/meefik/peerix) - TypeScript WebRTC library for peer-to-peer media and data with pluggable signalling drivers.
 *   [PeerJS](https://peerjs.com) - Data and media peer-to-peer connection API implemented over WebRTC.
-*   [werift (⭐649)](https://github.com/shinyoshiaki/werift-webrtc) - TypeScript WebRTC implementation for Node.js with media, data channels and RTP/RTCP APIs.
+*   [werift (⭐655)](https://github.com/shinyoshiaki/werift-webrtc) - TypeScript WebRTC implementation for Node.js with media, data channels and RTP/RTCP APIs.
 *   [Longpipe](https://longpipe.dev) - Real-time video effects for WebRTC streams in the browser: virtual background, background blur, face touch-up and auto-reframe.
 
 ### C/C++ Libraries
 
-*   [libre (⭐195)](https://github.com/baresip/re) - Portable SIP, SDP, RTP, SRTP and ICE/STUN/TURN library with asynchronous I/O.
+*   [libre (⭐199)](https://github.com/baresip/re) - Portable SIP, SDP, RTP, SRTP and ICE/STUN/TURN library with asynchronous I/O.
 *   [PJSIP](https://www.pjsip.org) - Multi-protocol RTC library written in C.
 *   [eXosip](http://savannah.nongnu.org/projects/exosip) - eXtended osip is a mature C library for abstracting the SIP protocol.
 *   [libdatachannel (⭐2.8k)](https://github.com/paullouisageneau/libdatachannel) - Standalone C/C++ library for WebRTC data channels, media transport and WebSockets.
 *   [icey (⭐1.4k)](https://github.com/auscaster/icey) - C++20 media toolkit combining WebRTC, FFmpeg, asynchronous networking and signalling.
 *   [libSRTP (⭐1.4k)](https://github.com/cisco/libsrtp) - Secure Real-time Transport Protocol (SRTP) library for C.
-*   [usrsctp (⭐765)](https://github.com/sctplab/usrsctp) - Portable Stream Control Transmission Protocol (SCTP) user-land stack.
-*   [Sofia-SIP (⭐358)](https://github.com/freeswitch/sofia-sip) - Open source SIP library used by FreeSWITCH.
+*   [usrsctp (⭐789)](https://github.com/sctplab/usrsctp) - Portable Stream Control Transmission Protocol (SCTP) user-land stack.
+*   [Sofia-SIP (⭐360)](https://github.com/freeswitch/sofia-sip) - Open source SIP library used by FreeSWITCH.
 *   [GStreamer WebRTC](https://gstreamer.freedesktop.org/documentation/webrtc/) - WebRTC elements for connecting native GStreamer media pipelines to browser peers.
 
 ### Go Libraries
@@ -163,6 +164,7 @@
 ### Python Libraries
 
 *   [aiortc (⭐5.1k)](https://github.com/aiortc/aiortc) - WebRTC and ORTC implementation for Python using asyncio.
+*   [baresip-python (⭐1)](https://github.com/daily-co/baresip-python) - Asyncio SIP client library for Python whose wheels contain baresip, so it needs no separate baresip install and no compiler.
 
 ### Erlang Libraries
 
@@ -174,19 +176,19 @@
 
 ### Dart Libraries
 
-*   [dart-sip-ua (⭐374)](https://github.com/flutter-webrtc/dart-sip-ua) - Dart SIP user-agent stack with SIP over WebSocket and WebRTC media support.
+*   [dart-sip-ua (⭐373)](https://github.com/flutter-webrtc/dart-sip-ua) - Dart SIP user-agent stack with SIP over WebSocket and WebRTC media support.
 *   [Flutter WebRTC (⭐4.5k)](https://github.com/flutter-webrtc/flutter-webrtc) - WebRTC bindings for Flutter applications on mobile, desktop and the web.
 
 ### Media over QUIC
 
 Experimental implementations for live media over QUIC and WebTransport. Supported draft versions and protocol variants differ; check compatibility before combining implementations.
 
-*   [moq-rs (⭐186)](https://github.com/cloudflare/moq-rs) - Rust implementation of Media over QUIC Transport with a relay and sample publishers.
-*   [moq (⭐1.6k)](https://github.com/moq-dev/moq) - Rust and TypeScript libraries, relay and browser player implementing moq-lite.
-*   [moqtail (⭐114)](https://github.com/moqtail/moqtail) - Rust and TypeScript Media over QUIC Transport libraries with a relay and example clients.
-*   [moxygen (⭐127)](https://github.com/facebookexperimental/moxygen) - C++ Media over QUIC Transport library with a relay, sample applications and interoperability tools.
-*   [libquicr (⭐21)](https://github.com/Quicr/libquicr) - C++ Media over QUIC Transport library with publish, subscribe, capture and replay tools.
-*   [imquic (⭐82)](https://github.com/meetecho/imquic) - Experimental C library for QUIC and WebTransport with RTP over QUIC and Media over QUIC Transport support.
+*   [moq-rs (⭐193)](https://github.com/cloudflare/moq-rs) - Rust implementation of Media over QUIC Transport with a relay and sample publishers.
+*   [moq (⭐1.7k)](https://github.com/moq-dev/moq) - Rust and TypeScript libraries, relay and browser player implementing moq-lite.
+*   [moqtail (⭐117)](https://github.com/moqtail/moqtail) - Rust and TypeScript Media over QUIC Transport libraries with a relay and example clients.
+*   [moxygen (⭐128)](https://github.com/facebookexperimental/moxygen) - C++ Media over QUIC Transport library with a relay, sample applications and interoperability tools.
+*   [libquicr (⭐23)](https://github.com/Quicr/libquicr) - C++ Media over QUIC Transport library with publish, subscribe, capture and replay tools.
+*   [imquic (⭐86)](https://github.com/meetecho/imquic) - Experimental C library for QUIC and WebTransport with RTP over QUIC and Media over QUIC Transport support.
 
 ## Blogs
 
@@ -212,13 +214,13 @@ Experimental implementations for live media over QUIC and WebTransport. Supporte
 
 ## Related Lists
 
-*   [Awesome RTC Hacking (⭐566)](https://github.com/EnableSecurity/awesome-rtc-hacking) - Real Time Communications hacking and penetration testing resources.
-*   [Awesome 5G (⭐918)](https://github.com/calee0219/awesome-5g) - 5G frameworks, libraries, software and resources.
-*   [Awesome Cellular Hacking (⭐4.1k)](https://github.com/W00t3k/Awesome-Cellular-Hacking) - Research resources in the 3G/4G/5G Cellular security space.
+*   [Awesome RTC Hacking (⭐568)](https://github.com/EnableSecurity/awesome-rtc-hacking) - Real Time Communications hacking and penetration testing resources.
+*   [Awesome 5G (⭐921)](https://github.com/calee0219/awesome-5g) - 5G frameworks, libraries, software and resources.
+*   [Awesome Cellular Hacking (⭐4.2k)](https://github.com/W00t3k/Awesome-Cellular-Hacking) - Research resources in the 3G/4G/5G Cellular security space.
 *   [Awesome Telco (⭐1k)](https://github.com/ravens/awesome-telco) - Telco resources and projects.
-*   [Awesome Asterisk (⭐13)](https://github.com/ictinnovations/awesome-asterisk) - Asterisk tooling: ARI, AMI and AGI libraries, call audio streaming, voice AI and testing.
-*   [Awesome FreeSWITCH (⭐4)](https://github.com/ictinnovations/awesome-freeswitch) - FreeSWITCH tooling: Event Socket libraries, call audio streaming, distributions and monitoring.
-*   [SIP Resources (⭐260)](https://github.com/miconda/sip-resources) - Useful SIP resources curated by Kamailio's head developer.
+*   [Awesome Asterisk (⭐14)](https://github.com/ictinnovations/awesome-asterisk) - Asterisk tooling: ARI, AMI and AGI libraries, call audio streaming, voice AI and testing.
+*   [Awesome FreeSWITCH (⭐5)](https://github.com/ictinnovations/awesome-freeswitch) - FreeSWITCH tooling: Event Socket libraries, call audio streaming, distributions and monitoring.
+*   [SIP Resources (⭐261)](https://github.com/miconda/sip-resources) - Useful SIP resources curated by Kamailio's head developer.
 
 ## Contribute
 

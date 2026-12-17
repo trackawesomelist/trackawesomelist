@@ -2,9 +2,23 @@
 
  :sunglasses: A curated awesome list for Composer, Packagist, Satis, Plugins, Scripts, Composer related resources, tutorials.
 
-[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/jakoch/awesome-composer/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 jakoch/awesome-composer](https://github.com/jakoch/awesome-composer) · ⭐ 910 · 🏷️ Programming Languages
+[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/jakoch/awesome-composer/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 jakoch/awesome-composer](https://github.com/jakoch/awesome-composer) · ⭐ 911 · 🏷️ Programming Languages
 
 [ Daily / [Weekly](/content/jakoch/awesome-composer/week/README.md) / [Overview](/content/jakoch/awesome-composer/readme/README.md) ]
+
+## [Dec 17, 2026](/content/2026/12/17/README.md)
+
+### Plugins / IRC
+
+*   [Composer-Patches-Plugin (⭐80)](https://github.com/lufox-digital/composer-patches-plugin) - Enables you to provide patches for any package from any package. When the dependency is fetched, the patch is applied on top.
+
+### Private repositories / IRC
+
+*   [Private Packages](https://private-packages.com) - Managed Composer repository for premium WordPress plugins. Stores license keys and automatically fetches WP plugin updates. Additionally tracks public and private GitHub repositories and exposes releases as Composer packages.
+
+### Packagist-compatible repositories / IRC
+
+*   [Depot Packages](https://depot.dev/docs/packages/composer) - Managed private Composer repository that also caches Packagist. Publish your own packages to a private repository and install everything through one URL with Bearer token authentication.
 
 ## [Nov 19, 2026](/content/2026/11/19/README.md)
 
@@ -16,7 +30,7 @@
 
 ### Plugins / IRC
 
-*   [WP Org Closed Plugin (⭐6)](https://github.com/typisttech/wp-org-closed-plugin) - Marks packages as abandoned if closed on WordPress.org.
+*   [WP Org Closed Plugin (⭐7)](https://github.com/typisttech/wp-org-closed-plugin) - Marks packages as abandoned if closed on WordPress.org.
 
 ### Tools / IRC
 
@@ -25,7 +39,7 @@
 ### Packagist-compatible repositories / IRC
 
 *   [WordPress Packages](https://wp-packages.org/) - Composer repository for WordPress.org plugins and themes.
-*   [WP Sec Adv (⭐28)](https://github.com/typisttech/wpsecadv) - Composer repository for WordPress security advisories.
+*   [WP Sec Adv (⭐30)](https://github.com/typisttech/wpsecadv) - Composer repository for WordPress security advisories.
 
 ## [Jul 27, 2026](/content/2026/07/27/README.md)
 
@@ -80,7 +94,7 @@
 
 ### Plugins / IRC
 
-*   [Composer-Dependency-Analyzer (⭐636)](https://github.com/shipmonk-rnd/composer-dependency-analyser) - The plugin helps to find dependency issues, including dead, unused, shadow and misplaced dependencies.
+*   [Composer-Dependency-Analyzer (⭐648)](https://github.com/shipmonk-rnd/composer-dependency-analyser) - The plugin helps to find dependency issues, including dead, unused, shadow and misplaced dependencies.
 *   [PHPCodeSniffer-Composer-Installer (⭐602)](https://github.com/PHPCSStandards/composer-installer) - The plugin enables you to install [PHP\_CodeSniffer (⭐1.6k)](https://github.com/PHPCSStandards/PHP_CodeSniffer) coding standards (rulesets).
 
 ### Tools / IRC
@@ -125,17 +139,17 @@
 *   [Composer-Curl-Plugin (⭐5)](https://github.com/ngyuki/composer-curl-plugin) - The plugin uses `phpext_curl` for downloading packages.
 *   [Composer-Locator (⭐58)](https://github.com/mindplay-dk/composer-locator) - Provides a means of locating the installation path for a given Composer package name.
 *   [Composer-Plugin-Exclude-Files (⭐40)](https://github.com/mcaskill/composer-plugin-exclude-files) - A plugin for excluding files required by packages using the 'files' autoloading mechanism.
-*   [Composer-Link (⭐98)](https://github.com/SanderSander/composer-link) - Adds the ability to link local packages for development.
-*   [Composer-REPL (⭐103)](https://github.com/ramsey/composer-repl) - The plugin provides the `composer repl` command, which gives you a PHP language shell (read-eval-print loop).
+*   [Composer-Link (⭐99)](https://github.com/SanderSander/composer-link) - Adds the ability to link local packages for development.
+*   [Composer-REPL (⭐102)](https://github.com/ramsey/composer-repl) - The plugin provides the `composer repl` command, which gives you a PHP language shell (read-eval-print loop).
 *   [Composer-Diff (⭐188)](https://github.com/IonBazan/composer-diff) - Compares `composer.lock` changes and generates a Markdown report for usage in a pull request description.
 
 ### Scripts / IRC
 
-*   [Composer-Substitution-Plugin (⭐51)](https://github.com/villfa/composer-substitution-plugin) - A Composer plugin replacing placeholders in the `scripts` section by dynamic values.
+*   [Composer-Substitution-Plugin (⭐52)](https://github.com/villfa/composer-substitution-plugin) - A Composer plugin replacing placeholders in the `scripts` section by dynamic values.
 
 ### Registry Manager / IRC
 
-*   [https://github.com/slince/composer-registry-manager (⭐556)](https://github.com/slince/composer-registry-manager) - The plugin helps you to switch between different composer repositories.
+*   [https://github.com/slince/composer-registry-manager (⭐555)](https://github.com/slince/composer-registry-manager) - The plugin helps you to switch between different composer repositories.
 
 ## [Feb 01, 2022](/content/2022/02/01/README.md)
 
@@ -198,7 +212,7 @@
 
 ### Plugins / IRC
 
-*   [CycloneDX-PHP-Composer (⭐91)](https://github.com/CycloneDX/cyclonedx-php-composer) - Creates a [CycloneDX](https://cyclonedx.org/) "Software Bill-of-Materials" (SBOM) for the dependencies of a project. The SBOM enables dependency monitoring and risk analysis by [OWASP DependencyTrack](https://dependencytrack.org/).
+*   [CycloneDX-PHP-Composer (⭐92)](https://github.com/CycloneDX/cyclonedx-php-composer) - Creates a [CycloneDX](https://cyclonedx.org/) "Software Bill-of-Materials" (SBOM) for the dependencies of a project. The SBOM enables dependency monitoring and risk analysis by [OWASP DependencyTrack](https://dependencytrack.org/).
 
 ## [Sep 10, 2020](/content/2020/09/10/README.md)
 
@@ -245,13 +259,13 @@
 
 ### Packagist-compatible repositories / IRC
 
-*   [Packeton (⭐554)](https://github.com/vtsykun/packeton) - Private self-hosted Composer repository for vendors. Fork of packagist with adding support for authorization, customer users, groups, webhooks.
+*   [Packeton (⭐555)](https://github.com/vtsykun/packeton) - Private self-hosted Composer repository for vendors. Fork of packagist with adding support for authorization, customer users, groups, webhooks.
 
 ## [Nov 02, 2019](/content/2019/11/02/README.md)
 
 ### Plugins / IRC
 
-*   [Composer-Vendor-Cleaner (⭐35)](https://github.com/liborm85/composer-vendor-cleaner) - Plugin removes unnecessary development files and directories from `vendor` directory by glob pattern syntax.
+*   [Composer-Vendor-Cleaner (⭐34)](https://github.com/liborm85/composer-vendor-cleaner) - Plugin removes unnecessary development files and directories from `vendor` directory by glob pattern syntax.
 
 ### Blogs / IRC
 
@@ -334,19 +348,19 @@
 *   [Composer-Ignore-Plugin (⭐21)](https://github.com/lichunqiang/composer-ignore-plugin) - Enables you to remove files and folders from the vendor folder (to make a cleaner and smaller deployment to production). It's an alternative to `.gitattributes`.
 *   [Composer-Shared-Package-Plugin (⭐163)](https://github.com/Letudiant/composer-shared-package-plugin) - Allows you to share selected packages between your projects by creating symlinks.
 *   [Composer-Custom-Directory-Installer (⭐146)](https://github.com/mnsami/composer-custom-directory-installer) - A composer plugin, to install different types of composer packages in custom directories outside the default composer installation path (vendor folder).
-*   [Graph-Composer (⭐935)](https://github.com/clue/graph-composer) - Provides a graph visualization for your project's `composer.json` and its dependencies.
+*   [Graph-Composer (⭐934)](https://github.com/clue/graph-composer) - Provides a graph visualization for your project's `composer.json` and its dependencies.
 *   [PackageInfo (⭐7)](https://github.com/ThaDafinser/PackageInfo) - Enables you to retrieve all package informations (like version, tag, release date, description).
-*   [Foxy (⭐175)](https://github.com/fxpio/foxy) - Composer plugin that executes npm/yarn packages installation operations, when composer package is installed or updated.
-*   [Composer Registry Manager (⭐556)](https://github.com/slince/composer-registry-manager) - Enables you to switch between different composer repositories.
+*   [Foxy (⭐174)](https://github.com/fxpio/foxy) - Composer plugin that executes npm/yarn packages installation operations, when composer package is installed or updated.
+*   [Composer Registry Manager (⭐555)](https://github.com/slince/composer-registry-manager) - Enables you to switch between different composer repositories.
 
 ### Tools / IRC
 
 *   [Composer-Yaml (⭐53)](https://github.com/igorw/composer-yaml) - This tool converts `composer.yml` to `composer.json`.
-*   [Composer-Service (⭐173)](https://github.com/pborreli/composer-service) - Enables you to run Composer as a service on a remote server.
+*   [Composer-Service (⭐172)](https://github.com/pborreli/composer-service) - Enables you to run Composer as a service on a remote server.
 
 ### Scripts / IRC
 
-*   [ParameterHandler (⭐926)](https://github.com/Incenteev/ParameterHandler) - Allows you to manage your ignored parameters when running a composer install or update.
+*   [ParameterHandler (⭐927)](https://github.com/Incenteev/ParameterHandler) - Allows you to manage your ignored parameters when running a composer install or update.
 *   [Tooly (⭐103)](https://github.com/tommy-muehle/tooly-composer-script) - Manage needed PHAR files in your project `composer.json`. Every PHAR file will be saved in the composer binary directory. Optional with GPG verification for every PHAR.
 *   [Melody (⭐392)](https://github.com/sensiolabs/melody) - One-file composer scripts.
 
@@ -359,7 +373,7 @@
 *   [WordPress Packagist](https://wpackagist.org/) - Mirrors the WordPress plugin and theme directories as a Composer repository.
 *   [Asset Packagist](https://asset-packagist.org/) - Enables installation of Bower and NPM packages as native Composer packages.
 *   [Drupal Packagist](https://www.drupal.org/node/2822344) - Composer repositories for Drupal 7 and 8 core, modules, and themes.
-*   [Satis Server (⭐116)](https://github.com/lukaszlach/satis-server) - This docker container provides a Satis Server and enables you to run a private, self-hosted Composer repository with support for Git, Mercurial, and Subversion, HTTP API, HTTPs support, webhook handler and scheduled builds.
+*   [Satis Server (⭐115)](https://github.com/lukaszlach/satis-server) - This docker container provides a Satis Server and enables you to run a private, self-hosted Composer repository with support for Git, Mercurial, and Subversion, HTTP API, HTTPs support, webhook handler and scheduled builds.
 *   [Release Belt (⭐177)](https://github.com/Rarst/release-belt) - Self–hosted Composer repository implementation to quickly integrate ZIP files of third party non–Composer releases.
 
 ## [Dec 09, 2018](/content/2018/12/09/README.md)
@@ -368,7 +382,7 @@
 
 *   [Private Packagist Cloud](https://packagist.com) - A Composer Repository as a Service for private packages and to mirror packages from other repositories.
 *   [Private Packagist Enterprise](https://packagist.com) - On-premise self-hosted version of Private Packagist.
-*   [Private Packagist API Client (⭐37)](https://github.com/packagist/private-packagist-api-client) - A PHP client for the Private Packagist API. The client handles authentication, signature generation and access to all endpoints.
+*   [Private Packagist API Client (⭐38)](https://github.com/packagist/private-packagist-api-client) - A PHP client for the Private Packagist API. The client handles authentication, signature generation and access to all endpoints.
 
 ## [Dec 02, 2018](/content/2018/12/02/README.md)
 
@@ -443,7 +457,7 @@
 
 ### Plugins / IRC
 
-*   [Composer-Warmup (⭐178)](https://github.com/jderusse/composer-warmup) - The plugin adds the command `warmup-opcode` to Composer, which triggers the compilation of all PHP files discovered in your project into the Opcache.
+*   [Composer-Warmup (⭐179)](https://github.com/jderusse/composer-warmup) - The plugin adds the command `warmup-opcode` to Composer, which triggers the compilation of all PHP files discovered in your project into the Opcache.
 
 ## [Jul 17, 2017](/content/2017/07/17/README.md)
 
@@ -515,10 +529,9 @@
 *   [Composer-AWS (⭐78)](https://github.com/naderman/composer-aws) - The plugin loads repository data and downloads packages from Amazon S3 (with authentication support for private repositories).
 *   [Composer-Composition (⭐102)](https://github.com/bamarni/composition) - Provides an API, for checking your environment at runtime.
 *   [Composer-Suggest (⭐4)](https://github.com/nfreear/composer-suggest) - Enables you to install a custom group of suggested packages, based on keyword patterns.
-*   [Composer-Versions-Check (⭐235)](https://github.com/Soullivaneuh/composer-versions-check) - Shows outdated packages from last major versions after using the update command (showing "Latest is vX.Y.Z").
-*   [Composer-Changelogs (⭐586)](https://github.com/pyrech/composer-changelogs) - Provides a summary of the updates with links to changelog/releasenote/tag. The output is ready to be pasted into the commit message when updating the composer.lock file.
+*   [Composer-Versions-Check (⭐234)](https://github.com/Soullivaneuh/composer-versions-check) - Shows outdated packages from last major versions after using the update command (showing "Latest is vX.Y.Z").
+*   [Composer-Changelogs (⭐587)](https://github.com/pyrech/composer-changelogs) - Provides a summary of the updates with links to changelog/releasenote/tag. The output is ready to be pasted into the commit message when updating the composer.lock file.
 *   [Composer-Merge-Plugin (⭐1k)](https://github.com/wikimedia/composer-merge-plugin) - Merges multiple `composer.json` files at Composer runtime.
-*   [Composer-Patches-Plugin (⭐80)](https://github.com/netresearch/composer-patches-plugin) - Enables you to provide patches for any package from any package. When the dependency is fetched, the patch is applied on top.
 *   [Composer-Cleanup-Plugin (⭐144)](https://github.com/barryvdh/composer-cleanup-plugin) - Removes tests & documentation folders from the vendor dir.
 *   [Composer-Cleaner (⭐136)](https://github.com/dg/composer-cleaner) - The tool removes unnecessary files and directories from the vendor directory.
 *   [Prestissimo (⭐6.1k)](https://github.com/hirak/prestissimo) - A parallel downloader using `phpext_curl`.

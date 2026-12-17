@@ -6,6 +6,12 @@ An awesome list that curates the best QGis frameworks, libraries, tools, plugins
 
 [ Daily / [Weekly](/content/totpero/awesome-qgis/week/README.md) / [Overview](/content/totpero/awesome-qgis/readme/README.md) ]
 
+## [Dec 17, 2026](/content/2026/12/17/README.md)
+
+### Plugins / Remote Sensing
+
+*   [Mapdex for QGIS](https://plugins.qgis.org/plugins/mapdex/) - Sends scanned maps and plan PDFs to the Mapdex service to be georeferenced and loads the placed GeoTIFF back into QGIS.
+
 ## [Dec 02, 2026](/content/2026/12/02/README.md)
 
 ### Plugins / Data Management
@@ -16,7 +22,7 @@ An awesome list that curates the best QGis frameworks, libraries, tools, plugins
 
 ### Data Sources / Field and Mobile
 
-*   [Geoscience Data Portals (⭐7)](https://github.com/XploraHub/geoscience-data-portals) - Connection files for the WMS and WFS services of government geological surveys, loaded through the Data Source Manager.
+*   [Geoscience Data Portals (⭐8)](https://github.com/XploraHub/geoscience-data-portals) - Connection files for the WMS and WFS services of government geological surveys, loaded through the Data Source Manager.
 
 ## [Oct 30, 2026](/content/2026/10/30/README.md)
 
@@ -208,5 +214,5 @@ An awesome list that curates the best QGis frameworks, libraries, tools, plugins
 
 ### Related Lists / Field and Mobile
 
-*   [Awesome GIS (⭐5.6k)](https://github.com/sshuair/awesome-gis#readme) - Broader GIS resources and tools.
+*   [Awesome GIS (⭐5.7k)](https://github.com/sshuair/awesome-gis#readme) - Broader GIS resources and tools.
 *   [Awesome Geospatial (⭐5.4k)](https://github.com/sacridini/Awesome-Geospatial#readme) - Geospatial tools, databases, and resources.

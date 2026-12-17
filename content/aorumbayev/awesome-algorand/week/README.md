@@ -8,6 +8,10 @@
 
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
+### Post-Quantum Cryptography & Security / Post-Quantum Protocol & Libraries
+
+*   [Post-Quantum Blockchains: Algorand](https://balance0014.github.io/post-quantum-blockchains/chains/algorand/) - Dated, source-linked rating of Algorand's post-quantum signature status, including opt-in Falcon-1024 accounts on mainnet.
+
 ### AI & Agentic Infrastructure / Auditing & Formal Verification
 
 *   [VibeKit (⭐27)](https://github.com/initlabsai/vibekit) - CLI and MCP server giving AI coding assistants the skills and tools to build on Algorand.
