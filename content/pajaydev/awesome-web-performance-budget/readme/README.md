@@ -97,12 +97,12 @@ A **performance budget** is a set of limits on the things that affect how fast y
 
 *   [Lighthouse Budgets](https://web.dev/articles/use-lighthouse-for-performance-budgets) - Set a performance budget with [Lighthouse](https://developer.chrome.com/docs/lighthouse/overview/) and automate it with [Lighthouse Bot](https://web.dev/articles/using-lighthouse-bot-to-set-a-performance-budget).
 *   [webpack Performance Hints](https://webpack.js.org/configuration/performance/) - Built-in webpack warnings or errors when assets exceed size limits.
-*   [Size Limit (⭐7k)](https://github.com/ai/size-limit) - Calculate the real cost to run your JS app or library and fail the pull request if it exceeds the limit.
+*   [Size Limit (⭐7.1k)](https://github.com/ai/size-limit) - Calculate the real cost to run your JS app or library and fail the pull request if it exceeds the limit.
 *   [bundlesize (⭐4.5k)](https://github.com/siddharthkp/bundlesize) - Keep your bundle size in check.
 *   [size-plugin (⭐1.7k)](https://github.com/GoogleChromeLabs/size-plugin) - Track compressed webpack asset sizes over time.
 *   [pr-bot (⭐183)](https://github.com/GoogleChromeLabs/pr-bot) - Compare your base branch with a pull request and report size differences.
-*   [rollup-plugin-size-snapshot (⭐166)](https://github.com/TrySound/rollup-plugin-size-snapshot) - Track Rollup bundle sizes and treeshakability.
-*   [grunt-perfbudget (⭐843)](https://github.com/tkadlec/grunt-perfbudget) - Grunt task for performance budgeting with WebPageTest.
+*   [rollup-plugin-size-snapshot (⭐165)](https://github.com/TrySound/rollup-plugin-size-snapshot) - Track Rollup bundle sizes and treeshakability.
+*   [grunt-perfbudget (⭐842)](https://github.com/tkadlec/grunt-perfbudget) - Grunt task for performance budgeting with WebPageTest.
 *   [pwmetrics (⭐1.2k)](https://github.com/paulirish/pwmetrics) - CLI for collecting Lighthouse metrics and asserting budgets (no longer maintained).
 *   [Import Cost](https://marketplace.visualstudio.com/items?itemName=wix.vscode-import-cost) - VS Code extension that shows the size of imported packages inline.
 
@@ -115,11 +115,12 @@ A **performance budget** is a set of limits on the things that affect how fast y
 *   [Yellow Lab Tools](https://yellowlab.tools/) - Online test to help speed up heavy web pages.
 *   [lightest](https://lightest.app/) - Visualize your web performance against competitors.
 *   [Perf Track](https://perf-track.web.app/) - Track framework performance at scale.
+*   [SpokesX Video Bitrate Calculator](https://www.spokesx.com/tools/video-bitrate-file-size-calculator) - Free browser calculator for video payload budgets, bitrates, and codec file sizes without uploading files.
 
 ### Monitoring
 
 *   [Perfume.js](https://zizzamia.github.io/perfume/) - Tiny web performance monitoring library that reports field data to your analytics tool.
-*   [Falco (⭐763)](https://github.com/theodo/falco) - Open source dashboard to monitor, analyze and optimize your websites.
+*   [Falco (⭐762)](https://github.com/theodo/falco) - Open source dashboard to monitor, analyze and optimize your websites.
 
 ### Bundle Analyzers
 
@@ -127,10 +128,10 @@ A **performance budget** is a set of limits on the things that affect how fast y
 *   [webpack-bundle-analyzer (⭐13k)](https://github.com/webpack/webpack-bundle-analyzer) - Visualize webpack bundle contents as an interactive, zoomable treemap.
 *   [Rollup Visualizer (⭐2.4k)](https://github.com/btd/rollup-plugin-visualizer) - Visualize and analyze your Rollup bundle to see which modules take up space.
 *   [bundle-buddy](https://bundle-buddy.firebaseapp.com/) - Find source code duplication across your JavaScript chunks.
-*   [Parcel Bundle Visualiser (⭐270)](https://github.com/gregtillbrook/parcel-plugin-bundle-visualiser) - Parcel plugin to visualise bundle contents.
+*   [Parcel Bundle Visualiser (⭐269)](https://github.com/gregtillbrook/parcel-plugin-bundle-visualiser) - Parcel plugin to visualise bundle contents.
 *   [Disc](http://hughsk.io/disc/) - Visualise the module tree of Browserify bundles and track down bloat.
 *   [lasso-analyzer (⭐4)](https://github.com/pajaydev/lasso-analyzer) - Analyze and visualise bundles created by Lasso.
-*   [analyze-css (⭐696)](https://github.com/macbre/analyze-css) - CSS selector complexity and performance analyzer.
+*   [analyze-css (⭐695)](https://github.com/macbre/analyze-css) - CSS selector complexity and performance analyzer.
 
 ### Website Analyzers
 

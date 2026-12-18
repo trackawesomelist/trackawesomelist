@@ -478,6 +478,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 *   [fxts (⭐1.2k)](https://github.com/marpple/FxTS) - A functional programming library for TypeScript/JavaScript
 *   [wild-wild-path (⭐727)](https://github.com/ehmicky/wild-wild-path) - Object property paths with wildcards and regexps
 *   [sweet-monads (⭐355)](https://github.com/JSMonk/sweet-monads) - The library which provides useful monads, interfaces, and lazy iterators.
+*   [Effect (⭐18k)](https://github.com/Effect-TS/effect) - A powerful TypeScript library designed to help developers easily create complex, synchronous, and asynchronous programs.
 
 ### Reactive Programming
 
@@ -707,7 +708,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 ### Generative AI
 
 *   [KaibanJS (⭐1.5k)](https://github.com/kaiban-ai/KaibanJS) - A JavaScript-native framework for building and managing multi-agent systems  with a Kanban-inspired approach.
-*   [liter-llm (⭐269)](https://github.com/xberg-io/liter-llm) - One API for every LLM: 170+ providers through one client, with a Rust core and native bindings for every major language.
+*   [liter-llm (⭐273)](https://github.com/xberg-io/liter-llm) - One API for every LLM: 170+ providers through one client, with a Rust core and native bindings for every major language.
 
 ## UI and Media
 
@@ -1097,7 +1098,7 @@ A curated list of libraries, tools, and learning resources for JavaScript and Ty
 *   [sotayamashita/awesome-css (⭐5.7k)](https://github.com/awesome-css-group/awesome-css) - A curated contents of amazing CSS
 *   [emijrp/awesome-awesome (⭐3.3k)](https://github.com/emijrp/awesome-awesome) - A curated list of awesome curated lists of many topics.
 *   [bayandin/awesome-awesomeness (⭐34k)](https://github.com/bayandin/awesome-awesomeness) - A curated list of awesome awesomeness
-*   [sindresorhus/awesome (⭐546k)](https://github.com/sindresorhus/awesome) - 😎 Awesome lists about all kinds of interesting topics.
+*   [sindresorhus/awesome (⭐554k)](https://github.com/sindresorhus/awesome) - 😎 Awesome lists about all kinds of interesting topics.
 *   [jnv/list (⭐12k)](https://github.com/jnv/lists) - The definitive list of lists (of lists) curated on GitHub and elsewhere
 *   [gianarb/angularjs (⭐2.4k)](https://github.com/gianarb/awesome-angularjs) **📦 Archived** - A list of awesome AngularJs services, directives, utilities and resources.
 *   [addyosmani/es6-tools (⭐4k)](https://github.com/addyosmani/es6-tools) - An aggregation of tooling for using ES6 today

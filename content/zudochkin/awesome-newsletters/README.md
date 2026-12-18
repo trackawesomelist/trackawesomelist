@@ -6,6 +6,100 @@ A list of amazing Newsletters
 
 [ Daily / [Weekly](/content/zudochkin/awesome-newsletters/week/README.md) / [Overview](/content/zudochkin/awesome-newsletters/readme/README.md) ]
 
+## [Dec 18, 2026](/content/2026/12/18/README.md)
+
+### General Web Development
+
+*   [Preload](https://preload.agencewebperformance.fr/en/). Weekly roundup of what changes for the web: standards, browsers, performance, CMS and frameworks, each item with its primary source and the step to take.
+
+### Ruby / Svelte
+
+*   [RailsRevelry](https://railsrevelry.substack.com/). A publication on Ruby on Rails internals and runtime execution architecture for developers.
+
+### PHP / Svelte
+
+*   [Witaj! Laravel PHP](https://laravel-php-en.witaj.org/). A free daily digest of the Laravel and PHP world: framework releases, ecosystem packages, RFCs and security advisories. Also available in [Polish](https://laravel-php.witaj.org/).
+
+### Python / Svelte
+
+*   [Python Trending Weekly](https://weekly.pythoncat.top). A free weekly newsletter featuring noteworthy articles, tutorials, open-source projects, podcasts, videos, trending topics, and more. It is written in Chinese, but most of the shared links come from the English-speaking world.
+
+### Devops / Svelte
+
+*   [Jobs Brief](https://jobsbrief.eu). Biweekly hand-curated senior cloud, DevOps, SRE, AI-infra jobs, remote in EU.
+*   [DevOps Daily Newsletter](https://devops-daily.com/newsletters). A weekly Monday digest of new DevOps articles, interactive simulators, quizzes and tool comparisons.
+
+### Artificial Intelligence / Machine Learning / Big Data / Svelte
+
+*   [AI Weekly](https://aiweekly.co/). The longest-running independent AI news newsletter, curated since 2015 — the few stories that actually matter, 3x/week, for 44,000+ professionals.
+*   [The Human Loop](https://thehumanloop.nl). A Dutch-language newsletter on AI at work, with a weekly analysis and a hands-on playbook for entrepreneurs and managers.
+*   [AI Pulse](https://aipulsetoday.com/newsletter). A free daily AI brief with the top stories, new models and their prices, AI security news and startup funding. [Archive](https://aipulsetoday.com/archive).
+*   [The Silicon Report](https://www.thesiliconreport.com/newsletter). Semiconductor microarchitecture teardowns, enterprise GPU benchmarks, and Local LLM hardware analysis.
+*   [What's brewing in AI](https://www.whatplugin.ai). A 5-minute weekly email on the AI models, tools and research that matter at work.
+*   [The AI Engineer](https://theaiengineer.substack.com). Weekly deep dives on production AI for AI/ML engineers: agents, inference, GPUs, retrieval and evals.
+*   [Upcurrent](https://upcurrent.dev/). A free daily email at 7am in your time zone with the five fastest-rising AI repos, models and papers, plus optional alerts when an AI model gets cheaper or goes free.
+*   [VibeToolRank Weekly](https://vibetoolrank.com/newsletter/). Weekly hands-on test results for AI coding tools (CLI agents, AI editors, app builders), with scores, timings and free-tier limits measured on the same tasks. [Archive](https://vibetoolrank.com/newsletter/archive/)
+*   [The Plug Weekly](https://theplugweekly.com/). A free Monday email with five MCP servers from the official MCP Registry, scored on maintenance, security hygiene and adoption. [Archive](https://theplugweekly.com/archive/).
+*   [Agentic Weekly](https://theagenticweekly.com/newsletter). A free weekly newsletter on new AI agent and coding tool releases, with an update, try or skip call and a source for each.
+*   [Devtoolwatch](https://www.devtoolwatch.com/). A free weekly email that ranks AI developer tools by new GitHub stars and npm/PyPI download growth, with the source behind every number. [Archive](https://www.devtoolwatch.com/archive).
+*   [Agent Stack Weekly](https://agentstackwatch.com/newsletter/). A free weekly email on AI agents: what shipped, what broke and what got cheaper, with hands-on tests and sourced pricing.
+*   [Agent Cookbook](https://agentcookbook.dev/updates). A free weekly newsletter of real AI agent setups people made money with.
+*   [AnyMesgs (听说了吗)](https://anymesgs.com/newsletter/). A Chinese-language newsletter that explains the week's AI news in plain terms.
+*   [Agentique](https://agentique.ch). A weekly digest of AI news for developers, curated by an LLM pipeline that scores, categorizes and tags articles from 150+ sources.
+*   [Harshith's Newsletter](https://www.harshith.com/newsletter). Practical field notes from real AI consulting, training, workflow, and agent builds.
+*   [AI Morsels](https://aimorsels.com/). The AI tools worth your time, every Thursday: a star pick plus three more tools, three reads, and the week’s big-lab releases, each with a one-line verdict.
+*   [DevAI Semanal](https://devaisemanal.com). A weekly Spanish-language newsletter covering AI developer tools — Claude Code, Cursor, Copilot, MCP servers — curated and written by an automated pipeline using Claude API. [Archive](https://devaisemanal.com).
+
+### Blockchain / Cryptocurrencies / Svelte
+
+*   [Gofun Daily EN](https://gofun-daily-en.beehiiv.com). Three essential Web3 gaming and AI stories, one on-chain data point, and an original take every morning in a five-minute read.
+*   [The Bitcoin Act](https://thebitcoinact.xyz). Twice-weekly newsletter covering Bitcoin law, regulation and policy in the US and internationally.
+
+### Technology in General / Svelte
+
+*   [devdigest](https://devdigest.io). A daily tech and AI news email shaped to your taste: your topics, your language, your days, and every vote changes your next issue. 160+ vetted sources, no ads, no sponsored stories.
+*   [Trace](https://www.yourtrace.online/). The 10 tech and AI stories that matter each morning, picked from 100+ sources and summed up in a few lines each. Free. [Archive](https://www.yourtrace.online/brief).
+
+### Career and growth / Svelte
+
+*   [RoleGig](https://rolegig.com). Weekly job lists by role and region for technical writers, product managers, QA engineers, AI engineers and developers.
+
+### Marketing / Svelte
+
+*   [The Content Engine](https://cbventuresco.substack.com). Free weekly newsletter on AI tools and content systems for solo builders, tested on real projects.
+*   [The Solo Ad Lab Weekly](https://soloadlab.com/newsletter/). A free weekly email for solo marketers and small businesses with new step-by-step playbooks for making ads and social content with AI.
+
+### Business/Finance / Svelte
+
+*   [PainPoint Daily](https://painpointdaily.com/). Free business and startup ideas, each traced to a real problem people posted on Reddit.
+*   [Agents Finance](https://agentsfinance.io/#inicio-newsletter). Weekly real cases of AI agents in accounting, month-end close, treasury and ERPs, each with its source and evidence level.
+*   [Payments Compass](https://payments.compassio.co). Weekly digest of what the major payments companies did: deals, launches, partnerships, regulation and SEC filings, one sourced line each. [Archive](https://payments.compassio.co/archive).
+*   [Proof Report](https://proofofincome.beehiiv.com/subscribe). Weekly checks of AI business revenue claims, each labelled Verified, Claimed or Unverifiable with sources.
+*   [The AI Till](https://theaitill.com/#signup). A free weekday email for UK small businesses and tradespeople: one practical AI tool per issue, what it costs and whether it's worth using. [Archive](https://theaitill.com/issues/).
+*   [RoundSignal](https://getroundsignal.com/). A weekly newsletter listing freshly-funded startups scored for sales-fit, for people who sell services to newly-funded companies.
+
+### Awesome news / Svelte
+
+*   [Actually Relevant](https://actuallyrelevant.news/newsletter). Ten stories that mattered for humanity each week, picked by AI from 90+ news sources worldwide.
+*   [The Gist](https://thegist.online/). AI-curated, human-edited daily digest of markets, energy, AI and geopolitics from a declared classical-liberal standpoint, with a twice-daily companion podcast. Available in English and Italian.
+
+### Security / Svelte
+
+*   [Agent Security Index](https://agentsecurityindex.com/briefing/). A free weekly briefing on AI agent security tools, covering new tools, acquisitions, price changes and new attack techniques.
+*   [ThreatCluster](https://threatcluster.io/digest). Daily cyber threat digest built from clustered reporting across thousands of sources.
+
+### Entrepreneurship / Svelte
+
+*   [Glasp Newsletter](https://read.glasp.co/). A free newsletter with essays, founder interviews and curated reading on AI, productivity, learning and knowledge sharing.
+
+### Software Testing / Svelte
+
+*   [Software Testing Weekly](https://softwaretestingweekly.com/). A free weekly newsletter with the best software testing news, articles, tools and videos, curated for testers and QA engineers. [Archive](https://softwaretestingweekly.com/issues/).
+
+### Miscellaneous / Svelte
+
+*   [Scruteon](https://scruteon.substack.com/). A free newsletter teaching readers how to spot and avoid online scams in simple terms.
+
 ## [Oct 01, 2026](/content/2026/10/01/README.md)
 
 ### Swift / Svelte
@@ -41,10 +135,6 @@ A list of amazing Newsletters
 *   [Adapt or Die](https://adaptordie.io). Independent analysis of AI's impact on commerce — covering agentic commerce, AI infrastructure spending, and digital transformation with long-form, zero-hype takes.
 
 ## [Feb 08, 2026](/content/2026/02/08/README.md)
-
-### General Section / Svelte
-
-*
 
 ### Artificial Intelligence / Machine Learning / Big Data / Svelte
 
@@ -221,10 +311,6 @@ A list of amazing Newsletters
 ### General Web Development
 
 *   [Syntax Snack Pack](https://syntax.fm/snackpack). Bi-weekly web dev newsletter with curated links + news from the [Syntax.fm](https://syntax.fm) podcast.
-
-### Python / Svelte
-
-*   [Python Trending Weekly](https://pythoncat.substack.com). A free weekly newsletter featuring noteworthy articles, tutorials, open-source projects, podcasts, videos, trending topics, and more. It is written in Chinese, but most of the shared links come from the English-speaking world.
 
 ### Security / Svelte
 
@@ -959,7 +1045,7 @@ A list of amazing Newsletters
 
 ### R / Svelte
 
-*   [R Weekly](https://rweekly.org). Weekly updates about R and Data Science. R Weekly is [openly developed on GitHub (⭐824)](https://github.com/rweekly/rweekly.org).
+*   [R Weekly](https://rweekly.org). Weekly updates about R and Data Science. R Weekly is [openly developed on GitHub (⭐831)](https://github.com/rweekly/rweekly.org).
 
 ### Ruby / Svelte
 
@@ -1078,7 +1164,6 @@ A list of amazing Newsletters
 ### Artificial Intelligence / Machine Learning / Big Data / Svelte
 
 *   [Data Elixir](https://dataelixir.com/). A weekly newsletter of the best data science news and resources from around the web. [Archive](https://dataelixir.com/newsletters/).
-*   [Artificial Intelligence Weekly](http://aiweekly.co/). A weekly collection of the best news and resources on Artificial Intelligence and Machine Learning.
 *   [Machine Learnings](http://subscribe.machinelearnings.co/). A weekly roundup of ML & AI news.
 *   [Inside AI](https://inside.com/ai). Weekly newsletter bringing you the latest in Artificial Intelligence, Robotics, and Neurotechnology.
 *   [Import AI](https://twitter.us13.list-manage.com/subscribe?u=67bd06787e84d73db24fb0aa5\&id=6c9d98ff2c). The latest breakthroughs, applications and foul-ups in artificial intelligence. [Archive](https://us13.campaign-archive.com/home/?u=67bd06787e84d73db24fb0aa5\&id=6c9d98ff2c)
@@ -1103,7 +1188,7 @@ A list of amazing Newsletters
 *   [wpMail.me](http://wpmail.me/). A free WordPress Newsletter, once a week, with a round-up of WordPress news and articles. [Archive](http://wpmail.me/newsletters/).
 *   [Handwritten newsletter](http://www.thnkclrly.com/newsletter/). The Think Clearly newsletter gives you little reflection exercises to help you in your daily life. It is created with love and admiration. [Archive](http://www.thnkclrly.com/category/thinking-clearly/).
 *   [Better Dev Link](https://betterdev.link). A weekly newsletter, collects links that aim to improve programming knowledge general. The purpose is not include the links that reader can search instantly from google such as how to do x, y, z but more about problem solving in programming.
-*   [GitHub Trending Repos (⭐3k)](https://github.com/vitalets/github-trending-repos). A special repo allowing to track trending projects in your favorite programming language on GitHub. Updates come as GitHub notifications once a day or a week.
+*   [GitHub Trending Repos (⭐3.1k)](https://github.com/vitalets/github-trending-repos). A special repo allowing to track trending projects in your favorite programming language on GitHub. Updates come as GitHub notifications once a day or a week.
 *   [HN Mail](https://hnmail.io). A customizable weekly newsletter that delivers Hacker News stories based on your interests.
 
 ### Resilience / Svelte

@@ -15,6 +15,11 @@ Collections of awesome neovim plugins.
 ### AI / Diagnostics
 
 *   [MikeClintonAI/zeroshot.nvim (⭐1)](https://github.com/MikeClintonAI/zeroshot.nvim) - Rewrite visual selections in place using 996 tone and style presets (ZeroShot writing lenses) via Telescope, `fzf-lua`, or `vim.ui.select`, with optional local Ollama support.
+*   [folke/sidekick.nvim (⭐2.8k)](https://github.com/folke/sidekick.nvim) - AI sidekick with Copilot Next Edit Suggestions and an integrated terminal for AI CLI tools.
+
+### Programming Languages Support / Markdown and LaTeX
+
+*   [ice345/markdown-table-wrap.nvim (⭐45)](https://github.com/ice345/markdown-table-wrap.nvim) - Render wide Markdown tables with wrapped cells in full-document, inline, or floating views, without rewriting the source.
 
 ## [Dec 14 - Dec 20, 2026](/content/2026/50/README.md)
 
@@ -73,7 +78,7 @@ Collections of awesome neovim plugins.
 
 ### File Explorer / Markdown and LaTeX
 
-*   [987poiuytrewq/direct.nvim (⭐1)](https://github.com/987poiuytrewq/direct.nvim) - Edit directory listings as text, with inline trees, on-disk undo/redo and built-in Git integration.
+*   [987poiuytrewq/direct.nvim (⭐2)](https://github.com/987poiuytrewq/direct.nvim) - Edit directory listings as text, with inline trees, on-disk undo/redo and built-in Git integration.
 
 ### Utility / Cursorline
 
@@ -109,11 +114,11 @@ Collections of awesome neovim plugins.
 ### Colorscheme / Colorscheme Creation
 
 *   [Malick-Tammal/chroma.nvim (⭐93)](https://github.com/Malick-Tammal/chroma.nvim) - Fast, customizable Lua theming engine for Neovim with 99+ base46-compatible colorschemes.
-*   [j4flmao/themeforge\_nvim (⭐3)](https://github.com/j4flmao/themeforge_nvim) - Visual theme workbench to preview, blend, and tune editor colors without editing config files.
+*   [j4flmao/themeforge\_nvim (⭐5)](https://github.com/j4flmao/themeforge_nvim) - Visual theme workbench to preview, blend, and tune editor colors without editing config files.
 
 ### Colorscheme / Colorscheme Switchers
 
-*   [Christian-SC26/rex-theme.nvim (⭐2)](https://github.com/Christian-SC26/rex-theme.nvim) - Two-way colorscheme sync with the Rex terminal on macOS, with separate dark and light themes and every Rex theme available as a colorscheme.
+*   [Christian-SC26/rex-theme.nvim (⭐6)](https://github.com/Christian-SC26/rex-theme.nvim) - Two-way colorscheme sync with the Rex terminal on macOS, with separate dark and light themes and every Rex theme available as a colorscheme.
 
 ### Utility / Cursorline
 
@@ -182,12 +187,12 @@ Collections of awesome neovim plugins.
 
 ### Colorscheme / Markdown and LaTeX
 
-*   [thesimonho/kanagawa-paper (⭐410)](https://github.com/thesimonho/kanagawa-paper) - ***`[TS][LSP][L/D][Lua]`*** Remixed light and dark Kanagawa colourschemes with muted colors.
+*   [thesimonho/kanagawa-paper (⭐412)](https://github.com/thesimonho/kanagawa-paper) - ***`[TS][LSP][L/D][Lua]`*** Remixed light and dark Kanagawa colourschemes with muted colors.
 *   [tiagovla/tokyodark.nvim (⭐618)](https://github.com/tiagovla/tokyodark.nvim) - ***`[TS][LSP][Lua]`*** A clean and customizable dark colorscheme.
 
 ### Note Taking / Cursorline
 
-*   [xheisenbugx/org.nvim (⭐148)](https://github.com/xheisenbugx/org.nvim) - Fully-featured reimplementation of Emacs' `org-mode`.
+*   [xheisenbugx/org.nvim (⭐167)](https://github.com/xheisenbugx/org.nvim) - Fully-featured reimplementation of Emacs' `org-mode`.
 
 ### Utility / Cursorline
 
@@ -244,17 +249,17 @@ Collections of awesome neovim plugins.
 
 ### Programming Languages Support / Diagnostics
 
-*   [dobsontom/dbt-ft.nvim (⭐5)](https://github.com/dobsontom/dbt-ft.nvim) - Jinja-aware filetype for `dbt` models, with Tree-sitter support for highlighting, folding, and indentation.
+*   [dobsontom/dbt-ft.nvim (⭐7)](https://github.com/dobsontom/dbt-ft.nvim) - Jinja-aware filetype for `dbt` models, with Tree-sitter support for highlighting, folding, and indentation.
 
 ### Programming Languages Support / Markdown and LaTeX
 
-*   [sammaji/markdown-preview.nvim (⭐43)](https://github.com/sammaji/markdown-preview.nvim) - Preview Markdown files in your browser with support for math and diagrams, and synchronised scrolling.
+*   [sammaji/markdown-preview.nvim (⭐51)](https://github.com/sammaji/markdown-preview.nvim) - Preview Markdown files in your browser with support for math and diagrams, and synchronised scrolling.
 
 ### Colorscheme / Markdown and LaTeX
 
 *   [heritage-themes/heritage-themes.nvim (⭐4)](https://github.com/heritage-themes/heritage-themes.nvim) - ***`[TS][LSP][L/D][Lua]`*** A collection of 65 colorschemes drawn from the colour traditions of different cultures, with support for `lualine.nvim` and `gitsigns.nvim`.
 *   [RazikSF/lumina-themes (⭐4)](https://github.com/RazikSF/lumina-themes) - ***`[TS][LSP][L/D][Lua]`*** Fourteen colorschemes drawn from scenes, each in light and dark, plus a high-contrast pair.
-*   [kryptamine/gruber-darker-renaissance (⭐15)](https://github.com/kryptamine/gruber-darker-renaissance) - ***`[TS][LSP][Lua]`*** A dark, minimal colorscheme based on Gruber Darker.
+*   [kryptamine/gruber-darker-renaissance (⭐17)](https://github.com/kryptamine/gruber-darker-renaissance) - ***`[TS][LSP][Lua]`*** A dark, minimal colorscheme based on Gruber Darker.
 
 ### Startup / Cursorline
 
@@ -307,7 +312,7 @@ Collections of awesome neovim plugins.
 
 ### Game / Competitive Programming
 
-*   [FrancescoDerme/tuna.nvim (⭐39)](https://github.com/FrancescoDerme/tuna.nvim) - Download problems with Competitive Companion, run testcases in parallel, stress-test against a brute-force reference solution, and submit to online judges.
+*   [FrancescoDerme/tuna.nvim (⭐42)](https://github.com/FrancescoDerme/tuna.nvim) - Download problems with Competitive Companion, run testcases in parallel, stress-test against a brute-force reference solution, and submit to online judges.
 
 ### External Resource / OS-specific
 
@@ -343,7 +348,7 @@ Collections of awesome neovim plugins.
 
 ### Utility / Cursorline
 
-*   [ChrisGVE/docshelf.nvim (⭐6)](https://github.com/ChrisGVE/docshelf.nvim) - Offline API documentation from `devdocs.io`, `Hackage`, `docs.rs`, `pkg.go.dev`, `Sphinx` / `DocC` sites and `Dash` docsets, converted to text for reading and grepping in a buffer, with per-language filtering and automatic updates.
+*   [ChrisGVE/docshelf.nvim (⭐7)](https://github.com/ChrisGVE/docshelf.nvim) - Offline API documentation from `devdocs.io`, `Hackage`, `docs.rs`, `pkg.go.dev`, `Sphinx` / `DocC` sites and `Dash` docsets, converted to text for reading and grepping in a buffer, with per-language filtering and automatic updates.
 
 ### Debugging / CSV Files
 
@@ -448,7 +453,7 @@ Collections of awesome neovim plugins.
 
 ### Code Runner / Quickfix
 
-*   [wurli/jet.nvim (⭐39)](https://github.com/wurli/jet.nvim) - A LSP-enabled, extensible Jupyter client that just works.
+*   [wurli/jet.nvim (⭐41)](https://github.com/wurli/jet.nvim) - A LSP-enabled, extensible Jupyter client that just works.
 
 ### Git / Quickfix
 
@@ -2519,7 +2524,7 @@ Collections of awesome neovim plugins.
 
 ### Terminal Integration / CSV Files
 
-*   [laktak/tome (⭐178)](https://github.com/laktak/tome) - Interactive Script playbooks for your terminal (optionally with Tmux).
+*   [laktak/tome (⭐180)](https://github.com/laktak/tome) - Interactive Script playbooks for your terminal (optionally with Tmux).
 
 ### Editing Support / Scrollbar
 

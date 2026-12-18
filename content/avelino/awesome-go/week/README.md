@@ -20,6 +20,10 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [olympian (⭐15)](https://github.com/ichtrojan/olympian) - Database migration library with a fluent schema builder for PostgreSQL, MySQL and SQLite.
 
+### Messaging
+
+*   [river (⭐6k)](https://github.com/riverqueue/river) - Fast and reliable background jobs on Postgres and SQLite, with transactional enqueueing, scheduling and a web UI.
+
 ### Networking
 
 *   [go-routeros (⭐1)](https://github.com/Cepat-Kilat-Teknologi/go-routeros) - Client for the MikroTik RouterOS REST API and API protocol.
@@ -214,11 +218,11 @@ A curated list of awesome Go frameworks, libraries and software
 
 ### Financial
 
-*   [canary (⭐12)](https://github.com/osauer/canary) - Clean-room client for the Interactive Brokers TWS socket protocol, in pkg/ibkr.
+*   [canary (⭐15)](https://github.com/osauer/canary) - Clean-room client for the Interactive Brokers TWS socket protocol, in pkg/ibkr.
 
 ### Forms
 
-*   [go-form (⭐46)](https://github.com/donseba/go-form) - Render HTML forms from Go structs with struct tags, bind and validate submissions.
+*   [go-form (⭐47)](https://github.com/donseba/go-form) - Render HTML forms from Go structs with struct tags, bind and validate submissions.
 
 ### Messaging
 
@@ -2476,7 +2480,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ### Free e-books / Libraries for creating HTTP middlewares
 
-*   [Build a blockchain from scratch in Go with gRPC (⭐557)](https://github.com/volodymyrprokopyuk/go-blockchain) - The foundational and practical guide for effectively learning and progressively building a blockchain from scratch in Go with gRPC.
+*   [Build a blockchain from scratch in Go with gRPC (⭐555)](https://github.com/volodymyrprokopyuk/go-blockchain) - The foundational and practical guide for effectively learning and progressively building a blockchain from scratch in Go with gRPC.
 
 ### Guided Learning / Libraries for creating HTTP middlewares
 
@@ -3316,10 +3320,6 @@ A curated list of awesome Go frameworks, libraries and software
 ### Error Handling
 
 *   [errors](https://gitlab.com/tozd/go/errors) - Providing errors with a stack trace and optional structured details. Compatible with github.com/pkg/errors API but does not use it internally.
-
-### GUI
-
-*   [Goey](https://bitbucket.org/rj/goey/src/master/) - Cross platform UI toolkit aggregator for Windows / Linux / Mac. GTK, Cocoa, Windows API
 
 ### Serialization
 
@@ -6178,7 +6178,7 @@ A curated list of awesome Go frameworks, libraries and software
 *   [acmetool (⭐2.1k)](https://github.com/hlandau/acme) - ACME (Let's Encrypt) client tool with automatic renewal.
 *   [acra (⭐1.5k)](https://github.com/cossacklabs/acra) - Network encryption proxy to protect database-based applications from data leaks: strong selective encryption, SQL injections prevention, intrusion detection system.
 *   [age (⭐25k)](https://github.com/FiloSottile/age) - A simple, modern and secure encryption tool (and Go library) with small explicit keys, no config options, and UNIX-style composability.
-*   [argon2-hashing (⭐25)](https://github.com/andskur/argon2-hashing) - light wrapper around Go's argon2 package that closely mirrors with Go's standard library Bcrypt and simple-scrypt package.
+*   [argon2-hashing (⭐25)](https://github.com/andskur/argon2-hashing) - Argon2id password hashing with PHC strings, bcrypt migration, pepper support and a CLI.
 *   [BadActor (⭐328)](https://github.com/jaredfolkins/badactor) - In-memory, application-driven jailer built in the spirit of fail2ban.
 *   [Cameradar (⭐5.4k)](https://github.com/Ullaakut/cameradar) - Tool and library to remotely hack RTSP streams from surveillance cameras.
 *   [certificates (⭐38)](https://github.com/mvmaasakkers/certificates) - An opinionated tool for generating tls certificates.

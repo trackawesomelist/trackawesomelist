@@ -6,11 +6,17 @@ A curated list of awesome AutoHotkey libraries, library distributions, scripts, 
 
 [ Daily / [Weekly](/content/ahkscript/awesome-AutoHotkey/week/README.md) / [Overview](/content/ahkscript/awesome-AutoHotkey/readme/README.md) ]
 
+## [Dec 18, 2026](/content/2026/12/18/README.md)
+
+### Others / Web
+
+*   [Context-sensitive help in any editor](https://autohotkey.com/board/topic/94493-) - Add-on for any text editor that provides context-sensitive help by pressing F1.
+
 ## [Oct 15, 2026](/content/2026/10/15/README.md)
 
 ### Filesystem / Web
 
-*   [ALTRun (⭐188)](https://github.com/zhugecaomao/ALTRun) - A lightweight, open-source Alfred-style launcher for Windows. For apps, files (with Everything), web searches, calculations, clipboard history and snippets. Written in AutoHotkey v2.
+*   [ALTRun (⭐505)](https://github.com/zhugecaomao/ALTRun) - A lightweight, open-source Alfred-style launcher for Windows. For apps, files (with Everything), web searches, calculations, clipboard history, and snippets. Written in AutoHotkey v2.
 
 ### Typing / Web
 
@@ -20,7 +26,7 @@ A curated list of awesome AutoHotkey libraries, library distributions, scripts, 
 
 ### Clipboard
 
-*   [WinClip (⭐35)](https://github.com/TheArkive/WinClip_ahk2) - by Deo - WinClip is a clipboard manipulation class extending AutoHotkey's clipboard capabilities including support for RTF, HTML and images. Forum thread: [link](https://autohotkey.com/board/topic/74670-class-winclip-direct-clipboard-manipulations/).
+*   [WinClip (⭐34)](https://github.com/TheArkive/WinClip_ahk2) - by Deo - WinClip is a clipboard manipulation class extending AutoHotkey's clipboard capabilities, including support for RTF, HTML, and images. Forum thread: [link](https://autohotkey.com/board/topic/74670-class-winclip-direct-clipboard-manipulations/).
 
 ### Filesystem / Web
 
@@ -39,7 +45,7 @@ A curated list of awesome AutoHotkey libraries, library distributions, scripts, 
 
 ### Typing / Web
 
-*   [Layout Switch (⭐2)](https://github.com/shokurov/ahk-layout-switch) - Shows the keyboard-layout code (EN, DE, …) in a badge right under the text caret on every layout change, like macOS' input source indicator, and cycles through a chosen list of languages with a macOS-style hotkey. Works over Win+S and the Start menu, follows the system accent colour, per-monitor DPI aware.
+*   [Layout Switch (⭐4)](https://github.com/shokurov/ahk-layout-switch) - Shows the keyboard-layout code (EN, DE, …) in a badge right under the text caret on every layout change, like macOS' input source indicator, and cycles through a chosen list of languages with a macOS-style hotkey. Works over Win+S and the Start menu, follows the system accent colour, per-monitor DPI aware.
 
 ## [Sep 04, 2022](/content/2022/09/04/README.md)
 
@@ -56,25 +62,25 @@ A curated list of awesome AutoHotkey libraries, library distributions, scripts, 
 
 ### Networking / Web
 
-*   [Rufaydium WebDriver (⭐31)](https://github.com/Xeo786/Rufaydium-Webdriver) - by Xeo786 - Webdriver Library to support any Chromium based browser only requiring webdriver (no selenium/websocket) - Forum [link](https://www.autohotkey.com/boards/viewtopic.php?f=6\&p=457302)
+*   [Rufaydium WebDriver (⭐31)](https://github.com/Xeo786/Rufaydium-Webdriver) - by Xeo786 - WebDriver library to support any Chromium-based browser, only requiring WebDriver (no selenium/websocket) - Forum [link](https://www.autohotkey.com/boards/viewtopic.php?f=6\&p=457302)
 
 ## [Nov 09, 2021](/content/2021/11/09/README.md)
 
 ### Websites / Web
 
-*   [autohotkey.com/foundation](https://autohotkey.com/foundation) - Official webpage of [AutoHotkey Foundation LLC](https://autohotkey.com/foundation/), a non-profit LLC (Limited Liability Company) founded for this software. Certificate of Organization (pdf) [link](https://autohotkey.com/certificate_of_organization.pdf).
+*   [autohotkey.com/foundation](https://autohotkey.com/foundation) - Official webpage of [AutoHotkey Foundation LLC](https://autohotkey.com/foundation/), a non-profit LLC (Limited Liability Company) founded for this software. Certificate of Organization (PDF) [link](https://autohotkey.com/certificate_of_organization.pdf).
 
 ## [Nov 08, 2021](/content/2021/11/08/README.md)
 
 ### Filesystem / Web
 
-*   [QuickAccessPopup (⭐7)](https://github.com/JnLlnd/QuickAccessPopup) - Multi purpose launcher and file switcher. Website [link](https://www.quickaccesspopup.com/).
+*   [QuickAccessPopup (⭐9)](https://github.com/JnLlnd/QuickAccessPopup) - Multi-purpose launcher and file switcher. Website [link](https://www.quickaccesspopup.com/).
 
 ## [Oct 05, 2021](/content/2021/10/05/README.md)
 
 ### Graphics
 
-*   [ImagePut (⭐233)](https://github.com/iseahound/ImagePut) - by iseahound - Image library for converting to files, streams, windows, base64, urls, cursors, screen coordinates, clipboard, pointers, handles, and more. Supports AutoHotkey v1 and v2. - Forum thread: [link](https://www.autohotkey.com/boards/viewtopic.php?f=6\&t=76301\&p=330615)
+*   [ImagePut (⭐233)](https://github.com/iseahound/ImagePut) - by iseahound - Image library for converting to files, streams, windows, base64, URLs, cursors, screen coordinates, clipboard, pointers, handles, and more. Supports AutoHotkey v1 and v2. - Forum thread: [link](https://www.autohotkey.com/boards/viewtopic.php?f=6\&t=76301\&p=330615)
 
 ## [Sep 02, 2021](/content/2021/09/02/README.md)
 
@@ -86,13 +92,13 @@ A curated list of awesome AutoHotkey libraries, library distributions, scripts, 
 
 ### Typing / Web
 
-*   [Static Hands (⭐77)](https://github.com/almogtavor/static-hands) - Super useful shortcuts with the CapsLock key that spare the need to move hands while typing. Super simple. No learning curve.
+*   [Static Hands (⭐78)](https://github.com/almogtavor/static-hands) - Super useful shortcuts with the CapsLock key that spare the need to move hands while typing. Super simple. No learning curve.
 
 ## [Aug 07, 2021](/content/2021/08/07/README.md)
 
 ### Typing / Web
 
-*   [DateHotkey (⭐23)](https://github.com/tiuub/DateHotkey) - Hotkey to easily receive current, past or upcomming date strings. Forum thread: [link](https://www.autohotkey.com/boards/viewtopic.php?f=6\&t=89929)
+*   [DateHotkey (⭐23)](https://github.com/tiuub/DateHotkey) - Hotkey to easily receive current, past, or upcoming date strings. Forum thread: [link](https://www.autohotkey.com/boards/viewtopic.php?f=6\&t=89929)
 
 ## [Jun 17, 2021](/content/2021/06/17/README.md)
 
@@ -121,11 +127,11 @@ A curated list of awesome AutoHotkey libraries, library distributions, scripts, 
 
 ### GUI / Web
 
-*   [Neutron (⭐242)](https://github.com/G33kDude/Neutron.ahk/) - by G33kDude - Set of tools for build HTML-based user interfaces with AutoHotkey. Forum thread: [link](https://www.autohotkey.com/boards/viewtopic.php?f=6\&t=76865)
+*   [Neutron (⭐245)](https://github.com/G33kDude/Neutron.ahk/) - by G33kDude - Set of tools for building HTML-based user interfaces with AutoHotkey. Forum thread: [link](https://www.autohotkey.com/boards/viewtopic.php?f=6\&t=76865)
 
 ### Networking / Web
 
-*   [Chrome.ahk (⭐393)](https://github.com/G33kDude/Chrome.ahk) - by G33kDude - Automate Google Chrome using native AutoHotkey - Forum [link](https://www.autohotkey.com/boards/viewtopic.php?t=42890)
+*   [Chrome.ahk (⭐394)](https://github.com/G33kDude/Chrome.ahk) - by G33kDude - Automate Google Chrome using native AutoHotkey - Forum [link](https://www.autohotkey.com/boards/viewtopic.php?t=42890)
 *   [FTP (⭐7)](https://github.com/jNizM/Class_FTP) - by jNizM - AutoHotkey wrapper for FTP Sessions (Class) - Forum [link](https://www.autohotkey.com/boards/viewtopic.php?f=6\&t=79142\&p=344445#p344445)
 
 ## [Apr 04, 2020](/content/2020/04/04/README.md)
@@ -148,7 +154,7 @@ A curated list of awesome AutoHotkey libraries, library distributions, scripts, 
 
 ### Memory / Web
 
-*   [classMemory (⭐70)](https://github.com/Kalamity/classMemory) - by RHCP (Kalamity) - An AHK memory reading/writing class with pattern scans. Forum thread: [link](https://www.autohotkey.com/boards/viewtopic.php?t=1177)
+*   [classMemory (⭐71)](https://github.com/Kalamity/classMemory) - by RHCP (Kalamity) - An AHK memory reading/writing class with pattern scans. Forum thread: [link](https://www.autohotkey.com/boards/viewtopic.php?t=1177)
 
 ## [Dec 13, 2018](/content/2018/12/13/README.md)
 
@@ -163,7 +169,7 @@ A curated list of awesome AutoHotkey libraries, library distributions, scripts, 
 
 ### Database
 
-*   [Leya - MySQL API (⭐18)](https://github.com/kevgk/Leya) - by kevgk - Work with MySQL databases in autohotkey, without exposing server credentials to the client.
+*   [Leya - MySQL API (⭐19)](https://github.com/kevgk/Leya) - by kevgk - Work with MySQL databases in AutoHotkey, without exposing server credentials to the client.
 
 ## [Nov 03, 2018](/content/2018/11/03/README.md)
 
@@ -175,7 +181,7 @@ A curated list of awesome AutoHotkey libraries, library distributions, scripts, 
 
 ### Clipboard / Web
 
-*   [CL3 (⭐101)](https://github.com/hi5/CL3) - A clipboard manager (text only) with plugins (Search, predefined Slots, ClipChain, FIFO, Editor and more). Forum thread [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=814).
+*   [CL3 (⭐102)](https://github.com/hi5/CL3) - A clipboard manager (text only) with plugins (Search, predefined Slots, ClipChain, FIFO, Editor and more). Forum thread [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=814).
 
 ## [Sep 28, 2018](/content/2018/09/28/README.md)
 
@@ -183,8 +189,8 @@ A curated list of awesome AutoHotkey libraries, library distributions, scripts, 
 
 *   [AHK\_ctable (⭐10)](https://github.com/hoppfrosch/AHK_cTable) - by hoppfrosch - Library to handle strings in tabular format - Forum thread: [link](https://autohotkey.com/board/topic/61256-object-table/page-2#entry467816).
 *   [CSV (⭐59)](https://github.com/hi5/CSV) - by trueski/kdoske - Library to work with CSV files and Listview functions. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=34853).
-*   [List manipulation functions](http://www.hars.us/SW/List.ahk) - by Laszlo - Function library to manipulate comma delimited lists. Forum thread: [link](https://autohotkey.com/board/topic/3020-list-manipulation-functions/).
-*   [ObjCSV (⭐32)](https://github.com/JnLlnd/ObjCSV/) - by JnLlnd - Library to load/save CSV files to Objects and  and Listview functions. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=41).
+*   [List manipulation functions](http://www.hars.us/SW/List.ahk) - by Laszlo - Function library to manipulate comma-delimited lists. Forum thread: [link](https://autohotkey.com/board/topic/3020-list-manipulation-functions/).
+*   [ObjCSV (⭐32)](https://github.com/JnLlnd/ObjCSV/) - by JnLlnd - Library to load/save CSV files to Objects and ListView functions. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=41).
 *   [Table (⭐5)](https://github.com/Jim-VxE/AHK-Lib-Table) - by VxE - Library to manipulate strings in tabular (TSV) format  and Listview functions. Forum thread: [link](https://autohotkey.com/board/topic/61540-lib-string-based-table-manipulation-v028/).
 *   [XA (⭐14)](https://github.com/hi5/XA) - by trueski/hi5 - Serialize/deserialize array to/from XML. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=34849).
 
@@ -198,20 +204,20 @@ A curated list of awesome AutoHotkey libraries, library distributions, scripts, 
 
 ### Typing / Web
 
-*   [KeyPress OSD (⭐416)](https://github.com/marius-sucan/KeyPress-OSD) - On-Screen Display which displays every key or mouse button press at a clearly visible text size. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=225)
+*   [KeyPress OSD (⭐420)](https://github.com/marius-sucan/KeyPress-OSD) - On-Screen Display which displays every key or mouse button press at a clearly visible text size. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=225)
 
 ## [May 19, 2018](/content/2018/05/19/README.md)
 
 ### Plotting (graphs, bars, charts and etc) / Web
 
-*   [SVGraph (⭐10)](https://github.com/CapnOdin/SVGraph) - by CapnOdin - SVGraph bringing graphing and charting to AutoHotkey. Forum [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=23892)
-*   [gdiChartLib (⭐12)](https://github.com/nnnik/gdiChartLib) - by nnnik - a gdip chart lib for autohotkey. Forum [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=31533)
+*   [SVGraph (⭐10)](https://github.com/CapnOdin/SVGraph) - by CapnOdin - SVGraph brings graphing and charting to AutoHotkey. Forum [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=23892)
+*   [gdiChartLib (⭐12)](https://github.com/nnnik/gdiChartLib) - by nnnik - a gdip chart lib for AutoHotkey. Forum [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=31533)
 
 ## [May 16, 2018](/content/2018/05/16/README.md)
 
 ### Window Management / Web
 
-*   [Automatic Window Manager](https://autohotkey.com/boards/viewtopic.php?f=6\&t=17907) - Save and restore last window position for each process. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=17907)
+*   [Automatic Window Manager](https://autohotkey.com/boards/viewtopic.php?f=6\&t=17907) - Save and restore the last window position for each process. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=17907)
 
 ## [Apr 30, 2018](/content/2018/04/30/README.md)
 
@@ -231,7 +237,7 @@ A curated list of awesome AutoHotkey libraries, library distributions, scripts, 
 
 ### Others / Web
 
-*   [WinSpy](https://autohotkey.com/boards/viewtopic.php?f=6\&t=28220) - by Alguimist - Useful window spy / information tool written in AHK.
+*   [WinSpy](https://autohotkey.com/boards/viewtopic.php?f=6\&t=28220) - by Alguimist - Useful window spy/information tool written in AHK.
 
 ## [Jul 31, 2017](/content/2017/07/31/README.md)
 
@@ -243,8 +249,8 @@ A curated list of awesome AutoHotkey libraries, library distributions, scripts, 
 
 ### Networking / Web
 
-*   [Socket.ahk (⭐72)](https://github.com/G33kDude/Socket.ahk) - by GeekDude - Socket library based on Bentschi's - Forum [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=35120)
-*   [WebSocket.ahk (⭐87)](https://github.com/G33kDude/WebSocket.ahk) - by GeekDude - Class based WebSocket library - Forum [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=35117)
+*   [Socket.ahk (⭐73)](https://github.com/G33kDude/Socket.ahk) - by GeekDude - Socket library based on Bentschi's - Forum [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=35120)
+*   [WebSocket.ahk (⭐87)](https://github.com/G33kDude/WebSocket.ahk) - by GeekDude - Class-based WebSocket library - Forum [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=35117)
 
 ## [Apr 20, 2017](/content/2017/04/20/README.md)
 
@@ -275,7 +281,7 @@ A curated list of awesome AutoHotkey libraries, library distributions, scripts, 
 
 ### Joystick / Web
 
-*   [JoystickWrapper](https://autohotkey.com/boards/viewtopic.php?f=19\&t=28889) - by evilC - Full event-based, 8 axis, 128 button, 4 POV joystick reading (C# DLL, Uses Lexikos' CLR).
+*   [JoystickWrapper](https://autohotkey.com/boards/viewtopic.php?f=19\&t=28889) - by evilC - Full event-based, 8 axis, 128 button, 4 POV joystick reading (C# DLL, uses Lexikos' CLR).
 
 ## [Feb 20, 2017](/content/2017/02/20/README.md)
 
@@ -321,7 +327,7 @@ A curated list of awesome AutoHotkey libraries, library distributions, scripts, 
 
 ### Maths / Web
 
-*   [Unit Converter](https://autohotkey.com/board/topic/39359-unit-converter/) - unit converter that has most common English and scientific units and most common quantities from length to density to thermal conductivity. Also includes a section for physical and mathematic constants.
+*   [Unit Converter](https://autohotkey.com/board/topic/39359-unit-converter/) - unit converter that has most common English and scientific units and most common quantities from length to density to thermal conductivity. Also includes a section for physical and mathematical constants.
 
 ### Others / Web
 
@@ -343,7 +349,7 @@ A curated list of awesome AutoHotkey libraries, library distributions, scripts, 
 
 ### (Use in) other programming languages / Web
 
-*   [AutoHotkey.dll](https://hotkeyit.github.io/v2/docs/AutoHotkeyDll.htm) - Part of the [AutoHotkey\_H](#autohotkey_h) distribution. Load the autohotkey.dll from your other language, and pass normal AHK code to the dll file for execution. See here for a list of the [exported functions](https://hotkeyit.github.io/v2/docs/AHKH_Features.htm). Some older links: [python example](https://autohotkey.com/board/topic/56938-simple-python-intergration-example/), [c/c++ example](https://autohotkey.com/board/topic/39588-autohotkeydll/page-10#entry321945), [forum link](https://autohotkey.com/board/topic/39588-autohotkeydll/)
+*   [AutoHotkey.dll](https://hotkeyit.github.io/v2/docs/AutoHotkeyDll.htm) - Part of the [AutoHotkey\_H](#autohotkey_h) distribution. Load the autohotkey.dll from your other language, and pass normal AHK code to the DLL file for execution. See here for a list of the [exported functions](https://hotkeyit.github.io/v2/docs/AHKH_Features.htm). Some older links: [python example](https://autohotkey.com/board/topic/56938-simple-python-intergration-example/), [c/c++ example](https://autohotkey.com/board/topic/39588-autohotkeydll/page-10#entry321945), [forum link](https://autohotkey.com/board/topic/39588-autohotkeydll/)
 
 ## [Jun 13, 2016](/content/2016/06/13/README.md)
 
@@ -356,7 +362,7 @@ A curated list of awesome AutoHotkey libraries, library distributions, scripts, 
 ### GUI / Custom Controls
 
 *   [Rebar (⭐16)](https://github.com/Pulover/Class_Rebar) - by Pulover - AHK class for AutoHotkey Rebar custom controls. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=139)
-*   [Toolbar (⭐39)](https://github.com/Pulover/Class_Toolbar) - by Pulover - AHK Class for AutoHotkey Toolbar custom controls. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=138)
+*   [Toolbar (⭐40)](https://github.com/Pulover/Class_Toolbar) - by Pulover - AHK Class for AutoHotkey Toolbar custom controls. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=138)
 
 ### GUI / ListView
 
@@ -364,7 +370,7 @@ A curated list of awesome AutoHotkey libraries, library distributions, scripts, 
 
 ### Maths / Web
 
-*   [Eval (⭐31)](https://github.com/pulover/eval) - by Pulover - Evaluate expressions in strings. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=13565)
+*   [Eval (⭐30)](https://github.com/pulover/eval) - by Pulover - Evaluate expressions in strings. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=13565)
 
 ### Networking / Web
 
@@ -384,7 +390,7 @@ A curated list of awesome AutoHotkey libraries, library distributions, scripts, 
 
 ### Window Management / Web
 
-*   [WindowPadX (⭐232)](https://github.com/hoppfrosch/WindowPadX) - tool which provides some useful functionality within multi monitor environments. *WindowPadX is an enhancement of WindowPad, originally released by Lexikos, see original forum thread: [link](https://autohotkey.com/board/topic/19990-windowpad-window-moving-tool/)*
+*   [WindowPadX (⭐231)](https://github.com/hoppfrosch/WindowPadX) - tool which provides some useful functionality within multi-monitor environments. *WindowPadX is an enhancement of WindowPad, originally released by Lexikos, see the original forum thread: [link](https://autohotkey.com/board/topic/19990-windowpad-window-moving-tool/)*
 
 ## [Apr 05, 2016](/content/2016/04/05/README.md)
 
@@ -400,7 +406,7 @@ A curated list of awesome AutoHotkey libraries, library distributions, scripts, 
 
 ### Filesystem / Web
 
-*   [Belvedere (⭐171)](https://github.com/adampash/belvedere) - sets up rules for taking actions on files (move, copy, delete, etc) based on the name of a file, its extension, size, age, and more. More info [link](http://lifehacker.com/341950/belvedere-automates-your-self-cleaning-pc).
+*   [Belvedere (⭐172)](https://github.com/adampash/belvedere) - sets up rules for taking actions on files (move, copy, delete, etc.) based on the name of a file, its extension, size, age, and more. More info [link](http://lifehacker.com/341950/belvedere-automates-your-self-cleaning-pc).
 
 ### Window Management / Web
 
@@ -421,8 +427,8 @@ A curated list of awesome AutoHotkey libraries, library distributions, scripts, 
 
 ### Console
 
-*   [AHKonsole (⭐33)](https://github.com/G33kDude/Console) - by G33kdude - Class based AutoHotkey library for console support. This library enables you to create an object representing a console to interact with, as well as multiple console buffer objects to facilitate in double buffering. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=4955).
-*   [LibCon (⭐61)](https://github.com/joedf/LibCon.ahk) - by joedf - AutoHotkey Library For Console Support. This library enables you to write console applications and interact with other console instances. Basically, this library facilitates anything that has to do with writing and interacting with consoles. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?t=17).
+*   [AHKonsole (⭐33)](https://github.com/G33kDude/Console) - by G33kdude - Class based AutoHotkey library for console support. This library enables you to create an object representing a console to interact with, as well as multiple console buffer objects to facilitate double buffering. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=4955).
+*   [LibCon (⭐62)](https://github.com/joedf/LibCon.ahk) - by joedf - AutoHotkey Library For Console Support. This library enables you to write console applications and interact with other console instances. Basically, this library facilitates anything that has to do with writing and interacting with consoles. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?t=17).
 
 ### Data format
 
@@ -432,8 +438,8 @@ A curated list of awesome AutoHotkey libraries, library distributions, scripts, 
 
 ### Database
 
-*   [ahkDBA (⭐50)](https://github.com/IsNull/ahkDBA) - by IsNull - An OOP-SQL database access framework. Forum thread: [link](https://autohotkey.com/board/topic/71179).
-*   [Class\_SQLiteDB (⭐110)](https://github.com/AHK-just-me/Class_SQLiteDB) - by just Me - AHK SQLite API wrapper class. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?t=1064).
+*   [ahkDBA (⭐51)](https://github.com/IsNull/ahkDBA) - by IsNull - An OOP-SQL database access framework. Forum thread: [link](https://autohotkey.com/board/topic/71179).
+*   [Class\_SQLiteDB (⭐109)](https://github.com/AHK-just-me/Class_SQLiteDB) - by just Me - AHK SQLite API wrapper class. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?t=1064).
 
 ### Filesystem
 
@@ -441,8 +447,8 @@ A curated list of awesome AutoHotkey libraries, library distributions, scripts, 
 
 ### Graphics
 
-*   [GDIp (⭐158)](https://github.com/tariqporter/Gdip/) - by tic - Full featured library that helps in interaction with Microsoft's gdiplus.dll - Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=6517).
-*   [GDIp\_ImageSearch](https://autohotkey.com/board/topic/71100-) - by tic - Library using gdiplus.dll for searching image instances on the screen. See the end of that thread for MasterFocus' improved version, or see his [GitHub repo here (⭐213)](https://github.com/MasterFocus/AutoHotkey/tree/master/Functions/Gdip_ImageSearch)
+*   [GDIp (⭐159)](https://github.com/tariqporter/Gdip/) - by tic - Full-featured library that helps in interaction with Microsoft's gdiplus.dll - Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=6517).
+*   [GDIp\_ImageSearch](https://autohotkey.com/board/topic/71100-) - by tic - Library using gdiplus.dll for searching image instances on the screen. See the end of that thread for MasterFocus' improved version, or see his [GitHub repo here (⭐212)](https://github.com/MasterFocus/AutoHotkey/tree/master/Functions/Gdip_ImageSearch)
 *   [Simple GDI class](https://autohotkey.com/boards/viewtopic.php?f=6\&t=5820) - by GeekDude - A class aiming to make using low-level GDI functions simple.
 
 ### GUI / General
@@ -453,7 +459,7 @@ A curated list of awesome AutoHotkey libraries, library distributions, scripts, 
 
 ### GUI / ListView
 
-*   [LV\_Colors (⭐30)](https://github.com/AHK-just-me/Class_LV_Colors/) - by just Me - Individual background and/or text colours for a GUI ListView's cells or rows. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=1081)
+*   [LV\_Colors (⭐30)](https://github.com/AHK-just-me/Class_LV_Colors/) - by just Me - Individual background and/or text colors for a GUI ListView's cells or rows. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=1081)
 *   [LV\_EX (⭐16)](https://github.com/AHK-just-me/LV_EX) - by just me - Some additional functions for AHK GUI ListView controls. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=1256)
 
 ### GUI / Menu
@@ -472,18 +478,18 @@ A curated list of awesome AutoHotkey libraries, library distributions, scripts, 
 
 ### Maths / Web
 
-*   [Scientific Maths](https://autohotkey.com/board/topic/93516-) - by Avi - Library facilitating high precision mathematics.
+*   [Scientific Maths](https://autohotkey.com/board/topic/93516-) - by Avi - Library facilitating high-precision mathematics.
 *   [Monster](https://autohotkey.com/board/topic/15675-monster-evaluate-math-expressions-in-strings/) - evaluate math expressions in strings (calculator).
 
 ### Networking / Web
 
 *   [AHKhttp (⭐86)](https://github.com/Skiouros/AHKhttp) - Basic HTTP Server. Forum [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=4890)
-*   [AHKsock (⭐84)](https://github.com/jleb/AHKsock) - by TheGood - Function based sockets library. Supports TCP. Forum [link](https://autohotkey.com/board/topic/53827-ahksock-a-simple-ahk-implementation-of-winsock-tcpip/)
+*   [AHKsock (⭐84)](https://github.com/jleb/AHKsock) - by TheGood - Function-based sockets library. Supports TCP. Forum [link](https://autohotkey.com/board/topic/53827-ahksock-a-simple-ahk-implementation-of-winsock-tcpip/)
 
 ### Plotting (graphs, bars, charts and etc) / Web
 
-*   [Excel Charts](https://autohotkey.com/board/topic/88438-excel-charts/) - by Xx7 - Library for creating a graph in Excel, save the graph as an image and display it in a GUI.
-*   [XGraph](https://autohotkey.com/boards/viewtopic.php?t=3492) - by SKAN - Function library for graphically plotting real time data.
+*   [Excel Charts](https://autohotkey.com/board/topic/88438-excel-charts/) - by Xx7 - Library for creating a graph in Excel, saving the graph as an image, and displaying it in a GUI.
+*   [XGraph](https://autohotkey.com/boards/viewtopic.php?t=3492) - by SKAN - Function library for graphically plotting real-time data.
 
 ### System / Web
 
@@ -496,7 +502,7 @@ A curated list of awesome AutoHotkey libraries, library distributions, scripts, 
 
 ### Clipboard / Web
 
-*   [Clipjump](http://clipjump.sourceforge.net/) - is a Multiple-Clipboard management utility for Windows. Source code: [GitHub (⭐396)](https://github.com/aviaryan/Clipjump). Forum threads: [link 1](https://autohotkey.com/boards/viewtopic.php?f=6\&t=401), [link 2](https://autohotkey.com/board/topic/91488-clipjump-the-ultimate-clipboard-manager-updated-0708/).
+*   [Clipjump](http://clipjump.sourceforge.net/) - is a Multiple-Clipboard management utility for Windows. Source code: [GitHub (⭐397)](https://github.com/aviaryan/Clipjump). Forum threads: [link 1](https://autohotkey.com/boards/viewtopic.php?f=6\&t=401), [link 2](https://autohotkey.com/board/topic/91488-clipjump-the-ultimate-clipboard-manager-updated-0708/).
 
 ### Graphics / Web
 
@@ -509,15 +515,15 @@ A curated list of awesome AutoHotkey libraries, library distributions, scripts, 
 
 ### Mouse / Web
 
-*   [EitherMouse](http://www.EitherMouse.com) - Multiple mice, individual settings, auto swap mouse buttons on second mouse. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=3648).
+*   [EitherMouse](http://www.EitherMouse.com) - Multiple mice, individual settings, auto-swap mouse buttons on second mouse. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=3648).
 
 ### Typing / Web
 
-*   [AutoComplete (⭐219)](https://github.com/Uberi/Autocomplete) - Suggests and completes words as you type. Forum thread: [link](https://autohotkey.com/board/topic/60998-autocomplete/).
+*   [AutoComplete (⭐220)](https://github.com/Uberi/Autocomplete) - Suggests and completes words as you type. Forum thread: [link](https://autohotkey.com/board/topic/60998-autocomplete/).
 *   [Half-QWERTY](https://autohotkey.com/board/topic/1257-half-qwerty-one-handed-typing/page-6#entry216183) - One-handed Typing. Using the space bar as a modifier, the user can generate the characters of either side of a full-sized keyboard using only one hand. More information via Forum thread: [link](https://autohotkey.com/board/topic/1257-half-qwerty-one-handed-typing/)
 *   [Portable Keyboard Layout](http://pkl.sourceforge.net/) - helps people to learn better, more efficient keyboard layouts such as Dvorak, Colemak or Asset. Forum thread: [link](https://autohotkey.com/board/topic/25991-portable-keyboard-layout/).
 *   [Thumbscript](https://autohotkey.com/board/topic/27198-beta-thumbscript-ahk/) - Allows you to type using the number pad, with only 2 number presses for every letter. Documentation: [link](http://thumbscript.com/howitworks.html)
-*   [TypingAid (⭐160)](https://github.com/ManiacDC/TypingAid/releases) - Suggests and completes words as you type. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=5644) GitHub [link (⭐160)](https://github.com/ManiacDC/TypingAid).
+*   [TypingAid (⭐163)](https://github.com/ManiacDC/TypingAid/releases) - Suggests and completes words as you type. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=5644) GitHub [link (⭐163)](https://github.com/ManiacDC/TypingAid).
 
 ### Window Management / Web
 
@@ -535,12 +541,12 @@ A curated list of awesome AutoHotkey libraries, library distributions, scripts, 
 
 ### Decompilers / Web
 
-*   [AutoHotkey decompiler - classic](https://autohotkey.com/docs/Scripts.htm#exe2ahk) - for AHK 1.0 does not work with password or /nodecompile protected files.
+*   [AutoHotkey decompiler - classic](https://autohotkey.com/docs/Scripts.htm#exe2ahk) - for AHK 1.0 does not work with password- or /nodecompile protected files.
 
 ### Integrated Development Environment / Web
 
 *   [AHK Studio](https://autohotkey.com/boards/viewtopic.php?f=6\&t=300) - SciLexer.dll based IDE for AutoHotkey.
-*   [AutoHotFlow](https://www.dropbox.com/s/99cwiqpzlx4mtuz/AutoHotFlow%20Installation.exe?dl=1) - Draw your applications. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=6399). GitHub [link (⭐74)](https://github.com/bichlepa/AutoHotFlow).
+*   [AutoHotFlow](https://www.dropbox.com/s/99cwiqpzlx4mtuz/AutoHotFlow%20Installation.exe?dl=1) - Draw your applications. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=6399). GitHub [link (⭐75)](https://github.com/bichlepa/AutoHotFlow).
 *   [DRAKON Editor](https://autohotkey.com/boards/viewtopic.php?f=6\&t=3108) - Visual programming (with DRAKON diagrams) for AutoHotkey.
 *   [Notepad++ for AutoHotkey](https://autohotkey.com/boards/viewtopic.php?f=7\&t=50) - Setup for popular code editor Notepad++ for AutoHotkey.
 
@@ -550,7 +556,7 @@ A curated list of awesome AutoHotkey libraries, library distributions, scripts, 
 
 ### Script Recorders and Writers / Web
 
-*   [Pulover’s Macro Creator](http://www.macrocreator.com/) - a Free Automation Tool and Script Generator. Recommended for beginners. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=143). GitHub [link (⭐2k)](https://github.com/Pulover/PuloversMacroCreator).
+*   [Pulover’s Macro Creator](http://www.macrocreator.com/) - a Free Automation Tool and Script Generator. Recommended for beginners. Forum thread: [link](https://autohotkey.com/boards/viewtopic.php?f=6\&t=143). GitHub [link (⭐2.1k)](https://github.com/Pulover/PuloversMacroCreator).
 
 ### Web Syntax Highlighters / Web
 
@@ -559,7 +565,6 @@ A curated list of awesome AutoHotkey libraries, library distributions, scripts, 
 ### Others / Web
 
 *   [GoTo](https://autohotkey.com/board/topic/95009-) - Addon for any text editor that helps you jump to labels, hotkeys, hotstrings and functions in the active file.
-*   [Context sensitive help in any editor](https://autohotkey.com/board/topic/94493-) - Addon for any text editor that provides context sensitive help by pressing F1.
 *   [CodeQuickTester](https://autohotkey.com/boards/viewtopic.php?f=6\&t=6113) - by GeekDude - A lightweight dynamic code tester.
 
 ### (Use in) other programming languages / Web
@@ -580,7 +585,7 @@ A curated list of awesome AutoHotkey libraries, library distributions, scripts, 
 
 ### Documentation / Web
 
-*   [Official documentation](https://autohotkey.com/docs/AutoHotkey.htm) - Official uptodate AutoHotkey documentation. GitHub [link (⭐496)](https://github.com/Lexikos/AutoHotkey_L-Docs).
+*   [Official documentation](https://autohotkey.com/docs/AutoHotkey.htm) - Official uptodate AutoHotkey documentation. GitHub [link (⭐506)](https://github.com/Lexikos/AutoHotkey_L-Docs).
 
 ### Books / Web
 
@@ -610,7 +615,7 @@ A curated list of awesome AutoHotkey libraries, library distributions, scripts, 
 
 ### Mouse / Web
 
-*   [MouseGestureL](http://www.vector.co.jp/download/file/winnt/util/fh633547.html) - Control applications by mouse gestures. Gestures and actions can be defined via customizable interface. Documentation in English and Japanese - Japanese Homepage [link](http://hp.vector.co.jp/authors/VA018351/mglahk.html)
+*   [MouseGestureL](http://www.vector.co.jp/download/file/winnt/util/fh633547.html) - Control applications by mouse gestures. Gestures and actions can be defined via a customizable interface. Documentation in English and Japanese - Japanese Homepage [link](http://hp.vector.co.jp/authors/VA018351/mglahk.html)
 
 ## [Aug 27, 2015](/content/2015/08/27/README.md)
 
@@ -629,13 +634,13 @@ A curated list of awesome AutoHotkey libraries, library distributions, scripts, 
 
 ### Interpreter / Web
 
-*   [IronAHK (⭐415)](https://github.com/polyethene/IronAHK) - Cross platform .NET rewrite - *unfinished*.
+*   [IronAHK (⭐414)](https://github.com/polyethene/IronAHK) - Cross platform .NET rewrite - *unfinished*.
 
 ## [Feb 28, 2015](/content/2015/02/28/README.md)
 
 ### Integrated Development Environment / Web
 
-*   [SublimeAutoHotkey (⭐212)](https://github.com/ahkscript/SublimeAutoHotkey) - AutoHotkey AHK language package for SublimeText including syntax highlighting, comments toggling, auto-completions, build system definitions, commands for ahkrun, ahkcompile, ahkrunpiped.
+*   [SublimeAutoHotkey (⭐211)](https://github.com/ahkscript/SublimeAutoHotkey) - AutoHotkey AHK language package for SublimeText including syntax highlighting, comments toggling, auto-completions, build system definitions, commands for ahkrun, ahkcompile, ahkrunpiped.
 
 ### Web Syntax Highlighters / Web
 

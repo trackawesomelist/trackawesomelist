@@ -8,6 +8,10 @@ Curated list of awesome things related to Deno
 
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
+### Modules / Cloud APIs
+
+*   [autotouch-js (⭐0)](https://github.com/Autotouch-AI/autotouch-js) - Official zero-dependency TypeScript SDK for the Autotouch AI B2B sales engagement REST API, usable via `jsr:@autotouch-ai/sdk`.
+
 ### Modules / Database
 
 *   [kvport (⭐1)](https://github.com/basartuncay/kvport) - Deno.Kv-compatible client on a SQLite Durable Object, plus a CLI to scan, export, import and verify Deno KV data when moving to Cloudflare.
@@ -16,9 +20,17 @@ Curated list of awesome things related to Deno
 
 *   [temporal-parser (⭐25)](https://github.com/taskade/temporal-parser) - Lexer and parser for ISO 8601, RFC 3339, and IXDTF date, time, duration, and range strings, with a typed AST and zero dependencies.
 
+### Modules / Web utils
+
+*   [WebDecoy for Hono (⭐5)](https://github.com/WebDecoy/node/tree/main/packages/hono) - Hono middleware with tripwires, rate limits and other local rules.
+
 ### Showcases / Webview
 
 *   [Rajat Finance (⭐5)](https://github.com/AdityaRajGoel/sphpnp) - Free Indian stock research site whose market-data sync jobs run as Deno edge functions on self-hosted Supabase.
+
+### Tools / Webview
+
+*   [dax (⭐1.5k)](https://github.com/dsherret/dax) - Cross-platform shell tools inspired by zx.
 
 ## [Nov 30 - Dec 06, 2026](/content/2026/48/README.md)
 
@@ -418,12 +430,6 @@ Curated list of awesome things related to Deno
 
 *   [Matías Insaurralde - Deno: an experimental approach on V8 interoperability \[EN subtitles\] - NodeConf Argentina 2019](https://www.youtube.com/watch?v=N0BRE-0n2cU)
     *   [Slides](https://speakerdeck.com/matiasinsaurralde/deno-an-experimental-approach-on-v8-interoperability)
-
-## [Nov 01 - Nov 07, 2021](/content/2021/44/README.md)
-
-### Presentations / Webview
-
-*   [Kitson P. Kelly - Deno, and The Future of JavaScript Runtimes - CityJS Conf 2020](https://www.youtube.com/watch?v=2eRyZpX4qvI)
 
 ## [Oct 04 - Oct 10, 2021](/content/2021/40/README.md)
 

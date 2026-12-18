@@ -41,6 +41,7 @@ A curated list of testing resources
 
 ### Software / Test Automation Frameworks
 
+*   [MorphProof (⭐0)](https://github.com/nazeeh111/MorphProof) - Compares numerical Python code with its Rust transformation in separate processes and reports mismatches with minimized counterexamples.
 *   [Testence (⭐10)](https://github.com/kiselas/testence) - Browser testing framework that checks UI results against API state and saves the evidence in an HTML report.
 
 ### Software / Documentation Testing

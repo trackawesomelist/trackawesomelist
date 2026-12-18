@@ -6,6 +6,20 @@ Curated list of awesome things related to Deno
 
 [ Daily / [Weekly](/content/denolib/awesome-deno/week/README.md) / [Overview](/content/denolib/awesome-deno/readme/README.md) ]
 
+## [Dec 18, 2026](/content/2026/12/18/README.md)
+
+### Modules / Cloud APIs
+
+*   [autotouch-js (⭐0)](https://github.com/Autotouch-AI/autotouch-js) - Official zero-dependency TypeScript SDK for the Autotouch AI B2B sales engagement REST API, usable via `jsr:@autotouch-ai/sdk`.
+
+### Modules / Web utils
+
+*   [WebDecoy for Hono (⭐5)](https://github.com/WebDecoy/node/tree/main/packages/hono) - Hono middleware with tripwires, rate limits and other local rules.
+
+### Tools / Webview
+
+*   [dax (⭐1.5k)](https://github.com/dsherret/dax) - Cross-platform shell tools inspired by zx.
+
 ## [Dec 14, 2026](/content/2026/12/14/README.md)
 
 ### Modules / Database
@@ -424,12 +438,6 @@ Curated list of awesome things related to Deno
 
 *   [Matías Insaurralde - Deno: an experimental approach on V8 interoperability \[EN subtitles\] - NodeConf Argentina 2019](https://www.youtube.com/watch?v=N0BRE-0n2cU)
     *   [Slides](https://speakerdeck.com/matiasinsaurralde/deno-an-experimental-approach-on-v8-interoperability)
-
-## [Nov 02, 2021](/content/2021/11/02/README.md)
-
-### Presentations / Webview
-
-*   [Kitson P. Kelly - Deno, and The Future of JavaScript Runtimes - CityJS Conf 2020](https://www.youtube.com/watch?v=2eRyZpX4qvI)
 
 ## [Oct 07, 2021](/content/2021/10/07/README.md)
 

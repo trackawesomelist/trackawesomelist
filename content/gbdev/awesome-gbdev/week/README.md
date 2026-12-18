@@ -6,6 +6,12 @@ A curated list of Game Boy development resources such as tools, docs, emulators,
 
 [ [Daily](/content/gbdev/awesome-gbdev/README.md) / Weekly / [Overview](/content/gbdev/awesome-gbdev/readme/README.md) ]
 
+## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
+
+### Tools / Music drivers and trackers
+
+*   [Furnace (⭐4k)](https://github.com/tildearrow/furnace) - Multi-System tracker with Game Boy support (VGM Output, Requires an external driver).
+
 ## [Dec 14 - Dec 20, 2026](/content/2026/50/README.md)
 
 ### Assemblers / Misc
@@ -833,7 +839,7 @@ A curated list of Game Boy development resources such as tools, docs, emulators,
 ### Emulators / Experimental/Proof of Concepts
 
 *   [SameBoy (⭐2.3k)](https://github.com/LIJI32/SameBoy) - Accurate emulator with a wide range of powerful debugging features.
-*   [Mooneye GB (⭐967)](https://github.com/Gekkio/mooneye-gb) - Research project and emulator in Rust.
+*   [Mooneye GB (⭐969)](https://github.com/Gekkio/mooneye-gb) - Research project and emulator in Rust.
 
 ### C / Syntax highlighting packages
 

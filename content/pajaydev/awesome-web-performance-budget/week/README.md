@@ -6,6 +6,12 @@
 
 [ [Daily](/content/pajaydev/awesome-web-performance-budget/README.md) / Weekly / [Overview](/content/pajaydev/awesome-web-performance-budget/readme/README.md) ]
 
+## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
+
+### Tools / Measurement Tools
+
+*   [SpokesX Video Bitrate Calculator](https://www.spokesx.com/tools/video-bitrate-file-size-calculator) - Free browser calculator for video payload budgets, bitrates, and codec file sizes without uploading files.
+
 ## [Nov 23 - Nov 29, 2026](/content/2026/47/README.md)
 
 ### Learn / Articles
@@ -60,7 +66,7 @@
 *   [bundlesize (⭐4.5k)](https://github.com/siddharthkp/bundlesize) - Keep your bundle size in check.
 *   [size-plugin (⭐1.7k)](https://github.com/GoogleChromeLabs/size-plugin) - Track compressed webpack asset sizes over time.
 *   [pr-bot (⭐183)](https://github.com/GoogleChromeLabs/pr-bot) - Compare your base branch with a pull request and report size differences.
-*   [grunt-perfbudget (⭐843)](https://github.com/tkadlec/grunt-perfbudget) - Grunt task for performance budgeting with WebPageTest.
+*   [grunt-perfbudget (⭐842)](https://github.com/tkadlec/grunt-perfbudget) - Grunt task for performance budgeting with WebPageTest.
 *   [pwmetrics (⭐1.2k)](https://github.com/paulirish/pwmetrics) - CLI for collecting Lighthouse metrics and asserting budgets (no longer maintained).
 *   [Import Cost](https://marketplace.visualstudio.com/items?itemName=wix.vscode-import-cost) - VS Code extension that shows the size of imported packages inline.
 
@@ -75,9 +81,9 @@
 ### Tools / Bundle Analyzers
 
 *   [webpack-bundle-analyzer (⭐13k)](https://github.com/webpack/webpack-bundle-analyzer) - Visualize webpack bundle contents as an interactive, zoomable treemap.
-*   [Parcel Bundle Visualiser (⭐270)](https://github.com/gregtillbrook/parcel-plugin-bundle-visualiser) - Parcel plugin to visualise bundle contents.
+*   [Parcel Bundle Visualiser (⭐269)](https://github.com/gregtillbrook/parcel-plugin-bundle-visualiser) - Parcel plugin to visualise bundle contents.
 *   [lasso-analyzer (⭐4)](https://github.com/pajaydev/lasso-analyzer) - Analyze and visualise bundles created by Lasso.
-*   [analyze-css (⭐696)](https://github.com/macbre/analyze-css) - CSS selector complexity and performance analyzer.
+*   [analyze-css (⭐695)](https://github.com/macbre/analyze-css) - CSS selector complexity and performance analyzer.
 
 ### Tools / Website Analyzers
 
@@ -107,7 +113,7 @@
 ### Tools / Monitoring
 
 *   [Perfume.js](https://zizzamia.github.io/perfume/) - Tiny web performance monitoring library that reports field data to your analytics tool.
-*   [Falco (⭐763)](https://github.com/theodo/falco) - Open source dashboard to monitor, analyze and optimize your websites.
+*   [Falco (⭐762)](https://github.com/theodo/falco) - Open source dashboard to monitor, analyze and optimize your websites.
 
 ## [Dec 21 - Dec 27, 2020](/content/2020/51/README.md)
 
@@ -153,7 +159,7 @@
 
 ### Tools / Build and CI Tools
 
-*   [Size Limit (⭐7k)](https://github.com/ai/size-limit) - Calculate the real cost to run your JS app or library and fail the pull request if it exceeds the limit.
+*   [Size Limit (⭐7.1k)](https://github.com/ai/size-limit) - Calculate the real cost to run your JS app or library and fail the pull request if it exceeds the limit.
 
 ### Tools / Bundle Analyzers
 
@@ -169,7 +175,7 @@
 
 ### Tools / Build and CI Tools
 
-*   [rollup-plugin-size-snapshot (⭐166)](https://github.com/TrySound/rollup-plugin-size-snapshot) - Track Rollup bundle sizes and treeshakability.
+*   [rollup-plugin-size-snapshot (⭐165)](https://github.com/TrySound/rollup-plugin-size-snapshot) - Track Rollup bundle sizes and treeshakability.
 
 ## [Mar 11 - Mar 17, 2019](/content/2019/10/README.md)
 

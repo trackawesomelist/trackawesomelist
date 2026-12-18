@@ -8,6 +8,10 @@
 
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
+### Functional Programming
+
+*   [Effect (⭐18k)](https://github.com/Effect-TS/effect) - A powerful TypeScript library designed to help developers easily create complex, synchronous, and asynchronous programs.
+
 ### Video/Audio / Image Processing
 
 *   [HyperFrames (⭐98k)](https://github.com/heygen-com/hyperframes) - Open-source framework and CLI that renders HTML, CSS and JavaScript animations (GSAP, Lottie, Three.js) to MP4, with skills for AI coding agents.
@@ -462,7 +466,7 @@
 
 ### Generative AI
 
-*   [liter-llm (⭐269)](https://github.com/xberg-io/liter-llm) - One API for every LLM: 170+ providers through one client, with a Rust core and native bindings for every major language.
+*   [liter-llm (⭐273)](https://github.com/xberg-io/liter-llm) - One API for every LLM: 170+ providers through one client, with a Rust core and native bindings for every major language.
 
 ## [Aug 24 - Aug 30, 2026](/content/2026/34/README.md)
 
@@ -2106,7 +2110,7 @@
 
 *   [emijrp/awesome-awesome (⭐3.3k)](https://github.com/emijrp/awesome-awesome) - A curated list of awesome curated lists of many topics.
 *   [bayandin/awesome-awesomeness (⭐34k)](https://github.com/bayandin/awesome-awesomeness) - A curated list of awesome awesomeness
-*   [sindresorhus/awesome (⭐546k)](https://github.com/sindresorhus/awesome) - 😎 Awesome lists about all kinds of interesting topics.
+*   [sindresorhus/awesome (⭐554k)](https://github.com/sindresorhus/awesome) - 😎 Awesome lists about all kinds of interesting topics.
 *   [jnv/list (⭐12k)](https://github.com/jnv/lists) - The definitive list of lists (of lists) curated on GitHub and elsewhere
 
 ## [Jul 14 - Jul 20, 2014](/content/2014/28/README.md)

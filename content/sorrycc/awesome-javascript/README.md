@@ -6,6 +6,12 @@
 
 [ Daily / [Weekly](/content/sorrycc/awesome-javascript/week/README.md) / [Overview](/content/sorrycc/awesome-javascript/readme/README.md) ]
 
+## [Dec 18, 2026](/content/2026/12/18/README.md)
+
+### Functional Programming
+
+*   [Effect (⭐18k)](https://github.com/Effect-TS/effect) - A powerful TypeScript library designed to help developers easily create complex, synchronous, and asynchronous programs.
+
 ## [Dec 16, 2026](/content/2026/12/16/README.md)
 
 ### Video/Audio / Image Processing
@@ -466,7 +472,7 @@
 
 ### Generative AI
 
-*   [liter-llm (⭐269)](https://github.com/xberg-io/liter-llm) - One API for every LLM: 170+ providers through one client, with a Rust core and native bindings for every major language.
+*   [liter-llm (⭐273)](https://github.com/xberg-io/liter-llm) - One API for every LLM: 170+ providers through one client, with a Rust core and native bindings for every major language.
 
 ## [Aug 20, 2026](/content/2026/08/20/README.md)
 
@@ -2216,7 +2222,7 @@
 
 *   [emijrp/awesome-awesome (⭐3.3k)](https://github.com/emijrp/awesome-awesome) - A curated list of awesome curated lists of many topics.
 *   [bayandin/awesome-awesomeness (⭐34k)](https://github.com/bayandin/awesome-awesomeness) - A curated list of awesome awesomeness
-*   [sindresorhus/awesome (⭐546k)](https://github.com/sindresorhus/awesome) - 😎 Awesome lists about all kinds of interesting topics.
+*   [sindresorhus/awesome (⭐554k)](https://github.com/sindresorhus/awesome) - 😎 Awesome lists about all kinds of interesting topics.
 *   [jnv/list (⭐12k)](https://github.com/jnv/lists) - The definitive list of lists (of lists) curated on GitHub and elsewhere
 
 ## [Jul 13, 2014](/content/2014/07/13/README.md)

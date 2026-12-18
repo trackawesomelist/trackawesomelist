@@ -6,6 +6,16 @@ Curated list of LaTeX awesomeness
 
 [ [Daily](/content/egeerardyn/awesome-LaTeX/README.md) / Weekly / [Overview](/content/egeerardyn/awesome-LaTeX/readme/README.md) ]
 
+## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
+
+### Online editors
+
+*   [Ayakaleaf Pro (⭐2k)](https://github.com/ayaka-notes/ayakaleaf-pro) - Free, self-hosted alternative to Overleaf Server Pro, built on Overleaf Community Edition, with track changes, SSO, Git sync, and Zotero and Mendeley integration. ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
+
+### Quality Check Tools
+
+*   [SaTeX](https://eagleoutice.github.io/satex-analyzer/) - Static analyzer that interprets TeX without typesetting it: lints with quick-fixes, finds unused or missing macros, and explains definitions. Includes a language server and browser-based visual editor. ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
+
 ## [Nov 23 - Nov 29, 2026](/content/2026/47/README.md)
 
 ### Engines
@@ -24,7 +34,7 @@ Curated list of LaTeX awesomeness
 *   [BakomaTex](https://bakoma-tex.com) - Commercial LaTeX editor that allows to edit your document both using its source code and WYSIWYG.
 *   [Gummi (⭐802)](https://github.com/alexandervdm/gummi) - Simple GTK LaTeX editor with a continuously updating live preview pane. ![linux](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/linux.svg) ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
 *   [Texpile](https://texpile.com) - Free and open-source desktop editor that edits LaTeX visually (like LyX) or by source with IntelliSense, with local compilation and built-in Git. Also supports Typst and Markdown. ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
-*   [LaTeX Editor (⭐35)](https://github.com/s-balli/latex-editor) - Single-executable desktop editor with live PDF preview, two-way SyncTeX, LaTeX-aware spell checking, and one-key project snapshots written as a standard Git repository. Needs a separate TeX distribution. ![windows](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/windows.svg) ![linux](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/linux.svg) ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
+*   [LaTeX Editor (⭐34)](https://github.com/s-balli/latex-editor) - Single-executable desktop editor with live PDF preview, two-way SyncTeX, LaTeX-aware spell checking, and one-key project snapshots written as a standard Git repository. Needs a separate TeX distribution. ![windows](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/windows.svg) ![linux](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/linux.svg) ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
 *   [ModernTex](https://purplelink.llc/moderntex/) - Native macOS LaTeX editor for academic writing, with synced source and PDF, plain-language error messages, submission-readiness checks, a visual TikZ designer and a table editor. Free 7-day trial, then a one-time $19.99. ![mac](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/apple.svg)
 
 ### Online editors
@@ -41,7 +51,7 @@ Curated list of LaTeX awesomeness
 *   [Bibdesk](https://bibdesk.sourceforge.net) - Great bibliography editor for ![mac](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/apple.svg).
 *   [betterbib (⭐841)](https://github.com/texworld/betterbib) - Command-line utility for improving your BibTeX files. Fetches information from online sources. ![mac](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/apple.svg) ![windows](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/windows.svg) ![linux](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/linux.svg) ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
 *   [CrossRef Local (⭐5)](https://github.com/scitex-ai/crossref-local) - Local CrossRef database (167M papers) with full-text search, impact factor data, Python API for bibliography enrichment, and an MCP server (15 tools). ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
-*   [OpenAlex Local (⭐4)](https://github.com/scitex-ai/openalex-local) - Local OpenAlex database (284M scholarly works) with abstracts and semantic search for literature discovery, and an MCP server. ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
+*   [OpenAlex Local (⭐5)](https://github.com/scitex-ai/openalex-local) - Local OpenAlex database (284M scholarly works) with abstracts and semantic search for literature discovery, and an MCP server. ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
 *   [Biber](https://ctan.org/pkg/biber) - Modern bibliography processor for biblatex, with Unicode support and more flexible sorting than BibTeX. ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
 *   [BiblioAudit (⭐1)](https://github.com/Official-Satyam-Tiwari/Reference-Architect) - Command-line tool to check, verify, and repair citations in BibTeX files across 12+ academic databases. ![mac](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/apple.svg) ![windows](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/windows.svg) ![linux](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/linux.svg) ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
 *   [latexci BibTeX tools](https://latexci.com/tools/bibtex) - Browser-based .bib cleaner (removes duplicates, normalizes author names, escapes special characters) plus DOI, arXiv, PubMed and ISBN to BibTeX lookups, with no install and no account. ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
@@ -59,7 +69,7 @@ Curated list of LaTeX awesomeness
 ### Quality Check Tools
 
 *   [blacktex (⭐159)](https://github.com/texworld/blacktex) - Command-line tool that replaces commonly occurring LaTeX anti-patterns and cleans up your files. ![windows](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/windows.svg) ![linux](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/linux.svg) ![mac](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/apple.svg) ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
-*   [paper-preflight (⭐216)](https://github.com/amos689/paper-preflight) - Checks every cited reference of a LaTeX project against Crossref, dblp, arXiv, DataCite, PubMed and OpenAlex records (existence, metadata mismatches, retractions) and reports undefined, duplicate and unused citation keys. Also available as a pre-commit hook, GitHub Action and MCP server. ![windows](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/windows.svg) ![linux](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/linux.svg) ![mac](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/apple.svg) ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
+*   [paper-preflight (⭐263)](https://github.com/amos689/paper-preflight) - Checks every cited reference of a LaTeX project against Crossref, dblp, arXiv, DataCite, PubMed and OpenAlex records (existence, metadata mismatches, retractions) and reports undefined, duplicate and unused citation keys. Also available as a pre-commit hook, GitHub Action and MCP server. ![windows](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/windows.svg) ![linux](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/linux.svg) ![mac](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/apple.svg) ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
 
 ### Tools centered around equations
 
@@ -100,7 +110,7 @@ Curated list of LaTeX awesomeness
 ### LaTeX-focused
 
 *   [TeX64](https://tex64.com) - Native macOS LaTeX editor with AI-powered error fixing, equation OCR, live PDF preview, and structured math editing. ![mac](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/apple.svg)
-*   [Oleafly (⭐1.2k)](https://github.com/Oleafly/Oleafly) - Free, open-source desktop editor for LaTeX, Typst, and Markdown with live PDF preview, SyncTeX, bundled engines, and Git-native projects. ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
+*   [Oleafly (⭐1.4k)](https://github.com/Oleafly/Oleafly) - Free, open-source desktop editor for LaTeX, Typst, and Markdown with live PDF preview, SyncTeX, bundled engines, and Git-native projects. ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
 
 ### Online editors
 
@@ -110,21 +120,21 @@ Curated list of LaTeX awesomeness
 
 ### Language Servers
 
-*   [TexLab (⭐2k)](https://github.com/latex-lsp/texlab) - Language server for LaTeX and BibTeX with completion, definitions, references, rename, formatting, and forward search. ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
+*   [TexLab (⭐2.1k)](https://github.com/latex-lsp/texlab) - Language server for LaTeX and BibTeX with completion, definitions, references, rename, formatting, and forward search. ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
 
 ### Quality Check Tools
 
-*   [Badness (⭐114)](https://github.com/jolars/badness) - Error-tolerant LaTeX linter with rich diagnostics and source snippets (also a formatter and language server). ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
-*   [latex2arxiv (⭐7)](https://github.com/YuZh98/latex2arxiv) - CLI tool that prepares a LaTeX project for arXiv submission: prunes unreachable files, strips draft markup, validates the bibliography, and catches desk-rejection errors before upload. Also available as a GitHub Action and MCP server for AI agents. ![windows](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/windows.svg) ![linux](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/linux.svg) ![mac](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/apple.svg) ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
+*   [Badness (⭐122)](https://github.com/jolars/badness) - Error-tolerant LaTeX linter with rich diagnostics and source snippets (also a formatter and language server). ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
+*   [latex2arxiv (⭐8)](https://github.com/YuZh98/latex2arxiv) - CLI tool that prepares a LaTeX project for arXiv submission: prunes unreachable files, strips draft markup, validates the bibliography, and catches desk-rejection errors before upload. Also available as a GitHub Action and MCP server for AI agents. ![windows](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/windows.svg) ![linux](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/linux.svg) ![mac](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/apple.svg) ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
 
 ### Formatters
 
 *   [latexindent](https://ctan.org/pkg/latexindent) - Perl script that indents and reformats LaTeX documents, highly configurable through YAML settings and shipped with the major TeX distributions. ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
-*   [tex-fmt (⭐900)](https://github.com/WGUNDERWOOD/tex-fmt) - Extremely fast LaTeX formatter written in Rust, with sensible defaults and minimal configuration. ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
+*   [tex-fmt (⭐909)](https://github.com/WGUNDERWOOD/tex-fmt) - Extremely fast LaTeX formatter written in Rust, with sensible defaults and minimal configuration. ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
 
 ### Graphics / TikZ
 
-*   [OpenTikZ (⭐246)](https://github.com/opentikz/opentikz) - Community library of copyable TikZ icons and editable, parametric templates for academic conceptual diagrams (system/architecture, pipelines, flowcharts); CC0 content, with a Claude Code skill to edit figures on request. ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
+*   [OpenTikZ (⭐250)](https://github.com/opentikz/opentikz) - Community library of copyable TikZ icons and editable, parametric templates for academic conceptual diagrams (system/architecture, pipelines, flowcharts); CC0 content, with a Claude Code skill to edit figures on request. ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
 
 ## [Mar 23 - Mar 29, 2026](/content/2026/12/README.md)
 
@@ -142,7 +152,7 @@ Curated list of LaTeX awesomeness
 
 ### Online editors
 
-*   [Modern LaTeX Editor (⭐42)](https://github.com/InMDev/Modern-LaTeX-Editor) - Online editor, no-signup hybrid code editor + visual editor that mixes Notion/Google Docs/Microsoft Word-like editing with raw LaTeX code blocks.
+*   [Modern LaTeX Editor (⭐44)](https://github.com/InMDev/Modern-LaTeX-Editor) - Online editor, no-signup hybrid code editor + visual editor that mixes Notion/Google Docs/Microsoft Word-like editing with raw LaTeX code blocks.
 
 ## [Dec 22 - Dec 28, 2025](/content/2025/51/README.md)
 
@@ -168,7 +178,7 @@ Curated list of LaTeX awesomeness
 
 ### Templates / TikZ
 
-*   [TeXtured (⭐279)](https://github.com/jdujava/TeXtured) - A typographically elegant, clean, and structured LaTeX template (primarily intended for theses).
+*   [TeXtured (⭐282)](https://github.com/jdujava/TeXtured) - A typographically elegant, clean, and structured LaTeX template (primarily intended for theses).
 
 ## [Jul 15 - Jul 21, 2024](/content/2024/29/README.md)
 
@@ -247,7 +257,7 @@ Curated list of LaTeX awesomeness
     *   [RefTeX](https://www.gnu.org/software/auctex/reftex) - Emacs plugin for LaTeX that adds support for labels, references, and citations. ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
 *   [Vim](https://www.vim.org) - Highly configurable modal text editor. [![Vim](https://cdn.jsdelivr.net/gh/sindresorhus/awesome@d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/mhinz/vim-galore) ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
     *   [Vim-LaTeX](https://vim-latex.sourceforge.net) - Comprehensive set of tools to view, edit, and compile LaTeX documents within Vim. ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
-    *   [LaTeX Live Preview (⭐853)](https://github.com/xuhdev/vim-latex-live-preview) - Instantly previews your LaTeX document. ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
+    *   [LaTeX Live Preview (⭐855)](https://github.com/xuhdev/vim-latex-live-preview) - Instantly previews your LaTeX document. ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
     *   [vimtex (⭐6.4k)](https://github.com/lervag/vimtex) - Modern Vim plugin for editing LaTeX files. Has a variety of features including live preview and forward search. ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
 *   [IntelliJ](https://www.jetbrains.com/idea/) - Java IDE by JetBrains that can be extended with plugins.
     *   [TeXiFy-IDEA (⭐989)](https://github.com/Hannah-Sten/TeXiFy-IDEA) - Free LaTeX plugin for IntelliJ IDEA. ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
@@ -267,7 +277,7 @@ Curated list of LaTeX awesomeness
 ### GitHub Actions
 
 *   [xu-cheng/latex-action (⭐1.4k)](https://github.com/xu-cheng/latex-action) - GitHub Action to compile LaTeX documents.
-*   [dante-ev/latex-action (⭐196)](https://github.com/dante-ev/latex-action) - DANTE e.V.'s GitHub action to compile LaTeX documents. Offers a full TeXLive and pre-installed Perl and Python.
+*   [dante-ev/latex-action (⭐197)](https://github.com/dante-ev/latex-action) - DANTE e.V.'s GitHub action to compile LaTeX documents. Offers a full TeXLive and pre-installed Perl and Python.
 
 ### Quality Check Tools
 
@@ -313,7 +323,7 @@ Curated list of LaTeX awesomeness
 
 ### LaTeX formulas on the web
 
-*   [xhub (⭐106)](https://github.com/nschloe/xhub) - Browser extension that lets you use LaTeX in GitHub pages. ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
+*   [xhub (⭐107)](https://github.com/nschloe/xhub) - Browser extension that lets you use LaTeX in GitHub pages. ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
 
 ## [Jul 05 - Jul 11, 2021](/content/2021/27/README.md)
 
@@ -527,8 +537,8 @@ Curated list of LaTeX awesomeness
 
 *   [Authorea](https://www.authorea.com) - Online editor with built-in Git support and bibliography tools.
 *   [Overleaf](https://www.overleaf.com) - Online editor, also with a WYSIWYM editor and Git support. Also available as [Overleaf Community Edition (⭐18k)](https://github.com/overleaf/overleaf) (self-hosted, AGPL licensed). ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
-    *   [olcli (⭐270)](https://github.com/aloth/olcli) - Command-line interface for Overleaf to sync, manage, and compile projects from the terminal. ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
-    *   [overleaf-comments-export (⭐43)](https://github.com/Mangluu/overleaf-comments-export) - Exports comment threads, replies and tracked changes to Markdown and JSON, and annotates the compiled PDF with highlights on the commented text. ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
+    *   [olcli (⭐308)](https://github.com/aloth/olcli) - Command-line interface for Overleaf to sync, manage, and compile projects from the terminal. ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
+    *   [overleaf-comments-export (⭐51)](https://github.com/Mangluu/overleaf-comments-export) - Exports comment threads, replies and tracked changes to Markdown and JSON, and annotates the compiled PDF with highlights on the commented text. ![foss](https://github.com/egeerardyn/awesome-LaTeX/raw/master/fig/foss.svg)
 *   [Papeeria](https://papeeria.com) - Online editor with built-in Git support.
 
 ### Resources / TikZ

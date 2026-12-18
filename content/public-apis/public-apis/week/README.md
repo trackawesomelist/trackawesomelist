@@ -10,6 +10,28 @@ A collective list of free APIs
 
 ### APILayer APIs
 
+- Name: [Shop Nobi (⭐0)](https://github.com/Locusive/shop-nobi-claude-plugin)
+
+  Description: Search US retail products and look up prices, product details, and product links
+
+  Auth: No
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/ai.nobi/shop-nobi)
+
+
+- Name: [TheWavly (⭐0)](https://github.com/rudraswami/thewavly-open)
+
+  Description: Checks an AI agent's purchase against what the user approved before it pays: proceed, ask or stop
+
+  Auth: `apiKey`
+
+  Transport: `stdio`
+
+  Install: [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.rudraswami/wavly)
+
+
 - Name: [VoltPlan](https://voltplan.app/wiring-diagram-mcp)
 
   Description: 12V/24V/48V wiring diagrams and wire, fuse, battery, solar, inverter sizing for campers and boats
@@ -27,6 +49,114 @@ A collective list of free APIs
 - API: [Dog Image](https://dogimage.dev/docs)
 
   Description: AI-generated images of nearly 300 dog breeds in the same nine views, free previews without a key
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [Pet Import Guide](https://petimportguide.com/api/)
+
+  Description: Pet import rules for 350 routes, checked against official sources
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Art & Design
+
+- API: [Internet Aesthetics](https://internetaesthetics.com/agents/#files)
+
+  Description: 168 named visual styles with palettes, fonts, rules and credited references to real websites
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Books
+
+- API: [Atharvaveda](https://vedicscriptures.github.io/docs/atharvaveda/)
+
+  Description: Shaunaka Samhita in Sanskrit by kanda, sukta and mantra
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [Ramayana](https://bitwisebro.github.io/ramayana-api/)
+
+  Description: Verses of Valmiki's Ramayana with Sanskrit text, transliteration and translations
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [Rigveda](https://vedicscriptures.github.io/docs/rigveda/)
+
+  Description: Accented Sanskrit hymns by mandala, sukta and mantra
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [Samaveda](https://vedicscriptures.github.io/docs/samaveda/)
+
+  Description: Kauthuma Samhita in Sanskrit with Sama accents and continuous mantra numbering
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [Upanishads](https://vedicscriptures.github.io/docs/upanishads/)
+
+  Description: Isha, Kena and Katha Upanishads in Sanskrit with numbered mantras and invocations
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [Yajurveda](https://vedicscriptures.github.io/docs/yajurveda/)
+
+  Description: Madhyandina Vajasaneyi Samhita in Sanskrit by adhyaya and mantra
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Business
+
+- API: [Lansary](https://lansary.com/agents/)
+
+  Description: Company intelligence on 328,886 companies in 29 sectors: dossiers, events, contracts, screening
 
   Auth: `apiKey`
 
@@ -58,6 +188,22 @@ A collective list of free APIs
   HTTPS: Yes
 
   CORS: Yes
+
+
+
+### Cloud Storage & File Sharing
+
+- API: [imagg.cc](https://imagg.cc/api/)
+
+  Description: Image hosting with direct image links and a free API key
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+  : 
 
 
 
@@ -107,6 +253,17 @@ A collective list of free APIs
   CORS: Yes
 
 
+- API: [SerpWiz](https://serpwiz.com/docs)
+
+  Description: Google Search and Google Maps results as JSON, up to 200 places per Maps query
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
 - API: [Some Systems Operational](https://somesystemsoperational.com/api)
 
   Description: Live status and open incidents for 250+ internet services, read from their official status pages
@@ -133,6 +290,20 @@ A collective list of free APIs
 
 
 
+### Documents & Productivity
+
+- API: [Yople](https://yople.org/agents)
+
+  Description: Retrieve workflow steps, responsible roles and approval gates as JSON
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
 ### Email
 
 - API: [BounceLayer](https://bouncelayer.com/docs)
@@ -148,6 +319,32 @@ A collective list of free APIs
 
 
 ### Finance
+
+- API: [AwardClaw](https://www.awardclaw.com/mcp)
+
+  Description: US credit card welcome offer history, live transfer bonuses, bonuses since 2016, transfer partners
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+  : 
+
+
+- API: [BinAPI24](https://binapi24.com/)
+
+  Description: BIN lookup: issuing bank, country, brand, card type and prepaid flag from the first 6 to 8 digits
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+  : 
+
 
 - API: [Narwhal](https://narwhalapi.com/docs)
 
@@ -187,6 +384,28 @@ A collective list of free APIs
 
 
 ### Games & Comics
+
+- API: [API Skins](https://apiskins.com/api-docs)
+
+  Description: CS2 skin prices across marketplaces, buy orders, sales, item data, inventories and a 3D skin viewer
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+- API: [CagePixel](https://cagepixel.com/api/)
+
+  Description: Daily and practice puzzle library: Killer Sudoku, Jigsaw Sudoku and Nonogram, with solutions
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
 
 - API: [HytaleONE](https://hytale.one/developers)
 
@@ -235,6 +454,17 @@ A collective list of free APIs
 
 ### Geocoding
 
+- API: [Mapricot](https://mapricot.com/docs/)
+
+  Description: Geocoding, places, routing, and IP geolocation, with 250,000 free requests every 30 days
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
 - API: [WhatIsMyIPer](https://whatismyiper.com/api)
 
   Description: IP geolocation, ASN, Tor/VPN/iCloud Private Relay checks, each field with its source and date
@@ -263,6 +493,17 @@ A collective list of free APIs
 
 ### Machine Learning
 
+- API: [LLM Latency Tracker](https://llmlatency.dev/data)
+
+  Description: Measured latency, time to first token and uptime of 40+ AI inference APIs, by region
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
 - API: [ParalonCloud GPU Prices](https://paraloncloud.com/resources/free-gpu-price-api)
 
   Description: Live GPU rental prices per machine and per GPU, on-demand or spot, in stock or not, every 30 s
@@ -279,6 +520,17 @@ A collective list of free APIs
   Description: Speech-to-text and text-to-speech models from 120+ providers: prices, languages and shutdown dates
 
   Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [WantPrompt](https://wantprompt.com)
+
+  Description: 110 free AI prompts, 13 AI tools, 16 dev utilities via agent API and MCP
+
+  Auth: `apiKey`
 
   HTTPS: Yes
 
@@ -302,6 +554,17 @@ A collective list of free APIs
 
 ### Open Data
 
+- API: [AustinsDomain](https://austinsdomain.com/api/v1/)
+
+  Description: Read-only JSON feeds for AI agents: live TV listings, AI service status, site changes
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
 - API: [BatchData](https://developer.batchdata.com)
 
   Description: Property, owner and skip-trace data for 169 million+ U.S. parcels; free sandbox API key
@@ -313,9 +576,31 @@ A collective list of free APIs
   CORS: Unknown
 
 
+- API: [Prosto Tools](https://tools.prostoi.net/en/api)
+
+  Description: Live internet and service outage status in Russia
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
 - API: [RateDeed City Home Facts](https://www.ratedeed.com/developers/city-data)
 
   Description: Housing age, heating, climate, trade wages, licensing and permit offices for 724 US cities
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [repairinfo](https://www.repairinfo.app/en/data-and-api/)
+
+  Description: Repairability class, update years and spare parts of phones, laptops and appliances from EU EPREL
 
   Auth: No
 
@@ -378,6 +663,20 @@ A collective list of free APIs
 
 
 
+### Science & Math
+
+- API: [CosmoDex](https://cosmodex.nuttakul-sv.workers.dev/)
+
+  Description: Galaxies, star systems, planets and moons with sizes, distances, atmospheres and sources
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
 ### Security
 
 - API: [Fencer Intel](https://intel.fencer.dev/docs)
@@ -385,6 +684,45 @@ A collective list of free APIs
   Description: Free merged CVE, GHSA and OSV feed, with RSS, JSON, and a lockfile or SBOM check
 
   Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [SecureXcel](https://securexcel.com/api)
+
+  Description: DMARC, SPF, MX, MTA-STS, TLS-RPT, BIMI, security.txt and TLS certificate checks for a domain
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Social
+
+- API: [UseNadia](https://usenadia.com/docs/public-api/introduction)
+
+  Description: Schedule and publish posts to Instagram, Facebook, TikTok, YouTube, Pinterest, LinkedIn, X and more
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+
+### Sports & Fitness
+
+- API: [Football Odds](https://footballoddsapi.com/#docs)
+
+  Description: Real-time 1X2, Asian handicap and totals odds from 10 bookmaker feeds, with value bets and arbitrage
+
+  Auth: `apiKey`
 
   HTTPS: Yes
 
@@ -406,7 +744,32 @@ A collective list of free APIs
 
 
 
+### Transportation
+
+- API: [The Dwell](https://the-dwell.com/api)
+
+  Description: US port congestion: vessels waiting, container and rail dwell, port volumes and imports
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
 ### Vehicle
+
+- API: [Motor Yearbook](https://motoryearbook.com/developers)
+
+  Description: Free US vehicle data: recalls, owner complaints, crash ratings, fuel economy and EV charging costs
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
 
 - API: [RevvedUpCars](https://revvedupcars.com/developers)
 
@@ -1336,7 +1699,7 @@ A collective list of free APIs
   Install: [Glama](https://glama.ai/mcp/connectors/org.thebgdb/mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.theboardgamedb)
 
 
-- Name: [UnblockingAPI (⭐2)](https://github.com/unblockingapi/mcp)
+- Name: [UnblockingAPI (⭐3)](https://github.com/unblockingapi/mcp)
 
   Description: Fetch pages that block bots, need JavaScript or are geo-blocked, as Markdown or HTML for AI agents
 
@@ -2295,7 +2658,7 @@ A collective list of free APIs
   Install: [Glama](https://glama.ai/mcp/servers/12happyhq/12happy-mcp)
 
 
-- Name: [Cambio Uruguay (⭐9)](https://github.com/eduair94/cambio-uruguay/tree/main/mcp)
+- Name: [Cambio Uruguay (⭐11)](https://github.com/eduair94/cambio-uruguay/tree/main/mcp)
 
   Description: Uruguayan exchange rates, rental listings, used cars and product prices; 29 read-only tools
 
@@ -11497,7 +11860,7 @@ A collective list of free APIs
   CORS: No
 
 
-- API: [Movebank (⭐195)](https://github.com/movebank/movebank-api-doc)
+- API: [Movebank (⭐196)](https://github.com/movebank/movebank-api-doc)
 
   Description: Movement and Migration data of animals
 
@@ -18140,7 +18503,7 @@ A collective list of free APIs
 
 ### Music
 
-- API: [Verome (⭐205)](https://github.com/Kirazul/Verome-API)
+- API: [Verome (⭐204)](https://github.com/Kirazul/Verome-API)
 
   Description: Music API for searching, streaming and exploring music data from YouTube Music, YouTube, and Last.fm
 

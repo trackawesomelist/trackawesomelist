@@ -12,7 +12,7 @@ A curated list of Game Boy development resources such as tools, docs, emulators,
 
 #### [Join us on Discord](https://gbdev.io/chat.html) [![Discord Badge](https://img.shields.io/badge/dynamic/json.svg?label=chat\&colorB=green\&suffix=%20online\&query=presence_count\&uri=https://discordapp.com/api/guilds/303217943234215948/widget.json)](https://discord.gg/tKGMPNr)
 
-A curated list of awesome Game Boy (Color) Development resources, tools, docs, related projects and open-source ROMs. Inspired by the [awesome (⭐546k)](https://github.com/sindresorhus/awesome) list thing.
+A curated list of awesome Game Boy (Color) Development resources, tools, docs, related projects and open-source ROMs. Inspired by the [awesome (⭐554k)](https://github.com/sindresorhus/awesome) list thing.
 
 You can find a (way cooler) web version of this list [here](https://gbdev.github.io/resources).
 
@@ -260,7 +260,7 @@ The [Choosing tools for Game Boy development](https://gbdev.io/guides/tools.html
 
 *   [SameBoy (⭐2.3k)](https://github.com/LIJI32/SameBoy) - Accurate emulator with a wide range of powerful debugging features.
 
-*   [Mooneye GB (⭐967)](https://github.com/Gekkio/mooneye-gb) - Research project and emulator in Rust.
+*   [Mooneye GB (⭐969)](https://github.com/Gekkio/mooneye-gb) - Research project and emulator in Rust.
 
 *   [mGBA (⭐7.7k)](https://github.com/mgba-emu/mgba) - Modern cross platform GBA emulator which also runs GB/GBC games.
 
@@ -339,6 +339,7 @@ The [Choosing tools for Game Boy development](https://gbdev.io/guides/tools.html
 *   [GBSoundSystem (⭐20)](https://github.com/gbdev/GBSoundSystem) - A modernized audio driver for GameBoy Tracker (aka the Paragon 5 music player).
 *   [hUGETracker (⭐379)](https://github.com/SuperDisk/hUGETracker) - A music tracker based on OpenMPT, focused on ease of use, compact output, and embeddability in homebrew games.
 *   [CBT-FX (⭐36)](https://github.com/datguywitha3ds/CBT-FX) - A GBDK-2020 sound effect driver compatible with FX-Hammer sound effects.
+*   [Furnace (⭐4k)](https://github.com/tildearrow/furnace) - Multi-System tracker with Game Boy support (VGM Output, Requires an external driver).
 
 ## Programming
 
