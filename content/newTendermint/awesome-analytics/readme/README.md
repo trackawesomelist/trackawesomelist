@@ -41,9 +41,11 @@ Use your browser's search for `Self-Hosted` or `SaaS` to find tagged hosting opt
 
 *   [Panelbear](https://panelbear.com/) - free real-time website analytics. Supports custom event tracking, email digests, and site speed metrics. `©` `SaaS`
 
-*   [PostHog](https://posthog.com) - Open-source product analytics to track users, events, funnels and trends. Alternative to Mixpanel/Amplitude/Heap. Also includes session recording (alternative to HotJar) and feature flag/experimentation tools (alternative to Optimizely).([Source Code (⭐41k)](https://github.com/posthog/posthog)) `MIT` `Python`
+*   [PostHog](https://posthog.com) - Open-source product analytics to track users, events, funnels and trends. Alternative to Mixpanel/Amplitude/Heap. Also includes session recording (alternative to HotJar) and feature flag/experimentation tools (alternative to Optimizely).([Source Code (⭐42k)](https://github.com/posthog/posthog)) `MIT` `Python`
 
 *   [stratif.io](https://stratif.io) - Open-source, self-hosted, warehouse-native product analytics. Runs funnels, retention, and path analysis directly on DuckDB, Postgres, Snowflake, or ClickHouse — no ingestion, no SDK. ([Source Code (⭐13)](https://github.com/stratif-io/stratif.io)) `Apache-2.0` `Python/TypeScript`
+
+*   [Othor AI](https://othor.ai) - Nightly statistical engine for business data: looks across metrics and their breakdowns with false-discovery-rate control, forecasts each series, and sends a ranked Morning Brief each morning. Reads Postgres, MySQL and Google Sheets read-only; code computes every number and any night can be replayed exactly. ([Source Code (⭐22)](https://github.com/othorai/othor-ai)) `Apache-2.0` `Python`
 
 *   [GrowthBook](https://growthbook.io) - Open-source A/B testing and feature flagging that uses your existing data sources.([Source Code (⭐8.7k)](https://github.com/growthbook/growthbook)) `MIT` `Typescript`
 
@@ -189,6 +191,8 @@ Use your browser's search for `Self-Hosted` or `SaaS` to find tagged hosting opt
 
 *   [Betterloop](https://betterloopai.com/) - Frontend analytics for rage clicks, dead controls, JavaScript errors and slow pages, with ranked insights accessible over MCP. Security and SEO findings use site audits or connected sources alongside the browser snippet. `©` `SaaS`
 
+*   [AgentCake (⭐310)](https://github.com/tartini-ai/agent-traffic-analytics) - A self-hosted AI agent traffic analytics platform. It records each visit as a session replay. `MIT` `Self-Hosted` `Python`
+
 ## Endpoints
 
 **[`^        back to top        ^`](#)**
@@ -232,13 +236,17 @@ Use your browser's search for `Self-Hosted` or `SaaS` to find tagged hosting opt
 
 *   [CiteReady](https://cite.shipbastion.com) - AI search visibility and citation readiness scanner auditing 10 AI crawlers (GPTBot, ClaudeBot, PerplexityBot), llms.txt compliance, and Schema.org JSON-LD entity graphs; free scan without signup, with open-source CLI. ([Source Code (⭐0)](https://github.com/zColdWater/citeready-cli)) `MIT` `SaaS`
 
+*   [Marmalade (⭐203)](https://github.com/AlexjComeau/marmalade) - Open-source AI visibility tracker: asks ChatGPT, Claude, Gemini, Perplexity, Copilot and Google AI the questions your buyers ask, records which brands each answer names and cites, and ranks the pages to write or fix. ([Source Code (⭐203)](https://github.com/AlexjComeau/marmalade)) `MIT` `Self-Hosted` `Python`
+
 ## Privacy focused analytics
 
 **[`^        back to top        ^`](#)**
 
+*   [DotRelay](https://dotrelay.app/) - Under-2 KB (1,836 B gzipped) cookie-less web analytics on Cloudflare's edge with built-in server-side Meta CAPI and TikTok Events API conversion relay, WhatsApp click tracking, and a hosted remote MCP server. ([Source Code (⭐0)](https://github.com/getdotrelay/tracker)) `©` `SaaS`
 *   [Fathom](https://usefathom.com/) - Fathom Analytics provides simple, useful websites stats without tracking or storing personal data of your users `©` `SaaS`
 *   [Fathom Lite (⭐8k)](https://github.com/usefathom/fathom) - Fathom Lite, a lightweight version of Fathom Analytics `MIT` `Self-Hosted`
-*   [Owlytics](https://kyrylo.org/owlytics) - Small, cookieless web analytics with one Rust executable and one SQLite database. No stored raw IP addresses. ([Source Code (⭐5)](https://github.com/kyrylo/owlytics)) `MIT` `Self-Hosted` `Rust`
+*   [Owlytics](https://kyrylo.org/owlytics) - Small, cookieless web analytics with one Rust executable and one SQLite database. No stored raw IP addresses. ([Source Code (⭐6)](https://github.com/kyrylo/owlytics)) `MIT` `Self-Hosted` `Rust`
+*   [Onsightor](https://onsightor.com/) - Web analytics you host yourself on PHP and SQLite: no cookies, no stored IP addresses, AI assistant traffic and automatic backups. Free for up to 5 websites. ([Demo](https://onsightor.com/demo/)) `©` `Self-Hosted` `PHP`
 *   [Plausible Analytics](https://plausible.io/) - Lightweight and [open source (⭐30k)](https://github.com/plausible-insights/plausible) web analytics. Doesn’t use cookies and doesn't track personal data. A privacy-friendly alternative to Google Analytics. ([Demo](https://plausible.io/plausible.io), [Source Code (⭐30k)](https://github.com/plausible/analytics/)) `AGPL-3.0` `Elixir`
 *   [Simple Analytics](https://simpleanalytics.io/) - Simple, clean, and friendly analytics for developers `©` `SaaS`
 *   [Logly](https://logly.uk/) - Cookieless web analytics with a sub-1KB tracker. Bots are counted separately and labelled by type — search engines, AI crawlers, SEO tools, monitors — instead of being filtered out silently. ([Demo](https://app.logly.uk/demo)) `©` `SaaS`
@@ -277,6 +285,7 @@ Use your browser's search for `Self-Hosted` or `SaaS` to find tagged hosting opt
 *   [invisit](https://invisit.dev/) - Cookieless web analytics that shows where visits come from (ChatGPT and other AI assistants included), which AI crawlers read your pages, plus funnels, heatmaps and an MCP server. Free plan. ([Demo](https://app.invisit.dev/demo)) `©` `SaaS`
 *   [Highseat](https://highseat.com/) - Cookieless web analytics with revenue by source: connects to your payment provider and shows which traffic sources bring paying customers. Public API and MCP server. `©` `SaaS`
 *   [Globatics](https://globatics.live) - Real-time web analytics on a live globe, cookieless by default. `©` `SaaS`
+*   [Pomelo Analytics](https://www.pomeloanalytics.com/en/) - Web analytics for one or many websites, with no measurement cookie and data hosted in Europe. ([Demo](https://app.pomeloanalytics.com/en/demo)) `©` `SaaS`
 
 ## Heatmap analytics
 
@@ -301,8 +310,9 @@ Use your browser's search for `Self-Hosted` or `SaaS` to find tagged hosting opt
 *   [Iteratively](https://iterative.ly/) - capture clean product analytics consistently across teams & platforms. `©` `SaaS`
 *   [Analytics npm package](https://getanalytics.io/) - A lightweight, extendable analytics library designed to work with any third-party analytics provider to track page views, custom events, & identify users. Works in browsers & node.js. `©` `SaaS`
 *   [AnalyticsProof](https://analyticsproof.com/) - Automated tracking QA: replays recorded website journeys and alerts when a step's dataLayer push or GA4 hit changes, and checks which tools send data before cookie consent or after rejection. Free plan. `©` `SaaS` `EU`
-*   [hypequery](https://hypequery.com) - Open-source embedded analytics layer for ClickHouse. Define metrics and dimensions once in TypeScript or Python, then serve them as type-safe queries, authenticated HTTP APIs, React hooks and MCP tools for AI agents from your own backend. ([Source Code (⭐106)](https://github.com/hypequery/hypequery)) `Apache-2.0` `TypeScript/Python`
+*   [hypequery](https://hypequery.com) - Open-source embedded analytics layer for ClickHouse. Define metrics and dimensions once in TypeScript or Python, then serve them as type-safe queries, authenticated HTTP APIs, React hooks and MCP tools for AI agents from your own backend. ([Source Code (⭐109)](https://github.com/hypequery/hypequery)) `Apache-2.0` `TypeScript/Python`
 *   [Trackingplan](https://www.trackingplan.com/) - Digital analytics agent that audits the tracking your site sends (hits, dataLayer, consent and tag manager changes) and answers questions about it, showing the queries behind each answer. Has an MCP server for AI assistants. `©` `SaaS`
+*   [ga4-event-lint (⭐0)](https://github.com/stavares843/ga4-event-lint) - Checks Google Analytics 4 and Firebase Analytics events, parameters and user properties against Google's documented limits and reserved names, so a bad event fails in CI instead of being dropped or truncated in production. npm and Swift packages. `MIT` `TypeScript/Swift`
 
 ## Mobile analytics
 
@@ -344,7 +354,8 @@ The tools listed here are not necessarily mobile analytics tools only. However t
 *   [Asking Point](http://www.askingpoint.com/mobile-app-rating-widget) - track your mobile app user ratings. `©` `SaaS`
 *   [Apptrace](http://www.apptrace.com/) - fast and free app store analytics platform. `©` `SaaS`
 *   [AdMapix](https://www.admapix.com/) - AI ad intelligence and app market research platform for searching competitor creatives and tracking app rankings, downloads, and revenue across markets. `©` `SaaS`
-*   [AsoBeast](https://asobeast.com) - Open-source ASO tool and keyword rank tracker for the App Store and Google Play: daily rankings, competitors, reviews and an MCP server. ([Source Code (⭐149)](https://github.com/AsoBeast/asobeast)) `AGPL-3.0` `TypeScript` `Self-Hosted` `SaaS`
+*   [AsoBeast](https://asobeast.com) - Open-source ASO tool and keyword rank tracker for the App Store and Google Play: daily rankings, competitors, reviews and an MCP server. ([Source Code (⭐273)](https://github.com/AsoBeast/asobeast)) `AGPL-3.0` `TypeScript` `Self-Hosted` `SaaS`
+*   [ASOScan](https://asoscan.com/) - Complete App Store Optimization platform for the App Store and Google Play: keyword research with popularity and difficulty, daily rank tracking, competitor keywords and listing changes, review insights and ASO recommendations, in a web dashboard or from your AI assistant (ChatGPT app, MCP server, open-source skills pack). `©` `SaaS`
 *   [GamerScroll](https://gamerscroll.com/) - Free, no-login site that saves App Store and Google Play top-grossing and free game charts (US, Japan, Korea, Taiwan, China) and Steam concurrent players every day, with per-game rank history, country × store chart pages, and embeddable rank badges. `©` `SaaS`
 
 ## Attribution tracking
@@ -361,10 +372,12 @@ The tools listed here are not necessarily mobile analytics tools only. However t
 *   [OneLence](https://onelence.com/) - Marketing analytics: what to scale, hold or stop across ads, SEO, AI search and affiliates. `©` `SaaS`
 *   [mbuzz](https://mbuzz.co/) - server-side multi-touch attribution platform with open-source SDKs for Ruby, Node, Python, and PHP, plus a SQL-like attribution DSL. `©` `SaaS`
 *   [Cascads UTM Builder](https://cascads.com/tools/utm-builder/) - free campaign URL builder for GA4 that lowercases values and builds one tagged link per channel, with nothing leaving the browser. `©` `SaaS`
+*   [UTM Redirect Hop Checker](https://kit.chcbz.net/tools/redirect-utm-hop-check/) - Browser tool for campaign attribution QA: identifies where a captured redirect drops or changes a UTM parameter from a local Chromium HAR or TSV, without crawling the live URL. `©` `SaaS`
 *   [Appy](https://appy.to/) - Smart links and mobile SDKs for deep linking, install attribution, and in-app event and revenue tracking. SDK features require an Enterprise plan. `©` `SaaS`
 *   [Airbridge](https://www.airbridge.io/en?utm_source=github\&utm_medium=awesome_list\&utm_campaign=get_found_w46\&utm_content=awesome_analytics) - Mobile attribution SDK for subscription apps: ties Meta, Google, Apple Ads and TikTok spend to trials and revenue. Paid, 30-day free trial. `©` `SaaS`
 *   [Improvado](https://improvado.io/) - Marketing analytics platform that combines ad, web analytics and CRM data for cross-channel reporting and attribution, with an MCP server for AI agents. `©` `SaaS`
 *   [Get MCP Ads](https://www.getmcpads.com) - Hosted MCP server that connects Claude, ChatGPT and other AI assistants to 16 ad and analytics sources, including Meta, Google Ads, TikTok, GA4 and Search Console; every write is previewed and confirmed first, and the Free plan is read-only. `©` `SaaS`
+*   [500Toolbox UTM Link Builder](https://www.500toolbox.com/tools/marketing/utm-link-builder) - free UTM campaign URL builder with platform presets, live preview, auto formatting and bulk variants for any analytics platform that reads UTM parameters. `©` `SaaS`
 
 ## Social media analytics
 
@@ -373,25 +386,52 @@ The tools listed here are not necessarily mobile analytics tools only. However t
 Often there is no clear differentiation between social media management and analytics as most the tools provide analytics.
 
 *   [Brandwatch](http://www.brandwatch.com/) - Social media monitoring and analytics. `©` `SaaS`
+
 *   [Falconsocial](http://www.falconsocial.com/) - communications platform built on social media with analytics. `©` `SaaS`
+
 *   [Quintly](https://www.quintly.com/) - web-based tool to help you track, benchmark and optimize your social media performance. `©` `SaaS`
+
 *   [Buffer](https://bufferapp.com/) - Social media publishing and analytics platform. `©` `SaaS`
+
 *   [Topsy](http://topsy.com/) - Social analytics tool with search. `©` `SaaS`
+
 *   [SocialBlade](http://socialblade.com/) - premiere YouTube statistics tracking. `©` `SaaS`
+
+*   [Gedi](https://www.gedi.dev/) - Social analytics for connected Instagram, TikTok, and YouTube accounts; Free includes Instagram Insights for one professional account. Its separate 2,000 distinct-active-contact monthly limit is for messaging; eligible comment-to-DM depends on Meta access. `Free` `SaaS`
+
 *   [Open Channel Stats](https://openchannelstats.com) - Browse real YouTube channels' full owner analytics — retention, CTR, traffic sources — published by the creators themselves, not estimated; connect your own free to compare. Daily refresh; each public channel exports as a documented SQLite file. `©` `SaaS`
+
 *   [Hootsuite](https://hootsuite.com/) - Social media management dashbaord. `©` `SaaS`
+
 *   [SocialBu](https://socialbu.com/) - AI-powered social media management and analytics platform with scheduling, monitoring, and automation. `©` `SaaS`
+
 *   [Sproutsocial](http://sproutsocial.com/) - Social media management and analytics platform. `©` `SaaS`
+
 *   [AI TikTok Analyzer Pro](https://tiktok.poviai.com/) - TikTok content research: rank a creator's public videos by engagement, export comments, AI transcripts and sentiment analysis. `©` `SaaS`
+
 *   [Pulse](https://pulse.walls.sh) - Social post metrics REST API — give it a public post URL and get back views, likes, comments, shares in JSON. Covers YouTube, X/Twitter, TikTok, Bluesky, Mastodon, Instagram. No API key to start. `Free` `SaaS`
+
 *   [IGDataHub](https://igdatahub.com/) - Instagram profile lookup (followers, following, posts) and dated follower readings for the accounts it tracks. `©` `SaaS`
+
 *   [Engagement Rate Calculator](https://engagementrate.app/) - Free Chrome extension for checking engagement and standout posts on public Instagram profiles while logged in. `Free`
+
 *   [SnapDataHub](https://snapdatahub.com/) - Subscriber counts, Spotlight views and growth for public Snapchat creator profiles; earnings figures are estimates. `©` `SaaS`
+
 *   [TKMetrics](https://tkmetrics.com/) - TikTok creator reports (average views, engagement rate, posting times) and public hashtag trends. `©` `SaaS`
+
 *   [twtData](https://twtdata.com/) - X (Twitter) follower, following and tweet exports to CSV, plus an X trends archive by country. `©` `SaaS`
+
 *   [LurkAPI](https://lurkapi.com) - Social media data API: public profiles, follower counts, posts and comments from TikTok, Instagram, YouTube, X, Reddit and 11 more platforms as JSON. `©` `SaaS`
+
 *   [Social Fetch](https://www.socialfetch.dev) - Social media data API: public profiles, posts, comments and transcripts from TikTok, Instagram, YouTube, X, Reddit and LinkedIn as JSON. `©` `SaaS`
+
+*   [GetYouTubeTranscript](https://getyoutubetranscript.com/youtube-transcript-api) - YouTube data API: transcripts in any caption language, channel uploads, Shorts, live streams and community posts, playlists, search and like/dislike estimates as JSON. `©` `SaaS`
+
 *   [Adspy](https://www.adspy.sh) - MCP server for researching brands' public Meta and Google ads and their organic TikTok, YouTube and Instagram posts from Claude, ChatGPT or Codex, answered with counts and dates (never spend or ROAS). `©` `SaaS`
+
+*   [igtrackr Follower Tracker](https://igtrackr.com/tools/follower-tracker) - Instagram analytics for public accounts: on-demand profile analysis with a free account (1 a day); daily follower snapshots and email alerts are on the paid Pro plan. No Instagram login. `©` `SaaS`
+
+*   [Nolyn Reels Views Checker](https://www.nolyn.ai/tools/instagram-reels-views-checker) - Adds views, likes and comments to a supplied list of Instagram Reel links. `©` `SaaS`
 
 ## Developer analytics
 
@@ -405,8 +445,8 @@ Often there is no clear differentiation between social media management and anal
 *   [GitSpo](https://gitspo.com/) - Analytics for Open-Source. `©` `SaaS`
 *   [Hatica](https://www.hatica.io/) - Engineering Analytics to boost developer productivity `©` `SaaS`
 *   [Haystack](https://usehaystack.io) - Metrics and insights for engineering teams `©` `SaaS`
+*   [JavaScript Libraries](https://javascriptlibraries.com/compare) - Compare npm packages side by side: dependencies, TypeScript types, bundle size, security advisories and release history. `©` `SaaS`
 *   [LogBrew](https://logbrew.co/) - Error tracking, logs, traces, metrics and product events for apps, with a free plan and an MCP server for AI coding agents. `©` `SaaS`
-*   [Moiva.io](https://moiva.io/) - A dashboard with charts and graphs to evaluate and compare any npm package. `©` `SaaS`
 *   [Plandek](https://plandek.com) - Metrics and insights for software delivery `©` `SaaS`
 *   [Screenful](https://screenful.com/) - Visualise and share your project progress `©` `SaaS`
 *   [Weave](https://weaveos.com/) - Engineering analytics for code output, review quality, and AI-tool usage and costs. `©` `SaaS`
@@ -424,14 +464,14 @@ Often there is no clear differentiation between social media management and anal
 *   [Klipfolio](https://www.klipfolio.com/) - Klipfolio is an online dashboard platform for building powerful real-time business dashboards for your team or your clients. `©` `SaaS`
 *   [Vizia](https://www.brandwatch.com/products/vizia/) - Visual command center dashboarding solution `©` `SaaS`
 *   [MAD Designer](https://docs.everydayapps.com) - Native macOS and iOS ad-hoc SQL query builder, banded report layout designer, and headless Linux reporting engine supporting PostgreSQL, MySQL/MariaDB, SQL Server, and SQLite. ([Source Code (⭐2)](https://github.com/mthomason/MAD)) `MIT` `Objective-C`
-*   [Metabase](https://metabase.com/) - Metabase is the easy, open source way for everyone in your company to ask questions and learn from data. Simple Dashboarding and GUI Query tool, Nightly Emails and Slack Integration w/ PostgreSQL, MySQL, Redshift and other DBs. ([Source Code (⭐50k)](https://github.com/metabase/metabase)) `AGPL-3.0` `Java`
+*   [Metabase](https://metabase.com/) - Metabase is the easy, open source way for everyone in your company to ask questions and learn from data. Simple Dashboarding and GUI Query tool, Nightly Emails and Slack Integration w/ PostgreSQL, MySQL, Redshift and other DBs. ([Source Code (⭐51k)](https://github.com/metabase/metabase)) `AGPL-3.0` `Java`
 *   [Chartbrew](https://chartbrew.com) - Chartbrew allows you to query your databases and APIs to create live charts and visualize your data. Featuring automatic chart updates, sharing, embedding, printing, exporting, and team support with granular permissions. ([Demo](https://app.chartbrew.com/live-demo), [Source Code (⭐4.1k)](https://github.com/chartbrew/chartbrew)) `MIT` `NodeJS` `SaaS` `Self-Hosted`
 *   [Conyso Lens](https://conyso.com/lens.html?utm_source=github\&utm_medium=directory\&utm_campaign=listing) - General-purpose data-visualization studio: point it at any dataset and get publication-quality charts across 112 chart types, each with a plain-English, rule-based read (never AI-generated). Runs entirely in the browser; nothing you load ever leaves it. Self-host option available. `©` `SaaS` `Self-Hosted`
 *   [Redash](http://redash.io) - connect to over 18 types of databases (SQL and "NoSQL"), query your data, visualize it and create dashboards. Everything has a URL that can be shared. Slack and HipChat integration. ([Demo](https://demo.redash.io), [Source Code (⭐29k)](https://github.com/getredash/redash)) `BSD-2-Clause` `Python`
 *   [Superset](http://superset.apache.org/) - Modern, enterprise-ready business intelligence web application. ([Source Code (⭐76k)](https://github.com/apache/incubator-superset)) `Apache-2.0` `Python`
 *   [Socioboard](https://socioboard.org/) - `⚠` Social media management, analytics, and reporting platform supporting nine social media networks out-of-the-box. ([Source Code (⭐1.5k)](https://github.com/socioboard/Socioboard-4.0)) `GPL-3.0` `C#/JavaScript`
 *   [Edalitics](https://www.edalitics.com) - Open source analytics/BI tool.  ([Source Code (⭐217)](https://github.com/jortilles/EDA)) `©` `SaaS` `AGPL-3.0` `Angular/Nodejs`
-*   [DAC](https://getbruin.com/docs/dac/) - dashboard-as-code tool that defines dashboards in YAML and TSX, with a built-in semantic layer for metrics and dimensions. ([Source Code (⭐805)](https://github.com/bruin-data/dac)) `AGPL-3.0` `Go` `Self-Hosted`
+*   [DAC](https://getbruin.com/docs/dac/) - dashboard-as-code tool that defines dashboards in YAML and TSX, with a built-in semantic layer for metrics and dimensions. ([Source Code (⭐812)](https://github.com/bruin-data/dac)) `AGPL-3.0` `Go` `Self-Hosted`
 
 <!---->
 
@@ -440,23 +480,28 @@ Often there is no clear differentiation between social media management and anal
 <!---->
 
 *   [DataHub Pro](https://www.datahubpro.co.uk/) - AI analytics for spreadsheets: turn an Excel or CSV file into dashboards, forecasts and reports, with an audit trail for every number. Built for small teams without a data engineer. `SaaS`
-*   [GeoSQL (⭐692)](https://github.com/dekart-xyz/geosql) - AI-native geospatial analytics. Claude/Codex skill that turns natural language into validated SQL + maps on BigQuery and Snowflake. `MIT` `Python`
+*   [GeoSQL (⭐693)](https://github.com/dekart-xyz/geosql) - AI-native geospatial analytics. Claude/Codex skill that turns natural language into validated SQL + maps on BigQuery and Snowflake. `MIT` `Python`
 *   [arcodash](https://www.arcodash.com/) - SQL dashboards that check their own numbers: connect a database, build dashboards, and get alerts on freshness, row count and null-rate checks. Unlimited seats. `©` `SaaS`
-*   [Dekart](https://dekart.xyz) - Open-source geospatial analytics. Turn SQL on BigQuery/Snowflake/PostGIS into shareable interactive maps. ([Source Code (⭐444)](https://github.com/dekart-xyz/dekart)) `AGPL-3.0` `Go` `Self-Hosted` `SaaS`
+*   [Dekart](https://dekart.xyz) - Open-source geospatial analytics. Turn SQL on BigQuery/Snowflake/PostGIS into shareable interactive maps. ([Source Code (⭐447)](https://github.com/dekart-xyz/dekart)) `AGPL-3.0` `Go` `Self-Hosted` `SaaS`
 *   [Better Analyst](https://betteranalyst.com/) - AI data analyst that connects GA4, Sheets, SQL and BigQuery, answers questions in plain English with the SQL/Python shown, and builds dashboards and scheduled reports. `©` `SaaS`
 *   [Lookout](https://lookoutstats.com/) - Vercel Web Analytics and Speed Insights for all your Vercel projects on one board, with alerts, read-only share links, a REST API and an MCP server. Free for up to 100 projects. `©` `SaaS`
 *   [Web-to-Web BI Board](https://www.roimobi.com/open-source/cohort-roas-ltv-dashboard) - Cohort ROAS and LTV dashboard for subscription web funnels: payback from day 0 to day 360, sBG forecasts with 80 % intervals, real-time spend and a funnel map. Static, reads one JSON file, no backend. ([Demo](https://ua5er.github.io/web2web-bi-board/), [Source Code (⭐0)](https://github.com/ua5er/web2web-bi-board)) `MIT` `JavaScript`
+*   [DataLumio](https://datalumio.co/) - No-code AI analysis for spreadsheet and text data: upload a CSV or Excel file to get an interactive dashboard, descriptive statistics and plain-English summaries, or code open-ended survey and interview responses into themes. Free tier available. `©` `SaaS`
 
 # Other Awesome Lists
 
 *   Other awesome lists [awesome-awesomeness (⭐34k)](https://github.com/bayandin/awesome-awesomeness).
-*   Even more lists [awesome (⭐546k)](https://github.com/sindresorhus/awesome).
+*   Even more lists [awesome (⭐554k)](https://github.com/sindresorhus/awesome).
 *   Another list? [list (⭐12k)](https://github.com/jnv/lists).
 *   WTF! [awesome-awesome-awesome (⭐2.3k)](https://github.com/t3chnoboy/awesome-awesome-awesome).
 *   Analytics [awesome-bigdata (⭐15k)](https://github.com/onurakpolat/awesome-bigdata).
+*   Privacy-focused analytics [awesome-privacy-analytics (⭐0)](https://github.com/open-lists/awesome-privacy-analytics).
 
 # Resources and Comparisons
 
 *   [Analytics Compare](https://www.analytics-compare.com/tools/compare/) - An independent, interactive database comparing 30+ analytics tools based on features, hidden costs, and scalability risks.
+
 *   [Ditchly: Google Analytics alternatives](https://ditchly.co/alternatives/google-analytics) - Free and open-source Google Analytics alternatives, scored on one checklist from public docs, with switch guides to Plausible, Matomo, and Umami.
+
+*   [Incrementality Testing Tools Compared](https://marketingtriangulation.com/blog/incrementality-testing-tools) - Comparison of 12 incrementality testing tools (geo lift, conversion lift, MMM calibration) with prices checked on each vendor's site in December 2026 and a free CSV download.
 

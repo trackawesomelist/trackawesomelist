@@ -15,8 +15,25 @@ A curated list of awesome Common Lisp frameworks, libraries and other shiny stuf
     *   static binaries (musl)
     *   low memory usage
     *   [Announce](https://www.stylewarning.com/posts/miser/)
-        *   Miser 0.1 comes with no FFI, sockets, timers nor environment access.
     *   *Built with LLMs*.
+
+### Targetting WASM
+
+*   ECL
+*   Miser
+*   [Miricl (⭐13)](https://github.com/ak-coram/miricl) - a Common Lisp implementation for browsers, Node.js and Wasmtime, with an interactive interpreter, a self-hosted native Wasm compiler, and a whole-program optimizer. LGPL3.
+    *   "supports CLOS, conditions and restarts, cooperative green threads, JavaScript interop, ASDF and Quicklisp. You can use SLIME or SLY with a local or browser REPL, bundle libraries and save self-contained application images."
+    *   browser REPL: <https://ak-coram.github.io/miricl/>
+    *   loads ACL2, Coalton, FriCAS, Lem, Maxima…
+    *   Heavily *built with LLMs*. "Is it slop? Absolutely! I didn’t even read most of the source."
+*   [Clysm (⭐20)](https://github.com/cxxxr/clysm) - Common Lisp implementation that compiles to WebAssembly GC. Runs on Node.js and in the browser at about the speed of SBCL. MIT.
+    *   browser REPL: <https://cxxxr.github.io/clysm/>
+    *   Lem in the browser: <https://cxxxr.github.io/lem/> (22MB)
+    *   "CLOS with the metaobject protocol, the condition system, loop, format and the pretty printer are implemented, as are Gray streams and package-local nicknames. ASDF and Quicklisp work."
+    *   "Threads (green threads) with Bordeaux Threads, sockets and subprocesses work on Node.js. SLIME connects to a SWANK server."
+    *   [Clairn (⭐4)](https://github.com/cxxxr/clairn) - A web browser written from scratch in Common Lisp. MIT.
+        *   programs "can be built into one executable drawn by Clairn, with no browser, Electron or Node.js at run time".
+    *   Heavily *built with LLMs*.
 
 ## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
 

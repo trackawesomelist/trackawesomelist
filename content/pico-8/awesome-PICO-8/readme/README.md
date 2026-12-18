@@ -14,7 +14,7 @@ A curated list of awesome PICO-8 resources, carts, tools and more
 ![tools](https://www.lexaloffle.com/gfx/p8_tracker.gif)
 ![code](https://www.lexaloffle.com/gfx/p8_cast.gif)
 
-A curated list of PICO-8 resources, tutorials, tools and more. Inspired by the [awesome (⭐538k)](https://github.com/sindresorhus/awesome) list thing. You might also like [awesome-lua (⭐4.6k)](https://github.com/LewisJEllis/awesome-lua) and [awesome-love2d (⭐4.6k)](https://github.com/JanWerder/awesome-love2d).
+A curated list of PICO-8 resources, tutorials, tools and more. Inspired by the [awesome (⭐554k)](https://github.com/sindresorhus/awesome) list thing. You might also like [awesome-lua (⭐4.6k)](https://github.com/LewisJEllis/awesome-lua) and [awesome-love2d (⭐4.6k)](https://github.com/JanWerder/awesome-love2d).
 
 PICO-8 is a fantasy console for making, sharing and playing tiny games and other computer programs. When you turn it on, the machine greets you with a shell for typing in a subset of [Lua](https://www.lua.org/) commands and provides simple built-in tools for creating your own cartridges.
 
@@ -110,15 +110,16 @@ PICO-8 is a fantasy console for making, sharing and playing tiny games and other
 *   [picoCAD](https://johanpeitz.itch.io/picocad) - A PICO-8 program to build and texture lowpoly 3D models.
 *   [pico8-deploy (⭐34)](https://github.com/tducasse/pico8-deploy) - An easy way to export and deploy PICO-8 projects to itch.io
 *   [yap8b (⭐2)](https://github.com/Enerccio/yap8b) - Build tool for creating pico carts from multiple source files.
-*   [TS-PICO-8 (⭐49)](https://github.com/tmountain/pico-8-typescript) - Create PICO-8 games using TypeScript.
+*   [TS-PICO-8 (⭐50)](https://github.com/tmountain/pico-8-typescript) - Create PICO-8 games using TypeScript.
 *   [Shrinko8 (⭐180)](https://github.com/thisismypassport/shrinko8) - A minifier that aggressively shrinks Pico-8 code size. Also includes a linter and other tools.
-*   [jspicl (⭐70)](https://github.com/jspicl/jspicl) - Write PICO-8 games in JavaScript or TypeScript, with live reloading so you can see your changes instantly!
+*   [jspicl (⭐71)](https://github.com/jspicl/jspicl) - Write PICO-8 games in JavaScript or TypeScript, with live reloading so you can see your changes instantly!
 *   [pico8-map-render (⭐0)](https://github.com/CJianYu/pico8-map-render) - Renders a cart's map layer to a PNG, including the lower 32 rows of maps taller than 32 tiles that live in the shared sprite-sheet area.
+*   [PixelArtHive PICO-8 palette](https://pixelarthive.com/palettes#pico-8) - Shows the 16-color palette with a conversion preview and downloadable palette files.
 
 ### Libraries
 
 *   [pico-test (⭐47)](https://github.com/jozanza/pico-test) - PICO-8 testing framework.
-*   [Lib-Pico8 (⭐198)](https://github.com/clowerweb/Lib-Pico8) - A Pico-8 library of useful common functions.
+*   [Lib-Pico8 (⭐199)](https://github.com/clowerweb/Lib-Pico8) - A Pico-8 library of useful common functions.
 *   [pico8-missing-builtins (⭐30)](https://github.com/adamscott/pico8-missing-builtins) - Provides Lua built-in functions to pico8.
 *   [Pico-Kit (⭐89)](https://github.com/outkine/pico-kit) - An opinionated collection of Pico-8 helpers that make it easier to get going.  Adds OOP, better debugging, and physics.
 *   [PICO-Tween (⭐96)](https://github.com/JoebRogers/PICO-Tween) - A small library of tweening/easing functions for use in the PICO-8 fantasy console, inspired by Robert Penner's easing functions.
@@ -142,7 +143,7 @@ PICO-8 is a fantasy console for making, sharing and playing tiny games and other
 
 ### Programming Fonts
 
-You might be interested to install [pico-8 programming fonts (⭐127)](https://github.com/juanitogan/p8-programming-fonts) they support the pico-8 custom characters as well as various fonts (bitmap and regular anti-aliased fonts). Check the [BBS thread here](https://www.lexaloffle.com/bbs/?tid=28975).
+You might be interested to install [pico-8 programming fonts (⭐129)](https://github.com/juanitogan/p8-programming-fonts) they support the pico-8 custom characters as well as various fonts (bitmap and regular anti-aliased fonts). Check the [BBS thread here](https://www.lexaloffle.com/bbs/?tid=28975).
 
 How to install the font(s):
 
@@ -172,12 +173,14 @@ How to install the font(s):
 ### Clones
 
 *   [TIC-80 by Nesbox](https://nesbox.itch.io/tic) - Tiny Computer, available on HTML 5, Windows, Linux 32/64bit, Android & MacOSX
-*   [PicoLove (⭐893)](https://github.com/picolove/picolove) - Pico-8 Reimplementation in LÖVE.
+*   [PicoLove (⭐896)](https://github.com/picolove/picolove) - Pico-8 Reimplementation in LÖVE.
 *   [LIKO-12 (⭐1.2k)](https://github.com/RamiLego4Game/LIKO-12) - An open source fantasy computer made using LÖVE with 96kb RAM.
-*   [Pikuseru (⭐119)](https://github.com/PikuseruConsole/pikuseru) - Open Source Fantasy Console in pure Rust \[Core].
+*   [Pikuseru (⭐120)](https://github.com/PikuseruConsole/pikuseru) - Open Source Fantasy Console in pure Rust \[Core].
 *   [tac08](https://0xcafed00d.itch.io/tac08-rg350) - tac08 is an emulation of the runtime part of the Pico-8 fantasy console, running on RG350 handheld game console.
 *   [LowRes NX](https://lowresnx.inutilis.com/) - Fantasy Console available on IOS, MacOS, Windows, Linux, and GameShell (BASIC code support)
 *   [BeetPx](https://beetpx.dev/) - A TypeScript framework for pixel art browser games. Heavily inspired by PICO-8.
+*   [fake-08 (⭐894)](https://github.com/jtothebell/fake-08) - PICO-8 player/emulator for console homebrew.
+*   [Picotron](https://www.lexaloffle.com/picotron.php) - A fantasy workstation by Lexaloffle, the creator of PICO-8.
 
 ### I Want to Contribute!
 

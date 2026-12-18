@@ -6,6 +6,27 @@ A curated list of awesome tools, extensions, and resources for Gemini CLI.
 
 [ Daily / [Weekly](/content/Piebald-AI/awesome-gemini-cli/week/README.md) / [Overview](/content/Piebald-AI/awesome-gemini-cli/readme/README.md) ]
 
+## [Dec 18, 2026](/content/2026/12/18/README.md)
+
+### Agent Orchestration & CLI Tools
+
+*   [tmux-canopy (⭐13)](https://github.com/jonmosco/tmux-canopy) - Daemon-free tmux sidebar that browses sessions, windows, and panes in a searchable tree and reads Gemini CLI hooks to show which agents are working or waiting for input, jump to the next one needing approval, and reply inline without switching panes. Also supports Claude Code, Codex, OpenCode and others. Apache-2.0, Linux/macOS, installs via TPM.
+
+### Commands & Extensions
+
+*   [Grades.com Reviews MCP (⭐0)](https://github.com/smart-sites/grades-reviews-mcp) - Gemini CLI extension for the Grades.com Reviews MCP, the hosted MCP server for review management: read and search a business's Google reviews and reviews from other sites, draft replies that are posted only after you confirm, send review requests and check AI Reputation (what AI assistants say about the business). Needs a Grades.com account (14-day free trial). Install: `gemini extensions install https://github.com/smart-sites/grades-reviews-mcp` (OAuth sign-in), or add `https://mcp.grades.com/mcp` with an API key under `mcpServers` in `~/.gemini/settings.json`.
+*   [Egbe Marketing Skills (⭐2)](https://github.com/egbe-ai/marketing-skills) - Four Agent Skills (SKILL.md) for founders marketing a product: find customers and demand, choose and run an acquisition test and decide from its results; check a landing page and its signup or checkout path against Meta, Google, Reddit, LinkedIn and OpenAI ad destination rules; work out SaaS unit economics; plan, launch and read a Meta (Facebook and Instagram) ads test. Markdown only, no scripts, account or API key. Apache-2.0. Install: `npx skills add egbe-ai/marketing-skills -a gemini-cli`.
+*   [QuickAds (⭐0)](https://github.com/quickads-ai/quickads-mcp) - Gemini CLI extension for ad research and ad creation, backed by a hosted Streamable HTTP MCP server with OAuth sign-in. Search ads that already ran on Meta, TikTok, YouTube, Google, LinkedIn, Instagram and Pinterest, see a brand's ad mix, find its competitors and similar ads, and get any ad's breakdown and transcript; it can also make image and video ads. Research is free with a QuickAds account; creating ads uses plan credits, and the tools quote the cost first. Install with `gemini extensions install https://github.com/quickads-ai/quickads-mcp`, then run `/mcp auth quickads`.
+
+### Development Tools & Utilities
+
+*   [PromptPad (⭐3)](https://github.com/aaravchour/PromptPad) - Free, offline native Markdown editor for Gemini CLI's Ctrl+G external-editor hand-off, with a heading outline, find and replace and live preview; Save and return sends the prompt back.
+
+### MCP Servers
+
+*   [GiftAnalyzer](https://giftanalyzer.com/mcp-server?utm_source=awesome-gemini-cli\&utm_medium=referral) ([GitHub (⭐0)](https://github.com/theguysaccount/giftanalyzer-mcp)) - Hosted Streamable HTTP MCP & HTTP x402 server (`https://giftanalyzer.com/mcp`, 8 tools) and MIT Agent Skill (`skills/giftanalyzer/SKILL.md`) that analyzes public social profiles (Instagram, Pinterest, LinkedIn, X, TikTok) and curates real shoppable gifts across eBay, Etsy, Amazon, and Open Library. Includes 5 free zero-auth tools (pricing, 2026 holiday shipping deadlines, live catalog previews, Stripe/USDC checkout, payment verification) and 3 paid AI tools via Stripe passes ($9+) or Base Mainnet USDC x402 ($0.15-$0.50/call). Add with `gemini mcp add --transport http giftanalyzer https://giftanalyzer.com/mcp` or `npx skills add theguysaccount/giftanalyzer-mcp`.
+*   [GeminiLaunch](https://www.geminilaunch.com/mcp?utm_source=awesome-gemini-cli\&utm_medium=referral) - Hosted Streamable HTTP MCP server (`https://www.geminilaunch.com/api/mcp`, OAuth 2.1) and MIT Agent Skills (`geminilaunch-publish`, `geminilaunch-update`, [source (⭐0)](https://github.com/FlicLabs/agent-skills)) for publishing HTML, React (JSX), and static ZIP sites to live HTTPS URLs from Gemini CLI without GitHub or a terminal. Free tier: 3 live HTTPS sites, 20 publishes/day, 5 MB uploads, free SSL (custom domains from Lite, $4/mo annual / $5/mo monthly). Add with: `gemini mcp add --transport http geminilaunch https://www.geminilaunch.com/api/mcp` or `npx skills add FlicLabs/agent-skills`.
+
 ## [Dec 17, 2026](/content/2026/12/17/README.md)
 
 ### Commands & Extensions
@@ -253,8 +274,8 @@ A curated list of awesome tools, extensions, and resources for Gemini CLI.
 
 ### Development Tools & Utilities
 
-*   [tokenpenny (⭐0)](https://github.com/0718lol/tokenpenny) - Local CLI that reads Gemini CLI's recorded session token summaries (plus Claude Code, Codex, OpenCode) and attributes spend to projects, git branches and pull requests. Zero config, no API keys, MIT. Run with `npx tokenpenny`.
-*   [skill-slim (⭐0)](https://github.com/0718lol/skill-slim) - Health check for the skills, rules and context files Gemini CLI (and eight other agents) loads into every conversation: prices always-on context in tokens and dollars, flags duplicate and never-invoked skills, and quarantines them reversibly. Zero dependencies, local web dashboard.
+*   [tokenpenny (⭐1)](https://github.com/0718lol/tokenpenny) - Local CLI that reads Gemini CLI's recorded session token summaries (plus Claude Code, Codex, OpenCode) and attributes spend to projects, git branches and pull requests. Zero config, no API keys, MIT. Run with `npx tokenpenny`.
+*   [skill-slim (⭐1)](https://github.com/0718lol/skill-slim) - Health check for the skills, rules and context files Gemini CLI (and eight other agents) loads into every conversation: prices always-on context in tokens and dollars, flags duplicate and never-invoked skills, and quarantines them reversibly. Zero dependencies, local web dashboard.
 
 ### MCP Servers
 
@@ -831,7 +852,7 @@ A curated list of awesome tools, extensions, and resources for Gemini CLI.
 
 ### Commands & Extensions
 
-*   [Kuudo Skills (⭐4)](https://github.com/KuudoAI/skills) - Gemini CLI extension with 22 Agent Skills for Amazon sellers and advertisers: Sponsored Products and Brands audits, search-term mining, budget pacing, DSP and Amazon Marketing Cloud, listings, product images, repricing, FBA inbound, and profitability, built for Kuudo's hosted Amazon Ads and SP-API MCP servers. Price, budget, listing, and shipment writes are previewed and wait for your approval. Install with `gemini extensions install https://github.com/KuudoAI/skills`. PolyForm Shield 1.0.0 (source-available).
+*   [Kuudo Skills (⭐5)](https://github.com/KuudoAI/skills) - Gemini CLI extension with 22 Agent Skills for Amazon sellers and advertisers: Sponsored Products and Brands audits, search-term mining, budget pacing, DSP and Amazon Marketing Cloud, listings, product images, repricing, FBA inbound, and profitability, built for Kuudo's hosted Amazon Ads and SP-API MCP servers. Price, budget, listing, and shipment writes are previewed and wait for your approval. Install with `gemini extensions install https://github.com/KuudoAI/skills`. PolyForm Shield 1.0.0 (source-available).
 *   [Gemini Safety Net (⭐3)](https://github.com/kenryu42/gemini-safety-net) - Gemini CLI extension that runs [cc-safety-net (⭐2.2k)](https://github.com/kenryu42/cc-safety-net) as a `BeforeTool` hook. It blocks destructive Git and filesystem commands, and reads of secrets such as SSH keys and `.env` files, before Gemini runs the tool call. It parses the command, so wrapped forms such as `bash -c` are also checked. It is not a sandbox. MIT. Install with `gemini extensions install https://github.com/kenryu42/gemini-safety-net`.
 
 ### Development Tools & Utilities
@@ -978,7 +999,7 @@ A curated list of awesome tools, extensions, and resources for Gemini CLI.
 
 ### MCP Servers
 
-*   [Selvedge (⭐28)](https://github.com/masondelan/selvedge) - Local SQLite decision memory for Gemini CLI via stdio MCP, storing explicit decisions, reasons, and rejected approaches for retrieval across sessions. Setup: `selvedge setup --agent gemini`.
+*   [Selvedge (⭐29)](https://github.com/masondelan/selvedge) - Local SQLite decision memory for Gemini CLI via stdio MCP, storing explicit decisions, reasons, and rejected approaches for retrieval across sessions. Setup: `selvedge setup --agent gemini`.
 *   [Unsora (⭐3)](https://github.com/Shipped-Studio/unsora) - AI content generation and social media scheduling from Gemini CLI: generate images, video, music and voiceovers, clip long videos into short clips, and schedule or publish posts to YouTube, TikTok, Instagram, Facebook, LinkedIn, Bluesky, Threads and Pinterest. Official open-source MCP server (AGPL-3.0, in `apps/mcp`), hosted as remote Streamable HTTP with OAuth sign-in or an API key. Paid plans from $19/month with a 3-day free trial. Add with: `gemini mcp add --transport http unsora https://mcp.tryunsora.com/mcp`.
 *   [looot (⭐3)](https://github.com/loootai/looot-mcp) - Remote MCP server (OAuth sign-in) that searches, prices and runs 2,500+ data API endpoints from 90+ providers (emails, phones, company and people search, Google results, web pages) on one prepaid balance. Ships a Gemini CLI extension manifest.
 *   [BulkPublish (⭐5)](https://github.com/azeemkafridi/bulkpublish-api/tree/main/mcp-server) - Draft, schedule, cross-post and analyze social media posts on 15 platforms (Instagram, TikTok, YouTube, X, LinkedIn, Bluesky and more) from Gemini CLI. Hosted Streamable HTTP with OAuth sign-in, or local stdio via `npx -y @bulkpublish/mcp-server` with an API key; free plan available. MIT. Add with: `gemini mcp add --transport http bulkpublish https://mcp.bulkpublish.com/mcp`.

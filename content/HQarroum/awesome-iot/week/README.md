@@ -8,6 +8,10 @@
 
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
+### Software / Frameworks
+
+*   [ESPHome (⭐12k)](https://github.com/esphome/esphome) - System to configure ESP8266/ESP32 microcontrollers with YAML and control them remotely through home automation systems.
+
 ### Software / Miscellaneous
 
 *   [Home Twin (⭐28)](https://github.com/Alex-2t/home-twin) - Live 3D floor plan of your home for Home Assistant: draw it over a photo of your plan or let AI read the photo; lights, doors, curtains, climate and sensors live in 3D. No Blender, no YAML.
@@ -31,7 +35,7 @@
 
 ### Software / Libraries and Tools
 
-*   [Tapo (⭐884)](https://github.com/mihai-dinculescu/tapo) - Rust API, Python API, and MCP Server for TP-Link Tapo smart devices.
+*   [Tapo (⭐893)](https://github.com/mihai-dinculescu/tapo) - Rust API, Python API, and MCP Server for TP-Link Tapo smart devices.
 
 ## [Nov 16 - Nov 22, 2026](/content/2026/46/README.md)
 

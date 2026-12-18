@@ -6,6 +6,17 @@ A curated list of awesome PICO-8 resources, carts, tools and more
 
 [ Daily / [Weekly](/content/pico-8/awesome-PICO-8/week/README.md) / [Overview](/content/pico-8/awesome-PICO-8/readme/README.md) ]
 
+## [Dec 18, 2026](/content/2026/12/18/README.md)
+
+### Contents / Tools
+
+*   [PixelArtHive PICO-8 palette](https://pixelarthive.com/palettes#pico-8) - Shows the 16-color palette with a conversion preview and downloadable palette files.
+
+### Contents / Clones
+
+*   [fake-08 (⭐894)](https://github.com/jtothebell/fake-08) - PICO-8 player/emulator for console homebrew.
+*   [Picotron](https://www.lexaloffle.com/picotron.php) - A fantasy workstation by Lexaloffle, the creator of PICO-8.
+
 ## [Nov 28, 2026](/content/2026/11/28/README.md)
 
 ### Contents / Tools
@@ -28,7 +39,7 @@ A curated list of awesome PICO-8 resources, carts, tools and more
 
 ### Contents / Tools
 
-*   [jspicl (⭐70)](https://github.com/jspicl/jspicl) - Write PICO-8 games in JavaScript or TypeScript, with live reloading so you can see your changes instantly!
+*   [jspicl (⭐71)](https://github.com/jspicl/jspicl) - Write PICO-8 games in JavaScript or TypeScript, with live reloading so you can see your changes instantly!
 
 ## [Dec 04, 2025](/content/2025/12/04/README.md)
 
@@ -60,7 +71,7 @@ A curated list of awesome PICO-8 resources, carts, tools and more
 
 ### Contents / Clones
 
-*   [Pikuseru (⭐119)](https://github.com/PikuseruConsole/pikuseru) - Open Source Fantasy Console in pure Rust \[Core].
+*   [Pikuseru (⭐120)](https://github.com/PikuseruConsole/pikuseru) - Open Source Fantasy Console in pure Rust \[Core].
 
 ## [Jan 24, 2023](/content/2023/01/24/README.md)
 
@@ -94,7 +105,7 @@ A curated list of awesome PICO-8 resources, carts, tools and more
 
 ### Contents / Tools
 
-*   [TS-PICO-8 (⭐49)](https://github.com/tmountain/pico-8-typescript) - Create PICO-8 games using TypeScript.
+*   [TS-PICO-8 (⭐50)](https://github.com/tmountain/pico-8-typescript) - Create PICO-8 games using TypeScript.
 
 ## [Jun 06, 2022](/content/2022/06/06/README.md)
 
@@ -106,7 +117,7 @@ A curated list of awesome PICO-8 resources, carts, tools and more
 
 ### Contents / Clones
 
-*   [PicoLove (⭐893)](https://github.com/picolove/picolove) - Pico-8 Reimplementation in LÖVE.
+*   [PicoLove (⭐896)](https://github.com/picolove/picolove) - Pico-8 Reimplementation in LÖVE.
 
 ## [Jun 28, 2021](/content/2021/06/28/README.md)
 
@@ -355,7 +366,7 @@ A curated list of awesome PICO-8 resources, carts, tools and more
 ### Contents / Libraries
 
 *   [pico-test (⭐47)](https://github.com/jozanza/pico-test) - PICO-8 testing framework.
-*   [Lib-Pico8 (⭐198)](https://github.com/clowerweb/Lib-Pico8) - A Pico-8 library of useful common functions.
+*   [Lib-Pico8 (⭐199)](https://github.com/clowerweb/Lib-Pico8) - A Pico-8 library of useful common functions.
 *   [pico8-missing-builtins (⭐30)](https://github.com/adamscott/pico8-missing-builtins) - Provides Lua built-in functions to pico8.
 
 ### Contents / Hacks - undocumented PICO-8 features

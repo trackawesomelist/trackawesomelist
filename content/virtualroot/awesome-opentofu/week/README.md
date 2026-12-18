@@ -12,6 +12,10 @@ A curated list of OpenTofu tools, resources, and related projects.
 
 *   [Stack Lifecycle Deployment (⭐259)](https://github.com/D10S0VSkY-OSS/Stack-Lifecycle-Deployment) - Open source, self-hosted portal to plan, approve, deploy, detect drift and destroy Terraform, OpenTofu, Pulumi, CloudFormation, CDK, Ansible, Helm and Kustomize stacks, with workflows, schedules, cost estimates and an MCP server.
 
+### Tools / Registry
+
+*   [Depot Packages](https://depot.dev/docs/packages/terraform) - Managed private registry for modules and providers, with a cache for OpenTofu Registry providers.
+
 ## [Dec 14 - Dec 20, 2026](/content/2026/50/README.md)
 
 ### Tools / Wrappers

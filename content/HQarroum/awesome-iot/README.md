@@ -6,6 +6,12 @@
 
 [ Daily / [Weekly](/content/HQarroum/awesome-iot/week/README.md) / [Overview](/content/HQarroum/awesome-iot/readme/README.md) ]
 
+## [Dec 18, 2026](/content/2026/12/18/README.md)
+
+### Software / Frameworks
+
+*   [ESPHome (⭐12k)](https://github.com/esphome/esphome) - System to configure ESP8266/ESP32 microcontrollers with YAML and control them remotely through home automation systems.
+
 ## [Dec 16, 2026](/content/2026/12/16/README.md)
 
 ### Software / Miscellaneous
@@ -40,7 +46,7 @@
 
 ### Software / Libraries and Tools
 
-*   [Tapo (⭐884)](https://github.com/mihai-dinculescu/tapo) - Rust API, Python API, and MCP Server for TP-Link Tapo smart devices.
+*   [Tapo (⭐893)](https://github.com/mihai-dinculescu/tapo) - Rust API, Python API, and MCP Server for TP-Link Tapo smart devices.
 
 ## [Nov 14, 2026](/content/2026/11/14/README.md)
 
