@@ -6,6 +6,16 @@ Collections of awesome neovim plugins.
 
 [ Daily / [Weekly](/content/rockerBOO/awesome-neovim/week/README.md) / [Overview](/content/rockerBOO/awesome-neovim/readme/README.md) ]
 
+## [Dec 19, 2026](/content/2026/12/19/README.md)
+
+### Terminal Integration / CSV Files
+
+*   [pyeprog/termode.nvim (⭐2)](https://github.com/pyeprog/termode.nvim) - Full editing and LSP support for shell commands, including support for multiple sessions, automatic CWD synchronization, and opening files from the shell.
+
+### Code Runner / Quickfix
+
+*   [GeorgeKiritsis/folio.nvim (⭐3)](https://github.com/GeorgeKiritsis/folio.nvim) - Edit Jupyter notebooks with Vim motions, and run cells on a Jupyter kernel.
+
 ## [Dec 18, 2026](/content/2026/12/18/README.md)
 
 ### AI / Diagnostics

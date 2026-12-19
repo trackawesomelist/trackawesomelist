@@ -21,6 +21,14 @@ Collections of awesome neovim plugins.
 
 *   [ice345/markdown-table-wrap.nvim (⭐45)](https://github.com/ice345/markdown-table-wrap.nvim) - Render wide Markdown tables with wrapped cells in full-document, inline, or floating views, without rewriting the source.
 
+### Terminal Integration / CSV Files
+
+*   [pyeprog/termode.nvim (⭐2)](https://github.com/pyeprog/termode.nvim) - Full editing and LSP support for shell commands, including support for multiple sessions, automatic CWD synchronization, and opening files from the shell.
+
+### Code Runner / Quickfix
+
+*   [GeorgeKiritsis/folio.nvim (⭐3)](https://github.com/GeorgeKiritsis/folio.nvim) - Edit Jupyter notebooks with Vim motions, and run cells on a Jupyter kernel.
+
 ## [Dec 14 - Dec 20, 2026](/content/2026/50/README.md)
 
 ### AI / Diagnostics

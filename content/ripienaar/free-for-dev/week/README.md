@@ -44,6 +44,10 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 *   [BitHut](https://bithut.app) - Smart hosting for sites, bots and scripts with one shared memory for the whole team. Deploy your work straight from your AI assistant over MCP or from GitHub and GitLab, and keep project memory as docs, a log of decisions and personal notes. Free plan: one static site with no time limit, a custom domain with HTTPS and CDN, no credit card.
 
+### Tunneling, WebRTC, Web Socket Servers and Other Routers
+
+*   [Underpass](https://getunderpass.com/) - Mesh VPN that connects all your computers and servers in one private network, with direct encrypted connections, remote control and AI agents that fix machines after you approve. Free plan for up to 6 users and 100 devices, with every feature included and commercial use allowed.
+
 ### Design and UI
 
 *   [app.page](https://app.page) - A website builder for landing, support and privacy pages that app stores ask for. Free for 1 app, and includes access to all themes, multi-language support, free subdomain with a small app.page badge and hosting. It also has a free screenshot generator with no account needed.

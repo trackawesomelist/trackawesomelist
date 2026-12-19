@@ -234,7 +234,7 @@ A collaborative list of great resources about RESTful API architecture, developm
 *   [ExtendsClass](https://extendsclass.com/rest-client-online.html) - Make HTTP requests with a simple web-based HTTP client.
 *   [TestMace](https://testmace.com) - Cross-platform simple but powerful IDE for API automation testing.
 *   [Milkman (⭐1.4k)](https://github.com/warmuuh/milkman) - Extensible cross-platform request/response workbench, not only for http calls.
-*   [Schemathesis (⭐3.8k)](https://github.com/schemathesis/schemathesis) - Property-based testing tool for web applications built with Open API and GraphQL specifications.
+*   [Schemathesis (⭐3.9k)](https://github.com/schemathesis/schemathesis) - Property-based testing tool for web applications built with Open API and GraphQL specifications.
 *   [Step CI (⭐1.9k)](https://github.com/stepci/stepci) - Open-source framework for API Quality Assurance, which tests REST, GraphQL and gRPC automated and from Open API spec.
 *   [RestQA (⭐93)](https://github.com/restqa/restqa) - A REST API testing Framework based on BDD / Gherkin to manage microservice local testing.
 *   [Postman](https://www.postman.com/) - Cross-platform API development and testing platform.
@@ -254,6 +254,7 @@ A collaborative list of great resources about RESTful API architecture, developm
 *   [Mockoon](https://mockoon.com) - Easily create mock APIs locally. No remote deployment, no account required, open source.
 *   [Mockintosh](https://mockintosh.io/) - A mock server generator that's capable to generate RESTful APIs and communicate with the message queues to mimick asynchronous tasks.
 *   [Mockae](https://mockae.com/) - Fake REST API powered by Lua.
+*   [Hookdeck Inspect](https://inspect.hookdeck.com) - Free, no-signup webhook tester with temporary HTTPS URLs, payload inspection, and example payloads from 500+ platforms.
 
 ### Debugging Proxies
 
@@ -286,7 +287,7 @@ A collaborative list of great resources about RESTful API architecture, developm
 
 ## API Gateway
 
-*   [Kong (⭐44k)](https://github.com/Kong/kong) - Scalable, distributed, and plugin oriented API gateway backed by Nginx.
+*   [Kong (⭐45k)](https://github.com/Kong/kong) - Scalable, distributed, and plugin oriented API gateway backed by Nginx.
 *   [Tyk API Gateway (⭐11k)](https://github.com/TykTechnologies/tyk) - Lightweight API gateway with analytics logging, written in Go.
 *   [API Umbrella (⭐2.2k)](https://github.com/NREL/api-umbrella) - API management platform for exposing web services, with web interface and analytics, written in Lua.
 *   [WSO2 API Management (⭐1.1k)](https://github.com/wso2/product-apim) - API management tool with lightweight gateway and API lifecycle management, written in Java.
