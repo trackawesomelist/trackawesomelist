@@ -6,6 +6,24 @@ A curated list of awesome tools, extensions, and resources for Gemini CLI.
 
 [ Daily / [Weekly](/content/Piebald-AI/awesome-gemini-cli/week/README.md) / [Overview](/content/Piebald-AI/awesome-gemini-cli/readme/README.md) ]
 
+## [Dec 19, 2026](/content/2026/12/19/README.md)
+
+### Commands & Extensions
+
+*   [LLMs.txt & Technical SEO Auditor (⭐1)](https://github.com/thanvantuan/llms-txt-seo-auditor) - Gemini CLI extension (`gemini-extension.json`), zero-auth remote Streamable HTTP MCP server (`https://radar-day-gia.radardaygia.workers.dev/mcp`), and `SKILL.md` that audits any public website across 10 Technical SEO and AI-Search checks (`/llms.txt`, `robots.txt` AI crawlers, Schema JSON-LD, `sitemap.xml`, SPA Soft-200 fallbacks, HTTP WAF challenges) plus e-commerce CSV margin checks. MIT. Install: `gemini extensions install https://github.com/thanvantuan/llms-txt-seo-auditor`.
+
+### Development Tools & Utilities
+
+*   [AI Coding 福利站导航 / AI Coding Welfare Navigator](https://ai.6659993.xyz/) - MIT-licensed Chinese directory tracking registration and daily check-in credit offers, model-rate and availability snapshots, setup helpers and domestic mirrors for 19 third-party API relay services used with Claude Code, Codex and similar coding agents; live data is dated and community-maintained.
+
+### MCP Servers
+
+*   [CorpusIQ](https://www.corpusiq.io/mcp?utm_source=awesome-gemini-cli\&utm_medium=referral) - Hosted remote MCP server (Streamable HTTP, OAuth sign-in with dynamic client registration or device login) for 40+ business systems such as QuickBooks, Stripe, Shopify, HubSpot, Google Analytics and Gmail, with read-only, source-cited answers. Add with: `gemini mcp add --transport http corpusiq https://mcp2.corpusiq.io/mcp`.
+*   [Scanify](https://scanify.to/developers/agents?utm_source=awesome-gemini-cli\&utm_medium=referral) ([GitHub (⭐1)](https://github.com/techkar1m/scanify-mcp)) - Link-safety MCP server: Gemini CLI can check a URL before it opens it, signs in or pays, and gets allow, review or block with reasons (redirect chain, domain age, TLS certificate, brand look-alikes). Hosted Streamable HTTP at `https://mcp.scanify.to/mcp` (free, no key, 50 link checks a day) or local via `npx -y scanify-mcp`; on the Official MCP Registry as `io.github.techkar1m/scanify`.
+*   [Magic UI (⭐236)](https://github.com/magicuidesign/mcp) - Lets Gemini CLI list animated React components and fetch their source code and installation instructions.
+*   [SuZhe AI Pricing & Status MCP (⭐0)](https://github.com/suzhe-ai/ai-pricing-mcp) - Zero-dependency read-only stdio MCP server (MIT, Node.js 18+) giving Gemini CLI and Antigravity live Google Gemini/OpenAI/Anthropic/Cursor 15-minute status probes (`/ai-status.json`), subscription vs. API cost modeling, and CC BY 4.0 pricing benchmarks from [suzhe.ai](https://suzhe.ai/en/ai-cost-calculator?utm_source=awesome-gemini-cli\&utm_medium=referral).
+*   [HeyAlgo](https://heyalgo.ai/mcp) - Hosted B2B sales and GTM MCP server (Streamable HTTP with OAuth 2.1 + PKCE + Dynamic Client Registration) for dated buying-signal account research, verified business email enrichment, multichannel outreach drafting (Email, LinkedIn, SMS, AI Voice), and Master Inbox triage with human approval before live sends. Free to start with 15,000 research credits. Install as a Gemini CLI extension via `gemini extensions install https://github.com/algominds-ai/heyalgo-plugin` or add `"heyalgo": { "httpUrl": "https://app.heyalgo.ai/api/mcp" }` under `mcpServers` in `~/.gemini/settings.json`. Plugin and 5 Agent Skills [on GitHub (⭐0)](https://github.com/algominds-ai/heyalgo-plugin).
+
 ## [Dec 18, 2026](/content/2026/12/18/README.md)
 
 ### Agent Orchestration & CLI Tools
@@ -1043,7 +1061,7 @@ A curated list of awesome tools, extensions, and resources for Gemini CLI.
 
 ### Development Tools & Utilities
 
-*   [Caprock (⭐61)](https://github.com/dspv/caprock) - Local dashboard that starts Gemini CLI sessions and follows them through the telemetry file Gemini writes, on the same screens as Claude Code, Codex and OpenCode: live activity, token cost per repository, searchable history.
+*   [Caprock (⭐68)](https://github.com/dspv/caprock) - Local dashboard that starts Gemini CLI sessions and follows them through the telemetry file Gemini writes, on the same screens as Claude Code, Codex and OpenCode: live activity, token cost per repository, searchable history.
 
 ### MCP Servers
 
@@ -1221,7 +1239,7 @@ A curated list of awesome tools, extensions, and resources for Gemini CLI.
 
 ### MCP Servers
 
-*   [Agent QA (⭐834)](https://github.com/vostride/agent-qa) - Source-available (FSL-1.1-ALv2) QA agent for natural-language web and mobile tests. Run `agent-qa mcp` for authoring, execution, artifacts, and failure triage; dashboard-backed tools need a running dashboard and `dashboardUrl`. Model and infrastructure costs are separate.
+*   [Agent QA (⭐842)](https://github.com/vostride/agent-qa) - Source-available (FSL-1.1-ALv2) QA agent for natural-language web and mobile tests. Run `agent-qa mcp` for authoring, execution, artifacts, and failure triage; dashboard-backed tools need a running dashboard and `dashboardUrl`. Model and infrastructure costs are separate.
 
 ## [Aug 16, 2026](/content/2026/08/16/README.md)
 

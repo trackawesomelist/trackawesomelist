@@ -23,6 +23,7 @@ A curated list of tools and resources for Amazon sellers.
 *   [Profit Cyclops](https://profitcyclops.com/) - Tracks profit and loss across Amazon, Walmart, TikTok Shop, Shopify and eBay, with COGS, inventory, fee, ad and FBA reimbursement reports, an MCP connector for AI assistants, and a 7-day free trial.
 *   [ProofSKU](https://proofsku.com/tools) - Free browser tools for UPC, EAN and GTIN codes: check digit calculator, list validator, fix for leading zeros lost in Excel, GTIN to UPC converter and dimensional weight. Nothing leaves the browser.
 *   [Rainsight](https://rainsight.io) - Compares each ASIN against its own sales history each morning, and gives a short list of what changed in sales, conversion, price, Buy Box or stock, with the figures behind each item. 30-day free trial.
+*   [ReviewFlow AI](https://revanaly.com) - Groups exported Amazon reviews by complaint, ranks the complaints by the number of buyers affected, and gives a list of listing, product and after-sales fixes. 3 free analyses a month.
 *   [SellerGuards](https://sellerguards.com) - Profit analytics for FBA and FBM sellers in 13 marketplaces: fees, refunds, ad spend and FIFO product costs per day and product, plus restock planning and reimbursement claims. Free plan.
 *   [Shakbar FNSKU Label Generator](https://shakbarlabs.com/tools/fnsku-label-generator/) - Makes FNSKU labels with the product title and condition on Avery 5160 sheets or thermal rolls, as a print-ready PDF. Runs in the browser. Free, no sign-up.
 *   [ShelfRules](https://shelfrules.com/) - Checks product photos against the published image rules of Amazon and six other marketplaces, links to the rule that each photo fails, and fixes photos on a white background. The checker is free.
@@ -55,7 +56,7 @@ A curated list of tools and resources for Amazon sellers.
 
 ### Other
 
-*   [Awesome KDP AI Tools (⭐4)](https://github.com/grades2018/awesome-kdp-ai-tools) - Curated list of AI and software tools for publishing books on Amazon KDP, from keyword and category research to formatting, covers and listing assets.
+*   [Awesome KDP AI Tools (⭐5)](https://github.com/grades2018/awesome-kdp-ai-tools) - Curated list of AI and software tools for publishing books on Amazon KDP, from keyword and category research to formatting, covers and listing assets.
 *   [FBA Prep List](https://fbapreplist.com/) - Free directory of 352 US Amazon FBA prep centers, searchable by state and service.
 
 ## [Nov 23 - Nov 29, 2026](/content/2026/47/README.md)

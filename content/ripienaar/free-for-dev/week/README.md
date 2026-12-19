@@ -64,6 +64,10 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 *   [ScreenshotEngine](https://www.screenshotengine.com) - A different Screenshot API that returns image, scrolling video, PDF or auto-updating screenshots from a single GET request, with full-page captures, CSS-selector captures and ad/cookie-banner blocking. Free plan includes 50 screenshots per month at 5 requests/minute, no card required.
 
+### Miscellaneous
+
+*   [SiteDetour](https://www.sitedetour.com/) - URL redirect service with automatic SSL certificates, dynamic redirection and a full REST API. Free plan includes one domain with HTTPS.
+
 ## [Dec 14 - Dec 20, 2026](/content/2026/50/README.md)
 
 ### APIs, Data, and ML

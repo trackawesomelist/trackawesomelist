@@ -6,6 +6,12 @@ Awesome Hacker News: a collection of awesome Hacker News apps, libraries, resour
 
 [ Daily / [Weekly](/content/cheeaun/awesome-hacker-news/week/README.md) / [Overview](/content/cheeaun/awesome-hacker-news/readme/README.md) ]
 
+## [Dec 19, 2026](/content/2026/12/19/README.md)
+
+### Command Line / Nevix
+
+*   [hackernews-TUI (⭐721)](https://github.com/aome510/hackernews-TUI)
+
 ## [Dec 17, 2026](/content/2026/12/17/README.md)
 
 ### API Wrappers / Nevix

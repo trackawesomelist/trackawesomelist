@@ -6,11 +6,17 @@ A curation of prompts, plugins & other Fish treasures 🐚💎
 
 [ Daily / [Weekly](/content/jorgebucaran/awsm.fish/week/README.md) / [Overview](/content/jorgebucaran/awsm.fish/readme/README.md) ]
 
+## [Dec 19, 2026](/content/2026/12/19/README.md)
+
+### Tools
+
+*   [fish-lsp (⭐349)](https://github.com/ndonfris/fish-lsp) - Language Server Protocol implementation for the fish shell language
+
 ## [Nov 19, 2026](/content/2026/11/19/README.md)
 
 ### Plugins
 
-*   [Web Search (⭐23)](https://github.com/Veirt/web-search.fish) - A plugin to search the web from Fish. Inspired by [`oh-my-zsh/web-search`](https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/web-search)
+*   [Web Search (⭐25)](https://github.com/Veirt/web-search.fish) - A plugin to search the web from Fish. Inspired by [`oh-my-zsh/web-search`](https://github.com/ohmyzsh/ohmyzsh/tree/master/plugins/web-search)
 
 ## [Jan 25, 2026](/content/2026/01/25/README.md)
 
@@ -40,7 +46,7 @@ A curation of prompts, plugins & other Fish treasures 🐚💎
 
 ### Plugins
 
-*   [Sponge (⭐459)](https://github.com/meaningful-ooo/sponge) - Clean command history from typos automatically
+*   [Sponge (⭐457)](https://github.com/meaningful-ooo/sponge) - Clean command history from typos automatically
 *   [Base16 Fish (⭐33)](https://github.com/FabioAntunes/base16-fish-shell) - A pure Fish solution to change your shell's default ANSI colors
 
 ## [Dec 21, 2022](/content/2022/12/21/README.md)
@@ -71,15 +77,15 @@ A curation of prompts, plugins & other Fish treasures 🐚💎
 
 ### Prompts
 
-*   [Hydro (⭐984)](https://github.com/jorgebucaran/hydro) - Lag-free prompt with async Git status (ooh la la)
+*   [Hydro (⭐985)](https://github.com/jorgebucaran/hydro) - Lag-free prompt with async Git status (ooh la la)
 
 ### Plugins
 
 *   [Fisher (⭐9.5k)](https://github.com/jorgebucaran/fisher) - Manage functions, completions, bindings, and snippets from the CLI
-*   [Fundle (⭐387)](https://github.com/danhper/fundle) - `config.fish`-based plugin manager
-*   [Autopair (⭐586)](https://github.com/jorgebucaran/autopair.fish) - Auto-complete matching pairs in the Fish command-line. ([Alternative (⭐301)](https://github.com/laughedelic/pisces))
-*   [Async Prompt (⭐555)](https://github.com/acomagu/fish-async-prompt) - Make your prompt asynchronous
-*   [Abbreviation Tips (⭐385)](https://github.com/Gazorby/fish-abbreviation-tips) - Remembering abbreviations by displaying tips when you can use them
+*   [Fundle (⭐386)](https://github.com/danhper/fundle) - `config.fish`-based plugin manager
+*   [Autopair (⭐588)](https://github.com/jorgebucaran/autopair.fish) - Auto-complete matching pairs in the Fish command-line. ([Alternative (⭐301)](https://github.com/laughedelic/pisces))
+*   [Async Prompt (⭐556)](https://github.com/acomagu/fish-async-prompt) - Make your prompt asynchronous
+*   [Abbreviation Tips (⭐384)](https://github.com/Gazorby/fish-abbreviation-tips) - Remembering abbreviations by displaying tips when you can use them
 
 ## [Dec 13, 2020](/content/2020/12/13/README.md)
 
@@ -92,10 +98,9 @@ A curation of prompts, plugins & other Fish treasures 🐚💎
 *   [z (⭐1.5k)](https://github.com/jethrokuan/z) - Pure-Fish [`rupa/z`](https://github.com/rupa/z)-like directory jumping
 *   [fzf (⭐2.7k)](https://github.com/PatrickF1/fzf.fish) - Ef-🐟-ient key bindings for [`junegunn/fzf`](https://github.com/junegunn/fzf). ([Alternative (⭐910)](https://github.com/jethrokuan/fzf))
 *   [nvm (⭐2.7k)](https://github.com/jorgebucaran/nvm.fish) - Node.js version manager lovingly made for Fish
-*   [Done (⭐968)](https://github.com/franciscolourenco/done) - Automatically receive notifications after a long process finishes
+*   [Done (⭐970)](https://github.com/franciscolourenco/done) - Automatically receive notifications after a long process finishes
 *   [Replay (⭐485)](https://github.com/jorgebucaran/replay.fish) - Run Bash commands replaying changes in Fish. ([Alternative (⭐2.5k)](https://github.com/edc/bass))
-*   [GitNow (⭐490)](https://github.com/joseluisq/gitnow) - A collection of utility functions to speed up your git workflow
-*   [Getopts (⭐236)](https://github.com/jorgebucaran/getopts.fish) - CLI options parser (alternative to the [`argparse`](https://fishshell.com/docs/current/cmds/argparse.html) builtin)
+*   [GitNow (⭐493)](https://github.com/joseluisq/gitnow) - A collection of utility functions to speed up your git workflow
 
 ## [Dec 10, 2020](/content/2020/12/10/README.md)
 
@@ -105,7 +110,7 @@ A curation of prompts, plugins & other Fish treasures 🐚💎
 
 ### Plugins
 
-*   [Fishtape (⭐386)](https://github.com/jorgebucaran/fishtape) - TAP-based test runner for Fish
+*   [Fishtape (⭐387)](https://github.com/jorgebucaran/fishtape) - TAP-based test runner for Fish
 
 ## [Jul 25, 2020](/content/2020/07/25/README.md)
 
@@ -123,7 +128,7 @@ A curation of prompts, plugins & other Fish treasures 🐚💎
 ### Official Resources
 
 *   [Official Site](https://fishshell.com)
-*   [GitHub Repository (⭐34k)](https://github.com/fish-shell/fish-shell)
+*   [GitHub Repository (⭐35k)](https://github.com/fish-shell/fish-shell)
 
 ### Community Resources
 

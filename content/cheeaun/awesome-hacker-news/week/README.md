@@ -8,6 +8,10 @@ Awesome Hacker News: a collection of awesome Hacker News apps, libraries, resour
 
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
+### Command Line / Nevix
+
+*   [hackernews-TUI (⭐721)](https://github.com/aome510/hackernews-TUI)
+
 ### API Wrappers / Nevix
 
 *   [DataRelay Hacker News Scraper](https://apify.com/datarelay/hacker-news-scraper)

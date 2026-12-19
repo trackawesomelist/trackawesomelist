@@ -276,6 +276,7 @@ A collection of awesome [Hacker News](https://news.ycombinator.com/) apps, libra
 *   [Node HackerNews (⭐3)](https://github.com/headcanon/node-hn)
 *   [Pyhn (⭐385)](https://github.com/socketubs/pyhn)
 *   [Circumflex (⭐2.1k)](https://github.com/bensadeh/circumflex)
+*   [hackernews-TUI (⭐721)](https://github.com/aome510/hackernews-TUI)
 
 ### Alfred workflows
 
