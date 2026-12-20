@@ -119,7 +119,7 @@ A collaborative list of awesome Zig libraries and resources.
 *   [zed-extensions/Zig (⭐99)](https://github.com/zed-extensions/zig) - Zig extension for Zed editor.
 *   [jinzhongjia/zig-lamp (⭐42)](https://github.com/jinzhongjia/zig-lamp) - Improve the Zig development experience in Neovim.
 *   [neurocyte/flow (⭐2.6k)](https://github.com/neurocyte/flow) - Flow Control - a programmer's text editor written in Zig.
-*   [jinzhongjia/zig-analyzer (⭐24)](https://github.com/jinzhongjia/zig-analyzer) - A language server (LSP) for Zig, built on an incremental query engine. AI-generated.
+*   [jinzhongjia/zig-analyzer (⭐42)](https://github.com/jinzhongjia/zig-analyzer) - A language server (LSP) for Zig, built on an incremental query engine. AI-generated.
 
 ### Linters
 
@@ -328,6 +328,7 @@ A collaborative list of awesome Zig libraries and resources.
 *   [JacobCrabill/zigdown (⭐140)](https://github.com/JacobCrabill/zigdown) - A Markdown toolset, not CommonMark-compliant by design, that renders to the terminal, HTML and Neovim, formats files and runs in-terminal slide shows. AI-assisted.
 *   [guanchzhou/zig-pkl (⭐0)](https://github.com/guanchzhou/zig-pkl) - Bindings for Apple Pkl over the Message Passing API, with typed evaluation, custom and external readers, and a Pkl-to-Zig code generator. AI-assisted.
 *   [h0rv/jsonschema.zig (⭐2)](https://github.com/h0rv/jsonschema.zig) - JSON Schema Draft 2020-12 validation and schema generation from Zig types. AI-assisted.
+*   [kristoff-it/ziggy (⭐623)](https://github.com/kristoff-it/ziggy) - Data serialization language for expressing clear API messages and config files, with schema validation and conversion to/from JSON, YAML and TOML.
 
 ### Date, Time and Timezones
 

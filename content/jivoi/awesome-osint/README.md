@@ -12,6 +12,20 @@
 
 *   [Deleted Tweets Finder](https://deletedtweetsfinder.com) - Search merged Wayback Machine captures across twitter.com, x.com, and mobile.twitter.com, verify live vs. deleted X post status, and decode 64-bit Snowflake UTC timestamps.
 
+### Social Media Tools / Reddit
+
+*   [Redditprofile](https://redditprofile.com/) - Look up a Reddit username and see its posts and comments on one page, including accounts that hide their profile activity, from Reddit's public data and the Arctic Shift archive.
+
+### Username Check / GitHub
+
+*   [Parmak İzi (⭐0)](https://github.com/cybergah/parmakizi) - Check a username across 87 public platforms. Every rule is re-verified weekly against a known account, and unclear answers are reported as unclear instead of as hits. CLI with Tor/proxy support, plus a [web version](https://parmakizi.cybergah.com).
+*   [sherlock-rs (⭐1)](https://github.com/ashhal-kaleem/sherlock-rs) - Rust reimplementation of Sherlock: hunt down social media accounts by username across 481 social networks.
+    *   [SherlockEye](https://sherlockeye.io/) - Search for publicly available information connected to a username, uncovering associated profiles and activities across the web.
+
+### Company Research / GitHub
+
+*   [Baltic Firms](https://www.balticfirms.eu/en) - Company search for Lithuania, Latvia and Estonia from the official registers: status, VAT, financial statements, taxes, with a source link on each figure.
+
 ### Domain and IP Research / GitHub
 
 *   [VPSding IP Lab](https://vpsding.com/ip/) - Free multi-source IP reputation checker fusing AbuseIPDB, 9 real-time DNSBLs, Scamalytics, ProxyCheck, IP-API, IPQuery, Shodan InternetDB, /24 subnet neighbor pollution, BGP topology, and RDAP. Free, no signup.

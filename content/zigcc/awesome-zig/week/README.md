@@ -8,6 +8,10 @@ A collaborative list of awesome Zig libraries and resources.
 
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
+### Language Essentials / File Format Processing
+
+*   [kristoff-it/ziggy (⭐623)](https://github.com/kristoff-it/ziggy) - Data serialization language for expressing clear API messages and config files, with schema validation and conversion to/from JSON, YAML and TOML.
+
 ### Systems Programming / Compilers and Interpreters
 
 *   [fola (⭐0)](https://github.com/kamalogudah/fola) - A Ruby-like programming language implemented in Zig. AI-assisted.
@@ -73,7 +77,7 @@ A collaborative list of awesome Zig libraries and resources.
 
 ### Fundamentals / Text Editors
 
-*   [jinzhongjia/zig-analyzer (⭐24)](https://github.com/jinzhongjia/zig-analyzer) - A language server (LSP) for Zig, built on an incremental query engine. AI-generated.
+*   [jinzhongjia/zig-analyzer (⭐42)](https://github.com/jinzhongjia/zig-analyzer) - A language server (LSP) for Zig, built on an incremental query engine. AI-generated.
 
 ### Language Essentials / File Format Processing
 

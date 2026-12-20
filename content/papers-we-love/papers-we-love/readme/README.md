@@ -8,13 +8,13 @@ Papers from the computer science community to read and discuss.
 
 ---
 
-## ![Papers We Love](http://paperswelove.org/images/logo-top.svg)
+## ![Papers We Love](https://paperswelove.org/images/logo-top.svg)
 
 [![Discord](https://img.shields.io/static/v1?label=Discord\&message=join%20us!\&color=mediumslateblue)](https://discord.gg/Tu2VynkRWV)
 
-**Papers We Love** (*PWL*) is a community built around reading, discussing and learning more about academic computer science papers. This repository serves as a directory of some of the best papers the community can find, bringing together documents scattered across the web. You can also visit the [Papers We Love site](http://paperswelove.org/) for more info.
+**Papers We Love** (*PWL*) is a community built around reading, discussing and learning more about academic computer science papers. This repository serves as a directory of some of the best papers the community can find, bringing together documents scattered across the web. You can also visit the [Papers We Love site](https://paperswelove.org/) for more info.
 
-Due to [licenses (⭐112k)](https://github.com/papers-we-love/papers-we-love/blob/main/.github/CONTRIBUTING.md#respect-content-licenses) we cannot always host the papers themselves (when we do, you will see a :scroll: emoji next to its title in the directory README) but we can provide links to their locations.
+Due to [licenses (⭐113k)](https://github.com/papers-we-love/papers-we-love/blob/main/.github/CONTRIBUTING.md#respect-content-licenses) we cannot always host the papers themselves (when we do, you will see a :scroll: emoji next to its title in the directory README) but we can provide links to their locations.
 
 If you enjoy the papers, perhaps stop by a local chapter meetup and join in on the vibrant discussions around them. You can also discuss *PWL* events, the content in this repository, and/or anything related to *PWL* on our [Discord](https://discord.gg/Tu2VynkRWV) server.
 
@@ -36,19 +36,18 @@ We're looking for pull requests related to papers we should add, better organiza
 
 *   [2 Minute Papers](https://www.youtube.com/user/keeroyz)
 *   [alphaXiv](https://www.alphaxiv.org/) (Adds a discussion layer; replace "arxiv" with "alphaxiv" in an arXiv paper URL)
-*   [arXiv Paper Repository](http://arxiv.org/)
-*   [arXiv Preprints Research MCP (⭐0)](https://github.com/theluckystrike/arxiv-preprints-research-mcp) (Public MCP server for searching arXiv preprints, reading abstracts, and pulling citations from AI clients)
+*   [arXiv Paper Repository](https://arxiv.org/)
 *   [Bell System Technical Journal, 1922-1983](https://archive.org/details/bstj-archives)
 *   [Best Paper Awards in Computer Science](http://jeffhuang.com/best_paper_awards.html)
 *   [cat-v.org](http://doc.cat-v.org/)
 *   [eugeneyan/applied-ml GitHub repository (⭐31k)](https://github.com/eugeneyan/applied-ml)
 *   [Facebook](https://research.facebook.com/publications/)
 *   [Functional Programming Books Review](http://alexott.net/en/fp/books/)
-*   [Google Scholar](http://scholar.google.com/citations?view_op=top_venues\&hl=en\&vq=eng) (choose a subcategory)
-*   [Gradual Typing Bibliography](http://samth.github.io/gradual-typing-bib/)
+*   [Google Scholar](https://scholar.google.com/citations?view_op=top_venues\&hl=en\&vq=eng) (choose a subcategory)
+*   [Gradual Typing Bibliography](https://samth.github.io/gradual-typing-bib/)
 *   [Lobste.rs tagged as PDF](https://lobste.rs/t/pdf)
 *   [Microsoft Research](https://www.microsoft.com/en-us/research/publications/)
-*   [MIT's Artificial Intelligence Lab Publications](http://dspace.mit.edu/handle/1721.1/39813)
+*   [MIT's Artificial Intelligence Lab Publications](https://dspace.mit.edu/handle/1721.1/39813)
 *   [MIT's Distributed System's Reading Group](http://dsrg.pdos.csail.mit.edu/)
 *   [netlib](http://www.netlib.org/)
 *   [Readings in Distributed Systems](http://christophermeiklejohn.com/distributed/systems/2013/07/12/readings-in-distributed-systems.html)
@@ -56,10 +55,10 @@ We're looking for pull requests related to papers we should add, better organiza
 *   [SciRate](https://scirate.com/)
 *   [Security Data Science Papers](http://www.covert.io/the-definitive-security-datascience-and-machinelearning-guide/)
 *   [Services Engineering Reading List (⭐3.7k)](https://github.com/mmcgrana/services-engineering)
-*   [The Morning Paper](http://blog.acolyer.org/)
+*   [The Morning Paper](https://blog.acolyer.org/)
 *   [y-archive](http://yarchive.net/comp/index.html)
 
-Please check out our [wiki-page (⭐112k)](https://github.com/papers-we-love/papers-we-love/wiki/Other-Good-Sources-of-Reading-Material) for links to blogs, books, exchanges that are worth a good read.
+Please check out our [wiki-page (⭐113k)](https://github.com/papers-we-love/papers-we-love/wiki/Other-Good-Sources-of-Reading-Material) for links to blogs, books, exchanges that are worth a good read.
 
 ### How To Read a Paper
 
@@ -90,9 +89,9 @@ See [README.md](https://github.com/papers-we-love/papers-we-love/blob/main/READM
 
 ## Contributing Guidelines
 
-Please take a look at our [CONTRIBUTING.md (⭐112k)](https://github.com/papers-we-love/papers-we-love/blob/main/.github/CONTRIBUTING.md) file.
+Please take a look at our [CONTRIBUTING.md (⭐113k)](https://github.com/papers-we-love/papers-we-love/blob/main/.github/CONTRIBUTING.md) file.
 
 ## Copyright
 
-The name "Papers We Love" and the logos for the organization are copyrighted, and under the ownership of Papers We Love Ltd, all rights reserved. When starting a chapter, please review [our guidelines (⭐112k)](https://github.com/papers-we-love/papers-we-love/wiki/Creating-a-PWL-chapter) and ask us about using the logo.
+The name "Papers We Love" and the logos for the organization are copyrighted, and under the ownership of Papers We Love Ltd, all rights reserved. When starting a chapter, please review [our guidelines (⭐113k)](https://github.com/papers-we-love/papers-we-love/wiki/Creating-a-PWL-chapter) and ask us about using the logo.
 

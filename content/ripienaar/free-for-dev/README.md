@@ -10,7 +10,8 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 ### PaaS
 
-*   [Railway](https://railway.com/) - Deploy containers, databases, sandboxes, etc. Free plan includes $5 in monthly credits, 3 services (1 vCPU, 0.5GB RAM each), 0.5GB volume storage & 10GB bucket storage (higher resources limits during 1st month)
+*   [Railway](https://railway.com/) - Deploy containers, databases, sandboxes, etc. Free plan includes $5 in monthly credits, 3 web services (1 vCPU, 0.5GB RAM each), 0.5GB volume storage & 10GB bucket storage (higher resources limits during 1st month)
+*   [Reverhost](https://reverhost.com/) - Host Docker apps, Postgres databases and S3 storage. Free plan includes 5 apps (0.5 vCPU, 256MB RAM each), 5 databases (128MB each), 5 buckets (256MB each) and 150 build minutes/month. Apps sleep after 60 minutes idle.
 
 ### IaaS
 
@@ -19,7 +20,7 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 ### Managed Data Services
 
-*   [YugabyteDB AMP (aka Aeon)](\[http://cloud.yugabyte.com/]\(https://docs.yugabyte.com/stable/yugabyte-cloud/serverless/\)) - Serverless Postgres, offering 1 cluster (currently always-on) with 2 vCPU, 16GB RAM & 100GB disk
+*   [YugabyteDB AMP (aka Aeon)](https://docs.yugabyte.com/stable/yugabyte-cloud/serverless/) - Serverless Postgres, offering 1 cluster (currently always-on) with 2 vCPU, 16GB RAM & 100GB disk
 
 ## [Dec 19, 2026](/content/2026/12/19/README.md)
 

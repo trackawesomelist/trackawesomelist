@@ -6,11 +6,15 @@ Papers from the computer science community to read and discuss.
 
 [ Daily / [Weekly](/content/papers-we-love/papers-we-love/week/README.md) / [Overview](/content/papers-we-love/papers-we-love/readme/README.md) ]
 
-## [Dec 06, 2026](/content/2026/12/06/README.md)
+## [Dec 20, 2026](/content/2026/12/20/README.md)
 
 ### Info / Other Good Places to Find Papers
 
-*   [arXiv Preprints Research MCP (⭐0)](https://github.com/theluckystrike/arxiv-preprints-research-mcp) (Public MCP server for searching arXiv preprints, reading abstracts, and pulling citations from AI clients)
+*   [arXiv Paper Repository](https://arxiv.org/)
+*   [Google Scholar](https://scholar.google.com/citations?view_op=top_venues\&hl=en\&vq=eng) (choose a subcategory)
+*   [Gradual Typing Bibliography](https://samth.github.io/gradual-typing-bib/)
+*   [MIT's Artificial Intelligence Lab Publications](https://dspace.mit.edu/handle/1721.1/39813)
+*   [The Morning Paper](https://blog.acolyer.org/)
 
 ## [Jul 01, 2026](/content/2026/07/01/README.md)
 
@@ -87,10 +91,6 @@ Papers from the computer science community to read and discuss.
 
 ## [Oct 08, 2015](/content/2015/10/08/README.md)
 
-### Info / Other Good Places to Find Papers
-
-*   [The Morning Paper](http://blog.acolyer.org/)
-
 ### Info / How To Read a Paper
 
 *   [Should I Read Papers?](http://michaelrbernste.in/2014/10/21/should-i-read-papers.html)
@@ -100,12 +100,6 @@ Papers from the computer science community to read and discuss.
 ### Info / Other Good Places to Find Papers
 
 *   [Lobste.rs tagged as PDF](https://lobste.rs/t/pdf)
-
-## [Jun 17, 2014](/content/2014/06/17/README.md)
-
-### Info / Other Good Places to Find Papers
-
-*   [Gradual Typing Bibliography](http://samth.github.io/gradual-typing-bib/)
 
 ## [May 16, 2014](/content/2014/05/16/README.md)
 
@@ -118,12 +112,6 @@ Papers from the computer science community to read and discuss.
 ### Info / Other Good Places to Find Papers
 
 *   [Services Engineering Reading List (⭐3.7k)](https://github.com/mmcgrana/services-engineering)
-
-## [Apr 09, 2014](/content/2014/04/09/README.md)
-
-### Info / Other Good Places to Find Papers
-
-*   [MIT's Artificial Intelligence Lab Publications](http://dspace.mit.edu/handle/1721.1/39813)
 
 ## [Mar 14, 2014](/content/2014/03/14/README.md)
 
@@ -146,23 +134,11 @@ Papers from the computer science community to read and discuss.
 
 *   [SciRate](https://scirate.com/)
 
-## [Mar 02, 2014](/content/2014/03/02/README.md)
-
-### Info / Other Good Places to Find Papers
-
-*   [arXiv Paper Repository](http://arxiv.org/)
-
 ## [Jan 29, 2014](/content/2014/01/29/README.md)
 
 ### Info / Other Good Places to Find Papers
 
 *   [Functional Programming Books Review](http://alexott.net/en/fp/books/)
-
-## [Jan 01, 2014](/content/2014/01/01/README.md)
-
-### Info / Other Good Places to Find Papers
-
-*   [Google Scholar](http://scholar.google.com/citations?view_op=top_venues\&hl=en\&vq=eng) (choose a subcategory)
 
 ## [Dec 31, 2013](/content/2013/12/31/README.md)
 

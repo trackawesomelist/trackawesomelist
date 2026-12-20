@@ -6,11 +6,15 @@ Papers from the computer science community to read and discuss.
 
 [ [Daily](/content/papers-we-love/papers-we-love/README.md) / Weekly / [Overview](/content/papers-we-love/papers-we-love/readme/README.md) ]
 
-## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
+## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
 ### Info / Other Good Places to Find Papers
 
-*   [arXiv Preprints Research MCP (⭐0)](https://github.com/theluckystrike/arxiv-preprints-research-mcp) (Public MCP server for searching arXiv preprints, reading abstracts, and pulling citations from AI clients)
+*   [arXiv Paper Repository](https://arxiv.org/)
+*   [Google Scholar](https://scholar.google.com/citations?view_op=top_venues\&hl=en\&vq=eng) (choose a subcategory)
+*   [Gradual Typing Bibliography](https://samth.github.io/gradual-typing-bib/)
+*   [MIT's Artificial Intelligence Lab Publications](https://dspace.mit.edu/handle/1721.1/39813)
+*   [The Morning Paper](https://blog.acolyer.org/)
 
 ## [Jul 06 - Jul 12, 2026](/content/2026/27/README.md)
 
@@ -87,10 +91,6 @@ Papers from the computer science community to read and discuss.
 
 ## [Oct 12 - Oct 18, 2015](/content/2015/41/README.md)
 
-### Info / Other Good Places to Find Papers
-
-*   [The Morning Paper](http://blog.acolyer.org/)
-
 ### Info / How To Read a Paper
 
 *   [Should I Read Papers?](http://michaelrbernste.in/2014/10/21/should-i-read-papers.html)
@@ -101,24 +101,12 @@ Papers from the computer science community to read and discuss.
 
 *   [Lobste.rs tagged as PDF](https://lobste.rs/t/pdf)
 
-## [Jun 23 - Jun 29, 2014](/content/2014/25/README.md)
-
-### Info / Other Good Places to Find Papers
-
-*   [Gradual Typing Bibliography](http://samth.github.io/gradual-typing-bib/)
-
 ## [May 19 - May 25, 2014](/content/2014/20/README.md)
 
 ### Info / Other Good Places to Find Papers
 
 *   [Readings in Distributed Systems](http://christophermeiklejohn.com/distributed/systems/2013/07/12/readings-in-distributed-systems.html)
 *   [Services Engineering Reading List (⭐3.7k)](https://github.com/mmcgrana/services-engineering)
-
-## [Apr 14 - Apr 20, 2014](/content/2014/15/README.md)
-
-### Info / Other Good Places to Find Papers
-
-*   [MIT's Artificial Intelligence Lab Publications](http://dspace.mit.edu/handle/1721.1/39813)
 
 ## [Mar 17 - Mar 23, 2014](/content/2014/11/README.md)
 
@@ -136,12 +124,6 @@ Papers from the computer science community to read and discuss.
 *   [SciRate](https://scirate.com/)
 *   [y-archive](http://yarchive.net/comp/index.html)
 
-## [Mar 03 - Mar 09, 2014](/content/2014/9/README.md)
-
-### Info / Other Good Places to Find Papers
-
-*   [arXiv Paper Repository](http://arxiv.org/)
-
 ## [Feb 03 - Feb 09, 2014](/content/2014/5/README.md)
 
 ### Info / Other Good Places to Find Papers
@@ -153,4 +135,3 @@ Papers from the computer science community to read and discuss.
 ### Info / Other Good Places to Find Papers
 
 *   [Best Paper Awards in Computer Science](http://jeffhuang.com/best_paper_awards.html)
-*   [Google Scholar](http://scholar.google.com/citations?view_op=top_venues\&hl=en\&vq=eng) (choose a subcategory)

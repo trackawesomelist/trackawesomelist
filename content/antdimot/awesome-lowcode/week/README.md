@@ -13,6 +13,8 @@ A collection of Awesome low-code development platform (LCDP).
 *   [Agentivity](https://www.agentivity.io/) - Build teams of AI agents and workflows without code, with a person approving where you choose.
 *   [AppWizzy](https://appwizzy.com/) - Build web apps from natural-language prompts with AI, a dedicated development VM, and Git integration.
 *   [Ginta](https://ginta.app/) - AI website builder for small businesses: describe the business and get a live website with contact forms, bookings, an online shop and a blog. Also works from Claude or ChatGPT through a remote MCP server. Free plan; custom domains on paid plans.
+*   [Greta](https://greta.sh/) - AI app builder: describe a web app in chat and Greta generates the UI, backend and database, deploys it, and applies later changes by conversation.
+*   [PeerMake](https://peermake.app) - Builds, tests in a real browser and hosts web apps from a plain description or a coding agent connected over MCP, with a private SQL database per app.
 *   [Turbofy](https://turbofy.com) - AI app builder for business apps such as internal tools and client portals. Describe the app in plain language and Turbofy builds it. Hosting in 12 regions worldwide, including Frankfurt.
 *   [Viberglass](https://viberglass.io) - Open-source, self-hosted internal tool builder where coding agents write the apps and Viberglass runs them, with sign-in, backups, previews with a copy of live data, and rollback.
 *   [Wishbar](https://wishbar.app) - Mac menu bar app: type what you want in plain English or your own language, and your own AI (ChatGPT through Codex, or Claude) builds it as a live widget. Paid, with a free 7-day trial.
@@ -20,6 +22,7 @@ A collection of Awesome low-code development platform (LCDP).
 ### Automation
 
 *   [airtable-to-google-sheets (⭐0)](https://github.com/viewcourier/airtable-to-google-sheets) - Google Apps Script that syncs an Airtable table or view into a Google Sheet on an hourly or daily schedule. Free, open source (MIT).
+*   [Nyria](https://nyria.io/use-cases/no-code-automated-trading) - Turns TradingView, Discord and Telegram alerts into orders in your own broker account, no code needed. Paper is free, live from $15 a month.
 *   [looot](https://looot.ai) - Pay-per-call business data API for AI agents and automations: email and phone lookup, company enrichment, SERP and web scraping. Has an MCP server, REST API and an n8n node.
 
 ### Educational

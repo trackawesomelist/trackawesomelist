@@ -2,30 +2,32 @@
 
 A curated list of Homematic related links :sparkles:
 
-[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/homematic-community/awesome-homematic/week/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 homematic-community/awesome-homematic](https://github.com/homematic-community/awesome-homematic) · ⭐ 213 · 🏷️ Miscellaneous
+[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/homematic-community/awesome-homematic/week/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 homematic-community/awesome-homematic](https://github.com/homematic-community/awesome-homematic) · ⭐ 216 · 🏷️ Miscellaneous
 
 [ [Daily](/content/homematic-community/awesome-homematic/README.md) / Weekly / [Overview](/content/homematic-community/awesome-homematic/readme/README.md) ]
+
+## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
+
+### CCU Alternatives
+
+*   [openccu-lite](https://openccu-lite.de) - Fork of OpenCCU: Homematic CCU firmware without ReGaHSS and with new web interface.
 
 ## [Nov 02 - Nov 08, 2026](/content/2026/44/README.md)
 
 ### CCU Addons
 
-*   [ccu-addon-battery (⭐0)](https://github.com/hobbyquaker/ccu-addon-battery) - Statistiken über den Batterieverbrauch von Homematic Geräten
+*   [ccu-addon-battery (⭐5)](https://github.com/hobbyquaker/ccu-addon-battery) - Statistiken über den Batterieverbrauch von Homematic Geräten
 *   [ccu-addon-longpressdim (⭐0)](https://github.com/hobbyquaker/ccu-addon-longpressdim) - Dimmen mit langen Tastendruck über Schnittstellen- und Systemgrenzen hinweg.
 
 ## [Sep 28 - Oct 04, 2026](/content/2026/39/README.md)
 
-### CCU Alternatives
-
-*   [openccu-lite (⭐5)](https://github.com/hobbyquaker/openccu-lite) - Fork of OpenCCU: Homematic CCU firmware without ReGaHSS and with new web interface.
-
 ### Software Modules
 
-*   [occulite-client (⭐0)](https://github.com/hobbyquaker/occulite-client) - Typescript client for openccu-lite.
+*   [occulite-client](https://github.com/hobbyquaker/occulite-client) - Typescript client for openccu-lite.
 
 ### Smart Home Software supporting Homematic
 
-*   [Smart Home Engine ("she") (⭐15)](https://github.com/hobbyquaker/she)
+*   [Smart Home Engine ("she") (⭐20)](https://github.com/hobbyquaker/she)
 
 ## [Sep 07 - Sep 13, 2026](/content/2026/36/README.md)
 
@@ -35,7 +37,7 @@ A curated list of Homematic related links :sparkles:
 
 ### Documentation
 
-*   [ccu-addon-howto (⭐13)](https://github.com/homematic-community/ccu-addon-howto) - Howto für die Entwicklung von Addons für die Homematic CCU und OpenCCU.
+*   [ccu-addon-howto (⭐12)](https://github.com/homematic-community/ccu-addon-howto) - Howto für die Entwicklung von Addons für die Homematic CCU und OpenCCU.
 *   [HomeMatic-Script Dokumentation](https://www.eq-3.de/downloads/download/homematic/hm_web_ui_doku/HM-Skript_Teil_1_Sprachbeschreibung_V2.3.pdf) - Offizielle Dokumentation von eQ-3: [Teil 1 Sprachbeschreibung](https://www.eq-3.de/downloads/download/homematic/hm_web_ui_doku/HM-Skript_Teil_1_Sprachbeschreibung_V2.3.pdf), [Teil 2 Objektmodell](https://www.eq-3.de/Downloads/eq3/download%20bereich/hm_web_ui_doku/HM_Script_Teil_2_Objektmodell_V1.2.pdf), [Teil 3 Beispiele](https://www.eq-3.de/Downloads/eq3/download%20bereich/hm_web_ui_doku/HM_Script_Teil_3_Beispiele_V1.1.pdf), [Teil 4 Datenpunkte](https://www.eq-3.de/Downloads/eq3/download%20bereich/hm_web_ui_doku/HM-Script_4-Datenpunkte.pdf).
 *   [HomeMatic XML-RPC API](https://www.eq-3.de/Downloads/eq3/download%20bereich/hm_web_ui_doku/HM_XmlRpc_API.pdf) - Offizielle Spezifikation der XML-RPC Schnittstelle der Interface-Prozesse von eQ-3.
 *   [OpenCCU Wiki (⭐1.9k)](https://github.com/OpenCCU/OpenCCU/wiki) - Installation, Administration und Nutzung von OpenCCU.
@@ -47,69 +49,69 @@ A curated list of Homematic related links :sparkles:
 ### Alternative Sensors, Actuators and Hardware Modifications
 
 *   [AskSin++](https://asksinpp.de/) - Dokumentation, Sketche und Community-Projekte rund um Selbstbau-Komponenten für HomeMatic auf Basis von Arduino/STM32 und CC1101.
-*   [HB-RF-ETH (⭐58)](https://github.com/alexreinert/HB-RF-ETH) - Platine und Firmware um ein Homematic Funkmodul (HM-MOD-RPI-PCB, RPI-RF-MOD) per Netzwerk an debmatic oder piVCCU anzubinden.
-*   [HB-RF-ETH-ng (⭐18)](https://github.com/Xerolux/HB-RF-ETH-ng) - Modernisierte Next-Generation-Firmware für die HB-RF-ETH Platine mit neuer Weboberfläche und MQTT-Monitoring.
+*   [HB-RF-ETH (⭐61)](https://github.com/alexreinert/HB-RF-ETH) - Platine und Firmware um ein Homematic Funkmodul (HM-MOD-RPI-PCB, RPI-RF-MOD) per Netzwerk an debmatic oder piVCCU anzubinden.
+*   [HB-RF-ETH-ng (⭐24)](https://github.com/Xerolux/HB-RF-ETH-ng) - Modernisierte Next-Generation-Firmware für die HB-RF-ETH Platine mit neuer Weboberfläche und MQTT-Monitoring.
 *   [HB-UNI-Sen-WEA (⭐70)](https://github.com/jp112sdl/HB-UNI-Sen-WEA) - Selbstbau-Wetterstation für HomeMatic.
 
 ### CCU Addons
 
-*   [ccu-addon-mui (⭐7)](https://github.com/firsttris/ccu-addon-mui) - Moderne, responsive Progressive Web App (PWA) für die CCU3 mit integriertem WebSocket-Server.
+*   [ccu-addon-mui (⭐14)](https://github.com/firsttris/ccu-addon-mui) - Moderne, responsive Progressive Web App (PWA) für die CCU3 mit integriertem WebSocket-Server.
 *   [CUxD (⭐67)](https://github.com/jens-maus/cuxd) - Der "Leatherman" für die CCU. Verbindet FS20, ... (💵 EnOcean, ...), stellt virtuelle Geräte und hilfreiche Tools zur Verfügung.
 *   [CUxD-Highcharts (⭐16)](https://github.com/homematic-community/CUxD-Highcharts) - Visualisiert CUxD DEVLOGS mit Highcharts/Highstock (verwaist, Maintainer gesucht).
-*   [Email (⭐47)](https://github.com/homematic-community/hm_email) - HomeMatic CCU Addon für den Email Versand.
-*   [hm2mqtt.js (⭐22)](https://github.com/hobbyquaker/hm2mqtt.js) - Connect CCU to MQTT, Home Assistant auto discovery, follows [mqtt-smarthome convention (⭐454)](https://github.com/mqtt-smarthome/mqtt-smarthome)
+*   [Email (⭐45)](https://github.com/homematic-community/hm_email) - HomeMatic CCU Addon für den Email Versand.
+*   [hm2mqtt.js (⭐23)](https://github.com/hobbyquaker/hm2mqtt.js) - Connect CCU to MQTT, Home Assistant auto discovery, follows [mqtt-smarthome convention (⭐455)](https://github.com/mqtt-smarthome/mqtt-smarthome)
 *   [hm-influxdb2 (⭐1)](https://github.com/cthil/hm-influxdb2) - Addon for the CCU3/OpenCCU to log data from devices into an InfluxDB2.
-*   [hm-print (⭐13)](https://github.com/homematic-community/hm-print) - CCU Programme drucken.
+*   [hm-print (⭐12)](https://github.com/homematic-community/hm-print) - CCU Programme drucken.
 *   [hm-sonos (⭐17)](https://github.com/homematic-community/hm-sonos) - HomeMatic CCU Addon zur Steuerung von Sonos Playern.
 *   [hm\_pdetect (⭐73)](https://github.com/homematic-community/hm_pdetect) - Anwesenheitserkennung über die FRITZ!-Box
 *   [homematic-node-exporter (⭐2)](https://github.com/jaroschek/homematic-node-exporter) - Prometheus Node Exporter packaged as Addon for the Homematic CCU3 and OpenCCU.
 *   [HQ-WebUI (⭐50)](https://github.com/homematic-community/hq-webui) - Schnelles alternatives WebUI für die Homematic CCU mit Skript-Editor (verwaist, Maintainer gesucht).
 *   [JP-HB-Devices-addon (⭐57)](https://github.com/jp112sdl/JP-HB-Devices-addon) - Addon das über 80 Selbstbau-Geräte (AskSinPP HomeBrew) in die CCU/OpenCCU Firmware integriert.
-*   [Mosquitto (⭐34)](https://github.com/homematic-community/ccu-addon-mosquitto) - Mosquitto packaged as Addon for the Homematic CCU3 and OpenCCU
+*   [Mosquitto (⭐35)](https://github.com/homematic-community/ccu-addon-mosquitto) - Mosquitto packaged as Addon for the Homematic CCU3 and OpenCCU
 *   [ScriptParser (⭐14)](https://github.com/homematic-community/scriptparser) - Addon zur Syntaxprüfung von HomeMatic Skripten.
 *   [WebMatic (⭐27)](https://github.com/ldittmar81/webmatic) - Alternative, für Mobilgeräte optimierte Bedienoberfläche, läuft direkt auf der CCU.
 *   [XML-API (⭐129)](https://github.com/homematic-community/XML-API) - Vereinfachter CCU Zugriff via HTTP/XML.
 
 ### Interfacing Software
 
-*   [CCU-AI-MCP (⭐3)](https://github.com/mdzio/ccu-ai-mcp) - MCP-Server für OpenCCU/CCU, gibt KI-Assistenten (LLMs) über konfigurierbare HM-Skripte Zugriff auf das Smart Home.
-*   [ccu-mcp (⭐9)](https://github.com/claymore666/ccu-mcp) - MCP server enabling AI assistants to control Homematic devices via the CCU's JSON-RPC API, no addon required.
-*   [homematicip-hcu (⭐74)](https://github.com/Ediminator/homematicip-hcu) - [Home Assistant](https://www.home-assistant.io/) Integration zur lokalen Anbindung der Homematic IP Home Control Unit (HCU) ohne Cloud.
-*   [homematicip\_local (⭐604)](https://github.com/SukramJ/homematicip_local) - [Home Assistant](https://www.home-assistant.io/) Custom Component zur lokalen Anbindung von CCU/OpenCCU (Homematic und Homematic IP), basiert auf aiohomematic.
-*   [matterbridge-homematic (⭐6)](https://github.com/hobbyquaker/matterbridge-homematic) - [Matterbridge (⭐997)](https://github.com/Luligu/matterbridge) Plugin to bridge a Homematic CCU's devices to the Matter ecosystem.
-*   [OpenCCU-Loom (⭐7)](https://github.com/SukramJ/openccu-loom) - Standalone Go daemon bridging Homematic / Homematic IP CCUs to MQTT (with Home Assistant Discovery), REST + WebSocket, an MCP server and a native Matter bridge.
+*   [CCU-AI-MCP (⭐5)](https://github.com/mdzio/ccu-ai-mcp) - MCP-Server für OpenCCU/CCU, gibt KI-Assistenten (LLMs) über konfigurierbare HM-Skripte Zugriff auf das Smart Home.
+*   [ccu-mcp (⭐11)](https://github.com/claymore666/ccu-mcp) - MCP server enabling AI assistants to control Homematic devices via the CCU's JSON-RPC API, no addon required.
+*   [homematicip-hcu (⭐81)](https://github.com/Ediminator/homematicip-hcu) - [Home Assistant](https://www.home-assistant.io/) Integration zur lokalen Anbindung der Homematic IP Home Control Unit (HCU) ohne Cloud.
+*   [homematicip\_local (⭐620)](https://github.com/SukramJ/homematicip_local) - [Home Assistant](https://www.home-assistant.io/) Custom Component zur lokalen Anbindung von CCU/OpenCCU (Homematic und Homematic IP), basiert auf aiohomematic.
+*   [matterbridge-homematic (⭐6)](https://github.com/hobbyquaker/matterbridge-homematic) - [Matterbridge (⭐1k)](https://github.com/Luligu/matterbridge) Plugin to bridge a Homematic CCU's devices to the Matter ecosystem.
+*   [OpenCCU-Loom (⭐10)](https://github.com/SukramJ/openccu-loom) - Standalone Go daemon bridging Homematic / Homematic IP CCUs to MQTT (with Home Assistant Discovery), REST + WebSocket, an MCP server and a native Matter bridge.
 *   [RedMatic-HomeKit (⭐56)](https://github.com/rdmtc/RedMatic-HomeKit) - HAP-Nodejs basierte Node-RED Nodes um (Homematic-)Geräte in HomeKit einzubinden.
-*   [RedMatic-Matter (⭐0)](https://github.com/rdmtc/RedMatic-Matter) - Matter.js basierte Node-RED Nodes, die Homematic-Geräte und beliebige Node-RED-Daten als Matter-Bridge bereitstellen.
+*   [RedMatic-Matter (⭐1)](https://github.com/rdmtc/RedMatic-Matter) - Matter.js basierte Node-RED Nodes, die Homematic-Geräte und beliebige Node-RED-Daten als Matter-Bridge bereitstellen.
 
 ### Misc Software
 
 *   [godevccu (⭐1)](https://github.com/SukramJ/godevccu) - Virtual HomeMatic CCU with XML-RPC and JSON-RPC servers written in Go, single static binary for testing integrations.
-*   [hm-buildroot (⭐4)](https://github.com/homematic-community/hm-buildroot) - Buildroot environments / cross compiler toolchains to build native applications for the CCU and OpenCCU.
+*   [hm-buildroot (⭐3)](https://github.com/homematic-community/hm-buildroot) - Buildroot environments / cross compiler toolchains to build native applications for the CCU and OpenCCU.
 *   [HM-Explorer (⭐8)](https://github.com/thkl/HM-Explorer) - Electron based helper app for the Homematic CCU (macOS/Windows).
-*   [HMDeviceFirmware (⭐34)](https://github.com/OpenCCU/HMDeviceFirmware) - Archive of current and past firmware update files for HomeMatic and Homematic IP devices.
+*   [HMDeviceFirmware (⭐37)](https://github.com/OpenCCU/HMDeviceFirmware) - Archive of current and past firmware update files for HomeMatic and Homematic IP devices.
 *   [hmGetInfo (⭐0)](https://github.com/homematic-community/hmGetInfo) - Collect paramsets and paramsetDescriptions from your Homematic CCU as JSON.
 *   [HomeHub (⭐18)](https://github.com/homematic-community/homehub) - PHP/XML-API basiertes Webfrontend. [Forum](https://homematic-forum.de/forum/viewtopic.php?f=41\&t=50538)
 *   [Homematic Script Language](https://marketplace.visualstudio.com/items?itemName=HeadCrash.hmscript-language-vscode) - Visual Studio Code extension providing syntax highlighting for HomeMatic Script (.hms) files.
 *   [pydevccu (⭐9)](https://github.com/SukramJ/pydevccu) - Virtual HomeMatic CCU XML-RPC and JSON-RPC server with fake devices for development and testing.
-*   [ReGaHss-Test (⭐3)](https://github.com/OpenCCU/ReGaHss-Test) - Automated System Tests of ReGaHss - the HomeMatic (O)CCU "Logic Layer" (formerly occu-test).
+*   [ReGaHss-Test (⭐4)](https://github.com/OpenCCU/ReGaHss-Test) - Automated System Tests of ReGaHss - the HomeMatic (O)CCU "Logic Layer" (formerly occu-test).
 
 ### Software Modules
 
-*   [aiohomematic (⭐168)](https://github.com/SukramJ/aiohomematic) - Python 3 interface to interact with Homematic devices via XML-RPC and JSON-RPC, successor of [pyhomematic (⭐82)](https://github.com/danielperna84/pyhomematic) and base of homematicip\_local.
+*   [aiohomematic (⭐170)](https://github.com/SukramJ/aiohomematic) - Python 3 interface to interact with Homematic devices via XML-RPC and JSON-RPC, successor of [pyhomematic (⭐81)](https://github.com/danielperna84/pyhomematic) and base of homematicip\_local.
 *   [go-hmccu (⭐5)](https://github.com/mdzio/go-hmccu) - Go library for interfacing the CCU.
-*   [Homematic IP Connect API (⭐35)](https://github.com/homematicip/connect-api) - Official WebSocket API and example plugins (Java, Node.js) for developing plugins for the Homematic IP Home Control Unit (HCU).
+*   [Homematic IP Connect API (⭐40)](https://github.com/homematicip/connect-api) - Official WebSocket API and example plugins (Java, Node.js) for developing plugins for the Homematic IP Home Control Unit (HCU).
 *   [homematicip-rest-api (⭐239)](https://github.com/hahn-th/homematicip-rest-api) - Python wrapper for the homematicIP REST API (Cloud / Access Point Based).
 *   [openccu-loom-client (⭐0)](https://github.com/SukramJ/openccu-loom-client) - Async Python REST + WebSocket client for the OpenCCU-Loom daemon.
 
 ### Smart Home Software supporting Homematic
 
-*   [SmartHomeNG](https://www.smarthomeng.de/) - via [Plugins (⭐43)](https://github.com/smarthomeNG/plugins).
+*   [SmartHomeNG](https://www.smarthomeng.de/) - via [Plugins (⭐42)](https://github.com/smarthomeNG/plugins).
 
 ## [Jan 11 - Jan 17, 2021](/content/2021/2/README.md)
 
 ### Interfacing Software
 
-*   [homebridge-homematicip (⭐86)](https://github.com/marcsowen/homebridge-homematicip) - [Homebridge (⭐26k)](https://github.com/nfarina/homebridge) Plugin zur Einbindung von Homematic IP mit HmIP-HAP via Cloud.
+*   [homebridge-homematicip (⭐87)](https://github.com/marcsowen/homebridge-homematicip) - [Homebridge (⭐26k)](https://github.com/nfarina/homebridge) Plugin zur Einbindung von Homematic IP mit HmIP-HAP via Cloud.
 
 ## [Dec 07 - Dec 13, 2020](/content/2020/49/README.md)
 
@@ -139,7 +141,7 @@ A curated list of Homematic related links :sparkles:
 
 ### Misc
 
-*   [AskSinAnalyzer (⭐78)](https://github.com/jp112sdl/AskSinAnalyzer) - Funktelegramm-Dekodierer für den Einsatz in HomeMatic Umgebungen, hilfreich zur Fehlersuche, z.B. wenn der DutyCycle zu hoch ist.
+*   [AskSinAnalyzer (⭐77)](https://github.com/jp112sdl/AskSinAnalyzer) - Funktelegramm-Dekodierer für den Einsatz in HomeMatic Umgebungen, hilfreich zur Fehlersuche, z.B. wenn der DutyCycle zu hoch ist.
 *   [AskSinAnalyzerXS (⭐51)](https://github.com/psi-4ward/AskSinAnalyzerXS) - AskSinAnalyzer als Desktop App, verzichtet auf den Einsatz eines ESP.
 
 ## [Mar 09 - Mar 15, 2020](/content/2020/10/README.md)
@@ -150,8 +152,8 @@ A curated list of Homematic related links :sparkles:
 
 ### Interfacing Software
 
-*   [CCU-Jack (⭐147)](https://github.com/mdzio/ccu-jack) - CCU-Jack bietet einen einfachen und sicheren REST-basierten Zugriff auf die CCU, auch als Addon verfügbar.
-*   [homebridge-homematic (⭐176)](https://github.com/thkl/homebridge-homematic) - [Homebridge (⭐26k)](https://github.com/nfarina/homebridge) Plugin zur Einbindung von Homematic Geräten in HomeKit.
+*   [CCU-Jack (⭐148)](https://github.com/mdzio/ccu-jack) - CCU-Jack bietet einen einfachen und sicheren REST-basierten Zugriff auf die CCU, auch als Addon verfügbar.
+*   [homebridge-homematic (⭐172)](https://github.com/thkl/homebridge-homematic) - [Homebridge (⭐26k)](https://github.com/nfarina/homebridge) Plugin zur Einbindung von Homematic Geräten in HomeKit.
 
 ## [Nov 11 - Nov 17, 2019](/content/2019/45/README.md)
 
@@ -167,7 +169,7 @@ A curated list of Homematic related links :sparkles:
 
 ### CCU Alternatives
 
-*   [piVCCU (⭐316)](https://github.com/alexreinert/piVCCU) - Install the original Homematic CCU firmware inside a virtualized container (lxc) on Raspbian or Armbian.
+*   [piVCCU (⭐317)](https://github.com/alexreinert/piVCCU) - Install the original Homematic CCU firmware inside a virtualized container (lxc) on Raspbian or Armbian.
 
 ## [Aug 05 - Aug 11, 2019](/content/2019/31/README.md)
 
@@ -183,19 +185,19 @@ A curated list of Homematic related links :sparkles:
 
 ### CCU Addons
 
-*   [hm-tools (⭐26)](https://github.com/fhetty/hm-tools) - Sammlung von Tools für OpenCCU.
-*   [RedMatic (⭐528)](https://github.com/rdmtc/RedMatic) - [Node-RED](https://nodered.org/) als Addon für die Homematic CCU3 und OpenCCU. Liefert u.A. komfortable HomeKit-Integration und spezielle Nodes zur Anbindung der CCU an MQTT mit.
+*   [hm-tools (⭐25)](https://github.com/fhetty/hm-tools) - Sammlung von Tools für OpenCCU.
+*   [RedMatic (⭐527)](https://github.com/rdmtc/RedMatic) - [Node-RED](https://nodered.org/) als Addon für die Homematic CCU3 und OpenCCU. Liefert u.A. komfortable HomeKit-Integration und spezielle Nodes zur Anbindung der CCU an MQTT mit.
 
 ### Interfacing Software
 
-*   [node-red-contrib-ccu (⭐70)](https://github.com/rdmtc/node-red-contrib-ccu) - [Node-RED](https://nodered.org) Nodes for the Homematic CCU.
+*   [node-red-contrib-ccu (⭐71)](https://github.com/rdmtc/node-red-contrib-ccu) - [Node-RED](https://nodered.org) Nodes for the Homematic CCU.
 
 ### Misc Software
 
 *   [check\_homematic (⭐6)](https://github.com/hobbyquaker/check_homematic) - Nagios/Icinga Plugin for checking Homematic CCU.
 *   [hm-simulator (⭐3)](https://github.com/hobbyquaker/hm-simulator) - Simulates (partly) a Homematic CCU.
 *   [hmcfgusb](https://git.zerfleddert.de/cgi-bin/gitweb.cgi/hmcfgusb) - Utilities to use the HM-CFG-USB(2) on Linux/Unix.
-*   [homematic-manager (⭐195)](https://github.com/hobbyquaker/homematic-manager) - Manage homematic interface processes (rfd/hs485d/homegear).
+*   [homematic-manager (⭐200)](https://github.com/hobbyquaker/homematic-manager) - Manage homematic interface processes (rfd/hs485d/homegear).
 *   [language-homematic (⭐5)](https://github.com/Ayngush/language-homematic) - Adds syntax highlighting and snippets to HomeMatic Script files in Atom.
 
 ### Software Modules
@@ -208,7 +210,7 @@ A curated list of Homematic related links :sparkles:
 
 ### Smart Home Software supporting Homematic
 
-*   [ioBroker](https://www.iobroker.net/?lang=de) - via [hm-rpc (⭐62)](https://github.com/ioBroker/ioBroker.hm-rpc) (Interface-Prozesse) und [hm-rega (⭐43)](https://github.com/ioBroker/ioBroker.hm-rega) (ReGaHSS) Adapter, [hmip (⭐31)](https://github.com/iobroker-community-adapters/ioBroker.hmip) für den Homematic IP Cloud Access Point.
+*   [ioBroker](https://www.iobroker.net/?lang=de) - via [hm-rpc (⭐62)](https://github.com/ioBroker/ioBroker.hm-rpc) (Interface-Prozesse) und [hm-rega (⭐44)](https://github.com/ioBroker/ioBroker.hm-rega) (ReGaHSS) Adapter, [hmip (⭐31)](https://github.com/iobroker-community-adapters/ioBroker.hmip) für den Homematic IP Cloud Access Point.
 
 ## [May 13 - May 19, 2019](/content/2019/19/README.md)
 
@@ -241,7 +243,7 @@ A curated list of Homematic related links :sparkles:
 
 ### CCU Alternatives
 
-*   [debmatic (⭐202)](https://github.com/alexreinert/debmatic) - Install the Homematic OCCU on Debian based amd64, armhf and arm64 systems (Debian, Ubuntu, Raspbian, Armbian)
+*   [debmatic (⭐203)](https://github.com/alexreinert/debmatic) - Install the Homematic OCCU on Debian based amd64, armhf and arm64 systems (Debian, Ubuntu, Raspbian, Armbian)
     software or your own scripts.
 
 ### Alternative Sensors, Actuators and Hardware Modifications
@@ -255,7 +257,7 @@ A curated list of Homematic related links :sparkles:
 
 ### Smart Home Software supporting Homematic
 
-*   [Home Assistant](https://www.home-assistant.io/) - via [homematicip\_local (⭐604)](https://github.com/SukramJ/homematicip_local) (CCU/OpenCCU) oder [homematicip-hcu (⭐74)](https://github.com/Ediminator/homematicip-hcu) (HCU).
+*   [Home Assistant](https://www.home-assistant.io/) - via [homematicip\_local (⭐620)](https://github.com/SukramJ/homematicip_local) (CCU/OpenCCU) oder [homematicip-hcu (⭐81)](https://github.com/Ediminator/homematicip-hcu) (HCU).
 *   [IP-Symcon](https://www.symcon.de/) - 💵
 *   [Mediola](https://www.mediola.com/) - 💵
 

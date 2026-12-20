@@ -8,6 +8,10 @@ a curated list of awesome streaming frameworks, applications, etc
 
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
+### Table of Contents / Engines and Platforms
+
+*   [Iggy (⭐5.4k)](https://github.com/apache/iggy) <sub>![Rust](https://img.shields.io/badge/language-Rust-blue)</sub> - Persistent message streaming platform with topic-based partitioning, consumer groups and low-latency streaming.
+
 ### Table of Contents / Libraries, SDKs, and Programming Models
 
 *   [CardinalityEstimation (⭐100)](https://github.com/saguiitay/CardinalityEstimation) <sub>![C#](https://img.shields.io/badge/language-C%23-blue)</sub> - HyperLogLog library for memory-efficient approximate distinct counting in data streams.
@@ -67,7 +71,7 @@ a curated list of awesome streaming frameworks, applications, etc
 
 ### Table of Contents / Libraries, SDKs, and Programming Models
 
-*   [PySAD (⭐323)](https://github.com/selimfirat/pysad) <sub>![Python](https://img.shields.io/badge/language-Python-blue)</sub> - Python library for anomaly detection on streaming data, with online detectors, stream simulators, and evaluators.
+*   [PySAD (⭐328)](https://github.com/selimfirat/pysad) <sub>![Python](https://img.shields.io/badge/language-Python-blue)</sub> - Python library for anomaly detection on streaming data, with online detectors, stream simulators, and evaluators.
 
 ## [Sep 28 - Oct 04, 2026](/content/2026/39/README.md)
 
@@ -225,7 +229,7 @@ a curated list of awesome streaming frameworks, applications, etc
 
 ### Table of Contents / Engines and Platforms
 
-*   [RisingWave (⭐9.4k)](https://github.com/risingwavelabs/risingwave) <sub>![Rust](https://img.shields.io/badge/language-Rust-blue)</sub> - PostgreSQL-compatible streaming database for event-driven applications, real-time ETL, and continuous analytics.
+*   [RisingWave (⭐9.5k)](https://github.com/risingwavelabs/risingwave) <sub>![Rust](https://img.shields.io/badge/language-Rust-blue)</sub> - PostgreSQL-compatible streaming database for event-driven applications, real-time ETL, and continuous analytics.
 
 ## [Aug 19 - Aug 25, 2024](/content/2024/34/README.md)
 
@@ -334,7 +338,7 @@ a curated list of awesome streaming frameworks, applications, etc
 
 ### Table of Contents / Engines and Platforms
 
-*   [ksqlDB (⭐320)](https://github.com/confluentinc/ksql) <sub>![Java](https://img.shields.io/badge/language-Java-blue)</sub> - Source-available database purpose-built for stream processing applications.
+*   [ksqlDB (⭐322)](https://github.com/confluentinc/ksql) <sub>![Java](https://img.shields.io/badge/language-Java-blue)</sub> - Source-available database purpose-built for stream processing applications.
 *   [Materialize](https://materialize.com) <sub>![Rust](https://img.shields.io/badge/language-Rust-blue)</sub> - Incremental SQL engine for maintaining continuously updated views over changing data.
 
 ## [Mar 22 - Mar 28, 2021](/content/2021/12/README.md)
@@ -417,7 +421,7 @@ a curated list of awesome streaming frameworks, applications, etc
 
 *   [Apache Apex (⭐350)](https://github.com/apache/apex-core) <sub>![Archived](https://img.shields.io/badge/status-archived-lightgrey)</sub> <sub>![Java](https://img.shields.io/badge/language-Java-blue)</sub> - Unified platform for big data stream and batch processing.
 *   [Apache Flink (⭐27k)](https://github.com/apache/flink) <sub>![Java](https://img.shields.io/badge/language-Java-blue)</sub> - Distributed engine for stateful computation over bounded and unbounded data streams.
-*   [Apache Kafka (⭐34k)](https://github.com/apache/kafka) <sub>![Java/Scala](https://img.shields.io/badge/language-Java%2FScala-blue)</sub> - Distributed event streaming platform for high-performance data pipelines and applications.
+*   [Apache Kafka (⭐35k)](https://github.com/apache/kafka) <sub>![Java/Scala](https://img.shields.io/badge/language-Java%2FScala-blue)</sub> - Distributed event streaming platform for high-performance data pipelines and applications.
 *   [Apache Samza (⭐848)](https://github.com/apache/samza) <sub>![Java/Scala](https://img.shields.io/badge/language-Java%2FScala-blue)</sub> - Distributed stream processing framework built on Apache Kafka with standalone and YARN deployment options.
 *   [Apache Spark Streaming (⭐45k)](https://github.com/apache/spark) <sub>![Scala/Java/Python/R](https://img.shields.io/badge/language-Scala%2FJava%2FPython%2FR-blue)</sub> - Scalable, fault-tolerant stream processing on Apache Spark.
 *   [Apache Storm (⭐6.7k)](https://github.com/apache/storm) <sub>![Java](https://img.shields.io/badge/language-Java-blue)</sub> - Distributed real-time computation system for reliably processing unbounded streams of data.
@@ -431,7 +435,7 @@ a curated list of awesome streaming frameworks, applications, etc
 
 ### Table of Contents / Libraries, SDKs, and Programming Models
 
-*   [Apache Kafka Streams (⭐34k)](https://github.com/apache/kafka) <sub>![Java](https://img.shields.io/badge/language-Java-blue)</sub> - Stream processing library included with Apache Kafka.
+*   [Apache Kafka Streams (⭐35k)](https://github.com/apache/kafka) <sub>![Java](https://img.shields.io/badge/language-Java-blue)</sub> - Stream processing library included with Apache Kafka.
 *   [coast (⭐60)](https://github.com/bkirwi/coast) <sub>![Archived](https://img.shields.io/badge/status-archived-lightgrey)</sub> <sub>![Scala](https://img.shields.io/badge/language-Scala-blue)</sub> - DSL that builds exactly-once dataflow graphs on top of Apache Samza.
 *   [Faust (⭐6.8k)](https://github.com/robinhood/faust) <sub>![Archived](https://img.shields.io/badge/status-archived-lightgrey)</sub> <sub>![Python](https://img.shields.io/badge/language-Python-blue)</sub> - Deprecated Python stream processing library inspired by Kafka Streams.
 *   [samza-luwak (⭐100)](https://github.com/romseygeek/samza-luwak) <sub>![Archived](https://img.shields.io/badge/status-archived-lightgrey)</sub> <sub>![Java](https://img.shields.io/badge/language-Java-blue)</sub> - Integration of Apache Samza with the Luwak stored-query engine for full-text stream search.

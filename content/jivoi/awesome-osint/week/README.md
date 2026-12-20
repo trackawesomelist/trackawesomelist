@@ -16,8 +16,19 @@
 
 *   [Deleted Tweets Finder](https://deletedtweetsfinder.com) - Search merged Wayback Machine captures across twitter.com, x.com, and mobile.twitter.com, verify live vs. deleted X post status, and decode 64-bit Snowflake UTC timestamps.
 
+### Social Media Tools / Reddit
+
+*   [Redditprofile](https://redditprofile.com/) - Look up a Reddit username and see its posts and comments on one page, including accounts that hide their profile activity, from Reddit's public data and the Arctic Shift archive.
+
+### Username Check / GitHub
+
+*   [Parmak İzi (⭐0)](https://github.com/cybergah/parmakizi) - Check a username across 87 public platforms. Every rule is re-verified weekly against a known account, and unclear answers are reported as unclear instead of as hits. CLI with Tor/proxy support, plus a [web version](https://parmakizi.cybergah.com).
+*   [sherlock-rs (⭐1)](https://github.com/ashhal-kaleem/sherlock-rs) - Rust reimplementation of Sherlock: hunt down social media accounts by username across 481 social networks.
+    *   [SherlockEye](https://sherlockeye.io/) - Search for publicly available information connected to a username, uncovering associated profiles and activities across the web.
+
 ### Company Research / GitHub
 
+*   [Baltic Firms](https://www.balticfirms.eu/en) - Company search for Lithuania, Latvia and Estonia from the official registers: status, VAT, financial statements, taxes, with a source link on each figure.
 *   [Hong Kong Corporate Search (86hc.com)](https://www.86hc.com/en/) - Daily-updated search for 3.94M+ live and dissolved Hong Kong corporations (Cap. 622), 8-digit Business Registration Numbers (BRN), 32 statutory regulatory licensing registries (SFC, HKMA, TCSP, MSO), and High Court litigation records.
 
 ### Domain and IP Research / GitHub

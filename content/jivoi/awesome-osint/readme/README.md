@@ -519,6 +519,7 @@ Thanks to our main contributors
 *   [Reddit Suite](https://chrome.google.com/webstore/detail/reddit-enhancement-suite/kbmfpngjjgdllneeigpgjifpgocmfgmb) - Enhances your reddit experience.
 *   [Reddit User Analyser](https://atomiks.github.io/reddit-user-analyser/) - reddit user account analyzer.
 *   [RedditMetis](https://redditmetis.com/) - RedditMetis is a Reddit user analysis tool to see the summary and statistics for a Reddit account, including top posts and user activity etc.
+*   [Redditprofile](https://redditprofile.com/) - Look up a Reddit username and see its posts and comments on one page, including accounts that hide their profile activity, from Reddit's public data and the Arctic Shift archive.
 *   [Subreddits](https://subreddits.org) - Discover new subreddits.
 *   [Reddit Comment Search](https://redditcommentsearch.com/) - Analyze a reddit users by comment history.
 *   [Universal Scammer List](https://universalscammerlist.com/) - This acts as the website-portion for the subreddit /r/universalscammerlist. That subreddit, in conjuction with this website and a reddit bot, manages a list of malicious reddit accounts and minimizes the damage they can deal. This list is referred to as the "USL" for short.
@@ -673,9 +674,11 @@ Thanks to our main contributors
 *   [Name Chk](https://www.namechk.com) - Check over 30 domains and more than 90 social media account platforms.
 *   [Name Checkup](https://namecheckup.com) - is a search tool that allows you to check the availability of a given username from all over the social media. In addition it also allows you to check the availability of a given domain name.
 *   [NexFil (⭐2.7k)](https://github.com/thewhiteh4t/nexfil) - checks username from almost all social network sites.
+*   [Parmak İzi (⭐0)](https://github.com/cybergah/parmakizi) - Check a username across 87 public platforms. Every rule is re-verified weekly against a known account, and unclear answers are reported as unclear instead of as hits. CLI with Tor/proxy support, plus a [web version](https://parmakizi.cybergah.com).
 *   [Seekr (⭐902)](https://github.com/seekr-osint/seekr) A multi-purpose all in one toolkit for gathering and managing OSINT-Data with a neat web-interface. Can be used for note taking and username checking.
 *   [Sherlock (⭐123k)](https://github.com/sherlock-project/sherlock) - Search for a username in multiple platforms/websites.
-*   [SherlockEye](https://sherlockeye.io/) - Search for publicly available information connected to a username, uncovering associated profiles and activities across the web.
+*   [sherlock-rs (⭐1)](https://github.com/ashhal-kaleem/sherlock-rs) - Rust reimplementation of Sherlock: hunt down social media accounts by username across 481 social networks.
+    *   [SherlockEye](https://sherlockeye.io/) - Search for publicly available information connected to a username, uncovering associated profiles and activities across the web.
 *   [Trace](https://trace.manus.space) - Real-time OSINT platform to search usernames, emails, phone numbers, and full names across 600+ platforms with breach detection and AI risk scoring.
 *   [TraceFind](https://tracefind.info) - Uncover the Truth Behind Any Username — Instantly. Scans thousands of sites for username presence.
 *   [Snoop (⭐4.1k)](https://github.com/snooppr/snoop/blob/master/README.en.md) - Search for a nickname on the web (OSINT world)
@@ -821,6 +824,7 @@ Thanks to our main contributors
 ## [↑](#-table-of-contents) Company Research
 
 *   [AllStocksLinks](https://www.allstocks.com/links)
+*   [Baltic Firms](https://www.balticfirms.eu/en) - Company search for Lithuania, Latvia and Estonia from the official registers: status, VAT, financial statements, taxes, with a source link on each figure.
 *   [Better Business Bureau](https://www.bbb.org)
 *   [Bloomberg](https://www.bloomberg.com/research/company/overview/overview.asp)
 *   [BrownBook](https://www.brownbook.net/)

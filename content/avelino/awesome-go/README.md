@@ -8,6 +8,10 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Dec 20, 2026](/content/2026/12/20/README.md)
 
+### Advanced Console UIs
+
+*   [drako (⭐43)](https://github.com/lucky7xz/drako) - Build keyboard-driven console UIs from TOML profiles: a grid of shell commands, TUIs and scripts, run with the arrow keys and Enter.
+
 ### Networking
 
 *   [goipp (⭐46)](https://github.com/OpenPrinting/goipp) - Pure Go implementation of the Internet Printing Protocol (IPP, RFC 8010).
