@@ -8,6 +8,10 @@ A curated list of testing resources
 
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
+### Software / API Testing
+
+*   [Rigel (⭐22)](https://github.com/manish59/rigel) - Open-source desktop app and CLI for end-to-end tests that chain HTTP, GraphQL, gRPC, SQL, Kafka, Redis and captured email steps, with a built-in MCP server so AI assistants can write and run the tests.
+
 ### Software / Security Testing
 
 *   [PermissionProof (⭐2)](https://github.com/uniqueopensource/permissionproof) - Compares authorization rules with test evidence from the UI, API, and database.
@@ -21,6 +25,10 @@ A curated list of testing resources
 ### Software / Visual Testing
 
 *   [UI Caliper (⭐2)](https://github.com/ShellMonster/ui-caliper) - Baseline-free visual layout and optical alignment analyzer for Web (Playwright), iOS, and Android that detects subtle pixel-rail drifts, spacing issues, overlaps, and contrast bugs via CLI or MCP.
+
+### Software / UI & End-to-End Testing
+
+*   [Qampanion (⭐7)](https://github.com/qampanion/qampanion) - Open-source macOS tool for deterministic iOS and Android E2E testing with a visual editor, screenshot comparison, API and script steps, CLI, and MCP server.
 
 ### Software / Test Execution Infrastructure
 

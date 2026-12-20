@@ -63,6 +63,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 *   [Kerno](https://kerno.io) - The AI Backend Runtime QA Engineer. Runs locally inside your coding agent's loop through MCP and tests each change against your running app and its real databases, queues and services.
 *   [OpenAPI Breaking Change Checker](https://martingruner.com/tools/openapi-breaking-change-checker) - Free browser tool that compares two Swagger 2.0 or OpenAPI 3.0/3.1 descriptions (JSON or YAML) and sorts each change into likely breaking, review-needed or compatible; the files stay in the browser.
 *   [Bifurc (⭐10)](https://github.com/HarshalKudale/bifurc) - Local-first API client, mock server and traffic proxy for macOS, Windows and Linux, with a CLI for CI.
+*   [Rigel (⭐22)](https://github.com/manish59/rigel) - Open-source desktop app and CLI for end-to-end tests that chain HTTP, GraphQL, gRPC, SQL, Kafka, Redis and captured email steps, with a built-in MCP server so AI assistants can write and run the tests.
 
 ### Security Testing
 
@@ -210,6 +211,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 *   [Chromium Builds (⭐3)](https://github.com/holtdroid/chromium-builds) - Unofficial Chromium browser and Android WebView APKs for every milestone since 83, for x86\_64 emulators and arm64 devices, to test a web page or a WebView app on a specific browser version. Open source (MIT or Apache-2.0).
 *   [Selenia (⭐6)](https://github.com/penielny/selenia) - Open-source (MIT) Python library that finds Selenium elements from plain-English descriptions with a 24 MB model that runs on CPU. No LLM or API key; it raises an error instead of guessing when no element, or two elements, fit.
 *   [TWD](https://twd.dev) - Open-source (MIT) in-browser test runner that runs frontend tests inside your real dev app, with a live sidebar and built-in API mocking. Works with React, Vue, Angular, Solid and more, and a CLI runs the same tests headlessly in CI.
+*   [Qampanion (⭐7)](https://github.com/qampanion/qampanion) - Open-source macOS tool for deterministic iOS and Android E2E testing with a visual editor, screenshot comparison, API and script steps, CLI, and MCP server.
 
 ### Test Execution Infrastructure
 

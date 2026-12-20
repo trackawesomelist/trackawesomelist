@@ -6,6 +6,16 @@ A curated list of awesome tools, extensions, and resources for Gemini CLI.
 
 [ Daily / [Weekly](/content/Piebald-AI/awesome-gemini-cli/week/README.md) / [Overview](/content/Piebald-AI/awesome-gemini-cli/readme/README.md) ]
 
+## [Dec 20, 2026](/content/2026/12/20/README.md)
+
+### Commands & Extensions
+
+*   [chill (⭐5)](https://github.com/yerass11/chill) - Gemini CLI extension with `BeforeTool`/`AfterTool` hooks that queue heavy iOS and Android builds (xcodebuild, Gradle, flutter, fastlane) from parallel agents so the computer does not overheat, and give each simulator or emulator to one build at a time. Commands run unchanged; how many run at once comes from memory and heat. Also works in Claude Code, Codex, Copilot CLI and Antigravity. MIT. Install: `gemini extensions install https://github.com/yerass11/chill`.
+
+### MCP Servers
+
+*   [PeopleSearch.im](https://peoplesearch.im/mcp?utm_source=awesome-gemini-cli\&utm_medium=referral) - Remote Streamable HTTP MCP server and official Gemini CLI extension for plain-English B2B people search, batch verified work emails (up to 25 per call), email verification (50 per call), LinkedIn lookups, and 10 live company/domain intelligence tools (WHOIS, tech stack, ATS jobs, DNS/DMARC, SSL/CT, GitHub signals, SEC EDGAR). Keyless search previews work immediately; OAuth sign-in (`/mcp auth peoplesearch`) gives 10 free credits, with non-expiring packs from $5 (empty lookups refunded) or pay-per-call HTTP 402 (x402/MPP). Source: [founden-bot/peoplesearch-mcp (⭐0)](https://github.com/founden-bot/peoplesearch-mcp). Install: `gemini extensions install https://github.com/founden-bot/peoplesearch-mcp`.
+
 ## [Dec 19, 2026](/content/2026/12/19/README.md)
 
 ### Commands & Extensions

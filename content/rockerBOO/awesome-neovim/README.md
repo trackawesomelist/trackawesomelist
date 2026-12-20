@@ -6,6 +6,12 @@ Collections of awesome neovim plugins.
 
 [ Daily / [Weekly](/content/rockerBOO/awesome-neovim/week/README.md) / [Overview](/content/rockerBOO/awesome-neovim/readme/README.md) ]
 
+## [Dec 20, 2026](/content/2026/12/20/README.md)
+
+### Color / Markdown and LaTeX
+
+*   [sontungexpt/witch-colors (⭐4)](https://github.com/sontungexpt/witch-colors) - Modern performance colorizer lazy by design.
+
 ## [Dec 19, 2026](/content/2026/12/19/README.md)
 
 ### AI / Diagnostics

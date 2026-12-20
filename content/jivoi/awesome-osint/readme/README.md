@@ -454,6 +454,7 @@ Thanks to our main contributors
 
 ### [↑](#-table-of-contents) Twitter
 
+*   [Deleted Tweets Finder](https://deletedtweetsfinder.com) - Search merged Wayback Machine captures across twitter.com, x.com, and mobile.twitter.com, verify live vs. deleted X post status, and decode 64-bit Snowflake UTC timestamps.
 *   [ExportData](https://www.exportdata.io/) - Data export tool for historical tweets, followers & followings and historical trends.
 *   [Foller.me](https://foller.me)
 *   [MyTweetAlerts](https://www.mytweetalerts.com/) - A tool to create custom email alerts based on Twitter search.
@@ -769,7 +770,7 @@ Thanks to our main contributors
 *   [ThatsThem](https://thatsthem.com/reverse-email-lookup) - Reverse Email Lookup.
 *   [Toofr](https://www.toofr.com) - Find Anyone’s Email Address in Seconds.
 *   [TraceFind](https://tracefind.info) - Uncover the Truth Behind Any Email — Instantly. Scans hundreds of sites for email presence, breaches and more.
-*   [user-scanner (⭐5.8k)](https://github.com/kaifcodec/user-scanner) - Takes an email, scan on various popular sites, games and retrieve info if the email is registered there or not.
+*   [user-scanner (⭐6.1k)](https://github.com/kaifcodec/user-scanner) - Takes an email, scan on various popular sites, games and retrieve info if the email is registered there or not.
 *   [Verify Email](https://verify-email.org) - The fastest and most accurate email verification tool.
 *   [VoilaNorbert](https://www.voilanorbert.com) - Find anyone's contact information for lead research or talent acquisition.
 
@@ -1002,6 +1003,7 @@ Thanks to our main contributors
 *   [ViewDNS.info](https://viewdns.info)
 *   [Virus Total](https://www.virustotal.com/) - Analyse suspicious domains, IPs URLs and files to detect malware and other breaches
 *   [VPNDetection](https://vpndetection.io) - Checks whether an IP is a VPN, proxy, Tor exit or hosting address. Free, no signup. Also a Chrome extension that looks up an IP you select on any page.
+*   [VPSding IP Lab](https://vpsding.com/ip/) - Free multi-source IP reputation checker fusing AbuseIPDB, 9 real-time DNSBLs, Scamalytics, ProxyCheck, IP-API, IPQuery, Shodan InternetDB, /24 subnet neighbor pollution, BGP topology, and RDAP. Free, no signup.
 *   [w3snoop](https://webboar.com.w3snoop.com) - is a website that gives you a free and comprehensive report about a specific website.
 *   [Web-Check](https://web-check.as93.net/) - All-in-one tool for viewing website and server meta data.
 *   [WebMeUp](https://webmeup.com) - is the Web's freshest and fastest growing backlink index, and the primary source of backlink data for SEO PowerSuite.
@@ -1124,7 +1126,7 @@ Thanks to our main contributors
 *   [YouTube Geofind](https://mattw.io/youtube-geofind/)
 *   [YouTube Metadata](https://mattw.io/youtube-metadata/)
 *   [YouTube](https://www.youtube.com)
-*   [yt-dlp (⭐212k)](https://github.com/yt-dlp/yt-dlp/) - Downloads videos from almost any online platform, along with information, thumbnails, subtitles, descriptions, and comments (comments only on a select few sites like Youtube and a few small sites). If a site is not supported, or a useful or crucial piece of metadata, including comments, is missing, create an issue.
+*   [yt-dlp (⭐217k)](https://github.com/yt-dlp/yt-dlp/) - Downloads videos from almost any online platform, along with information, thumbnails, subtitles, descriptions, and comments (comments only on a select few sites like Youtube and a few small sites). If a site is not supported, or a useful or crucial piece of metadata, including comments, is missing, create an issue.
 
 ## [↑](#-table-of-contents) Academic Resources and Grey Literature
 
@@ -1647,7 +1649,7 @@ Thanks to our main contributors
 *   [Orbit (⭐626)](https://github.com/s0md3v/Orbit) - Draws relationships between crypto wallets with recursive crawling of transaction history.
 *   [OSINT Framework](https://osintframework.com/) - Web based framework for OSINT.
 *   [OSINT-Tool](https://www.osint-tool.com/) - A browser extension that gives you access to a suite of OSINT utilities (Dehashed, Epieos, Domaintools, Exif data, Reverse image search, etc) directly on any webpage you visit.
-*   [OSINT Toolkit (⭐36)](https://github.com/ayxkaddd/Osint-ToolKit) - Self-hosted web workspace for OSINT investigations: username search across \~700 sites plus email, phone, domain, IP and Telegram lookups, saved into cases with notes, a link graph and one-click pivots between the identifiers found.
+*   [OSINT Toolkit (⭐102)](https://github.com/ayxkaddd/Osint-ToolKit) - Self-hosted web workspace for OSINT investigations: username search across \~700 sites plus email, phone, domain, IP and Telegram lookups, saved into cases with notes, a link graph and one-click pivots between the identifiers found.
 *   [OSINT.SH](https://osint.sh/) - Information Gathering Toolset.
 *   [OsintStalker (⭐731)](https://github.com/milo2012/osintstalker) - Python script for Facebook and geolocation OSINT.
 *   [Outwit](https://www.outwit.com) - Find, grab and organize all kinds of data and media from online sources.

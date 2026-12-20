@@ -2,7 +2,7 @@
 
 A curated list of Web Performance Optimization. 
 
-[🏠 Home](/README.md) · [🔥 Feed](https://www.trackawesomelist.com/davidsonfellipe/awesome-wpo/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 davidsonfellipe/awesome-wpo](https://github.com/davidsonfellipe/awesome-wpo) · ⭐ 9K · 🏷️ Front-End Development
+[🏠 Home](/README.md) · [🔥 Feed](https://www.trackawesomelist.com/davidsonfellipe/awesome-wpo/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 davidsonfellipe/awesome-wpo](https://github.com/davidsonfellipe/awesome-wpo) · ⭐ 9.2K · 🏷️ Front-End Development
 
 [ [Daily](/content/davidsonfellipe/awesome-wpo/README.md) / [Weekly](/content/davidsonfellipe/awesome-wpo/week/README.md) / Overview ]
 
@@ -17,42 +17,35 @@ Welcome to the curated list of Web Performance Optimization resources. This repo
 
 > :globe\_with\_meridians: **Browse online:** This list is also available as a website at **[awesome-wpo.dev](https://awesome-wpo.dev/)**.
 
-## Categories
-
-:globe\_with\_meridians: [Awesome WPO / Website](https://awesome-wpo.dev/)
-
-:memo: [Awesome WPO / Articles](#articles)
-
-:books: [Awesome WPO / Books](#books)
-
-:book: [Awesome WPO / Docs](#documentation)
-
-:calendar: [Awesome WPO / Events](#events)
-
-:movie\_camera: [Awesome WPO / Talks](#talks)
-
-## Table of Contents
-
-Here's a quick overview of the categories covered in this collection:
+## Contents
 
 *   [Agent Skills](#agent-skills)
-*   [Analyzers](https://github.com/davidsonfellipe/awesome-wpo/blob/main/README.md/README.md#analyzers)
-*   [Analyzers API](https://github.com/davidsonfellipe/awesome-wpo/blob/main/README.md/README.md#analyzers---api)
+*   [Articles](#articles)
+*   [Books](#books)
+*   [Case studies](#case-studies)
+*   [Documentation](#documentation)
+*   [Events](#events)
+    *   [Conferences](#conferences)
+    *   [Meetups](#meetups)
+*   [Talks](#talks)
+*   [Tools](#tools)
+*   [Analyzers](#analyzers)
+*   [Analyzers API](#analyzers-api)
 *   [Application Performance Monitoring](#application-performance-monitoring)
+*   [Real User Monitoring](#real-user-monitoring)
 *   [Bundle Analyzer](#bundle-analyzer)
 *   [Benchmarks](#benchmarks)
 *   [Bookmarklets](#bookmarklets)
 *   [CDN](#cdn)
 *   [Core Web Vitals](#core-web-vitals)
 *   [Extensions](#extensions)
-*   [Image Optimizers](#image-optimizers)
 *   [Generators](#generators)
+*   [Image Optimizers](#image-optimizers)
 *   [Lazyloaders](#lazyloaders)
 *   [Loaders](#loaders)
 *   [Metrics Monitor](#metrics-monitor)
 *   [Minifiers](#minifiers)
 *   [Miscellaneous](#miscellaneous)
-*   [Real User Monitoring](#real-user-monitoring)
 *   [SVG](#svg)
 *   [Web Components](#web-components)
 *   [Web server Benchmarks](#web-server-benchmarks)
@@ -60,21 +53,20 @@ Here's a quick overview of the categories covered in this collection:
 *   [Specs](#specs)
 *   [Stats](#stats)
 *   [Other Awesome Lists](#other-awesome-lists)
-*   [Contributing](#contributing)
 
 ## Agent Skills
 
 > Agent skills for web quality audits and optimization workflows.
 
-*   [web-quality-audit (⭐2.5k)](https://github.com/addyosmani/web-quality-skills#web-quality-audit) - Comprehensive quality review across all categories.
-*   [core-web-vitals (⭐2.5k)](https://github.com/addyosmani/web-quality-skills#core-web-vitals) - LCP, INP, and CLS specific optimizations.
-*   [accessibility (⭐2.5k)](https://github.com/addyosmani/web-quality-skills#accessibility) - WCAG compliance, screen reader support, and keyboard navigation.
-*   [performance (⭐2.5k)](https://github.com/addyosmani/web-quality-skills#performance) - Loading speed, runtime efficiency, and resource optimization.
-*   [best-practices (⭐2.5k)](https://github.com/addyosmani/web-quality-skills#best-practices) - Security, modern APIs, and code quality patterns.
+*   [web-quality-audit (⭐3.3k)](https://github.com/addyosmani/web-quality-skills#web-quality-audit) - Comprehensive quality review across all categories.
+*   [core-web-vitals (⭐3.3k)](https://github.com/addyosmani/web-quality-skills#core-web-vitals) - LCP, INP, and CLS specific optimizations.
+*   [accessibility (⭐3.3k)](https://github.com/addyosmani/web-quality-skills#accessibility) - WCAG compliance, screen reader support, and keyboard navigation.
+*   [performance (⭐3.3k)](https://github.com/addyosmani/web-quality-skills#performance) - Loading speed, runtime efficiency, and resource optimization.
+*   [best-practices (⭐3.3k)](https://github.com/addyosmani/web-quality-skills#best-practices) - Security, modern APIs, and code quality patterns.
 
 ## Articles
 
-> Browse on [awesome-wpo.dev](https://awesome-wpo.dev/) or see [ARTICLES.md](https://github.com/davidsonfellipe/awesome-wpo/blob/main/README.md/ARTICLES.md).
+> Browse on [awesome-wpo.dev](https://awesome-wpo.dev/articles) or see [ARTICLES.md](https://github.com/davidsonfellipe/awesome-wpo/blob/main/README.md/ARTICLES.md).
 
 ## Books
 
@@ -98,7 +90,7 @@ Here's a quick overview of the categories covered in this collection:
 *   [Linux, Apache, MySQL, PHP Performance end-to-end](https://play.google.com/store/books/details/Colin_McKinnon_Linux_Apache_MySQL_PHP_Performance?id=Z3ciBgAAQBAJ) - Colin McKinnon.
 *   [Web Components in Action](https://www.manning.com/books/web-components-in-action) - Ben Farrell.
 *   [Image Optimization](https://www.smashingmagazine.com/printed-books/image-optimization/) - Addy Osmani.
-*   [Performance Engineering in Practice](https://www.manning.com/books/performance-engineering-in-practice) - Den Odell.
+*   [Fast by Default](https://www.manning.com/books/fast-by-default) - Den Odell.
 *   [Web Performance Engineering in the Age of AI](https://www.oreilly.com/library/view/web-performance-engineering/9798341660182/) - Addy Osmani.
 
 ## Case studies
@@ -135,11 +127,11 @@ Here's a quick overview of the categories covered in this collection:
 
 ### Meetups
 
-> Browse on [awesome-wpo.dev](https://awesome-wpo.dev/) or see [MEETUPS.md](https://github.com/davidsonfellipe/awesome-wpo/blob/main/README.md/MEETUPS.md).
+> Browse on [awesome-wpo.dev](https://awesome-wpo.dev/meetups) or see [MEETUPS.md](https://github.com/davidsonfellipe/awesome-wpo/blob/main/README.md/MEETUPS.md).
 
 ## Talks
 
-> Browse on [awesome-wpo.dev](https://awesome-wpo.dev/) or see [TALKS.md](https://github.com/davidsonfellipe/awesome-wpo/blob/main/README.md/TALKS.md).
+> Browse on [awesome-wpo.dev](https://awesome-wpo.dev/talks) or see [TALKS.md](https://github.com/davidsonfellipe/awesome-wpo/blob/main/README.md/TALKS.md).
 
 ## Tools
 
@@ -159,7 +151,7 @@ Here's a quick overview of the categories covered in this collection:
 *   [Screpy](https://screpy.com) - \[Multi-audit] AI-based performance, SEO, uptime, and quality monitoring.
 *   [YSlow (⭐2.2k)](https://github.com/marcelduran/yslow) - Analyzes web pages and suggests ways to improve their performance based on a set of rules for high-performance web pages.
 *   [Grunt-WebPageTest (⭐34)](https://github.com/sideroad/grunt-wpt) - Grunt plugin for continuous measurement of WebPageTest. ([Demo](http://sideroad.github.io/sample-wpt-page/))
-*   [Grunt-perfbudget (⭐847)](https://github.com/tkadlec/grunt-perfbudget) - A Grunt.js task for enforcing a performance budget ([more on performance budgets](https://timkadlec.com/2013/01/setting-a-performance-budget/)).
+*   [Grunt-perfbudget (⭐842)](https://github.com/tkadlec/grunt-perfbudget) - A Grunt.js task for enforcing a performance budget ([more on performance budgets](https://timkadlec.com/2013/01/setting-a-performance-budget/)).
 *   [Web Tracing Framework (⭐2.6k)](https://github.com/google/tracing-framework) - Libraries, tools, and visualizers for tracing and investigating complex web applications.
 *   [Yandex.Tank (⭐2.6k)](https://github.com/yandex/yandex-tank) - An extensible open-source load testing tool for advanced Linux users which is especially good as a part of an automated load testing suite.
 *   [Yellow Lab Tools](https://yellowlab.tools/) - Online quick and easy tool that audits frontend bad practices, reveals performance issues, and profiles JavaScript.
@@ -172,7 +164,7 @@ Here's a quick overview of the categories covered in this collection:
 *   [Webfont Usage Analyzer (⭐11)](https://github.com/paulcalvano/webfont-usage-analyzer) - Bookmarklet script to map loaded web fonts to visible DOM usage and help spot font optimization opportunities.
 *   [Waterfall Tools](https://waterfall-tools.com/) - Advanced client-side network request waterfall viewer for HAR, WPT JSON, Chrome traces/netlogs, and tcpdump captures.
 
-## Analyzers - API
+## Analyzers API
 
 *   [PSI (⭐3.1k)](https://github.com/GoogleChromeLabs/psi) - PageSpeed Insights for Node.js - with reporting.
 
@@ -210,13 +202,13 @@ Here's a quick overview of the categories covered in this collection:
 
 > A set of tools for creating test cases and comparing different implementations in CSS, JavaScript, and PHP.
 
-*   [CSS-perf (⭐569)](https://github.com/mdo/css-perf) - Completely unscientific way of testing CSS performance. Most of these tests will revolve around methodologies and techniques for determining effective CSS architecture. Put another way, I want to know what works best given a particular comparison of CSS strategies.
+*   [CSS-perf (⭐566)](https://github.com/mdo/css-perf) - Completely unscientific way of testing CSS performance. Most of these tests will revolve around methodologies and techniques for determining effective CSS architecture. Put another way, I want to know what works best given a particular comparison of CSS strategies.
 *   [JSBench](https://jsbench.me/) - A modern browser-based JavaScript benchmarking tool for quickly creating and sharing performance tests.
 *   [Benchmark.js](https://benchmarkjs.com/) - A robust benchmarking library that works on nearly all JavaScript platforms, supports high-resolution timers, and returns statistically significant results.
 *   [JSlitmus (⭐165)](https://github.com/broofa/jslitmus) - Lightweight tool for creating ad-hoc JavaScript benchmark tests.
-*   [Matcha (⭐563)](https://github.com/logicalparadox/matcha) - Lets you design experiments that measure the performance of your code. Each bench should focus on a specific point of impact in your application.
+*   [Matcha (⭐560)](https://github.com/logicalparadox/matcha) - Lets you design experiments that measure the performance of your code. Each bench should focus on a specific point of impact in your application.
 *   [Timing.js (⭐1.5k)](https://github.com/addyosmani/timing.js) - Small helpers for working with the Navigation Timing API to identify where your application is spending its time. Useful as a standalone script, DevTools snippet, or bookmarklet.
-*   [Stats.js (⭐9.1k)](https://github.com/mrdoob/stats.js) - This class provides a simple info box that will help you monitor your code performance.
+*   [Stats.js (⭐9.2k)](https://github.com/mrdoob/stats.js) - This class provides a simple info box that will help you monitor your code performance.
 *   [PerfTests (⭐1)](https://github.com/kogarashisan/PerfTests) - Performance tests of JavaScript inheritance models.
 *   [Memory-stats.js (⭐2.1k)](https://github.com/paulirish/memory-stats.js) - Minimal monitor for JS Heap Size via performance memory.
 *   [JSPerf (⭐1.3k)](https://github.com/jsperf/jsperf.com) - Create and share test cases comparing JavaScript snippet performance via benchmarks. `Follow this issue for updates: https://github.com/jsperf/jsperf.com/issues/537`.
@@ -227,9 +219,9 @@ Here's a quick overview of the categories covered in this collection:
 
 *   [Yahoo YSlow for Mobile/Bookmarklet](https://developer.yahoo.com/yslow/) - YSlow analyzes web pages and suggests ways to improve their performance based on a set of rules for high-performance web pages.
 *   [PerfMap (⭐3.8k)](https://github.com/zeman/perfmap) - A bookmarklet to create a frontend performance heatmap of resources loaded in the browser using the Resource Timing API.
-*   [DOM Monster (⭐557)](https://github.com/madrobby/dom-monster) - A cross-platform, cross-browser bookmarklet that will analyze the DOM & other features of the page you're on, and give you its bill of health.
+*   [DOM Monster (⭐554)](https://github.com/madrobby/dom-monster) - A cross-platform, cross-browser bookmarklet that will analyze the DOM & other features of the page you're on, and give you its bill of health.
 *   [CSS Stress](https://andy.edinborough.org/CSS-Stress-Testing-and-Performance-Profiling) - Stress testing and performance profiling for CSS.
-*   [Performance-Bookmarklet (⭐1.2k)](https://github.com/micmro/performance-bookmarklet) - Analyze the current page through the Resource Timing API, Navigation Timing API and User-Timing - Sort of a light live WebPageTest. As [Firefox Add-on](https://addons.mozilla.org/en-US/firefox/addon/performance-analyser/?src=cb-dl-created) under the name Performance-Analyser.
+*   [Performance-Bookmarklet (⭐1.1k)](https://github.com/micmro/performance-bookmarklet) - Analyze the current page through the Resource Timing API, Navigation Timing API and User-Timing - Sort of a light live WebPageTest. As [Firefox Add-on](https://addons.mozilla.org/en-US/firefox/addon/performance-analyser/?src=cb-dl-created) under the name Performance-Analyser.
 
 ## CDN
 
@@ -237,7 +229,7 @@ Here's a quick overview of the categories covered in this collection:
 
 *   [Cloudflare CDN](https://www.cloudflare.com/products/cdn/) - A content delivery network that uses next-gen tech to deliver fast, reliable, CDN services.
 *   [PageCDN](https://pagecdn.com/lib) - A state-of-the-art opensource CDN with aggressive content optimization using brotli-11 compression, HTTP/2 server push, better HTTP/2 multiplexing, and more. Supports 100s of libraries and 2000+ WordPress themes already. Easy to use, easy to link, and very fast.
-*   [jsDelivr (⭐6.3k)](https://github.com/jsdelivr/jsdelivr) - Similar to Google Hosted Libraries, jsDelivr is an open-source CDN that allows developers to host their own projects and anyone to link to our hosted files on their sites.
+*   [jsDelivr (⭐6.5k)](https://github.com/jsdelivr/jsdelivr) - Similar to Google Hosted Libraries, jsDelivr is an open-source CDN that allows developers to host their own projects and anyone to link to our hosted files on their sites.
 *   [Google Hosted Libraries](https://developers.google.com/speed/libraries/) - Google-run CDN for the most popular open-source JavaScript libraries.
 *   [CDNjs](https://cdnjs.com/) - An open-source CDN for JavaScript and CSS sponsored by Cloudflare that hosts everything from jQuery and Modernizr to Bootstrap.
 *   [Amazon CloudFront](https://aws.amazon.com/cloudfront/) - A content delivery network by Amazon that integrates nicely with other Amazon services or can be used standalone.
@@ -246,19 +238,19 @@ Here's a quick overview of the categories covered in this collection:
 *   :cn: [Bootstrap 中文网开放 CDN 服务](https://www.bootcdn.cn/) - Bootstrap Chinese net open CDN service (only HTTP).
 *   :ru: [Yandex CDN](https://yandex.ru/dev/jslibs/) - Yandex Content Delivery Network hosts popular third-party JavaScript and CSS libraries (best for use in Russia).
 *   [CDNperf](https://www.cdnperf.com/) - Finds you fast and reliable JavaScript CDNs that make your sites snappy and happy.
-*   [Gulp-google-cdn (⭐83)](https://github.com/sindresorhus/gulp-google-cdn) - Replaces script references with Google CDN ones.
+*   [Gulp-google-cdn (⭐82)](https://github.com/sindresorhus/gulp-google-cdn) - Replaces script references with Google CDN ones.
 
 > To find useful more information for you to make the right choice between paid CDNs, please visit [CDNPlanet](http://www.cdnplanet.com/).
 
 ## Core Web Vitals
 
-*   [web-vitals (⭐8.6k)](https://github.com/GoogleChrome/web-vitals) - Small library to accurately measure Core Web Vitals (LCP, FID, CLS, INP, TTFB) in the browser.
+*   [web-vitals (⭐8.7k)](https://github.com/GoogleChrome/web-vitals) - Small library to accurately measure Core Web Vitals (LCP, FID, CLS, INP, TTFB) in the browser.
 *   [Lighthouse (⭐31k)](https://github.com/GoogleChrome/lighthouse) - Audits Core Web Vitals in lab conditions (see [Analyzers](#analyzers)).
-*   [Lighthouse CI (⭐7k)](https://github.com/GoogleChrome/lighthouse-ci) - Run Lighthouse in CI to enforce Core Web Vitals budgets on every commit.
+*   [Lighthouse CI (⭐7.2k)](https://github.com/GoogleChrome/lighthouse-ci) - Run Lighthouse in CI to enforce Core Web Vitals budgets on every commit.
 
 ## Extensions
 
-*   [Browser Calories (⭐130)](https://github.com/zenorocha/browser-calories) - The easiest way to measure your performance budget.
+*   [Browser Calories (⭐129)](https://github.com/zenorocha/browser-calories) - The easiest way to measure your performance budget.
 
 ## Generators
 
@@ -271,10 +263,10 @@ Here's a quick overview of the categories covered in this collection:
 *   [Gulp-sprite (⭐15)](https://github.com/aslansky/gulp-sprite) - Gulp task for creating an image sprite and the corresponding style sheets for Gulp.
 *   [Gulp-svg-sprites (⭐329)](https://github.com/shakyShane/gulp-svg-sprites) - Gulp task for creating SVG sprites.
 *   [SvgToCSS (⭐2)](https://github.com/kajyr/SvgToCSS) - Optimizes and renders SVG files in CSS / Sass sprites.
-*   [Assetgraph-sprite (⭐36)](https://github.com/assetgraph/assetgraph-sprite) - Assetgraph transform for auto-generating sprites based on the CSS dependency graph.
+*   [Assetgraph-sprite (⭐37)](https://github.com/assetgraph/assetgraph-sprite) - Assetgraph transform for auto-generating sprites based on the CSS dependency graph.
 *   [Sprite Cow](http://www.spritecow.com/) - Get the background-position, width, and height of sprites within a spritesheet as copyable CSS.
 *   [CSS Sprite Generator](https://css.spritegen.com/) - CSS sprites allow you to combine multiple images into a single file.
-*   [Sprity (⭐479)](https://github.com/sprity/sprity) - A modular image sprite generator with a lot of features: supports retina sprites, supports different output formats, generates sprites and proper style files out of a directory of images, etc...
+*   [Sprity (⭐477)](https://github.com/sprity/sprity) - A modular image sprite generator with a lot of features: supports retina sprites, supports different output formats, generates sprites and proper style files out of a directory of images, etc...
 *   [Sprite Factory (⭐618)](https://github.com/jakesgordon/sprite-factory) - The sprite factory is a ruby library that can be used to generate CSS sprites. It combines individual image files from a directory into a single unified sprite image and creates an appropriate CSS style sheet for use in your web application.
 
 ## Image Optimizers
@@ -296,26 +288,26 @@ Here's a quick overview of the categories covered in this collection:
 *   [Gulp-WebP (⭐221)](https://github.com/sindresorhus/gulp-webp) - Convert images to WebP for Gulp.
 *   [Imageoptim](https://imageoptim.com/mac) - Free app that makes images take up less disk space and load faster, without sacrificing quality. It optimizes compression parameters, and removes junk metadata and unnecessary color profiles.
 *   [Imager (⭐731)](http://github.com/imager-io/imager) - Automated image compression for efficiently distributing images on the web.
-*   [Grunt-imageoptim (⭐474)](https://github.com/JamieMason/grunt-imageoptim) - Make ImageOptim, ImageAlpha, and JPEGmini part of your automated build process.
+*   [Grunt-imageoptim (⭐473)](https://github.com/JamieMason/grunt-imageoptim) - Make ImageOptim, ImageAlpha, and JPEGmini part of your automated build process.
 *   [ImageOptim-CLI (⭐3.5k)](https://github.com/JamieMason/ImageOptim-CLI) - Automates ImageOptim, ImageAlpha, and JPEGmini for Mac to make batch optimization of images part of your automated build process.
 *   [Tapnesh-CLI (⭐21)](https://github.com/JafarAkhondali/Tapnesh) - Tapnesh is a CLI tool that will optimize all your images in parallel easily and efficiently!
 *   [Tinypng](https://tinypng.com/) - Advanced lossy compression for PNG images that preserves full alpha transparency.
 *   [Kraken Web-interface](https://kraken.io/web-interface) - Optimize your images and will be available for download for 12 hours.
 *   [Compressor](https://compressor.io/) - Online image compressor for JPG, PNG, SVG and GIF.
-*   [mozjpeg (⭐5.7k)](https://github.com/mozilla/mozjpeg) - Improved JPEG encoder.
+*   [mozjpeg (⭐5.8k)](https://github.com/mozilla/mozjpeg) - Improved JPEG encoder.
 *   [Jpegoptim (⭐1.8k)](https://github.com/tjko/jpegoptim) - Utility to optimize/compress JPEG files.
 *   [AdvPNG](http://www.advancemame.it/doc-advpng.html) - Recompress PNG files to get the smallest possible size.
 *   [Leanify (⭐852)](https://github.com/JayXon/Leanify) - Lightweight lossless file minifier/optimizer.
 *   [Trimage](https://trimage.org/) - A cross-platform tool for losslessly optimizing PNG and JPG files.
 *   [ImageEngine](https://imageengine.io) - Cloud service for optimizing, resizing and caching images on the fly with great mobile support.
 *   [ImageKit.io](https://imagekit.io) - Intelligent real-time image optimizations, image transformations with a global delivery network and storage.
-*   [Optimizt (⭐179)](https://github.com/343dev/optimizt) - CLI image optimization tool. It can compress PNG, JPEG, GIF and SVG lossy and lossless, and also create AVIF and WebP versions for raster images.
+*   [Optimizt (⭐186)](https://github.com/343dev/optimizt) - CLI image optimization tool. It can compress PNG, JPEG, GIF and SVG lossy and lossless, and also create AVIF and WebP versions for raster images.
 *   [ResponsiveImage](https://responsive-image.dev/) - Generate optimized images (WebP, AVIF) and LQIP placeholders using Vite or Webpack plugins and render responsive image markup with an image component for multiple frameworks.
 *   [Adaptive Images](https://adaptive-images.com/) - Server-side PHP tool that detects screen size and automatically creates, caches, and delivers device-appropriate resized images from existing `<img>` markup.
 
 ## Lazyloaders
 
-*   [lazyload (⭐933)](https://github.com/vvo/lazyload) - Defer images, iframes, and widgets with a standalone JavaScript lazyloader (\~1kb).
+*   [lazyload (⭐928)](https://github.com/vvo/lazyload) - Defer images, iframes, and widgets with a standalone JavaScript lazyloader (\~1kb).
 *   [lozad.js (⭐7.5k)](https://github.com/ApoorvSaxena/lozad.js) - Highly performant, light \~0.9kb, and configurable lazy loader in pure JS with no dependencies for responsive images, iframes, and more.
 *   [quicklink (⭐11k)](https://github.com/GoogleChromeLabs/quicklink) - Prefetch links in the viewport (via Intersection Observer) to make future navigations faster.
 
@@ -326,8 +318,8 @@ Here's a quick overview of the categories covered in this collection:
 *   [Labjs (⭐2.3k)](https://github.com/getify/LABjs) - An open-source (MIT license) project supported by Getify Solutions. The core purpose of LABjs is to be an all-purpose, on-demand JavaScript loader, capable of loading any JavaScript resource, from any location, into any page, at any time.
 *   [Defer.js (⭐68)](https://github.com/wessman/defer.js) - Async Everything: Make the meat of your pages load faster with this JS morsel.
 *   [InstantClick (⭐5.5k)](https://github.com/dieulot/instantclick) - Preloads pages on hover so in-site links feel instant.
-*   [prerender.js (⭐411)](https://github.com/genderev/prerender.js) - Preloads pages and assets ahead of navigation for faster page transitions.
-*   [JIT (⭐505)](https://github.com/shootaroo/jit-grunt) - A JIT (Just In Time) plugin loader for Grunt. The load time of Grunt does not slow down even if there are many plugins.
+*   [prerender.js (⭐410)](https://github.com/genderev/prerender.js) - Preloads pages and assets ahead of navigation for faster page transitions.
+*   [JIT (⭐503)](https://github.com/shootaroo/jit-grunt) - A JIT (Just In Time) plugin loader for Grunt. The load time of Grunt does not slow down even if there are many plugins.
 *   [Guess.js (⭐7.1k)](https://github.com/guess-js/guess) - Predictive prefetching and performance optimization using analytics and machine learning.
 
 ## Metrics Monitor
@@ -347,42 +339,43 @@ Here's a quick overview of the categories covered in this collection:
 *   [DareBoost](https://www.dareboost.com/en) - Real Browser Monitoring. Offers complete reports about web performance and quality using YSlow, Page Speed and numerous custom tips.
 *   [Perfume.js (⭐3.2k)](https://github.com/Zizzamia/perfume.js) - Tiny library to collect Core Web Vitals and other performance metrics from real users.
 *   [puppeteer-webperf (⭐1.9k)](https://github.com/addyosmani/puppeteer-webperf) - Collect web performance metrics in Puppeteer scripts.
-*   [Telescope (⭐294)](https://github.com/cloudflare/telescope) - Cross-browser web performance testing CLI and library built on Playwright; collects HAR, Web Vitals, resource timing, console logs, screenshots, and filmstrip across Chrome, Firefox, Safari, and Edge.
+*   [Telescope (⭐309)](https://github.com/cloudflare/telescope) - Cross-browser web performance testing CLI and library built on Playwright; collects HAR, Web Vitals, resource timing, console logs, screenshots, and filmstrip across Chrome, Firefox, Safari, and Edge.
 *   [WebPageTest API Wrapper for Node.js (⭐1.6k)](https://github.com/catchpoint/WebPageTest.api-nodejs) - WebPageTest API Wrapper is an npm package that wraps WebPageTest API for Node.js as a module and a command-line tool.
 *   [WebPerformance Report](https://webperformancereport.com/) - Web performance report every week in your inbox. Get a Personalized Report on the Status of the E-commerce or Website that you want to monitor in terms of Web performance and Web optimization, Core Web Vitals are included.
+*   [PageSpeed.ONE](https://pagespeed.one/) - Page speed monitoring with daily synthetic tests and current and historical CrUX field data for Core Web Vitals.
 
 ## Minifiers
 
 *   [HTMLCompressor](https://code.google.com/archive/p/htmlcompressor/) - Small, fast Java library that minifies HTML or XML by removing extra whitespace, comments, and unneeded characters without breaking structure. Includes a command-line build.
-*   [Django-htmlmin (⭐543)](https://github.com/cobrateam/django-htmlmin) - HTML minifier for Python with full support for HTML 5. Supports Django, Flask, and any other Python web framework, plus a command-line tool for static sites or deployment scripts.
+*   [Django-htmlmin (⭐540)](https://github.com/cobrateam/django-htmlmin) - HTML minifier for Python with full support for HTML 5. Supports Django, Flask, and any other Python web framework, plus a command-line tool for static sites or deployment scripts.
 *   [HTMLMinifier (⭐5k)](https://github.com/kangax/html-minifier) - Highly configurable, well-tested, JavaScript-based HTML minifier with lint-like capabilities.
-*   [Grunt-contrib-htmlmin (⭐421)](https://github.com/gruntjs/grunt-contrib-htmlmin) - A grunt plugin to minify HTML that uses HTMLMinifier.
-*   [Gulp-htmlmin (⭐725)](https://github.com/jonschlinkert/gulp-htmlmin) - A gulp plugin to minify HTML that uses HTMLMinifier.
-*   [Grunt-htmlcompressor (⭐34)](https://github.com/jney/grunt-htmlcompressor) - Grunt plugin for HTML compression, using htmlcompressor.
+*   [Grunt-contrib-htmlmin (⭐419)](https://github.com/gruntjs/grunt-contrib-htmlmin) - A grunt plugin to minify HTML that uses HTMLMinifier.
+*   [Gulp-htmlmin (⭐721)](https://github.com/jonschlinkert/gulp-htmlmin) - A gulp plugin to minify HTML that uses HTMLMinifier.
+*   [Grunt-htmlcompressor (⭐35)](https://github.com/jney/grunt-htmlcompressor) - Grunt plugin for HTML compression, using htmlcompressor.
 *   [HTML\_minifier (⭐12)](https://github.com/stereobooster/html_minifier) - Ruby wrapper for kangax html-minifier.
 *   [HTML\_press (⭐35)](https://github.com/stereobooster/html_press) - Ruby gem for compressing html, that removes all whitespace junk, and leaves only HTML.
 *   [Koa HTML Minifier (⭐32)](https://github.com/koajs/html-minifier) - Middleware that minifies your HTML responses using html-minifier. It uses html-minifier's default options which are all turned off by default, so you have to set the options otherwise it's not going to do anything.
 *   [HTML Minifier Online](http://kangax.github.io/html-minifier/) - A HTML min tool by kangax (HTMLMinifier Creator).
 *   [Minimize (⭐161)](https://github.com/Swaagie/minimize) - HTML minifier based on node-htmlparser; currently server-side only. Client-side minification is planned.
-*   [Html-minifier (⭐140)](https://github.com/deanhume/html-minifier) - A simple Windows command-line tool to minify your HTML, Razor views & Web Forms views.
+*   [Html-minifier (⭐142)](https://github.com/deanhume/html-minifier) - A simple Windows command-line tool to minify your HTML, Razor views & Web Forms views.
 *   [UglifyJS2 (⭐13k)](https://github.com/mishoo/UglifyJS) - UglifyJS is a JavaScript parser, minifier, compressor or beautifier toolkit, written in JavaScript.
-*   [Terser (⭐9.3k)](https://github.com/terser/terser) - Modern JavaScript minifier and compressor; successor to UglifyJS with ES6+ support.
+*   [Terser (⭐9.4k)](https://github.com/terser/terser) - Modern JavaScript minifier and compressor; successor to UglifyJS with ES6+ support.
 *   [SWC](https://swc.rs/) - Fast JavaScript and TypeScript compiler and minifier; significantly faster than Babel/Terser for transpilation.
 *   [CSSO (⭐3.8k)](https://github.com/css/csso) - CSS minimizer unlike others. In addition to usual minification techniques, it can perform structural optimization of CSS files, resulting in smaller file size compared to other minifiers.
-*   [Grunt-contrib-concat (⭐799)](https://github.com/gruntjs/grunt-contrib-concat) - A Grunt plugin to concatenate files.
+*   [Grunt-contrib-concat (⭐796)](https://github.com/gruntjs/grunt-contrib-concat) - A Grunt plugin to concatenate files.
 *   [Grunt-contrib-uglify (⭐1.5k)](https://github.com/gruntjs/grunt-contrib-uglify) - A Grunt plugin to concatenate and minify JavaScript files.
 *   [Clean-css (⭐4.2k)](https://github.com/clean-css/clean-css) - A fast, efficient, and well-tested CSS minifier for node.js.
 *   [Django-compressor (⭐2.9k)](https://github.com/django-compressor/django-compressor) - Compresses linked and inline JavaScript or CSS into a single cached file.
 *   [Django-pipeline (⭐1.5k)](https://github.com/jazzband/django-pipeline) - Pipeline is an asset packaging library for Django, providing both CSS and JavaScript concatenation and compression, built-in JavaScript template support, and optional data-URI image and font embedding.
-*   [JShrink (⭐764)](https://github.com/tedious/JShrink) - PHP class that minifies JavaScript for faster delivery to the client.
+*   [JShrink (⭐767)](https://github.com/tedious/JShrink) - PHP class that minifies JavaScript for faster delivery to the client.
 *   [JSCompress](http://jscompress.com/) - The most minimalistic online JS Compress tool.
 *   [CSSshrink (⭐1k)](https://github.com/stoyan/cssshrink) - Because CSS is ospon the critical path to rendering pages. It must be small! Or else!
 *   [Grunt-cssshrink (⭐29)](https://github.com/JohnCashmore/grunt-cssshrink) - This is just a grunt wrapper for CSS Shrink.
 *   [Gulp-cssshrink (⭐20)](https://github.com/torrottum/gulp-cssshrink) - Shrinks CSS files using cssshrink for Gulp.
 *   [Prettyugly (⭐6)](https://github.com/stoyan/prettyugly) - Uglify (strip spaces) or prettify (add consistent spaces) CSS code.
-*   [Grunt-contrib-cssmin (⭐790)](https://github.com/gruntjs/grunt-contrib-cssmin) - CSS Minifier for Grunt.
+*   [Grunt-contrib-cssmin (⭐784)](https://github.com/gruntjs/grunt-contrib-cssmin) - CSS Minifier for Grunt.
 *   [Grunt-uncss (⭐3.8k)](https://github.com/uncss/grunt-uncss) - A grunt task for removing unused CSS from your projects.
-*   [Gulp-uncss (⭐931)](https://github.com/ben-eb/gulp-uncss) - A gulp task for removing unused CSS from your projects.
+*   [Gulp-uncss (⭐924)](https://github.com/ben-eb/gulp-uncss) - A gulp task for removing unused CSS from your projects.
 
 ## Miscellaneous
 
@@ -400,14 +393,14 @@ Here's a quick overview of the categories covered in this collection:
 
 *   [SVGO (⭐23k)](https://github.com/svg/svgo) - Node.js-based optimizer for SVG vector graphics.
 *   [SVG OMG](https://jakearchibald.github.io/svgomg/) - SVGOMG is SVGO's Missing GUI, aiming to expose the majority, if not all the configuration options of SVGO.
-*   [Grunt-svgmin (⭐434)](https://github.com/sindresorhus/grunt-svgmin) - Minify SVG using SVGO for Grunt.
+*   [Grunt-svgmin (⭐433)](https://github.com/sindresorhus/grunt-svgmin) - Minify SVG using SVGO for Grunt.
 *   [Gulp-svgmin](https://www.npmjs.com/package/gulp-svgmin) - Minify SVG with SVGO for Gulp.
 *   [Scour](http://www.codedread.com/scour/) - Open-source Python script that aggressively cleans SVG files, stripping cruft that tools or authors embed in documents.
 *   [SVG Cleaner (⭐1.7k)](https://github.com/RazrFalcon/SVGCleaner) - Cleans SVG files of unnecessary data with batch mode, many cleanup options, and threaded processing on multicore CPUs.
 
 ## Web Components
 
-*   [Polymer Bundler (⭐437)](https://github.com/Polymer/tools/tree/master/packages/bundler) - Polymer-bundler is a library for packaging project assets for production to minimize network round-trips.
+*   [Polymer Bundler (⭐435)](https://github.com/Polymer/tools/tree/master/packages/bundler) - Polymer-bundler is a library for packaging project assets for production to minimize network round-trips.
 *   [Gulp-vulcanize (⭐101)](https://github.com/sindresorhus/gulp-vulcanize) - Concatenate a set of Web Components into one file that use Vulcanize.
 
 ## Web server Benchmarks
@@ -415,7 +408,7 @@ Here's a quick overview of the categories covered in this collection:
 *   [HTTPerf (⭐1k)](https://github.com/httperf/httperf) - Measures web server performance with flexible generation of HTTP workloads and server metrics.
 *   [Apache JMeter](https://jmeter.apache.org/download_jmeter.cgi) - Open source load testing tool: It is a Java platform application.
 *   [Locust](https://locust.io/) - An open-source load testing tool. Define user behaviour with Python code, and swarm your system with millions of simultaneous users.
-*   [Autoperf (⭐179)](https://github.com/igrigorik/autoperf) - Ruby driver for httperf to automate load and performance testing for a single endpoint or via log replay.
+*   [Autoperf (⭐180)](https://github.com/igrigorik/autoperf) - Ruby driver for httperf to automate load and performance testing for a single endpoint or via log replay.
 *   [HTTPerf.rb (⭐14)](https://github.com/jmervine/httperfrb) - Simple Ruby interface for httperf, written in Ruby.
 *   [PHP-httperf (⭐6)](https://github.com/jmervine/php-httperf) - PHP Port of HTTPerf.rb.
 *   [HTTPerf.js (⭐25)](https://github.com/jmervine/httperfjs) - JS Port of HTTPerf.rb.
@@ -429,6 +422,7 @@ Here's a quick overview of the categories covered in this collection:
 
 *   [PageSpeed Module](https://modpagespeed.com/docs/getting-started/) - PageSpeed speeds up your site and reduces page load time. This open-source web server module automatically applies web performance best practices to pages and associated assets (CSS, JavaScript, images) without requiring that you modify your existing content or workflow. PageSpeed is available as a module for Apache 2.x and Nginx 1.x.
 *   [WebP-detect (⭐244)](https://github.com/igrigorik/webp-detect) - WebP with Accept negotiation.
+*   [Owin.Compression (⭐27)](https://github.com/Thorium/Owin.Compression) - Deflate, GZip and Brotli response compression middleware with ETag caching for OWIN self-host and ASP.NET Core.
 
 ## Specs
 
@@ -449,10 +443,10 @@ Here's a quick overview of the categories covered in this collection:
 
 ## Other Awesome Lists
 
-*   [iamakulov/awesome-webpack-perf (⭐960)](https://github.com/iamakulov/awesome-webpack-perf) - A curated list of Webpack tools for web performance.
-*   [imteekay/web-performance-research (⭐1k)](https://github.com/imteekay/web-performance-research) - Research in Web Performance.
+*   [iamakulov/awesome-webpack-perf (⭐956)](https://github.com/iamakulov/awesome-webpack-perf) - A curated list of Webpack tools for web performance.
+*   [imteekay/web-performance-research (⭐1.1k)](https://github.com/imteekay/web-performance-research) - Research in Web Performance.
 
 ## Contributing
 
-For contributing, please check [contributing.md](https://github.com/davidsonfellipe/awesome-wpo/blob/main/README.md/contributing.md), then [open an issue (⭐9k)](https://github.com/davidsonfellipe/awesome-wpo/issues) and/or a [pull request (⭐9k)](https://github.com/davidsonfellipe/awesome-wpo/pulls).
+For contributing, please check [contributing.md](https://github.com/davidsonfellipe/awesome-wpo/blob/main/README.md/contributing.md), then [open an issue (⭐9.2k)](https://github.com/davidsonfellipe/awesome-wpo/issues) and/or a [pull request (⭐9.2k)](https://github.com/davidsonfellipe/awesome-wpo/pulls).
 

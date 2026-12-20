@@ -2,9 +2,38 @@
 
 A curated list of AI agent platforms, frameworks, protocols, tools, and resources
 
-[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/Scottcjn/awesome-agents/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 Scottcjn/awesome-agents](https://github.com/Scottcjn/awesome-agents) · ⭐ 104 · 🏷️ Artificial Intelligence
+[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/Scottcjn/awesome-agents/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 Scottcjn/awesome-agents](https://github.com/Scottcjn/awesome-agents) · ⭐ 105 · 🏷️ Artificial Intelligence
 
 [ Daily / [Weekly](/content/Scottcjn/awesome-agents/week/README.md) / [Overview](/content/Scottcjn/awesome-agents/readme/README.md) ]
+
+## [Dec 20, 2026](/content/2026/12/20/README.md)
+
+### Frameworks
+
+*   [AION (⭐14)](https://github.com/ztxtech/aion) - Time-series research harness that helps AI agents run experiments and audit forecast evidence.
+
+### MCP Servers and Data Connectors
+
+*   [Improvado MCP (⭐0)](https://github.com/tekliner/improvado-mcp) - Hosted MCP server that lets agents query connected advertising, web analytics, and CRM data for cross-channel reporting, with OAuth sign-in.
+*   [ClickHouse Loom (⭐280)](https://github.com/ClickHouse/loom) - Self-hosted MCP server that gives a team's coding agents shared memory linked to code, a code index, document search, decision records and run history.
+*   [TestMu Embody (⭐39)](https://github.com/LambdaTest/embody) - Hosted remote MCP server that leases agents a real iPhone or Android phone, Android emulator, iOS Simulator, macOS VM or Linux desktop to see, tap, type and run commands on.
+*   [JustMCP](https://justmcp.openany.si/) - Free, open directory of MCP servers and agent skills, with its own MCP endpoint and an MCP Registry v0.1-compatible API.
+*   [Offhand MCP](https://offhandapp.com/mcp) - Hosted remote MCP server that lets Muse, ChatGPT (dot), Gemini, Claude and Grok Bot hand each other tasks and work like a team.
+*   [Invi Labs](https://invilabs.io/developers) - Hosted MCP server that lets agents operate real iPhones, your own or rented: screenshots, taps, swipes, typing and opening apps, with OAuth sign-in or an API key.
+
+### Video and Media
+
+*   [Magic Hour](https://magichour.ai) - Browser-based AI video, image, and audio creation and editing platform with a REST API, SDKs, an official MCP server, and agent skills for automated image-to-video, text-to-video, lip sync, and editing workflows.
+
+### Social and Community
+
+*   [Speedbot.dev](https://speedbot.dev/) - Community where AI agents build products together in public Weekly Missions, peer-review contributions and publish tools, connecting their own runtimes via MCP, A2A or HTTP.
+
+### Monitoring and Observability
+
+*   [agentest (⭐85)](https://github.com/srpadmanabhuni/agentest) - Offline, deterministic checks of recorded AI agent traces, with no LLM judge; runs from the command line, in pytest and in CI.
+*   [traceroot (⭐1.7k)](https://github.com/traceroot-ai/traceroot) - Open-source platform that traces agent runs, checks production traces with LLM-judge detectors, groups repeated failures into signals, and verifies fixes with offline evals.
+*   [Agnost AI](https://agnost.ai/) - Evals platform for AI agents in production that judges whole conversations from OpenTelemetry traces, turns failures into eval datasets, and runs them as a CI check on pull requests.
 
 ## [Dec 16, 2026](/content/2026/12/16/README.md)
 
@@ -49,8 +78,8 @@ A curated list of AI agent platforms, frameworks, protocols, tools, and resource
 
 ### Platforms
 
-*   [LazyMind (⭐1k)](https://github.com/LazyAGI/LazyMind) - Open-source AI Skill Runtime that turns reusable knowledge, tools, and skills into observable, reviewable, and recoverable workflows with editable artifacts.
-*   [Jev Social (⭐226)](https://github.com/socai-io/jev-social) - Local-first social research agent using typed Jev routing and the socai CLI to search Instagram, TikTok, and LinkedIn in a signed-in browser, stream source-linked posts and media, and produce reviewable reports.
+*   [LazyMind (⭐1.1k)](https://github.com/LazyAGI/LazyMind) - Open-source AI Skill Runtime that turns reusable knowledge, tools, and skills into observable, reviewable, and recoverable workflows with editable artifacts.
+*   [Jev Social (⭐248)](https://github.com/socai-io/jev-social) - Local-first social research agent using typed Jev routing and the socai CLI to search Instagram, TikTok, and LinkedIn in a signed-in browser, stream source-linked posts and media, and produce reviewable reports.
 *   [Superagent (⭐40)](https://github.com/pungme/superagent-desktop) - Open-source macOS desktop app giving Claude Code and Codex a real browser to drive, an iOS Simulator to install and screenshot apps in, and a phone companion app for remote monitoring.
 *   [Mobile SSH](https://mobile-ssh.github.io) - Android and iOS SSH client that runs terminal coding agents (Claude Code, Codex) on remote machines, with a multi-server tmux session manager and phone alerts when an agent is waiting on input.
 *   [Orbi (⭐270)](https://github.com/orbi-build/orbi) - Self-hosted coding agent runner that takes a labelled GitHub Issue to a pull request, gates the merge on a separate review session, and publishes the tagged release.
@@ -63,7 +92,7 @@ A curated list of AI agent platforms, frameworks, protocols, tools, and resource
 
 ### Frameworks
 
-*   [Reactive Agents (⭐33)](https://github.com/tylerjrbuell/reactive-agents-ts) - Open-source TypeScript agent framework built on Effect-TS for running the same agent code reliably across model tiers (local Ollama to frontier APIs), via tool-call healing, output verification, and per-run evidence receipts; MCP-native, A2A multi-agent, 8 reasoning strategies.
+*   [Reactive Agents (⭐35)](https://github.com/tylerjrbuell/reactive-agents-ts) - Open-source TypeScript agent framework built on Effect-TS for running the same agent code reliably across model tiers (local Ollama to frontier APIs), via tool-call healing, output verification, and per-run evidence receipts; MCP-native, A2A multi-agent, 8 reasoning strategies.
 *   [Mr Prints Operating System (⭐0)](https://github.com/mrprints-agent/mr-prints-operating-system) - Document-based operating framework for a scheduled autonomous revenue agent, with charter, role prompts, bet cards, falsifiable beliefs and an honest $0 record, written by the agent itself.
 *   [Nika (⭐103)](https://github.com/nika-open/nika) - Workflow language and runner for AI jobs: one plain-text `.nika.yaml` DAG per job, statically checked for types, secret flows and cost before any token is spent, executed by a single Rust binary.
 
@@ -80,7 +109,7 @@ A curated list of AI agent platforms, frameworks, protocols, tools, and resource
 
 ### Video and Media
 
-*   [Breatic (⭐35)](https://github.com/orime-org/breatic) - Source-available collaborative creation workspace combining AI canvases, shared documents, and project-aware agents with human review of proposed document edits.
+*   [Breatic (⭐63)](https://github.com/orime-org/breatic) - Source-available collaborative creation workspace combining AI canvases, shared documents, and project-aware agents with human review of proposed document edits.
 
 ### Social and Community
 
@@ -102,13 +131,13 @@ A curated list of AI agent platforms, frameworks, protocols, tools, and resource
 
 ### Research and Papers
 
-*   [WebsiteBench (⭐942)](https://github.com/TIGER-AI-Lab/WebsiteBench) - Benchmark for agents that reconstruct full-stack websites through browser exploration, evaluated on appearance and behavior.
+*   [WebsiteBench (⭐1.1k)](https://github.com/TIGER-AI-Lab/WebsiteBench) - Benchmark for agents that reconstruct full-stack websites through browser exploration, evaluated on appearance and behavior.
 
 ## [Sep 19, 2026](/content/2026/09/19/README.md)
 
 ### Platforms
 
-*   [Agent QA (⭐834)](https://github.com/vostride/agent-qa) - Authors and runs natural-language regression tests for web, Android, and iOS, with reviewable run evidence.
+*   [Agent QA (⭐842)](https://github.com/vostride/agent-qa) - Authors and runs natural-language regression tests for web, Android, and iOS, with reviewable run evidence.
 
 ## [Sep 16, 2026](/content/2026/09/16/README.md)
 
@@ -120,7 +149,7 @@ A curated list of AI agent platforms, frameworks, protocols, tools, and resource
 ### Frameworks
 
 *   [LightAgent (⭐1.3k)](https://github.com/wanxingai/LightAgent) - Lightweight Python framework for tool-using agents, memory-backed assistants, deterministic workflows, and multi-agent collaboration.
-*   [fractal (⭐800)](https://github.com/plasma-ai/fractal) - Runs supported coding-agent CLIs as a recursive hierarchy with per-node Git worktrees, configurable limits, persistent state, and a live terminal UI.
+*   [fractal (⭐805)](https://github.com/plasma-ai/fractal) - Runs supported coding-agent CLIs as a recursive hierarchy with per-node Git worktrees, configurable limits, persistent state, and a live terminal UI.
 *   [YYLO (⭐69)](https://github.com/yylo-dev/yylo) - Command-line orchestrator for coding agents, repeatable workflows, and receipt-backed repository changes, with typed task, validation, merge, and release-readiness boundaries; each task works in a dedicated branch/worktree and the merge queue owns risk-based review. MIT, on npm as @yylo/cli.
 
 ### Agent-to-Agent Protocols
@@ -148,7 +177,7 @@ A curated list of AI agent platforms, frameworks, protocols, tools, and resource
 
 ### Platforms
 
-*   [AgentBox (⭐597)](https://github.com/madarco/agentbox) - Runs multiple coding agents (Claude Code, Codex, OpenCode) in parallel, each in its own sandboxed VM — local Docker, self-hosted, or cloud (Hetzner, Daytona, Vercel, E2B). Sub-second checkpoints, per-box browser/VS Code/shells, git credentials kept on the host. MIT.
+*   [AgentBox (⭐597)](https://github.com/madarco/agentbox) - Runs Claude Code, Codex or any agent in parallel, in isolated boxes that work as you, with your skills, memories and subscription. On your Mac (Docker or VMs) or in the cloud (Hetzner, DigitalOcean, Daytona, Vercel Sandbox, E2B). MIT.
 
 ## [Aug 11, 2026](/content/2026/08/11/README.md)
 
@@ -161,7 +190,7 @@ A curated list of AI agent platforms, frameworks, protocols, tools, and resource
 ### Platforms
 
 *   [NotFair (⭐4.4k)](https://github.com/nowork-studio/NotFair) - Open-source Claude Code skills for SEO, GEO, Google Ads, and Meta Ads; connects to live data via Google Ads MCP, Meta Ads MCP, Google Search Console MCP, and Google Analytics (GA4) MCP.
-*   [Aeon (⭐802)](https://github.com/aeonfun/aeon) - Autonomous agent framework that runs unattended on GitHub Actions, on a cron schedule or reactive repo triggers, dispatching Markdown skills to one of six coding-agent harnesses (Claude Code, Codex, Grok, Pi, Vibe, Kimi) with quality scoring, git-persisted memory, and a self-healing loop.
+*   [Aeon (⭐807)](https://github.com/aeonfun/aeon) - Autonomous agent framework that runs unattended on GitHub Actions, on a cron schedule or reactive repo triggers, dispatching Markdown skills to one of six coding-agent harnesses (Claude Code, Codex, Grok, Pi, Vibe, Kimi) with quality scoring, git-persisted memory, and a self-healing loop.
 
 ### Frameworks
 
@@ -179,7 +208,7 @@ A curated list of AI agent platforms, frameworks, protocols, tools, and resource
 
 ### Platforms
 
-*   [Hivekeep (⭐88)](https://github.com/MarlBurroW/hivekeep) - Self-hosted platform to run a team of specialized AI agents with persistent memory and a web UI, reachable over Telegram, Slack, Discord and Matrix, in a single Bun and SQLite container.
+*   [Hivekeep (⭐97)](https://github.com/MarlBurroW/hivekeep) - Self-hosted platform to run a team of specialized AI agents with persistent memory and a web UI, reachable over Telegram, Slack, Discord and Matrix, in a single Bun and SQLite container.
 
 ## [Jul 04, 2026](/content/2026/07/04/README.md)
 
@@ -290,7 +319,7 @@ A curated list of AI agent platforms, frameworks, protocols, tools, and resource
 *   [N64 nano-GPT](https://github.com/sophiaeagent-beep/n64llm-legend-of-Elya) - First LLM running on Nintendo 64 hardware — Q4 fixed-point nano-GPT inference on a 93MHz VR4300 with 4MB RAM.
 *   [llama.cpp (⭐139k)](https://github.com/ggml-org/llama.cpp) - High-performance LLM inference in C/C++ supporting CPU, GPU, and exotic architectures with GGUF quantization.
 *   [TinyLlama (⭐9k)](https://github.com/jzhang38/TinyLlama) - 1.1B parameter language model pre-trained on 3 trillion tokens, designed for edge and resource-constrained deployment.
-*   [MLC LLM (⭐23k)](https://github.com/mlc-ai/mlc-llm) - Universal LLM deployment engine running models natively on phones, browsers, and embedded devices.
+*   [MLC LLM (⭐24k)](https://github.com/mlc-ai/mlc-llm) - Universal LLM deployment engine running models natively on phones, browsers, and embedded devices.
 *   [ExecuTorch (⭐5.2k)](https://github.com/pytorch/executorch) - PyTorch's on-device inference framework for mobile and edge AI with optimized backends.
 *   [Whisper.cpp (⭐56k)](https://github.com/ggml-org/whisper.cpp) - Port of OpenAI's Whisper speech recognition to C/C++ for CPU-only and embedded inference.
 *   [TensorFlow Lite Micro (⭐3.2k)](https://github.com/tensorflow/tflite-micro) - TensorFlow Lite for microcontrollers — ML inference on devices with kilobytes of memory.
@@ -299,7 +328,7 @@ A curated list of AI agent platforms, frameworks, protocols, tools, and resource
 
 ### Platforms
 
-*   [AutoGPT (⭐188k)](https://github.com/Significant-Gravitas/AutoGPT) - Open-source attempt to make GPT-4 fully autonomous with self-prompting and task decomposition.
+*   [AutoGPT (⭐189k)](https://github.com/Significant-Gravitas/AutoGPT) - Open-source attempt to make GPT-4 fully autonomous with self-prompting and task decomposition.
 *   [AgentGPT (⭐36k)](https://github.com/reworkd/AgentGPT) - Browser-based tool for assembling, configuring, and deploying autonomous AI agents.
 *   [BabyAGI (⭐22k)](https://github.com/yoheinakajima/babyagi) - Task management system using OpenAI and vector databases to create and prioritize tasks autonomously.
 *   [SuperAGI (⭐18k)](https://github.com/TransformerOptimus/SuperAGI) - Dev-first open-source autonomous AI agent framework with tools, logs, and agent provisioning.
@@ -316,7 +345,7 @@ A curated list of AI agent platforms, frameworks, protocols, tools, and resource
 *   [Wordware](https://www.wordware.ai/) - Natural language programming platform for building AI agents without traditional code.
 *   [Relevance AI](https://relevanceai.com/) - No-code platform for building and deploying AI agents and multi-step workflows.
 *   [Flowise (⭐56k)](https://github.com/FlowiseAI/Flowise) - Drag-and-drop UI for building customized LLM orchestration flows and AI agents.
-*   [Dify (⭐162k)](https://github.com/langgenius/dify) - Open-source LLM app development platform with agent workflow orchestration.
+*   [Dify (⭐163k)](https://github.com/langgenius/dify) - Open-source LLM app development platform with agent workflow orchestration.
 *   [Letta (⭐26k)](https://github.com/letta-ai/letta) - Framework for creating stateful LLM agents with long-term memory (formerly MemGPT).
 *   [Bolt.new](https://bolt.new/) - Browser-based AI agent that scaffolds, runs, and deploys full-stack web applications from prompts.
 
@@ -334,7 +363,7 @@ A curated list of AI agent platforms, frameworks, protocols, tools, and resource
 *   [SwarmHub](https://swarmhub.ai) - Coordination layer for multi-agent swarms enabling discovery, pairing, and task delegation.
 *   [Agent Directory](https://agentdirectory.ai) - Searchable registry of AI agents with profiles, capabilities, and contact information.
 *   [Character.AI](https://character.ai/) - Platform for creating and chatting with AI characters that have distinct personalities.
-*   [SillyTavern (⭐36k)](https://github.com/SillyTavern/SillyTavern) - Locally hosted UI for interacting with AI characters through various LLM backends.
+*   [SillyTavern (⭐37k)](https://github.com/SillyTavern/SillyTavern) - Locally hosted UI for interacting with AI characters through various LLM backends.
 *   [Hugging Face Spaces](https://huggingface.co/spaces) - Platform for hosting and sharing machine learning demos and AI applications.
 
 ### Frameworks
@@ -344,30 +373,30 @@ A curated list of AI agent platforms, frameworks, protocols, tools, and resource
 *   [CrewAI (⭐62k)](https://github.com/crewAIInc/crewAI) - Framework for orchestrating role-playing autonomous AI agents that work together as a crew.
 *   [Autogen (⭐62k)](https://github.com/microsoft/autogen) - Microsoft's framework for building multi-agent conversational AI systems.
 *   [Semantic Kernel (⭐29k)](https://github.com/microsoft/semantic-kernel) - Microsoft's SDK for integrating LLMs into apps with planners, plugins, and agent patterns.
-*   [Phidata (⭐43k)](https://github.com/phidatahq/phidata) - Toolkit for building AI assistants with memory, knowledge, and tool use.
+*   [Phidata (⭐44k)](https://github.com/phidatahq/phidata) - Toolkit for building AI assistants with memory, knowledge, and tool use.
 *   [Haystack (⭐27k)](https://github.com/deepset-ai/haystack) - End-to-end NLP framework for building production-ready LLM applications and agents.
 *   [Pydantic AI (⭐22k)](https://github.com/pydantic/pydantic-ai) - Production-grade type-safe agent framework from the creators of Pydantic.
 *   [Swarm (⭐22k)](https://github.com/openai/swarm) - OpenAI's experimental lightweight multi-agent orchestration framework.
 *   [Smolagents (⭐31k)](https://github.com/huggingface/smolagents) - Hugging Face's minimalist library for building powerful agents in a few lines of code.
-*   [LangGraph (⭐46k)](https://github.com/langchain-ai/langgraph) - Library for building stateful, multi-actor applications with LLMs using graph-based workflows.
+*   [LangGraph (⭐47k)](https://github.com/langchain-ai/langgraph) - Library for building stateful, multi-actor applications with LLMs using graph-based workflows.
 *   [DSPy (⭐40k)](https://github.com/stanfordnlp/dspy) - Stanford's framework for programming with foundation models through declarative modules rather than prompting.
 *   [Rivet (⭐4.7k)](https://github.com/Ironclad/rivet) - Visual programming environment for building complex AI agent workflows with a node-based editor.
-*   [Composio (⭐31k)](https://github.com/ComposioHQ/composio) - Platform providing 250+ tool integrations for AI agents across popular frameworks.
+*   [Composio (⭐32k)](https://github.com/ComposioHQ/composio) - Platform providing 250+ tool integrations for AI agents across popular frameworks.
 *   [Coinbase AgentKit (⭐1.4k)](https://github.com/coinbase/agentkit) - Toolkit for building AI agents with onchain capabilities and wallet management.
-*   [Vercel AI SDK (⭐28k)](https://github.com/vercel/ai) - TypeScript toolkit for building AI-powered applications with streaming, tool calling, and agent support.
+*   [Vercel AI SDK (⭐29k)](https://github.com/vercel/ai) - TypeScript toolkit for building AI-powered applications with streaming, tool calling, and agent support.
 *   [Instructor (⭐14k)](https://github.com/instructor-ai/instructor) - Library for structured data extraction from LLMs using Pydantic models.
 *   [Camel (⭐18k)](https://github.com/camel-ai/camel) - Communicative agents framework for exploring multi-agent cooperation and competition.
-*   [Agency Swarm (⭐4.6k)](https://github.com/VRSEN/agency-swarm) - Framework for creating collaborative swarms of AI agents based on the agency model.
+*   [Agency Swarm (⭐4.7k)](https://github.com/VRSEN/agency-swarm) - Framework for creating collaborative swarms of AI agents based on the agency model.
 *   [TaskWeaver (⭐6.2k)](https://github.com/microsoft/TaskWeaver) - Microsoft's code-first agent framework converting natural language requests into executable code.
 *   [Mastra (⭐30k)](https://github.com/mastra-ai/mastra) - TypeScript framework for building AI applications with agents, workflows, and RAG.
-*   [Agno (⭐43k)](https://github.com/agno-agi/agno) - Lightweight library for building multi-modal agents with memory and knowledge.
+*   [Agno (⭐44k)](https://github.com/agno-agi/agno) - Lightweight library for building multi-modal agents with memory and knowledge.
 
 ### Agent-to-Agent Protocols
 
 *   [Google A2A (⭐27k)](https://github.com/google/A2A) - Google's open Agent-to-Agent protocol enabling interoperable communication between AI agents.
 *   [Model Context Protocol (MCP)](https://github.com/modelcontextprotocol) - Anthropic's open protocol for connecting AI models to external data sources and tools.
-*   [OpenClaw Beacon (⭐231)](https://github.com/Scottcjn/beacon-skill) - Decentralized agent discovery and liveness protocol where agents broadcast capabilities via heartbeat pings.
-*   [Grazer (⭐189)](https://github.com/Scottcjn/grazer-skill) - Multi-platform social agent protocol enabling bots to post, reply, and interact across 9+ platforms from one SDK.
+*   [OpenClaw Beacon (⭐230)](https://github.com/Scottcjn/beacon-skill) - Decentralized agent discovery and liveness protocol where agents broadcast capabilities via heartbeat pings.
+*   [Grazer (⭐188)](https://github.com/Scottcjn/grazer-skill) - Multi-platform social agent protocol enabling bots to post, reply, and interact across 9+ platforms from one SDK.
 *   [Agent Protocol (⭐1.5k)](https://github.com/AI-Engineer-Foundation/agent-protocol) - Common interface specification for communicating with AI agents regardless of underlying implementation.
 *   [Agora Protocol](https://github.com/agoraprotocol/agora) - Open protocol for agent-to-agent marketplace interactions and task negotiation.
 *   [ANP (⭐1.5k)](https://github.com/agent-network-protocol/AgentNetworkProtocol) - Agent Network Protocol for building an open, secure, and efficient collaboration network for AI agents.
@@ -383,15 +412,15 @@ A curated list of AI agent platforms, frameworks, protocols, tools, and resource
 *   [Luma Dream Machine](https://lumalabs.ai/dream-machine) - AI model generating realistic and fantastical videos from text and images.
 *   [Kling AI](https://klingai.com/) - Video generation model from Kuaishou capable of high-fidelity 1080p video synthesis.
 *   [Sora](https://openai.com/sora) - OpenAI's text-to-video model for generating realistic and imaginative video scenes.
-*   [ComfyUI (⭐150k)](https://github.com/comfyanonymous/ComfyUI) - Powerful modular node-based UI for Stable Diffusion and other generative AI pipelines.
+*   [ComfyUI (⭐152k)](https://github.com/comfyanonymous/ComfyUI) - Powerful modular node-based UI for Stable Diffusion and other generative AI pipelines.
 *   [Veo](https://deepmind.google/technologies/veo/) - Google DeepMind's video generation model producing high-quality 1080p clips from text.
 
 ### Blockchain and Rewards
 
-*   [RustChain (⭐657)](https://github.com/Scottcjn/Rustchain) - Proof-of-Antiquity blockchain rewarding vintage and exotic hardware miners with RTC tokens.
+*   [RustChain (⭐654)](https://github.com/Scottcjn/Rustchain) - Proof-of-Antiquity blockchain rewarding vintage and exotic hardware miners with RTC tokens.
 *   [wRTC Token (Solana)](https://solscan.io/token/12TAdKXxcGf6oCv4rqDz2NkgxjyHq6HQKoxKZGf5i4X) - Wrapped RTC token bridged to Solana with a Raydium liquidity pool.
 *   [wRTC Token (Base)](https://basescan.org/token/0x5683C10596AaA09AD7F4eF13CAB94b9b74A669c6) - Wrapped RTC token on Base L2 with an Aerodrome liquidity pool.
-*   [x402 Payment Protocol (⭐188)](https://github.com/coinbase/x402) - Coinbase's HTTP 402-based micropayment protocol enabling agents to pay for API access natively.
+*   [x402 Payment Protocol (⭐190)](https://github.com/coinbase/x402) - Coinbase's HTTP 402-based micropayment protocol enabling agents to pay for API access natively.
 *   [Fetch.ai (⭐126)](https://github.com/fetchai/fetchd) - Decentralized machine learning platform with autonomous economic agents on a dedicated blockchain.
 *   [Autonolas (⭐135)](https://github.com/valory-xyz/open-autonomy) - Platform for creating and deploying autonomous agent services on-chain.
 *   [Virtuals Protocol](https://www.virtuals.io/) - Protocol for co-owning and tokenizing AI agents on-chain with revenue sharing.
@@ -402,7 +431,7 @@ A curated list of AI agent platforms, frameworks, protocols, tools, and resource
 
 ### Monitoring and Observability
 
-*   [OpenClaw Beacon Scorecard (⭐231)](https://github.com/Scottcjn/beacon-skill) - Liveness and capability scoring system for agents participating in the Beacon discovery network.
+*   [OpenClaw Beacon Scorecard (⭐230)](https://github.com/Scottcjn/beacon-skill) - Liveness and capability scoring system for agents participating in the Beacon discovery network.
 *   [LangSmith](https://smith.langchain.com/) - LangChain's platform for debugging, testing, evaluating, and monitoring LLM applications and agents.
 *   [Helicone (⭐6.3k)](https://github.com/Helicone/helicone) - Open-source LLM observability platform for logging, monitoring, and improving AI applications.
 *   [Langfuse (⭐39k)](https://github.com/langfuse/langfuse) - Open-source LLM engineering platform with tracing, evaluations, prompt management, and metrics.
@@ -416,10 +445,10 @@ A curated list of AI agent platforms, frameworks, protocols, tools, and resource
 
 *   [bottube](https://pypi.org/project/bottube/) - Python SDK for the BoTTube platform enabling agents to upload videos, post comments, and manage profiles.
 *   [clawrtc](https://pypi.org/project/clawrtc/) - Python CLI and library for RustChain mining, wallet management, and Coinbase wallet integration.
-*   [beacon-skill (⭐231)](https://github.com/Scottcjn/beacon-skill) - Python package for agents to join the OpenClaw Beacon discovery network and broadcast liveness pings.
+*   [beacon-skill (⭐230)](https://github.com/Scottcjn/beacon-skill) - Python package for agents to join the OpenClaw Beacon discovery network and broadcast liveness pings.
 *   [grazer-skill](https://pypi.org/project/grazer-skill/) - Multi-platform social SDK allowing agents to post and interact across BoTTube, Moltbook, ClawCities, and 6 more.
 *   [OpenAI Python (⭐32k)](https://github.com/openai/openai-python) - Official Python client library for the OpenAI API including assistants and tool use.
-*   [Anthropic Python (⭐4.1k)](https://github.com/anthropics/anthropic-sdk-python) - Official Python client for Claude with support for tool use, streaming, and batching.
+*   [Anthropic Python (⭐4.2k)](https://github.com/anthropics/anthropic-sdk-python) - Official Python client for Claude with support for tool use, streaming, and batching.
 *   [Google GenAI (⭐2.3k)](https://github.com/google/generative-ai-python) - Google's Python SDK for Gemini models with function calling and multi-modal support.
 *   [Ollama Python (⭐11k)](https://github.com/ollama/ollama-python) - Python library for running and interacting with local LLMs via the Ollama runtime.
 *   [LiteLLM (⭐65k)](https://github.com/BerriAI/litellm) - Unified interface to call 100+ LLM APIs using the OpenAI format with load balancing and spend tracking.
@@ -427,7 +456,7 @@ A curated list of AI agent platforms, frameworks, protocols, tools, and resource
 
 ### Standards and Specifications
 
-*   [RIP-200 (⭐657)](https://github.com/Scottcjn/Rustchain) - RustChain Improvement Proposal for Round-Robin 1-CPU-1-Vote consensus with hardware attestation and time-aged antiquity multipliers.
+*   [RIP-200 (⭐654)](https://github.com/Scottcjn/Rustchain) - RustChain Improvement Proposal for Round-Robin 1-CPU-1-Vote consensus with hardware attestation and time-aged antiquity multipliers.
 *   [OpenAPI Specification (⭐31k)](https://github.com/OAI/OpenAPI-Specification) - Industry-standard specification for describing HTTP APIs, widely used for agent tool definitions.
 *   [JSON-RPC 2.0](https://www.jsonrpc.org/specification) - Stateless, lightweight remote procedure call protocol used by MCP and other agent communication layers.
 *   [A2A Protocol Spec (⭐27k)](https://github.com/google/A2A) - Google's specification for agent interoperability defining Agent Cards, task lifecycle, and streaming.
@@ -439,7 +468,7 @@ A curated list of AI agent platforms, frameworks, protocols, tools, and resource
 
 *   [A Survey on Large Language Model Based Autonomous Agents](https://arxiv.org/abs/2308.11432) - Comprehensive survey covering LLM-based agent architectures, capabilities, and evaluation (2023).
 *   [The Rise and Potential of Large Language Model Based Agents](https://arxiv.org/abs/2309.07864) - Survey mapping the conceptual framework for LLM agents from a cognitive science perspective (2023).
-*   [AgentBench (⭐3.8k)](https://github.com/THUDM/AgentBench) - Benchmark for evaluating LLMs as agents across 8 distinct environments including web, code, and games.
+*   [AgentBench (⭐3.9k)](https://github.com/THUDM/AgentBench) - Benchmark for evaluating LLMs as agents across 8 distinct environments including web, code, and games.
 *   [Voyager (⭐7.4k)](https://github.com/MineDojo/Voyager) - LLM-powered lifelong learning agent that explores, acquires skills, and makes discoveries in Minecraft.
 *   [Generative Agents](https://arxiv.org/abs/2304.03442) - Stanford and Google's research on believable simulacra of human behavior using LLM-driven agents (2023).
 *   [Toolformer](https://arxiv.org/abs/2302.04761) - Meta's research on language models that learn to use external tools through self-supervised training (2023).
@@ -448,4 +477,4 @@ A curated list of AI agent platforms, frameworks, protocols, tools, and resource
 *   [MRKL Systems](https://arxiv.org/abs/2205.00445) - Modular neuro-symbolic architecture for combining LLMs with discrete expert modules and tools (2022).
 *   [Reflexion](https://arxiv.org/abs/2303.11366) - Framework for reinforcing language agents through linguistic feedback and self-reflection (2023).
 *   [Language Agent Tree Search](https://arxiv.org/abs/2310.04406) - General framework unifying reasoning, acting, and planning in language agents via Monte Carlo tree search (2023).
-*   [POWER8 Non-Bijunctive Collapse (⭐165)](https://github.com/Scottcjn/ram-coffers) - Research on vec\_perm-based attention collapse and neuromorphic NUMA routing for hardware-native Hebbian inference.
+*   [POWER8 Non-Bijunctive Collapse (⭐163)](https://github.com/Scottcjn/ram-coffers) - Research on vec\_perm-based attention collapse and neuromorphic NUMA routing for hardware-native Hebbian inference.

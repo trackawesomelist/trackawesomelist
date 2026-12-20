@@ -6,6 +6,12 @@ A curated list of awesome Go frameworks, libraries and software
 
 [ Daily / [Weekly](/content/avelino/awesome-go/week/README.md) / [Overview](/content/avelino/awesome-go/readme/README.md) ]
 
+## [Dec 20, 2026](/content/2026/12/20/README.md)
+
+### Networking
+
+*   [goipp (⭐46)](https://github.com/OpenPrinting/goipp) - Pure Go implementation of the Internet Printing Protocol (IPP, RFC 8010).
+
 ## [Dec 19, 2026](/content/2026/12/19/README.md)
 
 ### Database Tools

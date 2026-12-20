@@ -6,6 +6,12 @@
 
 [ Daily / [Weekly](/content/aorumbayev/awesome-algorand/week/README.md) / [Overview](/content/aorumbayev/awesome-algorand/readme/README.md) ]
 
+## [Dec 20, 2026](/content/2026/12/20/README.md)
+
+### Learning & Community / Community Utilities
+
+*   [floop terminal](https://terminal.flooplabs.com/) - Live dashboard for Algorand meme tokens with price charts, holder snapshots, and shareable token cards.
+
 ## [Dec 17, 2026](/content/2026/12/17/README.md)
 
 ### Post-Quantum Cryptography & Security / Post-Quantum Protocol & Libraries

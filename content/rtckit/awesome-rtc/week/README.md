@@ -8,19 +8,145 @@
 
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
+### Server Software / General Purpose
+
+*   [MikoPBX (⭐604)](https://github.com/mikopbx/Core) - Asterisk-based PBX distribution with web administration and ISO and container images.
+*   [NethVoice (⭐9)](https://github.com/nethesis/ns8-nethvoice) - Asterisk-based PBX for NethServer 8 with web administration and call routing.
+*   [RustPBX (⭐877)](https://github.com/restsend/rustpbx) - SIP and WebRTC PBX with call routing, queues, IVR and recording.
+
+### Server Software / SIP Servers
+
+*   [repro (⭐801)](https://github.com/resiprocate/resiprocate/wiki/About-Repro) - SIP proxy and registrar from the reSIProcate project.
+*   [OpenSIPS SBC Community Edition (⭐14)](https://github.com/OpenSIPS/opensips-sbc-ce) - Containerized OpenSIPS session border controller with web configuration and an RTP relay.
+*   [Diagox (⭐34)](https://github.com/emiago/diagox) - SIP back-to-back user agent and media ingress for connecting PBXs, trunks and WebRTC clients.
+
+### Server Software / Media Servers
+
+*   [OvenMediaEngine (⭐3.3k)](https://github.com/OvenMediaLabs/OvenMediaEngine) - Live media server with WebRTC ingest and playback, transcoding and low-latency HLS output.
+
+### Server Software / STUN/TURN
+
+*   [batonlabs/turn (⭐2)](https://github.com/batonlabs/turn) - STUN/TURN server written from scratch in Rust, with Prometheus metrics.
+*   [Pion TURN (⭐2.3k)](https://github.com/pion/turn) - Go TURN client and server with examples for running a relay or embedding it in an application.
+*   [restund (⭐21)](https://github.com/baresip/restund) - Modular STUN and TURN server with configurable transport, authentication and logging modules.
+*   [turn-rs (⭐526)](https://github.com/mycrl/turn-rs/tree/v4.1.6) - Rust STUN and TURN server with container images and a load-testing tool.
+*   [Violet (⭐307)](https://github.com/paullouisageneau/violet) - Lightweight C STUN and TURN server packaged for Docker and Arch Linux.
+*   [YourTURN (⭐0)](https://github.com/iprodev/YourTURN) - Rust STUN and TURN relay with desktop builds and a headless Linux service.
+
 ### Clients / STUN/TURN
 
+*   [MicroSIP](https://www.microsip.org/downloads) - Windows SIP softphone with audio and video calling and a portable build.
 *   [webrtc-sip-softphone (⭐1)](https://github.com/AhmedElbashier/webrtc-sip-softphone) - Browser SIP softphone (JsSIP over WebSocket, WebRTC audio, DTMF and live stats) with a docker-compose Kamailio and FreeSWITCH lab for echo, IVR and phone-to-phone tests.
+*   [Jami](https://docs.jami.net/en_US/user/sip-account.html) - Cross-platform calling and messaging client with configurable SIP accounts.
+
+### Operations / Monitoring
+
+*   [heplify (⭐224)](https://github.com/sipcapture/heplify) - Packet capture agent that forwards SIP and RTCP observations to a HEP collector.
+*   [Kamailio Exporter (⭐66)](https://github.com/florentchauveau/kamailio_exporter) - Prometheus exporter for Kamailio process and SIP metrics.
+*   [Firefox about:webrtc](https://source.firefox.dev/docs/contributing/debugging/debugging_webrtc_calls.html) - Firefox inspection page for peer connections, ICE state and WebRTC call statistics.
+
+### Operations / Testing
+
+*   [webrtcperf (⭐226)](https://github.com/vpalmisano/webrtcperf) - Chromium-based WebRTC load and media quality testing for real applications.
+*   [Asterisk Test Suite](https://docs.asterisk.org/Test-Suite-Documentation/Running-the-Asterisk-Test-Suite/) - Integration suite for testing Asterisk calls, SIP behavior and media workflows.
+*   [netem (⭐67)](https://github.com/SRTLab/srt-cookbook/blob/master/docs/how-to-articles/using-netem-to-emulate-networks.md) - Linux network emulation guide for testing real-time streams under latency, jitter and loss.
+*   [LiveKit CLI load testing](https://docs.livekit.io/reference/developer-tools/livekit-cli/perf/) - Command-line load testing for LiveKit rooms with configurable publishers and subscribers.
+*   [WebRTC Web Platform Tests](https://wpt.fyi/results/webrtc) - Cross-browser test results and cases for WebRTC APIs.
+
+### Operations / Billing
+
+*   [MagnusBilling (⭐400)](https://github.com/magnussolution/magnusbilling) - Asterisk billing platform for prepaid and postpaid accounts, call rating and invoicing.
+*   [ASTPP Community Edition (⭐183)](https://github.com/iNextrix/ASTPP/releases/tag/v6.2) - FreeSWITCH billing platform with prepaid and postpaid accounts, rate management and call rating.
+*   [Sipwise C5 Community Edition](https://www.sipwise.com/spce) - Open-source SIP platform with call rating, billing profiles and call detail record exports.
+*   [FreeSWITCH mod\_nibblebill](https://developer.signalwire.com/freeswitch/module-reference/applications/mod_nibblebill/) - FreeSWITCH module that deducts prepaid balances during active calls.
+
+### Developer Resources / Tutorials
+
+*   [MDN WebRTC Perfect Negotiation](https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API/Perfect_negotiation) - WebRTC guide and example for handling simultaneous offers with the perfect negotiation pattern.
+
+### Developer Resources / JavaScript Libraries
+
+*   [node-datachannel (⭐424)](https://github.com/murat-dogan/node-datachannel) - Node.js bindings for libdatachannel with WebRTC media, data channels and WebSockets.
+*   [Trystero (⭐2.9k)](https://github.com/dmotz/trystero) - Browser WebRTC library for peer-to-peer rooms, media and data with interchangeable signaling strategies.
+
+### Developer Resources / C/C++ Libraries
+
+*   [libnice](https://libnice.freedesktop.org/) - GLib library for ICE connectivity checks and STUN and TURN integration.
+
+### Developer Resources / Go Libraries
+
+*   [sipgo (⭐1.1k)](https://github.com/emiago/sipgo) - Go SIP stack for building user agents, clients and servers.
+*   [Diago (⭐442)](https://github.com/emiago/diago) - Go library for answering SIP calls and handling RTP media, playback and DTMF.
+*   [GoSRT (⭐213)](https://github.com/datarhei/gosrt) - Go implementation of Secure Reliable Transport with caller and listener APIs for live media.
+
+### Developer Resources / PHP Libraries
+
+*   [PAMI](https://packagist.org/packages/cristianovalenca/pami) - Composer package for sending Asterisk Manager Interface actions and consuming events in PHP.
+*   [PHPAGI](https://packagist.org/packages/radiusone/phpagi) - PHP library for writing Asterisk Gateway Interface dialplan applications.
+*   [PHP RTC RTP](https://packagist.org/packages/danog/php-rtc-rtp) - PHP library for RTP packet processing and media transport with Amp v3.
+*   [apntalk/esl-core](https://packagist.org/packages/apntalk/esl-core) - PHP library for parsing and serializing FreeSWITCH Event Socket commands, replies and events.
 
 ### Developer Resources / Python Libraries
 
+*   [Genesis](https://otoru.github.io/Genesis/) - Asyncio FreeSWITCH Event Socket library with inbound clients and outbound call controllers.
+*   [LiveKit Python RTC SDK (⭐394)](https://github.com/livekit/python-sdks/tree/main/livekit-rtc) - Python SDK for joining LiveKit rooms and processing audio, video and data tracks.
 *   [baresip-python (⭐1)](https://github.com/daily-co/baresip-python) - Asyncio SIP client library for Python whose wheels contain baresip, so it needs no separate baresip install and no compiler.
+*   [asyncari](https://pypi.org/project/asyncari/) - AnyIO client for controlling Asterisk channels and bridges through ARI.
+
+### Developer Resources / Erlang Libraries
+
+*   [p1\_stun (⭐255)](https://github.com/processone/stun) - Erlang STUN and TURN library used by ejabberd for NAT traversal and media relay.
+*   [esip (⭐29)](https://github.com/processone/esip) - Erlang SIP stack with transport, parsing and transaction support.
+*   [Erlang/OTP Diameter](https://www.erlang.org/doc/apps/diameter/diameter.html) - Erlang/OTP application for implementing Diameter endpoints and proxies.
+*   [eradius (⭐65)](https://github.com/travelping/eradius) - Erlang RADIUS client, server and proxy library for authentication and accounting.
+
+### Developer Resources / Rust Libraries
+
+*   [str0m (⭐689)](https://github.com/algesten/str0m) - Sans-I/O Rust WebRTC library with RTP and media-frame APIs.
+*   [rsipstack (⭐240)](https://github.com/restsend/rsipstack) - Rust SIP stack for transactions, dialogs, registrations and call applications.
+*   [rtp-types (⭐6)](https://github.com/ystreet/rtp-types) - Rust library for parsing and serializing RTP packets and header extensions.
+*   [RTCI (⭐3)](https://github.com/Brainwires/rtci) - Sans-I/O Rust WebRTC engine with optional runtime adapters and browser interoperability tests.
+
+### Developer Resources / Dart Libraries
+
+*   [LiveKit Flutter Client](https://pub.dev/packages/livekit_client) - Flutter client for publishing and subscribing to audio, video and data in LiveKit rooms.
+*   [mediasfu\_mediasoup\_client](https://pub.dev/packages/mediasfu_mediasoup_client) - Flutter mediasoup client with Unified Plan, simulcast and data channels.
+*   [Flutter CallKit Incoming](https://pub.dev/packages/flutter_callkit_incoming) - Flutter plugin for native incoming call notifications and call actions on iOS and Android.
+
+### Developer Resources / Media over QUIC
+
+*   [moq-kit (⭐35)](https://github.com/software-mansion-labs/moq-kit) - Swift and Kotlin SDKs for publishing and playing moq-lite media on mobile devices.
+*   [qumo (⭐7)](https://github.com/qumo-dev/qumo) - Go moq-lite relay with peer-based stream discovery and Prometheus metrics.
+*   [roq (⭐18)](https://github.com/mengelbart/roq) - Go implementation of RTP over QUIC with APIs for sending and receiving RTP flows.
+*   [GStreamer RTP over QUIC](https://gstreamer.freedesktop.org/documentation/quinn/index.html) - GStreamer elements for sending and receiving RTP streams over QUIC.
+
+### Blogs / Media over QUIC
+
+*   [Advancing WebRTC](https://blog.mozilla.org/webrtc/) - Mozilla engineering blog on Firefox WebRTC implementation, browser interoperability and APIs.
+*   [OpenSIPS Blog](https://blog.opensips.org/) - Technical articles on SIP routing, OpenSIPS modules and VoIP operations.
+
+### Discussion / Media over QUIC
+
+*   [Asterisk Community](https://community.asterisk.org/latest) - Public Asterisk forum for dialplan, PJSIP, media and deployment questions.
+*   [Kamailio sr-users](https://kamailio.org/mailman3/hyperkitty/list/sr-users%40lists.kamailio.org/) - Public Kamailio user mailing list and searchable archives.
+*   [Pion Community](https://discord.gg/PngbdqpFbt) - Developer chat for Go WebRTC, Pion and interoperability questions.
+
+### Events and Talks / Media over QUIC
+
+*   [RTC.ON](https://rtcon.swmansion.com/) - Conference on real-time audio, video and streaming with public technical talk recordings.
+*   [IEEE RTC Conference & Expo](https://rtc-conference.com/2026/recordings) - Technical talks and slides from the IEEE and Illinois Tech Real-Time Communications Conference.
+
+### Related Lists / Media over QUIC
+
+*   [Awesome Pion (⭐947)](https://github.com/pion/awesome-pion) - Curated index of Pion applications, examples and WebRTC developer resources.
+*   [Awesome HEP (⭐28)](https://github.com/sipcapture/awesome-hep) - Index of HEP capture agents, collectors and SIP and RTCP integrations.
+*   [MoQ Interop (⭐141)](https://github.com/moq-wg/moq-transport/wiki/Interop) - Media over QUIC interoperability index with implementations and interop event links.
 
 ## [Nov 23 - Nov 29, 2026](/content/2026/47/README.md)
 
 ### Server Software / General Purpose
 
-*   [FreeSWITCH (⭐5.3k)](https://github.com/signalwire/freeswitch) - Open source communications server for voice, video, messaging and conferencing.
+*   [FreeSWITCH (⭐5.4k)](https://github.com/signalwire/freeswitch) - Open source communications server for voice, video, messaging and conferencing.
 *   [Asterisk](https://www.asterisk.org/) - PBX framework supporting multiple protocols and platforms.
 
 ### Server Software / SIP Servers

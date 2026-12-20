@@ -258,6 +258,7 @@ A curated list of production-grade Algorand tools, Post-Quantum security librari
 *   [Algorand Mempool Visualizer](https://mempool.algorand.ing/) - Real-time visualization of transactions entering the Algorand mempool.
 *   [AlgoTables](https://algotables.github.io/) - Independent chain-derived data tables and exports for the Algorand ecosystem.
 *   [algovanity](https://algovanity.com/) - Algorand vanity address generator ([source (⭐17)](https://github.com/Ripe/algovanity)).
+*   [floop terminal](https://terminal.flooplabs.com/) - Live dashboard for Algorand meme tokens with price charts, holder snapshots, and shareable token cards.
 *   [galvanity (⭐9)](https://github.com/shmutalov/galvanity) - Go-based Algorand vanity address generator.
 *   [lazylora (⭐13)](https://github.com/aorumbayev/lazylora) - Terminal UI for exploring the Algorand Blockchain.
 *   [PXke Algorand News](https://algorand.pxke.me/) - AI-run, human-supervised daily newspaper covering Algorand releases and ecosystem news.

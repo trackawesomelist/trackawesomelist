@@ -8,6 +8,10 @@ Actively maintained open-source game remakes.
 
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
+### FPS
+
+*   [OpenSoldat (⭐1.5k)](https://github.com/opensoldat/opensoldat) - Open-source version of Soldat, a fast-paced 2D multiplayer shooter.
+
 ### Racing
 
 *   [R: Racing Evolution Recomp (⭐5)](https://github.com/PipeKnight/r-racing-evolution) - Circuit racing with a wider camera. PS2 recompilation for Windows, Linux and Apple Silicon macOS. Requires the original disc image.

@@ -10,6 +10,39 @@ A collective list of free APIs
 
 ### APILayer APIs
 
+- Name: [BTB Finance](https://mcp.btb.finance/developers)
+
+  Description: DeFi on 50+ EVM chains and Solana: risk-graded pools, LP sims, wallet P\&L, yields, swaps
+
+  Auth: No
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/io.github.btb-finance/defi) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.btb-finance/defi)
+
+
+- Name: [Lead Scorer](https://lead-scorer.com/mcp-server)
+
+  Description: Track posts and comments, schedule approved LinkedIn posts, qualify leads and follow deals to close
+
+  Auth: `OAuth`
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/io.github.nymphar-ai/lead-scorer)
+
+
+- Name: [MDR Ledger](https://mdrledger.com/connect)
+
+  Description: FDA MAUDE device adverse event reports: counts by product code and period, records with FDA links
+
+  Auth: `OAuth`
+
+  Transport: `HTTP`
+
+  Install: [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.mdrledger)
+
+
 - Name: [Shop Nobi (⭐0)](https://github.com/Locusive/shop-nobi-claude-plugin)
 
   Description: Search US retail products and look up prices, product details, and product links
@@ -83,6 +116,20 @@ A collective list of free APIs
 
 
 
+### Blockchain
+
+- API: [ErgoScan](https://api.ergoscan.me/docs)
+
+  Description: Ergo blockchain explorer API: blocks, transactions, addresses, tokens and mempool
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
 ### Books
 
 - API: [Atharvaveda](https://vedicscriptures.github.io/docs/atharvaveda/)
@@ -90,6 +137,17 @@ A collective list of free APIs
   Description: Shaunaka Samhita in Sanskrit by kanda, sukta and mantra
 
   Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [Global Quran](https://docs.globalquran.com)
+
+  Description: Quran text with translations in many languages, tafsir and audio recitations
+
+  Auth: `apiKey`
 
   HTTPS: Yes
 
@@ -154,6 +212,28 @@ A collective list of free APIs
 
 ### Business
 
+- API: [Baltic Firms](https://www.balticfirms.eu/en/developers)
+
+  Description: Company registry data, finances and taxes for Lithuania, Latvia and Estonia
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+- API: [EInvoiceLint](https://einvoicelint.com/#api)
+
+  Description: Validate EU e-invoices (XRechnung, ZUGFeRD, Factur-X) incl. PDF/A-3, explained errors, no sign-up
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: No
+
+
 - API: [Lansary](https://lansary.com/agents/)
 
   Description: Company intelligence on 328,886 companies in 29 sectors: dossiers, events, contracts, screening
@@ -165,8 +245,41 @@ A collective list of free APIs
   CORS: Yes
 
 
+- API: [Ukraine Builders](https://ukrainebuilders.com/developers)
+
+  Description: Open tenders and signed contracts for Ukraine reconstruction as free JSON
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
+
 
 ### Calendar
+
+- API: [DateClear](https://dateclear.nuttakul-sv.workers.dev/)
+
+  Description: Detect ambiguous numeric dates, list every reading and rewrite them unambiguously in any locale
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [MuslimSalat](https://muslimsalat.com/api/)
+
+  Description: Islamic prayer times by city with local mosque timetables, Ramadan times, iCal feeds and Qibla
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
 
 - API: [PublicHolidaysEU](https://www.publicholidayseu.com/sources#api)
 
@@ -207,6 +320,34 @@ A collective list of free APIs
 
 
 
+### Cryptocurrency
+
+- API: [Slay Money](https://www.slay.money/api)
+
+  Description: Polymarket and Hyperliquid HIP-4 prediction markets: search, quotes across both books, trading
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Data Validation
+
+- API: [EU B2B Compliance](https://compliance.bltech.tech/)
+
+  Description: Factur-X PDF/A-3, live OpenPeppol, 31 EU VAT & VIES, FR INSEE, SEPA pain.001 XML & EPC QR
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
 ### Development
 
 - API: [Common Crawl](https://index.commoncrawl.org/)
@@ -218,6 +359,17 @@ A collective list of free APIs
   HTTPS: Yes
 
   CORS: Yes
+
+
+- API: [Cueston](https://cueston.com/docs/api)
+
+  Description: Create and publish in-app product tours, tooltips, checklists and surveys, read analytics; free plan
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
 
 
 - API: [JSON Diff](https://jsondiff.tools/json-diff/#json-diff-api)
@@ -278,6 +430,17 @@ A collective list of free APIs
 
 ### Dictionaries
 
+- API: [Marathi Shabdakosh](https://bitwisebro.github.io/Marathi-Shabdakosh/)
+
+  Description: Bidirectional English-Marathi dictionary with word translations
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
 - API: [Open Dictionary](https://opendictionary.dev/docs/)
 
   Description: English definitions, IPA, audio, etymologies and translations from Wiktionary
@@ -291,6 +454,50 @@ A collective list of free APIs
 
 
 ### Documents & Productivity
+
+- API: [FormatJet](https://formatjet.com/docs)
+
+  Description: Convert images, PDFs, Office files, audio and video, and documents to Markdown, with a free tier
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [LightningPDF](https://lightningpdf.dev/docs)
+
+  Description: HTML, Markdown and templates to PDF; ZUGFeRD and XRechnung e-invoices from JSON. Free tier
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+- API: [SameDayDesk](https://agents.samedaydesk.com/md/)
+
+  Description: Read one public page as Markdown. Five free reads per IP per day
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+- API: [SlashForms](https://slashforms.ai/docs/quickstart)
+
+  Description: Create forms and landing pages, publish them, and read responses and analytics
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
 
 - API: [Yople](https://yople.org/agents)
 
@@ -346,6 +553,17 @@ A collective list of free APIs
   : 
 
 
+- API: [FairBill](https://fairbill.nuttakul-sv.workers.dev/)
+
+  Description: Split bills equally, by shares or by item, with tax, tip and currency-aware rounding
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
 - API: [Narwhal](https://narwhalapi.com/docs)
 
   Description: Sourced figures across economics, markets, companies and calendars, over REST and MCP
@@ -368,8 +586,45 @@ A collective list of free APIs
   CORS: Yes
 
 
+- API: [Polycool Polymarket](https://polycoolapp.com/polymarket-api)
+
+  Description: Polymarket top traders, trader profiles, smart money, whale trades, leaderboard and market odds
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+  : 
+
+
+- API: [tickstream](https://tick-stream.xyz/docs)
+
+  Description: CME futures ticks, order book, OPRA options chains with Greeks and dealer gamma (GEX)
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+  : 
+
+
 
 ### Food & Drink
+
+- API: [ShelfDays](https://shelfdays.nuttakul-sv.workers.dev/)
+
+  Description: Food storage times for pantry, fridge and freezer, with use-by date calculator
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
 
 - API: [WhatMoved](https://api.whatmoved.co.uk/docs)
 
@@ -477,7 +732,32 @@ A collective list of free APIs
 
 
 
+### Government
+
+- API: [PlainLimits](https://plainlimits.com/developers/)
+
+  Description: US FHA and conforming loan limits, HUD income limits and Fair Market Rents by county and ZIP
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
 ### Jobs
+
+- API: [Careerscape](https://data.cs-recruiters.com/api/)
+
+  Description: Open jobs from a US staffing agency as JSON, XML, CSV and RSS, with pay and a custom feed builder
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
 
 - API: [SkillzDunya (⭐0)](https://github.com/Skillzdunya/jobs-api)
 
@@ -554,6 +834,17 @@ A collective list of free APIs
 
 ### Open Data
 
+- API: [askdatacenter](https://askdatacenter.com/hub/openapi.json)
+
+  Description: Public datasets with source and licence: search, CSV and Parquet slices, MCP for agents
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
 - API: [AustinsDomain](https://austinsdomain.com/api/v1/)
 
   Description: Read-only JSON feeds for AI agents: live TV listings, AI service status, site changes
@@ -574,6 +865,28 @@ A collective list of free APIs
   HTTPS: Yes
 
   CORS: Unknown
+
+
+- API: [Meridian by Mountain Wave](https://meridian.mountainwave.ai/docs)
+
+  Description: 574.8M+ US and global public records across FDA, USPTO, SEC, ERISA, permits, and EPA
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [NomadSwipe City Places](https://nomadswipe.com/data/city-places.html)
+
+  Description: Monthly place counts with photo and opening-hours coverage for travel cities, CC BY 4.0
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
 
 
 - API: [Prosto Tools](https://tools.prostoi.net/en/api)
@@ -601,6 +914,17 @@ A collective list of free APIs
 - API: [repairinfo](https://www.repairinfo.app/en/data-and-api/)
 
   Description: Repairability class, update years and spare parts of phones, laptops and appliances from EU EPREL
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [Technize](https://www.technize.com/api/v1/openapi.json)
+
+  Description: Laptop RAM, SSD and battery upgrade facts per model, from linuxhw hardware reports, CC BY 4.0
 
   Auth: No
 
@@ -649,6 +973,17 @@ A collective list of free APIs
   HTTPS: Yes
 
   CORS: Yes
+
+
+- API: [RemoveZero](https://removezero.com/api-docs)
+
+  Description: Server-side AI background removal API with e-commerce presets, defringe, and sticker outlines
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
 
 
 - API: [Upscale Media](https://www.upscale-media.ai/api-docs)
@@ -702,6 +1037,31 @@ A collective list of free APIs
 
 
 
+### Shopping
+
+- API: [SI5 Global](https://global.si5.com.br/documentacao)
+
+  Description: Product name, brand, photo, category and Brazilian NCM/CEST tax codes by GTIN/EAN barcode
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [UnitPrice](https://unitprice.nuttakul-sv.workers.dev/)
+
+  Description: Compare pack prices per kilogram, litre or item, including multipacks and deals
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
 ### Social
 
 - API: [UseNadia](https://usenadia.com/docs/public-api/introduction)
@@ -745,6 +1105,17 @@ A collective list of free APIs
 
 
 ### Transportation
+
+- API: [RouteAnyDay](https://routeanyday.com/v1/openapi.json)
+
+  Description: Live flight, hotel, Airbnb, tour and city/airport search with OpenAPI 3.1 schema
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
 
 - API: [The Dwell](https://the-dwell.com/api)
 

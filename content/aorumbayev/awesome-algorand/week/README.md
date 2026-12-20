@@ -33,6 +33,10 @@
 
 *   [fry.farm](https://fry.farm/) - Algorand DeFi and DePIN platform offering ASA staking, liquidity-pool farming, on-chain vaults, and swap aggregation.
 
+### Learning & Community / Community Utilities
+
+*   [floop terminal](https://terminal.flooplabs.com/) - Live dashboard for Algorand meme tokens with price charts, holder snapshots, and shareable token cards.
+
 ## [Dec 14 - Dec 20, 2026](/content/2026/50/README.md)
 
 ### Core Resources / Official Resources

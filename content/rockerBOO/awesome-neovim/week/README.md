@@ -22,6 +22,10 @@ Collections of awesome neovim plugins.
 
 *   [ice345/markdown-table-wrap.nvim (⭐45)](https://github.com/ice345/markdown-table-wrap.nvim) - Render wide Markdown tables with wrapped cells in full-document, inline, or floating views, without rewriting the source.
 
+### Color / Markdown and LaTeX
+
+*   [sontungexpt/witch-colors (⭐4)](https://github.com/sontungexpt/witch-colors) - Modern performance colorizer lazy by design.
+
 ### Colorscheme / Markdown and LaTeX
 
 *   [pyman666/loong.nvim (⭐21)](https://github.com/pyman666/loong.nvim) - ***`[TS][LSP][L/D][Lua]`*** Traditional Chinese Han-style colorscheme.
