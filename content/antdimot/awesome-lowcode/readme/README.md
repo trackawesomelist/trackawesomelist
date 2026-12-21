@@ -44,6 +44,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 *   [Dataiku](https://www.dataiku.com/product/key-capabilities/machine-learning) - Build advanced machine learning models using the latest techniques.
 *   [Erupt (⭐4.1k)](https://github.com/erupts/erupt) - Annotation-driven Java/Spring Boot admin framework and AI harness. One annotated JPA entity becomes a full admin page with RBAC, Excel import/export and OpenAPI; ships 50+ LLM providers, MCP-native tools and A2A agents configurable from the admin UI. Self-hostable, open source (Java, Apache-2.0).
 *   [EveryApp](https://everyapp.pro/app-builder) - No-code AI app builder: describe an app in plain words and get your own private app at its own web address, for you and the people you invite. Free plan available.
+*   [FluxNative](https://fluxnative.app) - AI app builder that turns a description, screenshots or Figma screens into a React Native app you own, builds signed iOS and Android apps in the cloud without a Mac, and uploads them to TestFlight and Google Play.
 *   [FlyonUI MCP](https://flyonui.com/mcp) - Integrate FlyonUI MCP - Tailwind AI Builder directly into your IDE and craft stunning Tailwind CSS Components, Blocks and Pages inspired by FlyonUI.
 *   [Forge](https://forge-web.rebaselabs.online/) - AI-powered full-stack app creator. BYOK (bring your own API key) with Anthropic, OpenAI, or Google AI. Multi-stage pipeline generates SSR-first Next.js applications.
 *   [DataRobot](https://www.datarobot.com/platform/visual-ai/) - DataRobot Automated Machine Learning with Visual AI.
@@ -55,11 +56,14 @@ Everyone is welcome to submit their new Awesome low-code item.
 *   [IdeaMade](https://ideamade.ai) - Build and publish web apps from natural language, with editable product blueprints, reviewable change plans, live previews, and version history.
 *   [Jasper](https://www.jasper.ai/) - Artificial intelligence makes it fast & easy to create content for your blog, social media, website, and more!
 *   [kdpbook.io](https://kdpbook.io/?utm_source=awesome-lowcode\&utm_medium=github) - No-code AI book studio: describe a book in a chat and get it written, illustrated and typeset, with the Amazon KDP print PDF, full-wrap cover, Kindle eBook and listing sheet.
+*   [Kliv](https://kliv.dev/) - AI app builder that builds and hosts web apps from a chat, with database, sign-in, payments and email built in. Free plan available.
 *   [Knime](https://www.knime.com/knime-analytics-platform) - Creating Data Science.
+*   [Krut AI](https://krut.ai) - Turn a plain-English description into a full-stack Next.js app with Google sign-in and PostgreSQL, hosted on your own domain.
 *   [Landing AI](https://landing.ai/) - Building computer vision systems in minutes via natural prompting interactions.
 *   [Layerwise](https://layerwise.app) - Desktop app for building, previewing, and publishing full-stack web apps with AI, with local source files and built-in database, authentication, and hosting.
 *   [LLMGraph](https://llmgraph.ai) - Low/no-code visual builder for LLM workflows: build RAG chatbots and AI agents on a drag-and-drop canvas, then deploy in one click to a REST API and chat widget.
 *   [Midjourney](https://www.midjourney.com) - It is an independent research lab exploring new mediums of thought and expanding the imaginative powers of the human species.
+*   [Momentum AI (AI Managed Agents)](https://agents.needmomentum.com/ai-managed-agents/) - Managed AI agents for businesses, IT teams, and MSPs covering phones, inbox, meeting follow-through, weekly reporting, and site watch with human sign-off.
 *   [Noogata](https://noogata.com/) - AI platform gives companies the impact of data science without the burden of development or the limitations of out-of-the-box solutions.
 *   [PeerMake](https://peermake.app) - Builds, tests in a real browser and hosts web apps from a plain description or a coding agent connected over MCP, with a private SQL database per app.
 *   [Pinegen AI](https://www.pinegen.ai/) - Generate, fix, and backtest compiler-validated Pine Script v6 strategies for TradingView using AI. Free to start, no coding needed.
@@ -74,7 +78,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 *   [PraisonAI (⭐10k)](https://github.com/MervinPraison/PraisonAI) - Low-code Multi-AI Agents framework with YAML configuration, 100+ LLM support, MCP integration, and agentic workflows.
 *   [SaegMaker](https://aws.amazon.com/sagemaker/) - Machine learning for every data scientist and developer.
 *   [Sas](https://www.sas.com/en_si/software/machine-learning-cloud.html) - On-demand programming access to machine learning algorithms in the cloud.
-*   [Taskade](https://taskade.com) - Build custom AI agents, workflows, and apps using natural language. Multi-model AI platform with GPT, Claude, and Gemini support.
+*   [Taskade](https://taskade.com) - Build custom AI agents, workflows, and apps using natural language. Automatic model routing, or bring your own key from OpenAI, Anthropic or Google on Pro and up, and from OpenRouter and more on Business and up.
 *   [Turbofy](https://turbofy.com) - AI app builder for business apps such as internal tools and client portals. Describe the app in plain language and Turbofy builds it. Hosting in 12 regions worldwide, including Frankfurt.
 *   [Vertex-AI](https://cloud.google.com/vertex-ai) - Build, deploy, and scale machine learning (ML) models faster, with fully managed ML tools for any use case.
 *   [VibeKit.bot](https://vibekit.bot) - Build, host, and keep improving an app entirely from your phone. Each app gets a persistent AI coding agent that ships to a live domain, with BYOK for Claude/OpenAI or pay-as-you-go — driven from your phone or CLI.
@@ -115,6 +119,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 *   [Agentic Workflow (AWFlow)](https://awflow.io) - AI-powered browser extension to automate web tasks, extract data, and run workflows directly in your browser.
 *   [FlexiPage](https://flexipage.app/) - Document automation software for Airtable users and other no-code tools.
 *   [looot](https://looot.ai) - Pay-per-call business data API for AI agents and automations: email and phone lookup, company enrichment, SERP and web scraping. Has an MCP server, REST API and an n8n node.
+*   [Form Mailroom for Google Forms](https://addons.greatwork.company/forms-notify) - Email form responses to anyone, route them by answer, and send respondents a copy of their answers. No restricted permissions. Free trial, then $49 a year or $5.99 a month, shown up front.
 
 ## Educational
 

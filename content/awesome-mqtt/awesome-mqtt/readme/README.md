@@ -180,6 +180,7 @@ Contributions welcome! Read the [contribution guidelines](https://github.com/awe
 *   [mqtt-fuzz (⭐81)](https://github.com/F-Secure/mqtt_fuzz) - A simple fuzzer for the MQTT protocol.
 *   [mqtt-malaria (⭐265)](https://github.com/etactica/mqtt-malaria) - Scalability and load testing utilities for MQTT environments.
 *   [mqtt-mirror (⭐43)](https://github.com/4nte/mqtt-mirror) - Mirror MQTT traffic from one broker to another. Available as a CLI tool, Helm chart or Docker image.
+*   [MQTT Pilot (⭐3)](https://github.com/onlytl/mqtt-pilot) - Open-source desktop MQTT 5.0 / 3.1.1 client with a live topic tree, telemetry charts, broker $SYS metrics, auto-reply rules, and multi-device simulation for Windows, macOS, and Linux.
 *   [mqtt\_recorder (⭐41)](https://github.com/rpdswtk/mqtt_recorder) - Simple cli tool for recording and replaying MQTT messages.
 *   [MQTT Scope (⭐1)](https://github.com/ToRexZ/mqtt-scope) - Desktop MQTT client for Linux, Windows and macOS with a live topic tree, a large-message inspector with diff, and live plots of any JSON field. [Website](https://torexz.github.io/mqtt-scope/).
 *   [mqtt-shell (⭐17)](https://github.com/pidster-dot-org/mqtt-shell) - A simple interactive shell for MQTT.
@@ -204,9 +205,11 @@ Contributions welcome! Read the [contribution guidelines](https://github.com/awe
 *   [rtu2mqtt (⭐0)](https://github.com/tethrio/rtu2mqtt) - Reference design in portable C for an RS-485/Modbus RTU to MQTT gateway, with a flash store-and-forward queue tested with simulated power cuts and a minimal MQTT 3.1.1 QoS 1 client.
 *   [RunMQTT MQTT Topic ACL Linter](https://runmqtt.com/mqtt-acl-linter) - Browser-based, local-only validator for MQTT topic-filter ACLs that checks wildcard breadth, tenant boundaries, publish/subscribe direction, placeholders, and overlapping rules. [Source and method (⭐0)](https://github.com/visoar/mqtt-acl-linter).
 *   [SimpleMQTT](https://simplemqtt.theoi.de/) - A Slack app to send messages from Slack to MQTT brokers with slash commands.
+*   [sinqtt (⭐6)](https://github.com/hardwario/sinqtt) - MQTT to InfluxDB bridge written in Rust that maps topics and JSON payloads to points, configured in one YAML file.
 *   [Spitfire](https://usespitfire.com/guides/mqtt-load-testing) - Self-hosted distributed load testing platform with a web UI; simulates thousands of MQTT devices (QoS 0/1/2 publish, subscribe, request-reply) alongside HTTP, Kafka and other protocols. Commercial, with a free edition.
 *   [TopicBench (⭐20)](https://github.com/unipsycho/topicbench) - Free open-source multi-broker MQTT explorer and monitor desktop client, written in Rust.
 *   [TrailTransfer (⭐0)](https://github.com/RainerGewalt/trailtransfer) - MQTT-controlled rclone worker for edge file transfers with a local policy and a hash-chained, independently verifiable evidence journal.
+*   [Voltrus MQTT Explorer](https://voltrus.id/mqtt-explorer/) - MQTT client for macOS with topic table, tree and history, Sparkplug B decoding and an embedded test broker; open source (GPL-3.0).
 *   [Wireshark-MQTT (⭐96)](https://github.com/menudoproblema/Wireshark-MQTT) - MQTT dissector for Wireshark.
 *   [VSMQTT (⭐16)](https://github.com/rpdswtk/vsmqtt) - Simple MQTT client integrated in Visual Studio Code.
 *   [MQTTX (⭐5.1k)](https://github.com/emqx/MQTTX) - Cross-platform MQTT desktop client open sourced by EMQ, which supports macOS, Linux, and Windows.
@@ -396,6 +399,7 @@ Here are complete firmwares to turn them into MQTT-controlled smart home nodes:
 
 *   [OpenMQTTGateway (⭐4.1k)](https://github.com/1technophile/OpenMQTTGateway) - MQTT gateway for ESP8266, ESP32, Sonoff RF Bridge or Arduino with bidirectional 433mhz/315mhz/868mhz, Infrared communications, BLE, beacons detection, mi flora, mi jia, LYWSD02, LYWSD03MMC, Mi Scale compatibility, SMS & LORA.
 *   [OpenProfalux (⭐24)](https://github.com/Isno-Open/OpenProfalux) - ESP32 and CC1101 firmware exposing sub-GHz roller shutters and gates (Somfy RTS, CAME, KeeLoq) over MQTT, with Home Assistant discovery.
+*   [OpenXtraflame (⭐6)](https://github.com/Isno-Open/OpenXtraflame) - ESP32 firmware for Extraflame and Micronova pellet stoves that replaces the vendor cloud with local MQTT control, with Home Assistant discovery.
 *   [Sonoff-Tasmota (⭐25k)](https://github.com/arendst/Tasmota) - Firmware for ESP8266 devices with web-based configuration. ≈500 devices supported (not only Sonoffs).
 *   [WiFi-IoT](https://wifi-iot.com/p/wiki/) - ESP8266/ESP32 firmware builder. Partly in Russian. Free features are limited.
 

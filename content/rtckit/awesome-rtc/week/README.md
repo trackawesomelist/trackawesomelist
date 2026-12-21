@@ -6,6 +6,12 @@
 
 [ [Daily](/content/rtckit/awesome-rtc/README.md) / Weekly / [Overview](/content/rtckit/awesome-rtc/readme/README.md) ]
 
+## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
+
+### Server Software / Media Servers
+
+*   [Galene (⭐1.5k)](https://github.com/jech/galene) - WebRTC videoconferencing server (SFU) written in Go, designed for small groups and teaching.
+
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
 ### Server Software / General Purpose

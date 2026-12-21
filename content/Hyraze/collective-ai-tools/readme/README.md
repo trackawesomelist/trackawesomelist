@@ -22,9 +22,11 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 ![GitHub license](https://img.shields.io/github/license/hanishrao/collective-ai-tools)
 ![GitHub issues](https://img.shields.io/github/issues/hanishrao/collective-ai-tools)
 ![GitHub pull requests](https://img.shields.io/github/issues-pr/hanishrao/collective-ai-tools)
-[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FHyraze%2Fai-collective-tools.svg?type=shield\&issueType=license)](https://app.fossa.com/projects/git%2Bgithub.com%2FHyraze%2Fai-collective-tools?ref=badge_shield\&issueType=license) [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=flat\&logo=telegram\&logoColor=white)](https://t.me/collectiveaitools)
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FHyraze%2Fai-collective-tools.svg?type=small)](https://app.fossa.com/projects/git%2Bgithub.com%2FHyraze%2Fai-collective-tools?ref=badge_small) [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=flat\&logo=telegram\&logoColor=white)](https://t.me/collectiveaitools)
 
 [![Product Hunt](https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=419835\&theme=light)](https://www.producthunt.com/posts/ai-collective-tools)
+
+**Star the repo if you find it useful.** Stars help collectiveai.tools reach more developers, which means every tool you add gets seen by more people.
 
 ## Pricing
 
@@ -330,6 +332,7 @@ Use these hashtags in search to filter out the tools
 ## Crypto
 
 *   [Arkham Intelligence](https://arkhamintelligence.com/) - On-chain analytics platform that deanonymizes blockchain addresses and tracks entity activity using AI. `#freemium`
+*   [Bitpont AI](https://www.bitpont.com/ai/) - Look up token addresses and swap pairs by network through hosted MCP, with free discovery within usage limits and fees on supported transactions. `#freemium` `#mcp`
 *   [Coinfeeds](https://chat.coinfeeds.io/)- Your Crypto Chatbot Companion, ask it anything! `#free`
 *   [Edge Signals](https://signals.edge.report/) - Remote MCP server for AI agents: live gas fees, token risk and graded token verdicts, wallet balances, token prices, crypto news brief, Polymarket odds and DeFi funding signals. Pay per call with x402 USDC on Base, from $0.001. Hosted remote MCP server (`https://signals.edge.report/mcp`). `#paid` `#mcp` `#crypto`
 *   [Token Metrics](https://www.tokenmetrics.com/) - AI-powered crypto research and ratings platform with price predictions and portfolio tools. `#freemium`

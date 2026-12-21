@@ -6,6 +6,12 @@ A collection of awesome resources about @storybookjs ecosystem 🎨
 
 [ [Daily](/content/lauthieb/awesome-storybook/README.md) / Weekly / [Overview](/content/lauthieb/awesome-storybook/readme/README.md) ]
 
+## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
+
+### Community resources
+
+*   [Snapvisor](https://snapvisor.io/storybook) - Visual regression testing for Storybook. Takes one screenshot per story with the Storybook Vitest addon or the Test Runner, compares it with the approved baseline, and lets a reviewer approve or reject each change.
+
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
 ### Community resources

@@ -75,6 +75,7 @@
 *   [SEMS (⭐192)](https://github.com/sems-server/sems) - Open source media and application server for SIP based VoIP services.
 *   [Jitsi](https://jitsi.org/projects) - A collection of RTC open source projects, with a focus on conferencing software.
 *   [MediaMTX (⭐21k)](https://github.com/bluenviron/mediamtx) - Media server and proxy bridging WebRTC, RTSP, RTMP and SRT streams, with recording and playback.
+*   [Galene (⭐1.5k)](https://github.com/jech/galene) - WebRTC videoconferencing server (SFU) written in Go, designed for small groups and teaching.
 *   [go2rtc (⭐15k)](https://github.com/AlexxIT/go2rtc) - Camera streaming gateway with WebRTC viewing, RTSP restreaming and two-way audio integrations.
 
 ### STUN/TURN

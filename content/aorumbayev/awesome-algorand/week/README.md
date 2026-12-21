@@ -6,6 +6,12 @@
 
 [ [Daily](/content/aorumbayev/awesome-algorand/README.md) / Weekly / [Overview](/content/aorumbayev/awesome-algorand/readme/README.md) ]
 
+## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
+
+### Learning & Community / Community Utilities
+
+*   [KERBIQ](https://kerbiq.eu) - Timestamping API that writes SHA-256 file hashes into Algorand transactions and returns proof files that anyone can verify against a public indexer.
+
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
 ### Post-Quantum Cryptography & Security / Post-Quantum Protocol & Libraries

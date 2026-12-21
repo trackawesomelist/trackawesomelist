@@ -6,6 +6,18 @@ Curated list of MQTT brokers, clients, tools, resources and more.
 
 [ [Daily](/content/awesome-mqtt/awesome-mqtt/README.md) / Weekly / [Overview](/content/awesome-mqtt/awesome-mqtt/readme/README.md) ]
 
+## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
+
+### Tools
+
+*   [MQTT Pilot (⭐3)](https://github.com/onlytl/mqtt-pilot) - Open-source desktop MQTT 5.0 / 3.1.1 client with a live topic tree, telemetry charts, broker $SYS metrics, auto-reply rules, and multi-device simulation for Windows, macOS, and Linux.
+*   [sinqtt (⭐6)](https://github.com/hardwario/sinqtt) - MQTT to InfluxDB bridge written in Rust that maps topics and JSON payloads to points, configured in one YAML file.
+*   [Voltrus MQTT Explorer](https://voltrus.id/mqtt-explorer/) - MQTT client for macOS with topic table, tree and history, Sparkplug B decoding and an embedded test broker; open source (GPL-3.0).
+
+### Makers / Firmwares for ESP based Devices
+
+*   [OpenXtraflame (⭐6)](https://github.com/Isno-Open/OpenXtraflame) - ESP32 firmware for Extraflame and Micronova pellet stoves that replaces the vendor cloud with local MQTT control, with Home Assistant discovery.
+
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
 ### Cloud

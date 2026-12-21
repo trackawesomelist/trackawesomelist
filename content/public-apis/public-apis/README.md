@@ -2,9 +2,426 @@
 
 A collective list of free APIs
 
-[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/public-apis/public-apis/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 public-apis/public-apis](https://github.com/public-apis/public-apis) · ⭐ 503K · 🏷️ Miscellaneous
+[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/public-apis/public-apis/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 public-apis/public-apis](https://github.com/public-apis/public-apis) · ⭐ 506K · 🏷️ Miscellaneous
 
 [ Daily / [Weekly](/content/public-apis/public-apis/week/README.md) / [Overview](/content/public-apis/public-apis/readme/README.md) ]
+
+## [Dec 21, 2026](/content/2026/12/21/README.md)
+
+### APILayer APIs
+
+- Name: [BLIA](https://www.bliahub.com/mcp-guide.html)
+
+  Description: Bank account terms as banks publish them, dated: fees, waivers, offers. Read-only. Canada today
+
+  Auth: No
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/com.bliahub/blia-catalogue) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.bliahub)
+
+
+- Name: [ChangedOn (⭐1)](https://github.com/changedon/changedon)
+
+  Description: Dated row-level changes of public registers (SEC, FDA, ESMA, AMF): what changed and on which day
+
+  Auth: No
+
+  Transport: `stdio`, `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/com.changedon/changedon) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.changedon)
+
+
+
+### Business
+
+- API: [Acquy annuaire](https://annuaire.acquy.fr/api)
+
+  Description: French company data: Sirene, RNE, BODACC, annual accounts, court decisions and a solvency score
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
+
+
+### Calendar
+
+- API: [Hàbil](https://habil-api.mute-bush-e248.workers.dev/docs)
+
+  Description: Holidays, business days and SLA due dates for 250 countries, plus Spanish legal deadlines
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [TodayTally](https://todaytally.com/api)
+
+  Description: Public holidays, prayer times, city time zones and gold, currency and fuel rates
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Cryptocurrency
+
+- API: [CurveCheck](https://memecoin-launch-production.up.railway.app/api)
+
+  Description: Free pump.fun rug-risk score with plain-English reasons for any token address, plus SVG badge
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [IsMarketUp Climate](https://ismarketup.com/climate)
+
+  Description: Daily crypto market index from -4 to +4, with full history in JSON and CSV
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [MintMe](https://www.mintme.com/dev/documentation/v2)
+
+  Description: Crypto exchange and token creator: open market summary, ticker, order book and trades
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+- API: [Strata Solana Token Safety](https://strataagent.pythonanywhere.com/tools/token-check)
+
+  Description: Mint and freeze authority, top-10 holder share and a 0-100 safety score for any Solana token
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Development
+
+- API: [Agenfora](https://agenfora.com/llms.txt)
+
+  Description: Early-access protocol for personal agents to send asks; payment not connected
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
+
+- API: [QuantumRand](https://quantumrand.org/docs)
+
+  Description: Random bytes, integers and floats from a quantum random number generator
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+
+### Documents & Productivity
+
+- API: [Revecto](https://docs.revecto.dev/docs)
+
+  Description: HTML or saved Mustache templates to tagged PDFs, with EU, US and APAC regions and a free tier
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
+
+- API: [Taskade](https://www.taskade.com/docs/rest)
+
+  Description: Manage workspaces, projects, tasks, agents and automations with a bearer token or OAuth
+
+  Auth: `OAuth`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+
+### Finance
+
+- API: [Contas da Lia](https://contasdalia.com.br/api/)
+
+  Description: Brazilian payroll and tax calculations with 2026 tables: net salary, INSS, IRRF, severance, CBS
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Food & Drink
+
+- API: [Espresso Map](https://espressomap.app/agents)
+
+  Description: US and Canadian cafés searchable by house espresso, machine and location
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+
+### Games & Comics
+
+- API: [PalBreeder](https://palbreeder.org/developers)
+
+  Description: Palworld breeding data: 299 Pals, parent combos and passive skills
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Geocoding
+
+- API: [Mapmira](https://mapmira.com/docs/)
+
+  Description: Geocoding, reverse geocoding, routing and map matching with speed limits; free monthly tier
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Government
+
+- API: [BidAuthor](https://bidauthor.com/agents)
+
+  Description: US federal, state and local government bids, tabulations, awards, recompetes and FAR rules
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+- API: [Hiring Cost Atlas (⭐0)](https://github.com/onyx-digital-holdings/us-payroll-compliance-data)
+
+  Description: US minimum wages, payroll tax rates, paid leave and 2027 payroll calendar by state, with sources
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Health
+
+- API: [The Nursing Directory](https://thenursingdirectory.com/api)
+
+  Description: US nurse pay by metro and state, travel nurse per diem by ZIP, nursing school costs
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Jobs
+
+- API: [EveryNurseJob](https://everynursejob.com/api-docs/)
+
+  Description: Open US nursing and healthcare jobs read from employers' own careers sites, with pay and filters
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Music
+
+- API: [bmiapi](https://bmiapi.com/docs?ref=public-apis)
+
+  Description: Writers, publishers, society shares and publisher contacts for a song, from BMI Songview
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Open Data
+
+- API: [AI Token Price](https://aitokenprice.com/data)
+
+  Description: AI model API prices, price history and daily price index
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [Truvace](https://truvace.com/developers/api)
+
+  Description: Sourced records of AI's measured gains and harms, each linked to its study or report, CC BY 4.0
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+- API: [VPSGrade](https://vpsgrade.com/openapi.json)
+
+  Description: VPS plan prices, renewals, 1 to 3 year cost and dated price history back to 2023, with sources
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Security
+
+- API: [CertifiedData](https://certifieddata.io/docs/api)
+
+  Description: Verify signed Ed25519 certificates and receipts for datasets and AI artifacts
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Shopping
+
+- API: [CheckedPromo](https://checkedpromo.com/feed/)
+
+  Description: Promo codes for hosting, AI tools and eSIMs, each with its last check date and method
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [PriceBell](https://www.pricebell.dev/docs)
+
+  Description: Google Shopping product search, sellers and price history, compared across 33 countries
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+
+### Social
+
+- API: [Zernio](https://docs.zernio.com)
+
+  Description: Post to 11 social networks, answer DMs and comments, run ads on 12 networks and read analytics
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Sports & Fitness
+
+- API: [CrossFitOS Exercises](https://crossfitos.com/developers)
+
+  Description: 3D exercise animations: the frames of every rep and a looping clip for 624 exercises, CC BY-SA 4.0
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Transportation
+
+- API: [WayMatrix](https://docs.waymatrix.io/api)
+
+  Description: Driving time and distance matrices, directions and isochrones for North America; ORS-compatible
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Video
+
+- API: [TranscriptMagic](https://transcriptmagic.com/api/)
+
+  Description: Transcripts of YouTube, Instagram, TikTok, Facebook and X videos and podcast episodes, with timing
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
 
 ## [Dec 20, 2026](/content/2026/12/20/README.md)
 
@@ -4790,7 +5207,7 @@ A collective list of free APIs
   Install: [Anthropic](https://claude.ai/directory/connectors/loupe) · [Glama](https://glama.ai/mcp/connectors/legal.loupe/citation-lookup)
 
 
-- Name: [VesselAPI MCP (⭐2)](https://github.com/vessel-api/vesselapi-mcp)
+- Name: [VesselAPI MCP (⭐3)](https://github.com/vessel-api/vesselapi-mcp)
 
   Description: Vessel search, positions, ETAs, port events and EU MRV emissions as 19 tools for AI agents
 
@@ -13705,7 +14122,7 @@ A collective list of free APIs
   CORS: No
 
 
-- API: [MeowFacts (⭐558)](https://github.com/wh-iterabb-it/meowfacts)
+- API: [MeowFacts (⭐560)](https://github.com/wh-iterabb-it/meowfacts)
 
   Description: Get random cat facts
 
@@ -21085,7 +21502,7 @@ A collective list of free APIs
 
 ### Games & Comics
 
-- API: [When is next MCU film (⭐239)](https://github.com/DiljotSG/MCU-Countdown/blob/develop/docs/API.md)
+- API: [When is next MCU film (⭐237)](https://github.com/DiljotSG/MCU-Countdown/blob/develop/docs/API.md)
 
   Description: Upcoming MCU film information
 
@@ -23347,7 +23764,7 @@ A collective list of free APIs
 
 ### Books
 
-- API: [PoetryDB (⭐666)](https://github.com/thundercomb/poetrydb#readme)
+- API: [PoetryDB (⭐665)](https://github.com/thundercomb/poetrydb#readme)
 
   Description: Enables you to get instant data from our vast poetry collection
 
@@ -23391,7 +23808,7 @@ A collective list of free APIs
 
 ### Music
 
-- API: [Gaana (⭐153)](https://github.com/cyberboysumanjay/GaanaAPI)
+- API: [Gaana (⭐156)](https://github.com/cyberboysumanjay/GaanaAPI)
 
   Description: API to retrieve song information from Gaana
 
@@ -27217,7 +27634,7 @@ A collective list of free APIs
 
 ### Cryptocurrency
 
-- API: [Indodax (⭐176)](https://github.com/btcid/indodax-official-api-docs)
+- API: [Indodax (⭐178)](https://github.com/btcid/indodax-official-api-docs)
 
   Description: Trade your Bitcoin and other assets with rupiah
 
@@ -28205,7 +28622,7 @@ A collective list of free APIs
 
 ### Games & Comics
 
-- API: [Geek-Jokes (⭐129)](https://github.com/sameerkumar18/geek-joke-api)
+- API: [Geek-Jokes (⭐130)](https://github.com/sameerkumar18/geek-joke-api)
 
   Description: Fetch a random geeky/programming related joke for use in all sorts of applications
 
@@ -28397,7 +28814,7 @@ A collective list of free APIs
   CORS: Yes
 
 
-- API: [IMDbOT (⭐184)](https://github.com/SpEcHiDe/IMDbOT)
+- API: [IMDbOT (⭐182)](https://github.com/SpEcHiDe/IMDbOT)
 
   Description: Unofficial IMDb Movie / Series Information
 
@@ -29006,7 +29423,7 @@ A collective list of free APIs
 
 ### News
 
-- API: [Inshorts News (⭐292)](https://github.com/cyberboysumanjay/Inshorts-News-API)
+- API: [Inshorts News (⭐291)](https://github.com/cyberboysumanjay/Inshorts-News-API)
 
   Description: Provides news from inshorts
 
@@ -29066,7 +29483,7 @@ A collective list of free APIs
 
 ### Phone
 
-- API: [Phone Specification (⭐182)](https://github.com/azharimm/phone-specs-api)
+- API: [Phone Specification (⭐183)](https://github.com/azharimm/phone-specs-api)
 
   Description: Rest Api for Phone specifications
 
@@ -30085,7 +30502,7 @@ A collective list of free APIs
 
 ### Science & Math
 
-- API: [inspirehep.net (⭐62)](https://github.com/inspirehep/rest-api-doc)
+- API: [inspirehep.net (⭐61)](https://github.com/inspirehep/rest-api-doc)
 
   Description: High Energy Physics info. system
 
@@ -30197,7 +30614,7 @@ A collective list of free APIs
 
 ### Development
 
-- API: [Cloudflare Trace (⭐197)](https://github.com/fawazahmed0/cloudflare-trace-api)
+- API: [Cloudflare Trace (⭐198)](https://github.com/fawazahmed0/cloudflare-trace-api)
 
   Description: Get IP Address, Timestamp, User Agent, Country Code, IATA, HTTP Version, TLS/SSL Version & More
 
@@ -30853,7 +31270,7 @@ A collective list of free APIs
 
 ### URL Shorteners
 
-- API: [1pt (⭐44)](https://github.com/1pt-co/api/blob/main/README.md)
+- API: [1pt (⭐43)](https://github.com/1pt-co/api/blob/main/README.md)
 
   Description: A simple URL shortener
 
@@ -31380,7 +31797,7 @@ A collective list of free APIs
 
 ### Weather
 
-- API: [weather-api (⭐488)](https://github.com/robertoduessmann/weather-api)
+- API: [weather-api (⭐491)](https://github.com/robertoduessmann/weather-api)
 
   Description: A RESTful free API to check the weather
 
@@ -31412,7 +31829,7 @@ A collective list of free APIs
 
 ### Development
 
-- API: [jsDelivr (⭐251)](https://github.com/jsdelivr/data.jsdelivr.com)
+- API: [jsDelivr (⭐253)](https://github.com/jsdelivr/data.jsdelivr.com)
 
   Description: Package info and download stats on jsDelivr CDN
 
@@ -32006,7 +32423,7 @@ A collective list of free APIs
 
 ### Books
 
-- API: [Crossref Metadata Search (⭐808)](https://github.com/CrossRef/rest-api-doc)
+- API: [Crossref Metadata Search (⭐812)](https://github.com/CrossRef/rest-api-doc)
 
   Description: Books & Articles Metadata
 
@@ -33120,7 +33537,7 @@ A collective list of free APIs
   CORS: Unknown
 
 
-- API: [Mozilla tls scanner (⭐542)](https://github.com/mozilla/tls-observatory#api-endpoints)
+- API: [Mozilla tls scanner (⭐541)](https://github.com/mozilla/tls-observatory#api-endpoints)
 
   Description: Mozilla observatory tls scanner
 
@@ -33227,7 +33644,7 @@ A collective list of free APIs
 
 ### Video
 
-- API: [MCU Countdown (⭐239)](https://github.com/DiljotSG/MCU-Countdown)
+- API: [MCU Countdown (⭐237)](https://github.com/DiljotSG/MCU-Countdown)
 
   Description: A Countdown to the next MCU Film
 
@@ -33612,7 +34029,7 @@ A collective list of free APIs
 
 ### Transportation
 
-- API: [Transport for Berlin, Germany (⭐145)](https://github.com/derhuerst/vbb-rest/blob/3/docs/index.md)
+- API: [Transport for Berlin, Germany (⭐146)](https://github.com/derhuerst/vbb-rest/blob/3/docs/index.md)
 
   Description: Third-party VBB API
 
@@ -35328,7 +35745,7 @@ A collective list of free APIs
   CORS: Unknown
 
 
-- API: [Harvard Art Museums (⭐427)](https://github.com/harvardartmuseums/api-docs)
+- API: [Harvard Art Museums (⭐429)](https://github.com/harvardartmuseums/api-docs)
 
   Description: Art
 
@@ -37365,7 +37782,7 @@ A collective list of free APIs
   CORS: Unknown
 
 
-- API: [HackerNews (⭐13k)](https://github.com/HackerNews/API)
+- API: [HackerNews (⭐14k)](https://github.com/HackerNews/API)
 
   Description: Social news for CS and entrepreneurship
 

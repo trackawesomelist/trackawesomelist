@@ -6,6 +6,19 @@ A collection of Awesome low-code development platform (LCDP).
 
 [ [Daily](/content/antdimot/awesome-lowcode/README.md) / Weekly / [Overview](/content/antdimot/awesome-lowcode/readme/README.md) ]
 
+## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
+
+### AI
+
+*   [FluxNative](https://fluxnative.app) - AI app builder that turns a description, screenshots or Figma screens into a React Native app you own, builds signed iOS and Android apps in the cloud without a Mac, and uploads them to TestFlight and Google Play.
+*   [Kliv](https://kliv.dev/) - AI app builder that builds and hosts web apps from a chat, with database, sign-in, payments and email built in. Free plan available.
+*   [Krut AI](https://krut.ai) - Turn a plain-English description into a full-stack Next.js app with Google sign-in and PostgreSQL, hosted on your own domain.
+*   [Momentum AI (AI Managed Agents)](https://agents.needmomentum.com/ai-managed-agents/) - Managed AI agents for businesses, IT teams, and MSPs covering phones, inbox, meeting follow-through, weekly reporting, and site watch with human sign-off.
+
+### Automation
+
+*   [Form Mailroom for Google Forms](https://addons.greatwork.company/forms-notify) - Email form responses to anyone, route them by answer, and send respondents a copy of their answers. No restricted permissions. Free trial, then $49 a year or $5.99 a month, shown up front.
+
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
 ### AI
@@ -267,7 +280,7 @@ A collection of Awesome low-code development platform (LCDP).
 
 ### AI
 
-*   [Taskade](https://taskade.com) - Build custom AI agents, workflows, and apps using natural language. Multi-model AI platform with GPT, Claude, and Gemini support.
+*   [Taskade](https://taskade.com) - Build custom AI agents, workflows, and apps using natural language. Automatic model routing, or bring your own key from OpenAI, Anthropic or Google on Pro and up, and from OpenRouter and more on Business and up.
 
 ### Misc
 
