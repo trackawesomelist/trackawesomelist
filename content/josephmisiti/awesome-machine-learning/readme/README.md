@@ -555,7 +555,7 @@ Further resources:
 *   [birdland (⭐46)](https://github.com/rlouf/birdland) - A recommendation library in Go.
 *   [eaopt (⭐908)](https://github.com/MaxHalford/eaopt) - An evolutionary optimization library.
 *   [leaves (⭐487)](https://github.com/dmitryikh/leaves) - A pure Go implementation of the prediction part of GBRTs, including XGBoost and LightGBM.
-*   [gobrain (⭐569)](https://github.com/goml/gobrain) - Neural Networks written in Go.
+*   [gobrain (⭐568)](https://github.com/goml/gobrain) - Neural Networks written in Go.
 *   [go-featureprocessing (⭐125)](https://github.com/nikolaydubina/go-featureprocessing) - Fast and convenient feature processing for low latency machine learning in Go.
 *   [go-mxnet-predictor (⭐54)](https://github.com/songtianyi/go-mxnet-predictor) - Go binding for MXNet c\_predict\_api to do inference with a pre-trained model.
 *   [go-ml-benchmarks (⭐34)](https://github.com/nikolaydubina/go-ml-benchmarks) — benchmarks of machine learning inference for Go.
@@ -1515,6 +1515,7 @@ Further resources:
 *   [eigenkit (⭐44)](https://github.com/eigenorbit/eigenkit) - Quantum machine learning in Python: hybrid quantum neural networks as PyTorch modules and quantum kernel models (QSVC/QSVR) with a scikit-learn API, run on PennyLane, Qiskit, CUDA-Q and other simulators or on IBM, IQM and Amazon Braket QPUs.
 *   [aidflow (⭐8)](https://github.com/aigensys-labs/aidflow) - Pipeline-first framework for building reproducible, audit-ready production credit scorecards in regulated finance (banking, insurance, fintech). One call — or an interactive UI — drives the whole pipeline (stabilize, WOE-encode, train an ensemble, promote a champion) and exports a self-contained scoring artifact with full feature lineage and SHAP for regulatory review.
 *   [dashAI (⭐516)](https://github.com/DashAISoftware/dashAI) - Graphical app that runs locally to train, evaluate, compare and explain machine learning models on tabular, text, image and time series data without writing code.
+*   [splytters (⭐3)](https://github.com/gxlarson/splytters) - Python library for embedding-based adversarial, overlap, and distribution-balanced train/test splits (31 splitters and 50 difficulty sorters) with a scikit-learn-compatible API for text, image, audio, and tabular data. Interactive demo at [splytters.com](https://splytters.com) and paper at [arXiv:2611.40376](https://arxiv.org/abs/2611.40376).
 
 <a name="python-data-analysis--data-visualization"></a>
 

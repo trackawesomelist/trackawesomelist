@@ -55,6 +55,7 @@ A **performance budget** is a set of limits on the things that affect how fast y
 *   [Front-end Performance for Web Designers and Front-end Developers](https://csswizardry.com/2013/01/front-end-performance-for-web-designers-and-front-end-developers/) - Harry Roberts' primer on front-end performance fundamentals.
 *   [How Angular CLI Budgets Saved My Day](https://medium.com/dailyjs/how-did-angular-cli-budgets-save-my-day-and-how-they-can-save-yours-300d534aae7a) - Implementing performance budgets in Angular projects.
 *   [Impact of Page Weight on Load Time](https://paulcalvano.com/2018-07-02-impact-of-page-weight-on-load-time/) - Paul Calvano's HTTP Archive analysis of how page weight affects load time.
+*   [How to improve the Core Web Vitals of a front-end app](https://vuetelemetry.com/articles/improve-core-web-vitals) - What LCP, INP and CLS measure and concrete fixes to stay inside a budget, SPA included.
 
 ### Videos
 

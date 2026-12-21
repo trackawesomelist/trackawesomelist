@@ -173,14 +173,24 @@ How to install the font(s):
 ### Clones
 
 *   [TIC-80 by Nesbox](https://nesbox.itch.io/tic) - Tiny Computer, available on HTML 5, Windows, Linux 32/64bit, Android & MacOSX
+
 *   [PicoLove (⭐896)](https://github.com/picolove/picolove) - Pico-8 Reimplementation in LÖVE.
+
 *   [LIKO-12 (⭐1.2k)](https://github.com/RamiLego4Game/LIKO-12) - An open source fantasy computer made using LÖVE with 96kb RAM.
+
 *   [Pikuseru (⭐120)](https://github.com/PikuseruConsole/pikuseru) - Open Source Fantasy Console in pure Rust \[Core].
+
 *   [tac08](https://0xcafed00d.itch.io/tac08-rg350) - tac08 is an emulation of the runtime part of the Pico-8 fantasy console, running on RG350 handheld game console.
+
 *   [LowRes NX](https://lowresnx.inutilis.com/) - Fantasy Console available on IOS, MacOS, Windows, Linux, and GameShell (BASIC code support)
+
 *   [BeetPx](https://beetpx.dev/) - A TypeScript framework for pixel art browser games. Heavily inspired by PICO-8.
+
 *   [fake-08 (⭐894)](https://github.com/jtothebell/fake-08) - PICO-8 player/emulator for console homebrew.
+
 *   [Picotron](https://www.lexaloffle.com/picotron.php) - A fantasy workstation by Lexaloffle, the creator of PICO-8.
+
+*   [WASM-4](https://wasm4.org/) - Low-level fantasy game console powered by WebAssembly.
 
 ### I Want to Contribute!
 

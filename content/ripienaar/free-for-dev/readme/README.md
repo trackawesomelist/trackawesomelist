@@ -99,7 +99,7 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
     *   [Google Colab](https://colab.research.google.com/) - Free Jupyter Notebooks development environment.
     *   [Kaggle](https://www.kaggle.com/) - Jupyter Notebooks with 4 CPU cores and 30 GB RAM computational environment without any weekly usage limits. With Phone number verification, 1 Nvidia Tesla P100 GPU or 2x Nvidia Tesla T4 GPU can be added with a usage limit of 30 GPU hours/week for free. With Identity verification - 1 TPU v3-8 with 96 CPU cores and 330 GB RAM is available with a usage limit of 20 hours/week for free. Check [Technical Specifications](https://www.kaggle.com/docs/notebooks#technical-specifications) for more details.
     *   [ChromeRemoteDesktop](https://remotedesktop.google.com/) - Free remote desktop app with practically no limit on the number of devices, owned by Google, so needs a Google account.
-    *   [Google AI Studio](https://aistudio.google.com/) - Get free access to Gemini 3.5 Flash, Gemini 3 Flash and Gemma 4 models. The free tier for Flash offers 5 requests per minute, 20 requests per day, and 250k input tokens per minute. Meanwhile the free tier for Gemma 4 offers 30 requests per minute, 14.4k requests per day, but (only) 16k input tokens per minute.
+    *   [Google AI Studio](https://aistudio.google.com/) - Free access to a selection of Gemini and Gemma models, subject to daily and per-minute rate limits.
     *   Full, detailed list - <https://cloud.google.com/free>
 
 *   [Amazon Web Services](https://aws.amazon.com)
@@ -332,6 +332,7 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
 *   [Mocko.dev](https://mocko.dev/) - Proxy your API, choose which endpoints to mock in the cloud and inspect traffic, for free. Speed up your development and integration tests.
 *   [Multi-Exit IP Address Checker](https://ip.alstra.ca/) -  A free and simple tool to check your exit IP address across multiple nodes and understand how your IP appears to different global regions and services. Useful for testing rule-based DNS splitting tools such as Control D.
 *   [NASdisks Drive Data API](https://www.nasdisks.com/data/) - Free, no-key, CORS-enabled API for NAS HDD/SSD specifications, per-model CMR/SMR classification, and annualized failure rates derived from Backblaze Drive Stats. Returns JSON or CSV, CC BY 4.0, no signup.
+*   [NetAPI](https://netapi.com/help/api/) - Domain list data API. Without a key: 1,000 requests/day to the free JSON methods (rank in its Top 1M, checks against its compromised-domain, compromised-IP and adult-site lists, zone figures) and a search of newly registered domains. A free account adds domain and reverse IP lookups (50/day). The Top 1M and the threat lists are free daily downloads under CC BY 4.0.
 *   [Network Data Labs](https://www.networkdatalabs.com) - An IP geolocation API with accuracy radius and confidence level, ASN, and Tor, known VPN, privacy relay and hosting signals. The free plan includes 1,000 requests per day.
 *   [News API](https://newsapi.org) - Search news on the web with code, and get JSON results. Developers get 100 queries free each day. Articles have a 24 hour delay.
 *   [nosocial Embed API](https://nosocial.eu/api-docs) - A free API for developers to embed public posts from X, Instagram, TikTok, YouTube, Bluesky, Threads, Facebook, Telegram, Reddit, and LinkedIn on their websites. It returns the embed HTML and any required scripts as JSON. No API key and no request limits.
@@ -769,6 +770,7 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
 *   [synadia.com](https://synadia.com/ngs) - [NATS.io](https://nats.io) as a service. Global, AWS, GCP, and Azure. Free forever with 4k msg size, 50 active connections, and 5GB of data per month.
 *   [textbee.dev](https://textbee.dev) - Open-source Android SMS gateway. Send and receive SMS through your own Android device with a REST API and webhooks. Free to send and receive up to 300 messages per month.
 *   [webpushr](https://www.webpushr.com/) - Web Push Notifications - Free for upto 10k subscribers, unlimited push notifications, in-browser messaging
+*   [WolfSMS](https://usewolfsms.com) - Let AI agents like Claude and ChatGPT read and send SMS from your own Android phone or iPhone. Free to use with 1 phone and unlimited agents.
 *   [vask](https://vask.dev) - Realtime messaging service, Pusher-compatible. Dev tier is limited to local development only and free with 100 concurrent connections, 1,000,000 broadcasts/month, unlimited client events, 32kb message size.
 
 **[⬆️ Back to Top](#table-of-contents)**
@@ -1515,6 +1517,7 @@ This list results from Pull Requests, reviews, ideas, and work done by 1600+ peo
 *   [transloadit.com](https://transloadit.com/) - Handles file uploads and encoding of video, audio, images, documents. Free for Open source, charities, and students via the GitHub Student Developer Pack. Commercial applications get 2 GB free for test driving
 *   [twicpics.com](https://www.twicpics.com) - Responsive images as a service. It provides an image CDN, a media processing API, and a frontend library to automate image optimization. The service is free for up to 3GB of traffic/per month.
 *   [uploadcare.com](https://uploadcare.com/hub/developers/) - Uploadcare provides the media pipeline with the ultimate toolkit based on cutting-edge algorithms. All features are available for developers absolutely for free: File Uploading API and UI, Image CDN and Origin Services, Adaptive Delivery, and Smart Compression. The free tier has 3000 uploads, 3 GB traffic, and 3 GB storage.
+*   [UrlChart](https://urlchart.com) - Legacy Google Image Charts compatible PNG rendering API (including QR codes). Free tier includes 1,000 unique renders/month per IP (edge cache hits uncounted), no signup, API key, or watermark, up to 1000 px / 1 MP.
 *   [VaocherApp QR Code Generator](https://www.vaocherapp.com/qr-code-generator) - Easily create custom QR codes for gift cards, gift vouchers, and promotions. Support custom styling, color, logo...
 
 **[⬆️ Back to Top](#table-of-contents)**

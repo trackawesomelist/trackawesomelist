@@ -6,6 +6,12 @@ A curated list of awesome developer-first tools products.
 
 [ [Daily](/content/agamm/awesome-developer-first/README.md) / Weekly / [Overview](/content/agamm/awesome-developer-first/readme/README.md) ]
 
+## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
+
+### Integrations
+
+*   [Hookdeck](https://hookdeck.com/) - Event gateway and webhook infrastructure to ingest, filter, transform, and reliably deliver webhooks at scale. [![Hookdeck Outpost](https://img.shields.io/github/stars/hookdeck/outpost?style=flat-square\&logo=github\&labelColor=%230D1117\&color=%23161B22)](https://github.com/hookdeck/outpost)
+
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
 ### Media

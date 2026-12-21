@@ -6,6 +6,12 @@
 
 [ Daily / [Weekly](/content/academic/awesome-datascience/week/README.md) / [Overview](/content/academic/awesome-datascience/readme/README.md) ]
 
+## [Dec 21, 2026](/content/2026/12/21/README.md)
+
+### Tutorials
+
+*   [The Data Science Journey (⭐14)](https://github.com/Kanakbaghel/The_Data_Science_Journey) - An open-source learning hub with structured notes, cheat sheets, and curated tutorials covering Python, SQL, Machine Learning algorithms, NLP, Business Analytics, and GenAI.
+
 ## [Dec 19, 2026](/content/2026/12/19/README.md)
 
 ### Tutorials
@@ -1770,7 +1776,7 @@
 
 ### Deep Learning Packages / TensorFlow Ecosystem
 
-*   [TensorFlow (⭐201k)](https://github.com/tensorflow/tensorflow)
+*   [TensorFlow (⭐200k)](https://github.com/tensorflow/tensorflow)
 *   [TFLearn (⭐9.6k)](https://github.com/tflearn/tflearn)
 *   [Polyaxon (⭐3.8k)](https://github.com/polyaxon/polyaxon)
 *   [NeuPy (⭐735)](https://github.com/itdxer/neupy)

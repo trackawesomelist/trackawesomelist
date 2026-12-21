@@ -6,6 +6,12 @@ A curated list of awesome PICO-8 resources, carts, tools and more
 
 [ Daily / [Weekly](/content/pico-8/awesome-PICO-8/week/README.md) / [Overview](/content/pico-8/awesome-PICO-8/readme/README.md) ]
 
+## [Dec 21, 2026](/content/2026/12/21/README.md)
+
+### Contents / Clones
+
+*   [WASM-4](https://wasm4.org/) - Low-level fantasy game console powered by WebAssembly.
+
 ## [Dec 18, 2026](/content/2026/12/18/README.md)
 
 ### Contents / Tools

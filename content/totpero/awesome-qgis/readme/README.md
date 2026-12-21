@@ -190,6 +190,7 @@ QGIS is a free, open-source, cross-platform geographic information system used f
 *   [Plugin Publishing Guide](https://plugins.qgis.org/docs/publish) - Guide for creating and publishing plugins.
 *   [Developer Guide](https://docs.qgis.org/latest/en/docs/developers_guide/) - Developer setup and contribution guide.
 *   [Get Involved](https://qgis.org/community/involve/) - Overview of ways to contribute to QGIS.
+*   [GISKnife (⭐0)](https://github.com/reed-soul/gisknife/tree/master/skills/gisknife-qgis) - Headless QGIS 3 and 4 (Qt6) automation skill and local companion CLI for qgis\_process, PyQGIS templates, CRS checks, geometry QA, and factual work reports.
 
 ## QGIS Hub
 

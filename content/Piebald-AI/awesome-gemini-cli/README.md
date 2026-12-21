@@ -6,6 +6,30 @@ A curated list of awesome tools, extensions, and resources for Gemini CLI.
 
 [ Daily / [Weekly](/content/Piebald-AI/awesome-gemini-cli/week/README.md) / [Overview](/content/Piebald-AI/awesome-gemini-cli/readme/README.md) ]
 
+## [Dec 21, 2026](/content/2026/12/21/README.md)
+
+### Agent Orchestration & CLI Tools
+
+*   [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
+
+### Commands & Extensions
+
+*   [PasteShield (⭐0)](https://github.com/963239327/pasteshield-secret-sanitizer) - Gemini CLI extension that masks API keys, tokens and `.env` secrets in what Gemini reads (`AfterTool` hooks on `read_file`, `run_shell_command`, `grep`, `web_fetch` and MCP output) and restores the real values in the files it writes (`BeforeTool` on `write_file`/`replace`), plus a local MCP server. Install: `gemini extensions install https://github.com/963239327/pasteshield-secret-sanitizer`. MIT, no telemetry.
+
+### Development Tools & Utilities
+
+*   [llmswap (⭐0)](https://github.com/richard7ao/llmswap) - Open-source account switcher for Claude Code, Codex and Gemini CLI. Gemini accounts each get a private `GEMINI_CLI_HOME` (run with `llmswap run gemini:2`), listed next to the others in one terminal dashboard and macOS menu bar. MIT.
+*   [agentdiet (⭐0)](https://github.com/rktdev/agentdiet) - Local CLI (`npx agentdiet`) that reports the tokens Gemini CLI and other coding agents load at session start from MCP tool schemas, skills and instruction files, flags duplicate instructions, and trims them with SHA-256 backups for byte-for-byte restore. MIT.
+
+### MCP Servers
+
+*   [TranscriptFetch (⭐14)](https://github.com/TranscriptFetch/youtube-tiktok-instagram-transcript-mcp) - Timestamped transcripts of YouTube, TikTok and Instagram videos for Gemini CLI, plus video and channel search and channel and playlist listings. Ships a `gemini-extension.json` for the hosted Streamable HTTP server at `https://transcriptfetch.com/mcp`; sign in with OAuth or send an API key (50 credits on sign-up, paid plans from $5/month). A local stdio server (`transcriptfetch-mcp`) is also in the repo, MIT. Install: `gemini extensions install https://github.com/TranscriptFetch/youtube-tiktok-instagram-transcript-mcp`, then `/mcp auth transcriptfetch`.
+*   [Lobu](https://lobu.ai/mcp/?utm_source=awesome-gemini-cli\&utm_medium=referral) - Open-source context layer and ontology that defines entities, relationships, segments, and metrics once so every agent reads them the same way. Gemini CLI can connect to the hosted Streamable HTTP MCP endpoint (`https://lobu.ai/mcp`, OAuth sign-in) for shared permission-aware company context, live tools, and Automations. Apache-2.0 and self-hostable.
+*   [Taskade (⭐176)](https://github.com/taskade/mcp) - Gemini CLI extension that adds the hosted Taskade MCP server for projects, tasks, AI agents, automations and Taskade Genesis apps.
+*   [Nuttle](https://nuttle.dev/en/?utm_source=awesome-gemini-cli\&utm_medium=referral) ([GitHub (⭐12)](https://github.com/shiyue1250/nuttle)) - Open-source (AGPL-3.0) desktop app for macOS and Windows that keeps what you browse, chat and watch (posts with full reply trees, group chats, videos with transcripts, email, local files) in one searchable library on your computer, and serves it to Gemini CLI through a local MCP server while the app is open: `gemini mcp add --transport http nuttle http://127.0.0.1:8787/mcp`. Data stays local; a read-only demo server with fictional data is at `https://nuttle.dev/mcp`.
+*   [cachescope (⭐1)](https://github.com/TranHoaiPhu/cachescope) - Zero-dependency read-only stdio MCP server and Gemini CLI extension (`gemini extensions install https://github.com/TranHoaiPhu/cachescope`) for offline prompt cache forensics, root-cause miss attribution (`ttl_expired`, `prefix_mutation`, `uncached_tail`, `model_switch`), and 5m vs 1h TTL break-even simulation.
+*   [Fax for Agents (⭐0)](https://github.com/faxforagents/mcp) - Official MCP server for Fax for Agents, a fax API for AI agents. Gemini CLI prepares a document, gets an exact quote, sends the fax after a person approves it and reads the receipt. Runs locally (`npx -y faxforagents-mcp`) or hosted at `https://mcp.faxforagents.com/mcp/`. Also a Gemini CLI extension: `gemini extensions install https://github.com/faxforagents/gemini-extension`.
+
 ## [Dec 20, 2026](/content/2026/12/20/README.md)
 
 ### Commands & Extensions
@@ -272,7 +296,7 @@ A curated list of awesome tools, extensions, and resources for Gemini CLI.
 
 ### Agent Orchestration & CLI Tools
 
-*   [mestrecs/skills (⭐24)](https://github.com/mestrecs/skills) - Agent skills that run several Gemini CLI, Claude Code and Codex chats on one repo at once: a git worktree per chat, a shared test queue, a pull request each, review by a different model and a one-at-a-time merge queue. Also lets Claude Code chats send helper and review work to Gemini CLI.
+*   [mestrecs/skills (⭐28)](https://github.com/mestrecs/skills) - Agent skills that run several Gemini CLI, Claude Code and Codex chats on one repo at once: a git worktree per chat, a shared test queue, a pull request each, review by a different model and a one-at-a-time merge queue. Also lets Claude Code chats send helper and review work to Gemini CLI.
 
 ### Commands & Extensions
 
@@ -454,7 +478,7 @@ A curated list of awesome tools, extensions, and resources for Gemini CLI.
 ### Commands & Extensions
 
 *   [last30days (⭐83k)](https://github.com/mvanhorn/last30days-skill) - Gemini CLI extension and Agent Skill that researches any topic across Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub and the web from the last 30 days, ranks results by real engagement (upvotes, likes, prediction-market odds), and writes one cited brief. Reddit, Hacker News, Polymarket and GitHub work with no API key. MIT. Install: `gemini extensions install https://github.com/mvanhorn/last30days-skill`
-*   [HyperFrames (⭐98k)](https://github.com/heygen-com/hyperframes) - Official Gemini CLI extension for HeyGen's open-source AI video editor (88K+ GitHub stars): make launch videos, explainers and motion graphics, caption your own footage and remake any video, rendered from HTML, CSS and GSAP to MP4. Install: `gemini extensions install https://github.com/heygen-com/hyperframes --auto-update`
+*   [HyperFrames (⭐98k)](https://github.com/heygen-com/hyperframes) - Official Gemini CLI extension for HeyGen's open-source AI video editor: make launch videos, explainers and motion graphics and caption your own footage by asking Gemini, rendered from HTML, CSS and GSAP to MP4. Install: `gemini extensions install https://github.com/heygen-com/hyperframes --auto-update`
 *   [WaveSpeedAI (⭐1)](https://github.com/WaveSpeedAI/wavespeed-gemini-extension) - Gemini CLI extension with an Agent Skill that uses the open-source `wavespeed` CLI to search WaveSpeedAI image, video, audio and 3D generation models, read their input schemas and run them, including local file uploads. Install with `gemini extensions install https://github.com/WaveSpeedAI/wavespeed-gemini-extension`.
 
 ### Development Tools & Utilities
@@ -472,12 +496,12 @@ A curated list of awesome tools, extensions, and resources for Gemini CLI.
 
 ### Commands & Extensions
 
-*   [Kling AI Global Plugin (⭐8)](https://github.com/klingai-tech/claude-plugin) - Official Gemini CLI extension for Kling AI's Global OAuth MCP endpoint (`https://kling.ai/mcp/plugin`), with image and video generation, Elements, and task status. Kling 4.0 supports native 4K video and optional 10-bit HDR at 1080p or 4K when the account's live MCP tools expose those settings; HDR may incur additional usage charges ([official details](https://kling.ai/dev/model-release/kling-4)). Generation uses Global Kling credits. Install: `gemini extensions install https://github.com/klingai-tech/claude-plugin`. Related: [Kling CLI Skill](https://www.skills.sh/klingai-tech/skills) (`npx skills add klingai-tech/skills`) · npm [Plugin](https://www.npmjs.com/package/@klingai/plugin-global) · [CLI](https://www.npmjs.com/package/@klingai/cli-global).
-*   [Kling AI China Plugin (⭐3)](https://github.com/klingai-tech/claude-plugin-cn) - Official Gemini CLI extension for Kling AI's China OAuth MCP endpoint (`https://klingai.com/mcp/plugin`), with image and video generation, Elements, and task status. Kling 4.0 supports native 4K video and optional 10-bit HDR at 1080p or 4K when the account's live MCP tools expose those settings; HDR may incur additional usage charges ([official details](https://kling.ai/dev/model-release/kling-4)). Generation uses China Kling credits. Install: `gemini extensions install https://github.com/klingai-tech/claude-plugin-cn`. Related: [Kling CLI Skill](https://www.skills.sh/klingai-tech/skills) (`npx skills add klingai-tech/skills`) · npm [Plugin](https://www.npmjs.com/package/@klingai/plugin-cn) · [CLI](https://www.npmjs.com/package/@klingai/cli-cn).
+*   [Kling AI Global Plugin (⭐11)](https://github.com/klingai-tech/claude-plugin) - Official Gemini CLI extension for Kling AI's Global OAuth MCP endpoint (`https://kling.ai/mcp/plugin`), with image and video generation, Elements, and task status. Kling 4.0 supports native 4K video and optional 10-bit HDR at 1080p or 4K when the account's live MCP tools expose those settings; HDR may incur additional usage charges ([official details](https://kling.ai/dev/model-release/kling-4)). Generation uses Global Kling credits. Install: `gemini extensions install https://github.com/klingai-tech/claude-plugin`. Related: [Kling CLI Skill](https://www.skills.sh/klingai-tech/skills) (`npx skills add klingai-tech/skills`) · npm [Plugin](https://www.npmjs.com/package/@klingai/plugin-global) · [CLI](https://www.npmjs.com/package/@klingai/cli-global).
+*   [Kling AI China Plugin (⭐4)](https://github.com/klingai-tech/claude-plugin-cn) - Official Gemini CLI extension for Kling AI's China OAuth MCP endpoint (`https://klingai.com/mcp/plugin`), with image and video generation, Elements, and task status. Kling 4.0 supports native 4K video and optional 10-bit HDR at 1080p or 4K when the account's live MCP tools expose those settings; HDR may incur additional usage charges ([official details](https://kling.ai/dev/model-release/kling-4)). Generation uses China Kling credits. Install: `gemini extensions install https://github.com/klingai-tech/claude-plugin-cn`. Related: [Kling CLI Skill](https://www.skills.sh/klingai-tech/skills) (`npx skills add klingai-tech/skills`) · npm [Plugin](https://www.npmjs.com/package/@klingai/plugin-cn) · [CLI](https://www.npmjs.com/package/@klingai/cli-cn).
 
 ### MCP Servers
 
-*   [DankMachine Meme Sounds (⭐6)](https://github.com/HalberdLLC/dank-meme-sounds) - Free, read-only MCP server that lets Gemini CLI find, search and play 38,000+ meme sound effects: describe a moment to get a fitting reaction sound, or see what is trending. Remote Streamable HTTP (`gemini mcp add --transport http dank-meme-sounds https://dankmachine.com/mcp`, no API key) or local with playback via `gemini mcp add dankmachine -- npx -y dank-meme-sounds`.
+*   [DankMachine Meme Sounds (⭐9)](https://github.com/HalberdLLC/dank-meme-sounds) - Free, read-only MCP server that lets Gemini CLI find, search and play 38,000+ meme sound effects: describe a moment to get a fitting reaction sound, or see what is trending. Remote Streamable HTTP (`gemini mcp add --transport http dank-meme-sounds https://dankmachine.com/mcp`, no API key) or local with playback via `gemini mcp add dankmachine -- npx -y dank-meme-sounds`.
 
 ## [Nov 20, 2026](/content/2026/11/20/README.md)
 
@@ -861,7 +885,7 @@ A curated list of awesome tools, extensions, and resources for Gemini CLI.
 ### MCP Servers
 
 *   [Firecrawl](https://docs.firecrawl.dev/quickstarts/gemini-cli?utm_source=awesome-gemini-cli\&utm_medium=integration) - Official Firecrawl MCP server for web search, page scraping to markdown or JSON, and site crawling. The hosted server works keyless (rate limited) with search, scrape and parse; add an [API key](https://docs.firecrawl.dev/mcp-server/keyless?utm_source=awesome-gemini-cli\&utm_medium=integration#add-an-api-key) for crawl, map and the rest. The open-source server is MIT ([source (⭐8.1k)](https://github.com/firecrawl/firecrawl-mcp-server)). Add with: `gemini mcp add --transport http firecrawl https://mcp.firecrawl.dev/v2/mcp`.
-*   [npmscan (⭐151)](https://github.com/salemalem/npmscan-mcp-plugin) - npm supply-chain security: checks packages for malware, known vulnerabilities, typosquats, maintainer takeovers and risky install scripts before install, and audits package.json, lockfiles, SBOMs and PR dependency changes. 23 read-only tools, no API key, no signup. Remote Streamable HTTP, bundled with 5 skills as a Gemini CLI extension. Install: `gemini extensions install https://github.com/salemalem/npmscan-mcp-plugin`.
+*   [npmscan (⭐149)](https://github.com/salemalem/npmscan-mcp-plugin) - npm supply-chain security: checks packages for malware, known vulnerabilities, typosquats, maintainer takeovers and risky install scripts before install, and audits package.json, lockfiles, SBOMs and PR dependency changes. 23 read-only tools, no API key, no signup. Remote Streamable HTTP, bundled with 5 skills as a Gemini CLI extension. Install: `gemini extensions install https://github.com/salemalem/npmscan-mcp-plugin`.
 *   [deed.page](https://deed.page/docs?ref=skill-awesome-gemini-cli) - Static hosting for agents with a remote MCP server that lets Gemini CLI publish an HTML file or static folder to a permanent public `https://<slug>.deed.page` URL and update it with the token it gets back. No account or API key for publishing; the companion Agent Skill is MIT ([source (⭐3)](https://github.com/f-o-x11/deed-page-skill)). Remote Streamable HTTP. Add with `gemini mcp add --transport http deed-page https://deed.page/mcp`.
 
 ### Documentation & Examples

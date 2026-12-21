@@ -6,6 +6,12 @@ A collaborative list of great resources about RESTful API architecture, developm
 
 [ [Daily](/content/marmelab/awesome-rest/README.md) / Weekly / [Overview](/content/marmelab/awesome-rest/readme/README.md) ]
 
+## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
+
+### Querying / Symfony2
+
+*   [Bruno (⭐49k)](https://github.com/usebruno/bruno) - Open-source IDE for exploring and testing APIs, storing collections as plain-text files in Git.
+
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
 ### Mocking / Symfony2

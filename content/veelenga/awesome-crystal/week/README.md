@@ -6,17 +6,35 @@
 
 [ [Daily](/content/veelenga/awesome-crystal/README.md) / Weekly / [Overview](/content/veelenga/awesome-crystal/readme/README.md) ]
 
+## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
+
+### C bindings
+
+*   [serialport.cr (⭐14)](https://github.com/Sija/serialport.cr) - Bindings for [libserialport](https://github.com/sigrokproject/libserialport) library
+
+### ORM/ODM Extensions
+
+*   [cql (⭐24)](https://github.com/azutoolkit/cql) - Type-safe SQL query builder and ORM toolkit
+
+### Web Frameworks
+
+*   [azu (⭐24)](https://github.com/azutoolkit/azu) - Web framework where each endpoint declares typed request and response contracts, with generated OpenAPI and server-rendered live components
+
+### DevOps
+
+*   [crystalreleaser (⭐2)](https://github.com/jbox-web/crystalreleaser) - GoReleaser-style release automation: multi-platform builds, archives, checksums, changelog, GitHub release, .deb/.rpm packages and Homebrew formula
+
 ## [Nov 30 - Dec 06, 2026](/content/2026/48/README.md)
 
 ### C bindings
 
-*   [exif.cr (⭐3)](https://github.com/Sija/exif.cr) - Bindings for the [libexif (⭐381)](https://github.com/libexif/libexif) library
+*   [exif.cr (⭐4)](https://github.com/Sija/exif.cr) - Bindings for the [libexif (⭐382)](https://github.com/libexif/libexif) library
 
 ## [Oct 26 - Nov 01, 2026](/content/2026/43/README.md)
 
 ### DevOps
 
-*   [krikri (⭐12)](https://github.com/weirdbricks/krikri) - Fast Ansible-compatible automation engine
+*   [krikri (⭐15)](https://github.com/weirdbricks/krikri) - Fast Ansible-compatible automation engine
 
 ## [Oct 12 - Oct 18, 2026](/content/2026/41/README.md)
 
@@ -34,7 +52,7 @@
 
 ### C bindings
 
-*   [wgpu-cr (⭐4)](https://github.com/raj/wgpu-cr) - Bindings for [wgpu-native (⭐1.4k)](https://github.com/gfx-rs/wgpu-native) (WebGPU)
+*   [wgpu-cr (⭐4)](https://github.com/raj/wgpu-cr) - Bindings for [wgpu-native (⭐1.5k)](https://github.com/gfx-rs/wgpu-native) (WebGPU)
 
 ### Network Protocols
 
@@ -42,7 +60,7 @@
 
 ### LSP Language Server Protocol Implementations
 
-*   [ameba-ls (⭐50)](https://github.com/crystal-ameba/ameba-ls) - Language Server for the [Ameba (⭐571)](https://github.com/crystal-ameba/ameba) linter
+*   [ameba-ls (⭐50)](https://github.com/crystal-ameba/ameba-ls) - Language Server for the [Ameba (⭐574)](https://github.com/crystal-ameba/ameba) linter
 
 ## [Jul 13 - Jul 19, 2026](/content/2026/28/README.md)
 
@@ -72,7 +90,7 @@
 
 ### GUI Development
 
-*   [CrymbleUI (⭐52)](https://github.com/wolfgang371/crymbleui) - A nice and fast GUI framework for Crystal. Declarative DSL, Reactive State, Performant, Rich Widget Set including VirtualMatrix and RecursiveGrid
+*   [CrymbleUI (⭐54)](https://github.com/wolfgang371/crymbleui) - A nice and fast GUI framework for Crystal. Declarative DSL, Reactive State, Performant, Rich Widget Set including VirtualMatrix and RecursiveGrid
 
 ## [Jun 01 - Jun 07, 2026](/content/2026/22/README.md)
 
@@ -84,7 +102,7 @@
 
 ### HTTP
 
-*   [cryload (⭐217)](https://github.com/sdogruyol/cryload) - cryload is a powerful, fast, and practical HTTP benchmarking tool for stress testing APIs and web services
+*   [cryload (⭐218)](https://github.com/sdogruyol/cryload) - cryload is a powerful, fast, and practical HTTP benchmarking tool for stress testing APIs and web services
 
 ## [Mar 30 - Apr 05, 2026](/content/2026/13/README.md)
 
@@ -95,13 +113,13 @@
 
 ### Network Protocols
 
-*   [Matter (⭐11)](https://github.com/Crystal-Matter/matter) - Matter protocol for smart home and Internet of things (IoT) devices
+*   [Matter (⭐13)](https://github.com/Crystal-Matter/matter) - Matter protocol for smart home and Internet of things (IoT) devices
 
 ## [Feb 23 - Mar 01, 2026](/content/2026/8/README.md)
 
 ### Caching
 
-*   [cache (⭐54)](https://github.com/crystal-cache/cache) - A key/value store where pairs can expire after a specified interval
+*   [cache (⭐56)](https://github.com/crystal-cache/cache) - A key/value store where pairs can expire after a specified interval
 
 ### ORM/ODM Extensions
 
@@ -132,8 +150,8 @@
 ### Security
 
 *   [cyclonedx-cr (⭐7)](https://github.com/hahwul/cyclonedx-cr) - CycloneDX SBOM(Software Bill of Materials) generator for Crystal projects
-*   [OWASP Noir (⭐1.5k)](https://github.com/owasp-noir/noir) - Attack surface detector that identifies endpoints by static analysis
-*   [XSSMaze (⭐41)](https://github.com/hahwul/xssmaze) - XSSMaze is a web service that tests security tools using diverse XSS cases
+*   [OWASP Noir (⭐1.7k)](https://github.com/owasp-noir/noir) - Attack surface detector that identifies endpoints by static analysis
+*   [XSSMaze (⭐42)](https://github.com/hahwul/xssmaze) - XSSMaze is a web service that tests security tools using diverse XSS cases
 
 ## [Aug 04 - Aug 10, 2025](/content/2025/31/README.md)
 
@@ -322,7 +340,7 @@
 
 ### Image processing
 
-*   [Pluto (⭐74)](https://github.com/phenopolis/pluto) - A fast and convenient image processing library
+*   [Pluto (⭐73)](https://github.com/phenopolis/pluto) - A fast and convenient image processing library
 
 ## [Jan 09 - Jan 15, 2023](/content/2023/2/README.md)
 
@@ -377,7 +395,7 @@
 
 ### GUI Development
 
-*   [GTK4.cr (⭐129)](https://github.com/hugopl/gtk4.cr) - Bindings for [GTK4](https://docs.gtk.org/gtk4/overview.html) with Crystalized API
+*   [GTK4.cr (⭐128)](https://github.com/hugopl/gtk4.cr) - Bindings for [GTK4](https://docs.gtk.org/gtk4/overview.html) with Crystalized API
 
 ## [Aug 22 - Aug 28, 2022](/content/2022/34/README.md)
 
@@ -389,7 +407,7 @@
 
 ### Algorithms and Data structures
 
-*   [csuuid (⭐19)](https://github.com/wyhaines/csuuid.cr) - A Chronologically Sortable UUID
+*   [csuuid (⭐20)](https://github.com/wyhaines/csuuid.cr) - A Chronologically Sortable UUID
 *   [secure-remote-password (⭐7)](https://github.com/spider-gazelle/secure-remote-password) - SRP-6a protocol for authentication over an insecure network
 
 ## [May 30 - Jun 05, 2022](/content/2022/22/README.md)
@@ -455,7 +473,7 @@
 
 ### Internationalization
 
-*   [Rosetta (⭐58)](https://github.com/wout/rosetta) - A blazing fast internationalization (i18n) library with compile-time key lookup supporting YAML and JSON formats
+*   [Rosetta (⭐59)](https://github.com/wout/rosetta) - A blazing fast internationalization (i18n) library with compile-time key lookup supporting YAML and JSON formats
 
 ### Networking
 
@@ -506,11 +524,11 @@
 
 ### CLI Utils
 
-*   [oq (⭐207)](https://github.com/Blacksmoke16/oq) - A performant, and portable jq wrapper to facilitate the consumption and output of formats other than JSON; using [jq (⭐36k)](https://github.com/stedolan/jq) filters to transform the data
+*   [oq (⭐207)](https://github.com/Blacksmoke16/oq) - A performant, and portable jq wrapper to facilitate the consumption and output of formats other than JSON; using [jq (⭐37k)](https://github.com/stedolan/jq) filters to transform the data
 
 ### Dependency Injection
 
-*   [HardWire (⭐23)](https://github.com/jerometwell/hardwire) - A compile-time non-intrusive dependency injection system
+*   [HardWire (⭐24)](https://github.com/jerometwell/hardwire) - A compile-time non-intrusive dependency injection system
 
 ### Framework Components
 
@@ -541,7 +559,7 @@
 
 ### LSP Language Server Protocol Implementations
 
-*   [crystalline (⭐533)](https://github.com/elbywan/crystalline) - Crystalline is an implementation of the Language Server Protocol written in and for the Crystal Language
+*   [crystalline (⭐532)](https://github.com/elbywan/crystalline) - Crystalline is an implementation of the Language Server Protocol written in and for the Crystal Language
 
 ## [May 24 - May 30, 2021](/content/2021/21/README.md)
 
@@ -555,20 +573,20 @@
 
 ### Algorithms and Data structures
 
-*   [splay\_tree\_map (⭐17)](https://github.com/wyhaines/splay_tree_map.cr) - Splay Tree implementation that conforms to the Hash ducktype
+*   [splay\_tree\_map (⭐18)](https://github.com/wyhaines/splay_tree_map.cr) - Splay Tree implementation that conforms to the Hash ducktype
 
 ### CLI Utils
 
-*   [coin (⭐7)](https://github.com/caian-org/coin) - Command-line application that performs currency conversion via the [Fixer API](https://fixer.io)
+*   [coin](https://github.com/caian-org/coin) - Command-line application that performs currency conversion via the [Fixer API](https://fixer.io)
 
 ### Debugging
 
 *   [backtracer.cr (⭐19)](https://github.com/Sija/backtracer.cr) - Shard aiming to assist with parsing backtraces into a structured form
-*   [debug.cr (⭐104)](https://github.com/Sija/debug.cr) - `debug!(…)` macro for `pp`-style debugging
+*   [debug.cr (⭐105)](https://github.com/Sija/debug.cr) - `debug!(…)` macro for `pp`-style debugging
 
 ### Misc
 
-*   [serf-handler.cr (⭐1)](https://github.com/wyhaines/serf-handler.cr) - Framework for building Serf handlers, with a suite of useful builtin capabilities
+*   [serf-handler.cr (⭐2)](https://github.com/wyhaines/serf-handler.cr) - Framework for building Serf handlers, with a suite of useful builtin capabilities
 
 ### Network Protocols
 
@@ -633,7 +651,7 @@
 
 ### Data Formats
 
-*   [Crystalizer (⭐40)](https://github.com/j8r/crystalizer) - (De)serialize any Crystal object; supporting JSON, YAML, and Byte formats out of the box
+*   [Crystalizer](https://github.com/j8r/crystalizer) - (De)serialize any Crystal object; supporting JSON, YAML, and Byte formats out of the box
 
 ### Validation
 
@@ -665,7 +683,7 @@
 
 ### Web Frameworks
 
-*   [grip (⭐293)](https://github.com/grip-framework/grip) - The microframework for writing powerful web applications
+*   [grip (⭐294)](https://github.com/grip-framework/grip) - The microframework for writing powerful web applications
 
 ## [Sep 28 - Oct 04, 2020](/content/2020/39/README.md)
 
@@ -703,11 +721,11 @@
 ### Framework Components
 
 *   [graphql (⭐139)](https://github.com/graphql-crystal/graphql) - Type-safe [GraphQL](http://graphql.org) server implementation
-*   [graphql-crystal (⭐212)](https://github.com/ziprandom/graphql-crystal) - [GraphQL](http://graphql.org) implementation
+*   [graphql-crystal (⭐211)](https://github.com/ziprandom/graphql-crystal) - [GraphQL](http://graphql.org) implementation
 
 ### GUI Development
 
-*   [Iu (⭐77)](https://github.com/grkek/iu) - UI framework based on the [Fusion/libui.cr (⭐182)](https://github.com/Fusion/libui.cr) library, with custom elements and modified bindings from [hedron-crystal/hedron (⭐88)](https://github.com/hedron-crystal/hedron)
+*   [Iu (⭐77)](https://github.com/grkek/iu) - UI framework based on the [Fusion/libui.cr (⭐181)](https://github.com/Fusion/libui.cr) library, with custom elements and modified bindings from [hedron-crystal/hedron (⭐88)](https://github.com/hedron-crystal/hedron)
 
 ### HTTP
 
@@ -767,7 +785,7 @@
 
 ### Web Frameworks
 
-*   [Athena (⭐240)](https://github.com/athena-framework/athena) - A web framework comprised of reusable, independent components
+*   [Athena (⭐239)](https://github.com/athena-framework/athena) - A web framework comprised of reusable, independent components
 
 ### Official Documentation Translations
 
@@ -791,13 +809,13 @@
 
 ### Web Frameworks
 
-*   [runcobo (⭐52)](https://github.com/runcobo/runcobo) - An api framework with simple, intuitive and consistent DSL, using jbuilder to render json
+*   [runcobo (⭐52)](https://github.com/runcobo/runcobo) - Rails-style productivity at compiled speed: typed actions, Jbuilder views, Swagger UI from your code and type-safe SQL via sqlc
 
 ## [May 25 - May 31, 2020](/content/2020/21/README.md)
 
 ### Algorithms and Data structures
 
-*   [blurhash.cr (⭐27)](https://github.com/Sija/blurhash.cr) - [BlurHash (⭐17k)](https://github.com/woltapp/blurhash) implementation
+*   [blurhash.cr (⭐28)](https://github.com/Sija/blurhash.cr) - [BlurHash (⭐17k)](https://github.com/woltapp/blurhash) implementation
 
 ## [May 11 - May 17, 2020](/content/2020/19/README.md)
 
@@ -807,7 +825,7 @@
 
 ### Environment Management
 
-*   [crenv (⭐238)](https://github.com/crenv/crenv) - Crystal version manager
+*   [crenv (⭐237)](https://github.com/crenv/crenv) - Crystal version manager
 
 ### Game Development
 
@@ -855,7 +873,7 @@
 
 ### Third-party APIs
 
-*   [google (⭐28)](https://github.com/PlaceOS/google) - Google API wrapper
+*   [google (⭐29)](https://github.com/PlaceOS/google) - Google API wrapper
 *   [host\_meta (⭐3)](https://github.com/toddsundsted/host_meta) - A Web Host Metadata (<https://tools.ietf.org/html/rfc6415>) client
 *   [office365 (⭐11)](https://github.com/PlaceOS/office365) - Microsoft Graph API wrapper
 *   [web\_finger (⭐9)](https://github.com/toddsundsted/web_finger) - A WebFinger (<https://tools.ietf.org/html/rfc7033>) client
@@ -868,7 +886,7 @@
 
 ### Network Protocols
 
-*   [amqp-client.cr (⭐74)](https://github.com/cloudamqp/amqp-client.cr) - AMQP 0-9.1, a messaging protocol, implemented by eg. RabbitMQ
+*   [amqp-client.cr (⭐75)](https://github.com/cloudamqp/amqp-client.cr) - AMQP 0-9.1, a messaging protocol, implemented by eg. RabbitMQ
 
 ### Web Frameworks
 
@@ -911,7 +929,7 @@
 
 ### Data Formats
 
-*   [JSON::OnSteroids (⭐24)](https://github.com/anykeyh/json_on_steroids) - handle and mutate JSON document easily
+*   [JSON::OnSteroids](https://github.com/anykeyh/json_on_steroids) - handle and mutate JSON document easily
 
 ### Shell plugins
 
@@ -981,7 +999,7 @@
 
 *   [Crystar (⭐47)](https://github.com/naqvis/crystar) - Readers and writers of Tar archive format
 *   [snappy (⭐22)](https://github.com/naqvis/snappy) -  Snappy compression format reader/writer for Crystal
-*   [zstd.cr (⭐45)](https://github.com/didactic-drunk/zstd.cr) - Bindings for [Zstandard (⭐28k)](https://github.com/facebook/zstd) compression library
+*   [zstd.cr (⭐45)](https://github.com/didactic-drunk/zstd.cr) - Bindings for [Zstandard (⭐29k)](https://github.com/facebook/zstd) compression library
 
 ## [Oct 21 - Oct 27, 2019](/content/2019/42/README.md)
 
@@ -1017,7 +1035,7 @@
 
 ### Network Protocols
 
-*   [cr-xmpp (⭐20)](https://github.com/naqvis/cr-xmpp) - XMPP/Jabber Library
+*   [cr-xmpp (⭐21)](https://github.com/naqvis/cr-xmpp) - XMPP/Jabber Library
 *   [Crirc (⭐21)](https://github.com/Meoowww/Crirc) - IRC protocol implementation (Client, Server, Bots)
 
 ## [Sep 16 - Sep 22, 2019](/content/2019/37/README.md)
@@ -1036,7 +1054,7 @@
 
 ### Code Analysis and Metrics
 
-*   [ameba (⭐571)](https://github.com/crystal-ameba/ameba) - A static code analysis tool
+*   [ameba (⭐574)](https://github.com/crystal-ameba/ameba) - A static code analysis tool
 
 ### HTTP
 
@@ -1054,7 +1072,7 @@
 
 ### Testing
 
-*   [vcr (⭐59)](https://github.com/spoved/vcr.cr) - A HTTP capture and replay implementation for crystal
+*   [vcr (⭐60)](https://github.com/spoved/vcr.cr) - A HTTP capture and replay implementation for crystal
 
 ### Third-party APIs
 
@@ -1118,7 +1136,7 @@
 
 ### CLI Utils
 
-*   [tallboy (⭐62)](https://github.com/epoch/tallboy) - Generate ASCII character tables with support for spanning cells over multiple columns
+*   [tallboy](https://github.com/epoch/tallboy) - Generate ASCII character tables with support for spanning cells over multiple columns
 
 ### HTML Builders
 
@@ -1165,7 +1183,7 @@
 ### Data Formats
 
 *   [geoip2.cr (⭐20)](https://github.com/delef/geoip2.cr) - GeoIP2 reader
-*   [maxminddb.cr (⭐27)](https://github.com/delef/maxminddb.cr) - MaxMindDB reader
+*   [maxminddb.cr (⭐28)](https://github.com/delef/maxminddb.cr) - MaxMindDB reader
 
 ## [Feb 04 - Feb 10, 2019](/content/2019/5/README.md)
 
@@ -1193,7 +1211,7 @@
 
 ### Testing
 
-*   [timecop.cr (⭐20)](https://github.com/crystal-community/timecop.cr) - Library for mocking with `Time.now`. Inspired by the [timecop ruby gem (⭐3.4k)](https://github.com/travisjeffery/timecop)
+*   [timecop.cr (⭐21)](https://github.com/crystal-community/timecop.cr) - Library for mocking with `Time.now`. Inspired by the [timecop ruby gem (⭐3.4k)](https://github.com/travisjeffery/timecop)
 
 ## [Oct 29 - Nov 04, 2018](/content/2018/44/README.md)
 
@@ -1259,7 +1277,7 @@
 
 ### Misc
 
-*   [retriable.cr (⭐46)](https://github.com/Sija/retriable.cr) - Simple DSL to retry failed code blocks
+*   [retriable.cr (⭐47)](https://github.com/Sija/retriable.cr) - Simple DSL to retry failed code blocks
 
 ### DevOps
 
@@ -1269,7 +1287,7 @@
 
 ### Algorithms and Data structures
 
-*   [ksuid.cr (⭐17)](https://github.com/Sija/ksuid.cr) - K-Sortable Globally Unique IDs
+*   [ksuid.cr](https://github.com/Sija/ksuid.cr) - K-Sortable Globally Unique IDs
 
 ## [Aug 20 - Aug 26, 2018](/content/2018/34/README.md)
 
@@ -1283,7 +1301,7 @@
 
 ### Processes and Threads
 
-*   [promise (⭐45)](https://github.com/spider-gazelle/promise) - A Promise implementation with type inference
+*   [promise (⭐46)](https://github.com/spider-gazelle/promise) - A Promise implementation with type inference
 
 ### Scheduling
 
@@ -1297,17 +1315,17 @@
 
 ### Configuration
 
-*   [totem (⭐70)](https://github.com/icyleaf/totem) - Load and parse a configuration in JSON, YAML, dotenv formats
+*   [totem (⭐69)](https://github.com/icyleaf/totem) - Load and parse a configuration in JSON, YAML, dotenv formats
 
 ## [Jul 30 - Aug 05, 2018](/content/2018/31/README.md)
 
 ### Network Protocols
 
-*   [crystal-json-socket (⭐14)](https://github.com/foi/crystal-json-socket) - JSON-socket client & server implementation. Inspired by and compatible with [node-json-socket (⭐153)](https://github.com/sebastianseilund/node-json-socket/) and [ruby-json-socket (⭐4)](https://github.com/foi/ruby-json-socket)
+*   [crystal-json-socket (⭐14)](https://github.com/foi/crystal-json-socket) - JSON-socket client & server implementation. Inspired by and compatible with [node-json-socket (⭐154)](https://github.com/sebastianseilund/node-json-socket/) and [ruby-json-socket (⭐4)](https://github.com/foi/ruby-json-socket)
 
 ### Processes and Threads
 
-*   [await\_async (⭐88)](https://github.com/anykeyh/await_async) - Add keywords await & async in Crystal Lang
+*   [await\_async (⭐87)](https://github.com/anykeyh/await_async) - Add keywords await & async in Crystal Lang
 
 ## [Jul 23 - Jul 29, 2018](/content/2018/30/README.md)
 
@@ -1339,7 +1357,7 @@
 
 ### CLI Builders
 
-*   [clicr (⭐32)](https://github.com/j8r/clicr) -  A simple declarative command line interface builder
+*   [clicr (⭐31)](https://github.com/j8r/clicr) -  A simple declarative command line interface builder
 
 ### Converters
 
@@ -1347,7 +1365,7 @@
 
 ### Framework Components
 
-*   [device\_detector (⭐24)](https://github.com/creadone/device_detector) - Shard for detect device by user agent string
+*   [device\_detector](https://github.com/creadone/device_detector) - Shard for detect device by user agent string
 
 ### Unofficial
 
@@ -1404,7 +1422,7 @@
 
 ### Data Formats
 
-*   [crinder (⭐28)](https://github.com/c910335/crinder) - Class based json renderer
+*   [crinder](https://github.com/c910335/crinder) - Class based json renderer
 
 ### HTTP
 
@@ -1520,7 +1538,7 @@
 
 ### HTTP
 
-*   [crest (⭐248)](https://github.com/mamantoha/crest) - Simple HTTP and REST client, inspired by the Ruby's RestClient gem
+*   [crest (⭐250)](https://github.com/mamantoha/crest) - Simple HTTP and REST client, inspired by the Ruby's RestClient gem
 
 ## [Oct 16 - Oct 22, 2017](/content/2017/42/README.md)
 
@@ -1581,28 +1599,28 @@
 
 ### Examples and funny stuff
 
-*   [exercism-crystal (⭐79)](https://github.com/exercism/crystal) - Exercism exercises
+*   [exercism-crystal (⭐78)](https://github.com/exercism/crystal) - Exercism exercises
 
 ### Game Development
 
-*   [CrSFML (⭐356)](https://github.com/oprypin/crsfml) - Bindings to [SFML](https://www.sfml-dev.org/) multimedia/game library
+*   [CrSFML (⭐354)](https://github.com/oprypin/crsfml) - Bindings to [SFML](https://www.sfml-dev.org/) multimedia/game library
 
 ### HTTP
 
-*   [cossack (⭐110)](https://github.com/crystal-community/cossack) - Simple flexible HTTP client
+*   [cossack (⭐109)](https://github.com/crystal-community/cossack) - Simple flexible HTTP client
 
 ### Image processing
 
-*   [stumpy\_png (⭐109)](https://github.com/stumpycr/stumpy_png) - Read and write PNG images
+*   [stumpy\_png (⭐108)](https://github.com/stumpycr/stumpy_png) - Read and write PNG images
 
 ### Network Protocols
 
-*   [jwt (⭐212)](https://github.com/crystal-community/jwt) - Implementation of JWT (JSON Web Token)
+*   [jwt (⭐211)](https://github.com/crystal-community/jwt) - Implementation of JWT (JSON Web Token)
 *   [msgpack-crystal (⭐144)](https://github.com/crystal-community/msgpack-crystal) - MessagePack library
 
 ### Package Management
 
-*   [shards (⭐796)](https://github.com/crystal-lang/shards) - Dependency manager for the Crystal
+*   [shards (⭐797)](https://github.com/crystal-lang/shards) - Dependency manager for the Crystal
 
 ### Web Frameworks
 
@@ -1644,7 +1662,7 @@
 
 ### ORM/ODM Extensions
 
-*   [jennifer.cr (⭐424)](https://github.com/imdrasil/jennifer.cr) - Active Record pattern implementation with flexible query chainable builder and migration system
+*   [jennifer.cr (⭐423)](https://github.com/imdrasil/jennifer.cr) - Active Record pattern implementation with flexible query chainable builder and migration system
 
 ## [Jul 24 - Jul 30, 2017](/content/2017/30/README.md)
 
@@ -1660,7 +1678,7 @@
 
 ### Email
 
-*   [crystal-email (⭐115)](https://github.com/arcage/crystal-email) - Simple e-mail sending library
+*   [crystal-email](https://github.com/arcage/crystal-email) - Simple e-mail sending library
 
 ### Science and Data analysis
 
@@ -1674,7 +1692,7 @@
 
 ### CLI Utils
 
-*   [progress\_bar.cr (⭐17)](https://github.com/TPei/progress_bar.cr) - A simple and customizable progress bar
+*   [progress\_bar.cr](https://github.com/TPei/progress_bar.cr) - A simple and customizable progress bar
 
 ## [May 29 - Jun 04, 2017](/content/2017/22/README.md)
 
@@ -1686,7 +1704,7 @@
 
 ### Framework Components
 
-*   [multi-auth (⭐117)](https://github.com/msa7/multi_auth) - Standardized multi-provider OAuth2 authentication (inspired by omniauth)
+*   [multi-auth (⭐116)](https://github.com/msa7/multi_auth) - Standardized multi-provider OAuth2 authentication (inspired by omniauth)
 
 ### Scheduling
 
@@ -1703,7 +1721,7 @@
 ### C bindings
 
 *   [crt.cr (⭐27)](https://github.com/maiha/crt.cr) - Bindings for libncursesw and crt
-*   [duktape.cr (⭐140)](https://github.com/jessedoyle/duktape.cr) - Bindings for the [Duktape (⭐6.2k)](https://github.com/svaarala/duktape) javascript engine
+*   [duktape.cr (⭐139)](https://github.com/jessedoyle/duktape.cr) - Bindings for the [Duktape (⭐6.2k)](https://github.com/svaarala/duktape) javascript engine
 *   [gphoto2.cr (⭐22)](https://github.com/Sija/gphoto2.cr) - Bindings for the [libgphoto2](http://www.gphoto.org/) library
 *   [icu.cr (⭐14)](https://github.com/olbat/icu.cr) - Bindings for the [ICU](http://site.icu-project.org/) library
 *   [libnotify.cr (⭐26)](https://github.com/splattael/libnotify.cr) - Bindings for Libnotify
@@ -1743,7 +1761,7 @@
 
 ### Misc
 
-*   [crz (⭐94)](https://github.com/dhruvrajvanshi/crz) - Functional programming library
+*   [crz (⭐95)](https://github.com/dhruvrajvanshi/crz) - Functional programming library
 
 ## [Mar 27 - Apr 02, 2017](/content/2017/13/README.md)
 
@@ -1796,7 +1814,7 @@
 
 ### CLI Builders
 
-*   [admiral (⭐144)](https://github.com/jwaldrip/admiral.cr) - A robust DSL for writing command line interfaces
+*   [admiral](https://github.com/jwaldrip/admiral.cr) - A robust DSL for writing command line interfaces
 
 ## [Jan 16 - Jan 22, 2017](/content/2017/3/README.md)
 
@@ -1808,7 +1826,7 @@
 
 ### Third-party APIs
 
-*   [awscr-signer (⭐23)](https://github.com/taylorfinnell/awscr-signer) - Sign HTTP::Request objects and generate presigned post forms
+*   [awscr-signer (⭐24)](https://github.com/taylorfinnell/awscr-signer) - Sign HTTP::Request objects and generate presigned post forms
 
 ## [Dec 12 - Dec 18, 2016](/content/2016/50/README.md)
 
@@ -1856,7 +1874,7 @@
 
 ### Algorithms and Data structures
 
-*   [crystal-linked-list (⭐12)](https://github.com/abvdasker/crystal-linked-list) - Implementation of Linked List
+*   [crystal-linked-list (⭐13)](https://github.com/abvdasker/crystal-linked-list) - Implementation of Linked List
 
 ## [Aug 08 - Aug 14, 2016](/content/2016/32/README.md)
 
@@ -1870,8 +1888,8 @@
 
 ### Template Engine
 
-*   [Kilt (⭐153)](https://github.com/jeromegn/kilt) - Abstraction layer for template engines
-*   [Slang (⭐239)](https://github.com/jeromegn/slang) - Lightweight, terse, templating language inspired by Ruby's Slim
+*   [Kilt (⭐152)](https://github.com/jeromegn/kilt) - Abstraction layer for template engines
+*   [Slang (⭐238)](https://github.com/jeromegn/slang) - Lightweight, terse, templating language inspired by Ruby's Slim
 
 ### Web Frameworks
 
@@ -1887,7 +1905,7 @@
 
 ### Project Generators
 
-*   [fez (⭐52)](https://github.com/jwoertink/fez) - A Kemal application generator
+*   [fez (⭐51)](https://github.com/jwoertink/fez) - A Kemal application generator
 
 ## [Jul 18 - Jul 24, 2016](/content/2016/29/README.md)
 
@@ -1899,7 +1917,7 @@
 
 ### Database Drivers/Clients
 
-*   [crystal-db (⭐315)](https://github.com/crystal-lang/crystal-db) - Common db api
+*   [crystal-db (⭐314)](https://github.com/crystal-lang/crystal-db) - Common db api
 
 ## [Jun 20 - Jun 26, 2016](/content/2016/25/README.md)
 
@@ -1932,7 +1950,7 @@
 
 ### Third-party APIs
 
-*   [aws-signer.cr (⭐13)](https://github.com/beanieboi/aws-signer.cr) - This library signs your HTTP requests using AWS v4
+*   [aws-signer.cr (⭐14)](https://github.com/beanieboi/aws-signer.cr) - This library signs your HTTP requests using AWS v4
 
 ## [May 23 - May 29, 2016](/content/2016/21/README.md)
 
@@ -1946,7 +1964,7 @@
 
 ### Queues and Messaging
 
-*   [sidekiq.cr (⭐779)](https://github.com/mperham/sidekiq.cr) - Simple, efficient job processing
+*   [sidekiq.cr (⭐778)](https://github.com/mperham/sidekiq.cr) - Simple, efficient job processing
 
 ## [May 02 - May 08, 2016](/content/2016/18/README.md)
 
@@ -1954,11 +1972,11 @@
 
 *   [crystalline (⭐130)](https://github.com/jtomschroeder/crystalline) - A collection of containers and algorithms
 *   [multiset.cr (⭐4)](https://github.com/tcrouch/multiset.cr) - Implementation of a multiset
-*   [radix (⭐107)](https://github.com/luislavena/radix) - Radix Tree implementation
+*   [radix (⭐106)](https://github.com/luislavena/radix) - Radix Tree implementation
 
 ### HTTP
 
-*   [http2 (⭐114)](https://github.com/ysbaddaden/http2) - HTTP/2 Protocol Implementation
+*   [http2 (⭐113)](https://github.com/ysbaddaden/http2) - HTTP/2 Protocol Implementation
 
 ### Template Engine
 
@@ -1978,19 +1996,19 @@
 
 ### Implementations/Compilers
 
-*   [crisp (⭐47)](https://github.com/rhysd/Crisp) - Lisp dialect implemented with Crystal
+*   [crisp (⭐46)](https://github.com/rhysd/Crisp) - Lisp dialect implemented with Crystal
 
 ## [Feb 01 - Feb 07, 2016](/content/2016/5/README.md)
 
 ### Misc
 
-*   [aasm.cr (⭐55)](https://github.com/veelenga/aasm.cr) - Easy to use finite state machine for Crystal classes
+*   [aasm.cr (⭐54)](https://github.com/veelenga/aasm.cr) - Easy to use finite state machine for Crystal classes
 
 ## [Jan 18 - Jan 24, 2016](/content/2016/3/README.md)
 
 ### Data Generators
 
-*   [faker (⭐157)](https://github.com/askn/faker) - A library for generating fake data
+*   [faker (⭐156)](https://github.com/askn/faker) - A library for generating fake data
 
 ### Official Documentation Translations
 
@@ -2000,7 +2018,7 @@
 
 ### Database Drivers/Clients
 
-*   [crystal-redis (⭐376)](https://github.com/stefanwille/crystal-redis) - Full featured Redis client
+*   [crystal-redis (⭐375)](https://github.com/stefanwille/crystal-redis) - Full featured Redis client
 
 ### Misc
 
@@ -2014,7 +2032,7 @@
 
 ### Testing
 
-*   [mocks.cr (⭐55)](https://github.com/waterlink/mocks.cr) - Mocking library for Crystal
+*   [mocks.cr (⭐54)](https://github.com/waterlink/mocks.cr) - Mocking library for Crystal
 
 ## [Jul 13 - Jul 19, 2015](/content/2015/28/README.md)
 
@@ -2030,7 +2048,7 @@
 
 ### Database Drivers/Clients
 
-*   [crystal-pg (⭐483)](https://github.com/will/crystal-pg) - A Postgres driver
+*   [crystal-pg (⭐482)](https://github.com/will/crystal-pg) - A Postgres driver
 
 ### HTTP
 
@@ -2038,7 +2056,7 @@
 
 ### Testing
 
-*   [webmock.cr (⭐110)](https://github.com/manastech/webmock.cr) - Library for stubbing `HTTP::Client` requests
+*   [webmock.cr (⭐109)](https://github.com/manastech/webmock.cr) - Library for stubbing `HTTP::Client` requests
 
 ### Third-party APIs
 

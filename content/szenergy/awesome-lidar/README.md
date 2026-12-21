@@ -6,6 +6,15 @@
 
 [ Daily / [Weekly](/content/szenergy/awesome-lidar/week/README.md) / [Overview](/content/szenergy/awesome-lidar/readme/README.md) ]
 
+## [Dec 21, 2026](/content/2026/12/21/README.md)
+
+### Algorithms / Simultaneous localization and mapping SLAM and LIDAR-based odometry and or mapping LOAM
+
+*   [MOLA ![](https://img.shields.io/badge/paper-blue?style=flat-square\&logo=semanticscholar)](https://arxiv.org/pdf/2407.20465) - Modular system for Localization and Mapping, providing LiDAR Odometry (LO), LiDAR-inertial Odometry (LIO), SLAM, localization-only modes, and geo-referencing.
+    *   [GitHub repository ![](https://img.shields.io/badge/github-black?style=flat-square\&logo=github) (⭐1.1k)](https://github.com/MOLAorg/mola) ![](https://img.shields.io/github/stars/MOLAorg/mola?color=yellow\&style=flat-square\&logo=github) ![](https://img.shields.io/badge/ROS-2-34aec5?style=flat-square\&logo=ros)
+    *   [Documentation ![](https://img.shields.io/badge/docs-blue?style=flat-square)](https://docs.mola-slam.org/latest/)
+    *   [YouTube video ![](https://img.shields.io/badge/youtube-red?style=flat-square\&logo=youtube)](https://www.youtube.com/watch?v=sbakEOnsL6Y)
+
 ## [Dec 17, 2026](/content/2026/12/17/README.md)
 
 ### Others / LIDAR-other-sensor calibration
@@ -70,9 +79,6 @@
 *   [FAST-LIO2 ![](https://img.shields.io/badge/paper-blue?style=flat-square\&logo=semanticscholar)](https://arxiv.org/pdf/2010.08196) - Fast LiDAR-Inertial Odometry is a computationally efficient and robust LiDAR-inertial odometry package
     *   [GitHub repository ![](https://img.shields.io/badge/github-black?style=flat-square\&logo=github) (⭐5.5k)](https://github.com/hku-mars/FAST_LIO/tree/ROS2) ![](https://img.shields.io/github/stars/hku-mars/FAST_LIO?color=yellow\&style=flat-square\&logo=github) ![](https://img.shields.io/badge/ROS-2-34aec5?style=flat-square\&logo=ros)
     *   [YouTube video ![](https://img.shields.io/badge/youtube-red?style=flat-square\&logo=youtube)](https://www.youtube.com/watch?v=2XNd7P6Qc2s)
-*   [MOLA ![](https://img.shields.io/badge/paper-blue?style=flat-square\&logo=semanticscholar)](https://ingmec.ual.es/~jlblanco/papers/EMCEI_2024_Aguilar.pdf) - Modular system for Localization and Mapping, providing LiDAR Odometry (LO), LiDAR-inertial Odometry (LIO), SLAM, localization-only modes, and geo-referencing.
-    *   [GitHub repository ![](https://img.shields.io/badge/github-black?style=flat-square\&logo=github) (⭐1.1k)](https://github.com/MOLAorg/mola) ![](https://img.shields.io/github/stars/MOLAorg/mola?color=yellow\&style=flat-square\&logo=github) ![](https://img.shields.io/badge/ROS-2-34aec5?style=flat-square\&logo=ros)
-    *   [YouTube video ![](https://img.shields.io/badge/youtube-red?style=flat-square\&logo=youtube)](https://www.youtube.com/watch?v=sbakEOnsL6Y)
 
 ### Related awesome / LIDAR-other-sensor calibration
 

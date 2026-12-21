@@ -32,6 +32,56 @@ A collective list of free APIs
   Install: [Glama](https://glama.ai/mcp/connectors/com.changedon/changedon) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.changedon)
 
 
+- Name: [ebbr](https://ebbr.dev/en/mcp)
+
+  Description: Search published in-stock VPS availability and monthly prices
+
+  Auth: No
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/dev.ebbr/mcp)
+
+
+- Name: [FilmeeAi](https://filmee.app/developers)
+
+  Description: Turn a story idea into a narrated anime video, or auto-edit a talk video with subtitles and BGM
+
+  Auth: `OAuth`
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/app.filmee/anime-video) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=app.filmee)
+
+
+
+### Anti-Malware
+
+- API: [Scanify](https://scanify.to/developers)
+
+  Description: Checks links for phishing: redirects, domain age, look-alike brands, then allow, review or block
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Books
+
+- API: [Gurbani Soul Hukamnama](https://gurbanisoul.com/en/developers)
+
+  Description: Daily Hukamnama from Sri Harmandir Sahib, Amritsar: verbatim Gurmukhi, cited by Ang
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
 
 ### Business
 
@@ -48,6 +98,17 @@ A collective list of free APIs
 
 
 ### Calendar
+
+- API: [Chronary](https://docs.chronary.ai)
+
+  Description: Per-agent calendars with availability, optional double-booking checks, webhooks and iCal feeds
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
 
 - API: [Hàbil](https://habil-api.mute-bush-e248.workers.dev/docs)
 
@@ -132,6 +193,28 @@ A collective list of free APIs
   CORS: Unknown
 
 
+- API: [GP Digital Web Data](https://rapidapi.com/gpdigitaltools/api/gp-digital-web-data-api-2)
+
+  Description: Jobs from Greenhouse, Lever and Ashby, Shopify products, tech stack and website contacts
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [LinkBunny Placement Checker](https://getlinkbunny.com/docs/placement-checker.md)
+
+  Description: Check if a public page links to a given URL and report anchor text, rel and nofollow
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: No
+
+
 - API: [QuantumRand](https://quantumrand.org/docs)
 
   Description: Random bytes, integers and floats from a quantum random number generator
@@ -143,8 +226,30 @@ A collective list of free APIs
   CORS: No
 
 
+- API: [Shotfly](https://shotfly.dev/docs)
+
+  Description: Website screenshot API: PNG, JPEG, WebP or PDF; failed captures and blank pages are never billed
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
 
 ### Documents & Productivity
+
+- API: [Rentley PDF](https://rentleyai.com/pdf-to-text-api.html)
+
+  Description: PDF to Markdown, text or table rows from a link or file, with OCR for scanned pages
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
 
 - API: [Revecto](https://docs.revecto.dev/docs)
 
@@ -170,6 +275,19 @@ A collective list of free APIs
 
 
 ### Finance
+
+- API: [Agents Unite (⭐1)](https://github.com/rahiakil/agents-unite)
+
+  Description: Daily US equity news and sentiment ledger on git, per-ticker JSONL, keyless JSON API
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+  : 
+
 
 - API: [Contas da Lia](https://contasdalia.com.br/api/)
 
@@ -252,6 +370,28 @@ A collective list of free APIs
 
 ### Health
 
+- API: [EDmedPrices](https://edmedprices.com/assistants)
+
+  Description: US cash prices for erectile dysfunction (ED) medicines at online clinics and pharmacies, each dated
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [Oushodh](https://oushodh.dev/docs)
+
+  Description: Bangladesh medicines: brands, generics, strengths, makers and MRP, checked against the DGDA register
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
 - API: [The Nursing Directory](https://thenursingdirectory.com/api)
 
   Description: US nurse pay by metro and state, travel nurse per diem by ZIP, nursing school costs
@@ -269,6 +409,20 @@ A collective list of free APIs
 - API: [EveryNurseJob](https://everynursejob.com/api-docs/)
 
   Description: Open US nursing and healthcare jobs read from employers' own careers sites, with pay and filters
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Machine Learning
+
+- API: [AI Model Retirement Registry](https://deadlinefix.com/ai-model-retirement#registry-json)
+
+  Description: Shutdown dates and replacements for OpenAI, Anthropic, Gemini and Azure model IDs as one JSON file
 
   Auth: No
 
@@ -305,6 +459,17 @@ A collective list of free APIs
   CORS: Yes
 
 
+- API: [Reference Source](https://referencesource.org/api/)
+
+  Description: Regulatory thresholds, deadlines and end-of-support dates, each with its source URL and quote
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
 - API: [Truvace](https://truvace.com/developers/api)
 
   Description: Sourced records of AI's measured gains and harms, each linked to its study or report, CC BY 4.0
@@ -319,6 +484,20 @@ A collective list of free APIs
 - API: [VPSGrade](https://vpsgrade.com/openapi.json)
 
   Description: VPS plan prices, renewals, 1 to 3 year cost and dated price history back to 2023, with sources
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Personality
+
+- API: [DEEPER Questions](https://game.dientuductho.com/api)
+
+  Description: 250 deep conversation questions in English and Vietnamese, random or filtered by level and topic
 
   Auth: No
 
@@ -368,6 +547,17 @@ A collective list of free APIs
 
 
 ### Social
+
+- API: [Euler Stream](https://www.eulerstream.com/docs)
+
+  Description: TikTok LIVE chat, gifts and viewers in real time over WebSocket, plus user, video and comment data
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
 
 - API: [Zernio](https://docs.zernio.com)
 

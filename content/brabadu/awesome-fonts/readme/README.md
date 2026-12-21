@@ -78,6 +78,7 @@ A curated list of fonts and typography resources.
 *   [Vazirmatn Soft (⭐6)](https://github.com/truthofmatthew/vazirmatn-soft) - A rounded Persian and Arabic typeface based on Vazirmatn, with a variable weight axis
 *   [Vigil (⭐4)](https://github.com/vigilantkeno/vigilfont) - A softened geometric grotesk for body copy, rounded by hierarchy rather than uniformly
 *   [WorkSans (⭐1.7k)](https://github.com/weiweihuanghuang/Work-Sans)
+*   [xkcd-font (⭐1.4k)](https://github.com/ipython/xkcd-font) - Fonts derived from the handwriting of xkcd author Randall Munroe (CC BY-NC 3.0)
 
 ## Emojis
 
@@ -182,7 +183,7 @@ A curated list of fonts and typography resources.
     *   [FiraD2 (⭐5)](https://github.com/partrita/FiraD2) - FiraCode with Hangul glyphs from D2Coding
 *   [Fixedsys Excelsior (⭐1.4k)](https://github.com/kika/fixedsys)
 *   [Hasklig (⭐5.7k)](https://github.com/i-tu/Hasklig)
-*   [Iosevka (⭐23k)](https://github.com/be5invis/Iosevka) - Spatially efficient monospace font family for programming. Built from code.
+*   [Iosevka (⭐24k)](https://github.com/be5invis/Iosevka) - Spatially efficient monospace font family for programming. Built from code.
 *   [JetBrains Maple Mono (⭐2.4k)](https://github.com/SpaceTimee/Fusion-JetBrainsMapleMono) - The free and open-source font fused with JetBrains Mono & Maple Mono
 *   [JetBrains Mono](https://www.jetbrains.com/lp/mono/)
 *   [Lilex (⭐1.8k)](https://github.com/mishamyrt/Lilex) - Modern programming font containing a set of ligatures for common programming multi-character combinations

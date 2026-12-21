@@ -12,6 +12,14 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 
 *   [Bitpont AI](https://www.bitpont.com/ai/) - Look up token addresses and swap pairs by network through hosted MCP, with free discovery within usage limits and fees on supported transactions. `#freemium` `#mcp`
 
+### Education
+
+*   [Lynote AI Study Agent (⭐514)](https://github.com/lynote-ai/ai-study-agent) - A tutor skill with source-grounded study planning, table-driven permissions and scripted behavior checks; own-material generation requires API keys. `#opensource`
+
+### Marketing
+
+*   [Maestro B2B Ad Library](https://maestrogtm.com/b2b-ad-library/) - Lets AI assistants search LinkedIn and Meta ads by advertiser or phrase and compare each ad with its landing page. `#free` `#mcp` `#marketing`
+
 ## [Dec 20, 2026](/content/2026/12/20/README.md)
 
 ### 3D

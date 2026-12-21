@@ -6,6 +6,12 @@ An awesome list that curates the best QGis frameworks, libraries, tools, plugins
 
 [ [Daily](/content/totpero/awesome-qgis/README.md) / Weekly / [Overview](/content/totpero/awesome-qgis/readme/README.md) ]
 
+## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
+
+### Developer Resources / Field and Mobile
+
+*   [GISKnife (⭐0)](https://github.com/reed-soul/gisknife/tree/master/skills/gisknife-qgis) - Headless QGIS 3 and 4 (Qt6) automation skill and local companion CLI for qgis\_process, PyQGIS templates, CRS checks, geometry QA, and factual work reports.
+
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
 ### Plugins / Remote Sensing

@@ -6,6 +6,20 @@ A curated list of AI agent platforms, frameworks, protocols, tools, and resource
 
 [ Daily / [Weekly](/content/Scottcjn/awesome-agents/week/README.md) / [Overview](/content/Scottcjn/awesome-agents/readme/README.md) ]
 
+## [Dec 21, 2026](/content/2026/12/21/README.md)
+
+### MCP Servers and Data Connectors
+
+*   [traxy (⭐0)](https://github.com/traxy-ai/traxy-plugin) - B2B lead and outreach tool with a hosted MCP server (OAuth) and MIT plugin that lets agents find leads, enrich contacts and run LinkedIn and email outbound.
+*   [Maestro B2B Ad Library](https://maestrogtm.com/b2b-ad-library/connect/) - Hosted MCP server that lets agents search LinkedIn and Meta ads by keyword or advertiser and retrieve the copy and landing page for each ad.
+*   [FirstSales MCP](https://developer.firstsales.io/agents/mcp-server) - Hosted read-only MCP server that gives agents the CRM contacts, companies, deals and lists of an authorized FirstSales workspace, with OAuth sign-in; writes go through the FirstSales CLI and API.
+*   [CalculatorLib](https://calculatorlib.com/mcp/docs) - Hosted remote MCP server that lets agents search and run 8,000+ calculators (finance, tax, health, math, dates), convert units across 67 categories and solve math step by step, returning the formula filled in with the inputs used; works without an account.
+
+### Video and Media
+
+*   [60db](https://60db.ai/mcp) - Voice AI platform with text-to-speech (500+ voices, 30 languages), speech-to-text, voice cloning and voice agents, available to agents through a hosted MCP server and a REST API.
+*   [ACE Music MCP (⭐1)](https://github.com/AceDataCloud/ACEMusicMCP) - Lets agents create a song from supplied lyrics, use an owned track for a cover, and retrieve the original job by ID through a metered API.
+
 ## [Dec 20, 2026](/content/2026/12/20/README.md)
 
 ### Frameworks
@@ -15,7 +29,7 @@ A curated list of AI agent platforms, frameworks, protocols, tools, and resource
 ### MCP Servers and Data Connectors
 
 *   [Improvado MCP (⭐0)](https://github.com/tekliner/improvado-mcp) - Hosted MCP server that lets agents query connected advertising, web analytics, and CRM data for cross-channel reporting, with OAuth sign-in.
-*   [ClickHouse Loom (⭐280)](https://github.com/ClickHouse/loom) - Self-hosted MCP server that gives a team's coding agents shared memory linked to code, a code index, document search, decision records and run history.
+*   [ClickHouse Loom (⭐342)](https://github.com/ClickHouse/loom) - Self-hosted MCP server that gives a team's coding agents shared memory linked to code, a code index, document search, decision records and run history.
 *   [TestMu Embody (⭐39)](https://github.com/LambdaTest/embody) - Hosted remote MCP server that leases agents a real iPhone or Android phone, Android emulator, iOS Simulator, macOS VM or Linux desktop to see, tap, type and run commands on.
 *   [JustMCP](https://justmcp.openany.si/) - Free, open directory of MCP servers and agent skills, with its own MCP endpoint and an MCP Registry v0.1-compatible API.
 *   [Offhand MCP](https://offhandapp.com/mcp) - Hosted remote MCP server that lets Muse, ChatGPT (dot), Gemini, Claude and Grok Bot hand each other tasks and work like a team.
@@ -53,7 +67,7 @@ A curated list of AI agent platforms, frameworks, protocols, tools, and resource
 ### MCP Servers and Data Connectors
 
 *   [Global Database (⭐1)](https://github.com/global-database/mcp-server) - Hosted MCP server that gives agents company search, KYB, ownership and filed financials from 400+ official company registries, plus people search and B2B prospecting, with OAuth sign-in and a free account.
-*   [Firecrawl MCP Server (⭐8k)](https://github.com/firecrawl/firecrawl-mcp-server) - MCP server that lets agents search the web, scrape pages into Markdown, crawl sites and interact with pages in a browser.
+*   [Firecrawl MCP Server (⭐8.1k)](https://github.com/firecrawl/firecrawl-mcp-server) - MCP server that lets agents search the web, scrape pages into Markdown, crawl sites and interact with pages in a browser.
 *   [Sprites](https://www.sprites.ai) - AI marketing agent for Google, Meta, LinkedIn, TikTok, Reddit, Microsoft and Apple Ads plus SEO, available as a hosted MCP server where every change is approved by the user first.
 *   [Thred MCP](https://www.npmjs.com/package/thred-mcp) - Stdio MCP server that lets agents read and work with a Thred Ledger: invoices, bills, payments, bank transactions, journal entries and reports.
 *   [SearchApi MCP](https://www.searchapi.io/integrations/mcp) - Official hosted MCP server that gives agents real-time results from Google (web, Maps, Shopping, Flights, Hotels, News, Scholar, Jobs), Bing, YouTube, Amazon and 100+ other search engines as structured JSON, with OAuth sign-in or an `X-MCP-Token` header.
@@ -64,7 +78,7 @@ A curated list of AI agent platforms, frameworks, protocols, tools, and resource
 
 *   [Imagera](https://imagera.ai) - Studio that runs many AI image and video models side by side; agents can call it through a remote MCP server (OAuth). Paid.
 *   [Vidmoat](https://www.vidmoat.com) - Hosted AI video editor where agents edit existing footage on a real timeline through a remote MCP server and a REST API, alongside the web editor and a Telegram bot.
-*   [motion-skills (⭐2.7k)](https://github.com/iart-ai/motion-skills) - Open-source agent skills (MIT) that teach coding agents such as Claude Code and Codex to make motion graphics and video with code.
+*   [motion-skills (⭐3.5k)](https://github.com/iart-ai/motion-skills) - Open-source agent skills (MIT) that teach coding agents such as Claude Code and Codex to make motion graphics and video with code.
 
 ### Social and Community
 
@@ -80,7 +94,7 @@ A curated list of AI agent platforms, frameworks, protocols, tools, and resource
 
 *   [LazyMind (⭐1.1k)](https://github.com/LazyAGI/LazyMind) - Open-source AI Skill Runtime that turns reusable knowledge, tools, and skills into observable, reviewable, and recoverable workflows with editable artifacts.
 *   [Jev Social (⭐248)](https://github.com/socai-io/jev-social) - Local-first social research agent using typed Jev routing and the socai CLI to search Instagram, TikTok, and LinkedIn in a signed-in browser, stream source-linked posts and media, and produce reviewable reports.
-*   [Superagent (⭐40)](https://github.com/pungme/superagent-desktop) - Open-source macOS desktop app giving Claude Code and Codex a real browser to drive, an iOS Simulator to install and screenshot apps in, and a phone companion app for remote monitoring.
+*   [Superagent (⭐41)](https://github.com/pungme/superagent-desktop) - Open-source macOS desktop app giving Claude Code and Codex a real browser to drive, an iOS Simulator to install and screenshot apps in, and a phone companion app for remote monitoring.
 *   [Mobile SSH](https://mobile-ssh.github.io) - Android and iOS SSH client that runs terminal coding agents (Claude Code, Codex) on remote machines, with a multi-server tmux session manager and phone alerts when an agent is waiting on input.
 *   [Orbi (⭐270)](https://github.com/orbi-build/orbi) - Self-hosted coding agent runner that takes a labelled GitHub Issue to a pull request, gates the merge on a separate review session, and publishes the tagged release.
 *   [aiFetchly](https://www.aifetchly.com) - Open-source desktop AI agent for business automation: lead generation, knowledge library RAG, outreach, and scheduled workflows.
@@ -270,7 +284,7 @@ A curated list of AI agent platforms, frameworks, protocols, tools, and resource
 
 ### Monitoring and Observability
 
-*   [agenttrace (⭐159)](https://github.com/luoyuctl/agenttrace) - TUI for monitoring AI coding agent sessions, with token, cost, latency, tool-failure, anomaly, diff, and CI gate views across Claude Code, Codex CLI, Gemini CLI, Aider, and Cursor exports.
+*   [agenttrace (⭐162)](https://github.com/luoyuctl/agenttrace) - TUI for monitoring AI coding agent sessions, with token, cost, latency, tool-failure, anomaly, diff, and CI gate views across Claude Code, Codex CLI, Gemini CLI, Aider, and Cursor exports.
 *   [BrowserTrace (⭐6)](https://github.com/aaronlab/browsertrace) - Local-first trace viewer for debugging failed AI browser-agent and computer-use runs with screenshots, URLs, actions, model output, status, and redacted shareable exports.
 
 ## [May 01, 2026](/content/2026/05/01/README.md)

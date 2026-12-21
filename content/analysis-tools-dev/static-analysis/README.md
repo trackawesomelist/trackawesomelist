@@ -6,6 +6,16 @@
 
 [ Daily / [Weekly](/content/analysis-tools-dev/static-analysis/week/README.md) / [Overview](/content/analysis-tools-dev/static-analysis/readme/README.md) ]
 
+## [Dec 21, 2026](/content/2026/12/21/README.md)
+
+### Programming Languages / [Other](#other-1)
+
+*   **CodeDepends** :warning: — Static Code Analysis for R.
+
+### Other / [Other](#other-1)
+
+*   [qark (⭐3.4k)](https://github.com/linkedin/qark) — Tool to look for several security related Android application vulnerabilities.
+
 ## [Dec 16, 2026](/content/2026/12/16/README.md)
 
 ### Multiple languages / [Other](#other-1)
@@ -89,7 +99,7 @@
 
 ### More collections / [Other](#other-1)
 
-*   [Dev Quality Gates (⭐423)](https://github.com/mokevnin/dev-quality-gates) — An opinionated list of quality gates for a dozen languages, CI, infrastructure and git workflows, with one recommended tool per job and its limits
+*   [Dev Quality Gates (⭐448)](https://github.com/mokevnin/dev-quality-gates) — An opinionated list of quality gates for a dozen languages, CI, infrastructure and git workflows, with one recommended tool per job and its limits
 
 ## [Nov 13, 2026](/content/2026/11/13/README.md)
 
@@ -160,7 +170,7 @@
 
 ### Other / [Other](#other-1)
 
-*   [GitStats (⭐100)](https://github.com/shenxianpeng/gitstats) — Generates a static HTML report from a Git repository's history: activity, authors, code ownership, hotspots and bus factor, file churn, tags and lines of code over time. It also counts the commits that name an AI coding assistant (agent accounts, Co-authored-by and Assisted-by lines). Works on any Git repository with only git and Python, writes JSON, compares several repositories, and runs as a GitHub Action.
+*   [GitStats (⭐102)](https://github.com/shenxianpeng/gitstats) — Generates a static HTML report from a Git repository's history: activity, authors, code ownership, hotspots and bus factor, file churn, tags and lines of code over time. It also counts the commits that name an AI coding assistant (agent accounts, Co-authored-by and Assisted-by lines). Works on any Git repository with only git and Python, writes JSON, compares several repositories, and runs as a GitHub Action.
 
 ## [Oct 15, 2026](/content/2026/10/15/README.md)
 
@@ -293,7 +303,6 @@
 *   **VMware chap** :warning: — chap analyzes un-instrumented ELF core files for leaks, memory growth, and corruption.  It is sufficiently reliable that it can be used in automation to catch leaks before  they are committed. As an interactive tool, it helps explain memory growth,  can identify some forms of corruption, and supplements a debugger  by giving the status of various memory locations.
 *   **Specificity Graph** :warning: — CSS Specificity Graph Generator.
 *   **Puppet Lint** :warning: — Check that your Puppet manifests conform to the style guide.
-*   **qark** :warning: — Tool to look for several security related Android application vulnerabilities.
 *   **promval** :warning: — PromQL validator written in Python. It can be used to validate that PromQL expressions are written as expected.
 *   **solium** :warning: — Solium is a linter to identify and fix style and security issues in Solidity smart contracts.
 *   **Vetur** :warning: — Vue tooling for VS Code, powered by vls (vue language server). Vetur has support for formatting embedded HTML, CSS, SCSS, JS, TypeScript, and more. Vetur only has a "whole document formatter" and cannot format arbitrary ranges.
@@ -562,12 +571,6 @@
 ### Multiple languages / [Other](#other-1)
 
 *   [Code Pathfinder](https://codepathfinder.dev) — Opensource Static Code Analysis for security teams with Inter file dataflow  taint analysis. Built for finding vulnerabilities, advanced structural search,  derive insights and supports MCP server.
-
-## [Dec 23, 2025](/content/2025/12/23/README.md)
-
-### Programming Languages / [Other](#other-1)
-
-*   [CodeDepends (⭐94)](https://github.com/duncantl/CodeDepends) — Static Code Analysis for R.
 
 ## [Dec 19, 2025](/content/2025/12/19/README.md)
 

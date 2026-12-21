@@ -12,6 +12,10 @@ A curated list of awesome Machine Learning frameworks, libraries and software.
 
 *   [react-native-learnkit (⭐3)](https://github.com/benjaminharringtonrose/react-native-learnkit) - Run fitted scikit-learn pipelines and XGBoost, LightGBM and CatBoost models in React Native apps and on the web, on the device, with the same outputs as Python.
 
+### Python / General-Purpose Machine Learning
+
+*   [splytters (⭐3)](https://github.com/gxlarson/splytters) - Python library for embedding-based adversarial, overlap, and distribution-balanced train/test splits (31 splitters and 50 difficulty sorters) with a scikit-learn-compatible API for text, image, audio, and tabular data. Interactive demo at [splytters.com](https://splytters.com) and paper at [arXiv:2611.40376](https://arxiv.org/abs/2611.40376).
+
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
 ### Python / Natural Language Processing
@@ -2737,7 +2741,7 @@ A curated list of awesome Machine Learning frameworks, libraries and software.
 
 ### Go / General-Purpose Machine Learning
 
-*   [gobrain (⭐569)](https://github.com/goml/gobrain) - Neural Networks written in Go.
+*   [gobrain (⭐568)](https://github.com/goml/gobrain) - Neural Networks written in Go.
 
 ### Java / General-Purpose Machine Learning
 

@@ -2,9 +2,23 @@
 
 A curated list of tools and resources for Amazon sellers.
 
-[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/ScaleLeap/awesome-amazon-seller/week/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 ScaleLeap/awesome-amazon-seller](https://github.com/ScaleLeap/awesome-amazon-seller) · ⭐ 471 · 🏷️ Miscellaneous
+[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/ScaleLeap/awesome-amazon-seller/week/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 ScaleLeap/awesome-amazon-seller](https://github.com/ScaleLeap/awesome-amazon-seller) · ⭐ 482 · 🏷️ Miscellaneous
 
 [ [Daily](/content/ScaleLeap/awesome-amazon-seller/README.md) / Weekly / [Overview](/content/ScaleLeap/awesome-amazon-seller/readme/README.md) ]
+
+## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
+
+### Software and Tools
+
+*   [Amazon Review Research MCP (⭐4)](https://github.com/siopenany/just-mcps/tree/main/packages/amazon-review-research-mcp) - Apache-2.0 MCP server that lets AI agents such as Claude and Cursor read Amazon product details by ASIN and sample filtered or top reviews for competitor and voice-of-customer research. Data calls are pay-per-call with an OpenAny key.
+*   [FBA Calculator UAE and KSA](https://www.fbacalculatoruae.com/calculator) - FBA profit calculator for Amazon.ae and Amazon.sa, in AED and SAR. Shows the referral and fulfillment fees, net profit, margin and ROI after product, shipping and ad costs. Free, no sign-up.
+*   [Fold Bury FBA Packaging Checker](https://foldbury.com/tools/fba-packaging-checker) - Finds the FBA size tier and shipping weight from the packaged size and weight, and lists the packaging and prep rules that apply. Free, no sign-up.
+*   [Groke Digital Amazon ACoS Calculator](https://grokedigital.com/tools/amazon-acos-calculator/) - Calculates ACoS, ROAS, TACoS and break-even ACoS from ad spend and ad sales, with optional total sales, price and unit cost. Free, no sign-up.
+*   [ScrapingRabbit Amazon Keyword Tool](https://scrapingrabbit.com/free-tools/amazon-keyword-tool) - Shows the suggestions of the Amazon search box for a seed phrase, for listing keywords, ad terms and product ideas. Free in the browser, and also available as a JSON API.
+*   [SellVivid FBA Calculator](https://sellvivid.com/tools/fba-calculator) - Calculates 2026 Amazon FBA fulfillment, referral, and storage fees, net profit, and margin across size tiers in the browser. Free, no sign-up.
+*   [VAT GPT](https://vatgpt.de/en) - Imports Amazon and eBay transaction reports and calculates the German VAT return and the EU OSS return. The paid plan files them through ELSTER and the BZSt. Free plan.
+*   [WisePPC Amazon Keyword Generator](https://wiseppc.com/free-tools/amazon-keyword-generator/) - Free keyword ideas for a product term in 16 Amazon countries, each marked as a direct match or a related term. Filters for brand names and plural or word-order variants, copy and CSV export. 25 searches a day with no sign-up.
+*   [Zupricer](https://zupricer.com/) - Amazon repricer that changes prices through the SP-API when offers change, with rules for the Buy Box owner, fulfillment method and seller rating, and minimum and maximum prices. 14-day free trial.
 
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
@@ -38,7 +52,7 @@ A curated list of tools and resources for Amazon sellers.
 
 ### Software and Tools
 
-*   [Amazon PPC Advanced Skills (⭐16)](https://github.com/nospicyplease/amazon-ppc-advanced-skills) - MIT-licensed agent skills (Claude, Codex) that diagnose Amazon Ads performance drops, find growth opportunities and plan search-term harvesting from exported reports. No account changes without human approval.
+*   [Amazon PPC Advanced Skills (⭐20)](https://github.com/nospicyplease/amazon-ppc-advanced-skills) - MIT-licensed agent skills (Claude, Codex) that diagnose Amazon Ads performance drops, find growth opportunities and plan search-term harvesting from exported reports. No account changes without human approval.
 *   [amazon-error-compliance-skills (⭐0)](https://github.com/inchTodd/amazon-error-compliance-skills) - MIT-licensed agent skills (Claude, Cursor) that pre-check deal and Prime Exclusive Discount prices, explain coupon errors and triage listing upload error codes from numbers the seller types in. Runs locally and asks for no Seller Central or SP-API credentials.
 *   [Asin](https://www.asin.dev/) - Tracks Amazon prices and offers in 11 marketplaces with a scheduled watchlist, full price history and price drop, back in stock and target price alerts, plus a REST API and an MCP server. Free plan available. [MCP server (⭐0)](https://github.com/asindotdev/asin-mcp)
 *   [EconoFlip](https://econoflip.com) - Free Chrome extension that shows the Buy Box price, FBA and referral fees, sales tax and estimated net profit of each product while you browse a supported store's website in Canada or the US.
@@ -63,7 +77,7 @@ A curated list of tools and resources for Amazon sellers.
 
 ### Product Research and Pre-Launch
 
-*   [okdata](https://okdata.online/) - REST API and MCP server for Amazon product search, details, reviews and Best Sellers in 22 Amazon stores, plus 1688, Taobao and AliExpress listings, suppliers and buyer reviews. Pay per call. [GitHub (⭐1)](https://github.com/okdataapi/okdata)
+*   [okdata](https://okdata.online/) - REST API and MCP server for Amazon product search, details, reviews and Best Sellers in 22 Amazon stores, plus 1688, Taobao and AliExpress listings, suppliers and buyer reviews. Pay per call. [GitHub (⭐2)](https://github.com/okdataapi/okdata)
 
 ## [Nov 02 - Nov 08, 2026](/content/2026/44/README.md)
 

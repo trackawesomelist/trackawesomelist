@@ -1,18 +1,489 @@
 # Awesome List Updates on Dec 28 - Jan 03, 2026
 
-17 awesome lists updated this week.
+42 awesome lists updated this week.
 
 [🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/week/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung)
 
 
 
-## [1. Collective Ai Tools](/content/Hyraze/collective-ai-tools/week/README.md)
+## [1. Awesome Agents](/content/Scottcjn/awesome-agents/week/README.md)
+
+### MCP Servers and Data Connectors
+
+*   [traxy (⭐0)](https://github.com/traxy-ai/traxy-plugin) - B2B lead and outreach tool with a hosted MCP server (OAuth) and MIT plugin that lets agents find leads, enrich contacts and run LinkedIn and email outbound.
+*   [Maestro B2B Ad Library](https://maestrogtm.com/b2b-ad-library/connect/) - Hosted MCP server that lets agents search LinkedIn and Meta ads by keyword or advertiser and retrieve the copy and landing page for each ad.
+*   [FirstSales MCP](https://developer.firstsales.io/agents/mcp-server) - Hosted read-only MCP server that gives agents the CRM contacts, companies, deals and lists of an authorized FirstSales workspace, with OAuth sign-in; writes go through the FirstSales CLI and API.
+*   [CalculatorLib](https://calculatorlib.com/mcp/docs) - Hosted remote MCP server that lets agents search and run 8,000+ calculators (finance, tax, health, math, dates), convert units across 67 categories and solve math step by step, returning the formula filled in with the inputs used; works without an account.
+
+### Video and Media
+
+*   [60db](https://60db.ai/mcp) - Voice AI platform with text-to-speech (500+ voices, 30 languages), speech-to-text, voice cloning and voice agents, available to agents through a hosted MCP server and a REST API.
+*   [ACE Music MCP (⭐1)](https://github.com/AceDataCloud/ACEMusicMCP) - Lets agents create a song from supplied lyrics, use an owned track for a cover, and retrieve the original job by ID through a metered API.
+
+## [2. Awesome Mac](/content/abordage/awesome-mac/week/README.md)
+
+### 🌱 50 rising
+
+*   Notch utility with an ultra-low memory footprint for media and files [heyimteee/glance (⭐0)](https://github.com/heyimteee/glance) ☆`0`
+*   Native macOS minimalist markdown editor [yuraist/just-md (⭐12)](https://github.com/yuraist/just-md) ☆`12`
+*   Runs Apache, PHP, MySQL, SSL and .test domains for local sites [nks-hub/webdev-console (⭐3)](https://github.com/nks-hub/webdev-console) ☆`4`
+*   Plays a mechanical keyboard sound as you type and click [yestoall/tics (⭐9)](https://github.com/yestoall/tics) ☆`9`
+*   Snips an area or latest screenshot in SnapApp [founden-bot/snapapp-alfred (⭐0)](https://github.com/founden-bot/snapapp-alfred) ☆`0`
+*   Sync a Mac Photos library to a server you run [moontechs/files-nest (⭐5)](https://github.com/moontechs/files-nest) ☆`5`
+
+## [3. Awesome Qgis](/content/totpero/awesome-qgis/week/README.md)
+
+### Developer Resources / Field and Mobile
+
+*   [GISKnife (⭐0)](https://github.com/reed-soul/gisknife/tree/master/skills/gisknife-qgis) - Headless QGIS 3 and 4 (Qt6) automation skill and local companion CLI for qgis\_process, PyQGIS templates, CRS checks, geometry QA, and factual work reports.
+
+## [4. Awesome Testing](/content/TheJambo/awesome-testing/week/README.md)
+
+### Software / AI & LLM Testing
+
+*   [MySpec](https://myspec.dev/) - Spec-driven development workspace (free tier available) that runs an architect Q\&A to uncover edge cases and generate a 4-file spec contract (constitution, requirements, solution, tasks) with in-context reviews, human sign-off, and MCP sync for Cursor, Claude Code, and Antigravity.
+
+## [5. Awesome Crystal](/content/veelenga/awesome-crystal/week/README.md)
+
+### C bindings
+
+*   [serialport.cr (⭐14)](https://github.com/Sija/serialport.cr) - Bindings for [libserialport](https://github.com/sigrokproject/libserialport) library
+
+### ORM/ODM Extensions
+
+*   [cql (⭐24)](https://github.com/azutoolkit/cql) - Type-safe SQL query builder and ORM toolkit
+
+### Web Frameworks
+
+*   [azu (⭐24)](https://github.com/azutoolkit/azu) - Web framework where each endpoint declares typed request and response contracts, with generated OpenAPI and server-rendered live components
+
+### DevOps
+
+*   [crystalreleaser (⭐2)](https://github.com/jbox-web/crystalreleaser) - GoReleaser-style release automation: multi-platform builds, archives, checksums, changelog, GitHub release, .deb/.rpm packages and Homebrew formula
+
+## [6. Awesome Go](/content/avelino/awesome-go/week/README.md)
+
+### Data Integration Frameworks
+
+*   [CloudQuery (⭐6.6k)](https://github.com/cloudquery/cloudquery) - A high-performance ELT data integration framework with pluggable architecture.
+
+### Trees
+
+*   [hashsplit (⭐33)](https://github.com/bobg/hashsplit) - Split byte streams into chunks, and arrange chunks into trees, with boundaries determined by content, not position.
+
+### NoSQL Database Drivers
+
+*   [rueidis (⭐3k)](https://github.com/rueian/rueidis) - Fast Redis RESP3 client with auto pipelining and server-assisted client side caching.
+
+### Dependency Injection
+
+*   [boot-go (⭐36)](https://github.com/boot-go/boot) - Component-based development with dependency injection using reflections for Go developers.
+
+### Testing Frameworks
+
+*   [go-snaps (⭐272)](https://github.com/gkampitakis/go-snaps) - Jest-like snapshot testing in Golang.
+
+### Other Software / Libraries for creating HTTP middlewares
+
+*   [adOmnia (⭐58)](https://github.com/Andrea-Cavallo/adOmnia) - Local-first desktop application with an API client, mock server, load testing, database and Kafka clients, and a Go IDE with debugging.
+
+## [7. Awesome Python Typing](/content/typeddjango/awesome-python-typing/week/README.md)
+
+### Tools / Working with types
+
+*   [crosshair (⭐1.4k)](https://github.com/pschanely/crosshair) - An analysis tool for Python that blurs the line between testing and type systems.
+
+## [8. Awesome Amazon Seller](/content/ScaleLeap/awesome-amazon-seller/week/README.md)
+
+### Software and Tools
+
+*   [Amazon Review Research MCP (⭐4)](https://github.com/siopenany/just-mcps/tree/main/packages/amazon-review-research-mcp) - Apache-2.0 MCP server that lets AI agents such as Claude and Cursor read Amazon product details by ASIN and sample filtered or top reviews for competitor and voice-of-customer research. Data calls are pay-per-call with an OpenAny key.
+*   [FBA Calculator UAE and KSA](https://www.fbacalculatoruae.com/calculator) - FBA profit calculator for Amazon.ae and Amazon.sa, in AED and SAR. Shows the referral and fulfillment fees, net profit, margin and ROI after product, shipping and ad costs. Free, no sign-up.
+*   [Fold Bury FBA Packaging Checker](https://foldbury.com/tools/fba-packaging-checker) - Finds the FBA size tier and shipping weight from the packaged size and weight, and lists the packaging and prep rules that apply. Free, no sign-up.
+*   [Groke Digital Amazon ACoS Calculator](https://grokedigital.com/tools/amazon-acos-calculator/) - Calculates ACoS, ROAS, TACoS and break-even ACoS from ad spend and ad sales, with optional total sales, price and unit cost. Free, no sign-up.
+*   [ScrapingRabbit Amazon Keyword Tool](https://scrapingrabbit.com/free-tools/amazon-keyword-tool) - Shows the suggestions of the Amazon search box for a seed phrase, for listing keywords, ad terms and product ideas. Free in the browser, and also available as a JSON API.
+*   [SellVivid FBA Calculator](https://sellvivid.com/tools/fba-calculator) - Calculates 2026 Amazon FBA fulfillment, referral, and storage fees, net profit, and margin across size tiers in the browser. Free, no sign-up.
+*   [VAT GPT](https://vatgpt.de/en) - Imports Amazon and eBay transaction reports and calculates the German VAT return and the EU OSS return. The paid plan files them through ELSTER and the BZSt. Free plan.
+*   [WisePPC Amazon Keyword Generator](https://wiseppc.com/free-tools/amazon-keyword-generator/) - Free keyword ideas for a product term in 16 Amazon countries, each marked as a direct match or a related term. Filters for brand names and plural or word-order variants, copy and CSV export. 25 searches a day with no sign-up.
+*   [Zupricer](https://zupricer.com/) - Amazon repricer that changes prices through the SP-API when offers change, with rules for the Buy Box owner, fulfillment method and seller rating, and minimum and maximum prices. 14-day free trial.
+
+## [9. Urban and Regional Planning Resources](/content/APA-Technology-Division/urban-and-regional-planning-resources/week/README.md)
+
+### Vendor Data Resources / Demographic
+
+*   [Invokely](https://invokely.ai) - Source-cited official statistics for U.S. states and counties, EU regions, Spanish municipalities and every country, queried by AI agents over MCP or through a REST API, with a free tier.
+
+### Platforms and Software Resources / Urban Design Tools and Platforms
+
+*   [MapToNap](https://maptonap.com/) - Browser tool that turns an address into site analysis diagrams (figure-ground, land use, street network, sun path, wind, noise, topography) and a 3D site model for Rhino, OBJ or GLB, computed from OpenStreetMap and open climate and elevation data. License: Proprietary (four analyses free). Geographic Coverage: Global.
+
+## [10. Awesome Rest](/content/marmelab/awesome-rest/week/README.md)
+
+### Querying / Symfony2
+
+*   [Bruno (⭐49k)](https://github.com/usebruno/bruno) - Open-source IDE for exploring and testing APIs, storing collections as plain-text files in Git.
+
+## [11. Awesome Fonts](/content/brabadu/awesome-fonts/week/README.md)
+
+### Free fonts / Fonts
+
+*   [xkcd-font (⭐1.4k)](https://github.com/ipython/xkcd-font) - Fonts derived from the handwriting of xkcd author Randall Munroe (CC BY-NC 3.0)
+
+## [12. Awesome Lidar](/content/szenergy/awesome-lidar/week/README.md)
+
+### Algorithms / Simultaneous localization and mapping SLAM and LIDAR-based odometry and or mapping LOAM
+
+*   [MOLA ![](https://img.shields.io/badge/paper-blue?style=flat-square\&logo=semanticscholar)](https://arxiv.org/pdf/2407.20465) - Modular system for Localization and Mapping, providing LiDAR Odometry (LO), LiDAR-inertial Odometry (LIO), SLAM, localization-only modes, and geo-referencing.
+    *   [GitHub repository ![](https://img.shields.io/badge/github-black?style=flat-square\&logo=github) (⭐1.1k)](https://github.com/MOLAorg/mola) ![](https://img.shields.io/github/stars/MOLAorg/mola?color=yellow\&style=flat-square\&logo=github) ![](https://img.shields.io/badge/ROS-2-34aec5?style=flat-square\&logo=ros)
+    *   [Documentation ![](https://img.shields.io/badge/docs-blue?style=flat-square)](https://docs.mola-slam.org/latest/)
+    *   [YouTube video ![](https://img.shields.io/badge/youtube-red?style=flat-square\&logo=youtube)](https://www.youtube.com/watch?v=sbakEOnsL6Y)
+
+## [13. Awesome Electronics](/content/kitspace/awesome-electronics/week/README.md)
+
+### Learning / Courses
+
+*   [NPTEL](https://nptel.ac.in/courses) - Has all free engineering courses including electronics, electrical and communcation engineering.
+
+### Simulators / Verilog HDL Simulators
+
+*   [Icarus Verilog](https://steveicarus.github.io/iverilog/) - Free, open source verilog interpreter. Test benches are in behavioral verilog. Simulation is 4-state, and event-based.
+
+## [14. Awesome Iot](/content/HQarroum/awesome-iot/week/README.md)
+
+### Hardware
+
+*   [Onion Ring (⭐57)](https://github.com/oniondas/Onion-Ring) - Open source smart ring design with hardware, firmware and a web app, verified in simulation.
+
+## [15. Awesome Flame](/content/flame-engine/awesome-flame/week/README.md)
+
+### App Releases / Strategy
+
+*   Night Colony: Survival Builder - [Android](https://play.google.com/store/apps/details?id=com.game.nightcolony), [iOS](https://apps.apple.com/app/id6817696553) - A survival colony builder: build your village by day and defend it from forest creatures at night with towers, soldiers and fires. By [Ufuk Sahin](https://github.com/ufukhawk).
+
+## [16. Awesome PICO 8](/content/pico-8/awesome-PICO-8/week/README.md)
+
+### Contents / Clones
+
+*   [WASM-4](https://wasm4.org/) - Low-level fantasy game console powered by WebAssembly.
+
+## [17. Awesome Web Performance Budget](/content/pajaydev/awesome-web-performance-budget/week/README.md)
+
+### Learn / Articles
+
+*   [How to improve the Core Web Vitals of a front-end app](https://vuetelemetry.com/articles/improve-core-web-vitals) - What LCP, INP and CLS measure and concrete fixes to stay inside a budget, SPA included.
+
+## [18. Awesome Neovim](/content/rockerBOO/awesome-neovim/week/README.md)
+
+### Editing Support / Scrollbar
+
+*   [neur1n/mcursor.nvim (⭐1)](https://github.com/neur1n/mcursor.nvim) - Extend native multicursor editing with commands to mark or skip search matches.
+
+## [19. Static Analysis](/content/analysis-tools-dev/static-analysis/week/README.md)
+
+### Programming Languages / [Other](#other-1)
+
+*   **CodeDepends** :warning: — Static Code Analysis for R.
+
+### Other / [Other](#other-1)
+
+*   [qark (⭐3.4k)](https://github.com/linkedin/qark) — Tool to look for several security related Android application vulnerabilities.
+
+## [20. Awesome Datascience](/content/academic/awesome-datascience/week/README.md)
+
+### Tutorials
+
+*   [The Data Science Journey (⭐14)](https://github.com/Kanakbaghel/The_Data_Science_Journey) - An open-source learning hub with structured notes, cheat sheets, and curated tutorials covering Python, SQL, Machine Learning algorithms, NLP, Business Analytics, and GenAI.
+
+## [21. Awesome Design Patterns](/content/DovAmir/awesome-design-patterns/week/README.md)
+
+### Agent Design Patterns
+
+*   ⭐ [Building Effective Agents](https://www.anthropic.com/engineering/building-effective-agents) - Anthropic's guide to composable workflow and agent patterns, with advice on when not to use agents. `guide` `2024`
+*   [A Practical Guide to Building Agents](https://cdn.openai.com/business-guides-and-resources/a-practical-guide-to-building-agents.pdf) - OpenAI's guide to agent foundations, orchestration patterns and guardrail types. `guide` `2025`
+*   [Agentic AI Patterns and Workflows on AWS](https://docs.aws.amazon.com/prescriptive-guidance/latest/agentic-ai-patterns/introduction.html) - Catalog of agent patterns and LLM workflows, mapped onto classic event-driven patterns. `catalog` `living`
+*   [Agent Design Pattern Catalogue](https://arxiv.org/abs/2405.10467) - Academic catalogue of 18 architectural patterns for foundation-model agents, with forces, trade-offs and a decision model. `paper` `2024`
+*   [Awesome Agentic Patterns (⭐5.1k)](https://github.com/nibzard/awesome-agentic-patterns) - Open catalog of about 200 production agent patterns, each with problem, solution, trade-offs and references. `catalog` `living`
+*   [Agentic Design Patterns](https://www.deeplearning.ai/the-batch/how-agents-can-improve-llm-performance/) - Andrew Ng's series on reflection, tool use, planning and multi-agent collaboration. `guide` `2024`
+*   [Agents](https://huyenchip.com/2025/01/07/agents.html) - Chip Huyen's chapter on tools, planning, reflection and agent failure modes. `guide` `2025`
+*   [12-Factor Agents (⭐28k)](https://github.com/humanlayer/12-factor-agents) - Twelve engineering principles for production-grade LLM agents. `guide` `2025`
+
+### Multi-Agent Orchestration
+
+*   [Multi-Agent Coordination Patterns](https://claude.com/blog/multi-agent-coordination-patterns) - Anthropic's five coordination patterns, each with where it works, where it struggles and how to move between them. `catalog` `2026`
+*   ⭐ [Choose a Design Pattern for Your Agentic AI System](https://docs.cloud.google.com/architecture/choose-design-pattern-agentic-ai-system) - Google Cloud decision guide comparing single-agent and multi-agent patterns. `guide` `living`
+*   [Multi-Agent Patterns](https://docs.langchain.com/oss/python/langchain/multi-agent) - LangChain comparison of subagent, handoff, skill and router architectures, with performance trade-offs. `guide` `living`
+*   [Multi-Agent Workflow Patterns](https://adk.dev/workflows/patterns/) - Google Agent Development Kit catalog of multi-agent patterns with code. `catalog` `living`
+*   [Four Design Patterns for Event-Driven, Multi-Agent Systems](https://www.confluent.io/blog/event-driven-multi-agent-systems/) - Orchestrator-worker, hierarchical, blackboard and market-based patterns mapped onto event streaming. `guide` `2025`
+*   [Multi-Agents: What's Actually Working](https://cognition.com/blog/multi-agents-working) - Cognition's account of which multi-agent setups hold up in production and which do not. `guide` `2026`
+*   [Multi-Agent Collaboration Mechanisms: A Survey of LLMs](https://arxiv.org/abs/2501.06322) - Survey classifying multi-agent collaboration by type, structure, strategy and coordination protocol. `paper` `2025`
+
+### Agent Protocols & Tool Design
+
+*   [Writing Effective Tools for Agents](https://www.anthropic.com/engineering/writing-tools-for-agents) - Anthropic's principles for designing, evaluating and refining tools that agents call. `guide` `2025`
+*   ⭐ [MCP Architecture Overview](https://modelcontextprotocol.io/docs/learn/architecture) - Official explanation of the Model Context Protocol's host, client and server model, primitives and message patterns. `spec` `living`
+*   [MCP Client Best Practices](https://modelcontextprotocol.io/docs/develop/clients/client-best-practices) - Official patterns for progressive tool discovery and programmatic tool calling across many servers. `guide` `living`
+*   [Block's Playbook for Designing MCP Servers](https://engineering.block.xyz/blog/blocks-playbook-for-designing-mcp-servers) - Design practices from building more than 60 MCP servers at Block. `guide` `2025`
+*   [A2A Protocol Documentation](https://a2a-protocol.org/latest/topics/key-concepts/) - Core concepts and interaction mechanisms of the Agent2Agent protocol. `spec` `living`
+*   [Best Practices for Skill Creators](https://agentskills.io/skill-creation/best-practices) - Authoring patterns for Agent Skills, including progressive disclosure, gotchas sections and validation loops. `guide` `living`
+*   [Developer's Guide to AI Agent Protocols](https://developers.googleblog.com/en/developers-guide-to-ai-agent-protocols/) - Walkthrough of six agent protocols and the problem each one solves. `guide` `2026`
+*   [A Survey of AI Agent Protocols](https://arxiv.org/abs/2504.16736) - Academic survey classifying agent protocols and comparing them on security, scalability and latency. `paper` `2025`
+
+### Context Engineering & Memory
+
+*   ⭐ [Effective Context Engineering for AI Agents](https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents) - Anthropic's guide to just-in-time retrieval, compaction, note-taking and sub-agent isolation. `guide` `2025`
+*   [Context Engineering for Agents](https://www.langchain.com/blog/context-engineering-for-agents) - Context strategies organized as write, select, compress and isolate. `guide` `2025`
+*   [How to Fix Your Context](https://www.dbreunig.com/2025/06/26/how-to-fix-your-context.html) - Six tactics for mitigating four named context failure modes. `guide` `2025`
+*   [Context Engineering for AI Agents: Lessons from Building Manus](https://manus.im/blog/Context-Engineering-for-AI-Agents-Lessons-from-Building-Manus) - Six production lessons on shaping context for a long-running agent. `case study` `2025`
+*   [Context Engineering: Memory, Compaction, and Tool Clearing](https://platform.claude.com/cookbook/tool-use-context-engineering-context-engineering-tools) - Anthropic cookbook that implements and measures three context primitives on one long-running agent. `guide` `2026`
+*   [LangGraph Memory Overview](https://docs.langchain.com/oss/python/concepts/memory) - Concept guide to short-term and long-term agent memory and how to write it. `guide` `living`
+*   [Memory in the Age of AI Agents](https://arxiv.org/abs/2512.13564) - Survey organizing agent memory by forms, functions and dynamics. `paper` `2025`
+*   [The Prompt Report](https://arxiv.org/abs/2406.06608) - Systematic survey with a taxonomy of 58 text prompting techniques. `paper` `2024`
+*   [Prompt Engineering Guide](https://www.promptingguide.ai/) - Open guide to prompting techniques, from few-shot to ReAct. `guide` `living`
+*   [Claude Prompting Best Practices](https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices) - Anthropic's reference of prompting techniques for current models, including long-horizon agentic prompting. `guide` `living`
+
+### Coding with Agents
+
+*   ⭐ [Agentic Engineering Patterns](https://simonwillison.net/guides/agentic-engineering-patterns/) - Simon Willison's living guide to patterns and anti-patterns for working with coding agents. `catalog` `living`
+*   [Augmented Coding Patterns](https://lexler.github.io/augmented-coding-patterns/) - Lada Kesseler and Ivett Ördög's catalog of patterns, anti-patterns and obstacles for AI-augmented development. `catalog` `living`
+*   [AI Development Patterns (⭐695)](https://github.com/PaulDuvall/ai-development-patterns) - Paul Duvall's catalog of 29 patterns for building software with AI, each with maturity level, anti-patterns and examples. `catalog` `living`
+*   [Best Practices for Claude Code](https://code.claude.com/docs/en/best-practices) - Anthropic's guide to context, verification and enforcement practices. `guide` `living`
+*   [Codex Best Practices](https://learn.chatgpt.com/guides/best-practices) - OpenAI's guide to prompting, planning, AGENTS.md, skills, review and common mistakes. `guide` `living`
+*   [Context Engineering for Coding Agents](https://martinfowler.com/articles/exploring-gen-ai/context-engineering-coding-agents.html) - Taxonomy of rules files, skills, subagents, MCP and hooks, and who decides when each loads. `guide` `2026`
+*   [Advanced Context Engineering for Coding Agents (⭐2.9k)](https://github.com/humanlayer/advanced-context-engineering-for-coding-agents/blob/main/ace-fca.md) - The research, plan, implement workflow and compaction techniques for large codebases. `guide` `2025`
+*   [Understanding Spec-Driven Development: Kiro, spec-kit, and Tessl](https://martinfowler.com/articles/exploring-gen-ai/sdd-3-tools.html) - Taxonomy of spec-first, spec-anchored and spec-as-source development, with a critical comparison of three tools. `guide` `2025`
+*   [Superpowers (⭐342k)](https://github.com/obra/superpowers) - Skills library encoding a development methodology from brainstorming through plans, test-driven development, debugging and review. `tool` `living`
+*   [Thoughtworks Technology Radar: Techniques](https://www.thoughtworks.com/radar/techniques) - Twice-yearly assessment of engineering techniques, including coding-agent practices to adopt, trial or treat with caution. `guide` `living`
+
+### Software Factories & Harness Engineering
+
+*   [Harness Engineering: Leveraging Codex in an Agent-First World](https://openai.com/index/harness-engineering/) - OpenAI's techniques for making a repository agent-legible and building a product with no hand-written code. `guide` `2026`
+*   ⭐ [Harness Engineering for Coding Agent Users](https://martinfowler.com/articles/harness-engineering.html) - Framework of guides and sensors for the outer harness that keeps coding agents on track. `guide` `2026`
+*   [Harness Design for Long-Running Application Development](https://www.anthropic.com/engineering/harness-design-long-running-apps) - Anthropic's planner, generator and evaluator harness for multi-hour autonomous builds. `guide` `2026`
+*   [StrongDM Software Factory](https://factory.strongdm.ai/) - Principles and named techniques for non-interactive development driven by specs and scenarios. `catalog` `2026`
+*   [Why Software Factories Fail (⭐2.9k)](https://github.com/humanlayer/advanced-context-engineering-for-coding-agents/blob/main/wsff.md) - Failure modes of lights-off factories and a front-loaded review process to replace them. `guide` `2026`
+*   [GitHub Agentic Workflows: Design Patterns](https://github.github.com/gh-aw/patterns/chat-ops/) - Sixteen named patterns for running coding agents inside GitHub Actions. `catalog` `living`
+    **Case studies**
+*   [Minions: Stripe's One-Shot, End-to-End Coding Agents](https://stripe.dev/blog/minions-stripes-one-shot-end-to-end-coding-agents) - Two-part series on how Stripe runs unattended agents with isolated devboxes, blueprints and capped CI feedback. `case study` `2026`
+*   [Spotify's Background Coding Agent](https://engineering.atspotify.com/2025/11/spotifys-background-coding-agent-part-1) - Four-part series on fleet-wide migrations with context engineering, verifier loops, pre-PR gates and an LLM judge. `case study` `2025`
+*   [What We've Learned Building Cloud Agents](https://cursor.com/blog/cloud-agent-lessons) - Cursor's lessons from a year of running background agents, including what failed. `case study` `2026`
+*   [Running a Software Factory Efficiently at Uber Scale](https://www.uber.com/us/en/blog/efficient-software-factory/) - Uber's techniques for controlling agent-fleet cost, from per-agent model selection to spend tiers. `case study` `2026`
+
+### Evals & Reliability
+
+*   [Demystifying Evals for AI Agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) - Anthropic's guide to grader types, capability and regression evals, and strategies per agent type. `guide` `2026`
+*   ⭐ [AI Evals FAQ](https://hamel.dev/blog/posts/evals-faq/) - Hamel Husain and Shreya Shankar on error analysis, judge validation, synthetic data and evaluating agentic workflows. `guide` `2025`
+*   [Evaluation Best Practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices) - OpenAI's guide to eval design across single-turn, workflow and multi-agent architectures, with named anti-patterns. `guide` `living`
+*   [Evaluating the Effectiveness of LLM-Evaluators](https://eugeneyan.com/writing/llm-evaluators/) - Survey of LLM-as-judge techniques, biases and alignment metrics. `guide` `2024`
+*   [Establishing Best Practices for Building Rigorous Agentic Benchmarks](https://arxiv.org/abs/2507.02825) - Checklist of validity pitfalls drawn from flaws in widely used agent benchmarks. `paper` `2025`
+*   [Why Do Multi-Agent LLM Systems Fail?](https://arxiv.org/abs/2503.13657) - Taxonomy of 14 multi-agent failure modes drawn from annotated traces. `paper` `2025`
+*   [OpenTelemetry GenAI Semantic Conventions (⭐624)](https://github.com/open-telemetry/semantic-conventions-genai) - Vendor-neutral conventions for tracing model calls, agent invocations, tool executions and MCP. `spec` `living`
+*   [AgentOps: Enabling Observability of LLM Agents](https://arxiv.org/abs/2411.05285) - Taxonomy of the artifacts and data to trace across the agent lifecycle. `paper` `2024`
+
+### LLM Application Patterns
+
+*   [Patterns for Building LLM-based Systems & Products](https://eugeneyan.com/writing/llm-patterns/) - Seven patterns: evals, RAG, fine-tuning, caching, guardrails, defensive UX and user feedback. `catalog` `2023`
+*   ⭐ [Emerging Patterns in Building GenAI Products](https://martinfowler.com/articles/gen-ai-patterns/) - Pattern-format write-ups of evals, embeddings, RAG, hybrid retrieval, reranking, guardrails and fine-tuning. `catalog` `2025`
+*   [Generative AI Design Patterns (⭐477)](https://github.com/lakshmanok/generative-ai-design-patterns) - Code and pattern list for the O'Reilly book cataloguing 32 patterns for generative AI applications. `book` `2025`
+*   [Building a Generative AI Platform](https://huyenchip.com/2024/07/25/genai-platform.html) - Reference architecture adding context construction, guardrails, routing, gateways, caching and observability step by step. `guide` `2024`
+*   [What We've Learned From a Year of Building with LLMs](https://applied-llms.org/) - Six practitioners' tactical, operational and strategic lessons. `guide` `2024`
+*   [RAG Techniques (⭐31k)](https://github.com/NirDiamant/RAG_Techniques) - Runnable notebooks for more than 40 RAG techniques, from basic retrieval to Graph RAG and Corrective RAG. `catalog` `living`
+*   [GraphRAG Pattern Catalog](https://graphrag.com/reference/) - Neo4j's catalog of graph retriever and knowledge graph model patterns, each with context, usage and variants. `catalog` `2025`
+*   [Agentic Retrieval-Augmented Generation: A Survey](https://arxiv.org/abs/2501.09136) - Survey of retrieval architectures driven by agents. `paper` `2025`
+*   [Machine Learning Design Patterns (⭐2.1k)](https://github.com/GoogleCloudPlatform/ml-design-patterns) - Code for the O'Reilly book of 30 patterns across data representation, training, serving and reproducibility. `book` `2020`
+*   [Distributed ML Patterns (⭐547)](https://github.com/terrytangyuan/distributed-ml-patterns) - Distributed machine learning system patterns. `catalog` `living`
+
+### Agent Security
+
+*   ⭐ [Design Patterns for Securing LLM Agents against Prompt Injections](https://arxiv.org/abs/2506.08837) - Six design patterns that give agents resistance to prompt injection, with ten case studies. `paper` `2025`
+*   [AI Agent Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/AI_Agent_Security_Cheat_Sheet.html) - OWASP controls for tool least privilege, memory isolation, human approval and output validation. `guide` `living`
+*   [Practical Security Guidance for Sandboxing Agentic Workflows](https://developer.nvidia.com/blog/practical-security-guidance-for-sandboxing-agentic-workflows-and-managing-execution-risk/) - NVIDIA AI Red Team's mandatory and recommended sandboxing controls for coding agents. `guide` `2026`
+*   [How We Contain Claude Across Products](https://www.anthropic.com/research/how-we-contain-claude) - Anthropic's three containment patterns, with the failures each one missed. `guide` `2026`
+*   [CoSAI Secure Design Patterns for Agentic Systems (⭐144)](https://github.com/cosai-oasis/ws4-secure-design-agentic-systems) - Cross-industry whitepapers and runbooks on MCP security, agent identity, tool design and runtime isolation. `guide` `2026`
+*   [Design Tenets for Agent Identity Management Systems](https://www.nist.gov/blogs/cybersecurity-insights/design-tenets-agent-identity-management-systems) - Ten NIST tenets covering agent identity, delegation and zero standing privilege. `guide` `2026`
+*   [MCP Security Best Practices](https://modelcontextprotocol.io/docs/tutorials/security/security_best_practices) - Official catalog of MCP attack patterns and mitigations. `guide` `living`
+*   [OWASP Top 10 for Agentic Applications](https://genai.owasp.org/top-10-for-agentic-applications-2026/) - The ten most critical risks for autonomous agents, with mitigation guidance. `catalog` `2025`
+*   [OWASP Top 10 for LLM Applications](https://genai.owasp.org/top-10-for-llm-applications-2026/) - The standard risk and mitigation list for LLM applications. `catalog` `2026`
+*   [Careful Adoption of Agentic AI Services](https://www.cisa.gov/resources-tools/resources/careful-adoption-agentic-ai-services) - Joint guidance from six national cyber agencies on designing, deploying and operating agentic systems. `guide` `2026`
+
+### Programming Language Patterns
+
+*   ⭐ **Any language** - [Refactoring.Guru](https://refactoring.guru/design-patterns/catalog) - Illustrated catalog of the classic creational, structural and behavioral patterns with code in ten languages. `catalog` `living`
+*   **C#** - [Design Patterns Library (⭐2.1k)](https://github.com/nemanjarogic/DesignPatternsLibrary) - Classic and other patterns implemented in C# with real-world examples. `catalog` `living`
+*   **C++** - [More C++ Idioms](https://en.wikibooks.org/wiki/More_C%2B%2B_Idioms) - Wikibooks catalog of modern C++ idioms such as RAII, CRTP and pimpl. `catalog` `living`
+*   **Go** - [go-patterns (⭐28k)](https://github.com/tmrts/go-patterns) - Curated collection of idiomatic Go design and application patterns. `catalog` `living`
+*   **Java** - [Java Design Patterns](https://java-design-patterns.com/patterns/) - Large, actively maintained catalog of design patterns implemented in Java. `catalog` `living`
+*   **JavaScript** - [Learning JavaScript Design Patterns](https://patterns.addy.ie/) - Addy Osmani's book on classic and modern JavaScript patterns. `book` `living`
+*   **Kotlin** - [Design Patterns in Kotlin (⭐6k)](https://github.com/dbacinski/Design-Patterns-In-Kotlin) - Classic design patterns implemented in Kotlin. `catalog` `living`
+*   **Python** - [Python Design Patterns](https://python-patterns.guide/) - Brandon Rhodes' guide to which classic patterns fit Python and which the language makes unnecessary. `guide` `living`
+*   **Rust** - [Rust Design Patterns](https://rust-unofficial.github.io/patterns/) - Community book of Rust idioms, design patterns and anti-patterns. `book` `living`
+*   **Swift** - [Design Patterns in Swift (⭐15k)](https://github.com/ochococo/Design-Patterns-In-Swift) - Classic design patterns implemented in Swift. `catalog` `living`
+
+### General Architecture
+
+*   ⭐ [System Design Primer (⭐381k)](https://github.com/donnemartin/system-design-primer) - Guide to designing large-scale systems, covering caching, replication, partitioning, queues and their trade-offs. `guide` `living`
+*   [Software Architecture Guide](https://martinfowler.com/architecture/) - Martin Fowler's hub for application and enterprise architecture articles and pattern catalogs. `guide` `living`
+*   [Patterns of Enterprise Application Architecture](https://martinfowler.com/eaaCatalog/) - Martin Fowler's catalog of enterprise application patterns for domain logic, data sources, object-relational mapping and session state. `catalog` `2002`
+*   [Software Architecture Monday](https://developertoarchitect.com/lessons/) - Mark Richards' free series of more than 220 short lessons on architecture styles, patterns, anti-patterns and trade-offs. `guide` `living`
+*   [Patterns of Legacy Displacement](https://martinfowler.com/articles/patterns-legacy-displacement/) - Thoughtworks catalog of patterns for incrementally replacing legacy systems, such as Event Interception and Transitional Architecture. `catalog` `2024`
+*   [Domain-Driven Design Reference](https://www.domainlanguage.com/ddd/reference/) - Eric Evans' free summary of every pattern and definition in domain-driven design, from bounded contexts to aggregates. `catalog` `2015`
+*   [EDA Visuals](https://eda-visuals.boyney.io/) - David Boyne's collection of one-page visuals on event-driven architecture patterns, event design and messaging pitfalls. `catalog` `living`
+*   [C4 Model](https://c4model.com/) - Simon Brown's set of hierarchical abstractions and diagram types for describing software architecture. `guide` `living`
+*   [Architectural Decision Records](https://adr.github.io/) - Community hub of decision record templates, decision-making practices and tooling. `guide` `living`
+
+### Cloud & Serverless
+
+*   ⭐ [AWS Cloud Design Patterns](https://docs.aws.amazon.com/prescriptive-guidance/latest/cloud-design-patterns/introduction.html) - Implementations of circuit breaker, saga, strangler fig, transactional outbox, hexagonal architecture and other patterns. `catalog` `living`
+*   [Cloud Application Architecture Patterns](https://kgb1001001.github.io/cloudadoptionpatterns/) - Open, vendor-neutral pattern language behind the O'Reilly book by Kyle Brown, Bobby Woolf and Joseph Yoder. `book` `2025`
+*   [Google Cloud Well-Architected Framework](https://docs.cloud.google.com/architecture/framework) - Principles and recommendations across six pillars, plus AI and industry perspectives. `guide` `living`
+*   [Google Cloud Deployment Archetypes](https://docs.cloud.google.com/architecture/deployment-archetypes) - Comparison of zonal, regional, multi-regional, global, hybrid and multicloud archetypes with use cases and design considerations. `guide` `living`
+*   [Serverless Land Patterns](https://serverlessland.com/patterns) - Collection of serverless integration patterns with deployable templates. `catalog` `living`
+*   [Cloudflare Reference Architectures](https://developers.cloudflare.com/reference-architecture/) - Reference architectures, diagrams and design guides for edge, serverless, AI and zero trust workloads. `catalog` `living`
+*   [AWS SaaS Lens](https://docs.aws.amazon.com/wellarchitected/latest/saas-lens/saas-lens.html) - Guidance on silo, pool and bridge tenant isolation patterns. `guide` `2023`
+*   [FinOps Framework](https://www.finops.org/framework/) - The FinOps Foundation's operating model of capabilities for understanding and optimizing cloud cost. `guide` `living`
+*   [Cloud Cost Hacking](https://hackernoon.com/cloud-cost-hacking-fc35fd19985d) - Patterns for reducing cloud costs. `guide` `2019`
+*   [Cloud Strategy](https://architectelevator.com/book/cloudstrategy/) - Gregor Hohpe's decision models for migration, multicloud and hybrid cloud architecture. `book` `2024`
+
+### Microservices & Distributed Systems
+
+*   ⭐ [Microservices.io](https://microservices.io/patterns/) - Chris Richardson's pattern language for microservices, from service boundaries and sagas to deployment and observability. `catalog` `living`
+*   [Enterprise Integration Patterns](https://www.enterpriseintegrationpatterns.com/patterns/messaging/toc.html) - The 65 messaging patterns from Hohpe and Woolf. `catalog` `2003`
+*   [Patterns of Distributed Systems](https://martinfowler.com/articles/patterns-of-distributed-systems/) - Unmesh Joshi's catalog of consensus, replication and partitioning patterns. `catalog` `2023`
+*   [Amazon Builders' Library](https://builder.aws.com/learn/topics/builders-library) - Articles by senior Amazon engineers on retries, backoff, load shedding, shuffle sharding, idempotency and safe deployments. `guide` `living`
+*   [Jepsen Consistency Models](https://jepsen.io/consistency) - Reference map of transactional and single-object consistency models and the anomalies each one permits. `catalog` `living`
+*   [Patterns for API Design](https://api-patterns.org/) - Pattern language of 44 API design and evolution patterns. `catalog` `2022`
+*   [Google API Improvement Proposals](https://google.aip.dev/general) - Google's numbered API design rules, including patterns for pagination, long-running operations, field masks and soft delete. `spec` `living`
+*   [Zalando RESTful API and Event Guidelines](https://opensource.zalando.com/restful-api-guidelines/) - Open rulebook for REST and event design covering compatibility, pagination, deprecation and event types. `guide` `living`
+*   [The Twelve-Factor App](https://12factor.net/) - Methodology for building portable, scalable service applications. `guide` `2011`
+
+### Data & Analytics
+
+*   ⭐ [Patterns of Data Engineering](https://www.dedp.online/) - Simon Späti's in-progress online book on data engineering design patterns. `book` `living`
+*   [Data Engineering Design Patterns (⭐448)](https://github.com/bartosz25/data-engineering-design-patterns-book) - Runnable examples for each pattern in Bartosz Konieczny's O'Reilly book on ingestion, idempotency, data quality and observability. `book` `2025`
+*   [Event Streaming Patterns](https://developer.confluent.io/patterns/) - Confluent's catalog of event, stream-processing, table and compositional patterns. `catalog` `living`
+*   [Apache Beam Common Pipeline Patterns](https://beam.apache.org/documentation/patterns/overview/) - Official batch and streaming pipeline patterns for file processing, side inputs, state and timers, caching and rate limiting. `catalog` `living`
+*   [Airflow Best Practices](https://airflow.apache.org/docs/apache-airflow/stable/best-practices.html) - Official Apache Airflow practices for writing, simplifying and testing orchestration DAGs. `guide` `living`
+*   [dbt Best Practices](https://docs.getdbt.com/best-practices) - Guides on project structure, materializations, metrics, real-time data and change data capture. `guide` `living`
+*   [Kimball Dimensional Modeling Techniques](https://www.kimballgroup.com/data-warehouse-business-intelligence-resources/kimball-techniques/dimensional-modeling-techniques/) - About 80 named techniques for fact tables, dimensions and slowly changing data. `catalog` `2013`
+*   [Data Mesh Architecture](https://www.datamesh-architecture.com/) - Components, domain and ingestion patterns, and example tech stacks for data mesh. `guide` `living`
+*   [Open Data Contract Standard](https://bitol-io.github.io/open-data-contract-standard/latest/) - Linux Foundation standard for data contracts, covering schema, data quality, service levels and roles. `spec` `living`
+*   [Using Apache Iceberg on AWS](https://docs.aws.amazon.com/prescriptive-guidance/latest/apache-iceberg-on-aws/introduction.html) - Best practices for Iceberg read and write performance, storage, table maintenance and write concurrency. `guide` `2025`
+
+### Databases
+
+*   ⭐ [Use The Index, Luke](https://use-the-index-luke.com/) - Markus Winand's free guide to SQL indexing and query performance across the major databases. `guide` `living`
+*   [Modern SQL](https://modern-sql.com/) - Markus Winand's guide to newer SQL features and their use cases, with per-database support charts. `guide` `living`
+*   [PostgreSQL: Don't Do This](https://wiki.postgresql.org/wiki/Don't_Do_This) - Community list of PostgreSQL anti-patterns, each with why not and when it is acceptable. `catalog` `living`
+*   [Squawk Rules](https://squawkhq.com/docs/rules) - The rules of a PostgreSQL migration linter, each documenting an unsafe schema change and its safe alternative. `tool` `living`
+*   [Strong Migrations (⭐4.5k)](https://github.com/ankane/strong_migrations) - Catalog of dangerous migration operations for PostgreSQL, MySQL and MariaDB, each with the safe way to do it. `tool` `living`
+*   [MySQL for Developers](https://planetscale.com/learn/courses/mysql-for-developers/introduction/course-introduction) - PlanetScale's free course on MySQL schema design, indexing and query patterns such as cursor pagination and deferred joins. `guide` `2023`
+*   [MongoDB Schema Design Patterns](https://www.mongodb.com/docs/manual/data-modeling/design-patterns/) - Official documentation of MongoDB schema design patterns, with a companion anti-patterns section. `catalog` `living`
+*   [DynamoDB Data Modeling](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/data-modeling.html) - Official building-block patterns such as composite sort keys, sparse indexes and write sharding. `guide` `living`
+*   [Redis Patterns](https://redis.antirez.com/) - About 30 Redis patterns including distributed locking, rate limiting, delayed queues and vector search. `catalog` `living`
+
+### DevOps, Containers & Platform
+
+*   ⭐ [Kubernetes Patterns](https://k8spatterns.com/) - Site for the O'Reilly book by Bilgin Ibryam and Roland Huß, with runnable examples for each pattern. `book` `2023`
+*   [DORA Capability Catalog](https://dora.dev/capabilities/) - The technical, process and cultural capabilities that DORA research links to software delivery performance. `catalog` `living`
+*   [MinimumCD Practice Guide](https://beyond.minimumcd.org/) - Phased migration path to continuous delivery with anti-patterns, defect fixes and a pipeline reference architecture. `guide` `living`
+*   [Patterns for Managing Source Code Branches](https://martinfowler.com/articles/branching-patterns.html) - Martin Fowler's catalog of branching and integration patterns. `catalog` `2020`
+*   [Infrastructure as Code](https://infrastructure-as-code.com/) - Site for the third edition of Kief Morris's book of patterns for structuring, testing and delivering infrastructure. `book` `2025`
+*   [GitOps Patterns (⭐369)](https://github.com/cloudogu/gitops-patterns) - Catalog of operator deployment, repository, promotion and wiring patterns for GitOps. `catalog` `living`
+*   [SLSA](https://slsa.dev/spec/v1.2/) - Supply-chain security specification with build and source tracks, levels and a threat catalog. `spec` `living`
+*   [CNCF Platforms White Paper](https://tag-app-delivery.cncf.io/whitepapers/platforms/) - Capabilities and patterns of internal developer platforms. `paper` `2023`
+*   [Team Topologies Key Concepts](https://teamtopologies.com/key-concepts) - The four team types and three interaction modes for organizing platform and stream-aligned teams. `guide` `living`
+*   [Google SRE Book](https://sre.google/sre-book/table-of-contents/) - Free book on reliability practices such as load balancing, overload handling and preventing cascading failures. `book` `2016`
+
+### Security
+
+*   ⭐ [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/) - Concise guidance on authentication, session management, input validation and many other topics. `guide` `living`
+*   [OWASP Application Security Verification Standard](https://asvs.owasp.org/) - Catalog of verifiable security requirements for designing, building and testing applications. `spec` `2025`
+*   [OWASP Top 10](https://top10.owasp.org/2025/) - The ten most critical web application security risks. `catalog` `2025`
+*   [OWASP Top 10 Proactive Controls](https://top10proactive.owasp.org/) - The ten security techniques every project should build in. `guide` `2024`
+*   [Open Security Architecture](https://www.opensecurityarchitecture.org/patterns/) - More than 50 security architecture patterns mapped to NIST 800-53 controls. `catalog` `living`
+*   [Building Secure and Reliable Systems](https://google.github.io/building-secure-and-reliable-systems/raw/toc.html) - Free Google book on designing for least privilege, understandability, resilience and recovery. `book` `2020`
+*   [NIST SP 800-207 Zero Trust Architecture](https://csrc.nist.gov/pubs/sp/800/207/final) - Zero trust tenets, logical components, deployment models and use cases. `paper` `2020`
+*   [CNCF Cloud Native Security Whitepaper](https://tag-security.cncf.io/community/resources/security-whitepaper/v2/cloud-native-security-whitepaper/) - Security controls across the develop, distribute, deploy and runtime phases of cloud native systems. `paper` `2022`
+*   [MITRE D3FEND](https://d3fend.mitre.org/) - Knowledge graph of defensive countermeasures organized by tactics such as harden, detect, isolate and restore. `catalog` `living`
+*   [AWS Well-Architected Security Pillar](https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/welcome.html) - Best practices for identity, detection, data protection, infrastructure protection and incident response. `guide` `living`
+
+### Books
+
+*   ⭐ [Head First Design Patterns](https://wickedlysmart.com/head-first-design-patterns/) - Visual, beginner-friendly introduction to the core patterns. `book` `2020`
+*   [Design Patterns: Elements of Reusable Object-Oriented Software](https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-9780201633610) - The original catalog of 23 patterns. `book` `1994`
+*   [Agentic Design Patterns](https://books.google.com/books/about/Agentic_Design_Patterns.html?id=QqR20QEACAAJ) - Antonio Gulli's book of 21 agent patterns, one chapter each, with code. `book` `2025`
+*   [Software Architecture Patterns, Antipatterns, and Pitfalls](https://nealford.com/books/sapa.html) - Richards, Ford and Gandhi's catalog of about 25 architecture patterns plus antipatterns and pitfalls, each rated on its trade-offs. `book` `2026`
+*   [Fundamentals of Software Architecture](https://fundamentalsofsoftwarearchitecture.com/) - Richards and Ford's survey of architecture styles and characteristics, in its second edition. `book` `2025`
+*   [Learning Domain-Driven Design](https://vladikk.com/page/books/) - Vlad Khononov's guide to the strategic and tactical patterns of domain-driven design. `book` `2021`
+*   [Designing Data-Intensive Applications](https://martin.kleppmann.com/2026/03/24/designing-data-intensive-applications-2e.html) - Kleppmann and Riccomini's reference on replication, partitioning, transactions and stream processing, in its second edition. `book` `2026`
+*   [Release It!](https://pragprog.com/titles/mnee2/release-it-second-edition/) - Michael Nygard's stability patterns and anti-patterns for production systems. `book` `2018`
+*   [Building Microservices](https://samnewman.io/books/building_microservices_2nd_edition/) - Sam Newman's guide to microservice design. `book` `2021`
+*   [SQL Antipatterns](https://pragprog.com/titles/bksqla/sql-antipatterns/) - Bill Karwin's catalog of common database design and query mistakes. `book` `2022`
+
+## [22. Awesome Developer First](/content/agamm/awesome-developer-first/week/README.md)
+
+### Integrations
+
+*   [Hookdeck](https://hookdeck.com/) - Event gateway and webhook infrastructure to ingest, filter, transform, and reliably deliver webhooks at scale. [![Hookdeck Outpost](https://img.shields.io/github/stars/hookdeck/outpost?style=flat-square\&logo=github\&labelColor=%230D1117\&color=%23161B22)](https://github.com/hookdeck/outpost)
+
+## [23. Free Programming Books (English, By Programming Language)](/content/EbookFoundation/free-programming-books/week/README.md)
+
+### Rust / Sinatra
+
+*   [Zero to Beginner Rust](https://dogukancengiz.com/assets/files/zero-to-beginner-rust.pdf) - Muhammed Doğukan Cengiz (PDF)
+
+### SQL (implementation agnostic) / Play Scala
+
+*   [SQL Interview Preparation Handbook](https://programmingvalley.com/book/sql-interview-preparation-handbook-from-basics-to-advanced/) - Amr Abdelkarem (PDF)
+
+## [24. Awesome Rails](/content/gramantin/awesome-rails/week/README.md)
+
+### Jobs / Other external resources
+
+*   [rails jobs on jobseveryhour.com](https://jobseveryhour.com/roles/ruby-developer/)
+
+### Gems / Other external resources
+
+*   [dead\_bro (⭐5)](https://github.com/rubydevro/dead_bro) - Performance monitoring and error tracking for Rails apps, with request traces, SQL timings and N+1 query detection. [:red\_circle:](https://rubygems.org/gems/dead_bro)
+
+## [25. Awesome Gemini Cli](/content/Piebald-AI/awesome-gemini-cli/week/README.md)
+
+### Agent Orchestration & CLI Tools
+
+*   [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
+
+### Commands & Extensions
+
+*   [PasteShield (⭐0)](https://github.com/963239327/pasteshield-secret-sanitizer) - Gemini CLI extension that masks API keys, tokens and `.env` secrets in what Gemini reads (`AfterTool` hooks on `read_file`, `run_shell_command`, `grep`, `web_fetch` and MCP output) and restores the real values in the files it writes (`BeforeTool` on `write_file`/`replace`), plus a local MCP server. Install: `gemini extensions install https://github.com/963239327/pasteshield-secret-sanitizer`. MIT, no telemetry.
+
+### Development Tools & Utilities
+
+*   [llmswap (⭐0)](https://github.com/richard7ao/llmswap) - Open-source account switcher for Claude Code, Codex and Gemini CLI. Gemini accounts each get a private `GEMINI_CLI_HOME` (run with `llmswap run gemini:2`), listed next to the others in one terminal dashboard and macOS menu bar. MIT.
+*   [agentdiet (⭐0)](https://github.com/rktdev/agentdiet) - Local CLI (`npx agentdiet`) that reports the tokens Gemini CLI and other coding agents load at session start from MCP tool schemas, skills and instruction files, flags duplicate instructions, and trims them with SHA-256 backups for byte-for-byte restore. MIT.
+
+### MCP Servers
+
+*   [TranscriptFetch (⭐14)](https://github.com/TranscriptFetch/youtube-tiktok-instagram-transcript-mcp) - Timestamped transcripts of YouTube, TikTok and Instagram videos for Gemini CLI, plus video and channel search and channel and playlist listings. Ships a `gemini-extension.json` for the hosted Streamable HTTP server at `https://transcriptfetch.com/mcp`; sign in with OAuth or send an API key (50 credits on sign-up, paid plans from $5/month). A local stdio server (`transcriptfetch-mcp`) is also in the repo, MIT. Install: `gemini extensions install https://github.com/TranscriptFetch/youtube-tiktok-instagram-transcript-mcp`, then `/mcp auth transcriptfetch`.
+*   [Lobu](https://lobu.ai/mcp/?utm_source=awesome-gemini-cli\&utm_medium=referral) - Open-source context layer and ontology that defines entities, relationships, segments, and metrics once so every agent reads them the same way. Gemini CLI can connect to the hosted Streamable HTTP MCP endpoint (`https://lobu.ai/mcp`, OAuth sign-in) for shared permission-aware company context, live tools, and Automations. Apache-2.0 and self-hostable.
+*   [Taskade (⭐176)](https://github.com/taskade/mcp) - Gemini CLI extension that adds the hosted Taskade MCP server for projects, tasks, AI agents, automations and Taskade Genesis apps.
+*   [Nuttle](https://nuttle.dev/en/?utm_source=awesome-gemini-cli\&utm_medium=referral) ([GitHub (⭐12)](https://github.com/shiyue1250/nuttle)) - Open-source (AGPL-3.0) desktop app for macOS and Windows that keeps what you browse, chat and watch (posts with full reply trees, group chats, videos with transcripts, email, local files) in one searchable library on your computer, and serves it to Gemini CLI through a local MCP server while the app is open: `gemini mcp add --transport http nuttle http://127.0.0.1:8787/mcp`. Data stays local; a read-only demo server with fictional data is at `https://nuttle.dev/mcp`.
+*   [cachescope (⭐1)](https://github.com/TranHoaiPhu/cachescope) - Zero-dependency read-only stdio MCP server and Gemini CLI extension (`gemini extensions install https://github.com/TranHoaiPhu/cachescope`) for offline prompt cache forensics, root-cause miss attribution (`ttl_expired`, `prefix_mutation`, `uncached_tail`, `model_switch`), and 5m vs 1h TTL break-even simulation.
+*   [Fax for Agents (⭐0)](https://github.com/faxforagents/mcp) - Official MCP server for Fax for Agents, a fax API for AI agents. Gemini CLI prepares a document, gets an exact quote, sends the fax after a person approves it and reads the receipt. Runs locally (`npx -y faxforagents-mcp`) or hosted at `https://mcp.faxforagents.com/mcp/`. Also a Gemini CLI extension: `gemini extensions install https://github.com/faxforagents/gemini-extension`.
+
+## [26. Collective Ai Tools](/content/Hyraze/collective-ai-tools/week/README.md)
 
 ### Crypto
 
 *   [Bitpont AI](https://www.bitpont.com/ai/) - Look up token addresses and swap pairs by network through hosted MCP, with free discovery within usage limits and fees on supported transactions. `#freemium` `#mcp`
 
-## [2. Awesome Honeypots](/content/paralax/awesome-honeypots/week/README.md)
+### Education
+
+*   [Lynote AI Study Agent (⭐514)](https://github.com/lynote-ai/ai-study-agent) - A tutor skill with source-grounded study planning, table-driven permissions and scripted behavior checks; own-material generation requires API keys. `#opensource`
+
+### Marketing
+
+*   [Maestro B2B Ad Library](https://maestrogtm.com/b2b-ad-library/) - Lets AI assistants search LinkedIn and Meta ads by advertiser or phrase and compare each ad with its landing page. `#free` `#mcp` `#marketing`
+
+## [27. Awesome Honeypots](/content/paralax/awesome-honeypots/week/README.md)
 
 ### Honeypots / Database Honeypots
 
@@ -318,15 +789,32 @@
 *   File carving
     *   [TestDisk & PhotoRec](https://www.cgsecurity.org/wiki/TestDisk_Download)
 
-## [3. Awesome Rust](/content/rust-unofficial/awesome-rust/week/README.md)
+## [28. Awesome Rust](/content/rust-unofficial/awesome-rust/week/README.md)
 
 ### Applications
 
 *   [flectar/mail (⭐5.2k)](https://github.com/flectar/mail) - Flectar Mail, a lightweight, native email, calendar and contacts client for desktop and mobile, built with Slint. It renders email in Rust with Blitz instead of a WebView and uses about 20 MB of private memory at idle.
+*   [Piwqust/BoltTorrent (⭐394)](https://github.com/Piwqust/BoltTorrent) - BitTorrent client for Windows and macOS with a qBittorrent-compatible Web UI and API, built on a fork of rqbit with a GPUI window [![CI](https://github.com/Piwqust/BoltTorrent/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Piwqust/BoltTorrent/actions/workflows/ci.yml)
+
+### Applications / Blockchain
+
+*   [RsNano (⭐108)](https://github.com/rsnano-node/rsnano-node) - A Rust implementation of the node for Nano (XNO), a fee-less digital currency; a port of nano-node.
 
 ### Applications / File manager
 
 *   [Squirreljetpack/fist (⭐35)](https://github.com/Squirreljetpack/fist) \[[fist](https://crates.io/crates/fist)] - Universal TUI file manager and framework with a focused, modular design: composable views, condition-scoped actions, a task queue, and smart file dispatching.
+
+### Applications / Games
+
+*   [usagi/cities\_heightfield\_from\_gsi (⭐14)](https://github.com/usagi/cities_heightfield_from_gsi) \[[cities\_heightfield\_from\_gsi](https://crates.io/crates/cities_heightfield_from_gsi)] - Generate Cities: Skylines I & II terrain heightmaps from real-world GSI/GSJ JGD2024 elevation data, with 3D preview and river/lake bathymetry [![CI](https://github.com/usagi/cities_heightfield_from_gsi/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/usagi/cities_heightfield_from_gsi/actions/workflows/ci.yml)
+
+### Applications / Productivity
+
+*   [hAcKlyc/MyAgents (⭐614)](https://github.com/hAcKlyc/MyAgents) - Local-first AI assistant and multi-harness desktop workbench (Tauri 2 + Rust, Apache-2.0) for macOS and Windows with Claude Agent SDK, Codex, DeepSeek Harness, MCP tools, zero-token Command Detector scheduling, and unified desktop/IM channels. [![Test](https://github.com/hAcKlyc/MyAgents/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/hAcKlyc/MyAgents/actions/workflows/test.yml)
+
+### Applications / System tools
+
+*   [ops0-ai/oxid (⭐80)](https://github.com/ops0-ai/oxid) - Infrastructure-as-code engine that runs Terraform and OpenTofu configurations with state in SQLite or PostgreSQL, locked per resource and queryable with SQL [![CI](https://github.com/ops0-ai/oxid/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ops0-ai/oxid/actions/workflows/ci.yml)
 
 ### Applications / Utilities
 
@@ -336,7 +824,19 @@
 
 *   [anclav-dev/anclav (⭐69)](https://github.com/anclav-dev/anclav) - Isolated Linux microVM workspace manager for AI coding agents with linked libkrun, userspace smoltcp networking, and a built-in browser. [anclav](https://anclav.sh) [![GitHub release](https://img.shields.io/github/v/release/anclav-dev/anclav)](https://github.com/anclav-dev/anclav/releases)
 
-## [4. Awesome Integration](/content/stn1slv/awesome-integration/week/README.md)
+### Development tools / Workflow Automation
+
+*   [usagi/template-rust-backend-with-electron-frontend (⭐86)](https://github.com/usagi/template-rust-backend-with-electron-frontend) - Project template for cross-platform desktop apps combining a Rust (`napi-rs` v3) native backend, embedded Rhai scripting, and an Electron + React + Vite frontend [![CI](https://github.com/usagi/template-rust-backend-with-electron-frontend/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/usagi/template-rust-backend-with-electron-frontend/actions/workflows/ci.yml)
+
+### Libraries / Macro
+
+*   [usagi/tia (⭐6)](https://github.com/usagi/tia) \[[tia](https://crates.io/crates/tia)] - Procedural macro generating getter, setter, and trait-based field accessors for structs [![CI](https://github.com/usagi/tia/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/usagi/tia/actions/workflows/ci.yml)
+
+### Libraries / Text processing
+
+*   [usagi/strip\_bom (⭐6)](https://github.com/usagi/strip_bom) \[[strip\_bom](https://crates.io/crates/strip_bom)] - Strip UTF-8, UTF-16, and UTF-32 byte order marks (BOM) from strings and byte slices [![CI](https://github.com/usagi/strip_bom/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/usagi/strip_bom/actions/workflows/ci.yml)
+
+## [29. Awesome Integration](/content/stn1slv/awesome-integration/week/README.md)
 
 ### Projects / AI Gateway
 
@@ -414,16 +914,21 @@
 
 *   [YAML (⭐517) (⭐514)](https://github.com/yaml/yaml-spec) - A human-friendly and easy-to-read data serialization format that is widely used for configuration files and data exchange. It supports rich data types and is compatible with most programming languages.
 
-## [5. Awesome Deno](/content/denolib/awesome-deno/week/README.md)
+## [30. Awesome Deno](/content/denolib/awesome-deno/week/README.md)
 
 ### Modules / Web framework
 
 *   [qino (⭐1)](https://github.com/qinojs/qino) - Modular TypeScript framework that exposes the same actions over HTTP and MCP with shared permission checks.
 
-## [6. Awesome Mac](/content/jaywcjlove/awesome-mac/week/README.md)
+## [31. Awesome Mac](/content/jaywcjlove/awesome-mac/week/README.md)
+
+### Developer Tools / Virtualization
+
+*   [OSMates](https://osmates.com/) - Virtual machine manager for Windows 11, Linux and macOS guests on Apple silicon, with a command line and an MCP server for AI agents. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/osmates/osmates) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
 ### Design and Product / Screenshot Tools
 
+*   [Shookshok](https://shookshok.link/en/) - Free screen toolkit with region capture and markup, pinned screenshots, on-screen drawing, live zoom and clipboard history, each on a single shortcut. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/djqanrudgns12/screen-ink) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [SnipTick](https://sniptick.soaring-labs.com/) - Open-source screenshot tool with annotation, pinned captures, scrolling capture, and on-device OCR. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/SoaringLabs/SnipTick) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
 ### AI Tools / Other Tools
@@ -431,8 +936,21 @@
 *   [AgentBox](https://agent-box.sh) - Open-source menu bar app and CLI that runs Claude Code, Codex or any agent in parallel, each in an isolated box on your Mac or in the cloud, with your skills, memories and subscription. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/madarco/agentbox) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [AI Intercom (⭐1)](https://github.com/Bill-Fei/ai-intercom) - Mandarin voice assistant with on-device speech recognition and a choice of OpenAI-compatible models. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Bill-Fei/ai-intercom) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
+### Voice-to-Text / Audio Record and Process
+
+*   [Murmela](https://murmela.com) - Open-source dictation, translation and file transcription that run entirely on the device, with no cloud mode and no account. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/0561joni/murmela-app) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+
+### Browsers / Audio Record and Process
+
+*   [Cam (⭐6)](https://github.com/cam-browser/cam-browser) - Native Swift browser with real Liquid Glass that takes the page's colour, a free on-device AI helper, and a 3.8 MB app size. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/cam-browser/cam-browser) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+
+### Proxy and VPN Tools / Audio Record and Process
+
+*   [Rayfish](https://rayfish.xyz/) - Open-source peer-to-peer mesh VPN over iroh that connects devices without an account or control server. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/rayfish/rayfish) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+
 ### Utilities / Menu Bar Tools
 
+*   [AI Token Bar](https://serefkaynak.github.io/AITokenBar/) - Shows Claude and ChatGPT plan limits as two rings in the menu bar, with tokens, cost, budgets and history for Claude Code, Codex, Copilot, Gemini CLI and other AI tools. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/serefkaynak/AITokenBar) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 *   [CleanOverride](https://guruhat.com/apps/cleanoverride/?ref=awesome) - Hides the macOS 27.3 Protection Override pill and its fallback menu bar icon, with no root or SIP changes. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/getguruhat/CleanOverride) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 *   [Deckle](https://kelvanic.com/products/deckle/) - Menu bar app that adds a click-through paper texture to your Mac displays. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Kelvanic/deckle) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
@@ -440,21 +958,28 @@
 
 *   [Fidget](https://omesser.github.io/fidget/) - A desktop pet you can poke, throw, or possess and drive like a platformer game on your desktop, and that talks with you in character through the AI agent you already use. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/omesser/fidget) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
+### Utilities / Productivity
+
+*   [Beamstream](https://getbeamstream.github.io) - Open-source keyboard launcher with clipboard history, snippets, window layouts, and script extensions. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/getbeamstream/beamstream) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [Hypermouse (⭐128)](https://github.com/Dazfasta/hypermouse) - Remap every button on any mouse per app, with macros, turbo, tap/hold and a live view of which button you press. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Dazfasta/hypermouse) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+*   [Kumori (⭐2)](https://github.com/lius24/kumori) - Open-source tool that opens a ring of actions when you tap Shift while dragging a file, to convert images and Word files, copy text from images and PDFs, zip, AirDrop, and more. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/lius24/kumori) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+
 ### Utilities / System Related Tools
 
 *   [Stay Awake Timer (⭐2)](https://github.com/sailjkeee/stay-awake-timer) - Keep your Mac awake for a set time and see the countdown in the menu bar. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/sailjkeee/stay-awake-timer) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
 ### Gaming Software / System Related Tools
 
+*   [InputConfig](https://inputconfig.com) - Open-source controller, MIDI, and keyboard mapper that turns game controllers and adaptive controllers into a mouse and keyboard, built for accessibility. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software") ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")](https://github.com/ryleighnewman/InputConfig) [![](https://jaywcjlove.github.io/sb/ico/min-app-store.svg "App Store Software")](https://apps.apple.com/us/app/inputconfig/id6777759147)
 *   [KChess](https://ketansingrole.github.io/KChess/) - Open-source chess app to play Stockfish or rated games on Lichess, review games with Stockfish, and train with Lichess puzzles. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software") ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")](https://github.com/ketansingrole/KChess)
 
-## [7. Awesome Rtc](/content/rtckit/awesome-rtc/week/README.md)
+## [32. Awesome Rtc](/content/rtckit/awesome-rtc/week/README.md)
 
 ### Server Software / Media Servers
 
 *   [Galene (⭐1.5k)](https://github.com/jech/galene) - WebRTC videoconferencing server (SFU) written in Go, designed for small groups and teaching.
 
-## [8. Public Apis](/content/public-apis/public-apis/week/README.md)
+## [33. Public Apis](/content/public-apis/public-apis/week/README.md)
 
 ### APILayer APIs
 
@@ -480,6 +1005,56 @@
   Install: [Glama](https://glama.ai/mcp/connectors/com.changedon/changedon) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.changedon)
 
 
+- Name: [ebbr](https://ebbr.dev/en/mcp)
+
+  Description: Search published in-stock VPS availability and monthly prices
+
+  Auth: No
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/dev.ebbr/mcp)
+
+
+- Name: [FilmeeAi](https://filmee.app/developers)
+
+  Description: Turn a story idea into a narrated anime video, or auto-edit a talk video with subtitles and BGM
+
+  Auth: `OAuth`
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/app.filmee/anime-video) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=app.filmee)
+
+
+
+### Anti-Malware
+
+- API: [Scanify](https://scanify.to/developers)
+
+  Description: Checks links for phishing: redirects, domain age, look-alike brands, then allow, review or block
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Books
+
+- API: [Gurbani Soul Hukamnama](https://gurbanisoul.com/en/developers)
+
+  Description: Daily Hukamnama from Sri Harmandir Sahib, Amritsar: verbatim Gurmukhi, cited by Ang
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
 
 ### Business
 
@@ -496,6 +1071,17 @@
 
 
 ### Calendar
+
+- API: [Chronary](https://docs.chronary.ai)
+
+  Description: Per-agent calendars with availability, optional double-booking checks, webhooks and iCal feeds
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
 
 - API: [Hàbil](https://habil-api.mute-bush-e248.workers.dev/docs)
 
@@ -580,6 +1166,28 @@
   CORS: Unknown
 
 
+- API: [GP Digital Web Data](https://rapidapi.com/gpdigitaltools/api/gp-digital-web-data-api-2)
+
+  Description: Jobs from Greenhouse, Lever and Ashby, Shopify products, tech stack and website contacts
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [LinkBunny Placement Checker](https://getlinkbunny.com/docs/placement-checker.md)
+
+  Description: Check if a public page links to a given URL and report anchor text, rel and nofollow
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: No
+
+
 - API: [QuantumRand](https://quantumrand.org/docs)
 
   Description: Random bytes, integers and floats from a quantum random number generator
@@ -591,8 +1199,30 @@
   CORS: No
 
 
+- API: [Shotfly](https://shotfly.dev/docs)
+
+  Description: Website screenshot API: PNG, JPEG, WebP or PDF; failed captures and blank pages are never billed
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
 
 ### Documents & Productivity
+
+- API: [Rentley PDF](https://rentleyai.com/pdf-to-text-api.html)
+
+  Description: PDF to Markdown, text or table rows from a link or file, with OCR for scanned pages
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
 
 - API: [Revecto](https://docs.revecto.dev/docs)
 
@@ -618,6 +1248,19 @@
 
 
 ### Finance
+
+- API: [Agents Unite (⭐1)](https://github.com/rahiakil/agents-unite)
+
+  Description: Daily US equity news and sentiment ledger on git, per-ticker JSONL, keyless JSON API
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+  : 
+
 
 - API: [Contas da Lia](https://contasdalia.com.br/api/)
 
@@ -700,6 +1343,28 @@
 
 ### Health
 
+- API: [EDmedPrices](https://edmedprices.com/assistants)
+
+  Description: US cash prices for erectile dysfunction (ED) medicines at online clinics and pharmacies, each dated
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [Oushodh](https://oushodh.dev/docs)
+
+  Description: Bangladesh medicines: brands, generics, strengths, makers and MRP, checked against the DGDA register
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
 - API: [The Nursing Directory](https://thenursingdirectory.com/api)
 
   Description: US nurse pay by metro and state, travel nurse per diem by ZIP, nursing school costs
@@ -717,6 +1382,20 @@
 - API: [EveryNurseJob](https://everynursejob.com/api-docs/)
 
   Description: Open US nursing and healthcare jobs read from employers' own careers sites, with pay and filters
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Machine Learning
+
+- API: [AI Model Retirement Registry](https://deadlinefix.com/ai-model-retirement#registry-json)
+
+  Description: Shutdown dates and replacements for OpenAI, Anthropic, Gemini and Azure model IDs as one JSON file
 
   Auth: No
 
@@ -753,6 +1432,17 @@
   CORS: Yes
 
 
+- API: [Reference Source](https://referencesource.org/api/)
+
+  Description: Regulatory thresholds, deadlines and end-of-support dates, each with its source URL and quote
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
 - API: [Truvace](https://truvace.com/developers/api)
 
   Description: Sourced records of AI's measured gains and harms, each linked to its study or report, CC BY 4.0
@@ -767,6 +1457,20 @@
 - API: [VPSGrade](https://vpsgrade.com/openapi.json)
 
   Description: VPS plan prices, renewals, 1 to 3 year cost and dated price history back to 2023, with sources
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Personality
+
+- API: [DEEPER Questions](https://game.dientuductho.com/api)
+
+  Description: 250 deep conversation questions in English and Vietnamese, random or filtered by level and topic
 
   Auth: No
 
@@ -816,6 +1520,17 @@
 
 
 ### Social
+
+- API: [Euler Stream](https://www.eulerstream.com/docs)
+
+  Description: TikTok LIVE chat, gifts and viewers in real time over WebSocket, plus user, video and comment data
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
 
 - API: [Zernio](https://docs.zernio.com)
 
@@ -871,7 +1586,7 @@
 
 
 
-## [9. Awesome Lowcode](/content/antdimot/awesome-lowcode/week/README.md)
+## [34. Awesome Lowcode](/content/antdimot/awesome-lowcode/week/README.md)
 
 ### AI
 
@@ -884,7 +1599,7 @@
 
 *   [Form Mailroom for Google Forms](https://addons.greatwork.company/forms-notify) - Email form responses to anyone, route them by answer, and send respondents a copy of their answers. No restricted permissions. Free trial, then $49 a year or $5.99 a month, shown up front.
 
-## [10. Awesome Falsehood](/content/kdeldycke/awesome-falsehood/week/README.md)
+## [35. Awesome Falsehood](/content/kdeldycke/awesome-falsehood/week/README.md)
 
 ### Business
 
@@ -894,7 +1609,7 @@
 
 *   [Falsehoods about HTML](https://aartaka.me/falsehoods-html.html) - “Web is beautiful. Web is ugly. Web is astonishing. A part of this appeal is HTML, with its historical quirks.”
 
-## [11. Awesome Mqtt](/content/awesome-mqtt/awesome-mqtt/week/README.md)
+## [36. Awesome Mqtt](/content/awesome-mqtt/awesome-mqtt/week/README.md)
 
 ### Tools
 
@@ -906,31 +1621,48 @@
 
 *   [OpenXtraflame (⭐6)](https://github.com/Isno-Open/OpenXtraflame) - ESP32 firmware for Extraflame and Micronova pellet stoves that replaces the vendor cloud with local MQTT control, with Home Assistant discovery.
 
-## [12. Free for Dev](/content/ripienaar/free-for-dev/week/README.md)
+## [37. Free for Dev](/content/ripienaar/free-for-dev/week/README.md)
+
+### APIs, Data, and ML
+
+*   [NetAPI](https://netapi.com/help/api/) - Domain list data API. Without a key: 1,000 requests/day to the free JSON methods (rank in its Top 1M, checks against its compromised-domain, compromised-IP and adult-site lists, zone figures) and a search of newly registered domains. A free account adds domain and reverse IP lookups (50/day). The Top 1M and the threat lists are free daily downloads under CC BY 4.0.
+
+### Messaging and Streaming
+
+*   [WolfSMS](https://usewolfsms.com) - Let AI agents like Claude and ChatGPT read and send SMS from your own Android phone or iPhone. Free to use with 1 phone and unlimited agents.
 
 ### DNS
 
 *   [xip.nz](https://xip.nz/) - Free public wildcard DNS for local development and testing provided by [BTIT](https://btit.nz) and hosted in Wellington, New Zealand. A hostname such as `app.192-168-1-42.xip.nz` resolves to `192.168.1.42`. No account or API key required.
 
-## [13. Awesome Storybook](/content/lauthieb/awesome-storybook/week/README.md)
+### Storage and Media Processing
+
+*   [UrlChart](https://urlchart.com) - Legacy Google Image Charts compatible PNG rendering API (including QR codes). Free tier includes 1,000 unique renders/month per IP (edge cache hits uncounted), no signup, API key, or watermark, up to 1000 px / 1 MP.
+
+## [38. Awesome Storybook](/content/lauthieb/awesome-storybook/week/README.md)
 
 ### Community resources
 
+*   [Lost Pixel (⭐1.7k)](https://github.com/lost-pixel/lost-pixel) - Open source visual regression testing tool for Storybook, Ladle, Histoire and web pages.
 *   [Snapvisor](https://snapvisor.io/storybook) - Visual regression testing for Storybook. Takes one screenshot per story with the Storybook Vitest addon or the Test Runner, compares it with the approved baseline, and lets a reviewer approve or reject each change.
 
-## [14. Awesome Algorand](/content/aorumbayev/awesome-algorand/week/README.md)
+## [39. Awesome Algorand](/content/aorumbayev/awesome-algorand/week/README.md)
 
 ### Learning & Community / Community Utilities
 
 *   [KERBIQ](https://kerbiq.eu) - Timestamping API that writes SHA-256 file hashes into Algorand transactions and returns proof files that anyone can verify against a public indexer.
 
-## [15. Awesome Machine Learning](/content/josephmisiti/awesome-machine-learning/week/README.md)
+## [40. Awesome Machine Learning](/content/josephmisiti/awesome-machine-learning/week/README.md)
 
 ### JavaScript / General-Purpose Machine Learning
 
 *   [react-native-learnkit (⭐3)](https://github.com/benjaminharringtonrose/react-native-learnkit) - Run fitted scikit-learn pipelines and XGBoost, LightGBM and CatBoost models in React Native apps and on the web, on the device, with the same outputs as Python.
 
-## [16. Awesome Engineering Team Management](/content/kdeldycke/awesome-engineering-team-management/week/README.md)
+### Python / General-Purpose Machine Learning
+
+*   [splytters (⭐3)](https://github.com/gxlarson/splytters) - Python library for embedding-based adversarial, overlap, and distribution-balanced train/test splits (31 splitters and 50 difficulty sorters) with a scikit-learn-compatible API for text, image, audio, and tabular data. Interactive demo at [splytters.com](https://splytters.com) and paper at [arXiv:2611.40376](https://arxiv.org/abs/2611.40376).
+
+## [41. Awesome Engineering Team Management](/content/kdeldycke/awesome-engineering-team-management/week/README.md)
 
 ### Engineering to Management Transition
 
@@ -989,7 +1721,7 @@
 
 *   [How Complex Systems Fail](https://web.archive.org/web/20260730124852/https://stuff.mit.edu/afs/athena/course/2/2.75/resources/random/How%20Complex%20Systems%20Fail.pdf) - “Short treatise on the nature of failure; how failure is evaluated; how failure is attributed to proximate cause; and the resulting new understanding of patient safety”.
 
-## [17. Awesome Iam](/content/kdeldycke/awesome-iam/week/README.md)
+## [42. Awesome Iam](/content/kdeldycke/awesome-iam/week/README.md)
 
 ### Overview
 

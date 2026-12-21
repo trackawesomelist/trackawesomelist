@@ -10,6 +10,7 @@ A collection of awesome resources about @storybookjs ecosystem 🎨
 
 ### Community resources
 
+*   [Lost Pixel (⭐1.7k)](https://github.com/lost-pixel/lost-pixel) - Open source visual regression testing tool for Storybook, Ladle, Histoire and web pages.
 *   [Snapvisor](https://snapvisor.io/storybook) - Visual regression testing for Storybook. Takes one screenshot per story with the Storybook Vitest addon or the Test Runner, compares it with the approved baseline, and lets a reviewer approve or reject each change.
 
 ## [Dec 16, 2026](/content/2026/12/16/README.md)

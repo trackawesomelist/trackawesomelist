@@ -242,6 +242,8 @@ How do you learn data science? By doing data science, of course! Okay, okay - th
 
 *   [AgentFEM Simulation-to-Surrogate Mini-Lab](https://haoming-luo.github.io/agentfem/examples/simulation_to_surrogate/) - Compare raw and physics-informed features in a NumPy regression exercise using ten finite-element cases and a held-out split.
 
+*   [The Data Science Journey (⭐14)](https://github.com/Kanakbaghel/The_Data_Science_Journey) - An open-source learning hub with structured notes, cheat sheets, and curated tutorials covering Python, SQL, Machine Learning algorithms, NLP, Business Analytics, and GenAI.
+
 ### Free Courses
 
 **[`^        back to top        ^`](#awesome-data-science)**
@@ -530,7 +532,7 @@ These are some Machine Learning and Data Mining algorithms and models help you t
 
 #### TensorFlow Ecosystem
 
-*   [TensorFlow (⭐201k)](https://github.com/tensorflow/tensorflow)
+*   [TensorFlow (⭐200k)](https://github.com/tensorflow/tensorflow)
 *   [TensorLayer (⭐7.4k)](https://github.com/tensorlayer/TensorLayer)
 *   [TFLearn (⭐9.6k)](https://github.com/tflearn/tflearn)
 *   [Sonnet (⭐10k)](https://github.com/google-deepmind/sonnet)

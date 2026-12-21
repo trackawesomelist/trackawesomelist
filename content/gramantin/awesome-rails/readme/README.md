@@ -101,6 +101,7 @@ A curated list of awesome things related to Ruby on Rails
 *   [rails jobs on remoteok.com](https://remoteok.com/remote-ruby-jobs)
 *   [rails jobs on weworkremotely.com](https://weworkremotely.com/remote-ruby-on-rails-jobs)
 *   [rails jobs on Startup Jobs](https://startup.jobs/ruby-jobs)
+*   [rails jobs on jobseveryhour.com](https://jobseveryhour.com/roles/ruby-developer/)
 
 > Tip: You can find list of remote job boards including Rails jobs on [awesome-remote-job (⭐56k)](https://github.com/lukasz-madon/awesome-remote-job#job-boards)
 
@@ -428,6 +429,7 @@ A curated list of awesome things related to Ruby on Rails
 *   [caxlsx\_rails (⭐763)](https://github.com/caxlsx/caxlsx_rails) - A gem to generate entity-relationship diagram. [:red\_circle:](https://rubygems.org/gems/caxlsx_rails)
 *   [counter\_culture (⭐2.1k)](https://github.com/magnusvk/counter_culture) - A gem to provide counter caches. [:red\_circle:](https://rubygems.org/gems/counter_culture)
 *   [db\_validator (⭐21)](https://github.com/krzysztoff1/db-validator) - A gem to find records in your database that do not meet model validation requirements. [:red\_circle:](https://rubygems.org/gems/db_validator)
+*   [dead\_bro (⭐5)](https://github.com/rubydevro/dead_bro) - Performance monitoring and error tracking for Rails apps, with request traces, SQL timings and N+1 query detection. [:red\_circle:](https://rubygems.org/gems/dead_bro)
 *   [devise (⭐24k)](https://github.com/heartcombo/devise) - A gem to provide authentication. [:red\_circle:](https://rubygems.org/gems/devise)
 *   [doorkeeper (⭐5.5k)](https://github.com/doorkeeper-gem/doorkeeper) - A gem to introduce OAuth2 provider functionality. [:red\_circle:](https://rubygems.org/gems/doorkeeper)
 *   [draper (⭐5.3k)](https://github.com/drapergem/draper) - A gem to add presentation logic. [:red\_circle:](https://rubygems.org/gems/draper)

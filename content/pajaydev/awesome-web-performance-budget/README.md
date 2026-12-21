@@ -6,6 +6,12 @@
 
 [ Daily / [Weekly](/content/pajaydev/awesome-web-performance-budget/week/README.md) / [Overview](/content/pajaydev/awesome-web-performance-budget/readme/README.md) ]
 
+## [Dec 21, 2026](/content/2026/12/21/README.md)
+
+### Learn / Articles
+
+*   [How to improve the Core Web Vitals of a front-end app](https://vuetelemetry.com/articles/improve-core-web-vitals) - What LCP, INP and CLS measure and concrete fixes to stay inside a budget, SPA included.
+
 ## [Dec 18, 2026](/content/2026/12/18/README.md)
 
 ### Tools / Measurement Tools

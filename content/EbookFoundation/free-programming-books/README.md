@@ -2,7 +2,7 @@
 
 :books: Freely available programming books
 
-[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/EbookFoundation/free-programming-books/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) · ⭐ 400K · 🏷️ Books
+[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/EbookFoundation/free-programming-books/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books) · ⭐ 404K · 🏷️ Books
 
 [ Daily / [Weekly](/content/EbookFoundation/free-programming-books/week/README.md) / [Overview](/content/EbookFoundation/free-programming-books/readme/README.md) ]
 ## Related Files
@@ -12,6 +12,146 @@
 - [Free Programming Books (Japanese)](/content/EbookFoundation/free-programming-books/books/free-programming-books-ja/README.md)
 - [Free Programming Books (Spanish)](/content/EbookFoundation/free-programming-books/books/free-programming-books-es/README.md)
 - [Free Podcasts/Screencasts (English)](/content/EbookFoundation/free-programming-books/casts/free-podcasts-screencasts-en/README.md)
+
+## [Dec 21, 2026](/content/2026/12/21/README.md)
+
+### Rust / Sinatra
+
+*   [Zero to Beginner Rust](https://dogukancengiz.com/assets/files/zero-to-beginner-rust.pdf) - Muhammed Doğukan Cengiz (PDF)
+
+### SQL (implementation agnostic) / Play Scala
+
+*   [SQL Interview Preparation Handbook](https://programmingvalley.com/book/sql-interview-preparation-handbook-from-basics-to-advanced/) - Amr Abdelkarem (PDF)
+
+## [Dec 04, 2026](/content/2026/12/04/README.md)
+
+### Lean / TeX
+
+*   [Mathematics in Lean](https://leanprover-community.github.io/mathematics_in_lean/) - Jeremy Avigad, Patrick Massot (HTML, [PDF](https://leanprover-community.github.io/mathematics_in_lean/mathematics_in_lean.pdf)) (CC BY)
+
+## [Dec 01, 2026](/content/2026/12/01/README.md)
+
+### Python / Constraint Logic Programming (extended Prolog)
+
+*   [Geocomputation with Python](https://py.geocompx.org) - Michael Dorman, Anita Graser, Jakub Nowosad, Robin Lovelace (HTML) (CC BY-NC-SA)
+
+## [Nov 27, 2026](/content/2026/11/27/README.md)
+
+### Python / Constraint Logic Programming (extended Prolog)
+
+*   [Python Like You Mean It](https://www.pythonlikeyoumeanit.com) - Ryan Soklaski (HTML)
+
+## [Nov 24, 2026](/content/2026/11/24/README.md)
+
+### Linux / TeX
+
+*   [Linux, DevOps and SRE (⭐1)](https://github.com/ervinmckeats/linux-and-devops) - Ervin McKeats
+
+### PHP / PicoLisp
+
+*   [PHP Basics: Free Beginner Course With a Blog Project](https://codewithphp.com/series/php-basics/) - Code with PHP (HTML)
+
+### Raspberry Pi / Tornado
+
+*   [Raspberry Pi Beginner's Guide 4th Edition](https://web.archive.org/web/20230319151500/https://magpi.raspberrypi.com/books/beginners-guide-4th-ed) - The MagPi magazine (PDF) *( :card\_file\_box: archived)*
+
+## [Nov 22, 2026](/content/2026/11/22/README.md)
+
+### Go / Phoenix
+
+*   [Networking with Go, Made Easy](https://sazardev.github.io/networking-with-go/) - Omar Flores Salazar (HTML, PDF, EPUB) (CC BY-NC 4.0)
+
+### Python / Constraint Logic Programming (extended Prolog)
+
+*   [Python Courses](https://holdenweb.com/pybooks/) - Steve Holden (HTML) (CC BY-SA)
+
+## [Nov 08, 2026](/content/2026/11/08/README.md)
+
+### Arduino
+
+*   [Arduino Projects Book](https://web.archive.org/web/20260529073308/https://www.eitkw.com/wp-content/uploads/2020/03/Arduino_Projects_Book.pdf) - Scott Fitzgerald and Michael Shiloh (PDF) *( :card\_file\_box: archived)*
+
+### Assembly Language / Blazor
+
+*   [ARM Assembly Language Programming](https://web.archive.org/web/20260510194930/https://www.rigwit.co.uk/ARMBook/ARMBook.pdf) - Peter Knaggs (PDF) *( :card\_file\_box: archived)*
+
+### Bash / Non-X86
+
+*   [Getting Started with BASH](https://hypexr.org/bash_tutorial.html) (HTML)
+
+### C# / Non-X86
+
+*   [Dissecting a C# Application](https://damieng.com/blog/2007/dissecting-a-c-application-inside-sharpdevelop/) - Christian Holm, Bernhard Spuida, Mike Kruger
+
+### Fortran / Phoenix
+
+*   [Professional Programmer’s Guide to Fortran77 (2005)](https://web.archive.org/web/20230425151747/https://www.star.le.ac.uk/~cgp/prof77.pdf) - Clive G. Page (PDF) *( :card\_file\_box: archived)*
+
+### Groovy / Gradle
+
+*   [Building Java Projects with Gradle (⭐175)](https://github.com/spring-attic/gs-gradle)
+
+### JavaScript / Wicket
+
+*   [Google JavaScript Style Guide](https://google.github.io/styleguide/jsguide.html) - Aaron Whyte, Bob Jervis, Dan Pupius, Erik Arvidsson, Fritz Schneider, Robby Walker (HTML)
+*   [JavaScript with Classes](https://web.archive.org/web/20201031181255/https://diogoeichert.github.io/JSwC.epub) - Diogo Eichert (EPUB) *( :card\_file\_box: archived)*
+*   [Understanding JavaScript OOP](https://web.archive.org/web/20241214134605/https://robotlolita.me/2011/10/09/understanding-javascript-oop.html) - Quil (HTML) *( :card\_file\_box: archived)*
+
+### JavaScript / AngularJS
+
+*   [Unit Testing Best Practices in AngularJS](https://web.archive.org/web/20260524062111/https://www.andyshora.com/unit-testing-best-practices-angularjs.html) - Andy Shora (HTML) *( :card\_file\_box: archived)*
+
+### JavaScript / Backbone.js
+
+*   [Backbonejs Tutorials](https://web.archive.org/web/20260513072624/https://cdnjs.com/libraries/backbone.js/tutorials/) *( :card\_file\_box: archived)*
+*   [Building Single Page Web Apps with Backbone.js](https://web.archive.org/web/20160331234857/https://singlepagebook.supportbee.com/) *( :card\_file\_box: archived)*
+
+### JavaScript / Booty5.js
+
+*   [The Booty5 HTML5 Game Maker Manual](https://web.archive.org/web/20230204181012/http://booty5.com/booty5-free-html-game-maker-e-book-manual/) *( :card\_file\_box: archived)*
+
+### JavaScript / Next.js
+
+*   [The Next.js Handbook](https://web.archive.org/web/20260330142044/https://dtc-wsuv.org/dmyers19/dtc477-%20Advanced%20Multimedia%20Authoring/FlavioCopes-Handbooks/The%20Next%20Handbook/book.pdf) - Flavio Copes (PDF) *( :card\_file\_box: archived)*
+
+### JavaScript / React Native
+
+*   [The Ultimate Guide to React Native Optimization](https://www.callstack.com/ebooks/the-ultimate-guide-to-react-native-optimization) (PDF) *(email requested, not required)*
+
+### Jenkins / Vue.js
+
+*   [Jenkins User Handbook](https://www.jenkins.io/doc/book/) (HTML)
+
+### Linux / TeX
+
+*   [Ten Steps to Linux Survival: Bash for Windows People](https://web.archive.org/web/20200122153307/http://dullroar.com/book/TenStepsToLinuxSurvival.html) - Jim Lehmer *( :card\_file\_box: archived)*
+
+### OCaml / PicoLisp
+
+*   [OCaml Scientific Computing](https://ocaml.xyz) - Liang Wang, Jianxin Zhao (HTML) *( :construction: in process)*
+
+### Python / Constraint Logic Programming (extended Prolog)
+
+*   [Geographic Data Science with Python](https://geographicdata.science/book/) - Sergio Rey, Dani Arribas-Bel, Levi John Wolf (HTML)
+
+### Python / Django
+
+*   [All-Auth](https://docs.allauth.org/en/latest/) (HTML)
+*   [AutoComplete-Light](https://django-autocomplete-light.readthedocs.io/en/master/) (HTML)
+
+### R / Tornado
+
+*   [Learning Statistics with R](https://learningstatisticswithr.com) - Danielle Navarro
+
+### Scheme / Play Scala
+
+*   [Concrete Abstractions: An Introduction to Computer Science Using Scheme](https://web.archive.org/web/20160519080422/https://gustavus.edu/+max/concrete-abstractions.html) - M. Hailperin, B. Kaiser, K. Knight *( :card\_file\_box: archived)*
+
+## [Nov 01, 2026](/content/2026/11/01/README.md)
+
+### HTML and CSS / Spock Framework
+
+*   [Web Audio API](https://webaudioapi.com) - Boris Smus (HTML, PDF, EPUB, MOBI) (CC BY-NC-ND)
 
 ## [Oct 28, 2026](/content/2026/10/28/README.md)
 
@@ -134,10 +274,6 @@
 
 *   [JavaScript Patterns Collection](https://web.archive.org/web/20230521000355/http://shichuan.github.io/javascript-patterns/) - Shi Chuan (HTML) *( :card\_file\_box: archived)*
 
-### JavaScript / React
-
-*   [Learning Patterns](https://www.patterns.dev) - Lydia Hallie, Addy Osmani (HTML, EPUB, PDF)
-
 ### Pascal / PicoLisp
 
 *   [VSI Pascal for OpenVMS Reference Manual](https://web.archive.org/web/20230207090951/https://vmssoftware.com/docs/VSI_PASCAL_REF.pdf) - VMS Software (PDF) *( :card\_file\_box: archived)*
@@ -213,12 +349,6 @@
 ### Python / Constraint Logic Programming (extended Prolog)
 
 *   [Practical Python Programming](https://dabeaz-course.github.io/practical-python/) - David Beazley (HTML)
-
-## [Jun 30, 2026](/content/2026/06/30/README.md)
-
-### JavaScript / Wicket
-
-*   [Patterns.dev](https://www.patterns.dev) - Lydia Hallie, Addy Osmani (HTML)
 
 ## [Jun 23, 2026](/content/2026/06/23/README.md)
 
@@ -336,10 +466,6 @@
 
 ## [Nov 02, 2025](/content/2025/11/02/README.md)
 
-### JavaScript / Next.js
-
-*   [The Next.js Handbook](https://dtc-wsuv.org/dmyers19/dtc477-%20Advanced%20Multimedia%20Authoring/FlavioCopes-Handbooks/The%20Next%20Handbook/book.pdf) - Flavio Copes (PDF)
-
 ### JavaScript / Svelte
 
 *   [The Svelte Handbook](https://www.freecodecamp.org/news/the-svelte-handbook/) - Flavio Copes (HTML)
@@ -427,7 +553,6 @@
 *   [Bash Notes for Professionals](https://goalkicker.com/BashBook/) - Compiled from StackOverflow documentation (PDF)
 *   [BASH Programming (2000)](https://tldp.org/HOWTO/Bash-Prog-Intro-HOWTO.html) - Mike G. (HTML)
 *   [BashGuide](https://mywiki.wooledge.org/BashGuide) - Maarten Billemont (HTML) [(PDF)](http://s.ntnu.no/bashguide.pdf)
-*   [Getting Started with BASH](https://www.hypexr.org/bash_tutorial.php) (HTML)
 *   [Slackbook (2005)](https://slackbook.org) - Alan Hicks, Chris Lumens, David Cantrell, Logan Johnson (HTML, DocBook, Postscript, PDF)
 *   [The Bash Academy](https://guide.bash.academy) - Maarten Billemont (HTML)
 *   [The Linux Command Line](https://linuxcommand.org/tlcl.php) - William E. Shotts Jr. (PDF) (CC BY-NC-ND)
@@ -708,7 +833,7 @@
 
 ### Arduino
 
-*   [Science, Programming, Art and Radioelectronics Club (SPARC) (⭐77)](https://github.com/artyom-poptsov/SPARC) - Artyom V. Poptsov (PDF) (CC BY-SA)
+*   [Science, Programming, Art and Radioelectronics Club (SPARC) (⭐82)](https://github.com/artyom-poptsov/SPARC) - Artyom V. Poptsov (PDF) (CC BY-SA)
 
 ## [Mar 06, 2025](/content/2025/03/06/README.md)
 
@@ -733,7 +858,7 @@
 
 ### Java / Bootstrap
 
-*   [Learn Java for FTC (⭐185)](https://github.com/alan412/LearnJavaForFTC) - Alan Smith (PDF)
+*   [Learn Java for FTC (⭐189)](https://github.com/alan412/LearnJavaForFTC) - Alan Smith (PDF)
 
 ## [Oct 27, 2024](/content/2024/10/27/README.md)
 
@@ -755,12 +880,6 @@
 ### JavaScript / React
 
 *   [Quick Start](https://react.dev/learn)
-
-## [Oct 23, 2024](/content/2024/10/23/README.md)
-
-### Python / Constraint Logic Programming (extended Prolog)
-
-*   [Geographic Data Science with Python](https://geographicdata.science/book/intro.html) - Sergio Rey, Dani Arribas-Bel, Levi John Wolf (HTML)
 
 ## [Oct 18, 2024](/content/2024/10/18/README.md)
 
@@ -823,9 +942,9 @@
 
 ### HTML and CSS / Spock Framework
 
-*   [CSS Optimization Basics (⭐58)](https://github.com/frontenddogma/css-optimization-basics) – Jens Oliver Meiert
+*   [CSS Optimization Basics (⭐59)](https://github.com/frontenddogma/css-optimization-basics) – Jens Oliver Meiert
 *   [Rote Learning HTML & CSS](https://meiert.com/en/blog/rote-learning-html-and-css/) – Jens Oliver Meiert
-*   [Upgrade Your HTML (⭐9)](https://github.com/frontenddogma/upgrade-your-html) – Jens Oliver Meiert
+*   [Upgrade Your HTML (⭐10)](https://github.com/frontenddogma/upgrade-your-html) – Jens Oliver Meiert
 
 ## [Sep 04, 2024](/content/2024/09/04/README.md)
 
@@ -1025,10 +1144,6 @@
 
 ## [Oct 15, 2023](/content/2023/10/15/README.md)
 
-### Arduino
-
-*   [Arduino Projects Book](https://www.eitkw.com/wp-content/uploads/2020/03/Arduino_Projects_Book.pdf) - Scott Fitzgerald and Michael Shiloh (PDF)
-
 ### Jenkins / Vue.js
 
 *   [Jenkins Starter Guide Ebook](https://bugfender.com/wp-content/themes/bugfender-wordpress-theme/assets/docs/Jenkins-Starter-Guide-Ebook.pdf) (PDF)
@@ -1148,10 +1263,6 @@
 
 *   [An Introduction to the USA Computing Olympiad, Java Edition](https://darrenyao.com/usacobook/java.pdf) - Darren Yao (PDF)
 
-### JavaScript / Wicket
-
-*   [JavaScript with Classes](https://diogoeichert.github.io/JSwC.epub) - Diogo Eichert (EPUB)
-
 ### Python / PyOpenCl
 
 *   [Programming GPUs with Python: PyOpenCL and PyCUDA](http://homepages.math.uic.edu/~jan/mcs572f16/mcs572notes/lec29.html) - Jan Verschelde, University of Illinois Chicago (HTML)
@@ -1251,7 +1362,7 @@
 
 ### Python / Constraint Logic Programming (extended Prolog)
 
-*   [Learn Python 3 (⭐506)](https://github.com/animator/learn-python) - Ankit Mahato (PDF, HTML, Markdown)
+*   [Learn Python 3 (⭐510)](https://github.com/animator/learn-python) - Ankit Mahato (PDF, HTML, Markdown)
 
 ## [Nov 09, 2022](/content/2022/11/09/README.md)
 
@@ -1313,8 +1424,6 @@
 
 ### Python / Django
 
-*   [All-Auth](https://django-allauth.readthedocs.io/en/latest/overview.html) (HTML)
-*   [AutoComplete-Light](https://django-autocomplete-light.readthedocs.io/en/master/tutorial.html) (HTML)
 *   [Django Filters](https://django-filter.readthedocs.io/en/stable/) (HTML)
 *   [Django Official Documentation](https://buildmedia.readthedocs.org/media/pdf/django/4.1.x/django.pdf) (PDF) (4.1)
 *   [Django Storages](https://django-storages.readthedocs.io/en/latest/) (HTML)
@@ -1521,7 +1630,7 @@
 
 ### PHP / Laravel
 
-*   [Laravel Tips and Tricks (⭐211)](https://github.com/bobbyiliev/laravel-tips-and-tricks-ebook) - Bobby Iliev (Markdown, PDF)
+*   [Laravel Tips and Tricks (⭐212)](https://github.com/bobbyiliev/laravel-tips-and-tricks-ebook) - Bobby Iliev (Markdown, PDF)
 
 ### Q# / Tornado
 
@@ -1588,7 +1697,6 @@
 
 ### Raspberry Pi / Tornado
 
-*   [Raspberry Pi Beginner's Guide 4th Edition](https://magpi.raspberrypi.com/books/beginners-guide-4th-ed) - The MagPi magazine (PDF)
 *   [The Official Raspberry Pi Handbook 2023](https://magpi.raspberrypi.com/books/handbook-2023) - The MagPi magazine (PDF)
 
 ## [Oct 05, 2022](/content/2022/10/05/README.md)
@@ -1830,7 +1938,7 @@
 
 ### C++ / Non-X86
 
-*   [C++ Core Guidelines (⭐45k)](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md) - `edt.:` Bjarne Stroustrup, Herb Sutter
+*   [C++ Core Guidelines (⭐46k)](https://github.com/isocpp/CppCoreGuidelines/blob/master/CppCoreGuidelines.md) - `edt.:` Bjarne Stroustrup, Herb Sutter
 *   [C++ Programming](https://en.wikibooks.org/wiki/C%2B%2B_Programming) - Panic, et al.
 *   [Elements of Programming](http://elementsofprogramming.com) - Alexander Stepanov, Paul McJones (PDF)
 *   [Joint Strike Fighter, C++ Coding Standards](http://www.stroustrup.com/JSF-AV-rules.pdf) - Bjarne Stroustrup (PDF)
@@ -1914,7 +2022,6 @@
 
 ### JavaScript / Wicket
 
-*   [Google JavaScript Style Guide](https://google.github.io/styleguide/javascriptguide.xml) - Aaron Whyte, Bob Jervis, Dan Pupius, Erik Arvidsson, Fritz Schneider, Robby Walker (HTML)
 *   [JavaScript the Right Way (⭐8.7k)](https://github.com/braziljs/js-the-right-way) - William Oliveira, Allan Esquina (HTML)
 
 ### JavaScript / React
@@ -2108,7 +2215,7 @@
     *   [Building Skills in Object-Oriented Design, Release 2.2.1](https://web.archive.org/web/20150824204101/http://buildingskills.itmaybeahack.com/book/oodesign-python-2.2/latex/BuildingSkillsinOODesign.pdf) - Steven F. Lott (PDF) (2.2.1) *( :card\_file\_box: archived)*
     *   [Building Skills in Object-Oriented Design, Release 3.1](https://web.archive.org/web/20160322093622/http://buildingskills.itmaybeahack.com/book/oodesign-3.1/latex/BuildingSkillsinObject-OrientedDesign.pdf) - Steven F. Lott (PDF) (3.1) *( :card\_file\_box: archived)*
 *   [Introduction to Programming with Python](http://opentechschool.github.io/python-beginners/en/) (3.3)
-    *   [Introduction to Programming Using Python](http://python-ebook.blogspot.co.uk) - Cody Jackson (1st edition) (2.3)
+    *   [Introduction to Programming Using Python](https://web.archive.org/web/20180507220400/http://python-ebook.blogspot.co.uk/) - Cody Jackson (1st edition) (2.3) *( :card\_file\_box: archived)*
 *   [Non-Programmer's Tutorial for Python 3](https://en.wikibooks.org/wiki/Non-Programmer%27s_Tutorial_for_Python_3) - Wikibooks (3.3)
     *   [Non-Programmer's Tutorial for Python 2.6](https://en.wikibooks.org/wiki/Non-Programmer%27s_Tutorial_for_Python_2.6) - Wikibooks (2.6)
 *   [Python Module of the Week](https://pymotw.com/3/) (3.x)
@@ -2308,7 +2415,7 @@
 
 ### OCaml / PicoLisp
 
-*   [Unix System Programming in OCaml](http://ocaml.github.io/ocamlunix/) - Xavier Leroy, Didier Rémy (HTML, [GitHub Repo (⭐300)](https://github.com/ocaml/ocamlunix/))
+*   [Unix System Programming in OCaml](http://ocaml.github.io/ocamlunix/) - Xavier Leroy, Didier Rémy (HTML, [GitHub Repo (⭐298)](https://github.com/ocaml/ocamlunix/))
 
 ### Solidity / Play Scala
 
@@ -2319,10 +2426,6 @@
 ### HTML and CSS / Spock Framework
 
 *   [Learning sass](https://riptutorial.com/Download/sass.pdf) - Compiled from Stack Overflow documentation (PDF)
-
-### JavaScript / React Native
-
-*   [The Ultimate Guide to React Native Optimization](https://www.callstack.com/blog/download-the-ultimate-guide-to-react-native-optimization-ebook) (PDF) *(email requested, not required)*
 
 ## [Feb 13, 2022](/content/2022/02/13/README.md)
 
@@ -2365,7 +2468,7 @@
 
 ### Smalltalk / Play Scala
 
-*   [Squeak by Example (⭐33)](https://github.com/hpi-swa-lab/SqueakByExample-english)
+*   [Squeak by Example (⭐34)](https://github.com/hpi-swa-lab/SqueakByExample-english)
 
 ## [Nov 11, 2021](/content/2021/11/11/README.md)
 
@@ -2603,7 +2706,7 @@
 
 ### C / Non-X86
 
-*   [Coursebook (⭐3.8k)](https://github.com/illinois-cs241/coursebook) - B. Venkatesh, L. Angrave, et al.
+*   [Coursebook (⭐4k)](https://github.com/illinois-cs241/coursebook) - B. Venkatesh, L. Angrave, et al.
 
 ## [Oct 10, 2021](/content/2021/10/10/README.md)
 
@@ -2718,10 +2821,6 @@
 *   [Creating Mobile Apps with Xamarin.Forms C#](https://developer.xamarin.com/guides/xamarin-forms/creating-mobile-apps-xamarin-forms/) - Charles Petzold
 *   [Mastering Xamarin UI Development, Second Edition](https://www.packtpub.com/free-ebook/mastering-xamarin-ui-development-second-edition/9781788995511) - Steven F. Daniel (Packt account *required*)
 
-### Jenkins / Vue.js
-
-*   [Jenkins User Handbook](https://www.jenkins.io/user-handbook.pdf) (PDF)
-
 ### Kotlin / Vue.js
 
 *   [Learning Kotlin](https://riptutorial.com/Download/kotlin.pdf) - Compiled from StackOverflow Documentation (PDF) (CC BY-SA)
@@ -2774,7 +2873,7 @@
 
 ### Graphs / GraphQL
 
-*   [Fullstack GraphQL (⭐599)](https://github.com/GraphQLCollege/fullstack-graphql) (CC BY-NC-SA)
+*   [Fullstack GraphQL (⭐598)](https://github.com/GraphQLCollege/fullstack-graphql) (CC BY-NC-SA)
 
 ### Language Agnostic / TeX
 
@@ -2821,7 +2920,6 @@
 *   [AngularJS Succinctly](https://www.syncfusion.com/resources/techportal/ebooks/angularjs) - Frederik Dietz (PDF, EPUB, Kindle) (email address *requested*, not required)
 *   [AngularJS Tutorial](https://docs.angularjs.org/tutorial) (HTML)
 *   [Seven-Part Introduction to AngularJS](http://ngokevin.com/blog/angular-1/) - Keving Ngo (HTML, [:package: demos, open-sourced examples (⭐1)](https://github.com/ngokevin/angularbook))
-*   [Unit Testing Best Practices in AngularJS](http://andyshora.com/unit-testing-best-practices-angularjs.html) - Andy Shora (HTML)
 
 ### TypeScript / Angular
 
@@ -2849,7 +2947,6 @@
 *   [Fortran information & resources](https://www.fortranplus.co.uk/fortran-information/) - fortranplus.co.uk (HTML)
 *   [FORTRAN Performance Tuning co-Guide (1998)](https://www.ibiblio.org/pub/languages/fortran/unct.html) - Timothy C. Prince (HTML)
 *   [Modern Fortran Tutorial](https://masuday.github.io/fortran_tutorial/) - Yutaka Masuda (HTML)
-*   [Professional Programmer’s Guide to Fortran77 (2005)](https://www.star.le.ac.uk/~cgp/prof77.pdf) - Clive G. Page (PDF)
 
 ## [Aug 26, 2021](/content/2021/08/26/README.md)
 
@@ -2874,7 +2971,7 @@
 
 ### Go / Phoenix
 
-*   [The Little Go Book (⭐2.3k)](https://github.com/karlseguin/the-little-go-book) - Karl Seguin ([PDF](https://www.openmymind.net/assets/go/go.pdf), [ePUB](https://www.openmymind.net/assets/go/go.epub)) (CC BY-NC-SA)
+*   [The Little Go Book (⭐2.4k)](https://github.com/karlseguin/the-little-go-book) - Karl Seguin ([PDF](https://www.openmymind.net/assets/go/go.pdf), [ePUB](https://www.openmymind.net/assets/go/go.epub)) (CC BY-NC-SA)
 
 ### Linux / TeX
 
@@ -2909,7 +3006,7 @@
 
 ### Delphi / Pascal / Non-X86
 
-*   [Modern Object Pascal Introduction for Programmers (⭐216)](https://github.com/michaliskambi/modern-pascal-introduction) - Michalis Kamburelis ([AsciiDoc (⭐216)](https://github.com/michaliskambi/modern-pascal-introduction/blob/master/modern_pascal_introduction.adoc#logical-relational-and-bit-wise-operators), [HTML](https://castle-engine.io/modern_pascal_introduction.html), [PDF](https://castle-engine.io/modern_pascal_introduction.pdf))
+*   [Modern Object Pascal Introduction for Programmers (⭐218)](https://github.com/michaliskambi/modern-pascal-introduction) - Michalis Kamburelis ([AsciiDoc (⭐218)](https://github.com/michaliskambi/modern-pascal-introduction/blob/master/modern_pascal_introduction.adoc#logical-relational-and-bit-wise-operators), [HTML](https://castle-engine.io/modern_pascal_introduction.html), [PDF](https://castle-engine.io/modern_pascal_introduction.pdf))
 
 ## [Jun 17, 2021](/content/2021/06/17/README.md)
 
@@ -2927,7 +3024,7 @@
 
 ### SQL (implementation agnostic) / Play Scala
 
-*   [Introduction to SQL (⭐500)](https://github.com/bobbyiliev/introduction-to-sql) - Bobby Iliev (Markdown, PDF)
+*   [Introduction to SQL (⭐507)](https://github.com/bobbyiliev/introduction-to-sql) - Bobby Iliev (Markdown, PDF)
 
 ## [May 07, 2021](/content/2021/05/07/README.md)
 
@@ -3009,7 +3106,7 @@
 
 ### .NET Core / PicoLisp
 
-*   [Clean Code .NET (⭐7.7k)](https://github.com/thangchung/clean-code-dotnet)
+*   [Clean Code .NET (⭐7.8k)](https://github.com/thangchung/clean-code-dotnet)
 *   [Entity Framework Core Succinctly](https://www.syncfusion.com/succinctly-free-ebooks/entity-frame-work-core-succinctly) - Ricardo Peres
 *   [.NET documentation - Microsoft Docs](https://docs.microsoft.com/en-us/dotnet/)
 *   [Using .NET Core, Docker, and Kubernetes Succinctly](https://www.syncfusion.com/ebooks/using-netcore-docker-and-kubernetes-succinctly) - Michele Aponte
@@ -3073,12 +3170,6 @@
 *   [MIA 90-02: BETA Compiler - Reference Manual](https://beta.cs.au.dk/Manuals/latest/compiler/index.html) - Mjølner Informatics
 *   [MIA 94-26: BETA Language Introduction - Tutorial](https://beta.cs.au.dk/Manuals/latest/beta-intro/index.html) - Mjølner Informatics
 *   [MIA 99-41: BETA Language Modifications - Reference Manual](https://beta.cs.au.dk/Manuals/latest/beta/beta-index.html) - Mjølner Informatics
-
-## [Dec 14, 2020](/content/2020/12/14/README.md)
-
-### OCaml / PicoLisp
-
-*   [OCaml Scientific Computing](https://ocaml.xyz/book/) - Liang Wang, Jianxin Zhao (HTML) *( :construction: in process)*
 
 ## [Dec 11, 2020](/content/2020/12/11/README.md)
 
@@ -3301,7 +3392,6 @@
 *   [The Problem with Native JavaScript APIs](https://www.oreilly.com/programming/free/native-javascript-apis.csp) - Nicholas C. Zakas (PDF, email address *requested*)
 *   [Thinking in JavaScript](https://www.amazon.com/Thinking-JavaScript-Aravind-Shenoy-ebook/dp/B00JUI6LUQ) - Aravind Shenoy (Kindle)
 *   [Understanding ECMAScript 6](https://leanpub.com/understandinges6/read) - Nicholas C. Zakas (HTML)
-*   [Understanding JavaScript OOP](http://robotlolita.me/2011/10/09/understanding-javascript-oop.html) - Quil (HTML)
 *   [You Don't Know JS (⭐185k)](https://github.com/getify/You-Dont-Know-JS) - Kyle Simpson (HTML, PDF, EPUB, MOBI)
 
 ### JavaScript / jQuery
@@ -3427,7 +3517,7 @@
 
 ### Ruby / Ruby on Rails
 
-*   [Api on Rails 6 (⭐383)](https://github.com/madeindjs/api_on_rails) - Alexandre Rousseau
+*   [Api on Rails 6 (⭐379)](https://github.com/madeindjs/api_on_rails) - Alexandre Rousseau
 
 ## [Oct 26, 2020](/content/2020/10/26/README.md)
 
@@ -3479,7 +3569,7 @@
 
 ### Ruby / Tornado
 
-*   [Ruby Best Practices (⭐313)](https://github.com/practicingruby/rbp-book/tree/gh-pages/pdfs) - Gregory Brown (PDF)
+*   [Ruby Best Practices (⭐312)](https://github.com/practicingruby/rbp-book/tree/gh-pages/pdfs) - Gregory Brown (PDF)
 
 ## [Oct 22, 2020](/content/2020/10/22/README.md)
 
@@ -3518,7 +3608,6 @@
 
 ### Assembly Language / Blazor
 
-*   [ARM Assembly Language Programming](http://www.rigwit.co.uk/ARMBook/ARMBook.pdf) - Peter Knaggs (PDF) *( :construction: in process)*
 *   [x86 Disassembly](https://en.wikibooks.org/wiki/X86_Disassembly) - Wikibooks
 
 ### Haskell / Spock Framework
@@ -3620,7 +3709,6 @@
 ### R / Tornado
 
 *   [Efficient R programming](https://csgillespie.github.io/efficientR/) - Colin Gillespie, Robin Lovelace
-*   [Learning Statistics with R](https://learningstatisticswithr.com/book/) - Danielle Navarro
 
 ## [Oct 09, 2020](/content/2020/10/09/README.md)
 
@@ -3657,7 +3745,7 @@
 ### Raku / Tornado
 
 *   [Perl 6 at a Glance](https://andrewshitov.com/wp-content/uploads/2020/01/Perl-6-at-a-Glance.pdf) - Andrew Shitov (PDF)
-*   [Raku Guide](https://raku.guide) (HTML) [(PDF) (⭐201)](https://github.com/hankache/rakuguide) (CC BY-SA)
+*   [Raku Guide](https://raku.guide) (HTML) [(PDF) (⭐204)](https://github.com/hankache/rakuguide) (CC BY-SA)
 *   [Raku One-Liners](https://andrewshitov.com/wp-content/uploads/2020/01/Raku-One-Liners.pdf) - Andrew Shitov (PDF)
 *   [Raku Programming](https://en.wikibooks.org/wiki/Raku_Programming) - Wikibooks (HTML)
 *   [Using Perl 6 (⭐287)](https://github.com/perl6/book/) *( :construction: project is dead)*
@@ -4071,7 +4159,7 @@
 
 ### ABAP
 
-*   [SAP Code Style Guides - Clean ABAP (⭐2k)](https://github.com/SAP/styleguides/blob/master/clean-abap/CleanABAP.md)
+*   [SAP Code Style Guides - Clean ABAP (⭐2.1k)](https://github.com/SAP/styleguides/blob/master/clean-abap/CleanABAP.md)
 
 ## [Oct 30, 2019](/content/2019/10/30/README.md)
 
@@ -4160,7 +4248,7 @@
 
 ### C / Non-X86
 
-*   [Bare-metal programming for ARM (⭐858)](https://github.com/umanovskis/baremetal-arm) - Daniels Umanovskis [(PDF)](https://umanovskis.se/files/arm-baremetal-ebook.pdf)
+*   [Bare-metal programming for ARM (⭐862)](https://github.com/umanovskis/baremetal-arm) - Daniels Umanovskis [(PDF)](https://umanovskis.se/files/arm-baremetal-ebook.pdf)
 
 ## [Jan 02, 2019](/content/2019/01/02/README.md)
 
@@ -4512,15 +4600,9 @@
 ### JavaScript / Backbone.js
 
 *   [A pragmatic guide to Backbone.js apps](http://pragmatic-backbone.com)
-*   [Backbonejs Tutorials](https://cdnjs.com/libraries/backbone.js/tutorials/)
-*   [Building Single Page Web Apps with Backbone.js](https://singlepagebook.supportbee.com) *( :construction: in process)*
 *   [Developing Backbone.js Applications](http://addyosmani.github.io/backbone-fundamentals/)
 *   [Getting Started with Backbone.js](http://net.tutsplus.com/tutorials/javascript-ajax/getting-started-with-backbone-js/)
 *   [How to share Backbone.js models with node.js](http://amirmalik.net/2010/11/27/how-to-share-backbonejs-models-with-nodejs)
-
-### JavaScript / Booty5.js
-
-*   [The Booty5 HTML5 Game Maker Manual](http://booty5.com/booty5-free-html-game-maker-e-book-manual/)
 
 ### JavaScript / D3.js
 
@@ -4641,7 +4723,7 @@
 
 ### Elixir / Non-X86
 
-*   [Joy of Elixir](https://joyofelixir.com) - Ryan Bigg (HTML) - [Source (⭐157)](https://github.com/radar/joyofelixir) *( :construction: in process)*
+*   [Joy of Elixir](https://joyofelixir.com) - Ryan Bigg (HTML) - [Source (⭐158)](https://github.com/radar/joyofelixir) *( :construction: in process)*
 
 ## [Nov 01, 2017](/content/2017/11/01/README.md)
 
@@ -4818,11 +4900,11 @@
 
 ### Erlang / Phoenix
 
-*   [Stuff Goes Bad: Erlang in Anger](https://www.erlang-in-anger.com) - Fred Herbert (PDF)
+*   [Stuff Goes Bad: Erlang in Anger](https://www.erlang-in-anger.com) - Fred Hebert (PDF)
 
 ### Python / Constraint Logic Programming (extended Prolog)
 
-*   [Build applications in Python the antitextbook (⭐580)](http://github.com/thewhitetulip/build-app-with-python-antitextbook) (3.x) (HTML, PDF, EPUB, Mobi)
+*   [Build applications in Python the antitextbook (⭐578)](http://github.com/thewhitetulip/build-app-with-python-antitextbook) (3.x) (HTML, PDF, EPUB, Mobi)
 
 ## [Feb 24, 2017](/content/2017/02/24/README.md)
 
@@ -4898,10 +4980,6 @@
 
 *   [Go for Javascript Developers (⭐1.2k)](https://github.com/bulim/go-for-javascript-developers)
 
-### Linux / TeX
-
-*   [Ten Steps to Linux Survival: Bash for Windows People](http://dullroar.com/book/TenStepsToLinuxSurvival.html) - Jim Lehmer
-
 ### Python / Constraint Logic Programming (extended Prolog)
 
 *   [SICP in Python](http://www-inst.eecs.berkeley.edu/~cs61a/sp12/book/) (3.2)
@@ -4937,7 +5015,7 @@
 
 ### Unix / Deno
 
-*   [Unix as IDE (⭐398)](https://github.com/mrzool/unix-as-ide) - Tom Ryder (epub, mobi)
+*   [Unix as IDE (⭐399)](https://github.com/mrzool/unix-as-ide) - Tom Ryder (epub, mobi)
 
 ## [Oct 02, 2016](/content/2016/10/02/README.md)
 
@@ -5090,7 +5168,6 @@
 
 ### Scheme / Play Scala
 
-*   [Concrete Abstractions: An Introduction to Computer Science Using Scheme](https://gustavus.edu/+max/concrete-abstractions.html) - M. Hailperin, B. Kaiser, K. Knight
 *   [Simply Scheme: Introducing Computer Science](http://www.cs.berkeley.edu/~bh/ss-toc2.html) - B. Harvey, M. Wright
 
 ### Smalltalk / Play Scala
@@ -5208,7 +5285,7 @@
 
 ### Ruby / Sinatra
 
-*   [Sinatra Book (⭐677)](https://github.com/sinatra/sinatra-book)
+*   [Sinatra Book (⭐678)](https://github.com/sinatra/sinatra-book)
 
 ## [Dec 13, 2015](/content/2015/12/13/README.md)
 
@@ -5369,7 +5446,7 @@
 
 ### VHDL / Deno
 
-*   [Free Range VHDL (⭐362)](https://github.com/fabriziotappero/Free-Range-VHDL-book) - Bryan Mealy, Fabrizio Tappero (TeX and PDF)
+*   [Free Range VHDL (⭐367)](https://github.com/fabriziotappero/Free-Range-VHDL-book) - Bryan Mealy, Fabrizio Tappero (TeX and PDF)
 
 ## [Nov 13, 2015](/content/2015/11/13/README.md)
 
@@ -5570,10 +5647,6 @@
 
 ## [Oct 22, 2015](/content/2015/10/22/README.md)
 
-### C# / Non-X86
-
-*   [Dissecting a C# Application](https://damieng.com/blog/2007/11/08/dissecting-a-c-application-inside-sharpdevelop) - Christian Holm, Bernhard Spuida, Mike Kruger
-
 ### Prolog / Zend
 
 *   [Coding Guidelines for Prolog](http://arxiv.org/abs/0911.2899) - Michael A. Covington, Roberto Bagnara, Richard A. O'Keefe, Jan Wielemaker, Simon Price
@@ -5682,10 +5755,6 @@
 
 ## [Aug 15, 2014](/content/2014/08/15/README.md)
 
-### Groovy / Gradle
-
-*   [Building Java Projects with Gradle](http://spring.io/guides/gs/gradle/)
-
 ### Perl / PicoLisp
 
 *   [Template Toolkit Documentation](http://template-toolkit.org/docs/index.html)
@@ -5787,13 +5856,13 @@
 
 ### Ruby / Tornado
 
-*   [Practicing Ruby (⭐692)](https://github.com/elm-city-craftworks/practicing-ruby-manuscripts)
+*   [Practicing Ruby (⭐689)](https://github.com/elm-city-craftworks/practicing-ruby-manuscripts)
 
 ## [May 14, 2014](/content/2014/05/14/README.md)
 
 ### D / Non-X86
 
-*   [D Templates Tutorial (⭐234)](https://github.com/PhilippeSigaud/D-templates-tutorial)
+*   [D Templates Tutorial (⭐233)](https://github.com/PhilippeSigaud/D-templates-tutorial)
 
 ## [May 13, 2014](/content/2014/05/13/README.md)
 
@@ -5931,7 +6000,7 @@
 
 ### Scala / Sinatra
 
-*   [EAI Patterns with Actor Model (⭐14)](https://github.com/alexanderfefelov/eai-patterns-with-actor-model) - Vaughn Vernon
+*   [EAI Patterns with Actor Model (⭐15)](https://github.com/alexanderfefelov/eai-patterns-with-actor-model) - Vaughn Vernon
 
 ## [Jan 17, 2014](/content/2014/01/17/README.md)
 
@@ -6053,10 +6122,6 @@
 *   [SDL::Manual Writing Games in Perl (⭐69)](https://github.com/PerlGameDev/SDL_Manual)
 
 ## [Nov 16, 2013](/content/2013/11/16/README.md)
-
-### HTML and CSS / Spock Framework
-
-*   [Web Audio API](http://chimera.labs.oreilly.com/books/1234000001552) - Boris Smus
 
 ### MATLAB / PicoLisp
 
