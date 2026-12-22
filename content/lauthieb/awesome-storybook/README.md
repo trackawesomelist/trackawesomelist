@@ -6,6 +6,12 @@ A collection of awesome resources about @storybookjs ecosystem 🎨
 
 [ Daily / [Weekly](/content/lauthieb/awesome-storybook/week/README.md) / [Overview](/content/lauthieb/awesome-storybook/readme/README.md) ]
 
+## [Dec 22, 2026](/content/2026/12/22/README.md)
+
+### Examples
+
+*   [Drydock - Design System](https://drydock.design/storybook/)
+
 ## [Dec 21, 2026](/content/2026/12/21/README.md)
 
 ### Community resources

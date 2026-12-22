@@ -28,6 +28,10 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [go-snaps (⭐272)](https://github.com/gkampitakis/go-snaps) - Jest-like snapshot testing in Golang.
 
+### Web Frameworks
+
+*   [GoFastr (⭐25)](https://github.com/DonaldMurillo/gofastr) - Full-stack web framework with server-rendered UI, SQLite/Postgres, auth and MCP tools, shipped as a single binary.
+
 ### Other Software / Libraries for creating HTTP middlewares
 
 *   [adOmnia (⭐58)](https://github.com/Andrea-Cavallo/adOmnia) - Local-first desktop application with an API client, mock server, load testing, database and Kafka clients, and a Go IDE with debugging.
@@ -265,7 +269,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ### Messaging
 
-*   [goncordia](https://github.com/kirimatt/goncordia) - Background job queue on the database you already use (Postgres, MySQL, SQLite, MongoDB, Redis and more), with transactional enqueue and typed futures.
+*   [goncordia (⭐52)](https://github.com/kirimatt/goncordia) - Background job queue on the database you already use (Postgres, MySQL, SQLite, MongoDB, Redis and more), with transactional enqueue and typed futures.
 
 ### Networking
 
@@ -5831,7 +5835,7 @@ A curated list of awesome Go frameworks, libraries and software
 *   [randomforest (⭐62)](https://github.com/malaschitz/randomForest) - Easy to use Random Forest library for Go.
 *   [regommend (⭐313)](https://github.com/muesli/regommend) - Recommendation & collaborative filtering engine.
 *   [shield (⭐160)](https://github.com/eaigner/shield) - Bayesian text classifier with flexible tokenizers and storage backends for Go.
-*   [tfgo](https://github.com/galeone/tfgo) - Easy to use Tensorflow bindings: simplifies the usage of the official Tensorflow Go bindings. Define computational graphs in Go, load and execute models trained in Python.
+*   [tfgo (⭐2.5k)](https://github.com/galeone/tfgo) - Easy to use Tensorflow bindings: simplifies the usage of the official Tensorflow Go bindings. Define computational graphs in Go, load and execute models trained in Python.
 *   [Varis (⭐55)](https://github.com/Xamber/Varis) - Golang Neural Network.
 
 ### Messaging

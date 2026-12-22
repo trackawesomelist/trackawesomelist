@@ -84,6 +84,7 @@ Contributions welcome! Please follow the [contributing guidelines (⭐1.9k)](htt
 *   [CroptimizR (⭐32)](https://github.com/SticsRPacks/CroptimizR) - R package for parameter estimation and uncertainty analysis of crop models.
 *   [DSSAT (⭐239)](https://github.com/DSSAT/dssat-csm-os) - Decision Support System for Agrotechnology Transfer cropping system model.
 *   [Epicrop.jl](https://codeberg.org/adamhsparks/Epicrop.jl) - Crop disease epidemic simulation using a compartmental (HLIP) model, in Julia.
+*   [Field Book (⭐87)](https://github.com/PhenoApps/Field-Book) - Open-source Android app for collecting phenotypic data in field research plots.
 *   [FielDHub (⭐60)](https://github.com/DidierMurilloF/FielDHub) - R/Shiny app for designing agricultural field experiments.
 *   [Open Plant Pathology](https://openplantpathology.netlify.app/) - A community that values open data and computational tools for advancing epidemiology and pathogen population biology and ecology.
 *   [Phenomenal (⭐45)](https://github.com/openalea/phenomenal) - 3D plant phenotyping and organ segmentation from multi-view images.
@@ -155,7 +156,7 @@ Country and location-specific reference data for markets, land records, and grow
 
 *   [AnimalTrakker](https://gitlab.com/animaltrakker_system/animaltrakker_farm_mobile) - Mobile record keeping for sheep and goat flocks.
 *   [DigiAgriApp](https://gitlab.com/digiagriapp/digiagriapp-server) - Field and orchard data management server with sensor and remote-sensing integration.
-*   [Ekylibre (⭐497)](https://github.com/ekylibre/ekylibre) - Farm management information system for farmers and small enterprises built with Ruby on Rails and PostgreSQL/PostGIS.
+*   [Ekylibre (⭐499)](https://github.com/ekylibre/ekylibre) - Farm management information system for farmers and small enterprises built with Ruby on Rails and PostgreSQL/PostGIS.
 *   [farmOS (⭐1.4k)](https://github.com/farmOS/farmOS) - Web-based farm record keeping application built with Drupal and PHP.
 *   [GrowerHub (⭐7)](https://github.com/aspinozaxxx-lab/growerhub) - Greenhouse and small-farm management with Zigbee2MQTT monitoring, plant and watering journals, and lighting and irrigation automation.
 *   [GrowGood](https://gitlab.com/growgood) - GrowGood is an open-source farm management platform using open standards like ValueFlows and JSON-LD to help track and share interoperable data across agricultural operations and marketplaces.
@@ -169,7 +170,7 @@ Country and location-specific reference data for markets, land records, and grow
 
 ### GIS Resources
 
-*   [Awesome GIS (⭐5.6k)](https://github.com/sshuair/awesome-gis) - Awesome GIS is a list collecting abundant GIS related sources.
+*   [Awesome GIS (⭐5.7k)](https://github.com/sshuair/awesome-gis) - Awesome GIS is a list collecting abundant GIS related sources.
 
 ### GIS Platforms
 
@@ -217,8 +218,8 @@ Software for moving food beyond the farm gate: farmer marketplaces, food co-ops,
 
 *   [FoodCoopShop (⭐124)](https://github.com/foodcoopshop/foodcoopshop) - Ordering and stock software for food co-ops and local farm shops.
 *   [foodsharing](https://gitlab.com/foodsharing-dev/foodsharing) - Platform behind foodsharing.de, coordinating volunteers who rescue surplus food.
-*   [Foodsoft (⭐361)](https://github.com/foodcoops/foodsoft) - Ordering, accounting and member management for non-profit food co-ops.
-*   [Juntagrico (⭐55)](https://github.com/juntagrico/juntagrico) - Management platform for community-supported agriculture: memberships, shares, deliveries and work shifts.
+*   [Foodsoft (⭐362)](https://github.com/foodcoops/foodsoft) - Ordering, accounting and member management for non-profit food co-ops.
+*   [Juntagrico (⭐56)](https://github.com/juntagrico/juntagrico) - Management platform for community-supported agriculture: memberships, shares, deliveries and work shifts.
 *   [Karrot](https://codeberg.org/karrot/karrot-frontend) - Organising tool for grassroots groups that save and share food.
 *   [Open Food Facts (⭐1.2k)](https://github.com/openfoodfacts/openfoodfacts-server) - Collaborative open database of food products worldwide, with ingredients, nutrition and allergen data under ODbL and a free read API.
 *   [Open Food Network (⭐1.3k)](https://github.com/openfoodfoundation/openfoodnetwork) - Online marketplace for farmers and food hubs to sell directly to eaters.

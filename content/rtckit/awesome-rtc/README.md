@@ -6,6 +6,12 @@
 
 [ Daily / [Weekly](/content/rtckit/awesome-rtc/week/README.md) / [Overview](/content/rtckit/awesome-rtc/readme/README.md) ]
 
+## [Dec 22, 2026](/content/2026/12/22/README.md)
+
+### Operations / Monitoring
+
+*   [YAMS Analyzer (⭐1)](https://github.com/Leonezz/media-server) - Desktop tool for inspecting frame timestamps and codec headers in RTSP and Media over QUIC streams.
+
 ## [Dec 21, 2026](/content/2026/12/21/README.md)
 
 ### Server Software / Media Servers

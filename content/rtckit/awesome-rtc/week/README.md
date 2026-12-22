@@ -12,6 +12,10 @@
 
 *   [Galene (⭐1.5k)](https://github.com/jech/galene) - WebRTC videoconferencing server (SFU) written in Go, designed for small groups and teaching.
 
+### Operations / Monitoring
+
+*   [YAMS Analyzer (⭐1)](https://github.com/Leonezz/media-server) - Desktop tool for inspecting frame timestamps and codec headers in RTSP and Media over QUIC streams.
+
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
 ### Server Software / General Purpose

@@ -6,6 +6,12 @@ Open source technology for agriculture, farming, and gardening
 
 [ Daily / [Weekly](/content/brycejohnston/awesome-agriculture/week/README.md) / [Overview](/content/brycejohnston/awesome-agriculture/readme/README.md) ]
 
+## [Dec 22, 2026](/content/2026/12/22/README.md)
+
+### Crop Modeling, Phenotyping, and Pathology
+
+*   [Field Book (⭐87)](https://github.com/PhenoApps/Field-Book) - Open-source Android app for collecting phenotypic data in field research plots.
+
 ## [Dec 15, 2026](/content/2026/12/15/README.md)
 
 ### Calculators
@@ -78,8 +84,8 @@ Open source technology for agriculture, farming, and gardening
 
 *   [FoodCoopShop (⭐124)](https://github.com/foodcoopshop/foodcoopshop) - Ordering and stock software for food co-ops and local farm shops.
 *   [foodsharing](https://gitlab.com/foodsharing-dev/foodsharing) - Platform behind foodsharing.de, coordinating volunteers who rescue surplus food.
-*   [Foodsoft (⭐361)](https://github.com/foodcoops/foodsoft) - Ordering, accounting and member management for non-profit food co-ops.
-*   [Juntagrico (⭐55)](https://github.com/juntagrico/juntagrico) - Management platform for community-supported agriculture: memberships, shares, deliveries and work shifts.
+*   [Foodsoft (⭐362)](https://github.com/foodcoops/foodsoft) - Ordering, accounting and member management for non-profit food co-ops.
+*   [Juntagrico (⭐56)](https://github.com/juntagrico/juntagrico) - Management platform for community-supported agriculture: memberships, shares, deliveries and work shifts.
 *   [Karrot](https://codeberg.org/karrot/karrot-frontend) - Organising tool for grassroots groups that save and share food.
 *   [Open Food Network (⭐1.3k)](https://github.com/openfoodfoundation/openfoodnetwork) - Online marketplace for farmers and food hubs to sell directly to eaters.
 *   [OpenOlitor (⭐19)](https://github.com/OpenOlitor/openolitor-server) - Administration software for community-supported agriculture initiatives.
@@ -332,12 +338,12 @@ Open source technology for agriculture, farming, and gardening
 
 ### Farm Management Systems and Record Keeping / United States
 
-*   [Ekylibre (⭐497)](https://github.com/ekylibre/ekylibre) - Farm management information system for farmers and small enterprises built with Ruby on Rails and PostgreSQL/PostGIS.
+*   [Ekylibre (⭐499)](https://github.com/ekylibre/ekylibre) - Farm management information system for farmers and small enterprises built with Ruby on Rails and PostgreSQL/PostGIS.
 *   [farmOS (⭐1.4k)](https://github.com/farmOS/farmOS) - Web-based farm record keeping application built with Drupal and PHP.
 
 ### GIS Resources / United States
 
-*   [Awesome GIS (⭐5.6k)](https://github.com/sshuair/awesome-gis) - Awesome GIS is a list collecting abundant GIS related sources.
+*   [Awesome GIS (⭐5.7k)](https://github.com/sshuair/awesome-gis) - Awesome GIS is a list collecting abundant GIS related sources.
 
 ### GIS Platforms / United States
 

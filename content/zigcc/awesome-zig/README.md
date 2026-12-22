@@ -6,6 +6,20 @@ A collaborative list of awesome Zig libraries and resources.
 
 [ Daily / [Weekly](/content/zigcc/awesome-zig/week/README.md) / [Overview](/content/zigcc/awesome-zig/readme/README.md) ]
 
+## [Dec 22, 2026](/content/2026/12/22/README.md)
+
+### Network & Web / Web Framework
+
+*   [jiacai2050/lighting (⭐23)](https://github.com/jiacai2050/lighting) - A High-Performance, Lightweight Web Framework for Zig. AI-assisted.
+
+### Data & Science / Database
+
+*   [companyjupiter/zig-orm (⭐0)](https://github.com/companyjupiter/zig-orm) - ORM with compile-time SQL generation and typed query results for SQLite, PostgreSQL, MySQL and MariaDB. AI-generated.
+
+### Multimedia & Graphics / Game Development
+
+*   [raylib-zig/raylib-zig (⭐1.9k)](https://github.com/raylib-zig/raylib-zig) - Manually tweaked, auto-generated raylib bindings for Zig.
+
 ## [Dec 20, 2026](/content/2026/12/20/README.md)
 
 ### Language Essentials / File Format Processing
@@ -120,7 +134,7 @@ A collaborative list of awesome Zig libraries and resources.
 
 ### Network & Web / Network
 
-*   [ANODs/blackwall (⭐5)](https://github.com/ANODs/blackwall) - VPN client for macOS, Windows, Linux and Android with its own TCP/IP stack, TLS 1.3, REALITY, VLESS, Trojan, VMess and Shadowsocks, and a route per application. AI-generated.
+*   [ANODs/blackwall (⭐5)](https://github.com/ANODs/blackwall) - A small, fast VPN client that routes every application its own way. AI-generated.
 
 ### Network & Web / Web Framework
 

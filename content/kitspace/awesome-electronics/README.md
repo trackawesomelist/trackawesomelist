@@ -6,6 +6,12 @@ A curated list of awesome resources for Electronic Engineers and hobbyists
 
 [ Daily / [Weekly](/content/kitspace/awesome-electronics/week/README.md) / [Overview](/content/kitspace/awesome-electronics/readme/README.md) ]
 
+## [Dec 22, 2026](/content/2026/12/22/README.md)
+
+### Learning / Technical Tutorials
+
+*   [Electronics Tutorials](https://www.electronics-tutorials.ws/) - Free high quality, organized electronic device and theory tutorials by topic area. Everything from AC/DC Circuits to Systems.
+
 ## [Dec 21, 2026](/content/2026/12/21/README.md)
 
 ### Learning / Courses

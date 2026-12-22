@@ -8,6 +8,10 @@ A curated list of awesome resources for Electronic Engineers and hobbyists
 
 ## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
 
+### Learning / Technical Tutorials
+
+*   [Electronics Tutorials](https://www.electronics-tutorials.ws/) - Free high quality, organized electronic device and theory tutorials by topic area. Everything from AC/DC Circuits to Systems.
+
 ### Learning / Courses
 
 *   [NPTEL](https://nptel.ac.in/courses) - Has all free engineering courses including electronics, electrical and communcation engineering.
