@@ -25,9 +25,14 @@ A curated list of Rust code and resources.
 
 *   [usagi/cities\_heightfield\_from\_gsi (⭐14)](https://github.com/usagi/cities_heightfield_from_gsi) \[[cities\_heightfield\_from\_gsi](https://crates.io/crates/cities_heightfield_from_gsi)] - Generate Cities: Skylines I & II terrain heightmaps from real-world GSI/GSJ JGD2024 elevation data, with 3D preview and river/lake bathymetry [![CI](https://github.com/usagi/cities_heightfield_from_gsi/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/usagi/cities_heightfield_from_gsi/actions/workflows/ci.yml)
 
+### Applications / MLOps
+
+*   [dfbustosus/llmrace (⭐3)](https://github.com/dfbustosus/llmrace) \[[llmrace](https://crates.io/crates/llmrace)] - Benchmark 26+ cloud and local LLM providers head-to-head on latency, TTFT, goodput, and $/pass with Welch's t-test CI regression gates, live TUI, local Web Studio, and MCP stdio server. [![CI](https://github.com/dfbustosus/llmrace/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/dfbustosus/llmrace/actions/workflows/ci.yml)
+
 ### Applications / Productivity
 
 *   [hAcKlyc/MyAgents (⭐614)](https://github.com/hAcKlyc/MyAgents) - Local-first AI assistant and multi-harness desktop workbench (Tauri 2 + Rust, Apache-2.0) for macOS and Windows with Claude Agent SDK, Codex, DeepSeek Harness, MCP tools, zero-token Command Detector scheduling, and unified desktop/IM channels. [![Test](https://github.com/hAcKlyc/MyAgents/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/hAcKlyc/MyAgents/actions/workflows/test.yml)
+*   [nxtg-ai/forge-orchestrator (⭐168)](https://github.com/nxtg-ai/forge-orchestrator) \[[forge-orchestrator](https://crates.io/crates/forge-orchestrator)] - Task board, file locks and a searchable knowledge base for Claude Code on shared repositories, with Codex CLI and Antigravity CLI as task runners; single binary with a stdio MCP server [![CI](https://github.com/nxtg-ai/forge-orchestrator/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/nxtg-ai/forge-orchestrator/actions/workflows/ci.yml)
 
 ### Applications / System tools
 
@@ -35,15 +40,22 @@ A curated list of Rust code and resources.
 
 ### Applications / Utilities
 
+*   [hoptodesk/hoptodesk](https://gitlab.com/hoptodesk/hoptodesk) - Remote desktop and remote support app for Windows, macOS, Linux, Android and iOS, with a self-hostable server.
 *   [second-light/sidelight (⭐234)](https://github.com/second-light/sidelight) - Sideload apps onto your Apple devices from Mac, Windows or Linux, and renew them automatically, even when you're away from home. Built with iced.
 
 ### Applications / Virtualization
 
 *   [anclav-dev/anclav (⭐69)](https://github.com/anclav-dev/anclav) - Isolated Linux microVM workspace manager for AI coding agents with linked libkrun, userspace smoltcp networking, and a built-in browser. [anclav](https://anclav.sh) [![GitHub release](https://img.shields.io/github/v/release/anclav-dev/anclav)](https://github.com/anclav-dev/anclav/releases)
+*   [boxd-sh/virtax (⭐437)](https://github.com/boxd-sh/virtax) - Source-available virtualization platform with its own microVM hypervisor, orchestration, storage and networking under one API [![GitHub release](https://img.shields.io/github/v/release/boxd-sh/virtax)](https://github.com/boxd-sh/virtax/releases)
+*   [zhs852/thufur (⭐99)](https://github.com/zhs852/thufur) - Modern virtual machines with accelerated graphics, cross-architecture translation and MCP support [![GitHub release](https://img.shields.io/github/v/release/zhs852/thufur)](https://github.com/zhs852/thufur/releases) [![CI](https://github.com/zhs852/thufur/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/zhs852/thufur/actions/workflows/ci.yml)
 
 ### Development tools / Workflow Automation
 
 *   [usagi/template-rust-backend-with-electron-frontend (⭐86)](https://github.com/usagi/template-rust-backend-with-electron-frontend) - Project template for cross-platform desktop apps combining a Rust (`napi-rs` v3) native backend, embedded Rhai scripting, and an Electron + React + Vite frontend [![CI](https://github.com/usagi/template-rust-backend-with-electron-frontend/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/usagi/template-rust-backend-with-electron-frontend/actions/workflows/ci.yml)
+
+### Libraries / Artificial Intelligence
+
+*   [bosun-ai/swiftide (⭐824)](https://github.com/bosun-ai/swiftide) \[[swiftide](https://crates.io/crates/swiftide)] - Fast, streaming indexing, query, and agentic LLM applications.
 
 ### Libraries / Macro
 
@@ -138,7 +150,6 @@ A curated list of Rust code and resources.
 
 *   [Noveum/ai-gateway (⭐100)](https://github.com/Noveum/ai-gateway) \[[noveum-ai-gateway](https://crates.io/crates/noveum-ai-gateway)] - OpenAI-compatible, multi-provider AI gateway with streaming and per-request cost accounting; runs as a binary, Docker image, library or Cloudflare Worker. [![Rust](https://github.com/Noveum/ai-gateway/actions/workflows/rust.yml/badge.svg?branch=main)](https://github.com/Noveum/ai-gateway/actions/workflows/rust.yml)
 *   [magichourhq/magic-hour-rust (⭐11)](https://github.com/magichourhq/magic-hour-rust) \[[magic\_hour](https://crates.io/crates/magic_hour)] - Official Rust SDK for the Magic Hour AI video, image, and audio generation and editing API.
-*   [Mattbusel/llm-prices (⭐1)](https://github.com/Mattbusel/llm-prices) \[[llm-prices](https://crates.io/crates/llm-prices)] - Dated, source-cited LLM API prices per 1M tokens (Anthropic, OpenAI, Gemini, DeepSeek, Mistral, xAI, Bedrock, OpenRouter and more) with exact decimal cost calculation and cache read/write pricing; no required dependencies. [![CI](https://github.com/Mattbusel/llm-prices/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Mattbusel/llm-prices/actions/workflows/ci.yml)
 
 ### Libraries / Data visualization
 
@@ -170,7 +181,7 @@ A curated list of Rust code and resources.
 
 *   [JetSquirrel/DuckLocal (⭐75)](https://github.com/JetSquirrel/DuckLocal) - A native desktop workspace for querying CSV, Parquet, JSON, Excel and DuckDB files with SQL, built on DuckDB and GPUI, with charts, dashboards and a headless JSON CLI [![CI](https://github.com/JetSquirrel/DuckLocal/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/JetSquirrel/DuckLocal/actions/workflows/ci.yml)
 *   [monoscope-tech/timefusion (⭐228)](https://github.com/monoscope-tech/timefusion) - Time-series database for observability data. Stores logs, traces and metrics as Delta Lake tables on S3-compatible storage and serves them over the PostgreSQL wire protocol. Built on Apache DataFusion. [![CI](https://github.com/monoscope-tech/timefusion/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/monoscope-tech/timefusion/actions/workflows/ci.yml)
-*   [Rana718/FyroDB (⭐218)](https://github.com/Rana718/FyroDB) - Redis-compatible (RESP2) in-memory database with a PostgreSQL query-cache proxy, thread-per-core [![CI](https://github.com/Rana718/FyroDB/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Rana718/FyroDB/actions/workflows/ci.yml)
+*   [Rana718/FyroDB (⭐229)](https://github.com/Rana718/FyroDB) - Redis-compatible (RESP2) in-memory database with a PostgreSQL query-cache proxy, thread-per-core [![CI](https://github.com/Rana718/FyroDB/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Rana718/FyroDB/actions/workflows/ci.yml)
 
 ### Applications / Productivity
 
@@ -185,7 +196,7 @@ A curated list of Rust code and resources.
 ### Applications / System tools
 
 *   [elgar328/nfd2nfc (⭐185)](https://github.com/elgar328/nfd2nfc) - A macOS service that watches folders and converts NFD filenames to NFC as they appear, with a TUI and CLI [![CI](https://github.com/elgar328/nfd2nfc/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/elgar328/nfd2nfc/actions/workflows/ci.yml)
-*   [yuefdev/ssd-sentinel (⭐53)](https://github.com/yuefdev/ssd-sentinel) - SSD & HDD health monitor, SMART diagnostics, disk benchmark, LBA surface scanner, and read-only NTFS file recovery desktop app for Windows [![CI](https://github.com/yuefdev/ssd-sentinel/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/yuefdev/ssd-sentinel/actions/workflows/ci.yml)
+*   [yuefdev/ssd-sentinel (⭐72)](https://github.com/yuefdev/ssd-sentinel) - SSD & HDD health monitor, SMART diagnostics, disk benchmark, LBA surface scanner, and read-only NTFS file recovery desktop app for Windows [![CI](https://github.com/yuefdev/ssd-sentinel/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/yuefdev/ssd-sentinel/actions/workflows/ci.yml)
 
 ### Applications / Video
 
@@ -392,10 +403,6 @@ A curated list of Rust code and resources.
 *   SIP
     *   [eisenzopf/rvoip (⭐649)](https://github.com/eisenzopf/rvoip) \[[rvoip](https://crates.io/crates/rvoip)] - SIP/VoIP stack with RTP/SRTP, WebRTC and AI voice-agent support [![build badge](https://github.com/eisenzopf/rvoip/actions/workflows/main-ci.yml/badge.svg?branch=main)](https://github.com/eisenzopf/rvoip/actions/workflows/main-ci.yml)
     *   [restsend/rsipstack (⭐240)](https://github.com/restsend/rsipstack) - A RFC 3261 compliant SIP stack
-
-### Libraries / Parsing
-
-*   [Mattbusel/remoteid (⭐1)](https://github.com/Mattbusel/remoteid) \[[remoteid](https://crates.io/crates/remoteid)] - `no_std` decoder for ASTM F3411 / ASD-STAN drone Remote ID broadcast frames (Bluetooth and Wi-Fi), with DRIP authentication (RFC 9575) checks. [![build badge](https://github.com/Mattbusel/remoteid/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Mattbusel/remoteid/actions/workflows/ci.yml)
 
 ### Libraries / Video
 
@@ -851,7 +858,6 @@ A curated list of Rust code and resources.
 ### Libraries / Artificial Intelligence
 
 *   [cmccomb/rust-automl (⭐41)](https://github.com/cmccomb/rust-automl) \[[automl](https://crates.io/crates/automl)] - Automated classification, regression, and clustering workflows built on SmartCore
-*   [Mattbusel/tokio-prompt-orchestrator (⭐61)](https://github.com/Mattbusel/tokio-prompt-orchestrator) \[[tokio-prompt-orchestrator](https://crates.io/crates/tokio-prompt-orchestrator)] - Tokio pipeline for serving LLM requests with dedup, circuit breakers, retries, rate limits and a dead-letter queue in front of Anthropic, OpenAI, llama.cpp or vLLM.
 *   [samvallad33/vestige (⭐666)](https://github.com/samvallad33/vestige) - Causal proof engine and operating system for AI agents built on Strata, an append-only signed log. No vectors and no RAG. Every answer carries its proof as a memory id, an edge path or a receipt, and it traces a failure back to the commit that caused it [![CI](https://github.com/samvallad33/vestige/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/samvallad33/vestige/actions/workflows/ci.yml)
 
 ### Libraries / Computation
@@ -5983,7 +5989,6 @@ A curated list of Rust code and resources.
     *   [loco-rs/loco (⭐9.8k)](https://github.com/loco-rs/loco) \[[loco-rs](https://crates.io/crates/loco-rs)] - The one-person framework for Rust for side-projects and startups, inspired by Rails. [![Build](https://github.com/loco-rs/loco/actions/workflows/ci.yml/badge.svg)](https://github.com/loco-rs/loco/actions)
     *   [Proa-Labs/proa (⭐417)](https://github.com/Proa-Labs/proa) \[[proa\_framework\_axum](https://crates.io/crates/proa_framework_axum)] - Web framework with typed components, streaming server-side rendering, Axum integration, and HTML/Markdown render targets. [![CI](https://github.com/Proa-Labs/proa/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Proa-Labs/proa/actions/workflows/ci.yml)
     *   [Rocket (⭐26k)](https://github.com/rwf2/Rocket) - Rocket is a web framework with a focus on ease-of-use, expressability, and speed
-    *   [RustAPI (⭐66)](https://github.com/Tuntii/RustAPI) \[[rustapi-rs](https://crates.io/crates/rustapi-rs)] - Ergonomic web framework with compile-time OpenAPI and native MCP
     *   [summer-rs (⭐1k)](https://github.com/summer-rs/summer-rs) - summer-rs is a application framework written in rust inspired by java's spring-boot.
     *   [tako (⭐184)](https://github.com/rust-dd/tako) \[[tako-rs](https://crates.io/crates/tako-rs)] - Multi-transport web framework: HTTP/1.1, HTTP/2, HTTP/3, WebSocket, SSE, gRPC, TCP/UDP and Unix sockets behind one router, on Tokio or Compio. [![CI](https://github.com/rust-dd/tako/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/rust-dd/tako/actions/workflows/ci.yml)
     *   [tokio-rs/axum (⭐28k)](https://github.com/tokio-rs/axum) - Ergonomic and modular web framework built with Tokio, Tower, and Hyper [![Build badge](https://github.com/tokio-rs/axum/actions/workflows/CI.yml/badge.svg?branch=main)](https://github.com/tokio-rs/axum/actions/workflows/CI.yml)

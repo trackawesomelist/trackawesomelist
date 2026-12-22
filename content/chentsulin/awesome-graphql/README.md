@@ -6,6 +6,12 @@ Awesome list of GraphQL
 
 [ Daily / [Weekly](/content/chentsulin/awesome-graphql/week/README.md) / [Overview](/content/chentsulin/awesome-graphql/readme/README.md) ]
 
+## [Dec 22, 2026](/content/2026/12/22/README.md)
+
+### Python / React
+
+*   [graphql-complexity (⭐6)](https://github.com/Checho3388/graphql-complexity) - Query cost analysis and complexity limiting for Python GraphQL servers, with Strawberry, Ariadne and Graphene integrations.
+
 ## [Dec 17, 2026](/content/2026/12/17/README.md)
 
 ### Miscellaneous / React
@@ -34,11 +40,11 @@ Awesome list of GraphQL
 
 ### Java / React
 
-*   [RESTHeart (⭐893)](https://github.com/SoftInstigate/restheart) - Java framework for backends that serves GraphQL APIs on MongoDB declared without code, with fields mapped to queries and aggregations, and runs your own services as plugins.
+*   [RESTHeart (⭐894)](https://github.com/SoftInstigate/restheart) - Java framework for backends that serves GraphQL APIs on MongoDB declared without code, with fields mapped to queries and aggregations, and runs your own services as plugins.
 
 ### Go / React
 
-*   [gql-go (⭐2)](https://github.com/gql-go/graphql) - Code-first implementation of GraphQL for Go, the community-maintained continuation of graphql-go/graphql.
+*   [gql-go (⭐3)](https://github.com/gql-go/graphql) - Code-first implementation of GraphQL for Go, the community-maintained continuation of graphql-go/graphql.
     <a name="go-example" />
 
 ## [Nov 27, 2026](/content/2026/11/27/README.md)
@@ -412,7 +418,7 @@ Awesome list of GraphQL
 
 ### Tools - Testing, Prototyping & Mocking / React
 
-*   [mockd (⭐157)](https://github.com/getmockd/mockd) - Multi-protocol mock server with GraphQL schema mocking, resolver configuration, and query validation. Also supports HTTP, gRPC, WebSocket, MQTT, and SOAP.
+*   [mockd (⭐172)](https://github.com/getmockd/mockd) - Multi-protocol mock server with GraphQL schema mocking, resolver configuration, and query validation. Also supports HTTP, gRPC, WebSocket, MQTT, and SOAP.
 
 ## [Jan 06, 2026](/content/2026/01/06/README.md)
 
@@ -764,9 +770,9 @@ Awesome list of GraphQL
 
 ## [Aug 07, 2022](/content/2022/08/07/README.md)
 
-### CMS / React
+### GraphQL Platforms & Backends / React
 
-*   [Apito](https://apito.io/) - Cloud-based headless CMS with GraphQL APIs, a CDN, webhooks, collaboration, revisions, and cloud functions.
+*   [Apito](https://apito.io/) - Open-source backend that generates GraphQL and REST APIs from a schema, with auth and file storage.
 
 ## [Aug 06, 2022](/content/2022/08/06/README.md)
 
@@ -1040,7 +1046,7 @@ Awesome list of GraphQL
 *   [graphql-ruby (⭐5.4k)](https://github.com/rmosolgo/graphql-ruby) - Ruby implementation of GraphQL with tools for defining schemas, executing queries, and serving subscriptions.
 *   [graphql-batch (⭐1.4k)](https://github.com/Shopify/graphql-batch) - Query batching executor for the GraphQL Ruby gem.
 *   [graphql-auth (⭐24)](https://github.com/o2web/graphql-auth) - A JWT auth wrapper working with devise.
-*   [agoo (⭐934)](https://github.com/ohler55/agoo) - High-performance Ruby web server with GraphQL support.
+*   [agoo (⭐935)](https://github.com/ohler55/agoo) - High-performance Ruby web server with GraphQL support.
 *   [GQLi (⭐210)](https://github.com/contentful-labs/gqli.rb) - A GraphQL client and DSL for writing queries in native Ruby.
 
 ### Ruby Examples / React
@@ -1049,7 +1055,7 @@ Awesome list of GraphQL
 *   [github-graphql-rails-example (⭐274)](https://github.com/github/github-graphql-rails-example) - Example Rails app using GitHub's GraphQL API.
 *   [relay-on-rails (⭐43)](https://github.com/nethsix/relay-on-rails) - Barebones starter kit for Relay application with Rails GraphQL server.
 *   [relay-rails-blog (⭐138)](https://github.com/gauravtiwari/relay-rails-blog) - Demo weblog powered by GraphQL, Relay, and a standard Rails application.
-*   [agoo-demo (⭐934)](https://github.com/ohler55/agoo/tree/develop/example/graphql) - Use of the Agoo server to demonstrate a simple GraphQL application.
+*   [agoo-demo (⭐935)](https://github.com/ohler55/agoo/tree/develop/example/graphql) - Use of the Agoo server to demonstrate a simple GraphQL application.
 *   [rails-devise-graphql (⭐282)](https://github.com/zauberware/rails-devise-graphql) - Rails 6 boilerplate with Devise, GraphQL, and JWT authentication.
 
 ### PHP / React

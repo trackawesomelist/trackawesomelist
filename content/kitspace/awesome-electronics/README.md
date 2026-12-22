@@ -12,6 +12,10 @@ A curated list of awesome resources for Electronic Engineers and hobbyists
 
 *   [Electronics Tutorials](https://www.electronics-tutorials.ws/) - Free high quality, organized electronic device and theory tutorials by topic area. Everything from AC/DC Circuits to Systems.
 
+### Other Lists / Help
+
+*   [nhivp/Awesome-Embedded (⭐9.5k)](https://github.com/nhivp/Awesome-Embedded) - Embedded software development resources
+
 ## [Dec 21, 2026](/content/2026/12/21/README.md)
 
 ### Learning / Courses

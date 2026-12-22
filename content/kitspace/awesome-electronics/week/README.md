@@ -20,6 +20,10 @@ A curated list of awesome resources for Electronic Engineers and hobbyists
 
 *   [Icarus Verilog](https://steveicarus.github.io/iverilog/) - Free, open source verilog interpreter. Test benches are in behavioral verilog. Simulation is 4-state, and event-based.
 
+### Other Lists / Help
+
+*   [nhivp/Awesome-Embedded (⭐9.5k)](https://github.com/nhivp/Awesome-Embedded) - Embedded software development resources
+
 ## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
 
 ### Simulators / Analog and Mixed Signal Circuit Simulators

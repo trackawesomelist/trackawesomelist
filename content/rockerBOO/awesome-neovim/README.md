@@ -6,6 +6,12 @@ Collections of awesome neovim plugins.
 
 [ Daily / [Weekly](/content/rockerBOO/awesome-neovim/week/README.md) / [Overview](/content/rockerBOO/awesome-neovim/readme/README.md) ]
 
+## [Dec 22, 2026](/content/2026/12/22/README.md)
+
+### Colorscheme / Markdown and LaTeX
+
+*   [karawangdev/Karawang-theme (⭐1)](https://github.com/karawangdev/Karawang-theme) - ***`[TS][LSP][L/D][Lua]`*** Dual-climate colorscheme inspired by Karawang geography.
+
 ## [Dec 21, 2026](/content/2026/12/21/README.md)
 
 ### Editing Support / Scrollbar
@@ -78,7 +84,7 @@ Collections of awesome neovim plugins.
 
 ### AI / Diagnostics
 
-*   [pyman666/agent-buffer.nvim (⭐17)](https://github.com/pyman666/agent-buffer.nvim) - Run any CLI coding agent as a native terminal buffer.
+*   [pyman666/agent-buffer.nvim (⭐17)](https://github.com/pyman666/agent-buffer.nvim) - Run any CLI coding agent as a native terminal buffer, with agent-to-agent messaging.
 
 ## [Dec 08, 2026](/content/2026/12/08/README.md)
 
@@ -114,7 +120,7 @@ Collections of awesome neovim plugins.
 
 ### Note Taking / Cursorline
 
-*   [cxwx/cxMathPreview.nvim (⭐1)](https://github.com/cxwx/cxMathPreview.nvim) - Render `$...$` math inside code comments as inline Unicode art; `$` in code stays untouched.
+*   [cxwx/cxMathPreview.nvim (⭐2)](https://github.com/cxwx/cxMathPreview.nvim) - Render `$...$` math inside code comments as inline Unicode art; `$` in code stays untouched.
 
 ### Game / Tmux
 

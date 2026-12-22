@@ -107,6 +107,7 @@ You might also like [awesome-php (⭐33k)](https://github.com/ziadoz/awesome-php
 *   [Composer Translation Validator (⭐3)](https://github.com/move-elevator/composer-translation-validator) - Validates translation files in your project, supports several file formats (regarding different frameworks) and provides useful validators for comparison, consistency and syntax checks.
 *   [Composer-Fanfare (⭐2)](https://github.com/wazum/composer-fanfare) - Displays a colored ASCII art banner after install/update, with color presets, gradients and animations.
 *   [WP Org Closed Plugin (⭐7)](https://github.com/typisttech/wp-org-closed-plugin) - Marks packages as abandoned if closed on WordPress.org.
+*   [pretty-package-versions (⭐1.3k)](https://github.com/Jean85/pretty-package-versions) - A small, independent wrapper to get pretty version strings of installed Composer packages.
 
 ## Tools
 

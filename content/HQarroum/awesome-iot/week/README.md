@@ -12,6 +12,22 @@
 
 *   [Onion Ring (⭐57)](https://github.com/oniondas/Onion-Ring) - Open source smart ring design with hardware, firmware and a web app, verified in simulation.
 
+### Software / Operating systems
+
+*   [FrameOS (⭐536)](https://github.com/FrameOS/frameos) - Operating system for single-function smart frames.
+
+### Software / Frameworks
+
+*   [Matter.js (⭐948)](https://github.com/matter-js/matter.js) - Complete TypeScript implementation of the Matter protocol specification with a full test suite.
+
+### Software / Middlewares
+
+*   [Home Assistant MCP (⭐8.5k)](https://github.com/homeassistant-ai/ha-mcp) - Configure and automate Home Assistant with Claude, ChatGPT and other AI assistants through MCP.
+
+### Software / Libraries and Tools
+
+*   [RuView (⭐107k)](https://github.com/ruvnet/RuView) - Turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring and presence detection.
+
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
 ### Software / Frameworks

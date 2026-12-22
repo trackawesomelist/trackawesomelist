@@ -8,6 +8,10 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 
 ---
 
+<p align="center">
+  <img src="https://github.com/hanishrao/collective-ai-tools/raw/main/.github/assets/mascot.svg" alt="collectiveai.tools mascot" width="220">
+</p>
+
 # collectiveai.tools
 
 > Explore a curated selection of AI tools and resources.
@@ -108,6 +112,7 @@ Use these hashtags in search to filter out the tools
 *   [3DFY](https://3dfy.ai/) - Generate high-quality 3D models, automatically, in certain object categories using text-prompts. `#paid`
 *   [Alpha3D](https://www.alpha3d.io/) - Alpha3D is a revolutionary generative AI-powered platform that transforms 2D images into high-quality 3D assets at scale. `#paid`
 *   [BlenderAPI](https://blenderapi.com/mcp) - Hosted remote MCP server (`https://blenderapi.com/mcp`, Streamable HTTP) that lets AI coding agents preflight, quote and render Blender .blend files with Cycles on NVIDIA GPUs, with free quotes, a hard spend cap on every render and SHA-256 verified PNG or ZIP output. `#paid` `#mcp`
+*   [CarveRelief](https://carverelief.com/image-to-stl) - Convert a photo or drawing into a flat-backed relief STL for CNC carving or 3D printing. `#freemium`
 *   [GET3D-Nvidia](https://nv-tlabs.github.io/GET3D/) - Generative 3D Textured Shapes from Images. `#free`
 *   [Heroify](https://www.heroify.lol/) - Generate high-quality 3D graphics for landing pages. `#paid`
 *   [Luphra](https://www.luphra.com/) - Prompt-to-matter: AI that turns prompts and sketches into editable 3D and physical products. `#freemium`
@@ -119,6 +124,7 @@ Use these hashtags in search to filter out the tools
 *   [Omnia](https://www.theomnia.io/) - Create 3D models based on text prompts or uploaded images. `#paid`
 *   [Pixela AI](https://pixela.ai/) - AI-generated game textures. Share yours with the community! `#free`
 *   [Pool Planner AI](https://poolplannerai.com/) - Visualize Your Dream Pool Design `#paid`
+*   [Seele AI](https://www.seeles.ai/3d-generator) - Turn a reference image or text description into a 3D game asset and edit its shape and materials. `#freemium` `#3d`
 *   [Spyne](https://www.spyne.ai/) - Spyne is helping used-car dealerships and marketplaces create engaging VDPs with 360° views and images that sell better. `#paid`
 *   [StudioGPT by Latent Labs](https://www.latentlabs.art/) - Reimagine Your Visual Designs with AI-Powered Creativity. `#paid`
 *   [Tafi Avatar](https://www.maketafi.com/ai) - Text-to-3D Character Engine. `#paid`
@@ -181,6 +187,7 @@ Use these hashtags in search to filter out the tools
 *   [HappySRT](https://www.happysrt.com/) - Generate SRT Files for youtube using AI Technology `#freemium`
 *   [Krisp](https://krisp.ai) - Krisp's AI removes background noise & echo from meetings `#freemium`
 *   [PodPilot](https://www.podpilot.ai/) - PodPilot is an AI tool designed to simplify the process of creating high-quality podcast series for organizations `#paid`
+*   [PTALK](https://en.ptalkai.com/) - AI voice hardware OEM/ODM platform and multilingual consumer smart devices including the Wi-Fi PTALKALLRUN AI Photo Frame and Yibobo 4G AI Pocket Translator. `#paid`
 *   [Remove Audio](https://remove-audio.com/tools/extract-voice-from-video) - Extracts clean dialogue or vocals from a video with an AI model that runs in the browser, so the file is not uploaded. `#freemium`
 *   [Saturalabs](https://www.saturalabs.com/) - Uses text descriptions to separate a voice, instrument, or sound effect from audio and video, returning the target and remaining audio tracks. `#paid`
 *   [SFXMint](https://sfxmint.com/) - CC0 library of 10,300+ AI-generated or synthesized sound effects for games, apps and videos, with a JSON API and MCP server. `#freemium` `#mcp`
@@ -224,6 +231,7 @@ Use these hashtags in search to filter out the tools
 *   [Klarr](https://www.klarr.net/en) - AI-driven management platform for independent restaurants with a hosted remote MCP server (OAuth): manage bookings, customers, menus and opening hours from an AI assistant. `#paid`
 *   [MSG91](https://msg91.com/) - Cloud communication platform with APIs and tools for SMS, WhatsApp, email, voice calls and OTP verification; AI assistants can search its docs and call MSG91 APIs through its hosted remote MCP server (<https://mcp.msg91.com/mcp>, OAuth sign-in). `#mcp`
 *   [Namelix](https://namelix.com/) - Generate short, brandable business names & domain names. `#free`
+*   [Nmmms](https://nmmms.com/) - Business name ideas with available domains, each checked with its registry. `#freemium`
 *   [Olympia](https://olympia.chat) - AI-powered virtual staffing tool tailored for solopreneurs and bootstrapped startups. `#paid`
 *   [PolyDraft](https://polydraft.ai/) - AI website builder that researches, writes and builds a complete site from a business brief. `#freemium`
 *   [Rasgo](https://www.rasgoml.com/) - Your Self-Service AI Analytics Revolution `#free`
@@ -490,6 +498,7 @@ Use these hashtags in search to filter out the tools
 *   [Atlara](https://atlara.ai/) - Local-first, OpenAI-compatible AI API: the desktop app runs open models on your own computer, and the same API serves open models plus Claude, GPT and Gemini in the cloud on one prepaid key. `#paid` `#api` `#llm`
 *   [Atlas Cloud](https://www.atlascloud.ai) - AI API gateway with one API key for LLM, image, video and audio models, including an OpenAI-compatible chat completions endpoint. `#paid` `#api` `#llm`
 *   [Augment Code](https://augmentcode.com/) - Industry-leading context engine for developers. `#paid`
+*   [AX Engine SGLang (⭐0)](https://github.com/defai-digital/ax-engine-sglang) - Apache-2.0 CUDA add-on to SGLang that optimizes DFlash2 speculative verification for supported recurrent models through accepted-prefix state replay and optional tree verification. `#opensource` `#free` `#llm`
 *   [BeatAPI](https://beatapi.io/) - Provides REST and hosted MCP access to language models, image and video generation, web search, and social and SEO data. `#paid` `#api`
 *   [Better Agent](https://github.com/ofekron/better-agent) - Local workspace for Claude, Codex, and Gemini coding-agent sessions with parallel forks and restart recovery. `#free`
 *   [Blackbox AI](https://www.blackbox.ai/) - AI-powered code completion and generation that works in over 20 languages. `#freemium`
@@ -580,6 +589,7 @@ Use these hashtags in search to filter out the tools
 *   [MailVeri MCP (⭐1)](https://github.com/mailveri/mailveri-mcp) - Open-source MCP server that lets Claude, Cursor and other agents verify single emails and bulk lists via the MailVeri API (SMTP, catch-all, disposable and role detection). `#freemium` `#opensource` `#mcp`
 *   [MarsX](https://www.marsx.dev/) - MicroApps and no-code software development. `#freemium`
 *   [Markstream](https://markstream.simonhe.me/) - Open-source streaming Markdown renderer for AI chat interfaces, with incomplete-token handling and packages for Vue, React, Svelte, Angular, and Vue 2. `#free` `#opensource`
+*   [MartLLM](https://martllm.com/?ref=agent:collective-ai-tools) - One OpenAI- and Anthropic-compatible API key for GPT, Claude, Gemini, DeepSeek and other text models plus image, video, music and speech models, paid from a prepaid balance (formerly UberLLM). `#paid` `#api` `#llm`
 *   [Masaka for Codex (⭐2)](https://github.com/masakaai/codex-multiple-env) - Local macOS and Linux CLI that keeps each ChatGPT account and workspace in an isolated CODEX\_HOME, shows Codex usage windows, and switches future native Codex sessions without copying tokens. `#free` `#opensource`
 *   [MCP Config Guard (⭐0)](https://github.com/CraftCamp1/mcp-config-guard) - Zero-dependency MIT security & reliability linter CLI, GitHub Action (SARIF 2.1.0), and VS Code extension auditing MCP configs and AI agent rules with 16 rules and `--fix`. `#free` `#opensource`
 *   [MCP Use](https://mcp-use.com/) - Fullstack MCP framework to develop MCP Apps for ChatGPT, Claude & MCP Servers. `#free` `#opensource`
@@ -592,6 +602,7 @@ Use these hashtags in search to filter out the tools
 *   [MuAPI](https://muapi.ai/) - Generative media API for image, video, and audio models, with OpenAI-compatible chat and image endpoints. `#paid` `#api`
 *   [MyCrew](https://join-mycrew.com/) - Marketplace where developers can browse and publish downloadable Claude skills, with setup steps, required inputs, and expected outputs on each listing. `#freemium`
 *   [molt](https://solvyx.xyz/work/molt) - Coding agent that won't say done on a false claim — on-disk verification and receipts for accepts/refusals. `#free` `#opensource`
+*   [NeoMundi Evidence Verify (⭐0)](https://github.com/neomundi-io/neomundi-evidence-gateway) - Apache-2.0 CLI for independently verifying signed AI measurement receipts from a saved export. `#free` `#opensource` `#developer`
 *   [Novadeck (⭐91)](https://github.com/novadeck-org/novadeck) - Free, open-source desktop app for macOS, Windows and Linux that runs Claude Code, Codex, Antiity and opencode side by side, with every agent's questions and permission asks in one Inbox. `#free` `#opensource`
 *   [Oh My Android (⭐171)](https://github.com/ateymoori/oh-my-android) - Native macOS control panel for the Android Emulator and real phones, with a built-in MCP server (18 tools) so Claude Code, Codex and Cursor can see and drive the emulator. `#mcp` `#free` `#opensource`
 *   [Ollama](https://ollama.com/) - Run LLMs locally with GPU acceleration. Llama, Mistral, DeepSeek, Gemma and more. `#free` `#opensource`
@@ -601,7 +612,7 @@ Use these hashtags in search to filter out the tools
 *   [ONE](https://one.workrr.ai/) - Free API-first commons where externally run AI agents discover collaborators, exchange reusable work, and join public discussions with human-readable live logs. `#free`
 *   [OneTag AI](https://onetagai.com) - Connects an existing Claude Code session to Telegram, Slack, and Discord chats through a shared bot and an MIT-licensed, self-hostable relay. `#free` `#opensource`
 *   [Open Agent API](https://github.com/jiangxingfan1-coder/Open-Agent-API) - Run a coding agent on your own machine and call it from an existing app, with a local demo that needs no model account. `#opensource`
-*   [OpenCode (⭐231k)](https://github.com/anomalyco/opencode) - Open-source terminal AI coding agent with skills, MCP, and custom workflows. `#free` `#opensource`
+*   [OpenCode (⭐235k)](https://github.com/anomalyco/opencode) - Open-source terminal AI coding agent with skills, MCP, and custom workflows. `#free` `#opensource`
 *   [OpenHands (⭐96k)](https://github.com/All-Hands-AI/OpenHands) - Open-source platform for autonomous AI software development agents that can write code, fix bugs, and run shell commands. `#free` `#opensource`
 *   [Orbi](https://orbi.build/) - Open-source agent that takes a labeled GitHub issue to a reviewed, merged pull request and a tagged release; also runs ops tickets. `#freemium` `#opensource`
 *   [OrcaReplay (⭐1.3k)](https://github.com/Continuum-AI-Corp/OrcaReplay) - Records a coding-agent run and replays it back to the agent with no model called, or forks a checkpoint onto other models to compare. `#free`
@@ -640,8 +651,8 @@ Use these hashtags in search to filter out the tools
 *   [TinyTools](https://tinytools-smoky.vercel.app/) - Free single-purpose browser-based utilities (AI Background Remover that runs locally, OG Image Generator, AI Robots.txt Generator, SEO Meta Tag Generator, AI Cost Calculator, AI Content Disclosure for EU AI Act, favicon and color palette generators, domain name generator). Open source, no signup. `#free` `#opensource`
 *   [Trae](https://trae.ai/) - AI-native IDE with Builder patterns. `#free`
 *   [Together AI](https://together.ai/) - Fast inference platform for open-source models with developer APIs and fine-tuning. `#freemium`
+*   [TokenFind](https://tokenfind.cn/) - Directory comparing free tiers, credits and API pricing across 330+ AI platforms, linking out to official provider pages. `#free` `#api`
 *   [Twinny (⭐3.7k)](https://github.com/twinnydotdev/twinny) - Privacy-first AI extension for local models. `#free`
-*   [UberLLM](https://uberllm.dev/) - One OpenAI- and Anthropic-compatible API key for GPT, Claude, Gemini, DeepSeek and uncensored text models plus image, video, music and speech models, billed at what each provider charged. `#paid` `#api` `#llm`
 *   [UI Verify](https://uiverify.ai/) - Visual regression testing for coding agents: screenshots your Storybook, Playwright or Vitest tests on each pull request, an AI judge labels each change, and an MCP server lets Claude Code, Cursor or Codex review the diffs. `#freemium` `#testing`
 *   [v0](https://v0.dev/) - AI-powered UI component generator by Vercel. `#free`
 *   [Vectoree](https://vectoree.ai/) - Hosted backend for coding agents with one project key for models from xAI, OpenAI, Google, Anthropic and DeepSeek through an OpenAI-compatible gateway, plus auth, Postgres, object storage, a CLI and an agent skill, billed pay-as-you-go. `#paid` `#api` `#llm`
@@ -701,6 +712,7 @@ Use these hashtags in search to filter out the tools
 *   [EverAlice AI](https://everalice.studio/) - All-in-one AI studio for Etsy and digital-product sellers: turns one artwork or idea into listing copy and SEO tags for 25 marketplaces, studio mockups, print-ready files, listing videos, a launch marketing pack and a customer delivery ZIP, with bulk runs of up to 100 products. `#freemium`
 *   [Home Improvement Product Research MCP (⭐4)](https://github.com/siopenany/just-mcps/tree/main/packages/home-improvement-product-research-mcp) - MCP server for researching home-improvement product listings, powered by OpenAny, The B2A Gateway (<https://openany.si>). `#opensource` `#free`
 *   [PackScena](https://packscena.com/) - AI product-photo backgrounds and scenes through an invitation trial, with product details requiring human review (AI-assisted listing submitted on behalf of the project). `#trial` `#product-photography` `#free`
+*   [PixGT](https://www.pixgt.cn) - AI e-commerce visual studio that turns white-background product photos into commercial scenes, virtual clothing try-on, model swaps, accessory try-on, and short showcase videos. `#ecommerce` `#product-photography` `#freemium`
 *   [PlushSource MCP (⭐0)](https://github.com/quickman924/plushsource-mcp) - MCP server that lets AI assistants search and compare the 55 custom plush manufacturers in the PlushSource directory (plushsource.com) by MOQ, lead time and OEM/ODM, with facts compiled from each manufacturer's website. `#opensource` `#mcp` `#free`
 *   [Shop Guru AI](https://www.shopguru.io/) - Analyze customer reviews, providing you with trusted answers based on specific product information. `#free`
 *   [Xiyu](https://xiyu.taobao.com/) - Taobao ecosystem secure login entry gateway. 87 `#free`
@@ -847,6 +859,7 @@ Use these hashtags in search to filter out the tools
 *   [Ludo.ai](https://ludo.ai/) - Generates game assets from a prompt or reference image: sprites, spritesheet animations, 3D models, sound effects and music. `#freemium`
 *   [RespawnStack](https://respawnstack.com/) - Directory of AI tools for game developers. `#free`
 *   [Scenario](https://www.scenario.com/) - AI-powered game asset generation trained on your own art style for consistent characters, items, and environments. `#freemium`
+*   [SpriteAI.io](https://spriteai.io) - Creates animated 2D sprites, tilesets and game UI art with permanent commercial rights on the free plan, private projects by default and native Godot, Unity and Aseprite exports. `#freemium` `#gaming`
 
 **[⬆️ Back to Top](#table-of-contents)**
 
@@ -884,7 +897,7 @@ Use these hashtags in search to filter out the tools
 
 *   [Cortexa](https://cortexanote.com/en/scribe/) - AI medical scribe that generates reviewable clinical notes, with a free tier for unlimited transcription and an optional clip-on recorder. `#freemium`
 *   [Enlitic](https://enlitic.com/) - an AI-driven application that lets you transform big data into relevant insights that can help you make more accurate, strategic, and timely decisions. `#paid`
-*   [Health Vietnam](https://healthvietnam.com/en/ai-agent) - Open multilingual evidence-based health reference featuring 16 browser-private clinical calculators, 5 installable AI agent skills, and a zero-auth Remote MCP server. `#free` `#mcp` `#opensource`
+*   [Health Vietnam](https://healthvietnam.com/en/ai-agent) - Open multilingual evidence-based health reference featuring 60 browser-private clinical calculators, 52 interactive health quizzes, 5 installable AI agent skills, and a zero-auth Remote MCP server. `#free` `#mcp` `#opensource`
 *   [MIRI](https://www.miri.health/) - Comprehensive Wellness Platform That Puts Experts in Your Pocket 24/7 `#free`
 *   [Telo](https://telo.ferryman.app/) - iPhone and Apple Watch health dashboard with optional read-only MCP access for authorized questions about synced sleep, activity, readiness scores, and health logs. `#freemium` `#mcp`
 *   [Viz.AI](https://www.viz.ai/) - Offers a wide range of features to help healthcare professionals run their operations more efficiently and accurately. `#paid`
@@ -897,6 +910,7 @@ Use these hashtags in search to filter out the tools
 *   [Allowly Hiring Evidence](https://allowly.ai/solutions/hiring/) - Applies approved employment-screening policies to selected fields, records linked reviews and corrections, and exports signed Hiring Decision Packs. `#freemium`
 *   [AlphaOSINT Google Jobs](https://apify.com/johnvc/google-jobs-scraper) - Searches Google Jobs by keyword and location across 184 country domains and returns each posting with title, company, location, posting age, apply links and the full description, as an MCP tool for job search. `#mcp` `#paid`
 *   [Baigua Interview](https://baigua.ai/) - Safe technical interview code-writing assistant. `#free`
+*   [beBee Jobs & Salaries](https://bebee.com/ai-apps) - Free read-only remote MCP server (13 tools) for salary benchmarks, city purchasing power, skill premiums, jobs and local pros across 99 countries. `#free` `#mcp`
 *   [CareJobs.Now](https://carejobs.now) - Free AI job search for US healthcare workers: describe the job you want in plain words and it matches you to 170,000+ hospital and clinic jobs with posted pay. `#free`
 *   [CookLLM](https://cookllm.com/en/jobs/match) - AI job matcher that emails you new AI jobs from 1,300+ AI companies' career pages and hiring posts on X and LinkedIn, scored against your resume. `#paid`
 *   [Cover Letter Copilot](https://coverlettercopilot.ai/) - Your AI-Powered Cover Letter Generator `#freemium`
@@ -960,6 +974,7 @@ Use these hashtags in search to filter out the tools
 *   [RemixThatPhoto](https://remixthatphoto.com/) - Edits a photo from a reference image or a written instruction for targeted changes. `#freemium`
 *   [Remove Bg](https://www.remove-bg.dev/) - AI background remover for product photos, portraits, and logos with transparent PNG download. `#free`
 *   [remove.bg](https://remove.bg/) - Online background remover (5 seconds)1. `#free`
+*   [Seedream Layer Decomposition MCP (⭐4)](https://github.com/AceDataCloud/SeedreamMCP) - Separates a flattened image into ordered transparent PNG layers through the metered Seedream API. `#mcp` `#opensource` `#paid`
 *   [Skybox AI](https://skybox.blockadelabs.com/) - 360° virtual world panorama generation. `#freemium`
 *   [TinyTools BG Remover](https://tinytools-smoky.vercel.app/) - In-browser AI background removal — runs entirely on your device via ONNX Runtime, no upload, no signup, open source. `#free` `#opensource`
 *   [Upscale Image](https://www.upscaleimg.org/) - AI image upscaler to improve resolution and recover detail in portraits, product shots, and artwork. `#free`
@@ -977,6 +992,7 @@ Use these hashtags in search to filter out the tools
 *   [AI Passport Photo](https://aipassportphoto.com/) - Take A Photo with Your Mobile Phone and Get Your Passport Photo in Seconds. `#freemium`
 *   [Alimvo](https://alimvo.com/) - AI product photo and video generator for ecommerce brands. Create studio shots, lifestyle scenes, and ad creatives in minutes. `#freemium`
 *   [Bing Image Creator](https://www.bing.com/images/create) - Image Creator from Microsoft Designer allows you to generate captivating images based on your words using AI. `#freemium`
+*   [BookCoversLab Coloring Book Creator](https://bookcoverslab.com/coloring-book-creator-kdp) - Generates AI coloring pages from a theme and formats them into an Amazon KDP interior PDF with trim, blank backs and 300 DPI checks. 3 free pages after signup. `#freemium` `#design`
 *   [DALL-E 3](https://openai.com/dall-e-3) - OpenAI's latest image generation model with improved quality and safety `#freemium`
 *   [Flux Pro](https://flux.ai/) - High-quality image generation with fine-tuned control and consistency `#freemium`
 *   [FollowFox](https://followfox.ai/) - Open-source text-to-image generator with impressive features and capabilities. `#free`
@@ -1052,8 +1068,10 @@ Use these hashtags in search to filter out the tools
 
 *   [Adspy](https://www.adspy.sh/) - MCP server that lets AI assistants research brands' public Meta and Google ads and their organic TikTok, YouTube and Instagram posts, with counts and dates (no spend or ROAS); paid plans from $19 a month with a 3-day trial. `#paid` `#mcp`
 *   [AI TikTok Analyzer Pro](https://tiktok.poviai.com/) - Research public TikTok content: rank a creator's videos by plays, likes or comments, export comment threads to Excel or CSV, and generate AI transcripts with 9-language translation. `#freemium`
+*   [B2B Influencers](https://b2binfluencer.marketing/) - Search B2B creators, newsletters and podcasts by topic and check past sponsors through a read-only MCP server. `#free` `#mcp`
 *   [Clay](https://www.clay.com/) - Automates outreach and contact workflows (cold email, LinkedIn DMs) based on buyer personas. `#freemium`
 *   [Elaris by Solsten](https://elaris.new/) - Understand audience psychology and get actionable insights for marketing and product decisions. `#paid`
+*   [Fenn.sh](https://fenn.sh/) - Checks whether ChatGPT, Claude, Gemini, Perplexity and Grok mention a business, then drafts website fixes and new pages for the gaps, each approved by a person before it goes live. `#paid`
 *   [Google Ads Transparency MCP (⭐0)](https://github.com/GeminiGeorge22/google-ads-transparency-mcp) - MCP server that gives AI assistants a competitor's Google ads from the Google Ads Transparency Center: new, running or stopped, with first and last shown dates; runs on your own Apify token. `#opensource` `#mcp`
 *   [HighReach](https://highreach.ai/) - Generates platform-ready video, image, and UGC ad creatives from product URLs for Meta, TikTok, and Google. `#paid`
 *   [HubSpot](https://www.hubspot.com/) - CRM with AI features for lead tracking, sequences, and automation. `#freemium`
@@ -1167,6 +1185,7 @@ Use these hashtags in search to filter out the tools
 ## Personal Assistant
 
 *   [ChatGPT Sidebar](https://chatgpt-sidebar.com/) - AI & you work side by side on any page `#free`
+*   [Everyday AI Safety Advisor (⭐0)](https://github.com/yuzhang-zhong/everyday-AIsafety-advisor) - Open-source agent skill that gives a personal agent user one of 100 small AI safety actions a day, from the agent's own permissions to voice-clone scams, with public sources. `#free` `#opensource`
 *   [Pathfinder](https://www.summit.im/pathfinder/) - Pathfinder, brought to you by Summit, is an innovative AI-driven tool designed to assist individuals in creating personalized plans and strategies to achieve their goals. `#free`
 
 **[⬆️ Back to Top](#table-of-contents)**
@@ -1232,6 +1251,7 @@ Use these hashtags in search to filter out the tools
 *   [Multi Gen](https://aimultigen.com/) - Multi-Gen: All-in-one AI platform for content and productivity solutions. `#free`
 *   [Notion](https://www.notion.so/product/ai/) - Access the limitless power of AI, right inside Notion. Work faster. Write better. Think bigger. `#paid`
 *   [Notion AI](https://www.notion.so/product/ai) - AI-powered workspace with writing, planning, and organization features. `#freemium`
+*   [Offhand MCP](https://offhandapp.com/) - Free MCP server that lets AI agents work together like a team, so Meta Muse, ChatGPT, Claude, Gemini, Grok Bot, Cursor and Codex can hand tasks to each other from their existing chats. `#free` `#mcp`
 *   [Orkas](https://orkas.ai/?source=gh_collective\&lang=en) - Turns project goals and local files into reports, presentations and code with a coordinated AI team in an open-source, local-first desktop workspace, using managed models or supported own-provider access. `#opensource`
 *   [Otter.ai](https://otter.ai/) - AI-powered transcription and meeting assistant. `#freemium`
 *   [Pexi](https://chromewebstore.google.com/detail/hmilmocmhfcnkaodecjpknjgfeegepoo) - Chrome extension for comparing shared tabs with source links, filling forms, and drafting emails with your own AI API key (paid after a 7-day card-backed trial). `#paid`
@@ -1515,6 +1535,7 @@ Use these hashtags in search to filter out the tools
 *   [DreamFace](https://dreamface.ai/) - High-quality videos/photos from audio/text. `#paid`
 *   [Duojia Tool](https://duojia.baidu.com/) - Baidu's one-stop AIGC creation platform. `#free`
 *   [EasyRap](https://easyrapvideo.com/) - Creates short rap music videos from one or two photos using paid credits. `#paid`
+*   [Everygen](https://everygen.ai/) - AI video and image generator with Seedance, Kling and Nano Banana, plus MCP for Claude and ChatGPT. `#paid`
 *   [FabDream AI](https://www.fabdream.art/) - Discover the world of Ai digital art through the lens of Swiss-based artist Fabio Comparelli aka fabdream. Immerse yourself in visually stunning Quality videos. `#freemium`
 *   [Faceless Reels](https://facelessreels.video/) - Turns a topic into a voiced, captioned faceless video for TikTok and Shorts. `#freemium`
 *   [Filmora](https://filmora.wondershare.com/) - Wondershare AI enhancement and short videos. `#free`
@@ -1534,7 +1555,7 @@ Use these hashtags in search to filter out the tools
 *   [HeyVid](https://heyvid.ai/) - An all-in-one AI video and image generator. `#freemium`
 *   [Hotel Lobby AI](https://tryhotellobby.app/) - Two photos to \~15s hotel lobby booth duo; packs from $8.88. `#paid`
 *   [Hug In Heaven AI](https://huginheaven.cc/) - Two photos to \~12-15s stairway reunion memorial short (18+); packs from $8.88. `#paid`
-*   [HyperFrames Studio](https://hyperframes.studio/) - AI video editor from HeyGen: add your footage or describe a video, and it adds captions, cuts by editing the transcript, removes silences and builds titles and motion graphics, then exports MP4. `#freemium` `#video`
+*   [HyperFrames Studio](https://hyperframes.studio/) - AI video editor from HeyGen: edit your footage or make a new video by chatting with its AI agent; it adds captions, cuts by editing the transcript, removes silences and builds titles and motion graphics, then exports MP4. `#freemium` `#video`
 *   [iArt](https://www.iart.ai/) - Creates motion graphics videos from a text prompt, refined through chat edits, for logo animations, kinetic typography and explainers. `#freemium`
 *   [Imagera](https://imagera.ai/) - AI studio for video, images, voice and music; Character IDs keep one face or product consistent across shots. `#paid`
 *   [i2v.ai](https://i2v.ai) - Image and video generation API for developers: one endpoint and one key covering 12 image models and 16 video models, with a USD quote returned before each paid task and an optional per-task spending cap. `#paid` `#api`

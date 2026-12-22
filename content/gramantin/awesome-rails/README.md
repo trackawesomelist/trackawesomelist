@@ -6,6 +6,16 @@ A curated list of awesome things related to Ruby on Rails
 
 [ Daily / [Weekly](/content/gramantin/awesome-rails/week/README.md) / [Overview](/content/gramantin/awesome-rails/readme/README.md) ]
 
+## [Dec 22, 2026](/content/2026/12/22/README.md)
+
+### Gems / Other external resources
+
+*   [privatus-analytics-rails (⭐0)](https://github.com/Privatus-Analytics/rails) - A gem to add the Privatus Analytics tracking script to Rails views with a helper or an optional Rack middleware. [:red\_circle:](https://rubygems.org/gems/privatus-analytics-rails)
+
+### DevTools / Other external resources
+
+*   [Mockatoo Rails guide](https://mockatoo.globalunderdog.com/docs/rails) - Test OmniAuth sign-in against a hosted mock OAuth provider, with no app registration or real accounts.
+
 ## [Dec 21, 2026](/content/2026/12/21/README.md)
 
 ### Jobs / Other external resources

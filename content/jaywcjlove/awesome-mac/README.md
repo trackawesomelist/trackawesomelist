@@ -8,17 +8,32 @@
 
 ## [Dec 22, 2026](/content/2026/12/22/README.md)
 
+### Developer Tools / IDEs
+
+*   [Piⁿ (⭐8)](https://github.com/zhexusun10/Pi-n) - Open-source workbench for coding with one Pi agent or running several in parallel on a task graph. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/zhexusun10/Pi-n) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+
 ### AI Tools / Other Tools
 
+*   [Asterism](https://asterism.dearain.dev) - Desktop workspace where you can connect AI agents to each other and to files, notes, and terminals on a canvas, then branch conversations from earlier turns. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/d3ara1n/asterism) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [Bob the Notchling](https://notchling.souravdey.space) - Open-source AI companion in the MacBook notch that watches Claude Code sessions, does tasks in your apps after you allow them, and types what you dictate, on Claude, Gemini or a local model. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Souravdey777/notchling) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [LiveBridge](https://getlivebridge.com) - Open-source menu bar app for talking to Claude Code by voice: GPT-Live holds the conversation on your ChatGPT plan, and your open Claude Code session does the work. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/getLiveBridge/LiveBridge) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+*   [Notchi](https://notch.website/?utm_source=awesome-mac\&utm_medium=listing\&utm_campaign=evergreen) - Your personal AI in the Mac notch and menu bar — local data, no account, bring your own key. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/cyrus-cai/notchi) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
 ### Input Methods / Audio Record and Process
 
 *   [Retyper](https://geragaraza.com/apps/retyper/) - Keyboard layout fixer: ghbdtn becomes привет, in English, Russian and Ukrainian. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/geragarazagh/retyper) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
+### Utilities / Cleanup and Uninstall
+
+*   [Sweep (⭐30)](https://github.com/amlun/sweep) - Open-source cleanup and space-organization tool that lists caches, logs, developer-tool and AI-tool data for review; scans are read-only, results stay unchecked by default, and nothing moves to the Trash until you confirm. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/amlun/sweep) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+
 ### Utilities / General Tools
 
 *   [Live Wallpaper (⭐0)](https://github.com/jeremiah123-luma/live-wallpaper) - Menu bar app that plays animated 4K pixel-art scenes by Lukyan Art behind your desktop icons and switches them on a timer. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/jeremiah123-luma/live-wallpaper) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+
+### Gaming Software / System Related Tools
+
+*   [Polymerium](https://polymerium.dearain.dev) - Minecraft Java Edition launcher for Apple Silicon Macs with isolated instances, modpack management, and built-in support for Modrinth and CurseForge. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/d3ara1n/Polymerium) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ## [Dec 21, 2026](/content/2026/12/21/README.md)
 
@@ -582,7 +597,7 @@
 
 ### Developer Tools / Version Control
 
-*   [Heres (⭐0)](https://github.com/trenchrun/heres) - Lightweight Git client for working beside AI coding agents, with worktree overviews, agent notes and diff reviews. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/trenchrun/heres) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [Heres (⭐10)](https://github.com/trenchrun/heres) - Lightweight Git client for working beside AI coding agents, with worktree overviews, agent notes and diff reviews. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/trenchrun/heres) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ### AI Tools / Other Tools
 
@@ -594,7 +609,7 @@
 
 ### Utilities / Menu Bar Tools
 
-*   [Bartu (⭐0)](https://github.com/bvrtu/bartu) - Open-source Dynamic Island for the notch with your macOS and iPhone notifications, Now Playing, live activities, a file shelf, clipboard history and status cards for coding agents. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/bvrtu/bartu) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+*   [Bartu (⭐2)](https://github.com/bvrtu/bartu) - Open-source Dynamic Island for the notch with your macOS and iPhone notifications, Now Playing, live activities, a file shelf, clipboard history and status cards for coding agents. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/bvrtu/bartu) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 *   [Openbar](https://openbar.run) - Lists Claude Code, Codex and 29 more coding agent sessions in the notch, where you allow tool calls with the full command or diff in view, answer questions and send replies. Comes with a menu bar toolkit. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/wrr-studio/OpenBar) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
 ## [Dec 06, 2026](/content/2026/12/06/README.md)
@@ -1736,7 +1751,7 @@
 
 ### Terminal Apps / Databases
 
-*   [lmux (⭐42)](https://github.com/sooftware/lmux) - Lightweight terminal built on libghostty for running Claude Code and Codex sessions, with agent status in the sidebar. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/sooftware/lmux) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [lmux (⭐41)](https://github.com/sooftware/lmux) - Lightweight terminal built on libghostty for running Claude Code and Codex sessions, with agent status in the sidebar. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/sooftware/lmux) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ### Design and Product / Screen Recording
 
@@ -3481,7 +3496,7 @@
 
 ### Developer Tools / Developer Utilities
 
-*   [Tintpad (⭐17)](https://github.com/sorkila/tintpad) - Menu bar launcher that opens your terminal at the right repo with a coding agent (Claude Code, Codex) already running. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/sorkila/tintpad) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [Tintpad (⭐20)](https://github.com/sorkila/tintpad) - Menu bar launcher that opens your terminal at the right repo with a coding agent (Claude Code, Codex) already running. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/sorkila/tintpad) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ## [Jun 18, 2026](/content/2026/06/18/README.md)
 

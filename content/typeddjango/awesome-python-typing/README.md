@@ -6,6 +6,12 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 
 [ Daily / [Weekly](/content/typeddjango/awesome-python-typing/week/README.md) / [Overview](/content/typeddjango/awesome-python-typing/readme/README.md) ]
 
+## [Dec 22, 2026](/content/2026/12/22/README.md)
+
+### Tools / Helper tools to add annotations to existing code
+
+*   [stubdefaulter (⭐20)](https://github.com/JelleZijlstra/stubdefaulter) - Add default values to stubs.
+
 ## [Dec 21, 2026](/content/2026/12/21/README.md)
 
 ### Tools / Working with types

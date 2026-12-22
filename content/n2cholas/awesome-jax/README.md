@@ -6,18 +6,28 @@ JAX - A curated list of resources https://github.com/google/jax
 
 [ Daily / [Weekly](/content/n2cholas/awesome-jax/week/README.md) / [Overview](/content/n2cholas/awesome-jax/readme/README.md) ]
 
+## [Dec 22, 2026](/content/2026/12/22/README.md)
+
+### Libraries
+
+*   [Orbax (⭐550)](https://github.com/google/orbax) - Checkpointing and persistence utilities for JAX. <img src="https://img.shields.io/github/stars/google/orbax?style=social" align="center">
+
+### Libraries / New Libraries
+
+*   [JAXMg (⭐116)](https://github.com/flatironinstitute/jaxmg) - Distributed dense linear solves and matrix decompositions across multiple GPUs and nodes using NVIDIA cuSOLVERMp. <img src="https://img.shields.io/github/stars/flatironinstitute/jaxmg?style=social" align="center">
+
 ## [Dec 06, 2026](/content/2026/12/06/README.md)
 
 ### Libraries / New Libraries
 
 *   [driftax (⭐9)](https://github.com/wrkhard/driftax) - Drifting Generative Models - JAX/Flax implementation of [Generative Modeling via Drifting](https://arxiv.org/abs/2602.04770). <img src="https://img.shields.io/github/stars/wrkhard/driftax?style=social" align="center">
-*   [tensorcircuit-ng (⭐96)](https://github.com/tensorcircuit/tensorcircuit-ng) - Differentiable tensor-network-based quantum software framework. <img src="https://img.shields.io/github/stars/tensorcircuit/tensorcircuit-ng?style=social" align="center">
+*   [tensorcircuit-ng (⭐99)](https://github.com/tensorcircuit/tensorcircuit-ng) - Differentiable tensor-network-based quantum software framework. <img src="https://img.shields.io/github/stars/tensorcircuit/tensorcircuit-ng?style=social" align="center">
 *   [Exponax (⭐236)](https://github.com/Ceyron/exponax) - Efficient PDE solvers in 1D, 2D, and 3D using Fourier spectral methods and exponential time differencing. <img src="https://img.shields.io/github/stars/Ceyron/exponax?style=social" align="center">
-*   [gfnx (⭐97)](https://github.com/d-tiapkin/gfnx) - Fast and scalable library for Generative Flow Networks in JAX. <img src="https://img.shields.io/github/stars/d-tiapkin/gfnx?style=social" align="center">
-*   [tatva (⭐72)](https://github.com/smec-ethz/tatva) - Energy-centric finite-element library that allows writing any complex problem as an energy functional and uses JVPs and Sparse differentiation for scalability. <img src="https://img.shields.io/github/stars/smec-ethz/tatva?style=social" align="center">
+*   [gfnx (⭐98)](https://github.com/d-tiapkin/gfnx) - Fast and scalable library for Generative Flow Networks in JAX. <img src="https://img.shields.io/github/stars/d-tiapkin/gfnx?style=social" align="center">
+*   [tatva (⭐73)](https://github.com/smec-ethz/tatva) - Energy-centric finite-element library that allows writing any complex problem as an energy functional and uses JVPs and Sparse differentiation for scalability. <img src="https://img.shields.io/github/stars/smec-ethz/tatva?style=social" align="center">
 *   [sparsejac (⭐71)](https://github.com/mfschubert/sparsejac) - Efficient forward- and reverse-mode sparse jacobians with JAX. <img src="https://img.shields.io/github/stars/mfschubert/sparsejac?style=social" align="center">
-*   [Reinforced-lib (⭐66)](https://github.com/m-wojnar/reinforced-lib) - Reinforcement learning library built on JAX. <img src="https://img.shields.io/github/stars/m-wojnar/reinforced-lib?style=social" align="center">
-*   [AeroJAX (⭐360)](https://github.com/arriemeijer-creator/AeroJAX) - A high-performance, differentiable CFD solver for JAX optimized for Neural Operator integration and fast-loop simulation. <img src="https://img.shields.io/github/stars/arriemeijer-creator/AeroJAX?style=social" align="center">
+*   [Reinforced-lib (⭐67)](https://github.com/m-wojnar/reinforced-lib) - Reinforcement learning library built on JAX. <img src="https://img.shields.io/github/stars/m-wojnar/reinforced-lib?style=social" align="center">
+*   [AeroJAX (⭐368)](https://github.com/arriemeijer-creator/AeroJAX) - A high-performance, differentiable CFD solver for JAX optimized for Neural Operator integration and fast-loop simulation. <img src="https://img.shields.io/github/stars/arriemeijer-creator/AeroJAX?style=social" align="center">
 
 ### Models and Projects / JAX
 
@@ -27,7 +37,7 @@ JAX - A curated list of resources https://github.com/google/jax
 
 ### Libraries / New Libraries
 
-*   [torchax (⭐252)](https://github.com/google/torchax/) - A library for Jax to interoperate with model code written in PyTorch.<img src="https://img.shields.io/github/stars/google/torchax?style=social" align="center">
+*   [torchax (⭐253)](https://github.com/google/torchax/) - A library for Jax to interoperate with model code written in PyTorch.<img src="https://img.shields.io/github/stars/google/torchax?style=social" align="center">
 
 ## [Jan 01, 2026](/content/2026/01/01/README.md)
 
@@ -37,8 +47,8 @@ JAX - A curated list of resources https://github.com/google/jax
 
 ### Libraries / New Libraries
 
-*   [astronomix (⭐76)](https://github.com/leo1200/astronomix) - differentiable (magneto)hydrodynamics for astrophysics in JAX <img src="https://img.shields.io/github/stars/leo1200/astronomix?style=social" align="center">
-*   [vivsim (⭐48)](https://github.com/haimingz/vivsim) - Fluid-structure interaction simulations using Immersed Boundary-Lattice Boltzmann Method. <img src="https://img.shields.io/github/stars/haimingz/vivsim?style=social" align="center">
+*   [astronomix (⭐77)](https://github.com/leo1200/astronomix) - differentiable (magneto)hydrodynamics for astrophysics in JAX <img src="https://img.shields.io/github/stars/leo1200/astronomix?style=social" align="center">
+*   [vivsim (⭐49)](https://github.com/haimingz/vivsim) - Fluid-structure interaction simulations using Immersed Boundary-Lattice Boltzmann Method. <img src="https://img.shields.io/github/stars/haimingz/vivsim?style=social" align="center">
 *   [MBIRJAX (⭐24)](https://github.com/cabouman/mbirjax) - High-performance tomographic reconstruction. <img src="https://img.shields.io/github/stars/cabouman/mbirjax?style-social" align="center">
 
 ## [Sep 02, 2025](/content/2025/09/02/README.md)
@@ -46,8 +56,8 @@ JAX - A curated list of resources https://github.com/google/jax
 ### Libraries / New Libraries
 
 *   [flaxdiff (⭐41)](https://github.com/AshishKumar4/FlaxDiff) - Framework and Library for building and training Diffusion models in multi-node multi-device distributed settings (TPUs) <img src="https://img.shields.io/github/stars/AshishKumar4/FlaxDiff?style=social" align="center">
-*   [FDTDX (⭐387)](https://github.com/ymahlau/fdtdx) - Finite-Difference Time-Domain Electromagnetic Simulations in JAX <img src="https://img.shields.io/github/stars/ymahlau/fdtdx?style=social" align="center">
-*   [DiffeRT (⭐69)](https://github.com/jeertmans/DiffeRT) - Differentiable Ray Tracing toolbox for Radio Propagation powered by the JAX ecosystem. <img src="https://img.shields.io/github/stars/jeertmans/DiffeRT?style=social" align="center">
+*   [FDTDX (⭐395)](https://github.com/ymahlau/fdtdx) - Finite-Difference Time-Domain Electromagnetic Simulations in JAX <img src="https://img.shields.io/github/stars/ymahlau/fdtdx?style=social" align="center">
+*   [DiffeRT (⭐68)](https://github.com/jeertmans/DiffeRT) - Differentiable Ray Tracing toolbox for Radio Propagation powered by the JAX ecosystem. <img src="https://img.shields.io/github/stars/jeertmans/DiffeRT?style=social" align="center">
 *   [JAX-in-Cell (⭐37)](https://github.com/uwplasma/JAX-in-Cell) - Plasma physics simulations using a PIC (Particle-in-Cell) method to self-consistently solve for electron and ion dynamics in electromagnetic fields <img src="https://img.shields.io/github/stars/uwplasma/JAX-in-Cell?style=social" align="center">
 *   [kvax (⭐177)](https://github.com/nebius/kvax) - A FlashAttention implementation for JAX with support for efficient document mask computation and context parallelism. <img src="https://img.shields.io/github/stars/nebius/kvax?style=social" align="center">
 
@@ -70,7 +80,7 @@ JAX - A curated list of resources https://github.com/google/jax
 ### Libraries / New Libraries
 
 *   Nonlinear Optimization
-    *   [Optimistix (⭐633)](https://github.com/patrick-kidger/optimistix) - Root finding, minimisation, fixed points, and least squares. <img src="https://img.shields.io/github/stars/patrick-kidger/optimistix?style=social" align="center">
+    *   [Optimistix (⭐637)](https://github.com/patrick-kidger/optimistix) - Root finding, minimisation, fixed points, and least squares. <img src="https://img.shields.io/github/stars/patrick-kidger/optimistix?style=social" align="center">
     *   [JAXopt (⭐1.1k)](https://github.com/google/jaxopt) - Hardware accelerated (GPU/TPU), batchable and differentiable optimizers in JAX. <img src="https://img.shields.io/github/stars/google/jaxopt?style=social" align="center">
 *   [flowjax (⭐247)](https://github.com/danielward27/flowjax) - Distributions and normalizing flows built as equinox modules. <img src="https://img.shields.io/github/stars/danielward27/flowjax?style=social" align="center">
 *   [foragax (⭐5)](https://github.com/i-m-iron-man/Foragax) - Agent-Based modelling framework in JAX.  <img src="https://img.shields.io/github/stars/i-m-iron-man/Foragax?style=social" align="center">
@@ -91,14 +101,14 @@ JAX - A curated list of resources https://github.com/google/jax
 
 ### Libraries / New Libraries
 
-*   [EasyDeL (⭐381)](https://github.com/erfanzar/EasyDeL) - An OpenSource Library 🔮 to make your training faster and more Optimized With cool Options for training and serving (Llama, MPT, Mixtral, Falcon, etc) in JAX <img src="https://img.shields.io/github/stars/erfanzar/EasyDeL?style=social" align="center">
-*   [dynamiqs (⭐334)](https://github.com/dynamiqs/dynamiqs) - High-performance and differentiable simulations of quantum systems with JAX. <img src="https://img.shields.io/github/stars/dynamiqs/dynamiqs?style=social" align="center">
+*   [EasyDeL (⭐383)](https://github.com/erfanzar/EasyDeL) - An OpenSource Library 🔮 to make your training faster and more Optimized With cool Options for training and serving (Llama, MPT, Mixtral, Falcon, etc) in JAX <img src="https://img.shields.io/github/stars/erfanzar/EasyDeL?style=social" align="center">
+*   [dynamiqs (⭐337)](https://github.com/dynamiqs/dynamiqs) - High-performance and differentiable simulations of quantum systems with JAX. <img src="https://img.shields.io/github/stars/dynamiqs/dynamiqs?style=social" align="center">
 
 ## [Apr 01, 2024](/content/2024/04/01/README.md)
 
 ### Libraries
 
-*   [Levanter (⭐722)](https://github.com/stanford-crfm/levanter) - Legible, Scalable, Reproducible Foundation Models with Named Tensors and JAX.  <img src="https://img.shields.io/github/stars/stanford-crfm/levanter?style=social" align="center">
+*   [Levanter (⭐723)](https://github.com/stanford-crfm/levanter) - Legible, Scalable, Reproducible Foundation Models with Named Tensors and JAX.  <img src="https://img.shields.io/github/stars/stanford-crfm/levanter?style=social" align="center">
 *   [EasyLM (⭐2.5k)](https://github.com/young-geng/EasyLM) - LLMs made easy: Pre-training, finetuning, evaluating and serving LLMs in JAX/Flax.  <img src="https://img.shields.io/github/stars/young-geng/EasyLM?style=social" align="center">
 
 ### Community / Equinox
@@ -109,7 +119,7 @@ JAX - A curated list of resources https://github.com/google/jax
 
 ### Libraries / New Libraries
 
-*   [XLB (⭐526)](https://github.com/Autodesk/XLB) - A Differentiable Massively Parallel Lattice Boltzmann Library in Python for Physics-Based Machine Learning. <img src="https://img.shields.io/github/stars/Autodesk/XLB?style=social" align="center">
+*   [XLB (⭐535)](https://github.com/Autodesk/XLB) - A Differentiable Massively Parallel Lattice Boltzmann Library in Python for Physics-Based Machine Learning. <img src="https://img.shields.io/github/stars/Autodesk/XLB?style=social" align="center">
 
 ### Papers / Equinox
 
@@ -125,8 +135,8 @@ JAX - A curated list of resources https://github.com/google/jax
 
 ### Libraries / New Libraries
 
-*   [JAX Toolbox (⭐442)](https://github.com/NVIDIA/JAX-Toolbox) - Nightly CI and optimized examples for JAX on NVIDIA GPUs using libraries such as T5x, Paxml, and Transformer Engine. <img src="https://img.shields.io/github/stars/NVIDIA/JAX-Toolbox?style=social" align="center">
-*   [Pgx (⭐665)](http://github.com/sotetsuk/pgx) - Vectorized board game environments for RL with an AlphaZero example. <img src="https://img.shields.io/github/stars/sotetsuk/pgx?style=social" align="center">
+*   [JAX Toolbox (⭐446)](https://github.com/NVIDIA/JAX-Toolbox) - Nightly CI and optimized examples for JAX on NVIDIA GPUs using libraries such as T5x, Paxml, and Transformer Engine. <img src="https://img.shields.io/github/stars/NVIDIA/JAX-Toolbox?style=social" align="center">
+*   [Pgx (⭐670)](http://github.com/sotetsuk/pgx) - Vectorized board game environments for RL with an AlphaZero example. <img src="https://img.shields.io/github/stars/sotetsuk/pgx?style=social" align="center">
 
 ### Tutorials and Blog Posts / Equinox
 
@@ -136,21 +146,21 @@ JAX - A curated list of resources https://github.com/google/jax
 
 ### Libraries
 
-*   [BlackJAX (⭐1.1k)](https://github.com/blackjax-devs/blackjax) - Library of samplers for JAX. <img src="https://img.shields.io/github/stars/blackjax-devs/blackjax?style=social" align="center">
+*   [BlackJAX (⭐1.2k)](https://github.com/blackjax-devs/blackjax) - Library of samplers for JAX. <img src="https://img.shields.io/github/stars/blackjax-devs/blackjax?style=social" align="center">
 
 ## [Sep 24, 2023](/content/2023/09/24/README.md)
 
 ### Libraries / New Libraries
 
-*   [QDax (⭐369)](https://github.com/adaptive-intelligent-robotics/QDax) - Quality Diversity optimization in Jax. <img src="https://img.shields.io/github/stars/adaptive-intelligent-robotics/QDax?style=social" align="center">
+*   [QDax (⭐371)](https://github.com/adaptive-intelligent-robotics/QDax) - Quality Diversity optimization in Jax. <img src="https://img.shields.io/github/stars/adaptive-intelligent-robotics/QDax?style=social" align="center">
 
 ## [Sep 12, 2023](/content/2023/09/12/README.md)
 
 ### Libraries / New Libraries
 
 *   [MaxText (⭐2.5k)](https://github.com/google/maxtext) - A simple, performant and scalable Jax LLM written in pure Python/Jax and targeting Google Cloud TPUs. <img src="https://img.shields.io/github/stars/google/maxtext?style=social" align="center">
-*   [Pax (⭐565)](https://github.com/google/paxml) - A Jax-based machine learning framework for training large scale models. <img src="https://img.shields.io/github/stars/google/paxml?style=social" align="center">
-*   [Praxis (⭐201)](https://github.com/google/praxis) - The layer library for Pax with a goal to be usable by other JAX-based ML projects. <img src="https://img.shields.io/github/stars/google/praxis?style=social" align="center">
+*   [Pax (⭐564)](https://github.com/google/paxml) - A Jax-based machine learning framework for training large scale models. <img src="https://img.shields.io/github/stars/google/paxml?style=social" align="center">
+*   [Praxis (⭐200)](https://github.com/google/praxis) - The layer library for Pax with a goal to be usable by other JAX-based ML projects. <img src="https://img.shields.io/github/stars/google/praxis?style=social" align="center">
 
 ## [Sep 11, 2023](/content/2023/09/11/README.md)
 
@@ -158,14 +168,14 @@ JAX - A curated list of resources https://github.com/google/jax
 
 *   [purejaxrl (⭐1.1k)](https://github.com/luchris429/purejaxrl) - Vectorisable, end-to-end RL algorithms in JAX. <img src="https://img.shields.io/github/stars/luchris429/purejaxrl?style=social" align="center">
 *   [Lorax (⭐143)](https://github.com/davisyoshida/lorax) - Automatically apply LoRA to JAX models (Flax, Haiku, etc.)
-*   [SCICO (⭐176)](https://github.com/lanl/scico) - Scientific computational imaging in JAX. <img src="https://img.shields.io/github/stars/lanl/scico?style=social" align="center">
+*   [SCICO (⭐178)](https://github.com/lanl/scico) - Scientific computational imaging in JAX. <img src="https://img.shields.io/github/stars/lanl/scico?style=social" align="center">
 *   Brain Dynamics Programming Ecosystem
-    *   [BrainPy (⭐723)](https://github.com/brainpy/BrainPy) - Brain Dynamics Programming in Python. <img src="https://img.shields.io/github/stars/brainpy/BrainPy?style=social" align="center">
+    *   [BrainPy (⭐722)](https://github.com/brainpy/BrainPy) - Brain Dynamics Programming in Python. <img src="https://img.shields.io/github/stars/brainpy/BrainPy?style=social" align="center">
     *   [brainunit (⭐17)](https://github.com/chaobrain/brainunit) - Physical units and unit-aware mathematical system in JAX. <img src="https://img.shields.io/github/stars/chaobrain/brainunit?style=social" align="center">
     *   [dendritex](https://github.com/chaobrain/dendritex) - Dendritic Modeling in JAX. <img src="https://img.shields.io/github/stars/chaobrain/dendritex?style=social" align="center">
     *   [brainstate (⭐24)](https://github.com/chaobrain/brainstate) - State-based Transformation System for Program Compilation and Augmentation. <img src="https://img.shields.io/github/stars/chaobrain/brainstate?style=social" align="center">
     *   [braintaichi (⭐6)](https://github.com/chaobrain/braintaichi) - Leveraging Taichi Lang to customize brain dynamics operators. <img src="https://img.shields.io/github/stars/chaobrain/braintaichi?style=social" align="center">
-*   [OTT-JAX (⭐779)](https://github.com/ott-jax/ott) - Optimal transport tools in JAX. <img src="https://img.shields.io/github/stars/ott-jax/ott?style=social" align="center">
+*   [OTT-JAX (⭐781)](https://github.com/ott-jax/ott) - Optimal transport tools in JAX. <img src="https://img.shields.io/github/stars/ott-jax/ott?style=social" align="center">
 
 ### Tutorials and Blog Posts / Equinox
 
@@ -199,13 +209,13 @@ JAX - A curated list of resources https://github.com/google/jax
 
 ### Libraries / New Libraries
 
-*   [SPU (⭐332)](https://github.com/secretflow/spu) - A domain-specific compiler and runtime suite to run JAX code with MPC(Secure Multi-Party Computation). <img src="https://img.shields.io/github/stars/secretflow/spu?style=social" align="center">
+*   [SPU (⭐333)](https://github.com/secretflow/spu) - A domain-specific compiler and runtime suite to run JAX code with MPC(Secure Multi-Party Computation). <img src="https://img.shields.io/github/stars/secretflow/spu?style=social" align="center">
 
 ## [Dec 27, 2022](/content/2022/12/27/README.md)
 
 ### Libraries
 
-*   [Fortuna (⭐929)](https://github.com/awslabs/fortuna) - AWS library for Uncertainty Quantification in Deep Learning. <img src="https://img.shields.io/github/stars/awslabs/fortuna?style=social" align="center">
+*   [Fortuna (⭐928)](https://github.com/awslabs/fortuna) - AWS library for Uncertainty Quantification in Deep Learning. <img src="https://img.shields.io/github/stars/awslabs/fortuna?style=social" align="center">
 
 ## [Nov 16, 2022](/content/2022/11/16/README.md)
 
@@ -223,7 +233,7 @@ JAX - A curated list of resources https://github.com/google/jax
 
 ### Libraries / New Libraries
 
-*   [JAXFit (⭐62)](https://github.com/dipolar-quantum-gases/jaxfit) - Accelerated curve fitting library for nonlinear least-squares problems (see [arXiv paper](https://arxiv.org/abs/2208.12187)). <img src="https://img.shields.io/github/stars/dipolar-quantum-gases/jaxfit?style=social" align="center">
+*   [JAXFit (⭐63)](https://github.com/dipolar-quantum-gases/jaxfit) - Accelerated curve fitting library for nonlinear least-squares problems (see [arXiv paper](https://arxiv.org/abs/2208.12187)). <img src="https://img.shields.io/github/stars/dipolar-quantum-gases/jaxfit?style=social" align="center">
 
 ## [Sep 03, 2022](/content/2022/09/03/README.md)
 
@@ -235,8 +245,8 @@ JAX - A curated list of resources https://github.com/google/jax
 
 ### Libraries / New Libraries
 
-*   [GPJax (⭐679)](https://github.com/thomaspinder/GPJax) - Gaussian processes in JAX.
-*   [Jumanji (⭐878)](https://github.com/instadeepai/jumanji) - A Suite of Industry-Driven Hardware-Accelerated RL Environments written in JAX. <img src="https://img.shields.io/github/stars/instadeepai/jumanji?style=social" align="center">
+*   [GPJax (⭐681)](https://github.com/thomaspinder/GPJax) - Gaussian processes in JAX.
+*   [Jumanji (⭐881)](https://github.com/instadeepai/jumanji) - A Suite of Industry-Driven Hardware-Accelerated RL Environments written in JAX. <img src="https://img.shields.io/github/stars/instadeepai/jumanji?style=social" align="center">
 
 ## [Aug 31, 2022](/content/2022/08/31/README.md)
 
@@ -260,7 +270,7 @@ JAX - A curated list of resources https://github.com/google/jax
 
 ### Libraries / New Libraries
 
-*   [jwave (⭐222)](https://github.com/ucl-bug/jwave) - A library for differentiable acoustic simulations <img src="https://img.shields.io/github/stars/ucl-bug/jwave?style=social" align="center">
+*   [jwave (⭐223)](https://github.com/ucl-bug/jwave) - A library for differentiable acoustic simulations <img src="https://img.shields.io/github/stars/ucl-bug/jwave?style=social" align="center">
 
 ## [Jun 28, 2022](/content/2022/06/28/README.md)
 
@@ -274,13 +284,13 @@ JAX - A curated list of resources https://github.com/google/jax
 
 ### Libraries / New Libraries
 
-*   [gymnax (⭐947)](https://github.com/RobertTLange/gymnax) - Reinforcement Learning Environments with the well-known gym API. <img src="https://img.shields.io/github/stars/RobertTLange/gymnax?style=social" align="center">
+*   [gymnax (⭐954)](https://github.com/RobertTLange/gymnax) - Reinforcement Learning Environments with the well-known gym API. <img src="https://img.shields.io/github/stars/RobertTLange/gymnax?style=social" align="center">
 
 ## [Mar 15, 2022](/content/2022/03/15/README.md)
 
 ### Libraries / New Libraries
 
-*   [tinygp (⭐350)](https://github.com/dfm/tinygp) - The *tiniest* of Gaussian process libraries in JAX. <img src="https://img.shields.io/github/stars/dfm/tinygp?style=social" align="center">
+*   [tinygp (⭐351)](https://github.com/dfm/tinygp) - The *tiniest* of Gaussian process libraries in JAX. <img src="https://img.shields.io/github/stars/dfm/tinygp?style=social" align="center">
 
 ## [Mar 14, 2022](/content/2022/03/14/README.md)
 
@@ -297,7 +307,7 @@ JAX - A curated list of resources https://github.com/google/jax
 
 ### Models and Projects / Flax
 
-*   [mip-NeRF (⭐932)](https://github.com/google/mipnerf) - Official implementation of [*Mip-NeRF: A Multiscale Representation for Anti-Aliasing Neural Radiance Fields*](https://jonbarron.info/mipnerf).
+*   [mip-NeRF (⭐931)](https://github.com/google/mipnerf) - Official implementation of [*Mip-NeRF: A Multiscale Representation for Anti-Aliasing Neural Radiance Fields*](https://jonbarron.info/mipnerf).
 *   [RegNeRF (⭐40k)](https://github.com/google-research/google-research/tree/master/regnerf) - Official implementation of [*RegNeRF: Regularizing Neural Radiance Fields for View Synthesis from Sparse Inputs*](https://m-niemeyer.github.io/regnerf/).
 *   [ARDM (⭐40k)](https://github.com/google-research/google-research/tree/master/autoregressive_diffusion) - Official implementation of [*Autoregressive Diffusion Models*](https://arxiv.org/abs/2110.02037).
 *   [D3PM (⭐40k)](https://github.com/google-research/google-research/tree/master/d3pm) - Official implementation of [*Structured Denoising Diffusion Models in Discrete State-Spaces*](https://arxiv.org/abs/2107.03006).
@@ -318,8 +328,8 @@ JAX - A curated list of resources https://github.com/google/jax
 ### Libraries / New Libraries
 
 *   Neural Network Libraries
-    *   [FedJAX (⭐272)](https://github.com/google/fedjax) - Federated learning in JAX, built on Optax and Haiku. <img src="https://img.shields.io/github/stars/google/fedjax?style=social" align="center">
-    *   [Equivariant MLP (⭐292)](https://github.com/mfinzi/equivariant-MLP) - Construct equivariant neural network layers. <img src="https://img.shields.io/github/stars/mfinzi/equivariant-MLP?style=social" align="center">
+    *   [FedJAX (⭐271)](https://github.com/google/fedjax) - Federated learning in JAX, built on Optax and Haiku. <img src="https://img.shields.io/github/stars/google/fedjax?style=social" align="center">
+    *   [Equivariant MLP (⭐293)](https://github.com/mfinzi/equivariant-MLP) - Construct equivariant neural network layers. <img src="https://img.shields.io/github/stars/mfinzi/equivariant-MLP?style=social" align="center">
     *   [jax-resnet (⭐121)](https://github.com/n2cholas/jax-resnet/) - Implementations and checkpoints for ResNet variants in Flax. <img src="https://img.shields.io/github/stars/n2cholas/jax-resnet?style=social" align="center">
     *   [jax-raft (⭐4)](https://github.com/alebeck/jax-raft/) - JAX/Flax port of the RAFT optical flow estimator. <img src="https://img.shields.io/github/stars/alebeck/jax-raft?style=social" align="center">
     *   [Parallax (⭐154)](https://github.com/srush/parallax) - Immutable Torch Modules for JAX. <img src="https://img.shields.io/github/stars/srush/parallax?style=social" align="center">
@@ -335,7 +345,7 @@ JAX - A curated list of resources https://github.com/google/jax
 
 ### Libraries / New Libraries
 
-*   [evosax (⭐809)](https://github.com/RobertTLange/evosax) - JAX-Based Evolution Strategies <img src="https://img.shields.io/github/stars/RobertTLange/evosax?style=social" align="center">
+*   [evosax (⭐811)](https://github.com/RobertTLange/evosax) - JAX-Based Evolution Strategies <img src="https://img.shields.io/github/stars/RobertTLange/evosax?style=social" align="center">
 
 ## [Feb 18, 2022](/content/2022/02/18/README.md)
 
@@ -384,7 +394,7 @@ JAX - A curated list of resources https://github.com/google/jax
 
 ### Libraries / New Libraries
 
-*   [bayex (⭐110)](https://github.com/alonfnt/bayex) - Bayesian Optimization powered by JAX. <img src="https://img.shields.io/github/stars/alonfnt/bayex?style=social" align="center">
+*   [bayex (⭐111)](https://github.com/alonfnt/bayex) - Bayesian Optimization powered by JAX. <img src="https://img.shields.io/github/stars/alonfnt/bayex?style=social" align="center">
 
 ## [Aug 10, 2021](/content/2021/08/10/README.md)
 
@@ -394,12 +404,12 @@ JAX - A curated list of resources https://github.com/google/jax
     *   [Flax (⭐7.4k)](https://github.com/google/flax) - Centered on flexibility and clarity. <img src="https://img.shields.io/github/stars/google/flax?style=social" align="center">
     *   [Flax NNX (⭐7.4k)](https://github.com/google/flax/tree/main/flax/nnx) - An evolution on Flax by the same team <img src="https://img.shields.io/github/stars/google/flax?style=social" align="center">
     *   [Haiku (⭐3.3k)](https://github.com/deepmind/dm-haiku) - Focused on simplicity, created by the authors of Sonnet at DeepMind. <img src="https://img.shields.io/github/stars/deepmind/dm-haiku?style=social" align="center">
-    *   [Objax (⭐775)](https://github.com/google/objax) - Has an object oriented design similar to PyTorch. <img src="https://img.shields.io/github/stars/google/objax?style=social" align="center">
+    *   [Objax (⭐774)](https://github.com/google/objax) - Has an object oriented design similar to PyTorch. <img src="https://img.shields.io/github/stars/google/objax?style=social" align="center">
     *   [Elegy](https://poets-ai.github.io/elegy/) - A High Level API for Deep Learning in JAX. Supports Flax, Haiku, and Optax. <img src="https://img.shields.io/github/stars/poets-ai/elegy?style=social" align="center">
     *   [Trax (⭐8.3k)](https://github.com/google/trax) - "Batteries included" deep learning library focused on providing solutions for common workloads. <img src="https://img.shields.io/github/stars/google/trax?style=social" align="center">
     *   [Jraph (⭐1.5k)](https://github.com/deepmind/jraph) - Lightweight graph neural network library. <img src="https://img.shields.io/github/stars/deepmind/jraph?style=social" align="center">
     *   [Neural Tangents (⭐2.4k)](https://github.com/google/neural-tangents) - High-level API for specifying neural networks of both finite and *infinite* width. <img src="https://img.shields.io/github/stars/google/neural-tangents?style=social" align="center">
-    *   [HuggingFace Transformers (⭐169k)](https://github.com/huggingface/transformers) - Ecosystem of pretrained Transformers for a wide range of natural language tasks (Flax). <img src="https://img.shields.io/github/stars/huggingface/transformers?style=social" align="center">
+    *   [HuggingFace Transformers (⭐170k)](https://github.com/huggingface/transformers) - Ecosystem of pretrained Transformers for a wide range of natural language tasks (Flax). <img src="https://img.shields.io/github/stars/huggingface/transformers?style=social" align="center">
     *   [Equinox (⭐3k)](https://github.com/patrick-kidger/equinox) - Callable PyTrees and filtered JIT/grad transformations => neural networks in JAX. <img src="https://img.shields.io/github/stars/patrick-kidger/equinox?style=social" align="center">
     *   [Scenic (⭐3.9k)](https://github.com/google-research/scenic) - A Jax Library for Computer Vision Research and Beyond.  <img src="https://img.shields.io/github/stars/google-research/scenic?style=social" align="center">
     *   [Penzai (⭐1.9k)](https://github.com/google-deepmind/penzai) - Prioritizes legibility, visualization, and easy editing of neural network models with composable tools and a simple mental model.  <img src="https://img.shields.io/github/stars/google-deepmind/penzai?style=social" align="center">
@@ -419,7 +429,7 @@ JAX - A curated list of resources https://github.com/google/jax
 *   [Performer (⭐40k)](https://github.com/google-research/google-research/tree/master/performer/fast_attention/jax) - Flax implementation of the Performer (linear transformer via FAVOR+) architecture.
 *   [JaxNeRF (⭐40k)](https://github.com/google-research/google-research/tree/master/jaxnerf) - Implementation of [*NeRF: Representing Scenes as Neural Radiance Fields for View Synthesis*](http://www.matthewtancik.com/nerf) with multi-device GPU/TPU support.
 *   [Big Transfer (BiT) (⭐1.5k)](https://github.com/google-research/big_transfer) - Implementation of [*Big Transfer (BiT): General Visual Representation Learning*](https://arxiv.org/abs/1912.11370).
-*   [JAX RL (⭐760)](https://github.com/ikostrikov/jax-rl) - Implementations of reinforcement learning algorithms.
+*   [JAX RL (⭐759)](https://github.com/ikostrikov/jax-rl) - Implementations of reinforcement learning algorithms.
 *   [gMLP](https://github.com/SauravMaheshkar/gMLP) - Implementation of [*Pay Attention to MLPs*](https://arxiv.org/abs/2105.08050).
 *   [MLP Mixer](https://github.com/SauravMaheshkar/MLP-Mixer) - Minimal implementation of [*MLP-Mixer: An all-MLP Architecture for Vision*](https://arxiv.org/abs/2105.01601).
 *   [Distributed Shampoo (⭐40k)](https://github.com/google-research/google-research/tree/master/scalable_shampoo) - Implementation of [*Second Order Optimization Made Practical*](https://arxiv.org/abs/2002.09018).
@@ -455,7 +465,7 @@ JAX - A curated list of resources https://github.com/google/jax
 
 ### Videos / Equinox
 
-*   [JAX, Flax & Transformers 🤗 (⭐169k)](https://github.com/huggingface/transformers/blob/9160d81c98854df44b1d543ce5d65a6aa28444a2/examples/research_projects/jax-projects/README.md#talks) - 3 days of talks around JAX / Flax, Transformers, large-scale language modeling and other great topics.
+*   [JAX, Flax & Transformers 🤗 (⭐170k)](https://github.com/huggingface/transformers/blob/9160d81c98854df44b1d543ce5d65a6aa28444a2/examples/research_projects/jax-projects/README.md#talks) - 3 days of talks around JAX / Flax, Transformers, large-scale language modeling and other great topics.
 
 ## [Jul 19, 2021](/content/2021/07/19/README.md)
 
@@ -467,19 +477,19 @@ JAX - A curated list of resources https://github.com/google/jax
 
 ### Libraries
 
-*   [NetKet (⭐712)](https://github.com/netket/netket) - Machine Learning toolbox for Quantum Physics. <img src="https://img.shields.io/github/stars/netket/netket?style=social" align="center">
+*   [NetKet (⭐713)](https://github.com/netket/netket) - Machine Learning toolbox for Quantum Physics. <img src="https://img.shields.io/github/stars/netket/netket?style=social" align="center">
 
 ## [Jun 13, 2021](/content/2021/06/13/README.md)
 
 ### Libraries / New Libraries
 
-*   [exojax (⭐75)](https://github.com/HajimeKawahara/exojax) - Automatic differentiable spectrum modeling of exoplanets/brown dwarfs compatible to JAX. <img src="https://img.shields.io/github/stars/HajimeKawahara/exojax?style=social" align="center">
+*   [exojax (⭐78)](https://github.com/HajimeKawahara/exojax) - Automatic differentiable spectrum modeling of exoplanets/brown dwarfs compatible to JAX. <img src="https://img.shields.io/github/stars/HajimeKawahara/exojax?style=social" align="center">
 
 ## [Jun 12, 2021](/content/2021/06/12/README.md)
 
 ### Libraries / New Libraries
 
-*   [CR.Sparse (⭐105)](https://github.com/carnotresearch/cr-sparse) - XLA accelerated algorithms for sparse representations and compressive sensing. <img src="https://img.shields.io/github/stars/carnotresearch/cr-sparse?style=social" align="center">
+*   [CR.Sparse (⭐106)](https://github.com/carnotresearch/cr-sparse) - XLA accelerated algorithms for sparse representations and compressive sensing. <img src="https://img.shields.io/github/stars/carnotresearch/cr-sparse?style=social" align="center">
 
 ## [Jun 09, 2021](/content/2021/06/09/README.md)
 
@@ -498,7 +508,7 @@ JAX - A curated list of resources https://github.com/google/jax
 
 ### Libraries / New Libraries
 
-*   [jaxlie (⭐347)](https://github.com/brentyi/jaxlie) - Lie theory library for rigid body transformations and optimization. <img src="https://img.shields.io/github/stars/brentyi/jaxlie?style=social" align="center">
+*   [jaxlie (⭐346)](https://github.com/brentyi/jaxlie) - Lie theory library for rigid body transformations and optimization. <img src="https://img.shields.io/github/stars/brentyi/jaxlie?style=social" align="center">
 *   [BRAX (⭐3.3k)](https://github.com/google/brax) - Differentiable physics engine to simulate environments along with learning algorithms to train agents for these environments. <img src="https://img.shields.io/github/stars/google/brax?style=social" align="center">
 
 ## [May 30, 2021](/content/2021/05/30/README.md)
@@ -517,7 +527,7 @@ JAX - A curated list of resources https://github.com/google/jax
 
 ### Libraries
 
-*   [Distrax (⭐660)](https://github.com/deepmind/distrax) - Reimplementation of TensorFlow Probability, containing probability distributions and bijectors. <img src="https://img.shields.io/github/stars/deepmind/distrax?style=social" align="center">
+*   [Distrax (⭐663)](https://github.com/deepmind/distrax) - Reimplementation of TensorFlow Probability, containing probability distributions and bijectors. <img src="https://img.shields.io/github/stars/deepmind/distrax?style=social" align="center">
 *   [cvxpylayers (⭐2.2k)](https://github.com/cvxgrp/cvxpylayers) - Construct differentiable convex optimization layers. <img src="https://img.shields.io/github/stars/cvxgrp/cvxpylayers?style=social" align="center">
 *   [TensorLy (⭐1.7k)](https://github.com/tensorly/tensorly) - Tensor learning made simple. <img src="https://img.shields.io/github/stars/tensorly/tensorly?style=social" align="center">
 
@@ -579,7 +589,7 @@ JAX - A curated list of resources https://github.com/google/jax
 ### Libraries
 
 *   [NumPyro (⭐2.8k)](https://github.com/pyro-ppl/numpyro) - Probabilistic programming based on the Pyro library. <img src="https://img.shields.io/github/stars/pyro-ppl/numpyro?style=social" align="center">
-*   [Chex (⭐958)](https://github.com/deepmind/chex) - Utilities to write and test reliable JAX code. <img src="https://img.shields.io/github/stars/deepmind/chex?style=social" align="center">
+*   [Chex (⭐961)](https://github.com/deepmind/chex) - Utilities to write and test reliable JAX code. <img src="https://img.shields.io/github/stars/deepmind/chex?style=social" align="center">
 *   [Optax (⭐2.4k)](https://github.com/deepmind/optax) - Gradient processing and optimization library. <img src="https://img.shields.io/github/stars/deepmind/optax?style=social" align="center">
 *   [JAX, M.D. (⭐1.5k)](https://github.com/google/jax-md) - Accelerated, differential molecular dynamics. <img src="https://img.shields.io/github/stars/google/jax-md?style=social" align="center">
 
@@ -635,7 +645,7 @@ JAX - A curated list of resources https://github.com/google/jax
 
 ### Libraries / New Libraries
 
-*   [mpi4jax (⭐553)](https://github.com/PhilipVinc/mpi4jax) - Combine MPI operations with your Jax code on CPUs and GPUs. <img src="https://img.shields.io/github/stars/PhilipVinc/mpi4jax?style=social" align="center">
+*   [mpi4jax (⭐554)](https://github.com/PhilipVinc/mpi4jax) - Combine MPI operations with your Jax code on CPUs and GPUs. <img src="https://img.shields.io/github/stars/PhilipVinc/mpi4jax?style=social" align="center">
 
 ## [Dec 28, 2020](/content/2020/12/28/README.md)
 
@@ -647,8 +657,8 @@ JAX - A curated list of resources https://github.com/google/jax
 
 ### Models and Projects / JAX
 
-*   [kalman-jax (⭐103)](https://github.com/AaltoML/kalman-jax) - Approximate inference for Markov (i.e., temporal) Gaussian processes using iterated Kalman filtering and smoothing.
-*   [jaxns (⭐264)](https://github.com/Joshuaalbert/jaxns) - Nested sampling in JAX.
+*   [kalman-jax (⭐104)](https://github.com/AaltoML/kalman-jax) - Approximate inference for Markov (i.e., temporal) Gaussian processes using iterated Kalman filtering and smoothing.
+*   [jaxns (⭐263)](https://github.com/Joshuaalbert/jaxns) - Nested sampling in JAX.
 
 ## [Dec 21, 2020](/content/2020/12/21/README.md)
 

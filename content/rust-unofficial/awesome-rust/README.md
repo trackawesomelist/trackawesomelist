@@ -6,6 +6,29 @@ A curated list of Rust code and resources.
 
 [ Daily / [Weekly](/content/rust-unofficial/awesome-rust/week/README.md) / [Overview](/content/rust-unofficial/awesome-rust/readme/README.md) ]
 
+## [Dec 22, 2026](/content/2026/12/22/README.md)
+
+### Applications / MLOps
+
+*   [dfbustosus/llmrace (⭐3)](https://github.com/dfbustosus/llmrace) \[[llmrace](https://crates.io/crates/llmrace)] - Benchmark 26+ cloud and local LLM providers head-to-head on latency, TTFT, goodput, and $/pass with Welch's t-test CI regression gates, live TUI, local Web Studio, and MCP stdio server. [![CI](https://github.com/dfbustosus/llmrace/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/dfbustosus/llmrace/actions/workflows/ci.yml)
+
+### Applications / Productivity
+
+*   [nxtg-ai/forge-orchestrator (⭐168)](https://github.com/nxtg-ai/forge-orchestrator) \[[forge-orchestrator](https://crates.io/crates/forge-orchestrator)] - Task board, file locks and a searchable knowledge base for Claude Code on shared repositories, with Codex CLI and Antigravity CLI as task runners; single binary with a stdio MCP server [![CI](https://github.com/nxtg-ai/forge-orchestrator/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/nxtg-ai/forge-orchestrator/actions/workflows/ci.yml)
+
+### Applications / Utilities
+
+*   [hoptodesk/hoptodesk](https://gitlab.com/hoptodesk/hoptodesk) - Remote desktop and remote support app for Windows, macOS, Linux, Android and iOS, with a self-hostable server.
+
+### Applications / Virtualization
+
+*   [boxd-sh/virtax (⭐437)](https://github.com/boxd-sh/virtax) - Source-available virtualization platform with its own microVM hypervisor, orchestration, storage and networking under one API [![GitHub release](https://img.shields.io/github/v/release/boxd-sh/virtax)](https://github.com/boxd-sh/virtax/releases)
+*   [zhs852/thufur (⭐99)](https://github.com/zhs852/thufur) - Modern virtual machines with accelerated graphics, cross-architecture translation and MCP support [![GitHub release](https://img.shields.io/github/v/release/zhs852/thufur)](https://github.com/zhs852/thufur/releases) [![CI](https://github.com/zhs852/thufur/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/zhs852/thufur/actions/workflows/ci.yml)
+
+### Libraries / Artificial Intelligence
+
+*   [bosun-ai/swiftide (⭐824)](https://github.com/bosun-ai/swiftide) \[[swiftide](https://crates.io/crates/swiftide)] - Fast, streaming indexing, query, and agentic LLM applications.
+
 ## [Dec 21, 2026](/content/2026/12/21/README.md)
 
 ### Applications
@@ -152,10 +175,6 @@ A curated list of Rust code and resources.
 
 *   [Whilo-Labs/whilo-trace (⭐174)](https://github.com/Whilo-Labs/whilo-trace) - Network path monitor (Tauri): per-hop packet loss and latency for several hosts at once on one timeline, the route on a world map and a report for your ISP. An open-source alternative to PingPlotter and WinMTR [![CI](https://github.com/Whilo-Labs/whilo-trace/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Whilo-Labs/whilo-trace/actions/workflows/ci.yml)
 
-### Libraries / Artificial Intelligence
-
-*   [Mattbusel/llm-prices (⭐1)](https://github.com/Mattbusel/llm-prices) \[[llm-prices](https://crates.io/crates/llm-prices)] - Dated, source-cited LLM API prices per 1M tokens (Anthropic, OpenAI, Gemini, DeepSeek, Mistral, xAI, Bedrock, OpenRouter and more) with exact decimal cost calculation and cache read/write pricing; no required dependencies. [![CI](https://github.com/Mattbusel/llm-prices/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Mattbusel/llm-prices/actions/workflows/ci.yml)
-
 ## [Dec 14, 2026](/content/2026/12/14/README.md)
 
 ### Applications
@@ -274,11 +293,11 @@ A curated list of Rust code and resources.
 
 ### Applications / Database
 
-*   [Rana718/FyroDB (⭐218)](https://github.com/Rana718/FyroDB) - Redis-compatible (RESP2) in-memory database with a PostgreSQL query-cache proxy, thread-per-core [![CI](https://github.com/Rana718/FyroDB/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Rana718/FyroDB/actions/workflows/ci.yml)
+*   [Rana718/FyroDB (⭐229)](https://github.com/Rana718/FyroDB) - Redis-compatible (RESP2) in-memory database with a PostgreSQL query-cache proxy, thread-per-core [![CI](https://github.com/Rana718/FyroDB/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Rana718/FyroDB/actions/workflows/ci.yml)
 
 ### Applications / System tools
 
-*   [yuefdev/ssd-sentinel (⭐53)](https://github.com/yuefdev/ssd-sentinel) - SSD & HDD health monitor, SMART diagnostics, disk benchmark, LBA surface scanner, and read-only NTFS file recovery desktop app for Windows [![CI](https://github.com/yuefdev/ssd-sentinel/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/yuefdev/ssd-sentinel/actions/workflows/ci.yml)
+*   [yuefdev/ssd-sentinel (⭐72)](https://github.com/yuefdev/ssd-sentinel) - SSD & HDD health monitor, SMART diagnostics, disk benchmark, LBA surface scanner, and read-only NTFS file recovery desktop app for Windows [![CI](https://github.com/yuefdev/ssd-sentinel/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/yuefdev/ssd-sentinel/actions/workflows/ci.yml)
 
 ## [Dec 06, 2026](/content/2026/12/06/README.md)
 
@@ -507,10 +526,6 @@ A curated list of Rust code and resources.
 ### Libraries / Memory management
 
 *   [Remade-With-Rust/rusty\_alloc (⭐25)](https://github.com/Remade-With-Rust/rusty_alloc) \[[rusty\_alloc](https://crates.io/crates/rusty_alloc)] - Pure-Rust allocator (a remake of mimalloc) with a no\_std core. [![build badge](https://github.com/Remade-With-Rust/rusty_alloc/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Remade-With-Rust/rusty_alloc/actions/workflows/ci.yml)
-
-### Libraries / Parsing
-
-*   [Mattbusel/remoteid (⭐1)](https://github.com/Mattbusel/remoteid) \[[remoteid](https://crates.io/crates/remoteid)] - `no_std` decoder for ASTM F3411 / ASD-STAN drone Remote ID broadcast frames (Bluetooth and Wi-Fi), with DRIP authentication (RFC 9575) checks. [![build badge](https://github.com/Mattbusel/remoteid/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Mattbusel/remoteid/actions/workflows/ci.yml)
 
 ### Libraries / Video
 
@@ -1054,10 +1069,6 @@ A curated list of Rust code and resources.
 ### Development tools / Static analysis
 
 *   [MykytaStel/repopilot (⭐29)](https://github.com/MykytaStel/repopilot) \[[repopilot](https://crates.io/crates/repopilot)] - Local, deterministic review of Git changes, including AI-agent edits: weakened tests and checks, callers broken by removed APIs, and risky boundary changes; CLI, MCP server and agent hooks [![CI](https://github.com/MykytaStel/repopilot/actions/workflows/ci.yaml/badge.svg?branch=main)](https://github.com/MykytaStel/repopilot/actions/workflows/ci.yaml)
-
-### Libraries / Artificial Intelligence
-
-*   [Mattbusel/tokio-prompt-orchestrator (⭐61)](https://github.com/Mattbusel/tokio-prompt-orchestrator) \[[tokio-prompt-orchestrator](https://crates.io/crates/tokio-prompt-orchestrator)] - Tokio pipeline for serving LLM requests with dedup, circuit breakers, retries, rate limits and a dead-letter queue in front of Anthropic, OpenAI, llama.cpp or vLLM.
 
 ## [Oct 09, 2026](/content/2026/10/09/README.md)
 
@@ -6986,7 +6997,6 @@ A curated list of Rust code and resources.
     *   [loco-rs/loco (⭐9.8k)](https://github.com/loco-rs/loco) \[[loco-rs](https://crates.io/crates/loco-rs)] - The one-person framework for Rust for side-projects and startups, inspired by Rails. [![Build](https://github.com/loco-rs/loco/actions/workflows/ci.yml/badge.svg)](https://github.com/loco-rs/loco/actions)
     *   [Proa-Labs/proa (⭐417)](https://github.com/Proa-Labs/proa) \[[proa\_framework\_axum](https://crates.io/crates/proa_framework_axum)] - Web framework with typed components, streaming server-side rendering, Axum integration, and HTML/Markdown render targets. [![CI](https://github.com/Proa-Labs/proa/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Proa-Labs/proa/actions/workflows/ci.yml)
     *   [Rocket (⭐26k)](https://github.com/rwf2/Rocket) - Rocket is a web framework with a focus on ease-of-use, expressability, and speed
-    *   [RustAPI (⭐66)](https://github.com/Tuntii/RustAPI) \[[rustapi-rs](https://crates.io/crates/rustapi-rs)] - Ergonomic web framework with compile-time OpenAPI and native MCP
     *   [summer-rs (⭐1k)](https://github.com/summer-rs/summer-rs) - summer-rs is a application framework written in rust inspired by java's spring-boot.
     *   [tako (⭐184)](https://github.com/rust-dd/tako) \[[tako-rs](https://crates.io/crates/tako-rs)] - Multi-transport web framework: HTTP/1.1, HTTP/2, HTTP/3, WebSocket, SSE, gRPC, TCP/UDP and Unix sockets behind one router, on Tokio or Compio. [![CI](https://github.com/rust-dd/tako/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/rust-dd/tako/actions/workflows/ci.yml)
     *   [tokio-rs/axum (⭐28k)](https://github.com/tokio-rs/axum) - Ergonomic and modular web framework built with Tokio, Tower, and Hyper [![Build badge](https://github.com/tokio-rs/axum/actions/workflows/CI.yml/badge.svg?branch=main)](https://github.com/tokio-rs/axum/actions/workflows/CI.yml)

@@ -6,6 +6,12 @@ A curated list of awesome places to learn and/or practice algorithms.
 
 [ [Daily](/content/tayllan/awesome-algorithms/README.md) / Weekly / [Overview](/content/tayllan/awesome-algorithms/readme/README.md) ]
 
+## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
+
+### Beginner-Friendly / Interactive Learning & Visualization
+
+*   [AlgoTrace](https://algotrace.pages.dev/) - Runs your own Python solutions in the browser and animates the trees, linked lists, graphs, heaps, DP tables and call stack line by line, with all NeetCode 150 problems and short lessons on the common patterns.
+
 ## [Dec 14 - Dec 20, 2026](/content/2026/50/README.md)
 
 ### Beginner-Friendly / Interactive Learning & Visualization
@@ -17,12 +23,6 @@ A curated list of awesome places to learn and/or practice algorithms.
 ### Cheat Sheet / YouTube Playlist
 
 *   [Rice university DS course in short](https://web.archive.org/web/20260204101050/https://www.clear.rice.edu/comp160/data1.html)
-
-## [Oct 12 - Oct 18, 2026](/content/2026/41/README.md)
-
-### Beginner-Friendly / Interactive Learning & Visualization
-
-*   [DSA View View](https://dsa-view-view.vercel.app/) - Runs your own TypeScript algorithm functions in the browser and shows arrays, matrices, trees, linked lists, stacks, and pointers changing step by step, with built-in LeetCode-style examples.
 
 ## [Sep 28 - Oct 04, 2026](/content/2026/39/README.md)
 

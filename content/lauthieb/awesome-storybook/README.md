@@ -8,6 +8,10 @@ A collection of awesome resources about @storybookjs ecosystem 🎨
 
 ## [Dec 22, 2026](/content/2026/12/22/README.md)
 
+### Community resources
+
+*   [storybook-addon-designs (⭐958)](https://github.com/storybookjs/addon-designs) - Embed Figma, websites, images, and PDFs in Storybook stories.
+
 ### Examples
 
 *   [Drydock - Design System](https://drydock.design/storybook/)

@@ -12,6 +12,10 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 
 *   [crosshair (⭐1.4k)](https://github.com/pschanely/crosshair) - An analysis tool for Python that blurs the line between testing and type systems.
 
+### Tools / Helper tools to add annotations to existing code
+
+*   [stubdefaulter (⭐20)](https://github.com/JelleZijlstra/stubdefaulter) - Add default values to stubs.
+
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
 ### Stub packages

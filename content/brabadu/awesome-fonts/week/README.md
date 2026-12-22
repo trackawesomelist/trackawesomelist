@@ -10,6 +10,7 @@ Curated list of fonts and everything
 
 ### Free fonts / Fonts
 
+*   [Datatype](https://franktisellano.github.io/datatype/) - Variable font that turns text expressions into inline bar charts, sparklines and pie charts
 *   [xkcd-font (⭐1.4k)](https://github.com/ipython/xkcd-font) - Fonts derived from the handwriting of xkcd author Randall Munroe (CC BY-NC 3.0)
 
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)

@@ -6,6 +6,12 @@
 
 [ [Daily](/content/jakoch/awesome-composer/README.md) / Weekly / [Overview](/content/jakoch/awesome-composer/readme/README.md) ]
 
+## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
+
+### Plugins / IRC
+
+*   [pretty-package-versions (⭐1.3k)](https://github.com/Jean85/pretty-package-versions) - A small, independent wrapper to get pretty version strings of installed Composer packages.
+
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
 ### Plugins / IRC
