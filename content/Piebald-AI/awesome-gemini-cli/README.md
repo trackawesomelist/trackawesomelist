@@ -6,6 +6,30 @@ A curated list of awesome tools, extensions, and resources for Gemini CLI.
 
 [ Daily / [Weekly](/content/Piebald-AI/awesome-gemini-cli/week/README.md) / [Overview](/content/Piebald-AI/awesome-gemini-cli/readme/README.md) ]
 
+## [Dec 23, 2026](/content/2026/12/23/README.md)
+
+### Interfaces
+
+*   [Codevalanche (⭐3)](https://github.com/Radovar-com/Codevalanche) - Open-source desktop app for Windows and Linux that runs Gemini CLI alongside Claude Code, Codex and local models, with diffs per turn, approvals and parallel agents.
+*   [PzzaCode (⭐9)](https://github.com/pzzaworks/pzza-code) - Free, open-source (MIT) macOS app (Apple Silicon) that runs Gemini CLI alongside Claude Code, Codex, OpenCode and 25 more coding agents in a grid of tmux-backed terminals that keep running when the app closes, with git worktree tasks, diff review and remote Mac or Linux devices over SSH
+
+### Commands & Extensions
+
+*   [roblox-style-video (⭐45)](https://github.com/yuzhang-zhong/roblox-style-video) - Agent Skill that runs in Gemini CLI and other agents (`npx skills add https://github.com/yuzhang-zhong/roblox-style-video --skill roblox-style-video`). Turns a script into a 9:16 Roblox-style short: R6/R15 character blocking, a storyboard, prompts for video models such as Kling and Seedance, and a free local MP4 animatic rendered with Node.js and ffmpeg, no API key. MIT.
+*   [apple-photos-trips](https://github.com/tonydzi/apple-photos-trips) - Gemini CLI extension with an Agent Skill and a read-only Python script that answers "where was I and when" from the local Apple Photos library on macOS: select photos by date range, GPS radius or UUID and group them into trips. No network, never exports media or changes the library.
+
+### Development Tools & Utilities
+
+*   [TokenOps (⭐86)](https://github.com/theagentplane/tokenops/tree/main/integrations/gemini-cli) - Gemini CLI extension that shows where your tokens go: `/tokenops:doctor` reads your local chat logs and names the prompts that cost the most, why (cache expired after a break, big new input, huge context, long loop) and what to change, with no model call. Opt-in saver hooks hold the first message after a cache-expiring break, trim very large tool output and cap spend. Also for Claude Code, Codex, Antigravity, Pi and other agents. By The Agent Plane. MIT.
+*   [oxid (⭐80)](https://github.com/ops0-ai/oxid) - Terraform and OpenTofu compatible IaC engine that auto-detects Gemini CLI as the initiator of each run, with per-resource locks and stale-plan refusal.
+*   [terminal-autostart (⭐0)](https://github.com/usama-sh/terminal-autostart) - Command-line tool that opens Gemini CLI automatically in every new zsh or bash terminal. Exit Gemini CLI to return to the normal shell, and turn it off with one command.
+
+### MCP Servers
+
+*   [VibeView (⭐4)](https://github.com/vibeview/skills) - MCP server and CLI that give Gemini CLI cloud iOS simulators, Android emulators, Apple TV and Android TV, plus real Roku, Samsung and LG TVs. Install a build, tap through the app, read logs and screenshots, and run tests.
+*   [Proxy Workbench (⭐25)](https://github.com/DavidVoitenko/proxy-workbench) - Finds free proxies and checks them on the site you need; its MCP server lets Gemini CLI follow the proxies and checks, read-only by default.
+*   [MakersMCP](https://makersmcp.com/) ([GitHub (⭐1)](https://github.com/MakersMCP/makersmcp)) - Gemini CLI extension and local stdio MCP server (MIT) with eight open source kits for makers: brand kits and fonts from a website, clean screenshots and a short demo video, launch films with music, one video in the shape and length each place takes, captions burned in the brand's fonts, and music or a voice fitted to a video. Runs on your own machine with no account or key; needs Node.js 22 or newer, Chrome, Chromium, Edge or Brave for most kits, and ffmpeg for video and sound. Also hosted at `https://mcp.makersmcp.com/v1` with OAuth sign-in. Install: `gemini extensions install https://github.com/MakersMCP/makersmcp`.
+
 ## [Dec 21, 2026](/content/2026/12/21/README.md)
 
 ### Agent Orchestration & CLI Tools
@@ -259,7 +283,7 @@ A curated list of awesome tools, extensions, and resources for Gemini CLI.
 *   [Mint Modeler MCP](https://mcp.mint.gg/docs) - Hosted Streamable HTTP MCP server (`https://mcp.mint.gg/mcp`) with OAuth 2.1 and 58 tools for searching 8,573+ free CC0 1.0 GLB 3D models and generating/revising PBR 3D assets. Companion skills: `https://github.com/mintdotgg/mint-agent-skills`.
 *   [Agent Primitives (ap) (⭐2)](https://github.com/xgbtxy/ap) - Pure-Rust single-binary CLI and 38-tool local MCP server (`io.github.xgbtxy/ap`) with 10-language Tree-sitter AST symbol reads/edits, deterministic CI/test log compression (`sieve`), 6-gate verification, cross-contract Solidity/Vyper CEI auditing, and embedded SQLite FTS5 co-read memory.
 *   [Gemini Local Master Hub (⭐85)](https://github.com/441777523/gemini-local-master-hub) - Cross-platform (Windows/macOS/Linux) all-in-one local MCP hub (`v1.7.0`, 48 tools, `stdio` & Streamable HTTP via Tailscale Funnel or Cloudflare Tunnel): SecretPath (1-click rotate) / OAuth 2.1 + PIN, Secret Shield, loopback Admin UI (`:28791`), opt-in multi-agent dispatch (`dispatch_agent`), indentation-preserving fuzzy edits + write receipts, dual browser control (`cua-driver` + Chrome DevTools), and WinRT OCR.
-*   [Knovum (⭐161)](https://github.com/madebyzan/knovum) - Open-source desktop knowledge base where the notes never leave the machine. Whisper.cpp transcription, OCR and retrieval run locally and the app exposes them over a loopback Streamable HTTP MCP endpoint, so Gemini CLI answers from your own archive and cites the note or page it read. Add with `gemini mcp add --transport http knovum http://127.0.0.1:47821/mcp --header "Authorization: Bearer YOUR_KNOVUM_TOKEN"`, the token issued on the app's local gateway settings page. macOS 14+ and Windows 10+, MIT.
+*   [Knovum (⭐236)](https://github.com/madebyzan/knovum) - Open-source desktop knowledge base where the notes never leave the machine. Whisper.cpp transcription, OCR and retrieval run locally and the app exposes them over a loopback Streamable HTTP MCP endpoint, so Gemini CLI answers from your own archive and cites the note or page it read. Add with `gemini mcp add --transport http knovum http://127.0.0.1:47821/mcp --header "Authorization: Bearer YOUR_KNOVUM_TOKEN"`, the token issued on the app's local gateway settings page. macOS 14+ and Windows 10+, MIT.
 *   [IMBA Wallet Agent MCP (⭐0)](https://github.com/IMBAwallet/agent-mcp) - Official MIT hosted Streamable HTTP MCP servers (keyless remote docs at `https://imbawallet.com/mcp/docs` + Ed25519 prepaid spend) and cross-agent `SKILL.md` for virtual Visa/Mastercard cards, 150+ country travel eSIMs, and \~20,000 digital gift cards funded with USDT/TON/BTC.
 *   [SearchApi](https://www.searchapi.io/integrations/mcp) - Official hosted MCP server for real-time search results as structured JSON: Google (web, Maps, Shopping, Flights, Hotels, News, Scholar, Images, Jobs, Trends), Bing, YouTube, Amazon and 100+ other engines. Remote Streamable HTTP with OAuth sign-in (`/mcp auth searchapi`) or an `X-MCP-Token` header. Add with: `gemini mcp add --transport http searchapi https://www.searchapi.io/mcp`.
 
@@ -778,7 +802,7 @@ A curated list of awesome tools, extensions, and resources for Gemini CLI.
 
 ### Agent Orchestration & CLI Tools
 
-*   [MAO](https://trymao.dev/) - Native desktop canvas for macOS, Windows and Linux that runs Gemini CLI (0.41 or later) as a built-in agent alongside Claude Code, Codex, Grok, OpenCode, Antigravity and shell agents, each as a real terminal node on its own login. Wired agents hand each other tasks through the `mao` CLI, an Orchestrator agent can recruit and direct the others, and each layer is a git worktree whose diff you review and land from the canvas. Closed source; US$20 one-time, 7-day free trial.
+*   [MAO](https://trymao.dev/) - Native desktop canvas for macOS, Windows and Linux that runs Gemini CLI (0.41 or later) as a built-in agent alongside Claude Code, Codex, Grok, OpenCode, Antigravity, Kimi Code and shell agents, each as a real terminal node on its own login, beside live browsers, Android devices and desktop apps that agents can drive. Wired agents hand each other tasks through the `mao` CLI, an Orchestrator agent can recruit and direct the others, and each layer is a git worktree whose diff you review and land from the canvas. Closed source; US$20 one-time, 7-day free trial.
 
 ### Commands & Extensions
 
@@ -1384,7 +1408,7 @@ A curated list of awesome tools, extensions, and resources for Gemini CLI.
 
 ### Development Tools & Utilities
 
-*   [Tintpad (⭐17)](https://github.com/sorkila/tintpad) - macOS menu bar launcher for the agentic-coding loop. One hotkey opens your terminal at the right repo with Gemini CLI (or Claude Code, Codex) already running. Frecency repo search, Safe/Default/YOLO run modes, git worktrees, headless background dispatch. Native Swift, local-only, free, open source.
+*   [Tintpad (⭐20)](https://github.com/sorkila/tintpad) - macOS menu bar launcher for the agentic-coding loop. One hotkey opens your terminal at the right repo with Gemini CLI (or Claude Code, Codex) already running. Frecency repo search, Safe/Default/YOLO run modes, git worktrees, headless background dispatch. Native Swift, local-only, free, open source.
 *   [EGC (⭐73)](https://github.com/Fmarzochi/EGC) - Persistent cross-session memory for Gemini CLI and 12 other AI coding tools. SQLite-backed state survives context resets, install with `npm install -g @egchq/egc`.
 
 ## [Jun 17, 2026](/content/2026/06/17/README.md)

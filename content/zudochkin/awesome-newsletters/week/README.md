@@ -6,6 +6,60 @@ A list of amazing Newsletters
 
 [ [Daily](/content/zudochkin/awesome-newsletters/README.md) / Weekly / [Overview](/content/zudochkin/awesome-newsletters/readme/README.md) ]
 
+## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
+
+### General Section / Svelte
+
+*   [Barista by The Coder Cafe](https://barista.thecoder.cafe). A personalized daily email of engineering posts from Hacker News, Lobsters, arXiv and 300+ blogs, based on interests you describe in your own words.
+
+### Java / Svelte
+
+*   [JVM Weekly](https://www.jvm-weekly.com/). A weekly newsletter by Artur Skowronski covering the JVM ecosystem, including Java, Kotlin, Scala, GraalVM, Quarkus and related technologies.
+
+### Devops / Svelte
+
+*   [AI SRE Weekly](https://aisreweekly.com/). A weekly newsletter tracking what AI SRE vendors ship, charge and claim, with source links and practical context for on-call teams.
+*   [On Call Brief](https://www.tellerstech.com/on-call-brief-news/). A weekly briefing for SREs and platform engineers covering CVEs worth patching, outages and postmortems, and breaking changes in cloud, Kubernetes, CI/CD and IaC.
+
+### Artificial Intelligence / Machine Learning / Big Data / Svelte
+
+*   [DiMing AI Daily](https://hi.superai.sbs/daily/). A Chinese-language daily AI briefing: model releases, price changes and tool updates, with sources and an editor's take. Free via RSS and email.
+*   [Briefed](https://briefednewsletter.com/newsletters/ai-news). A free AI-written newsletter personalized to your interests, with source links and daily, every-two-days or weekly email delivery.
+*   [AI Tools Radar Daily Brief](https://aitoolsradar.com/en/newsletter). Source-linked AI news, model releases and product updates, with a public issue archive.
+*   [The Autonomous Edge](https://buttondown.com/TheAutonomousEdge). A weekly briefing on AI agents and enterprise automation, covering deployments, funding, security disclosures and adoption.
+*   [Brightray](https://brightray.ai/). A free daily AI briefing built around named researchers and engineers, with attributed sources and differing perspectives.
+*   [DiamantAI](https://newsletter.diamant-ai.com/). Practical AI engineering and generative AI, including RAG, agents and LLM application patterns for builders.
+*   [MAX Newsletter](https://maxainieuwsbrief.nl/). A weekly AI-curated briefing for Dutch B2B founders covering AI tools, research and business insights. (In Dutch.)
+*   [Altern AI Newsletter](https://newsletter.altern.ai/). A newsletter on AI breakthroughs, announcements and trends, delivered to subscribers weekly.
+*   [Creative AI News](https://www.creativeainews.com/). A weekly newsletter on AI tools and workflows for creators, covering image, video, audio, 3D and code.
+*   [7min.ai](https://7min.ai/newsletter). A daily AI news digest delivered by email, available in English and Brazilian Portuguese.
+
+### Blockchain / Cryptocurrencies / Svelte
+
+*   [Kiwi News Weekly](https://news.kiwistand.com/newsletter). A free weekly email with the five most-upvoted Ethereum and Web3 stories on Kiwi News.
+
+### Technology in General / Svelte
+
+*   [visionOS.fan](https://visionos.fan/). A weekly newsletter covering Apple Vision Pro and visionOS news, apps, developer tips, and open-source projects.
+*   [the gist by Lena Schaefer](https://lenaschaefer.me/gist). A short daily brief on AI, tech, fintech, VC and markets, sent every morning at 08:00 Berlin time.
+*   [Techpresso](https://dupple.com/techpresso). A free daily newsletter covering AI and technology news in a five-minute read.
+
+### Career and growth / Svelte
+
+*   [Nordic tech roles](https://hiring.marginnotes.me/nordic-tech/). A free weekly email of new tech job ads in the Nordics, collected from employer career pages. [Archive](https://buttondown.com/nordictechroles).
+
+### Marketing / Svelte
+
+*   [OffMedian Daily Digest](https://offmedian.com/daily). A daily email in English or Chinese that compares popular X posts with each author’s usual reach and highlights emerging AI and tech topics.
+
+### Business/Finance / Svelte
+
+*   [AlgoEdge Insights](https://algoedgeinsights.beehiiv.com/). Quant and algorithmic trading research explained step by step, with Python code and honest backtests, including what fails. Several free issues a week, plus a paid Research Desk issue that tests one academic paper.
+
+### Security / Svelte
+
+*   [Xcelcor](https://xcelcor.com). Plain-English security news for homes and small offices: scam alerts, data breaches, exploited flaws, plus free no-sign-up checks and a free API/MCP server.
+
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
 ### General Web Development

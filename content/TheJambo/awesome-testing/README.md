@@ -6,6 +6,12 @@ A curated list of testing resources
 
 [ Daily / [Weekly](/content/TheJambo/awesome-testing/week/README.md) / [Overview](/content/TheJambo/awesome-testing/readme/README.md) ]
 
+## [Dec 23, 2026](/content/2026/12/23/README.md)
+
+### Software / AI & LLM Testing
+
+*   [Evalkeeper (⭐2)](https://github.com/seanhudson/evalkeeper) - Open-source TypeScript library that keeps a person-confirmed answer key for each AI feature in your app, compares models on accuracy, must-pass misses, speed and cost, and reruns weekly to catch drift.
+
 ## [Dec 22, 2026](/content/2026/12/22/README.md)
 
 ### Software / AI & LLM Testing

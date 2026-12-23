@@ -715,7 +715,7 @@ A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny
 *   [wxWidgets](https://wxwidgets.org/) - A C++ library that lets developers create applications for Windows, Mac OS X, Linux and other platforms with a single code base. \[Own LGPL]
 *   [Yue (⭐3.6k)](https://github.com/yue/yue) - A library for creating native cross-platform GUI apps. \[LGPLv2]
 *   [GuiLite (⭐7.8k)](https://github.com/idea4good/GuiLite) - The smallest header-only GUI library (5 KLOC) for all platforms. \[Apache-2.0]
-*   [LCUI](https://github.com/lc-soft/LCUI) - A small C library for building user interfaces with C, XML and CSS. \[MIT]
+*   [LCUI (⭐4.4k)](https://github.com/lc-soft/LCUI) - A small C library for building user interfaces with C, XML and CSS. \[MIT]
 
 ## Graphics
 
@@ -731,22 +731,23 @@ A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny
 *   [Harfang 3D (⭐665)](https://github.com/harfang3d/harfang3d) 3D visualization library usable in C++, Python, Lua and Go. Based on BGFX. \[GPLv3/LGPLv3/Proprietary] [website](https://www.harfang3d.com)
 *   [herebedragons (⭐1.8k)](https://github.com/kosua20/herebedragons) - A basic 3D scene implemented with various engines, frameworks or APIs. \[MIT] [website](https://simonrodriguez.fr/dragon/)
 *   [Horde3D (⭐1.6k)](https://github.com/horde3d/Horde3D) - A small 3D rendering and animation engine. \[EPL]
-*   [Ion](https://github.com/google/ion) - A small and efficient set of libraries for building cross-platform client or server applications that use 3D graphics. \[Apache2] [website](https://google.github.io/ion/)
+*   [Ion (⭐1.4k)](https://github.com/google/ion) - A small and efficient set of libraries for building cross-platform client or server applications that use 3D graphics. \[Apache2] [website](https://google.github.io/ion/)
 *   [Irrlicht](https://irrlicht.sourceforge.net/) - A high performance realtime 3D engine written in C++. \[zlib]
 *   [libigl (⭐5.1k)](https://github.com/libigl/libigl) - Simple C++ geometry processing library. \[MPL2]
 *   [LLGL (⭐2.7k)](https://github.com/LukasBanana/LLGL) - Low Level Graphics Library (LLGL) is a thin abstraction layer for the modern graphics APIs. \[BSD-3-Clause]
-*   [LunaSVG](https://github.com/sammycage/lunasvg) - a standalone SVG rendering library in C++. \[MIT]
-*   [magnum](https://github.com/mosra/magnum) - Lightweight and modular C++11/C++14 graphics middleware for games and data visualization. \[MIT] [website](https://magnum.graphics)
+*   [LunaSVG (⭐1.2k)](https://github.com/sammycage/lunasvg) - a standalone SVG rendering library in C++. \[MIT]
+*   [magnum (⭐5.2k)](https://github.com/mosra/magnum) - Lightweight and modular C++11/C++14 graphics middleware for games and data visualization. \[MIT] [website](https://magnum.graphics)
 *   [MESHLIB (⭐862)](https://github.com/meshinspector/meshlib) - An SDK to Supercharge Your 3D Data Processing Efficiency. \[Free/Commercial] [website](https://meshlib.io/)
-*   [micro-gl](https://github.com/micro-gl/micro-gl) - Realtime, Embeddable, Headers Only C++11 CPU vector graphics. no STD lib, no FPU and no GPU required. \[CUSTOM] [website](https://micro-gl.github.io/docs/microgl)
+*   [micro-gl (⭐395)](https://github.com/micro-gl/micro-gl) - Realtime, Embeddable, Headers Only C++11 CPU vector graphics. no STD lib, no FPU and no GPU required. \[CUSTOM] [website](https://micro-gl.github.io/docs/microgl)
 *   [NanoVG (⭐5.8k)](https://github.com/memononen/nanovg) - Antialiased 2D vector drawing library on top of OpenGL for UI and visualizations. \[Zlib]
 *   [Ogre 3D](https://github.com/OGRECave) :zap: - A scene-oriented, real-time, flexible 3D rendering engine (as opposed to a game engine) written in C++. \[MIT] [website](https://www.ogre3d.org)
 *   [OpenSceneGraph](https://www.openscenegraph.org/) - An open source high performance 3D graphics toolkit. \[OSGPL]
 *   [OpenSubdiv (⭐3.1k)](https://github.com/PixarAnimationStudios/OpenSubdiv) - Pixar's library for evaluating and rendering subdivision surfaces on CPU and GPU. \[Modified Apache2]
 *   [OpenVDB](https://www.openvdb.org/) - Library and tools for storing, editing, and rendering volumetric datasets. \[MPL2]
 *   [Panda3D](https://www.panda3d.org/) - A framework for 3D rendering and game development for Python and C++. \[BSD]
-*   [Partio](https://github.com/wdas/partio) - Library for wrangling particle data, with support for most common file formats. \[Modified BSD]
+*   [Partio (⭐502)](https://github.com/wdas/partio) - Library for wrangling particle data, with support for most common file formats. \[Modified BSD]
 *   [Skia (⭐11k)](https://github.com/google/skia) - A complete 2D graphic library for drawing Text, Geometries, and Images. \[BSD] [website](https://skia.org/)
+*   [Slang (⭐5.9k)](https://github.com/shader-slang/slang) - Shader compiler and language for cross-platform GPU programming. \[Apache2] [website](https://shader-slang.com/)
 *   [ThorVG (⭐2k)](https://github.com/thorvg/thorvg) - a platform-independent portable library that allows for drawing vector-based scenes and animations, including SVG and Lottie. \[MIT] [website](https://www.thorvg.org/)
 *   [TinySpline (⭐1.4k)](https://github.com/msteinbeck/tinyspline) - A small, yet powerful ANSI C library for interpolating, transforming, and querying arbitrary NURBS, B-Splines, and Bézier curves. \[MIT]
 *   [urho3d (⭐4.8k)](https://github.com/urho3d/Urho3D) - Cross-platform rendering and game engine. \[Many different, mostly MIT]
@@ -775,7 +776,7 @@ A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny
 *   [libjpeg-turbo (⭐4.5k)](https://github.com/libjpeg-turbo/libjpeg-turbo) - A JPEG image codec that uses SIMD instructions to accelerate baseline JPEG encoding and decoding. \[IJG & BSD-3-Clause & zlib] [website](https://libjpeg-turbo.org/)
 *   [libjxl (⭐3.9k)](https://github.com/libjxl/libjxl) - JPEG XL image format reference implementation. \[BSD-3-Clause]
 *   [libpng (⭐1.7k)](https://github.com/pnggroup/libpng) - the reference library for use in applications that read, create, and manipulate PNG (Portable Network Graphics) raster image files. \[libpng-2.0] [website](https://libpng.sourceforge.io/)
-*   [libspng](https://github.com/randy408/libspng) - Simple, modern libpng alternative. \[BSD-2] [website](https://libspng.org/)
+*   [libspng (⭐857)](https://github.com/randy408/libspng) - Simple, modern libpng alternative. \[BSD-2] [website](https://libspng.org/)
 *   [libvips (⭐70)](https://github.com/jcupitt/libvips) - A fast image processing library with low memory needs. \[LGPL] [website](https://www.vips.ecs.soton.ac.uk/)
 *   [LodePNG (⭐2.4k)](https://github.com/lvandeve/lodepng) - PNG encoder and decoder in C and C++. \[Zlib]
 *   [Magick++](https://imagemagick.org/script/magick++.php) - ImageMagick program interfaces for C++. \[Apache2]
@@ -784,14 +785,14 @@ A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny
 *   [OpenCV](https://github.com/opencv) :zap: - Open source computer vision. \[Apache2] [website](https://opencv.org)
 *   [OpenEXR](https://www.openexr.com/) - Cross-platform library for high dynamic range imaging. \[Modified BSDF]
 *   [OpenImageIO (⭐2.4k)](https://github.com/OpenImageIO/oiio) - Powerful image and texture wrangling library with support for a wide number of common lossy and RAW formats. \[Modified BSD]
-*   [OpenJPEG](https://github.com/uclouvain/openjpeg) - an open-source JPEG 2000 codec written in C language.  \[BSD-2-Clause]
-*   [PlutoFilter](https://github.com/sammycage/plutofilter) - A single-header, zero-allocation image filter library in C. \[MIT]
+*   [OpenJPEG (⭐1.1k)](https://github.com/uclouvain/openjpeg) - an open-source JPEG 2000 codec written in C language.  \[BSD-2-Clause]
+*   [PlutoFilter (⭐204)](https://github.com/sammycage/plutofilter) - A single-header, zero-allocation image filter library in C. \[MIT]
 *   [QOI (⭐7.6k)](https://github.com/phoboslab/qoi) - The “Quite OK Image Format” for fast, lossless image compression. \[MIT]
 *   [SAIL (⭐362)](https://github.com/happy-sea-fox/sail) - Easy-to-use cross-platform image decoding library with pluggable image codecs. \[MIT]
 *   [Simd (⭐2.3k)](https://github.com/ermig1979/Simd) - C++ image processing library with using of SIMD: SSE, SSE2, SSE3, SSSE3, SSE4.1, SSE4.2, AVX, AVX2, AVX-512, VMX(Altivec) and VSX(Power7), NEON for ARM. \[MIT]
 *   [stb-image (⭐35k)](https://github.com/nothings/stb/blob/master/stb_image.h) - STB single-header image loading library. \[Public Domain]
 *   [tesseract-ocr](https://github.com/tesseract-ocr) - An OCR engine. \[Apache2]
-*   [TinyDNG](https://github.com/syoyo/tinydng) - Header-only Tiny DNG/TIFF loader and writer in C++. \[MIT]
+*   [TinyDNG (⭐191)](https://github.com/syoyo/tinydng) - Header-only Tiny DNG/TIFF loader and writer in C++. \[MIT]
 *   [TinyEXIF (⭐150)](https://github.com/cdcseacave/TinyEXIF) - Tiny ISO-compliant C++ EXIF and XMP parsing library for JPEG. \[MIT]
 *   [TinyTIFF (⭐164)](https://github.com/jkriege2/TinyTIFF) - lightweight TIFF reader/writer library. \[GPL-3.0]
 *   [Video++ (⭐740)](https://github.com/matt-42/vpp) - A C++14 high performance video and image processing library. \[MIT]
@@ -818,13 +819,13 @@ A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny
 *   [Cap'n Proto (⭐13k)](https://github.com/capnproto/capnproto) - Fast data interchange format and capability-based RPC system. \[MIT] [website](https://capnproto.org/)
 *   [eCAL (⭐11)](https://github.com/continental/ecal) - Pub/sub, client/server, C++/Python/C#, various message protocols (protobuf, capnproto ..). \[Apache2] [website](https://www.ecal.io/)
 *   [gRPC (⭐46k)](https://github.com/grpc/grpc) - A high performance, open source, general-purpose RPC framework. \[BSD] [website](https://www.grpc.io/)
-*   [Ice](https://github.com/zeroc-ice/ice) - Comprehensive RPC framework with support for C++, C#, Java, JavaScript, Python and more. \[GPLv2]
+*   [Ice (⭐2.2k)](https://github.com/zeroc-ice/ice) - Comprehensive RPC framework with support for C++, C#, Java, JavaScript, Python and more. \[GPLv2]
 *   [iceoryx (⭐2.2k)](https://github.com/eclipse-iceoryx/iceoryx) - True zero-copy inter-process communication framework for safety critical systems with bindings for C, Rust. Runs on Linux, QNX, Windows, Mac OS, FreeBSD. \[Apache2] [website](https://iceoryx.io/)
 *   [libjson-rpc-cpp (⭐986)](https://github.com/cinemast/libjson-rpc-cpp) - JSON-RPC framework for C++ servers and clients. \[MIT]
 *   [nanomsg (⭐6.3k)](https://github.com/nanomsg/nanomsg) - A simple high-performance implementation of several "scalability protocols". \[MIT] [website](https://nanomsg.org/)
 *   [nng (⭐4.7k)](https://github.com/nanomsg/nng) - nanomsg-next-generation, a light-weight brokerless messaging library. \[MIT] [website](https://nanomsg.github.io/nng/)
 *   [rpclib (⭐1.8k)](https://github.com/rpclib/rpclib) - A modern C++ msgpack-RPC server and client library. \[MIT]
-*   [simple-rpc-cpp](https://github.com/pearu/simple-rpc-cpp) - A simple RPC wrapper generator to C/C++ functions. \[BSD]
+*   [simple-rpc-cpp (⭐42)](https://github.com/pearu/simple-rpc-cpp) - A simple RPC wrapper generator to C/C++ functions. \[BSD]
 *   [SRPC (⭐2.1k)](https://github.com/sogou/srpc) - A lightweight RPC system that supports multiple protocols and OpenTelemetry. \[Apache2]
 *   [WAMP](https://wamp.ws/) - Provides RPC and pub/sub messaging patterns. (various implementations, various languages)
 *   [xmlrpc-c](https://xmlrpc-c.sourceforge.net/) - A lightweight RPC library based on XML and HTTP. \[BSD]
@@ -843,17 +844,17 @@ A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny
 *   [json (⭐51k)](https://github.com/nlohmann/json) :zap: - JSON for Modern C++. \[MIT] [website](https://json.nlohmann.me)
 *   [json.cpp (⭐799)](https://github.com/jart/json.cpp) - a baroque JSON parsing / serialization library for C++. \[Apache-2.0]
 *   [json.h (⭐848)](https://github.com/sheredom/json.h) - A simple one header/one source solution to parsing JSON in C and C++. \[Unlicense]
-*   [json-build](https://github.com/lcsmuller/json-build) - C89 tiny zero-allocation JSON serializer. \[MIT]
+*   [json-build (⭐53)](https://github.com/lcsmuller/json-build) - C89 tiny zero-allocation JSON serializer. \[MIT]
 *   [json-c (⭐3.3k)](https://github.com/json-c/json-c) - A JSON implementation in C. \[MIT]
 *   [jsoncons (⭐868)](https://github.com/danielaparker/jsoncons) - A C++ header-only library for JSON and JSON-like binary formats with JSONPointer, JSONPatch, JSONPath and JMESPath. \[Boost]
 *   [JsonCpp (⭐8.9k)](https://github.com/open-source-parsers/jsoncpp) - A C++ library for interacting with JSON. \[MIT]
 *   [Jsonifier (⭐104)](https://github.com/RealTimeChris/Jsonifier) - A few classes for parsing and serializing objects from/into JSON - very rapidly. \[MIT]
-*   [jsonParse](https://github.com/liufeigit/jsonParse) - A simple JSON parser in ANSI C. \[MIT]
+*   [jsonParse (⭐11)](https://github.com/liufeigit/jsonParse) - A simple JSON parser in ANSI C. \[MIT]
 *   [json-parser (⭐1.3k)](https://github.com/udp/json-parser) - Very low footprint JSON parser written in portable ANSI C. \[BSD]
 *   [json-struct (⭐473)](https://github.com/jorgen/json_struct) - High performance, single header JSON parser parsing to and from C++ structs. \[MIT]
 *   [json-voorhees (⭐133)](https://github.com/tgockel/json-voorhees) - JSON library for C++. Support for C++11. No dependencies, fast and dev-friendly. \[Apache2]
-*   [JSON Toolkit](https://github.com/sourcemeta/jsontoolkit) - JSON, JSON Pointer, JSON Schema, and JSONL library for C++20. \[AGPL/Commercial]
-*   [jute](https://github.com/amir-s/jute) - Very simple C++ JSON Parser. \[PublicDomain]
+*   [JSON Toolkit (⭐55)](https://github.com/sourcemeta/jsontoolkit) - JSON, JSON Pointer, JSON Schema, and JSONL library for C++20. \[AGPL/Commercial]
+*   [jute (⭐74)](https://github.com/amir-s/jute) - Very simple C++ JSON Parser. \[PublicDomain]
 *   [libjson (⭐293)](https://github.com/vincenthz/libjson) - A JSON parser and printer library in C. easy to integrate with any model. \[LGPL]
 *   [libjson](https://sourceforge.net/projects/libjson/) - Lightweight JSON library. \[?]
 *   [LIBUCL (⭐1.7k)](https://github.com/vstakhov/libucl) :zap: - Universal configuration library parser. \[BSD-2-Clause]
@@ -869,7 +870,7 @@ A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny
 *   [ujson](https://bitbucket.org/awangk/ujson) - µjson is a a small, C++11, UTF-8, JSON library. \[MIT]
 *   [UltraJSON (⭐4.5k)](https://github.com/ultrajson/ultrajson) - Ultra fast JSON decoder and encoder written in C. \[BSD-3-Clause]
 *   [YAJL (⭐2.2k)](https://github.com/lloyd/yajl) - A fast streaming JSON parsing library in C. \[ISC]
-*   [yyjson](https://github.com/ibireme/yyjson) - A high performance JSON library written in ANSI C. \[MIT]
+*   [yyjson (⭐4k)](https://github.com/ibireme/yyjson) - A high performance JSON library written in ANSI C. \[MIT]
 *   [libdart (⭐79)](https://github.com/target/libdart) - A high-performance, network-optimized JSON manipulation library. \[MIT]
 
 ## Logging

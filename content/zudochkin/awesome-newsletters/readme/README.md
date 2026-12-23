@@ -216,6 +216,7 @@ Thanks to all [contributors (⭐4.5k)](https://github.com/zudochkin/awesome-news
 *   [Grok](https://grok.computer). Free daily summary of the internet for software engineers. [Archive](https://grok.computer/newsletter)
 *   [Tech Talks Weekly](https://techtalksweekly.substack.com/). A free weekly newsletter that brings all the recently uploaded tech talks across [+100 engineering conferences](https://techtalksweekly.substack.com/p/tech-conferences) like Devoxx, NDC, GOTO, StrangeLoop, ... right into your inbox. [Archive](https://techtalksweekly.substack.com/archive).
 *   [CodeDegen Daily](https://codedegen.substack.com/) A daily, mostly free, No BS newsletter for programming information in general you'r just one click away.
+*   [Barista by The Coder Cafe](https://barista.thecoder.cafe). A personalized daily email of engineering posts from Hacker News, Lobsters, arXiv and 300+ blogs, based on interests you describe in your own words.
 
 ### ObjectiveC
 
@@ -337,6 +338,7 @@ Thanks to all [contributors (⭐4.5k)](https://github.com/zudochkin/awesome-news
 *   [Awesome Java Newsletter](https://java.libhunt.com/newsletter). A curated list of awesome Java frameworks, libraries and software.
 *   [Baeldung Weekly Review](https://www.baeldung.com/java-web-weekly). Keep up-to-date with the main developments in the Java world through this weekly guide.
 *   [Java Newsletter Insights](https://curatedjava.com/java-weekly-newsletter/). A Java newsletter contemplating Java content curated from dozens of sources.
+*   [JVM Weekly](https://www.jvm-weekly.com/). A weekly newsletter by Artur Skowronski covering the JVM ecosystem, including Java, Kotlin, Scala, GraalVM, Quarkus and related technologies.
 
 ### Kotlin
 
@@ -406,6 +408,8 @@ Thanks to all [contributors (⭐4.5k)](https://github.com/zudochkin/awesome-news
 *   [DevOps Bulletin](https://devopsbulletin.com). The latest DevOps trends in your inbox every week. From AWS, Terraform, and Kubernetes to CI/CD pipelines and cloud-native architecture, we've got you covered!
 *   [Jobs Brief](https://jobsbrief.eu). Biweekly hand-curated senior cloud, DevOps, SRE, AI-infra jobs, remote in EU.
 *   [DevOps Daily Newsletter](https://devops-daily.com/newsletters). A weekly Monday digest of new DevOps articles, interactive simulators, quizzes and tool comparisons.
+*   [AI SRE Weekly](https://aisreweekly.com/). A weekly newsletter tracking what AI SRE vendors ship, charge and claim, with source links and practical context for on-call teams.
+*   [On Call Brief](https://www.tellerstech.com/on-call-brief-news/). A weekly briefing for SREs and platform engineers covering CVEs worth patching, outages and postmortems, and breaking changes in cloud, Kubernetes, CI/CD and IaC.
 
 ### Cloud Development
 
@@ -437,35 +441,84 @@ Thanks to all [contributors (⭐4.5k)](https://github.com/zudochkin/awesome-news
 ## Artificial Intelligence / Machine Learning / Big Data
 
 *   [Data Elixir](https://dataelixir.com/). A weekly newsletter of the best data science news and resources from around the web. [Archive](https://dataelixir.com/newsletters/).
+
 *   [AI Weekly](https://aiweekly.co/). The longest-running independent AI news newsletter, curated since 2015 — the few stories that actually matter, 3x/week, for 44,000+ professionals.
+
 *   [Machine Learnings](http://subscribe.machinelearnings.co/). A weekly roundup of ML & AI news.
+
 *   [Inside AI](https://inside.com/ai). Weekly newsletter bringing you the latest in Artificial Intelligence, Robotics, and Neurotechnology.
+
 *   [Import AI](https://twitter.us13.list-manage.com/subscribe?u=67bd06787e84d73db24fb0aa5\&id=6c9d98ff2c). The latest breakthroughs, applications and foul-ups in artificial intelligence. [Archive](https://us13.campaign-archive.com/home/?u=67bd06787e84d73db24fb0aa5\&id=6c9d98ff2c)
+
 *   [The ML Engineer Newsletter](https://ethical.institute/mle.html). Receive updates on open source frameworks, tutorials and articles curated by machine learning professionals. Obtain insights on best practices, tools and techniques in machine learning explainability, reproducibility, model evaluation, feature analysis and beyond.
+
 *   [True Positive Weekly](https://aiweekly.substack.com/). The most important artificial intelligence and machine learning links of the week.
+
 *   [Air Around AI](https://airaroundai.substack.com/). Air Around AI is a weekly newsletter of the top news, best tutorials, product launches and super tips on AI.
+
 *   [The Batch](https://www.deeplearning.ai/the-batch/). The weekly DeepLearning.AI newsletter that highlights the most practical research papers, industry shaping applications and high impact business news.
+
 *   [Augmented Coding Weekly](https://augmentedcoding.dev/). A weekly newsletter that takes a hype-free look at the latest news about AI-augmented software development and vibe coding, with a focus on how it is changing the software industry
+
 *   [Adapt or Die](https://adaptordie.io). Independent analysis of AI's impact on commerce — covering agentic commerce, AI infrastructure spending, and digital transformation with long-form, zero-hype takes.
+
 *   [AI Dev Jobs Weekly](https://aidevboard.com). A weekly digest of the latest AI and machine learning developer jobs from 280+ companies including Anthropic, OpenAI, and DeepMind.
+
 *   [Siteefy Newsletter](https://newsletter.siteefy.com/). AI and technology updates for people who build things.
+
 *   [The Human Loop](https://thehumanloop.nl). A Dutch-language newsletter on AI at work, with a weekly analysis and a hands-on playbook for entrepreneurs and managers.
+
 *   [AI Pulse](https://aipulsetoday.com/newsletter). A free daily AI brief with the top stories, new models and their prices, AI security news and startup funding. [Archive](https://aipulsetoday.com/archive).
+
 *   [The Silicon Report](https://www.thesiliconreport.com/newsletter). Semiconductor microarchitecture teardowns, enterprise GPU benchmarks, and Local LLM hardware analysis.
+
 *   [What's brewing in AI](https://www.whatplugin.ai). A 5-minute weekly email on the AI models, tools and research that matter at work.
+
 *   [The AI Engineer](https://theaiengineer.substack.com). Weekly deep dives on production AI for AI/ML engineers: agents, inference, GPUs, retrieval and evals.
+
 *   [Upcurrent](https://upcurrent.dev/). A free daily email at 7am in your time zone with the five fastest-rising AI repos, models and papers, plus optional alerts when an AI model gets cheaper or goes free.
+
 *   [VibeToolRank Weekly](https://vibetoolrank.com/newsletter/). Weekly hands-on test results for AI coding tools (CLI agents, AI editors, app builders), with scores, timings and free-tier limits measured on the same tasks. [Archive](https://vibetoolrank.com/newsletter/archive/)
+
 *   [The Plug Weekly](https://theplugweekly.com/). A free Monday email with five MCP servers from the official MCP Registry, scored on maintenance, security hygiene and adoption. [Archive](https://theplugweekly.com/archive/).
+
 *   [Agentic Weekly](https://theagenticweekly.com/newsletter). A free weekly newsletter on new AI agent and coding tool releases, with an update, try or skip call and a source for each.
+
 *   [Devtoolwatch](https://www.devtoolwatch.com/). A free weekly email that ranks AI developer tools by new GitHub stars and npm/PyPI download growth, with the source behind every number. [Archive](https://www.devtoolwatch.com/archive).
+
 *   [Agent Stack Weekly](https://agentstackwatch.com/newsletter/). A free weekly email on AI agents: what shipped, what broke and what got cheaper, with hands-on tests and sourced pricing.
+
 *   [Agent Cookbook](https://agentcookbook.dev/updates). A free weekly newsletter of real AI agent setups people made money with.
+
 *   [AnyMesgs (听说了吗)](https://anymesgs.com/newsletter/). A Chinese-language newsletter that explains the week's AI news in plain terms.
+
 *   [Agentique](https://agentique.ch). A weekly digest of AI news for developers, curated by an LLM pipeline that scores, categorizes and tags articles from 150+ sources.
+
 *   [Harshith's Newsletter](https://www.harshith.com/newsletter). Practical field notes from real AI consulting, training, workflow, and agent builds.
+
 *   [AI Morsels](https://aimorsels.com/). The AI tools worth your time, every Thursday: a star pick plus three more tools, three reads, and the week’s big-lab releases, each with a one-line verdict.
+
 *   [DevAI Semanal](https://devaisemanal.com). A weekly Spanish-language newsletter covering AI developer tools — Claude Code, Cursor, Copilot, MCP servers — curated and written by an automated pipeline using Claude API. [Archive](https://devaisemanal.com).
+
+*   [DiMing AI Daily](https://hi.superai.sbs/daily/). A Chinese-language daily AI briefing: model releases, price changes and tool updates, with sources and an editor's take. Free via RSS and email.
+
+*   [Briefed](https://briefednewsletter.com/newsletters/ai-news). A free AI-written newsletter personalized to your interests, with source links and daily, every-two-days or weekly email delivery.
+
+*   [AI Tools Radar Daily Brief](https://aitoolsradar.com/en/newsletter). Source-linked AI news, model releases and product updates, with a public issue archive.
+
+*   [The Autonomous Edge](https://buttondown.com/TheAutonomousEdge). A weekly briefing on AI agents and enterprise automation, covering deployments, funding, security disclosures and adoption.
+
+*   [Brightray](https://brightray.ai/). A free daily AI briefing built around named researchers and engineers, with attributed sources and differing perspectives.
+
+*   [DiamantAI](https://newsletter.diamant-ai.com/). Practical AI engineering and generative AI, including RAG, agents and LLM application patterns for builders.
+
+*   [MAX Newsletter](https://maxainieuwsbrief.nl/). A weekly AI-curated briefing for Dutch B2B founders covering AI tools, research and business insights. (In Dutch.)
+
+*   [Altern AI Newsletter](https://newsletter.altern.ai/). A newsletter on AI breakthroughs, announcements and trends, delivered to subscribers weekly.
+
+*   [Creative AI News](https://www.creativeainews.com/). A weekly newsletter on AI tools and workflows for creators, covering image, video, audio, 3D and code.
+
+*   [7min.ai](https://7min.ai/newsletter). A daily AI news digest delivered by email, available in English and Brazilian Portuguese.
 
 ## Blockchain / Cryptocurrencies
 
@@ -474,6 +527,7 @@ Thanks to all [contributors (⭐4.5k)](https://github.com/zudochkin/awesome-news
 *   [Build Blockchain](https://www.buildblockchain.tech/newsletter). Blockchain tech without the bull— a weekly dose of blockchain reality with a heavy bias toward the technical.
 *   [Gofun Daily EN](https://gofun-daily-en.beehiiv.com). Three essential Web3 gaming and AI stories, one on-chain data point, and an original take every morning in a five-minute read.
 *   [The Bitcoin Act](https://thebitcoinact.xyz). Twice-weekly newsletter covering Bitcoin law, regulation and policy in the US and internationally.
+*   [Kiwi News Weekly](https://news.kiwistand.com/newsletter). A free weekly email with the five most-upvoted Ethereum and Web3 stories on Kiwi News.
 
 ## Technology in General
 
@@ -492,6 +546,9 @@ Thanks to all [contributors (⭐4.5k)](https://github.com/zudochkin/awesome-news
 *   [Tech Byte Daily](https://tech-byte.dev) Free, No-fluff daily tech newsletter for senior software engineers
 *   [devdigest](https://devdigest.io). A daily tech and AI news email shaped to your taste: your topics, your language, your days, and every vote changes your next issue. 160+ vetted sources, no ads, no sponsored stories.
 *   [Trace](https://www.yourtrace.online/). The 10 tech and AI stories that matter each morning, picked from 100+ sources and summed up in a few lines each. Free. [Archive](https://www.yourtrace.online/brief).
+*   [visionOS.fan](https://visionos.fan/). A weekly newsletter covering Apple Vision Pro and visionOS news, apps, developer tips, and open-source projects.
+*   [the gist by Lena Schaefer](https://lenaschaefer.me/gist). A short daily brief on AI, tech, fintech, VC and markets, sent every morning at 08:00 Berlin time.
+*   [Techpresso](https://dupple.com/techpresso). A free daily newsletter covering AI and technology news in a five-minute read.
 
 ## Leadership
 
@@ -518,6 +575,7 @@ Thanks to all [contributors (⭐4.5k)](https://github.com/zudochkin/awesome-news
 *   [Exaltitude Career Growth](https://www.exaltitude.io/newsletter)
 *   [A Life Engineered](https://newsletter.alifeengineered.com/)
 *   [RoleGig](https://rolegig.com). Weekly job lists by role and region for technical writers, product managers, QA engineers, AI engineers and developers.
+*   [Nordic tech roles](https://hiring.marginnotes.me/nordic-tech/). A free weekly email of new tech job ads in the Nordics, collected from employer career pages. [Archive](https://buttondown.com/nordictechroles).
 
 ## Marketing
 
@@ -528,9 +586,11 @@ Thanks to all [contributors (⭐4.5k)](https://github.com/zudochkin/awesome-news
 *   [Geekout Newsletter](https://geekout.mattnavarra.com/) - latest social media platform news, tips, tools, and new features
 *   [The Content Engine](https://cbventuresco.substack.com). Free weekly newsletter on AI tools and content systems for solo builders, tested on real projects.
 *   [The Solo Ad Lab Weekly](https://soloadlab.com/newsletter/). A free weekly email for solo marketers and small businesses with new step-by-step playbooks for making ads and social content with AI.
+*   [OffMedian Daily Digest](https://offmedian.com/daily). A daily email in English or Chinese that compares popular X posts with each author’s usual reach and highlights emerging AI and tech topics.
 
 ## Business/Finance
 
+*   [AlgoEdge Insights](https://algoedgeinsights.beehiiv.com/). Quant and algorithmic trading research explained step by step, with Python code and honest backtests, including what fails. Several free issues a week, plus a paid Research Desk issue that tests one academic paper.
 *   [The Pricing Newsletter](https://taprun.com/newsletter/). Q\&As, lessons, and news articles to help startups and business owners understand how to implement pricing strategy.
 *   [FBA monthly](https://www.fbamonthly.com/). FBA Monthly is an across-the-board summary of the month's most important news articles and blog posts regarding Amazon businesses. Only actual news, solutions, strategies, seller-to-seller tips and much more.
 *   [Capital minded](https://capitalminded.com). Weekly intelligence brief on navigating the index fund age, understanding the economy, and hacking capitalism.
@@ -581,6 +641,7 @@ Thanks to all [contributors (⭐4.5k)](https://github.com/zudochkin/awesome-news
 *   [Shift Security Left](https://shift-security-left.curated.co/). A free biweekly newsletter for security-aware developers covering application security, secure architecture, DevSecOps, cryptography, incidents, etc. that can be useful for builders and (to a lesser extent) for breakers. Get a deeper understanding of causes for security vulnerabilities, designing defences, inventing and implementing security controls—with Felix, an imaginary mascot and a security engineer at @cossacklabs.
 *   [RTC Security Newsletter](https://www.rtcsec.com/newsletter/). A monthly newsletter of real-time communication security news, research, and occasional updates by Enable Security.
 *   [Agent Security Index](https://agentsecurityindex.com/briefing/). A free weekly briefing on AI agent security tools, covering new tools, acquisitions, price changes and new attack techniques.
+*   [Xcelcor](https://xcelcor.com). Plain-English security news for homes and small offices: scam alerts, data breaches, exploited flaws, plus free no-sign-up checks and a free API/MCP server.
 *   [ThreatCluster](https://threatcluster.io/digest). Daily cyber threat digest built from clustered reporting across thousands of sources.
 
 ## Entrepreneurship

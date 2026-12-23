@@ -6,6 +6,129 @@ A curated list of Rust code and resources.
 
 [ Daily / [Weekly](/content/rust-unofficial/awesome-rust/week/README.md) / [Overview](/content/rust-unofficial/awesome-rust/readme/README.md) ]
 
+## [Dec 23, 2026](/content/2026/12/23/README.md)
+
+### Applications
+
+*   [koharu-rs/koharu (⭐7.1k)](https://github.com/koharu-rs/koharu) - An ML-powered manga translator with automatic speech bubble detection, OCR, inpainting, and LLM translation, built with Candle and Tauri
+*   [openBitFun/OpenBitFun (⭐5k)](https://github.com/openBitFun/OpenBitFun) - A cross-platform desktop AI agent with a Rust runtime that works in real repositories and can drive the browser, terminal, and desktop applications
+*   [reyamira/models (⭐526)](https://github.com/reyamira/models) \[[modelsdev](https://crates.io/crates/modelsdev)] - A TUI for browsing AI models, benchmarks, and coding agents [![CI](https://github.com/reyamira/models/actions/workflows/ci.yml/badge.svg)](https://github.com/reyamira/models/actions/workflows/ci.yml)
+
+### Applications / Blockchain
+
+*   [Anchor (⭐5.2k)](https://github.com/otter-sec/anchor) - Anchor is the leading development framework for building secure Solana programs (smart contracts).
+
+### Applications / Database
+
+*   [tsink (⭐328)](https://github.com/cantrepro/tsink) - Embedded time-series database for Rust [![crates.io](https://img.shields.io/crates/v/tsink.svg)](https://crates.io/crates/tsink)
+
+### Applications / Embedded
+
+*   [rmk (⭐1.9k)](https://github.com/rmk-rs/rmk) - A feature-rich keyboard firmware.
+
+### Applications / Finance
+
+*   [tradoor-terminal/tradoor (⭐605)](https://github.com/tradoor-terminal/tradoor) - Crypto trading terminal in the browser: candlestick, TPO and footprint charts, DOM, liquidations and a trading journal, drawn by a Rust engine in WebAssembly ![CI](https://github.com/tradoor-terminal/tradoor/actions/workflows/ci.yml/badge.svg?branch=main)
+
+### Applications / Image processing
+
+*   [heydeer/slimdeer (⭐620)](https://github.com/heydeer/slimdeer) - A lossy PNG compressor with automatic perceptual quality selection, available as a Rust CLI and WebAssembly app. [![CI](https://github.com/heydeer/slimdeer/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/heydeer/slimdeer/actions/workflows/ci.yml)
+
+### Applications / Operating systems
+
+*   [NON-OS/microkernel (⭐221)](https://github.com/NON-OS/microkernel) - A capability-based, RAM-resident microkernel where every program is a signed capsule that must prove itself before the kernel will run it, and drivers run in userspace.
+
+### Applications / Productivity
+
+*   [agent-of-empires (⭐5.5k)](https://github.com/agent-of-empires/agent-of-empires) - A TUI/CLI for managing multiple AI coding agent sessions with tmux, git worktrees, and Docker sandboxing [![CI](https://github.com/agent-of-empires/agent-of-empires/actions/workflows/ci.yml/badge.svg)](https://github.com/agent-of-empires/agent-of-empires/actions)
+*   [codewhale-hq/Codewhale (⭐41k)](https://github.com/codewhale-hq/Codewhale) \[[deepseek-tui-cli](https://crates.io/crates/deepseek-tui-cli)] - Terminal coding agent for DeepSeek V4 with streaming reasoning blocks, local workspace editing, auto model selection, MCP support, and ratatui-based TUI. [![CI](https://github.com/codewhale-hq/Codewhale/actions/workflows/ci.yml/badge.svg)](https://github.com/codewhale-hq/Codewhale/actions/workflows/ci.yml)
+*   [herdrdev/herdr (⭐56k)](https://github.com/herdrdev/herdr) - Terminal multiplexer designed for AI coding agents. Run multiple agents in one terminal with real terminal views, agent state detection (blocked/working/done), workspaces, tabs, and persistent sessions. Single Rust binary with detach/reattach support.
+*   [kanban-rs/kanban (⭐202)](https://github.com/kanban-rs/kanban) \[[kanban-tui](https://crates.io/crates/kanban-tui)] - Terminal-based project management tool inspired by lazygit [![CI](https://github.com/kanban-rs/kanban/actions/workflows/ci.yml/badge.svg)](https://github.com/kanban-rs/kanban/actions/workflows/ci.yml)
+
+### Applications / Text editors
+
+*   [MasihMoafi/rustidian (⭐55)](https://github.com/MasihMoafi/rustidian) - A native Markdown editor for local folders with wiki links, backlinks, alias search and a graph of related notes. [![Rust checks](https://github.com/MasihMoafi/rustidian/actions/workflows/native.yml/badge.svg?branch=main)](https://github.com/MasihMoafi/rustidian/actions/workflows/native.yml)
+
+### Applications / Text processing
+
+*   [nullbadger/complate (⭐49)](https://github.com/nullbadger/complate) - An in-terminal text templating tool designed for standardizing messages (like for GIT commits). [![crates.io](https://img.shields.io/crates/v/complate.svg)](https://crates.io/crates/complate) [![crates.io](https://img.shields.io/crates/d/complate?label=crates.io%20downloads)](https://crates.io/crates/complate) [![build badge](https://github.com/nullbadger/complate/actions/workflows/release.yml/badge.svg)](https://github.com/nullbadger/complate/actions)
+*   [polylint/uncomment (⭐157)](https://github.com/polylint/uncomment) \[[uncomment](https://crates.io/crates/uncomment)] - Blazingly fast CLI to remove comments from code using tree-sitter grammars.
+
+### Applications / Utilities
+
+*   [dekit (⭐2.9k)](https://github.com/pvolok/dekit) - TUI for running multiple processes
+*   [pixtuoid/pixtuoid (⭐625)](https://github.com/pixtuoid/pixtuoid) \[[pixtuoid](https://crates.io/crates/pixtuoid)] - Terminal pixel-art office that visualizes Claude Code sessions as animated coworkers in real time. [![CI](https://img.shields.io/github/actions/workflow/status/IvanWng97/pixtuoid/ci.yml?branch=main)](https://github.com/pixtuoid/pixtuoid/actions/workflows/ci.yml)
+*   [wrestic (⭐106)](https://github.com/badwatt/wrestic) - A wrapper around restic.
+
+### Applications / Web
+
+*   [donutbrowser/donutbrowser (⭐5.1k)](https://github.com/donutbrowser/donutbrowser) - Open source anti-detect browser with unlimited isolated profiles, Chromium/Firefox engines, fingerprint spoofing, proxy/VPN support, local API & MCP server, and E2E encrypted cloud sync. [![GitHub release](https://img.shields.io/github/v/release/zhom/donutbrowser)](https://github.com/donutbrowser/donutbrowser/releases)
+
+### Applications / Workflow Automation
+
+*   [slothflowlabs/duckle (⭐1.6k)](https://github.com/slothflowlabs/duckle) - Visual-first, open-source data studio (ETL/ELT) that runs entirely on DuckDB. Drag sources, transforms and sinks onto a canvas and it compiles to plain DuckDB SQL; 300+ connectors and a built-in MCP server. [![release](https://github.com/slothflowlabs/duckle/actions/workflows/release.yml/badge.svg)](https://github.com/slothflowlabs/duckle/actions/workflows/release.yml)
+
+### Development tools / Build system
+
+*   [meta/buck2 (⭐4.6k)](https://github.com/meta/buck2) - [Buck2](https://buck2.build/) is a large-scale build tool built in Rust
+
+### Development tools / Profiling
+
+*   [pawurb/hotpath (⭐1.9k)](https://github.com/hotpath-rs/hotpath) - A simple profiler that shows exactly where your code spends time and allocates [![GH Actions](https://github.com/hotpath-rs/hotpath/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/hotpath-rs/hotpath/actions)
+
+### Libraries / Artificial Intelligence
+
+*   [deadsoul44/perpetual (⭐721)](https://github.com/deadsoul44/perpetual) \[[perpetual](https://crates.io/crates/perpetual)] - A self-generalizing gradient boosting machine which doesn't need hyperparameter optimization.
+*   [pegainfer-project/pegainfer (⭐771)](https://github.com/pegainfer-project/pegainfer) - LLM inference engine in pure Rust + CUDA with no PyTorch and no Python runtime — OpenAI-compatible API, paged KV cache, CUDA Graph, serving models from Qwen3 to the trillion-parameter Kimi-K2.
+
+### Libraries / Astronomy
+
+*   [sauravsc/astro-rust (⭐318)](https://github.com/sauravsc/astro-rust) - astronomy
+
+### Libraries / Compression
+
+*   tar
+    *   [composefs/tar-rs (⭐752)](https://github.com/composefs/tar-rs) - tar archive reading/writing
+
+### Libraries / Cryptography
+
+*   [dsse (⭐39)](https://github.com/probityai/agent-evidence-vectors/tree/main/crates/dsse) \[[dsse](https://crates.io/crates/dsse)] - DSSE (Dead Simple Signing Envelope) envelopes with PAE pre-authentication encoding: construction, signing and threshold verification, as used by in-toto and Sigstore attestations.
+*   [meta/opaque-ke (⭐431)](https://github.com/meta/opaque-ke) - Implementation of the recent [OPAQUE](https://datatracker.ietf.org/doc/draft-krawczyk-cfrg-opaque/) password-authenticated key exchange. [![build badge](https://github.com/meta/opaque-ke/workflows/Rust%20CI/badge.svg?branch=master)](https://github.com/meta/opaque-ke)
+
+### Libraries / GUI
+
+*   [sauravsc/nfd-rs (⭐157)](https://github.com/sauravsc/nfd-rs) - [nativefiledialog (⭐2k)](https://github.com/mlabbe/nativefiledialog) bindings
+
+### Libraries / Network programming
+
+*   gRPC
+    *   [grpc/grpc-rust (⭐13k)](https://github.com/grpc/grpc-rust) - A native gRPC client & server implementation with async/await support [![Crates.io](https://img.shields.io/crates/v/tonic)](https://crates.io/crates/tonic)
+    *   [tikv/grpc-rs (⭐1.8k)](https://github.com/tikv/grpc-rs) - The gRPC library built on C Core library and futures
+*   SSH
+    *   [rust-lang/ssh2-rs (⭐575)](https://github.com/rust-lang/ssh2-rs) - [libssh2](https://libssh2.org/) bindings
+    *   [Thrussh](https://pijul.org/thrussh) \[[thrussh](https://crates.io/crates/thrussh)] - an SSH library, backed by [libsodium](https://libsodium.gitbook.io/doc)
+
+### Libraries / Parsing
+
+*   [nullbadger/wavefront\_rs (⭐4)](https://github.com/nullbadger/wavefront_rs) - A parser for the Wavefront OBJ format. [![crates.io](https://img.shields.io/crates/v/wavefront_rs.svg)](https://crates.io/crates/wavefront_rs) [![crates.io](https://img.shields.io/crates/d/wavefront_rs?label=crates.io%20downloads)](https://crates.io/crates/wavefront_rs) [![build badge](https://github.com/nullbadger/wavefront_rs/workflows/pipeline/badge.svg?branch=master)](https://github.com/nullbadger/wavefront_rs/actions)
+
+### Libraries / Scripting
+
+*   [meta/starlark-rust (⭐1.1k)](https://github.com/meta/starlark-rust) - A small, deterministic, thread-safe language with Python syntax
+
+### Libraries / Text processing
+
+*   [cpc (⭐166)](https://github.com/kasper9n/cpc) - Parses and calculates strings of math with support for units and unit conversion, from `1+2` to `1% of round(1 lightyear / 14!s to km/h)`.
+
+### Libraries / Virtualization
+
+*   [capsule (⭐306)](https://github.com/capsulerun/runtime) - WebAssembly sandboxing runtime for executing untrusted code
+*   [sauravsc/hypervisor-rs (⭐70)](https://github.com/sauravsc/hypervisor-rs) - Hardware-accelerated virtualization on OS X
+
+### Registries / Web programming
+
+*   [Depot Packages :heavy\_dollar\_sign:](https://depot.dev/docs/packages/cargo) - A managed sparse Cargo registry for private crates, with a built-in crates.io cache.
+
 ## [Dec 22, 2026](/content/2026/12/22/README.md)
 
 ### Applications / MLOps
@@ -190,7 +313,7 @@ A curated list of Rust code and resources.
 
 ### Applications
 
-*   [adramelech/MyXterm (⭐75)](https://github.com/adramelech/MyXterm) - Cross-platform SSH, SFTP, RDP, telnet and serial workstation with a saved-sessions tree, in the style of MobaXterm, built with GPUI [![CI](https://github.com/adramelech/MyXterm/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/adramelech/MyXterm/actions/workflows/ci.yml)
+*   [adramelech/MyXterm (⭐362)](https://github.com/adramelech/MyXterm) - Cross-platform SSH, SFTP, RDP, telnet and serial workstation with a saved-sessions tree, in the style of MobaXterm, built with GPUI [![CI](https://github.com/adramelech/MyXterm/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/adramelech/MyXterm/actions/workflows/ci.yml)
 
 ### Libraries / Date and time
 
@@ -252,8 +375,8 @@ A curated list of Rust code and resources.
 
 ### Applications
 
-*   [arwidcool/BetterSPICE (⭐562)](https://github.com/arwidcool/BetterSPICE) - Free circuit simulator that runs while you draw, with SPICE analyses checked against ngspice. Rust engine that also compiles to WebAssembly, desktop app built with Tauri.
-*   [yungSNAT/reformed-agent (⭐361)](https://github.com/yungSNAT/reformed-agent) - A Rust port of Hermes Agent: an autonomous AI agent for the terminal and chat platforms that installs as a Rust binary and needs no Python or Node.js runtime [![CI](https://github.com/yungSNAT/reformed-agent/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/yungSNAT/reformed-agent/actions/workflows/ci.yml)
+*   [arwidcool/BetterSPICE (⭐855)](https://github.com/arwidcool/BetterSPICE) - Free circuit simulator that runs while you draw, with SPICE analyses checked against ngspice. Rust engine that also compiles to WebAssembly, desktop app built with Tauri.
+*   [yungSNAT/reformed-agent (⭐1.1k)](https://github.com/yungSNAT/reformed-agent) - A Rust port of Hermes Agent: an autonomous AI agent for the terminal and chat platforms that installs as a Rust binary and needs no Python or Node.js runtime [![CI](https://github.com/yungSNAT/reformed-agent/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/yungSNAT/reformed-agent/actions/workflows/ci.yml)
 
 ### Applications / Blockchain
 
@@ -273,8 +396,8 @@ A curated list of Rust code and resources.
 
 ### Development tools / Workflow Automation
 
-*   [btsouth/toolport (⭐249)](https://github.com/btsouth/toolport) - Checks every coding agent on your machine (Claude Code, Codex, Cursor, OpenCode and more) for plaintext API keys, MCP servers that differ between agents, broken skills and startup context with one command, `npx @toolport/cli`. Also a local MCP gateway and desktop app. [![CI](https://github.com/btsouth/toolport/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/btsouth/toolport/actions/workflows/ci.yml)
-*   [chobitsX/githalo (⭐97)](https://github.com/chobitsX/githalo) - Native desktop Git client built with Rust and GPUI featuring a grouped multi-repo sync dashboard, interactive rebase, 3-way conflict editor, hunk staging, Shelf, and first-class Git worktrees. [![CI](https://github.com/chobitsX/githalo/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/chobitsX/githalo/actions/workflows/ci.yml)
+*   [btsouth/toolport (⭐252)](https://github.com/btsouth/toolport) - Checks every coding agent on your machine (Claude Code, Codex, Cursor, OpenCode and more) for plaintext API keys, MCP servers that differ between agents, broken skills and startup context with one command, `npx @toolport/cli`. Also a local MCP gateway and desktop app. [![CI](https://github.com/btsouth/toolport/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/btsouth/toolport/actions/workflows/ci.yml)
+*   [chobitsX/githalo (⭐271)](https://github.com/chobitsX/githalo) - Native desktop Git client built with Rust and GPUI featuring a grouped multi-repo sync dashboard, interactive rebase, 3-way conflict editor, hunk staging, Shelf, and first-class Git worktrees. [![CI](https://github.com/chobitsX/githalo/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/chobitsX/githalo/actions/workflows/ci.yml)
 
 ### Development tools / Transpiling
 
@@ -287,7 +410,7 @@ A curated list of Rust code and resources.
 
 ### Libraries / Text search
 
-*   [infino-ai/infino (⭐200)](https://github.com/infino-ai/infino) \[[infino](https://crates.io/crates/infino)] - Embedded BM25, vector and SQL search library where the index lives inside a Parquet file, on local disk or object storage [![CI](https://github.com/infino-ai/infino/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/infino-ai/infino/actions/workflows/ci.yml)
+*   [infino-ai/infino (⭐241)](https://github.com/infino-ai/infino) \[[infino](https://crates.io/crates/infino)] - Embedded BM25, vector and SQL search library where the index lives inside a Parquet file, on local disk or object storage [![CI](https://github.com/infino-ai/infino/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/infino-ai/infino/actions/workflows/ci.yml)
 
 ## [Dec 07, 2026](/content/2026/12/07/README.md)
 
@@ -608,7 +731,7 @@ A curated list of Rust code and resources.
     *   [dquigles/terminal\_gameboy (⭐85)](https://github.com/dquigles/terminal_gameboy) \[[terminal\_gameboy](https://crates.io/crates/terminal_gameboy)] - Game Boy and Game Boy Color emulator that runs in the terminal, with ASCII and Unicode block rendering and sound
     *   [Gekkio/mooneye-gb (⭐969)](https://github.com/Gekkio/mooneye-gb) - A Game Boy research project and emulator
     *   [joamag/boytacean (⭐684)](https://github.com/joamag/boytacean) - GameBoy Color emulator that runs on the Web using WebAssembly.
-    *   [mohanson/gameboy (⭐1.4k)](https://github.com/mohanson/gameboy) - Full featured Cross-platform GameBoy emulator. Forever boys!.
+    *   [libraries/gameboy (⭐1.4k)](https://github.com/libraries/gameboy) - Full featured Cross-platform GameBoy emulator. Forever boys!.
     *   [mvdnes/rboy (⭐664)](https://github.com/mvdnes/rboy) - A Gameboy Emulator
 
 ### Development tools / Workflow Automation
@@ -638,7 +761,7 @@ A curated list of Rust code and resources.
 
 ### Applications / Productivity
 
-*   [madebyzan/knovum (⭐161)](https://github.com/madebyzan/knovum) - A local-first AI knowledge workspace that turns scattered notes, PDFs and recordings into connected knowledge, cited answers and finished work. Built on a Rust core with a Tauri 2 desktop shell.
+*   [madebyzan/knovum (⭐236)](https://github.com/madebyzan/knovum) - A local-first AI knowledge workspace that turns scattered notes, PDFs and recordings into connected knowledge, cited answers and finished work. Built on a Rust core with a Tauri 2 desktop shell.
 
 ### Applications / Security tools
 
@@ -800,10 +923,6 @@ A curated list of Rust code and resources.
 
 ## [Oct 30, 2026](/content/2026/10/30/README.md)
 
-### Applications / Finance
-
-*   [rsalianto/tradoor (⭐561)](https://github.com/rsalianto/tradoor) - Crypto trading terminal in the browser: candlestick, TPO and footprint charts, DOM, liquidations and a trading journal, drawn by a Rust engine in WebAssembly ![CI](https://github.com/rsalianto/tradoor/actions/workflows/ci.yml/badge.svg?branch=main)
-
 ### Applications / Security tools
 
 *   [clickswave/crossfyre-toolchain (⭐266)](https://github.com/clickswave/crossfyre-toolchain) - Recon and vulnerability scanning engines for subdomains, ports, content discovery, fingerprinting and nuclei-compatible templates [![CI](https://github.com/clickswave/crossfyre-toolchain/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/clickswave/crossfyre-toolchain/actions/workflows/ci.yml)
@@ -831,10 +950,6 @@ A curated list of Rust code and resources.
 
 *   [tsirysndr/music-player (⭐535)](https://github.com/tsirysndr/music-player) - Music player with [Rockbox (⭐305)](https://github.com/tsirysndr/rockboxd)-powered audio playback, multiple interfaces, and streaming support [![tests](https://github.com/tsirysndr/music-player/actions/workflows/ci.yml/badge.svg)](https://github.com/tsirysndr/music-player/actions/workflows/ci.yml)
 
-### Applications / Image processing
-
-*   [heydeer/pngdeer (⭐613)](https://github.com/heydeer/pngdeer) - A lossy PNG compressor with automatic perceptual quality selection, available as a Rust CLI and WebAssembly app. [![CI](https://github.com/heydeer/pngdeer/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/heydeer/pngdeer/actions/workflows/ci.yml)
-
 ### Applications / Productivity
 
 *   [emanuele-em/kanzo (⭐1.5k)](https://github.com/emanuele-em/kanzo) \[[kanzo](https://crates.io/crates/kanzo)] - Self-hosted kanban board for humans and coding agents: a web board and an MCP server in one binary, with data in a local SQLite folder [![CI](https://github.com/emanuele-em/kanzo/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/emanuele-em/kanzo/actions/workflows/ci.yml)
@@ -846,10 +961,6 @@ A curated list of Rust code and resources.
 ### Libraries / Computation
 
 *   [oximo-rs/oximo (⭐116)](https://github.com/oximo-rs/oximo) \[[oximo](https://crates.io/crates/oximo)] - Algebraic modeling library for linear, nonlinear, and mixed-integer optimization with multiple solver backends [![CI](https://github.com/oximo-rs/oximo/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/oximo-rs/oximo/actions/workflows/ci.yml)
-
-### Libraries / Cryptography
-
-*   [dsse (⭐0)](https://github.com/probityai/agent-evidence/tree/main/crates/dsse) \[[dsse](https://crates.io/crates/dsse)] - DSSE (Dead Simple Signing Envelope) envelopes with PAE pre-authentication encoding: construction, signing and threshold verification, as used by in-toto and Sigstore attestations.
 
 ## [Oct 26, 2026](/content/2026/10/26/README.md)
 
@@ -1618,10 +1729,6 @@ A curated list of Rust code and resources.
 
 ## [Aug 04, 2026](/content/2026/08/04/README.md)
 
-### Applications
-
-*   [GCWing/BitFun (⭐4.8k)](https://github.com/GCWing/BitFun) - A cross-platform desktop AI agent with a Rust runtime that works in real repositories and can drive the browser, terminal, and desktop applications
-
 ### Applications / MLOps
 
 *   [Uteke (⭐344)](https://github.com/codecoradev/uteke) - Offline-first semantic memory engine for AI agents. Single binary, zero dependencies, MCP-native. [![CI](https://img.shields.io/github/actions/workflow/status/codecoradev/uteke/ci.yml?branch=develop)](https://github.com/codecoradev/uteke/actions/workflows/ci.yml)
@@ -1651,10 +1758,6 @@ A curated list of Rust code and resources.
 *   [rustrak/rustrak (⭐2.2k)](https://github.com/rustrak/rustrak) - Ultra-lightweight error tracking server compatible with Sentry SDKs.
 
 ## [Jul 29, 2026](/content/2026/07/29/README.md)
-
-### Applications / Operating systems
-
-*   [NON-OS/nonos-micro-kernel (⭐221)](https://github.com/NON-OS/nonos-micro-kernel) - A capability-based, RAM-resident microkernel where every program is a signed capsule that must prove itself before the kernel will run it, and drivers run in userspace.
 
 ### Development tools / Workflow Automation
 
@@ -1826,27 +1929,11 @@ A curated list of Rust code and resources.
 
 *   [mikwielgus/undoredo (⭐134)](https://github.com/mikwielgus/undoredo) \[[undoredo](https://crates.io/crates/undoredo)] - Undo/Redo pattern implementation for arbitrary data structures. Supports delta-based (sparse diffs), snapshot-based, and command-based undo-redo with derive macros for custom types. Compatible with no\_std and serde. [![Crates.io](https://img.shields.io/crates/v/undoredo.svg)](https://crates.io/crates/undoredo)
 
-## [Jul 03, 2026](/content/2026/07/03/README.md)
-
-### Libraries / Artificial Intelligence
-
-*   [openinfer-project/openinfer (⭐769)](https://github.com/openinfer-project/openinfer) - LLM inference engine in pure Rust + CUDA with no PyTorch and no Python runtime — OpenAI-compatible API, paged KV cache, CUDA Graph, serving models from Qwen3 to the trillion-parameter Kimi-K2.
-
-## [Jul 02, 2026](/content/2026/07/02/README.md)
-
-### Applications / Productivity
-
-*   [ogulcancelik/herdr (⭐56k)](https://github.com/ogulcancelik/herdr) - Terminal multiplexer designed for AI coding agents. Run multiple agents in one terminal with real terminal views, agent state detection (blocked/working/done), workspaces, tabs, and persistent sessions. Single Rust binary with detach/reattach support.
-
 ## [Jul 01, 2026](/content/2026/07/01/README.md)
 
 ### Applications / Database
 
 *   [Goldziher/scythe (⭐75)](https://github.com/Goldziher/scythe) - Polyglot SQL compiler and linter that generates type-safe code from SQL with schema-aware linting.
-
-### Applications / Text processing
-
-*   [Goldziher/uncomment (⭐153)](https://github.com/Goldziher/uncomment) \[[uncomment](https://crates.io/crates/uncomment)] - Blazingly fast CLI to remove comments from code using tree-sitter grammars.
 
 ### Libraries / Artificial Intelligence
 
@@ -1941,10 +2028,6 @@ A curated list of Rust code and resources.
 
 ## [Jun 10, 2026](/content/2026/06/10/README.md)
 
-### Applications / Workflow Automation
-
-*   [SouravRoy-ETL/duckle (⭐1.6k)](https://github.com/SouravRoy-ETL/duckle) - Visual-first, open-source data studio (ETL/ELT) that runs entirely on DuckDB. Drag sources, transforms and sinks onto a canvas and it compiles to plain DuckDB SQL; 300+ connectors and a built-in MCP server. [![release](https://github.com/SouravRoy-ETL/duckle/actions/workflows/release.yml/badge.svg)](https://github.com/SouravRoy-ETL/duckle/actions/workflows/release.yml)
-
 ### Development tools / Static analysis
 
 *   [zizmorcore/zizmor (⭐7.3k)](https://github.com/zizmorcore/zizmor) \[[zizmor](https://crates.io/crates/zizmor)] - Static analysis tool for GitHub Actions that finds security issues including template injection, credential leakage, excessive permissions, and impostor commits. [![CI](https://github.com/zizmorcore/zizmor/actions/workflows/ci.yml/badge.svg)](https://github.com/zizmorcore/zizmor/actions/workflows/ci.yml)
@@ -2030,10 +2113,6 @@ A curated list of Rust code and resources.
 *   [run-llama/liteparse (⭐14k)](https://github.com/run-llama/liteparse) \[[liteparse](https://crates.io/crates/liteparse)] - Fast and light PDF parsing library with spatial text extraction, bounding boxes, flexible OCR (Tesseract/HTTP servers), and multi-language bindings (Rust, Node.js, Python, WASM). Built on PDFium with CLI tool `lit`. [![CI](https://github.com/run-llama/liteparse/actions/workflows/ci.yml/badge.svg)](https://github.com/run-llama/liteparse/actions/workflows/ci.yml)
 
 ## [May 28, 2026](/content/2026/05/28/README.md)
-
-### Applications / Utilities
-
-*   [IvanWng97/pixtuoid (⭐613)](https://github.com/IvanWng97/pixtuoid) \[[pixtuoid](https://crates.io/crates/pixtuoid)] - Terminal pixel-art office that visualizes Claude Code sessions as animated coworkers in real time. [![CI](https://img.shields.io/github/actions/workflow/status/IvanWng97/pixtuoid/ci.yml?branch=main)](https://github.com/IvanWng97/pixtuoid/actions/workflows/ci.yml)
 
 ### Libraries / Asynchronous
 
@@ -2180,10 +2259,6 @@ A curated list of Rust code and resources.
 
 *   [Zephyr (⭐756)](https://github.com/Juwan-Hwang/Zephyr) - A modern, lightweight, and secure Mihomo (Clash Meta) GUI client built with Tauri. [![Security Audit](https://github.com/Juwan-Hwang/Zephyr/actions/workflows/security.yml/badge.svg)](https://github.com/Juwan-Hwang/Zephyr/actions/workflows/security.yml)
 
-### Applications / Productivity
-
-*   [Hmbown/DeepSeek-TUI (⭐41k)](https://github.com/Hmbown/DeepSeek-TUI) \[[deepseek-tui-cli](https://crates.io/crates/deepseek-tui-cli)] - Terminal coding agent for DeepSeek V4 with streaming reasoning blocks, local workspace editing, auto model selection, MCP support, and ratatui-based TUI. [![CI](https://github.com/Hmbown/DeepSeek-TUI/actions/workflows/ci.yml/badge.svg)](https://github.com/Hmbown/DeepSeek-TUI/actions/workflows/ci.yml)
-
 ## [May 06, 2026](/content/2026/05/06/README.md)
 
 ### Applications / Embedded
@@ -2255,7 +2330,6 @@ A curated list of Rust code and resources.
 ### Applications / Web
 
 *   [hook0/hook0 (⭐1.5k)](https://github.com/hook0/hook0) - An open-source webhooks-as-a-service platform that makes it easy for SaaS developers to send webhooks
-*   [zhom/donutbrowser (⭐5k)](https://github.com/zhom/donutbrowser) - Open source anti-detect browser with unlimited isolated profiles, Chromium/Firefox engines, fingerprint spoofing, proxy/VPN support, local API & MCP server, and E2E encrypted cloud sync. [![GitHub release](https://img.shields.io/github/v/release/zhom/donutbrowser)](https://github.com/zhom/donutbrowser/releases)
 
 ## [Apr 26, 2026](/content/2026/04/26/README.md)
 
@@ -2345,10 +2419,6 @@ A curated list of Rust code and resources.
 *   [forgecode (⭐7.6k)](https://github.com/tailcallhq/forgecode) - A terminal-based AI pair programmer for code generation and editing. [![Website](https://img.shields.io/badge/website-forgecode.dev-blue)](https://forgecode.dev/)
 *   [git-time-machine (⭐74)](https://github.com/dinakars777/git-time-machine) - Visual git reflog TUI for undoing git mistakes [![crate](https://img.shields.io/crates/v/git-time-machine.svg)](https://crates.io/crates/git-time-machine) [![build badge](https://github.com/dinakars777/git-time-machine/actions/workflows/rust.yml/badge.svg)](https://github.com/dinakars777/git-time-machine/actions/workflows/rust.yml)
 
-### Libraries / Virtualization
-
-*   [capsule (⭐305)](https://github.com/capsulerun/capsule) - WebAssembly sandboxing runtime for executing untrusted code
-
 ### Registries / Web programming
 
 *   [getnora-io/nora (⭐442)](https://github.com/getnora-io/nora) - A lightweight, single-binary artifact registry supporting Docker, Maven, npm, PyPI, Cargo, Go, and raw formats. Upstream proxy with caching and air-gap mode.
@@ -2411,10 +2481,6 @@ A curated list of Rust code and resources.
 
 ## [Mar 31, 2026](/content/2026/03/31/README.md)
 
-### Applications / Productivity
-
-*   [fulsomenko/kanban (⭐199)](https://github.com/fulsomenko/kanban) \[[kanban-tui](https://crates.io/crates/kanban-tui)] - Terminal-based project management tool inspired by lazygit [![CI](https://github.com/fulsomenko/kanban/actions/workflows/ci.yml/badge.svg)](https://github.com/fulsomenko/kanban/actions/workflows/ci.yml)
-
 ### Applications / System tools
 
 *   [macpow (⭐1k)](https://github.com/k06a/macpow) - Real-time power consumption monitor TUI for Apple Silicon Macs (M1–M5+). Reads IOReport, SMC, IORegistry — no sudo required. [![CI](https://github.com/k06a/macpow/actions/workflows/ci.yml/badge.svg)](https://github.com/k06a/macpow/actions/workflows/ci.yml)[![crates.io](https://img.shields.io/crates/v/macpow.svg?logo=rust)](https://crates.io/crates/macpow)
@@ -2430,10 +2496,6 @@ A curated list of Rust code and resources.
 *   [0xMassi/webclaw (⭐2.5k)](https://github.com/0xMassi/webclaw) - Web content extraction for LLMs with TLS fingerprinting, MCP server, and no browser needed [![CI](https://github.com/0xMassi/webclaw/actions/workflows/ci.yml/badge.svg)](https://github.com/0xMassi/webclaw/actions)
 
 ## [Mar 26, 2026](/content/2026/03/26/README.md)
-
-### Applications
-
-*   [mayocream/koharu (⭐7k)](https://github.com/mayocream/koharu) - An ML-powered manga translator with automatic speech bubble detection, OCR, inpainting, and LLM translation, built with Candle and Tauri
 
 ### Applications / Blockchain
 
@@ -2550,10 +2612,6 @@ A curated list of Rust code and resources.
 *   [astral-sh/ruff (⭐52k)](https://github.com/astral-sh/ruff) - An extremely fast Python linter and code formatter [![Actions status](https://github.com/astral-sh/ruff/workflows/CI/badge.svg)](https://github.com/astral-sh/ruff/actions)
 
 ## [Mar 10, 2026](/content/2026/03/10/README.md)
-
-### Applications
-
-*   [arimxyer/models (⭐524)](https://github.com/arimxyer/models) \[[modelsdev](https://crates.io/crates/modelsdev)] - A TUI for browsing AI models, benchmarks, and coding agents [![CI](https://github.com/arimxyer/models/actions/workflows/ci.yml/badge.svg)](https://github.com/arimxyer/models/actions/workflows/ci.yml)
 
 ### Applications / Text editors
 
@@ -2832,7 +2890,6 @@ A curated list of Rust code and resources.
 
 ### Applications / Productivity
 
-*   [agent-of-empires (⭐5.5k)](https://github.com/njbrake/agent-of-empires) - A TUI/CLI for managing multiple AI coding agent sessions with tmux, git worktrees, and Docker sandboxing [![CI](https://github.com/njbrake/agent-of-empires/actions/workflows/ci.yml/badge.svg)](https://github.com/njbrake/agent-of-empires/actions)
 *   [screenpipe (⭐23k)](https://github.com/screenpipe/screenpipe) - 24/7 local AI screen & mic recording. Build AI apps that have the full context. Works with Ollama.
 *   [tassiovirginio/try-rs (⭐292)](https://github.com/tassiovirginio/try-rs) \[[try-rs](https://crates.io/crates/try-rs)] - Workspace manager CLI with a TUI to organize and navigate temporary experiments.
 
@@ -3009,7 +3066,6 @@ A curated list of Rust code and resources.
 
 *   [dsplce-co/supabase-plus (⭐75)](https://github.com/dsplce-co/supabase-plus) \[[supabase-plus](https://crates.io/crates/supabase-plus)] - A batteries-included command-line utility that extends the official Supabase CLI [![GitHub Actions Workflow Status](https://img.shields.io/github/actions/workflow/status/dsplce-co/supabase-plus/publish.yml)](https://github.com/dsplce-co/supabase-plus/actions/workflows/publish.yml)
 *   [RustFS (⭐37k)](https://github.com/rustfs/rustfs) \[[RustFS](https://crates.io/crates/rustfs)] - 🚀 RustFS is an open-source,S3-compatible high-performance object storage system supporting migration and coexistence with other S3-compatible platforms such as MinIO and Ceph.  [![status-badge](https://github.com/rustfs/rustfs/actions/workflows/ci.yml/badge.svg)](https://github.com/rustfs/rustfs)
-*   [tsink (⭐327)](https://github.com/h2337/tsink) - Embedded time-series database for Rust [![crates.io](https://img.shields.io/crates/v/tsink.svg)](https://crates.io/crates/tsink)
 
 ### Applications / File manager
 
@@ -3060,10 +3116,6 @@ A curated list of Rust code and resources.
 ### Development tools / Build system
 
 *   [Fleet (⭐2.4k)](https://github.com/suptejas/fleet) \[[fleet-rs](https://crates.io/crates/fleet-rs)] - The blazing fast build tool for Rust.
-
-### Development tools / Profiling
-
-*   [pawurb/hotpath (⭐1.9k)](https://github.com/pawurb/hotpath-rs) - A simple profiler that shows exactly where your code spends time and allocates [![GH Actions](https://github.com/pawurb/hotpath-rs/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/pawurb/hotpath-rs/actions)
 
 ### Development tools / Services
 
@@ -3280,7 +3332,6 @@ A curated list of Rust code and resources.
 
 *   HTTP Client
     *   [0x676e67/wreq (⭐1.2k)](https://github.com/0x676e67/wreq) - An ergonomic Rust HTTP Client with TLS fingerprint. [![CI](https://github.com/0x676e67/wreq/actions/workflows/ci.yml/badge.svg)](https://github.com/0x676e67/wreq/actions/workflows/ci.yml) [![crates.io](https://img.shields.io/crates/v/wreq.svg?logo=rust)](https://crates.io/crates/wreq)
-    *   [alexcrichton/curl-rust (⭐1.1k)](https://github.com/alexcrichton/curl-rust) - [libcurl](https://curl.se/libcurl/) bindings
     *   [async-graphql (⭐3.7k)](https://github.com/async-graphql/async-graphql) - A GraphQL server library [![Build Status](https://dev.azure.com/graphql-rust/GraphQL%20Rust/_apis/build/status/graphql-rust.juniper)](https://dev.azure.com/graphql-rust/GraphQL%20Rust/_build/latest?definitionId=1)
     *   [c410-f3r/wtx (⭐409)](https://github.com/c410-f3r/wtx) - HTTP/2 client framework
     *   [DoumanAsh/yukikaze](https://gitlab.com/Douman/yukikaze) \[[yukikaze](https://crates.io/crates/yukikaze)] - Beautiful and elegant Yukikaze is little HTTP client library based on hyper. [![build badge](https://gitlab.com/Douman/yukikaze/badges/master/pipeline.svg)](https://gitlab.com/Douman/yukikaze)
@@ -3288,6 +3339,7 @@ A curated list of Rust code and resources.
     *   [graphql-client (⭐1.3k)](https://github.com/graphql-rust/graphql-client) - Typed, correct GraphQL requests and responses. [![GitHub actions Status](https://github.com/graphql-rust/graphql-client/workflows/CI/badge.svg?branch=master)](https://github.com/graphql-rust/graphql-client/actions)
     *   [hyperium/hyper (⭐17k)](https://github.com/hyperium/hyper) - an HTTP implementation [![CI](https://github.com/hyperium/hyper/workflows/CI/badge.svg?branch=master)](https://github.com/hyperium/hyper/actions?query=workflow%3ACI)
     *   [plabayo/rama (⭐1.3k)](https://github.com/plabayo/rama) - A modular service framework to move and transform your network packets, can be used among other things, to build clients with TLS, JA3/JA4, H2 and QUIC/H3 fingerprint impersonation
+    *   [sagebind/curl-rust (⭐1.1k)](https://github.com/sagebind/curl-rust) - [libcurl](https://curl.se/libcurl/) bindings
     *   [seanmonstar/reqwest (⭐12k)](https://github.com/seanmonstar/reqwest) - an ergonomic HTTP Client.
 
 ## [May 24, 2025](/content/2025/05/24/README.md)
@@ -3304,7 +3356,7 @@ A curated list of Rust code and resources.
 
 ### Libraries / Authentication
 
-*   [oxide-auth (⭐789)](https://github.com/197g/oxide-auth) - A OAuth2 server library, for use in combination with actix or other frontends, featuring a set of configurable and pluggable backends [![CI](https://github.com/HeroicKatora/oxide-auth/actions/workflows/ci.yml/badge.svg)](https://github.com/HeroicKatora/oxide-auth/actions/workflows/ci.yml)
+*   [oxide-auth (⭐789)](https://github.com/197g/oxide-auth) - A OAuth2 server library, for use in combination with actix or other frontends, featuring a set of configurable and pluggable backends [![CI](https://github.com/197g/oxide-auth/actions/workflows/ci.yml/badge.svg)](https://github.com/197g/oxide-auth/actions/workflows/ci.yml)
 
 ## [May 13, 2025](/content/2025/05/13/README.md)
 
@@ -3357,10 +3409,6 @@ A curated list of Rust code and resources.
 *   [Mottl/lightgb3-rs (⭐68)](https://github.com/Mottl/lightgbm3-rs) - Bindings for LightGBM [![Crates.io](https://img.shields.io/crates/v/lightgbm3.svg)](https://crates.io/crates/lightgbm3) [![build](https://github.com/Mottl/lightgbm3-rs/actions/workflows/ci.yml/badge.svg)](https://github.com/Mottl/lightgbm3-rs/actions)
 
 ## [Apr 08, 2025](/content/2025/04/08/README.md)
-
-### Applications / Blockchain
-
-*   [Anchor (⭐5.2k)](https://github.com/solana-foundation/anchor) - Anchor is the leading development framework for building secure Solana programs (smart contracts).
 
 ### Libraries / Task scheduling
 
@@ -3545,12 +3593,6 @@ A curated list of Rust code and resources.
 
 *   [Ribir (⭐1.7k)](https://github.com/RibirX/Ribir) - Ribir is a Rust GUI framework that helps you build beautiful and native multi-platform applications from a single codebase.
 
-## [Dec 27, 2024](/content/2024/12/27/README.md)
-
-### Applications / Embedded
-
-*   [rmk (⭐1.8k)](https://github.com/haobogu/rmk) - A feature-rich keyboard firmware.
-
 ## [Dec 23, 2024](/content/2024/12/23/README.md)
 
 ### Libraries / Computation
@@ -3568,12 +3610,6 @@ A curated list of Rust code and resources.
 ### Applications / Operating systems
 
 *   [vinc/moros (⭐1.1k)](https://github.com/vinc/moros) - A text-based hobby operating system targeting computers with a x86-64 architecture and a BIOS.
-
-## [Dec 12, 2024](/content/2024/12/12/README.md)
-
-### Libraries / Scripting
-
-*   [facebook/starlark-rust (⭐1.1k)](https://github.com/facebook/starlark-rust) - A small, deterministic, thread-safe language with Python syntax
 
 ## [Dec 11, 2024](/content/2024/12/11/README.md)
 
@@ -3627,17 +3663,9 @@ A curated list of Rust code and resources.
 
 *   [TrailBase (⭐5.8k)](https://github.com/trailbaseio/trailbase) - A fast, lightweight, single-file FireBase alternative with type-safe APIs, built-in V8 JS/ES6/TS engine, auth and admin dashboard [![GitHub Workflow Status](https://github.com/trailbaseio/trailbase/workflows/test/badge.svg)](https://github.com/trailbaseio/trailbase/actions?workflow=test)
 
-### Applications / Text processing
-
-*   [cchexcode/complate (⭐49)](https://github.com/cchexcode/complate) - An in-terminal text templating tool designed for standardizing messages (like for GIT commits). [![crates.io](https://img.shields.io/crates/v/complate.svg)](https://crates.io/crates/complate) [![crates.io](https://img.shields.io/crates/d/complate?label=crates.io%20downloads)](https://crates.io/crates/complate) [![build badge](https://github.com/cchexcode/complate/actions/workflows/release.yml/badge.svg)](https://github.com/cchexcode/complate/actions)
-
 ### Development tools / Deployment
 
 *   [release-plz (⭐1.5k)](https://github.com/release-plz/release-plz) \[[release-plz](https://crates.io/crates/release-plz)] - Release crates from CI, with changelog generation and semver check. [![build badge](https://github.com/release-plz/release-plz/workflows/CI/badge.svg)](https://github.com/release-plz/release-plz/actions)
-
-### Libraries / Parsing
-
-*   [cchexcode/wavefront\_rs (⭐4)](https://github.com/cchexcode/wavefront_rs) - A parser for the Wavefront OBJ format. [![crates.io](https://img.shields.io/crates/v/wavefront_rs.svg)](https://crates.io/crates/wavefront_rs) [![crates.io](https://img.shields.io/crates/d/wavefront_rs?label=crates.io%20downloads)](https://crates.io/crates/wavefront_rs) [![build badge](https://github.com/cchexcode/wavefront_rs/workflows/pipeline/badge.svg?branch=master)](https://github.com/cchexcode/wavefront_rs/actions)
 
 ## [Nov 23, 2024](/content/2024/11/23/README.md)
 
@@ -3811,7 +3839,7 @@ A curated list of Rust code and resources.
     *   [Refactoring to Rust](https://www.manning.com/books/refactoring-to-rust) - A book that introduces to Rust language.
     *   [Rust by Example](https://doc.rust-lang.org/rust-by-example/) - a collection of runnable examples that illustrate various Rust concepts and standard libraries.
     *   [Rust Cookbook](https://rust-lang-nursery.github.io/rust-cookbook/) - A collection of simple examples that demonstrate good practices to accomplish common programming tasks, using the crates of the Rust ecosystem.
-    *   [Rust Flashcards (⭐779)](https://github.com/ad-si/Rust-Flashcards) - Over 550 flashcards to learn Rust from first principles.
+    *   [Rust Flashcards (⭐781)](https://github.com/ad-si/Coding-Flashcards/tree/main/rust) - Over 550 flashcards to learn Rust from first principles.
     *   [Rust for professionals](https://overexact.com/rust-for-professionals/) - A quick introduction to Rust for experienced software developers.
     *   [Rust Gym (⭐933)](https://github.com/warycat/rustgym) - A big collection of coding interview problems solved in Rust.
     *   [Rust in Action](https://www.manning.com/books/rust-in-action) - A hands-on guide to systems programming with Rust by [Tim McNamara](https://github.com/timClicks) (paid)
@@ -3925,12 +3953,6 @@ A curated list of Rust code and resources.
 
 *   [Flox (⭐4.2k)](https://github.com/flox/flox) - Flox is a virtual environment and package manager all in one.
 
-## [Aug 04, 2024](/content/2024/08/04/README.md)
-
-### Libraries / Artificial Intelligence
-
-*   [perpetual-ml/perpetual (⭐721)](https://github.com/perpetual-ml/perpetual) \[[perpetual](https://crates.io/crates/perpetual)] - A self-generalizing gradient boosting machine which doesn't need hyperparameter optimization.
-
 ## [Aug 02, 2024](/content/2024/08/02/README.md)
 
 ### Applications / Utilities
@@ -3941,7 +3963,6 @@ A curated list of Rust code and resources.
 
 ### Development tools / Build system
 
-*   [facebook/buck2 (⭐4.6k)](https://github.com/facebook/buck2) - [Buck2](https://buck2.build/) is a large-scale build tool built in Rust
 *   [pantsbuild/pants (⭐3.9k)](https://github.com/pantsbuild/pants) - [Pants](https://www.pantsbuild.org/) is a fast, scalable, user-friendly build system for codebases of all sizes built in Rust.
 
 ## [Jul 29, 2024](/content/2024/07/29/README.md)
@@ -3955,7 +3976,7 @@ A curated list of Rust code and resources.
 *   JSON
     *   [cloudwego/sonic-rs (⭐955)](https://github.com/cloudwego/sonic-rs) \[[sonic-rs](https://crates.io/crates/sonic-rs)] - A fast Rust JSON library based on SIMD.
     *   [importcjj/rust-ajson (⭐109)](https://github.com/importcjj/rust-ajson) \[[ajson](https://crates.io/crates/ajson)] - Get JSON values quickly
-    *   [jcs-admit (⭐0)](https://github.com/probityai/agent-evidence/tree/main/crates/jcs-admit) \[[jcs-admit](https://crates.io/crates/jcs-admit)] - Refuses JSON that canonicalizes ambiguously (duplicate members, unsafe integers, excess nesting) before RFC 8785 canonicalization, for bytes that will be signed or hashed.
+    *   [jcs-admit (⭐39)](https://github.com/probityai/agent-evidence-vectors/tree/main/crates/jcs-admit) \[[jcs-admit](https://crates.io/crates/jcs-admit)] - Refuses JSON that canonicalizes ambiguously (duplicate members, unsafe integers, excess nesting) before RFC 8785 canonicalization, for bytes that will be signed or hashed.
     *   [rustadopt/jzon-rs (⭐16)](https://github.com/rustadopt/jzon-rs/) \[[jzon](https://crates.io/crates/jzon)] - JSON implementation
     *   [serde-rs/json (⭐5.8k)](https://github.com/serde-rs/json) \[[serde\_json](https://crates.io/crates/serde_json)] - JSON support for [Serde (⭐11k)](https://github.com/serde-rs/serde) framework
     *   [simd-lite/simd-json (⭐1.4k)](https://github.com/simd-lite/simd-json) \[[simd-json](https://crates.io/crates/simd-json)] - High performance JSON parser based on a port of simdjson
@@ -4496,10 +4517,6 @@ A curated list of Rust code and resources.
 *   [mdgaziur/findex (⭐668)](https://github.com/mdgaziur/findex) - Findex is a highly customizable application finder using GTK3
 *   [pkolaczk/fclones (⭐3k)](https://github.com/pkolaczk/fclones) - Efficient duplicate file finder and remover
 
-### Applications / Utilities
-
-*   [wrestic (⭐103)](https://github.com/alvaro17f/wrestic) - A wrapper around restic.
-
 ### Applications / Video
 
 *   [gyroflow/gyroflow (⭐9.9k)](https://github.com/gyroflow/gyroflow) - Video stabilization application using gyroscope data
@@ -4900,12 +4917,6 @@ A curated list of Rust code and resources.
 
 *   [zkat/cacache-rs (⭐720)](https://github.com/zkat/cacache-rs) - A high-performance, concurrent, content-addressable disk cache, optimized for async APIs [![build badge](https://github.com/zkat/cacache-rs/workflows/CI/badge.svg)](https://github.com/zkat/cacache-rs/actions/workflows/ci.yml)
 
-### Libraries / Network programming
-
-*   gRPC
-    *   [hyperium/tonic (⭐13k)](https://github.com/hyperium/tonic) - A native gRPC client & server implementation with async/await support [![Crates.io](https://img.shields.io/crates/v/tonic)](https://crates.io/crates/tonic)
-    *   [tikv/grpc-rs (⭐1.8k)](https://github.com/tikv/grpc-rs) - The gRPC library built on C Core library and futures
-
 ## [Feb 27, 2023](/content/2023/02/27/README.md)
 
 ### Libraries / Data visualization
@@ -5080,10 +5091,6 @@ A curated list of Rust code and resources.
 
 *   [Nix](https://nixos.org/)
     *   [nix-community/fenix (⭐1.1k)](https://github.com/nix-community/fenix) - Rust toolchains and rust analyzer nightly for nix [![build-badge](https://github.com/nix-community/fenix/actions/workflows/ci.yml/badge.svg)](https://github.com/nix-community/fenix/actions/workflows/ci.yml)
-
-### Libraries / Cryptography
-
-*   [facebook/opaque-ke (⭐431)](https://github.com/facebook/opaque-ke) - Implementation of the recent [OPAQUE](https://datatracker.ietf.org/doc/draft-krawczyk-cfrg-opaque/) password-authenticated key exchange. [![build badge](https://github.com/facebook/opaque-ke/workflows/Rust%20CI/badge.svg?branch=master)](https://github.com/facebook/opaque-ke)
 
 ### Libraries / Parsing
 
@@ -5315,12 +5322,6 @@ A curated list of Rust code and resources.
 ### Applications / Productivity
 
 *   [espanso (⭐15k)](https://github.com/espanso/espanso) - A cross-platform Text Expander. [![CI](https://github.com/espanso/espanso/actions/workflows/ci.yml/badge.svg?branch=dev\&event=push)](https://github.com/espanso/espanso/actions/workflows/ci.yml)
-
-## [Jul 05, 2022](/content/2022/07/05/README.md)
-
-### Applications / Utilities
-
-*   [mprocs (⭐2.9k)](https://github.com/pvolok/mprocs) - TUI for running multiple processes
 
 ## [Jun 30, 2022](/content/2022/06/30/README.md)
 
@@ -5598,12 +5599,6 @@ A curated list of Rust code and resources.
 ### Applications / Audio and Music
 
 *   [Glicol (⭐3k)](https://github.com/chaosprint/glicol) - Graph-oriented live coding language, for collaborative musicking in browsers.
-
-## [Jan 22, 2022](/content/2022/01/22/README.md)
-
-### Libraries / Text processing
-
-*   [cpc (⭐166)](https://github.com/probablykasper/cpc) - Parses and calculates strings of math with support for units and unit conversion, from `1+2` to `1% of round(1 lightyear / 14!s to km/h)`.
 
 ## [Jan 21, 2022](/content/2022/01/21/README.md)
 
@@ -5902,14 +5897,6 @@ A curated list of Rust code and resources.
 ### Development tools / IDEs
 
 *   [helix (⭐47k)](https://github.com/helix-editor/helix) - A post-modern modal text editor inspired by Neovim/Kakoune. [![build badge](https://github.com/helix-editor/helix/actions/workflows/build.yml/badge.svg)](https://github.com/helix-editor/helix/actions)
-
-## [Sep 19, 2021](/content/2021/09/19/README.md)
-
-### Libraries / Network programming
-
-*   SSH
-    *   [alexcrichton/ssh2-rs (⭐574)](https://github.com/alexcrichton/ssh2-rs) - [libssh2](https://libssh2.org/) bindings
-    *   [Thrussh](https://pijul.org/thrussh) \[[thrussh](https://crates.io/crates/thrussh)] - an SSH library, backed by [libsodium](https://libsodium.gitbook.io/doc)
 
 ## [Sep 15, 2021](/content/2021/09/15/README.md)
 
@@ -6318,10 +6305,6 @@ A curated list of Rust code and resources.
 *   [LaurentMazare/tch-rs (⭐5.5k)](https://github.com/LaurentMazare/tch-rs) - Bindings for PyTorch.
 *   [maciejkula/rustlearn (⭐647)](https://github.com/maciejkula/rustlearn) - Machine learning library. [![Circle CI](https://circleci.com/gh/maciejkula/rustlearn.svg?style=svg)](https://app.circleci.com/pipelines/github/maciejkula/rustlearn)
 *   [rust-ml/linfa (⭐4.8k)](https://github.com/rust-ml/linfa) - Machine learning framework.
-
-### Libraries / Astronomy
-
-*   [saurvs/astro-rust (⭐318)](https://github.com/saurvs/astro-rust) - astronomy
 
 ### Libraries / Asynchronous
 
@@ -6808,8 +6791,6 @@ A curated list of Rust code and resources.
 
 *   miniz
     *   [rust-lang/flate2-rs (⭐1.1k)](https://github.com/rust-lang/flate2-rs) - [miniz](https://code.google.com/archive/p/miniz) bindings [![build badge](https://github.com/rust-lang/flate2-rs/workflows/CI/badge.svg?branch=master)](https://github.com/rust-lang/flate2-rs/actions)
-*   tar
-    *   [alexcrichton/tar-rs (⭐750)](https://github.com/alexcrichton/tar-rs) - tar archive reading/writing
 
 ### Libraries / Computation
 
@@ -6829,12 +6810,12 @@ A curated list of Rust code and resources.
 
 *   SQL \[[sql](https://crates.io/keywords/sql)]
     *   Generic
-        *   [launchbadge/sqlx (⭐18k)](https://github.com/launchbadge/sqlx) - async PostgreSQL/MySQL/SQLite connection pool with strong typing support [![build badge](https://img.shields.io/github/workflow/status/launchbadge/sqlx/Rust/master?style=flat-square)](https://github.com/launchbadge/sqlx)
         *   [reylosql/reylo (⭐2k)](https://github.com/reylosql/reylo) \[[reylo](https://crates.io/crates/reylo)] - Infers Rust types from SQL at compile time and runs queries with sqlx for Postgres, MySQL, and SQLite [![build status](https://github.com/reylosql/reylo/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/reylosql/reylo/actions/workflows/test.yml)
         *   [SeaQL/sea-query (⭐1.8k)](https://github.com/SeaQL/sea-query) - 🔱 A dynamic SQL query builder for MySQL, Postgres and SQLite [![crate](https://img.shields.io/crates/v/sea-query.svg)](https://crates.io/crates/sea-query) [![docs](https://img.shields.io/docsrs/sea-query/latest)](https://docs.rs/sea-query) [![build status](https://github.com/SeaQL/sea-query/actions/workflows/rust.yml/badge.svg)](https://github.com/SeaQL/sea-query/actions/workflows/rust.yml)
         *   [SeaQL/sea-schema (⭐233)](https://github.com/SeaQL/sea-schema) - 🌿 SQL schema definition and discovery [![crate](https://img.shields.io/crates/v/sea-schema.svg)](https://crates.io/crates/sea-schema) [![docs](https://img.shields.io/docsrs/sea-schema/latest)](https://docs.rs/sea-schema) [![build status](https://github.com/SeaQL/sea-schema/actions/workflows/rust.yml/badge.svg)](https://github.com/SeaQL/sea-schema/actions/workflows/rust.yml)
+        *   [transact-rs/sqlx (⭐18k)](https://github.com/transact-rs/sqlx) - async PostgreSQL/MySQL/SQLite connection pool with strong typing support [![build badge](https://img.shields.io/github/workflow/status/launchbadge/sqlx/Rust/master?style=flat-square)](https://github.com/transact-rs/sqlx)
     *   Microsoft SQL
-        *   [prisma/tiberius (⭐456)](https://github.com/prisma/tiberius) - [![Cargo tests](https://github.com/prisma/tiberius/actions/workflows/test.yml/badge.svg?branch=master)](https://github.com/prisma/tiberius/actions/workflows/test.yml)
+        *   [tiberius-rs/tiberius (⭐456)](https://github.com/tiberius-rs/tiberius) - [![Cargo tests](https://github.com/tiberius-rs/tiberius/actions/workflows/test.yml/badge.svg?branch=master)](https://github.com/tiberius-rs/tiberius/actions/workflows/test.yml)
     *   MySql \[[mysql](https://crates.io/keywords/mysql)]
         *   [AgilData/mysql-proxy-rs (⭐196)](https://github.com/AgilData/mysql-proxy-rs) - A MySQL Proxy [![CircleCI](https://circleci.com/gh/AgilData/mysql-proxy-rs/tree/master.svg?style=svg)](https://app.circleci.com/pipelines/github/AgilData/mysql-proxy-rs?branch=master)
         *   [blackbeam/mysql\_async (⭐420)](https://github.com/blackbeam/mysql_async) \[[mysql\_async](https://crates.io/crates/mysql_async)] - asynchronous Mysql driver based on Tokio. [![CircleCI](https://circleci.com/gh/blackbeam/mysql_async/tree/master.svg?style=shield)](https://app.circleci.com/pipelines/github/blackbeam/mysql_async?branch=master)
@@ -7624,12 +7605,6 @@ A curated list of Rust code and resources.
 
 *   [jaemk/cached (⭐2.1k)](https://github.com/jaemk/cached) - Simple function caching/memoization
 
-## [Feb 11, 2017](/content/2017/02/11/README.md)
-
-### Libraries / GUI
-
-*   [saurvs/nfd-rs (⭐157)](https://github.com/saurvs/nfd-rs) - [nativefiledialog (⭐2k)](https://github.com/mlabbe/nativefiledialog) bindings
-
 ## [Nov 02, 2016](/content/2016/11/02/README.md)
 
 ### Applications
@@ -7649,12 +7624,6 @@ A curated list of Rust code and resources.
 
 *   FlameGraphs
     *   [llogiq/flame (⭐728)](https://github.com/llogiq/flame) - An intrusive flamegraph profiling tool for rust
-
-## [Mar 30, 2016](/content/2016/03/30/README.md)
-
-### Libraries / Virtualization
-
-*   [saurvs/hypervisor-rs (⭐70)](https://github.com/saurvs/hypervisor-rs) - Hardware-accelerated virtualization on OS X
 
 ## [Mar 29, 2016](/content/2016/03/29/README.md)
 
