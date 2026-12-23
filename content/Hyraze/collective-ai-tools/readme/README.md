@@ -157,6 +157,7 @@ Use these hashtags in search to filter out the tools
 *   [Luminal](https://getluminal.com/) - Clean, transform and analyze spreadsheets at lightspeed with AI `#freemium`
 *   [Massvai](https://massvai.com/) - AI full-stack app builder that turns a prompt into a working Next.js app with database, auth and deployment. `#freemium`
 *   [VibeKit](https://vibekit.bot/) - Mobile-first AI app builder where each app gets its own persistent coding agent that builds it, hosts it on a live domain and keeps improving it, from an iPhone or the web. `#freemium`
+*   [Wishbar](https://wishbar.app/) - Build Mac widgets for the menu bar: describe what you want and your own ChatGPT or Claude builds it, no coding needed. `#paid` `#nocode`
 *   [Yingdao AI Power](https://www.yingdao.com/) - Build enterprise AI applications without coding. `#free`
 
 **[⬆️ Back to Top](#table-of-contents)**
@@ -191,6 +192,7 @@ Use these hashtags in search to filter out the tools
 *   [Remove Audio](https://remove-audio.com/tools/extract-voice-from-video) - Extracts clean dialogue or vocals from a video with an AI model that runs in the browser, so the file is not uploaded. `#freemium`
 *   [Saturalabs](https://www.saturalabs.com/) - Uses text descriptions to separate a voice, instrument, or sound effect from audio and video, returning the target and remaining audio tracks. `#paid`
 *   [SFXMint](https://sfxmint.com/) - CC0 library of 10,300+ AI-generated or synthesized sound effects for games, apps and videos, with a JSON API and MCP server. `#freemium` `#mcp`
+*   [shepetal](https://shepetal.app/) - Dictation app for Apple silicon Macs that types at the cursor in any app and takes meeting notes, with speech recognition that runs on the Mac and works offline after setup. `#paid` `#transcription`
 *   [Transcribe Video: To The Text](https://video2text.ttt.so/) - iPhone app that transcribes video and audio files, YouTube or Vimeo links and live voice recordings, with speaker labels, a one-tap summary and TXT/DOCX export. `#freemium` `#transcription`
 *   [VideoDubber](https://videodubber.ai) - Offers free video translation, dubbing,  cloning, and text-to-speech services. `#freemium`
 *   [VideoToBlog](https://www.videotoblog.ai/) - Convert YouTube videos to blog content in one click `#free`
@@ -529,6 +531,7 @@ Use these hashtags in search to filter out the tools
 *   [Computer Use Mini (⭐2)](https://github.com/joenayer/computer-use-mini) - Lightweight Rust MCP server and Chrome extension for signed-in background tab automation, OS desktop accessibility, persistent PTYs, and filesystem control. `#free` `#opensource` `#mcp`
 *   [Continua](https://continua-nu.vercel.app/) - Experimental macOS 13+ companion designed to resume interrupted Codex Desktop coding tasks after supported usage resets, with local task history; unsigned/not notarized, manual updates, and genuine unattended recovery unverified. `#free`
 *   [Continue](https://continue.dev/) - Open-source AI code assistant that works with any LLM `#free`
+*   [context-kit](https://ck.collectiveai.tools) - Agent Setup Doctor for Claude Code, Cursor and Codex: scans your repo manifest (JS/TS, Python, Go, Rust), doctors your AGENTS.md/CLAUDE.md for stale versions and missing commands, generates a verified agent setup with vetted skills, and keeps it correct with a CI drift check. `#free` `#opensource`
 *   [Copilot](https://github.com/features/copilot) - AI assistant that speeds up delivery and keeps your code safe `#paid`
 *   [Cortex (⭐3.3k)](https://github.com/cortex-docs/cortex) - Generates API documentation, typed SDKs, and MCP servers from API specifications and Markdown. `#free` `#opensource`
 *   [CrewAI](https://crewai.com/) - Multi-agent orchestration framework for building teams of AI agents that collaborate on complex tasks. `#freemium` `#opensource`
@@ -642,6 +645,7 @@ Use these hashtags in search to filter out the tools
 *   [SoloPup Memory (⭐2)](https://github.com/OakcoderX/solopup-memory) - Native DeepSeek Harness text-memory beta with source references, project scope and correction history; requires Node >=24.9 and DSH >=0.2.1-rc.0 <0.3.0, and configured model APIs may charge. `#opensource` `#memory`
 *   [Sourcegraph Cody](https://sourcegraph.com/cody) - AI coding assistant with deep codebase context, for VS Code, JetBrains and web. `#freemium`
 *   [sqlite-graph-memory (⭐20)](https://github.com/tonydzi/sqlite-graph-memory) - MCP server and CLI that gives coding agents recall over a folder of markdown notes, following `[[wikilinks]]` as a graph in one SQLite file. `#opensource` `#free` `#mcp`
+*   [Superagent](https://superagent.computer/) - Open-source desktop app for macOS (Windows in beta) that runs Claude Code, Codex and Antigravity agents in parallel, each on its own git worktree, with a built-in browser they can drive. `#free` `#opensource`
 *   [Supermaven](https://supermaven.com/) - Fast AI code completion with 300k token context window. `#freemium`
 *   [Tabby](https://tabbyml.com/) - Self-hosted Rust-based Copilot alternative. `#free`
 *   [Tabnine](https://www.tabnine.com/) - AI code completion tool that learns from your code patterns. `#freemium`
@@ -860,6 +864,7 @@ Use these hashtags in search to filter out the tools
 *   [RespawnStack](https://respawnstack.com/) - Directory of AI tools for game developers. `#free`
 *   [Scenario](https://www.scenario.com/) - AI-powered game asset generation trained on your own art style for consistent characters, items, and environments. `#freemium`
 *   [SpriteAI.io](https://spriteai.io) - Creates animated 2D sprites, tilesets and game UI art with permanent commercial rights on the free plan, private projects by default and native Godot, Unity and Aseprite exports. `#freemium` `#gaming`
+*   [SpriteSheetGen](https://spritesheetgen.com/) - AI 2D sprite sheet generator for Godot, Unity, and Phaser with transparent PNG, JSON, and Godot SpriteFrames export, free browser GIF/video converters, and an open-source MCP server. `#freemium` `#gaming`
 
 **[⬆️ Back to Top](#table-of-contents)**
 
@@ -948,6 +953,7 @@ Use these hashtags in search to filter out the tools
 *   [AI Glow Studio](https://zerobox.fastmesh.dev/app/ai-glow-remix) - Browser-based AI cinema portrait lighting studio with 6 lighting looks, interactive before/after comparison slider, and downloadable `.CUBE` 3D LUTs (2 free daily previews and a free Portra 400 LUT sample without signup). `#freemium` `#photo`
 *   [AIPhotoeditor](https://photoeditor.ai/) - AIPhotoeditor is a free photo editor that allows users to remove unwanted objects, people, blemishes, or text from their images in seconds. `#free`
 *   [BatchSet](https://batchset.com/tools/ai-background-removal) - Remove image backgrounds with AI right in your browser, then convert, compress or resize whole folders at once. Free without signup. `#freemium`
+*   [Beautyface](https://beautyface.app/) - AI photo editor: describe the change and it retouches skin, swaps outfits, relights and replaces backgrounds in the browser. `#freemium` `#photo`
 *   [BulkPicTools](https://bulkpictools.com/) - Free browser-based bulk image workspace. Upload once, chain 40+ tools (compress, convert, crop, background removal, face blur) without re-uploading. Files never leave your device. `#free`
 *   [Clarpex AI](https://clarpex.ai/) - Free online AI photo fixer to unblur, restore old photos, colorize black and white photos, remove glare and upscale to 4K or 8K, with daily free credits and no sign-up. `#freemium` `#photo`
 *   [Crisp](https://crisp.photos/) - Free AI photo upscaler that runs entirely in your browser. No upload, no signup, no watermark. Includes a dedicated anime upscaler. `#free`
@@ -1329,6 +1335,7 @@ Use these hashtags in search to filter out the tools
 ## Research
 
 *   [Alfred Scholar](https://www.alfredscholar.com/) - Academic research and LaTeX writing workspace with Semantic Scholar, Crossref, and arXiv search and verified BibTeX citations. `#freemium`
+*   [AI Fusion One](https://theaiworldnetwork.com/) - Pay-per-call API and remote MCP server for AI agents with source-attributed lookups, verification evidence and public-data checks such as SEC filings, sanctions screening, recalls and weather alerts; 3 free trial calls a day. `#mcp` `#freemium` `#research`
 *   [Consensus](https://consensus.app/) - AI-powered research engine that finds and summarizes scientific papers. `#freemium`
 *   [Elicit](https://elicit.org/) - AI research assistant that helps you find and analyze academic papers. `#freemium`
 *   [Lime AI](https://www.datalimeai.com/) - AI-powered research assistant for data-related tasks, designed to streamline and simplify data research and analysis processes. `#paid`
@@ -1380,6 +1387,7 @@ Use these hashtags in search to filter out the tools
 *   [Can AI Bots Read My Site? by Mydentify](https://mydentify.com/tools/ai-crawler-access-checker) - Free checker that reads robots.txt and page-level directives, then tests whether OpenAI and Anthropic crawlers can reach a public page; it reports search, user-requested retrieval, and training access separately. `#free` `#seo`
 *   [CancelYourSaaS](https://cancelyoursaas.com/) - Six free open-source MCP servers that run locally for Claude and AI agents: clip long videos into captioned vertical shorts, make TikTok slideshows, write and publish SEO articles, check Search Console and AI visibility, detect AI-sounding copy, and manage X posts. `#free` `#opensource` `#mcp` `#seo`
 *   [CiteReady](https://cite.shipbastion.com) - No-signup AI search (GEO) auditor checking 10 AI crawlers (GPTBot, OAI-SearchBot, ClaudeBot, PerplexityBot, Google-Extended), validating and generating `/llms.txt`, and scoring Schema.org JSON-LD Entity Graphs with free live `/robots-builder` and `/schema-builder` tools. `#freemium` `#seo`
+*   [Seonix](https://seonix.ai/) - Audits a website, plans topics, writes and publishes SEO articles to WordPress, Shopify, Webflow, Ghost or Wix, and connects AI agents through an MCP server. `#freemium` `#seo` `#mcp`
 *   [Serplux](https://serplux.com/) - AI Growth Agents to Boost Traffic, Rankings & Sales - 24/7 `#paid`
 *   [Surfer SEO](https://surferseo.com/) - SEO tool that helps users optimize their content for better search engine rankings. `#paid`
 *   [Verand](https://verand.ai/) - Writes articles from your own expertise, blocks non-compliant claims before they publish, and tracks your rankings and mentions in AI answers. `#paid` `#seo`
@@ -1536,6 +1544,7 @@ Use these hashtags in search to filter out the tools
 *   [Duojia Tool](https://duojia.baidu.com/) - Baidu's one-stop AIGC creation platform. `#free`
 *   [EasyRap](https://easyrapvideo.com/) - Creates short rap music videos from one or two photos using paid credits. `#paid`
 *   [Everygen](https://everygen.ai/) - AI video and image generator with Seedance, Kling and Nano Banana, plus MCP for Claude and ChatGPT. `#paid`
+*   [EveryGen AI (everygen-ai.co)](https://everygen-ai.co/) - Browser-based creative studio for generating AI videos from images or text, comparing multiple models and credit quotes, using video templates, and trimming or reframing clips with a free local editor. `#freemium` `#video`
 *   [FabDream AI](https://www.fabdream.art/) - Discover the world of Ai digital art through the lens of Swiss-based artist Fabio Comparelli aka fabdream. Immerse yourself in visually stunning Quality videos. `#freemium`
 *   [Faceless Reels](https://facelessreels.video/) - Turns a topic into a voiced, captioned faceless video for TikTok and Shorts. `#freemium`
 *   [Filmora](https://filmora.wondershare.com/) - Wondershare AI enhancement and short videos. `#free`
@@ -1570,6 +1579,7 @@ Use these hashtags in search to filter out the tools
 *   [LensGo](https://lensgo.ai/) - character style transfer tool (Shutdown 2025). `#free`
 *   [LiveFaceSwap AI](https://livefaceswap.ai/) - Cloud-based live webcam transformations with face, outfit, and style references plus desktop virtual-camera output. `#paid`
 *   [LiveFaceSwap Pro](https://livefaceswap.pro/) - Real-time webcam face swap in the browser; no GPU or install, output to OBS for streams and video calls. `#paid`
+*   [Looptake](https://looptake.com/) - Open-source AI video studio with every Higgsfield feature. Make clips, ads, music videos and series. `#opensource` `#freemium`
 *   [LTX Studio](https://ltx.studio/) - Film production platform for story control. `#free`
 *   [Luma AI](https://lumalabs.ai/) - AI-powered 3D capture and video generation from text prompts. `#freemium`
 *   [Luma Dream Machine](https://lumalabs.ai/dream-machine) - Advanced AI video generation with cinematic quality `#freemium`
@@ -1603,6 +1613,7 @@ Use these hashtags in search to filter out the tools
 *   [Rumpelstiltskin Dance AI](https://rumpelstiltskindance.video/) - 1-2 photos to a barn tip-toe dance short; packs from $8.88. `#paid`
 *   [Runway](https://runwayml.com/) - With Runway AI, you have the power to create videos using text prompts in so many incredible ways `#free`
 *   [RefVid](https://refvid.com/) - Generates AI videos from 1–10 reference photos of a character or product, using the photos to help maintain character or product consistency. New accounts get one free 4-second clip, then paid credits or plans. `#paid`
+*   [Screentell](https://screentell.com/) - Browser-based screen recorder and video editor: record screen, camera and audio in the browser, then add focus zoom, 3D motion and annotations on a multi-track timeline. `#freemium` `#video`
 *   [Seedance Now](https://seedancenow.com/) - Multi-model text-to-video and image-to-video studio (Seedance 2.5, Kling 4.0, Wan 3.0), up to 30s at 1080p; independent, not affiliated with ByteDance. `#freemium` `#video`
 *   [SeedanceCheap](https://seedancecheap.com/) - Independent Seedance 2.5 video studio with motion guidance, free prompt planners and Brand Canvas text branding with PNG/ZIP export; generation uses one-time credit packs. `#paid`
 *   [ScaleReach](https://www.scalereach.ai/) - Turns long YouTube and other videos into 9:16 short clips with AI captions and face-tracking crop. `#paid`

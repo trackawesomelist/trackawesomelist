@@ -6,6 +6,28 @@ A collection of Awesome low-code development platform (LCDP).
 
 [ Daily / [Weekly](/content/antdimot/awesome-lowcode/week/README.md) / [Overview](/content/antdimot/awesome-lowcode/readme/README.md) ]
 
+## [Dec 23, 2026](/content/2026/12/23/README.md)
+
+### AI
+
+*   [A7s Builder (⭐831)](https://github.com/A7s-AI/a7s-builder) - Wish-driven, agent-native full-stack AI app builder and SaaS starter for Cloudflare Workers, D1, R2, and Containers (TanStack Start, 3 payment gateways, 8 languages, and built-in A7s Analytics integration). Self-hostable, open source (MIT).
+*   [Blink.new](https://blink.new) - AI app builder that turns prompts into full-stack web apps and native iOS/Android apps, with built-in database, auth, storage and hosting. Free plan available.
+*   [TulipFarm](https://tulipfarm.ai) - Describe business operations in chat and AI agents build and run the data tables, knowledge, and workflows, with approval for the steps you choose. Open source (AGPL-3.0), self-hostable or hosted.
+
+### Automation
+
+*   [Lodol](https://www.lodol.com) - Workflow automation you ask for in Slack, Microsoft Teams or an AI assistant like Claude: it builds the workflow, shows it to you, then runs it on a schedule or when something happens in another app.
+*   [PostWharf](https://postwharf.com) - Social media publishing API: one post to Instagram, TikTok, X, LinkedIn, YouTube, Facebook, Threads, Pinterest, Bluesky and Telegram from a web app, a REST API, a CLI, a hosted MCP server or an n8n community node, with a delivery receipt for each network. Free plan available.
+
+### Online database creator apps
+
+*   [Sajel](https://sajel.om/) - No-code work platform for building boards, records, views, forms, apps and automations, with English and Arabic interfaces.
+*   [Ulabase](https://ulabase.com/) - Managed MongoDB backend with a console for collections and permissions, user sign-up and login, files, and REST, GraphQL and MCP APIs.
+
+### Visual programming
+
+*   [Base Screen (⭐2)](https://github.com/translateServers/base-screen) - Embeddable, cross-framework visualization designer and runtime built on Web Components.
+
 ## [Dec 21, 2026](/content/2026/12/21/README.md)
 
 ### AI
@@ -259,7 +281,7 @@ A collection of Awesome low-code development platform (LCDP).
 
 ### Misc
 
-*   [NoCodeVista](https://nocodevista.com/) - No-code website builder for creating professional websites visually â€” no coding needed.
+*   [NoCodeVista](https://nocodevista.com/) - No-code website builder for creating professional websites visually — no coding needed.
 
 ## [Apr 13, 2026](/content/2026/04/13/README.md)
 

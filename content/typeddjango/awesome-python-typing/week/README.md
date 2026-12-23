@@ -8,6 +8,10 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 
 ## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
 
+### Dynamic type checkers
+
+*   [msgspec (⭐4.2k)](https://github.com/msgspec/msgspec) - Fast serialization and validation library based on Python type hints, with JSON, MessagePack, TOML, and YAML support.
+
 ### Tools / Working with types
 
 *   [crosshair (⭐1.4k)](https://github.com/pschanely/crosshair) - An analysis tool for Python that blurs the line between testing and type systems.

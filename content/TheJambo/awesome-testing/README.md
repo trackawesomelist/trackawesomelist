@@ -12,6 +12,10 @@ A curated list of testing resources
 
 *   [Evalkeeper (⭐2)](https://github.com/seanhudson/evalkeeper) - Open-source TypeScript library that keeps a person-confirmed answer key for each AI feature in your app, compares models on accuracy, must-pass misses, speed and cost, and reruns weekly to catch drift.
 
+### Software / Test Data Management
+
+*   [Mock Jutsu (⭐13)](https://github.com/altansayan/mock-jutsu-api) - Open-source generator of checksum-valid financial and identity test data (IBAN, card numbers, TCKN, ISIN) for Python, Java, REST API, CLI and JMeter.
+
 ## [Dec 22, 2026](/content/2026/12/22/README.md)
 
 ### Software / AI & LLM Testing

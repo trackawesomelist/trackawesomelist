@@ -795,6 +795,7 @@ then it is not supported:
 
 <!--lint enable awesome-list-item-->
 
+*   [vishnupeas/patagonia.nvim (⭐7)](https://github.com/vishnupeas/patagonia.nvim) - ***`[TS][LSP][L/D][Lua]`*** Purple colorscheme with gold accents, with a matching lualine theme.
 *   [pyman666/loong.nvim (⭐21)](https://github.com/pyman666/loong.nvim) - ***`[TS][LSP][L/D][Lua]`*** Traditional Chinese Han-style colorscheme.
 *   [alibi85/blade-runner.nvim (⭐38)](https://github.com/alibi85/blade-runner.nvim) - ***`[TS][LSP][Lua]`*** Neon-noir dark colorscheme with optional selective bloom shaders.
 *   [ello-lithuania/steadfast.nvim (⭐0)](https://github.com/ello-lithuania/steadfast.nvim) - ***`[TS][LSP][Lua]`*** Four light colorschemes with warm paper backgrounds and one accent colour each, with every text colour at WCAG AA contrast.

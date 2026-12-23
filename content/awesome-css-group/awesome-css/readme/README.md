@@ -30,7 +30,7 @@ This document is a curated list of frameworks, style guides, and cool nuggets of
 
 If you're struggling with something CSS-related, look for answers within the following resources:
 
-*   [CSS @ Frontend Dogma](https://frontenddogma.com/topics/css/) - CSS news and news archive.
+*   [CSS @ dxsrc](https://dxsrc.org/topics/css/) - CSS news and news archive.
 *   [CSS - MDN - Mozilla](https://developer.mozilla.org/en-US/docs/Web/CSS)
 *   [Reddit (CSS)](https://www.reddit.com/r/css/)
 *   [StackOverflow (CSS)](https://stackoverflow.com/questions/tagged/css)
@@ -124,6 +124,7 @@ The CSS Working Group creates and defines CSS specifications. These specificatio
 *   [Halfmoon](https://www.gethalfmoon.com/) - A responsive front-end framework with a built-in dark mode.
 *   [Hasser CSS (⭐5)](https://github.com/HeavenMercy/HasserCSS) - A lightweight (12k, not minified) but useful CSS framework with flexible Grid, Hero and more.
 *   [Inuit.css](http://inuitcss.com/) - Powerful, scalable, Sass-based, BEM, OOCSS framework.
+*   [Magic UI (⭐24k)](https://github.com/magicuidesign/magicui) - Animated React components styled with Tailwind CSS.
 *   [Material-components-web (⭐17k)](https://github.com/material-components/material-components-web) - Modular and customizable Material Design UI components for the web.
 *   [Materialize](http://materializecss.com/) - A modern responsive front-end framework based on Material Design.
 *   [Milligram](http://milligram.io) - A minimalist CSS framework.
@@ -235,6 +236,7 @@ View more style guides at [Website Style Guide Resources](http://styleguides.io/
 *   [Classy (⭐23)](https://github.com/inturn/classy)
 *   [Csjs (⭐571)](https://github.com/rtsao/csjs)
 *   [JSS (⭐7k)](https://github.com/cssinjs/jss)
+*   [Panda CSS](https://panda-css.com/) - Build-time CSS-in-JS with type-safe styles and design tokens.
 *   [React-styled (⭐38)](https://github.com/bloodyowl/react-styled)
 *   [React-with-styles (⭐1.7k)](https://github.com/airbnb/react-with-styles)
 *   [Styled-components (⭐41k)](https://github.com/styled-components/styled-components)
@@ -258,10 +260,12 @@ Here is a [CSS in JS techniques comparison (⭐5.5k)](https://github.com/Michele
 
 ## Miscellaneous
 
+*   [AppyGrid Tailwind clamp() Calculator](https://www.appygrid.com/tailwind-clamp-calculator/) - Fluid font sizes and spacing with clamp(), as plain CSS, a CSS variable, a Tailwind class or a Tailwind v4 @theme token, with a warning for size ranges that may hinder 200% zoom.
 *   [Beautiful CSS box-shadow examples](https://getcssscan.com/css-box-shadow-examples) - Curated collection of 93 beautiful CSS box-shadow. Click to copy.
 *   [Can I use](https://caniuse.com/) - Browser support for CSS, HTML5 and other front-end web technologies.
 *   [CodeFronts](https://codefronts.com/) - A free reference of hand-coded, copy-paste CSS components, layouts, and motion effects, each with a live in-browser playground.
 *   [CodePen](https://codepen.io/) - Online HTML/CSS/JS editor with live preview for building and sharing front-end demos.
+*   [CodeShack CSS Clip-Path Generator](https://codeshack.io/css-clip-path-generator/) - Visual clip-path editor for polygon, circle, ellipse, inset, path() and shape() with a live preview.
 
 <!---->
 
@@ -276,11 +280,14 @@ Here is a [CSS in JS techniques comparison (⭐5.5k)](https://github.com/Michele
 *   [Flexbox Patterns](https://flexboxpatterns.com/) by cjcenizal
 *   [GradientArt](https://gra.dient.art/) - An advanced CSS gradient editor with layering, design tools and free cloud storage.
 *   [Live editor for CSS and LESS (⭐318)](https://github.com/webextensions/live-css-editor) - Magic CSS extension for Chrome, Firefox and Edge.
+*   [Loading](https://loading.onemilliontools.com) - Free gallery of loading animations drawn from mathematics, nature, physics and hand-drawn mechanical drawings, with adjustable colours and speed and copyable HTML or React code.
 *   [Norito CSS Tools](https://norito.in/design/) - Free CSS and SVG generators: gradients, box-shadow, border-radius, clamp(), easing curves, filters, tileable patterns, blob shapes, and noise textures. Copy the CSS, nothing uploaded.
+*   [OKLCH Studio](https://oklchstudio.pages.dev/) - Pure-math OKLCH 50-950 perceptual color scale generator, 60/30/10 UI pairings, Display-P3 gamut mapping, and WCAG 2.1 + APCA Lc contrast checker.
 *   [Pacgie Tools](https://www.pacgie.com) - Collection of free CSS generators.
 *   [RevengeCSS (⭐880)](https://github.com/Heydon/REVENGE.CSS) - A CSS bookmarklet that uses selectors to find bad markup, displaying ugly pink error messages in comic sans serif wherever you write bad HTML
 *   [Single Div Project (⭐1.6k)](https://github.com/ManrajGrover/SingleDivProject) - One `<div>`. Many possibilities.
 *   [SwatchAtlas OKLCH & WCAG Tools](https://swatchatlas.com/oklch-converter/) - W3C CSS Color 4 OKLCH converter, 50-950 shade scale generator, and WCAG 2.2 contrast checker.
+*   [WarpImage Liquid Glass Generator](https://warpimage.com/dev/liquid-glass-generator) - Interactive CSS `backdrop-filter` and SVG `feDisplacementMap` liquid glass generator with live refraction controls and copy-paste code.
 *   [Xpath-to-selector (⭐14)](https://github.com/steambap/xpath-to-selector) - Convert xpath to css selector.
 *   [You Might Not Need JS](http://youmightnotneedjs.com/) - CSS alternatives for common JS UI components.
 *   [Your Color Picker](https://yourcolorpicker.com) - Free browser-based tool for picking colors from images, converting between HEX, RGB, and HSL, and checking WCAG contrast ratios, with no uploads and offline support.

@@ -6,6 +6,12 @@
 
 [ [Daily](/content/gofiber/awesome-fiber/README.md) / Weekly / [Overview](/content/gofiber/awesome-fiber/readme/README.md) ]
 
+## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
+
+### 🛠️ Tools / 🌱 Third Party
+
+*   [gofiber/skills (⭐0)](https://github.com/gofiber/skills) - Official agent skills that help coding agents write Fiber v3 code.
+
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
 ### ⚙️ Middlewares / 🧬 Core
@@ -73,7 +79,7 @@
 
 ### 📁 Recipes / 🌱 Third Party
 
-*   [kubestellar/console (⭐156)](https://github.com/kubestellar/console) - AI-powered multi-cluster Kubernetes dashboard built on Fiber, with real-time observability and CNCF integrations.
+*   [kubestellar/console (⭐160)](https://github.com/kubestellar/console) - AI-powered multi-cluster Kubernetes dashboard built on Fiber, with real-time observability and CNCF integrations.
 
 ## [Apr 06 - Apr 12, 2026](/content/2026/14/README.md)
 

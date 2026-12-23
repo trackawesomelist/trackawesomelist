@@ -8,9 +8,17 @@ A curated list of awesome things related to Ruby on Rails
 
 ## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
 
+### External Resources / Other external resources
+
+*   [Rails Support Dates](https://versiondude.net/support/rails) - Which Rails versions still get security fixes, with end-of-life dates and the latest patch release.
+
 ### Jobs / Other external resources
 
 *   [rails jobs on jobseveryhour.com](https://jobseveryhour.com/roles/ruby-developer/)
+
+### Open Source Rails Apps / Other external resources
+
+*   [monitormamdani (⭐1)](https://github.com/NicolasMauro/monitormamdani) - A tracker for a mayor's campaign promises, with dated evidence and sources (using Rails 8.1). - [:earth\_africa:](https://monitormamdani.com)
 
 ### Gems / Other external resources
 

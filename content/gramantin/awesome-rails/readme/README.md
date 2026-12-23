@@ -89,6 +89,7 @@ A curated list of awesome things related to Ruby on Rails
 *   [Learn Ruby on Rails (thoughtbot)](https://thoughtbot.com/upcase/rails)
 *   [Ruby on Windows Guides](http://rubyonwindowsguides.github.io)
 *   [RailsNotes Blog](https://railsnotes.xyz) — The Ruby on Rails guides you wished you had!
+*   [Rails Support Dates](https://versiondude.net/support/rails) - Which Rails versions still get security fixes, with end-of-life dates and the latest patch release.
 
 [Back to top][link_toc]
 
@@ -323,6 +324,7 @@ A curated list of awesome things related to Ruby on Rails
 *   [loomio (⭐2.6k)](https://github.com/loomio/loomio) - A collaborative decision-making app (using Rails 6.1). - [:earth\_africa:](https://www.loomio.com/)
 *   [mastodon (⭐51k)](https://github.com/mastodon/mastodon) - A microblogging app (using Rails 6.1). - [:earth\_africa:](https://mastodon.social/about)
 *   [maybe (⭐54k)](https://github.com/maybe-finance/maybe) - The personal finance app for everyone (using Rails 7.2.2).
+*   [monitormamdani (⭐1)](https://github.com/NicolasMauro/monitormamdani) - A tracker for a mayor's campaign promises, with dated evidence and sources (using Rails 8.1). - [:earth\_africa:](https://monitormamdani.com)
 *   [multiwoven](https://github.com/Multiwoven/multiwoven)- The open-source reverse ETL, data activation platform for modern data teams. (using Rails 7.1.1) - [🌍](https://www.multiwoven.com/)
 *   [obl.ong (⭐24)](https://github.com/obl-ong/admin) - A multi-tenant subdomain control panel (using Rails 7.1)
 *   [obtvse2 (⭐255)](https://github.com/natew/obtvse2) - A blogging app (using Rails 4.0).

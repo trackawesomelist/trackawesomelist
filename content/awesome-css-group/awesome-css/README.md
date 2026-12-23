@@ -6,11 +6,29 @@
 
 [ Daily / [Weekly](/content/awesome-css-group/awesome-css/week/README.md) / [Overview](/content/awesome-css-group/awesome-css/readme/README.md) ]
 
-## [Dec 11, 2026](/content/2026/12/11/README.md)
+## [Dec 23, 2026](/content/2026/12/23/README.md)
 
 ### Introduction / Complementary Resources
 
-*   [CSS @ Frontend Dogma](https://frontenddogma.com/topics/css/) - CSS news and news archive.
+*   [CSS @ dxsrc](https://dxsrc.org/topics/css/) - CSS news and news archive.
+
+### Frameworks :art: / Editor's Draft :black_nib:
+
+*   [Magic UI (⭐24k)](https://github.com/magicuidesign/magicui) - Animated React components styled with Tailwind CSS.
+
+### CSS in JS / Editor's Draft :black_nib:
+
+*   [Panda CSS](https://panda-css.com/) - Build-time CSS-in-JS with type-safe styles and design tokens.
+
+### Miscellaneous / Editor's Draft :black_nib:
+
+*   [AppyGrid Tailwind clamp() Calculator](https://www.appygrid.com/tailwind-clamp-calculator/) - Fluid font sizes and spacing with clamp(), as plain CSS, a CSS variable, a Tailwind class or a Tailwind v4 @theme token, with a warning for size ranges that may hinder 200% zoom.
+*   [CodeShack CSS Clip-Path Generator](https://codeshack.io/css-clip-path-generator/) - Visual clip-path editor for polygon, circle, ellipse, inset, path() and shape() with a live preview.
+*   [Loading](https://loading.onemilliontools.com) - Free gallery of loading animations drawn from mathematics, nature, physics and hand-drawn mechanical drawings, with adjustable colours and speed and copyable HTML or React code.
+*   [OKLCH Studio](https://oklchstudio.pages.dev/) - Pure-math OKLCH 50-950 perceptual color scale generator, 60/30/10 UI pairings, Display-P3 gamut mapping, and WCAG 2.1 + APCA Lc contrast checker.
+*   [WarpImage Liquid Glass Generator](https://warpimage.com/dev/liquid-glass-generator) - Interactive CSS `backdrop-filter` and SVG `feDisplacementMap` liquid glass generator with live refraction controls and copy-paste code.
+
+## [Dec 11, 2026](/content/2026/12/11/README.md)
 
 ### Parsers :mag: / Editor's Draft :black_nib:
 
