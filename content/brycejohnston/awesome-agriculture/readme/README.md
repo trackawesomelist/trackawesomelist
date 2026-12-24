@@ -2,7 +2,7 @@
 
 Open source technology for agriculture, farming, and gardening
 
-[🏠 Home](/README.md) · [🔥 Feed](https://www.trackawesomelist.com/brycejohnston/awesome-agriculture/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 brycejohnston/awesome-agriculture](https://github.com/brycejohnston/awesome-agriculture) · ⭐ 1.9K · 🏷️ Miscellaneous
+[🏠 Home](/README.md) · [🔥 Feed](https://www.trackawesomelist.com/brycejohnston/awesome-agriculture/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 brycejohnston/awesome-agriculture](https://github.com/growingdatafoundation/awesome-agriculture) · ⭐ 1.9K · 🏷️ Miscellaneous
 
 [ [Daily](/content/brycejohnston/awesome-agriculture/README.md) / [Weekly](/content/brycejohnston/awesome-agriculture/week/README.md) / Overview ]
 
@@ -47,11 +47,11 @@ Contributions welcome! Please follow the [contributing guidelines (⭐1.9k)](htt
 *   [FarmBot](https://github.com/farmbot) - Open source precision gardening project.
 *   [FarmBot-ROS](https://github.com/farmbot-ros/) - Open source farming robot.
 *   [Feldfreund Dev Kit (⭐11)](https://github.com/zauberzeug/feldfreund_devkit) - Open source development platform for autonomous outdoor robotics and agricultural weeding.
-*   [Field Mission Planner (⭐7)](https://github.com/tecelskyyivan-alt/ardu-field-planner) - Open-source spraying route planner for ArduPilot drones (coverage routes around obstacles, MAVLink upload, offline).
-*   [Fields2Cover (⭐942)](https://github.com/Fields2Cover/Fields2Cover) - Robust and efficient coverage paths for autonomous agricultural vehicles.
+*   [Field Mission Planner (⭐9)](https://github.com/tecelskyyivan-alt/ardu-field-planner) - Open-source spraying route planner for ArduPilot drones (coverage routes around obstacles, MAVLink upload, offline).
+*   [Fields2Cover (⭐951)](https://github.com/Fields2Cover/Fields2Cover) - Robust and efficient coverage paths for autonomous agricultural vehicles.
 *   [Romi project](https://media.romi-project.eu/documents/index.html) - Europe-funded research project
 *   [ROS Agriculture](https://rosagriculture.org/) - Open Source community focusing on using Robot Operating System to empower farmers with robotics tools.
-*   [Sowbot (⭐107)](https://github.com/Agroecology-Lab/Sowbot) - Open-hardware seeding and weeding robot for smallholder agroecological farms, with a ROS 2 stack.
+*   [Sowbot (⭐109)](https://github.com/Agroecology-Lab/Sowbot) - Open-hardware seeding and weeding robot for smallholder agroecological farms, with a ROS 2 stack.
 *   [Weedinator](https://hackaday.io/project/53896-weedinator-2019) - Line following weeding robot
 
 ## Calculators
@@ -59,9 +59,9 @@ Contributions welcome! Please follow the [contributing guidelines (⭐1.9k)](htt
 *   [CoverCalc Pro Landscape Quantity Kit (⭐0)](https://github.com/LydiaTools/covercalcpro-landscape-quantity-kit) - MIT-licensed offline browser checker for landscape volumes and whole-bag counts.
 *   [Direct Beef Tools (⭐0)](https://github.com/cmhenry79/direct-beef-tools) - Browser-only worksheet for comparing another-sale net value with direct-to-customer beef break-even and target prices.
 *   [farm-calculators (⭐24)](https://github.com/brycejohnston/farm-calculators) - WordPress plugin for calculating various farming and crop related information.
-*   [flower-farm-math (⭐0)](https://github.com/SaschaHeyer/flower-farm-math) - Zero-dependency JavaScript library for flower farm and farmer-florist math: wedding stem counts, costs-up CSA bouquet pricing, and a bloom-to-sales weekly reconciliation of stems cut vs. promised by variety.
+*   [flower-farm-math (⭐1)](https://github.com/SaschaHeyer/flower-farm-math) - Zero-dependency JavaScript library for flower farm and farmer-florist math: wedding stem counts, costs-up CSA bouquet pricing, and a bloom-to-sales weekly reconciliation of stems cut vs. promised by variety.
 *   [lagarlab-wine-calculators (⭐0)](https://github.com/sebas2036/lagarlab-wine-calculators) - MIT-licensed, zero-dependency JavaScript library for winemaking calculations: molecular SO₂ and metabisulfite dose from pH, Brix to specific gravity conversion, and wine alcohol (ABV).
-*   [mycro-grow (⭐0)](https://github.com/SaschaHeyer/mycro-grow) - JavaScript library and CLI for gourmet mushroom cultivation math: substrate hydration, spawn ratio, biological-efficiency yield, and batch economics.
+*   [mycro-grow (⭐1)](https://github.com/SaschaHeyer/mycro-grow) - JavaScript library and CLI for gourmet mushroom cultivation math: substrate hydration, spawn ratio, biological-efficiency yield, and batch economics.
 *   [yard-material-coverage-data (⭐1)](https://github.com/demi-valerith/yard-material-coverage-data) - Open landscape material coverage, density, and bag conversion data with a reusable calculator component.
 
 ## Climate, Environment and Weather
@@ -71,24 +71,24 @@ Contributions welcome! Please follow the [contributing guidelines (⭐1.9k)](htt
 *   [frostline (⭐165)](https://github.com/waldoj/frostline) - A dataset, API, and python parser for USDA plant hardiness zones.
 *   [GSODR (⭐98)](https://github.com/ropensci/GSODR) - Global summary daily weather data in R.
 *   [iem (⭐197)](https://github.com/akrherz/iem) - Code that makes the Iowa Environmental Mesonet run.
-*   [MAgPIE (⭐147)](https://github.com/magpiemodel/magpie) - Global land-use allocation model linking agricultural production, land use and environmental impacts.
+*   [MAgPIE (⭐149)](https://github.com/magpiemodel/magpie) - Global land-use allocation model linking agricultural production, land use and environmental impacts.
 *   [PyETo (⭐178)](https://github.com/woodcrafty/PyETo) - Python package for calculating reference/potential evapotranspiration (ETo).
-*   [pyTSEB (⭐172)](https://github.com/hectornieto/pyTSEB) - A python two source energy balance model for estimation of evapotranspiration with remote sensing data.
-*   [soilDB (⭐103)](https://github.com/ncss-tech/soilDB) - R library for simplified access to NCSS soil databases.
+*   [pyTSEB (⭐173)](https://github.com/hectornieto/pyTSEB) - A python two source energy balance model for estimation of evapotranspiration with remote sensing data.
+*   [soilDB (⭐102)](https://github.com/ncss-tech/soilDB) - R library for simplified access to NCSS soil databases.
 *   [SoilHive Core (⭐10)](https://github.com/varda-ag/soilhive-core) - Federated platform for discovering, harmonising and sharing soil datasets across institutions.
 
 ## Crop Modeling, Phenotyping, and Pathology
 
 *   [apsimNGpy (⭐38)](https://github.com/MAGALA-RICHARD/apsimNGpy) - Python interface for running and analysing APSIM Next Generation simulations.
-*   [Contour Alley Designer (⭐1)](https://github.com/viridisconservation/contour-alley-designer) - Field-scale agroforestry design model (contour alley cropping, shelterbelts, silvopasture) that simulates 40 years on real terrain and soils. Research software in development.
+*   [Contour Alley Designer (⭐2)](https://github.com/viridisconservation/contour-alley-designer) - Field-scale agroforestry design model (contour alley cropping, shelterbelts, silvopasture) that simulates 40 years on real terrain and soils. Research software in development.
 *   [CroptimizR (⭐32)](https://github.com/SticsRPacks/CroptimizR) - R package for parameter estimation and uncertainty analysis of crop models.
-*   [DSSAT (⭐239)](https://github.com/DSSAT/dssat-csm-os) - Decision Support System for Agrotechnology Transfer cropping system model.
+*   [DSSAT (⭐241)](https://github.com/DSSAT/dssat-csm-os) - Decision Support System for Agrotechnology Transfer cropping system model.
 *   [Epicrop.jl](https://codeberg.org/adamhsparks/Epicrop.jl) - Crop disease epidemic simulation using a compartmental (HLIP) model, in Julia.
 *   [Field Book (⭐87)](https://github.com/PhenoApps/Field-Book) - Open-source Android app for collecting phenotypic data in field research plots.
 *   [FielDHub (⭐60)](https://github.com/DidierMurilloF/FielDHub) - R/Shiny app for designing agricultural field experiments.
 *   [Open Plant Pathology](https://openplantpathology.netlify.app/) - A community that values open data and computational tools for advancing epidemiology and pathogen population biology and ecology.
 *   [Phenomenal (⭐45)](https://github.com/openalea/phenomenal) - 3D plant phenotyping and organ segmentation from multi-view images.
-*   [PlantGL (⭐81)](https://github.com/openalea/plantgl) - Geometric library for modelling and visualising plant architecture.
+*   [PlantGL (⭐80)](https://github.com/openalea/plantgl) - Geometric library for modelling and visualising plant architecture.
 
 ## Datasets
 
@@ -132,13 +132,13 @@ Country and location-specific reference data for markets, land records, and grow
 ## Data Standardization, Interoperability and APIs
 
 *   [AgGateway’s ADAPT Toolkit](https://adaptframework.org) - Open Source project providing tools to simplify communication between growers, their machines, and their partners.
-*   [Agro GPS MCP (⭐1)](https://github.com/TheHiddenPandaDev/agro_gps_mcp) - MCP server exposing the official plant protection product registers of 30 European countries (authorisation status, active substances, authorised uses per crop) to AI assistants; free, no key.
+*   [Agro GPS MCP (⭐2)](https://github.com/TheHiddenPandaDev/agro_gps_mcp) - MCP server exposing the official plant protection product registers of 30 European countries (authorisation status, active substances, authorised uses per crop) to AI assistants; free, no key.
 *   [Agstack](https://github.com/agstack) - Open-Source Digital Infrastructure for the Agriculture Ecosystem.
 *   [API-Code-Samples (⭐10)](https://github.com/aWhereAPI/API-Code-Samples) - Contains aWhere's API platform code samples.
 *   [Botanica (⭐21)](https://github.com/Michael-A-Kuykendall/botanica) - Production-ready Rust crate for professional botanical data management with taxonomic hierarchy, cultivation tracking, and Darwin Core compliance.
 *   [ClearAg API Examples (⭐2)](https://github.com/DTNClearAg/clearag_api_examples) - A collection of code examples using the ClearAg APIs.
 *   [Fiware AgriFood](https://www.fiware.org/community/smart-agrifood/) - Open Source data standards and IoT framework that help connect farm systems and enable practical smart farming and agrifood solutions—part of the larger Fiware.org project.
-*   [FoodOn (⭐255)](https://github.com/FoodOntology/foodon) - Open ontology for food, food sources and food processing.
+*   [FoodOn (⭐259)](https://github.com/FoodOntology/foodon) - Open ontology for food, food sources and food processing.
 *   [ISO-15143-3-API-OAuth2-CSharp-Example (⭐0)](https://github.com/JohnDeere/ISO-15143-3-API-OAuth2-CSharp-Example) - C# example for the John Deere ISO 15143-3 machine data API.
 *   [Open Ag Data Alliance](https://github.com/oada) - OADA is an open project designed to bring interoperability, security, and privacy to agricultural data.
 *   [Open Agri Common Semantic Model (OCSM) (⭐8)](https://github.com/agstack/OpenAgri-OCSM) - Ontology reusing existing standards to support semantic interoperability across smart farming solutions.
@@ -147,10 +147,10 @@ Country and location-specific reference data for markets, land records, and grow
 *   [OperationsCenterAPI-OAuth2-Java-Example (⭐3)](https://github.com/JohnDeere/OperationsCenterAPI-OAuth2-Java-Example) - Java example for the John Deere Operations Center API.
 *   [OperationsCenterAPI-OAuth2-NodeJS-Example (⭐3)](https://github.com/JohnDeere/OperationsCenterAPI-OAuth2-NodeJS-Example) - Node.js example for the John Deere Operations Center API.
 *   [OperationsCenterAPI-OAuth2-Python-Example (⭐22)](https://github.com/JohnDeere/OperationsCenterAPI-OAuth2-Python-Example) - Python example for the John Deere Operations Center API.
-*   [SampleData (⭐40)](https://github.com/JohnDeere/SampleData) - Sample datacards, shapefiles, and other files you can use for testing.
+*   [SampleData (⭐41)](https://github.com/JohnDeere/SampleData) - Sample datacards, shapefiles, and other files you can use for testing.
 *   [SencropAPI-JavaScript-Client (⭐3)](https://github.com/sencrop/sencrop-js-api-client) - Sencrop API Javascript client implementation. Read and manage Sencrop weather stations.
 *   [Tilth](https://www.tilth.uk/data) - Free daily UK fertiliser price index API for nine grades, CC BY 4.0 licensed.
-*   [Trefle (⭐590)](https://github.com/treflehq/trefle-api) - Open source botanical REST API for querying plant species, taxonomy, and growing information.
+*   [Trefle (⭐592)](https://github.com/treflehq/trefle-api) - Open source botanical REST API for querying plant species, taxonomy, and growing information.
 
 ## Farm Management Systems and Record Keeping
 
@@ -161,10 +161,10 @@ Country and location-specific reference data for markets, land records, and grow
 *   [GrowerHub (⭐7)](https://github.com/aspinozaxxx-lab/growerhub) - Greenhouse and small-farm management with Zigbee2MQTT monitoring, plant and watering journals, and lighting and irrigation automation.
 *   [GrowGood](https://gitlab.com/growgood) - GrowGood is an open-source farm management platform using open standards like ValueFlows and JSON-LD to help track and share interoperable data across agricultural operations and marketplaces.
 *   [HortusFox (⭐1.7k)](https://github.com/danielbrendel/hortusfox-web) - Self-hosted collaborative plant management system with plant records, care tasks, inventory, photos, and a calendar.
-*   [LiteFarm (⭐257)](https://github.com/LiteFarmOrg/LiteFarm) - LiteFarm is the world’s first community-led, not-for-profit, Farm management system
+*   [LiteFarm (⭐260)](https://github.com/LiteFarmOrg/LiteFarm) - LiteFarm is the world’s first community-led, not-for-profit, Farm management system
 *   [Plant-it (⭐1.4k)](https://github.com/MDeLuise/plant-it) - Android gardening companion for logging plant care, keeping photos, and setting reminders.
 *   [Soil Mate (⭐28)](https://github.com/Open-Source-Agriculture/soil_logr) - Helper app designed to assist the collection of soil data.
-*   [Tania (⭐828)](https://github.com/usetania/tania-core) - Free and open source farming management system for everyone built with Go and Vue.js.
+*   [Tania (⭐829)](https://github.com/usetania/tania-core) - Free and open source farming management system for everyone built with Go and Vue.js.
 
 ## Geospatial and GIS
 
@@ -184,33 +184,34 @@ Country and location-specific reference data for markets, land records, and grow
 
 ## IoT, Hardware
 
-*   [AgOpenGPS (⭐997)](https://github.com/AgOpenGPS-Official/AgOpenGPS) - Ag precision mapping and section control software.
+*   [AgOpenGPS (⭐1k)](https://github.com/AgOpenGPS-Official/AgOpenGPS) - Ag precision mapping and section control software.
 *   [Farm Hack](https://farmhack.org/tools) - Worldwide community of farmers that build and modify our own tools.
-*   [Farm-Data-Relay-System (⭐635)](https://github.com/timmbogner/Farm-Data-Relay-System) - System using ESP-NOW, LoRa, and other protocols to transport sensor data in remote areas without relying on WiFi.
+*   [Farm-Data-Relay-System (⭐639)](https://github.com/timmbogner/Farm-Data-Relay-System) - System using ESP-NOW, LoRa, and other protocols to transport sensor data in remote areas without relying on WiFi.
+*   [insect-monitor (⭐3)](https://github.com/Duron204/insect-monitor) - Early-stage pest monitoring system for Raspberry Pi 5 with local YOLO11 detection, alerts, statistics and reports. The web interface is in Chinese only; the model weights are AGPL-3.0.
 *   [Mycodo (⭐3.3k)](https://github.com/kizniche/Mycodo) - Environmental monitoring and regulation for mushrooms, hydroponics and greenhouses.
 *   [Open Agriculture Foundation](https://github.com/OpenAgricultureFoundation) -  Open Source ecosystem of technologies that enable and promote transparency, networked experimentation, education, and hyper-local production.
 *   [Open hydroponics](https://openhydroponics.com/) - Fully Automated Hydroponic OS
 *   [OpenMinder (⭐47)](https://github.com/autogrow/openminder) - Open Source Rootzone Monitoring, API and open source hat for the RaspberryPi.
-*   [OpenSprinkler (⭐575)](https://github.com/OpenSprinkler/OpenSprinkler-Firmware) - Firmware for the open irrigation controller.
-*   [OpenWeedLocator (⭐513)](https://github.com/geezacoleman/OpenWeedLocator) - Open Source, low-cost, image-based weed detection device for in-crop and fallow scenarios.
+*   [OpenSprinkler (⭐574)](https://github.com/OpenSprinkler/OpenSprinkler-Firmware) - Firmware for the open irrigation controller.
+*   [OpenWeedLocator (⭐515)](https://github.com/geezacoleman/OpenWeedLocator) - Open Source, low-cost, image-based weed detection device for in-crop and fallow scenarios.
 *   [Simplesteer (⭐5)](https://github.com/matmis/simplesteer) - RTK GPS tractor autosteer system with a web interface that you can control with a smartphone and can run on a Raspberry Pi.
 *   [Smart Farming Thingsboard (⭐7)](https://github.com/arifulmrislam/Smart-farming-dashboard-with-ThingsBoard) - a demo smart farming project using ThingsBoard to collect sensor data and display it on real-time agricultural dashboards.
-*   [Smart Irrigation (⭐575)](https://github.com/altmenorg/HAsmartirrigation) - Home Assistant integration that schedules irrigation from evapotranspiration.
+*   [Smart Irrigation (⭐580)](https://github.com/altmenorg/HAsmartirrigation) - Home Assistant integration that schedules irrigation from evapotranspiration.
 
 ## Knowledgebases and Learning Resources
 
-*   [Harvest Helper (⭐89)](https://github.com/damwhit/harvest_helper) -  Provides growing, harvesting and recipe information for the 45 plants in the database as well as a JSON API.
+*   [Harvest Helper (⭐90)](https://github.com/damwhit/harvest_helper) -  Provides growing, harvesting and recipe information for the 45 plants in the database as well as a JSON API.
 *   [OpenFarm (⭐1.7k)](https://github.com/openfarmcc/OpenFarm) - A free and open database for farming and gardening knowledge built with Ruby on Rails.
 
 ## Machine Learning and AI
 
-*   [AgML (⭐357)](https://github.com/Project-AgML/AgML) - Centralized framework for agricultural machine learning.
-*   [agridat (⭐153)](https://github.com/kwstat/agridat) - R package providing an extensive collection of datasets from agricultural experiments.
+*   [AgML (⭐358)](https://github.com/Project-AgML/AgML) - Centralized framework for agricultural machine learning.
+*   [agridat (⭐154)](https://github.com/kwstat/agridat) - R package providing an extensive collection of datasets from agricultural experiments.
 *   [Crop Yield Prediction (⭐422)](https://github.com/JiaxuanYou/crop_yield_prediction) - Deep gaussian process for crop yield prediction based on remote sensing data.
 *   [Deep Learning for Biologists with Keras (⭐109)](https://github.com/totti0223/deep_learning_for_biologists_with_keras) - Tutorials for deep learning based analysis (mainly) on biological relavent themes.
-*   [FarmVibes.AI (⭐917)](https://github.com/microsoft/farmvibes-ai) - Multi-Modal GeoSpatial ML Models for Agriculture and Sustainability.
+*   [FarmVibes.AI (⭐925)](https://github.com/microsoft/farmvibes-ai) - Multi-Modal GeoSpatial ML Models for Agriculture and Sustainability.
 *   [HealthyCropping (⭐6)](https://github.com/keylorpineda/healthycropping) - Android crop disease diagnosis application in development, using on-device computer vision for offline use.
-*   [PlantCV (⭐846)](https://github.com/danforthcenter/plantcv) - Plant phenotyping software using computer vision.
+*   [PlantCV (⭐854)](https://github.com/danforthcenter/plantcv) - Plant phenotyping software using computer vision.
 
 ## Markets and Food Systems
 
@@ -228,10 +229,10 @@ Software for moving food beyond the farm gate: farmer marketplaces, food co-ops,
 
 ## Remote Sensing and Imagery
 
-*   [Awesome Sentinel (⭐587)](https://github.com/kr-stn/awesome-sentinel) - A curated list of awesome tools, tutorials and APIs related to data from the Copernicus Sentinel Satellites.
+*   [Awesome Sentinel (⭐588)](https://github.com/kr-stn/awesome-sentinel) - A curated list of awesome tools, tutorials and APIs related to data from the Copernicus Sentinel Satellites.
 *   [Awesome Vegetation Index (⭐85)](https://github.com/px39n/Awesome-Vegetation-Index) - List of reference, applications of common Vegetation Indices for Multi-spectral, hyper-spectral and UAV images.
 *   [OpenDroneMap (⭐6.7k)](https://github.com/OpenDroneMap/ODM) - Drone image processing into orthomosaics, elevation models and plant health maps.
-*   [Raster Vision (⭐2.2k)](https://github.com/azavea/raster-vision) - Deep learning for aerial/satellite imagery.
+*   [Raster Vision (⭐2.3k)](https://github.com/azavea/raster-vision) - Deep learning for aerial/satellite imagery.
 *   [Sen2Agri (⭐133)](https://github.com/Sen2Agri/Sen2Agri-System) - Software system processing high resolution satellite images for agricultural purposes.
 *   [sentinel-crop-pipeline (⭐5)](https://github.com/muend/sentinel-crop-pipeline) - Reproducible Sentinel-2 L2A data preparation for crop-classification models: scene discovery, cloud masking, patches, spatially blocked splits and label masks, with an optional Gemini or Claude scene filter.
 *   [WebODM (⭐4.3k)](https://github.com/WebODM/WebODM) - Web interface for processing and sharing OpenDroneMap drone surveys.
