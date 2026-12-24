@@ -2,7 +2,7 @@
 
 The definitive list that answers "I want to do X in Python, which tool should I use?"
 
-[🏠 Home](/README.md) · [🔥 Feed](https://www.trackawesomelist.com/vinta/awesome-python/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 vinta/awesome-python](https://github.com/vinta/awesome-python) · ⭐ 339K · 🏷️ Programming Languages
+[🏠 Home](/README.md) · [🔥 Feed](https://www.trackawesomelist.com/vinta/awesome-python/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 vinta/awesome-python](https://github.com/vinta/awesome-python) · ⭐ 342K · 🏷️ Programming Languages
 
 [ [Daily](/content/vinta/awesome-python/README.md) / [Weekly](/content/vinta/awesome-python/week/README.md) / Overview ]
 
@@ -148,9 +148,9 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 *Libraries for building AI applications, LLM integrations, and autonomous agents.*
 
 *   Agent Skills
-    *   [django-ai-plugins (⭐182)](https://github.com/vintasoftware/django-ai-plugins) - Django backend agent skills for Django, DRF, Celery, and Django-specific code review.
+    *   [django-ai-plugins (⭐189)](https://github.com/vintasoftware/django-ai-plugins) - Django backend agent skills for Django, DRF, Celery, and Django-specific code review.
     *   [scientific-agent-skills (⭐61k)](https://github.com/K-Dense-AI/scientific-agent-skills) - Agent skills for scientific research and analysis with Python libraries like scikit-learn, polars, and biopython.
-    *   [sentry-skills (⭐1.2k)](https://github.com/getsentry/skills) - Agent skills the Sentry team uses for code review, pull requests, and Django reviews.
+    *   [sentry-skills (⭐1.3k)](https://github.com/getsentry/skills) - Agent skills the Sentry team uses for code review, pull requests, and Django reviews.
     *   [trailofbits-skills (⭐9.1k)](https://github.com/trailofbits/skills) - Security skills for vulnerability detection, auditing, and testing.
     *   [hal-9000 (⭐145)](https://github.com/vinta/hal-9000) - Agent skills, plugins, and Claude Code/Codex setup sharpened by daily use.
 *   Orchestration
@@ -159,8 +159,8 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
     *   [pydantic-ai (⭐22k)](https://github.com/pydantic/pydantic-ai) - A Python agent framework for building generative AI applications with structured schemas.
     *   [crewai (⭐62k)](https://github.com/crewAIInc/crewAI) - A framework for orchestrating role-playing autonomous AI agents for collaborative task solving.
 *   Vendor Agent SDKs
-    *   [claude-agent-sdk (⭐8.8k)](https://github.com/anthropics/claude-agent-sdk-python) - Anthropic's Python SDK for building AI agents on Claude Code's harness — custom tools, in-process MCP servers, hooks.
-    *   [openai-agents (⭐31k)](https://github.com/openai/openai-agents-python) - OpenAI's framework for building and managing AI agents.
+    *   [claude-agent-sdk (⭐8.9k)](https://github.com/anthropics/claude-agent-sdk-python) - Anthropic's Python SDK for building AI agents on Claude Code's harness — custom tools, in-process MCP servers, hooks.
+    *   [openai-agents (⭐32k)](https://github.com/openai/openai-agents-python) - OpenAI's framework for building and managing AI agents.
     *   [google-adk (⭐23k)](https://github.com/google/adk-python) - Google's code-first toolkit for building, evaluating, and deploying AI agents.
 *   Model Context Protocol
     *   [mcp (⭐25k)](https://github.com/modelcontextprotocol/python-sdk) - The official Python SDK for building Model Context Protocol servers and clients.
@@ -169,14 +169,14 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
     *   [pydantic-monty (⭐9.4k)](https://github.com/pydantic/monty) - A secure Python sandbox written in Rust for running AI-written code.
 *   Personal Assistants
     *   [hermes-agent (⭐274k)](https://github.com/NousResearch/hermes-agent) - An adaptive personal AI assistant that grows with you.
-    *   [AstrBot (⭐48k)](https://github.com/AstrBotDevs/AstrBot) - A multi-platform AI assistant that connects LLMs to chat apps like Telegram, Slack, and QQ, extensible with Python plugins.
+    *   [AstrBot (⭐49k)](https://github.com/AstrBotDevs/AstrBot) - A multi-platform AI assistant that connects LLMs to chat apps like Telegram, Slack, and QQ, extensible with Python plugins.
 *   Prompt Optimization
     *   [dspy (⭐40k)](https://github.com/stanfordnlp/dspy) - A framework for programming, not prompting, language models.
 *   Data Layer
     *   [instructor (⭐14k)](https://github.com/567-labs/instructor) - A library for extracting structured data from LLMs, powered by Pydantic.
     *   [llama-index (⭐53k)](https://github.com/run-llama/llama_index) - A toolkit for building RAG pipelines and agents over your data.
     *   [mem0 (⭐71k)](https://github.com/mem0ai/mem0) - An intelligent memory layer for AI agents enabling personalized interactions.
-    *   [openviking (⭐43k)](https://github.com/volcengine/OpenViking) - A context database for AI agents that unifies memory, resources, and skills.
+    *   [openviking (⭐44k)](https://github.com/volcengine/OpenViking) - A context database for AI agents that unifies memory, resources, and skills.
     *   [semantica (⭐15k)](https://github.com/semantica-agi/semantica) - A graph-native context and knowledge layer for AI agents with reasoning, provenance, and governance.
 *   Pre-trained Models
     *   [transformers (⭐170k)](https://github.com/huggingface/transformers) - The model-definition framework for pretrained models in text, computer vision, audio, video, and multimodal tasks, for inference and training.
@@ -184,9 +184,9 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 *   Local LLM Inference
     *   [ollama (⭐11k)](https://github.com/ollama/ollama-python) - Python client for Ollama, which downloads and runs open-weight LLMs locally.
     *   [llama-cpp-python (⭐11k)](https://github.com/abetlen/llama-cpp-python) - Python bindings for llama.cpp, for running GGUF models locally.
-    *   [mlx-lm (⭐7.9k)](https://github.com/ml-explore/mlx-lm) - Run and fine-tune large language models on Apple Silicon with MLX.
+    *   [mlx-lm (⭐8.1k)](https://github.com/ml-explore/mlx-lm) - Run and fine-tune large language models on Apple Silicon with MLX.
 *   LLM Serving
-    *   [vllm (⭐99k)](https://github.com/vllm-project/vllm) - A high-throughput and memory-efficient inference and serving engine for LLMs.
+    *   [vllm (⭐100k)](https://github.com/vllm-project/vllm) - A high-throughput and memory-efficient inference and serving engine for LLMs.
     *   [sglang (⭐40k)](https://github.com/sgl-project/sglang) - A high-performance serving framework for large language models and multimodal models.
     *   [deepinfer (⭐28k)](https://github.com/deepseek-ai/DeepInfer) - DeepSeek's production inference engine for DeepSeek models, with MoE expert parallelism.
 *   Image and Video Generation
@@ -194,7 +194,7 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 *   Fine-tuning
     *   [peft (⭐22k)](https://github.com/huggingface/peft) - A library for parameter-efficient fine-tuning of large pretrained models.
     *   [trl (⭐20k)](https://github.com/huggingface/trl) - A library for post-training transformer language models with SFT, DPO, GRPO, and other trainers.
-    *   [unsloth (⭐83k)](https://github.com/unslothai/unsloth) - Faster, lower-memory LLM fine-tuning, as a Python library or a desktop app.
+    *   [unsloth (⭐85k)](https://github.com/unslothai/unsloth) - Faster, lower-memory LLM fine-tuning, as a Python library or a desktop app.
     *   [axolotl (⭐13k)](https://github.com/axolotl-ai-cloud/axolotl) - A framework for fine-tuning and post-training large language models.
 *   Speech
     *   [faster-whisper (⭐28k)](https://github.com/SYSTRAN/faster-whisper) - A Whisper reimplementation on CTranslate2, up to 4 times faster than openai-whisper with less memory.
@@ -227,12 +227,12 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 *   Gradient Boosting
     *   [xgboost (⭐29k)](https://github.com/dmlc/xgboost) - A scalable, portable, and distributed gradient boosting library.
     *   [lightgbm (⭐19k)](https://github.com/lightgbm-org/LightGBM) - A fast, distributed, high-performance gradient boosting framework.
-    *   [catboost (⭐9.2k)](https://github.com/catboost/catboost) - A fast, scalable, high-performance gradient boosting on decision trees library.
+    *   [catboost (⭐9.3k)](https://github.com/catboost/catboost) - A fast, scalable, high-performance gradient boosting on decision trees library.
 *   Time Series Forecasting
     *   [prophet (⭐21k)](https://github.com/meta/prophet) - A tool for producing forecasts for time series with multiple seasonality and trend changes.
     *   [statsforecast (⭐5k)](https://github.com/Nixtla/statsforecast) - Fast statistical forecasting models such as ARIMA, ETS, and Theta.
     *   [sktime (⭐10k)](https://github.com/sktime/sktime) - A unified scikit-learn-style framework for forecasting and other time-series learning tasks.
-    *   [timesfm (⭐36k)](https://github.com/google-research/timesfm) - A pretrained foundation model from Google Research for time-series forecasting, with non-commercial default weights.
+    *   [timesfm (⭐37k)](https://github.com/google-research/timesfm) - A pretrained foundation model from Google Research for time-series forecasting, with non-commercial default weights.
 *   Hyperparameter Optimization
     *   [optuna (⭐15k)](https://github.com/optuna/optuna) - A hyperparameter optimization framework with define-by-run search spaces and pruning of unpromising trials.
     *   [hyperopt (⭐7.6k)](https://github.com/hyperopt/hyperopt) - Distributed asynchronous hyperparameter optimization with Tree-structured Parzen Estimators.
@@ -247,7 +247,7 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
     *   [nltk (⭐15k)](https://github.com/nltk/nltk) - A leading platform for building Python programs to work with human language data.
     *   [spacy (⭐34k)](https://github.com/explosion/spaCy) - A library for industrial-strength natural language processing in Python and Cython.
     *   [gensim (⭐17k)](https://github.com/piskvorky/gensim) - Topic Modeling for Humans.
-    *   [stanza (⭐7.9k)](https://github.com/stanfordnlp/stanza) - The Stanford NLP Group's official Python library, supporting 60+ languages.
+    *   [stanza (⭐8k)](https://github.com/stanfordnlp/stanza) - The Stanford NLP Group's official Python library, supporting 60+ languages.
 *   Chinese
     *   [jieba (⭐35k)](https://github.com/fxsjy/jieba) - The most popular Chinese text segmentation library.
     *   [pypinyin (⭐5.4k)](https://github.com/mozillazg/python-pinyin) - Convert Chinese hanzi (漢字) to pinyin (拼音).
@@ -273,7 +273,7 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 *Libraries for building recommender systems.*
 
 *   [annoy (⭐14k)](https://github.com/spotify/annoy) - Approximate Nearest Neighbors in C++/Python optimized for memory usage.
-*   [implicit (⭐3.8k)](https://github.com/benfred/implicit) - A fast Python implementation of collaborative filtering for implicit datasets.
+*   [implicit (⭐3.9k)](https://github.com/benfred/implicit) - A fast Python implementation of collaborative filtering for implicit datasets.
 *   [scikit-surprise (⭐6.8k)](https://github.com/NicolasHug/Surprise) - A scikit for building and analyzing recommender systems.
 
 **Web Development**
@@ -283,9 +283,9 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 *Traditional full stack web frameworks. Also see [Web APIs](#web-apis).*
 
 *   Synchronous
-    *   [flask (⭐75k)](https://github.com/pallets/flask) - A microframework for Python.
+    *   [flask (⭐74k)](https://github.com/pallets/flask) - A microframework for Python.
         *   [awesome-flask (⭐13k)](https://github.com/humiaozuzu/awesome-flask)
-    *   [django (⭐91k)](https://github.com/django/django) - A high-level web framework that encourages rapid development and clean, pragmatic design.
+    *   [django (⭐90k)](https://github.com/django/django) - A high-level web framework that encourages rapid development and clean, pragmatic design.
         *   [awesome-django (⭐11k)](https://github.com/wsvincent/awesome-django)
     *   [bottle (⭐8.8k)](https://github.com/bottlepy/bottle) - A fast and simple micro-framework distributed as a single file with no dependencies.
     *   [pyramid (⭐4.1k)](https://github.com/Pylons/pyramid) - A small, fast, down-to-earth, open source Python web framework.
@@ -322,7 +322,7 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 
 *   ASGI
     *   [uvicorn (⭐11k)](https://github.com/Kludex/uvicorn) - A lightning-fast ASGI server implementation.
-    *   [granian (⭐5.8k)](https://github.com/emmett-framework/granian) - A Rust HTTP server for Python apps built on Hyper and Tokio, supporting WSGI/ASGI/RSGI.
+    *   [granian (⭐5.9k)](https://github.com/emmett-framework/granian) - A Rust HTTP server for Python apps built on Hyper and Tokio, supporting WSGI/ASGI/RSGI.
     *   [hypercorn (⭐1.6k)](https://github.com/pgjones/hypercorn) - An ASGI and WSGI server based on Hyper libraries and inspired by Gunicorn.
 *   WSGI
     *   [gunicorn (⭐11k)](https://github.com/benoitc/gunicorn) - A pre-fork WSGI server with a native ASGI worker, ported from Ruby's Unicorn project.
@@ -333,7 +333,7 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 *Libraries for working with WebSocket.*
 
 *   Servers and Clients
-    *   [websockets (⭐5.7k)](https://github.com/python-websockets/websockets) - A library for building WebSocket servers and clients with a focus on correctness and simplicity.
+    *   [websockets (⭐5.8k)](https://github.com/python-websockets/websockets) - A library for building WebSocket servers and clients with a focus on correctness and simplicity.
     *   [autobahn-python (⭐2.5k)](https://github.com/crossbario/autobahn-python) - WebSocket & WAMP for Python on Twisted and [asyncio](https://docs.python.org/3/library/asyncio.html).
 *   Framework Integrations
     *   [channels (⭐6.4k)](https://github.com/django/channels) - Brings WebSocket, long-poll HTTP, and other async support to Django.
@@ -346,7 +346,7 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 *Libraries for rendering text and HTML from templates.*
 
 *   [jinja (⭐12k)](https://github.com/pallets/jinja) - A modern and designer-friendly templating language.
-*   [mako (⭐465)](https://github.com/sqlalchemy/mako) - Hyperfast and lightweight templating for the Python platform.
+*   [mako (⭐467)](https://github.com/sqlalchemy/mako) - Hyperfast and lightweight templating for the Python platform.
 
 ### Web Asset Management
 
@@ -424,11 +424,11 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
     *   [scrapy (⭐66k)](https://github.com/scrapy/scrapy) - A fast high-level web crawling and scraping framework.
     *   [crawl4ai (⭐89k)](https://github.com/unclecode/crawl4ai) - An open-source, LLM-friendly web crawler that provides lightning-fast, structured data extraction specifically designed for AI agents.
     *   [firecrawl-py (⭐220k)](https://github.com/firecrawl/firecrawl) - Search the web, scrape pages into Markdown or structured data and crawl whole sites.
-    *   [scrapling (⭐109k)](https://github.com/D4Vinci/Scrapling) - An adaptive scraping framework whose selectors relocate elements after page changes, with stealth fetchers and spiders.
+    *   [scrapling (⭐110k)](https://github.com/D4Vinci/Scrapling) - An adaptive scraping framework whose selectors relocate elements after page changes, with stealth fetchers and spiders.
 *   Content Extraction
     *   [markdownify (⭐2.3k)](https://github.com/matthewwithanm/python-markdownify) - Convert HTML to Markdown, with customizable tag handling.
     *   [feedparser (⭐2.5k)](https://github.com/kurtmckee/feedparser) - Universal feed parser.
-    *   [trafilatura (⭐7.3k)](https://github.com/adbar/trafilatura) - A tool for gathering text and metadata from the web, with built-in content filtering.
+    *   [trafilatura (⭐7.4k)](https://github.com/adbar/trafilatura) - A tool for gathering text and metadata from the web, with built-in content filtering.
 
 ### Email
 
@@ -447,13 +447,13 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 *   Relational Databases
     *   [sqlalchemy (⭐12k)](https://github.com/sqlalchemy/sqlalchemy) - The Python SQL Toolkit and Object Relational Mapper.
         *   [awesome-sqlalchemy (⭐3.1k)](https://github.com/dahlia/awesome-sqlalchemy)
-    *   [django.db.models (⭐91k)](https://github.com/django/django) - (part of Django) The Django [ORM](https://docs.djangoproject.com/en/stable/topics/db/models/).
+    *   [django.db.models (⭐90k)](https://github.com/django/django) - (part of Django) The Django [ORM](https://docs.djangoproject.com/en/stable/topics/db/models/).
     *   [peewee (⭐12k)](https://github.com/coleifer/peewee) - A small, expressive ORM.
     *   [sqlmodel (⭐19k)](https://github.com/fastapi/sqlmodel) - SQLModel is based on Python type annotations, and powered by Pydantic and SQLAlchemy.
 *   NoSQL Databases
     *   [pynamodb (⭐2.6k)](https://github.com/pynamodb/PynamoDB) - A Pythonic interface for [Amazon DynamoDB](https://aws.amazon.com/dynamodb/).
     *   [mongoengine (⭐4.3k)](https://github.com/MongoEngine/mongoengine) - A Python object-document mapper for working with MongoDB.
-    *   [beanie](https://github.com/BeaniePlatform/beanie) - An asynchronous Python object-document mapper (ODM) for MongoDB.
+    *   [beanie (⭐2.7k)](https://github.com/BeaniePlatform/beanie) - An asynchronous Python object-document mapper (ODM) for MongoDB.
     *   [django-mongodb-backend (⭐230)](https://github.com/mongodb/django-mongodb-backend) - Official MongoDB database backend for Django.
 
 ### Database Drivers
@@ -462,22 +462,22 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 
 *   MySQL - [awesome-mysql (⭐2.6k)](https://github.com/shlomi-noach/awesome-mysql)
     *   [pymysql (⭐7.9k)](https://github.com/PyMySQL/PyMySQL) - A pure-Python MySQL and MariaDB client library, based on PEP 249.
-    *   [mysqlclient (⭐2.5k)](https://github.com/PyMySQL/mysqlclient) - MySQL and MariaDB connector ([MySQLdb1 (⭐662)](https://github.com/farcepest/MySQLdb1) fork).
+    *   [mysqlclient (⭐2.5k)](https://github.com/PyMySQL/mysqlclient) - MySQL and MariaDB connector ([MySQLdb1 (⭐660)](https://github.com/farcepest/MySQLdb1) fork).
 *   PostgreSQL - [awesome-postgres (⭐12k)](https://github.com/dhamaniasad/awesome-postgres)
-    *   [psycopg (⭐2.5k)](https://github.com/psycopg/psycopg) - A PostgreSQL adapter for Python, the successor to psycopg2.
+    *   [psycopg (⭐2.6k)](https://github.com/psycopg/psycopg) - A PostgreSQL adapter for Python, the successor to psycopg2.
     *   [asyncpg (⭐8.1k)](https://github.com/MagicStack/asyncpg) - A fast PostgreSQL database client library for Python/asyncio.
     *   [pgvector (⭐1.6k)](https://github.com/pgvector/pgvector-python) - pgvector support for Python, adding vector types and similarity search to psycopg, asyncpg, SQLAlchemy, and Django.
-*   SQLite - [awesome-sqlite (⭐411)](https://github.com/planetopendata/awesome-sqlite)
+*   SQLite - [awesome-sqlite (⭐414)](https://github.com/planetopendata/awesome-sqlite)
     *   [sqlite3](https://docs.python.org/3/library/sqlite3.html) - (Python standard library) SQLite interface compliant with DB-API 2.0.
-    *   [apsw (⭐960)](https://github.com/rogerbinns/apsw) - Another Python SQLite Wrapper, exposing the complete SQLite C API.
+    *   [apsw (⭐961)](https://github.com/rogerbinns/apsw) - Another Python SQLite Wrapper, exposing the complete SQLite C API.
     *   [sqlite-utils (⭐2.3k)](https://github.com/simonw/sqlite-utils) - Python CLI utility and library for manipulating SQLite databases.
 *   ClickHouse
-    *   [clickhouse-connect (⭐537)](https://github.com/ClickHouse/clickhouse-connect) - The official ClickHouse client, with SQLAlchemy and Superset connectors.
+    *   [clickhouse-connect (⭐543)](https://github.com/ClickHouse/clickhouse-connect) - The official ClickHouse client, with SQLAlchemy and Superset connectors.
     *   [clickhouse-driver (⭐1.3k)](https://github.com/mymarilyn/clickhouse-driver) - Python driver with native interface for ClickHouse.
 *   Other Relational Databases
     *   [pyodbc (⭐3.1k)](https://github.com/mkleehammer/pyodbc) - An ODBC bridge for connecting to SQL Server and any other ODBC-accessible database.
     *   [oracledb (⭐459)](https://github.com/oracle/python-oracledb) - The official Python driver for Oracle Database, successor to cx\_Oracle.
-    *   [mssql-python (⭐485)](https://github.com/microsoft/mssql-python) - Official Microsoft driver for SQL Server and Azure SQL.
+    *   [mssql-python (⭐487)](https://github.com/microsoft/mssql-python) - Official Microsoft driver for SQL Server and Azure SQL.
 *   NoSQL Databases
     *   [redis (⭐14k)](https://github.com/redis/redis-py) - The Python client for Redis.
     *   [pymongo (⭐4.4k)](https://github.com/mongodb/mongo-python-driver) - The official Python client for MongoDB.
@@ -505,9 +505,9 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 *   General
     *   [cachetools (⭐2.8k)](https://github.com/tkem/cachetools) - Extensible memoizing collections and decorators.
     *   [diskcache (⭐2.9k)](https://github.com/grantjenks/python-diskcache) - SQLite and file-backed cache backend, compatible with Django.
-    *   [dogpile.cache (⭐301)](https://github.com/sqlalchemy/dogpile.cache) - A caching API for Redis, Memcached, and others, with coordinated value regeneration.
+    *   [dogpile.cache (⭐302)](https://github.com/sqlalchemy/dogpile.cache) - A caching API for Redis, Memcached, and others, with coordinated value regeneration.
 *   HTTP Responses
-    *   [hishel (⭐422)](https://github.com/karpetrosyan/hishel) - RFC 9111-compliant HTTP caching for clients like httpx and requests and servers like FastAPI, with sync and async support.
+    *   [hishel (⭐425)](https://github.com/karpetrosyan/hishel) - RFC 9111-compliant HTTP caching for clients like httpx and requests and servers like FastAPI, with sync and async support.
 *   Django
     *   [django-redis (⭐3.1k)](https://github.com/jazzband/django-redis) - Full-featured Redis cache backend for Django.
     *   [django-cacheops (⭐2.3k)](https://github.com/Suor/django-cacheops) - A slick ORM cache with automatic granular event-driven invalidation.
@@ -517,7 +517,7 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 *Libraries and software for indexing and performing search queries on data.*
 
 *   Full-Text Search
-    *   [opensearch-py (⭐477)](https://github.com/opensearch-project/opensearch-py) - The official low-level Python client for [OpenSearch](https://opensearch.org/).
+    *   [opensearch-py (⭐476)](https://github.com/opensearch-project/opensearch-py) - The official low-level Python client for [OpenSearch](https://opensearch.org/).
     *   [elasticsearch (⭐4.4k)](https://github.com/elastic/elasticsearch-py) - The official low-level Python client for [Elasticsearch](https://www.elastic.co/elasticsearch).
     *   [meilisearch (⭐608)](https://github.com/meilisearch/meilisearch-python) - The official Python client for the [Meilisearch](https://www.meilisearch.com/) search engine.
     *   [django-haystack (⭐3.7k)](https://github.com/django-haystack/django-haystack) - Modular search for Django.
@@ -532,7 +532,7 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
     *   [msgpack (⭐2.1k)](https://github.com/msgpack/msgpack-python) - MessagePack serializer implementation for Python.
     *   [orjson (⭐8.3k)](https://github.com/ijl/orjson) - Fast, correct JSON library.
     *   [marshmallow (⭐7.2k)](https://github.com/marshmallow-code/marshmallow) - A lightweight library for converting complex objects to and from simple Python datatypes.
-    *   [msgspec (⭐4.2k)](https://github.com/msgspec/msgspec) - A fast serialization and validation library supporting JSON, MessagePack, YAML, and TOML.
+    *   [msgspec (⭐4.3k)](https://github.com/msgspec/msgspec) - A fast serialization and validation library supporting JSON, MessagePack, YAML, and TOML.
 *   Object Pickling
     *   [cloudpickle (⭐2k)](https://github.com/cloudpipe/cloudpickle) - Extends pickle to functions, lambdas, and interactively defined classes, for shipping code to remote workers.
     *   [dill (⭐2.5k)](https://github.com/uqfoundation/dill) - Extends pickle to serialize almost any object, including closures and interpreter sessions.
@@ -582,7 +582,7 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 *   Graphs and Maps
     *   [graphviz (⭐1.8k)](https://github.com/xflr6/graphviz) - Simple Python interface for creating and rendering Graphviz graphs.
     *   [cartopy (⭐1.6k)](https://github.com/SciTools/cartopy) - A cartographic Python library with matplotlib support.
-    *   [graphify (⭐159k)](https://github.com/Graphify-Labs/graphify) - Turns code, SQL schemas, docs, papers, images, or videos into a queryable knowledge graph.
+    *   [graphify (⭐165k)](https://github.com/Graphify-Labs/graphify) - Turns code, SQL schemas, docs, papers, images, or videos into a queryable knowledge graph.
 *   Dashboards and Apps
     *   [streamlit (⭐47k)](https://github.com/streamlit/streamlit) - A framework which lets you build dashboards, generate reports, or create chat apps in minutes.
     *   [dash (⭐25k)](https://github.com/plotly/dash) - A framework for building data apps and dashboards in pure Python, built on Plotly.
@@ -595,7 +595,7 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 *   [geopandas (⭐5.3k)](https://github.com/geopandas/geopandas) - Python tools for geographic data (GeoSeries/GeoDataFrame) built on pandas.
 *   [geopy (⭐4.9k)](https://github.com/geopy/geopy) - Python Geocoding Toolbox.
 *   [geojson (⭐1k)](https://github.com/jazzband/geojson) - Python bindings and utilities for GeoJSON.
-*   [geodjango (⭐91k)](https://github.com/django/django) - (part of Django) A world-class [geographic web framework](https://docs.djangoproject.com/en/stable/ref/contrib/gis/).
+*   [geodjango (⭐90k)](https://github.com/django/django) - (part of Django) A world-class [geographic web framework](https://docs.djangoproject.com/en/stable/ref/contrib/gis/).
 
 ### Science
 
@@ -611,7 +611,7 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
     *   [statsmodels (⭐12k)](https://github.com/statsmodels/statsmodels) - Statistical modeling and econometrics in Python.
     *   [pgmpy (⭐3.4k)](https://github.com/pgmpy/pgmpy) - A Python library for causal and probabilistic reasoning with graphical models.
 *   Biology and Chemistry
-    *   [rdkit (⭐3.7k)](https://github.com/rdkit/rdkit) - Cheminformatics and machine learning software.
+    *   [rdkit (⭐3.8k)](https://github.com/rdkit/rdkit) - Cheminformatics and machine learning software.
     *   [biopython (⭐5.3k)](https://github.com/biopython/biopython) - Biopython is a set of freely available tools for biological computation.
 *   Physics and Engineering
     *   [pint (⭐2.8k)](https://github.com/hgrecco/pint) - Operate and manipulate physical quantities with units and dimensional analysis.
@@ -627,13 +627,13 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
     *   [shapely (⭐4.6k)](https://github.com/shapely/shapely) - Manipulation and analysis of geometric objects in the Cartesian plane.
 *   Other
     *   [colour-science (⭐2.7k)](https://github.com/colour-science/colour) - Implementing a comprehensive number of colour theory transformations and algorithms.
-    *   [manim (⭐44k)](https://github.com/ManimCommunity/manim) - An animation engine for explanatory math videos.
+    *   [manim (⭐45k)](https://github.com/ManimCommunity/manim) - An animation engine for explanatory math videos.
 
 ### Quantum Computing
 
 *Libraries for quantum computing.*
 
-*   [qiskit (⭐8k)](https://github.com/Qiskit/qiskit) - An IBM-backed quantum SDK for building, simulating, and running circuits on real quantum hardware.
+*   [qiskit (⭐8.1k)](https://github.com/Qiskit/qiskit) - An IBM-backed quantum SDK for building, simulating, and running circuits on real quantum hardware.
 *   [qutip (⭐2.1k)](https://github.com/qutip/qutip) - Simulates the dynamics of closed and open quantum systems.
 *   [pennylane (⭐3.6k)](https://github.com/PennyLaneAI/pennylane) - A cross-platform library for quantum computing, quantum ML, and quantum chemistry.
 *   [cirq (⭐5.1k)](https://github.com/quantumlib/Cirq) - A Google-developed framework focused on hardware-aware quantum circuit design for NISQ devices.
@@ -669,26 +669,27 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 *   General
     *   [import-linter (⭐1.3k)](https://github.com/import-linter/import-linter) - A linter that enforces architectural constraints on imports between Python modules.
     *   [vulture (⭐5k)](https://github.com/jendrikseipp/vulture) - A tool for finding and analyzing dead Python code.
-    *   [complexipy (⭐940)](https://github.com/rohaquinlop/complexipy) - Cognitive complexity analysis for Python code, written in Rust.
-    *   [prospector (⭐2.1k)](https://github.com/prospector-dev/prospector) - A tool to analyze Python code.
+    *   [deptry (⭐1.5k)](https://github.com/osprey-oss/deptry) - A tool that finds unused, missing, and transitive dependencies in a project.
+    *   [complexipy (⭐955)](https://github.com/rohaquinlop/complexipy) - Cognitive complexity analysis for Python code, written in Rust.
 *   Git Hooks
     *   [pre-commit (⭐16k)](https://github.com/pre-commit/pre-commit) - A framework for managing and maintaining multi-language pre-commit hooks.
+    *   [prek (⭐8.9k)](https://github.com/j178/prek) - A fast Git hook manager that runs existing pre-commit configs, written in Rust.
 *   Linters and Formatters
     *   [ruff (⭐52k)](https://github.com/astral-sh/ruff) - An extremely fast Python linter and code formatter.
     *   [black (⭐42k)](https://github.com/psf/black) - The uncompromising Python code formatter.
-    *   [isort (⭐7k)](https://github.com/PyCQA/isort) - A Python utility / library to sort imports.
-    *   [pylint (⭐5.8k)](https://github.com/pylint-dev/pylint) - A fully customizable source code analyzer.
+    *   [isort (⭐7k)](https://github.com/PyCQA/isort) - A tool and library for sorting and grouping Python imports.
     *   [flake8 (⭐3.8k)](https://github.com/PyCQA/flake8) - A wrapper around `pycodestyle`, `pyflakes` and McCabe.
         *   [awesome-flake8-extensions (⭐1.3k)](https://github.com/DmytroLitvinov/awesome-flake8-extensions)
+    *   [pylint (⭐5.8k)](https://github.com/pylint-dev/pylint) - A fully customizable source code analyzer.
     *   [bandit (⭐8.4k)](https://github.com/PyCQA/bandit) - A tool designed to find common security issues in Python code.
 *   Refactoring
-    *   [rope (⭐2.3k)](https://github.com/python-rope/rope) - Rope is a Python refactoring library.
+    *   [libcst (⭐2k)](https://github.com/Instagram/LibCST) - A syntax tree parser for writing codemods that keep comments and formatting.
+    *   [rope (⭐2.3k)](https://github.com/python-rope/rope) - A Python refactoring library for renaming, moving, and extracting code.
     *   [ast-grep-cli (⭐17k)](https://github.com/ast-grep/ast-grep) - A CLI tool for structural code search, linting, and rewriting based on syntax trees.
 *   Type Checkers - [awesome-python-typing (⭐2k)](https://github.com/typeddjango/awesome-python-typing)
     *   [mypy (⭐21k)](https://github.com/python/mypy) - A static type checker for Python.
     *   [ty (⭐21k)](https://github.com/astral-sh/ty) - An extremely fast Python type checker and language server.
     *   [pyright (⭐16k)](https://github.com/microsoft/pyright) - Full-featured static type checker for Python from Microsoft, the engine behind Pylance.
-    *   [basedpyright (⭐3.7k)](https://github.com/DetachHead/basedpyright) - A pyright fork with stricter defaults and Pylance features in its language server.
     *   [pyrefly (⭐7.3k)](https://github.com/pyrefly-org/pyrefly) - A fast type checker and language server for Python.
 
 ### Testing
@@ -698,7 +699,7 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 *   Frameworks
     *   [pytest (⭐15k)](https://github.com/pytest-dev/pytest) - A mature, full-featured Python testing tool.
         *   [awesome-pytest (⭐582)](https://github.com/augustogoulart/awesome-pytest)
-    *   [hypothesis (⭐9.4k)](https://github.com/HypothesisWorks/hypothesis) - An advanced QuickCheck-style property-based testing library.
+    *   [hypothesis (⭐9.5k)](https://github.com/HypothesisWorks/hypothesis) - An advanced QuickCheck-style property-based testing library.
     *   [robotframework (⭐12k)](https://github.com/robotframework/robotframework) - A generic test automation framework.
 *   Test Runners
     *   [tox (⭐4k)](https://github.com/tox-dev/tox) - A generic virtual environment management and test command-line tool.
@@ -715,7 +716,7 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 *   API Testing
     *   [schemathesis (⭐3.9k)](https://github.com/schemathesis/schemathesis) - Automatic property-based testing of web APIs from OpenAPI, GraphQL, or gRPC specs.
 *   Integration Testing
-    *   [testcontainers](https://github.com/testcontainers/testcontainers-python) - Throwaway Docker containers for tests that need a real database or message broker.
+    *   [testcontainers (⭐2.4k)](https://github.com/testcontainers/testcontainers-python) - Throwaway Docker containers for tests that need a real database or message broker.
 *   Snapshot Testing
     *   [syrupy (⭐911)](https://github.com/syrupy-project/syrupy) - A pytest plugin that compares test output with saved snapshots.
     *   [inline-snapshot (⭐760)](https://github.com/15r10nk/inline-snapshot) - Snapshot testing that writes expected values into your test code.
@@ -729,7 +730,7 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 *   Mock
     *   [unittest.mock](https://docs.python.org/3/library/unittest.mock.html) - (Python standard library) A mocking and patching library.
     *   [moto (⭐8.8k)](https://github.com/getmoto/moto) - Mock AWS services in tests that use boto3.
-    *   [fakeredis](https://github.com/cunla/fakeredis-py) - An in-memory fake Redis for testing redis-py and valkey-py code without a server.
+    *   [fakeredis (⭐473)](https://github.com/cunla/fakeredis-py) - An in-memory fake Redis for testing redis-py and valkey-py code without a server.
     *   [time-machine (⭐1k)](https://github.com/adamchainz/time-machine) - Travel through time in your tests by mocking the current time at the C level.
 *   HTTP Mocking
     *   [responses (⭐4.3k)](https://github.com/getsentry/responses) - A utility library for mocking out the requests Python library.
@@ -806,7 +807,7 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 *   Configuration Management
     *   [ansible (⭐72k)](https://github.com/ansible/ansible) - A radically simple IT automation platform.
     *   [cloud-init (⭐3.9k)](https://github.com/canonical/cloud-init) - A multi-distribution package that handles early initialization of a cloud instance.
-    *   [pyinfra (⭐6.1k)](https://github.com/pyinfra-dev/pyinfra) - Turns Python code into shell commands and runs them on your servers.
+    *   [pyinfra (⭐6.2k)](https://github.com/pyinfra-dev/pyinfra) - Turns Python code into shell commands and runs them on your servers.
     *   [salt (⭐16k)](https://github.com/saltstack/salt) - Infrastructure automation and management system.
 *   Deployment
     *   [fabric (⭐16k)](https://github.com/fabric/fabric) - A simple, Pythonic tool for remote execution and deployment.
@@ -828,7 +829,7 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 *   [dask (⭐14k)](https://github.com/dask/dask) - A flexible parallel computing library for analytic computing.
 *   [ray (⭐45k)](https://github.com/ray-project/ray) - A unified framework for scaling AI and Python applications.
 *   [joblib (⭐4.4k)](https://github.com/joblib/joblib) - Parallel computing and disk-based caching for Python functions.
-*   [mpi4py (⭐935)](https://github.com/mpi4py/mpi4py) - Python bindings for MPI.
+*   [mpi4py (⭐937)](https://github.com/mpi4py/mpi4py) - Python bindings for MPI.
 
 ### Task Queues
 
@@ -844,7 +845,7 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 
 *Libraries for working with message brokers and event streaming.*
 
-*   [confluent-kafka (⭐529)](https://github.com/confluentinc/confluent-kafka-python) - Confluent's Python client for Apache Kafka, built on librdkafka.
+*   [confluent-kafka (⭐531)](https://github.com/confluentinc/confluent-kafka-python) - Confluent's Python client for Apache Kafka, built on librdkafka.
 *   [pika (⭐3.9k)](https://github.com/pika/pika) - Pure-Python RabbitMQ/AMQP 0-9-1 client library.
 *   [paho-mqtt (⭐2.4k)](https://github.com/eclipse-paho/paho.mqtt.python) - The Eclipse Paho MQTT client for Python.
 *   [faststream (⭐5.4k)](https://github.com/ag2ai/faststream) - A framework for building async services over Kafka, RabbitMQ, NATS, MQTT, and Redis.
@@ -854,7 +855,7 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 *Libraries for scheduling jobs. Also see [Task Queues](#task-queues).*
 
 *   Task Scheduling
-    *   [apscheduler (⭐7.7k)](https://github.com/agronholm/apscheduler) - A light but powerful in-process task scheduler that lets you schedule functions.
+    *   [apscheduler (⭐7.8k)](https://github.com/agronholm/apscheduler) - A light but powerful in-process task scheduler that lets you schedule functions.
     *   [schedule (⭐12k)](https://github.com/dbader/schedule) - Python job scheduling for humans.
 *   Workflow Orchestration
     *   [temporalio (⭐1.3k)](https://github.com/temporalio/sdk-python) - Temporal SDK for durable, fault-tolerant workflows that survive crashes and retries.
@@ -934,7 +935,7 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
     *   [wxPython (⭐2.6k)](https://github.com/wxWidgets/Phoenix) - A cross-platform GUI toolkit that wraps the wxWidgets C++ library.
     *   [toga (⭐5.4k)](https://github.com/beeware/toga) - A Python-native, OS-native GUI toolkit.
 *   Qt
-    *   [PySide6 (⭐139)](https://github.com/pyside/pyside-setup) - Qt for Python offers the official Python bindings for [Qt](https://www.qt.io/), largely API-compatible with PyQt6 but with different licensing.
+    *   [PySide6 (⭐138)](https://github.com/pyside/pyside-setup) - Qt for Python offers the official Python bindings for [Qt](https://www.qt.io/), largely API-compatible with PyQt6 but with different licensing.
     *   [PyQt6](https://www.riverbankcomputing.com/static/Docs/PyQt6/) - Python bindings for the [Qt](https://www.qt.io/) cross-platform application and UI framework.
 *   Tkinter
     *   [tkinter](https://docs.python.org/3/library/tkinter.html) - (Python standard library) The standard Python interface to the Tcl/Tk GUI toolkit.
@@ -953,17 +954,17 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 *   Diffs
     *   [difflib](https://docs.python.org/3/library/difflib.html) - (Python standard library) Helpers for computing deltas.
 *   Encoding and Unicode
-    *   [charset-normalizer (⭐812)](https://github.com/jawah/charset_normalizer) - Universal character encoding detector, and a dependency of requests.
+    *   [charset-normalizer (⭐814)](https://github.com/jawah/charset_normalizer) - Universal character encoding detector, and a dependency of requests.
     *   [chardet (⭐2.7k)](https://github.com/chardet/chardet) - Python character encoding detector.
     *   [ftfy (⭐4.1k)](https://github.com/rspeer/python-ftfy) - Makes Unicode text less broken and more consistent automagically.
 *   Fuzzy Matching
-    *   [rapidfuzz (⭐4.2k)](https://github.com/rapidfuzz/RapidFuzz) - Rapid fuzzy string matching using various string metrics, with a C++ core.
+    *   [rapidfuzz (⭐4.3k)](https://github.com/rapidfuzz/RapidFuzz) - Rapid fuzzy string matching using various string metrics, with a C++ core.
 *   Internationalization
     *   [babel (⭐1.5k)](https://github.com/python-babel/babel) - An internationalization library for Python.
 *   Parser
     *   [pygments (⭐2.2k)](https://github.com/pygments/pygments) - A generic syntax highlighter.
     *   [pyparsing (⭐2.5k)](https://github.com/pyparsing/pyparsing) - A Python library for creating PEG parsers.
-    *   [sqlglot (⭐9.8k)](https://github.com/tobymao/sqlglot) - A no-dependency SQL parser, transpiler, optimizer, and engine.
+    *   [sqlglot (⭐9.9k)](https://github.com/tobymao/sqlglot) - A no-dependency SQL parser, transpiler, optimizer, and engine.
     *   [lark (⭐6.1k)](https://github.com/lark-parser/lark) - A parsing toolkit for context-free grammars.
     *   [phonenumbers (⭐3.8k)](https://github.com/daviddrysdale/python-phonenumbers) - Parsing, formatting, storing and validating international phone numbers.
 *   Transliteration and Slugs
@@ -979,7 +980,7 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 *   [lxml (⭐3.1k)](https://github.com/lxml/lxml) - A very fast, easy-to-use and versatile library for handling HTML and XML.
 *   [beautifulsoup4](https://www.crummy.com/software/BeautifulSoup/bs4/doc/) - Providing Pythonic idioms for iterating, searching, and modifying HTML or XML.
 *   [xmltodict (⭐5.8k)](https://github.com/martinblech/xmltodict) - Makes working with XML feel like working with JSON.
-*   [markupsafe (⭐704)](https://github.com/pallets/markupsafe) - Safely adds untrusted strings to HTML/XML markup.
+*   [markupsafe (⭐706)](https://github.com/pallets/markupsafe) - Safely adds untrusted strings to HTML/XML markup.
 *   [justhtml (⭐1.2k)](https://github.com/EmilStenstrom/justhtml) - A pure Python HTML5 parser that sanitizes untrusted HTML by default.
 
 ### File Format Processing
@@ -1005,7 +1006,7 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
     *   [reportlab](https://docs.reportlab.com/) - An open-source library for generating PDFs and graphics.
     *   [pdfminer.six (⭐7.1k)](https://github.com/pdfminer/pdfminer.six) - A community-maintained fork of PDFMiner for extracting information from PDF documents.
 *   HTML-to-PDF
-    *   [weasyprint (⭐9.8k)](https://github.com/Kozea/WeasyPrint) - A visual rendering engine for HTML and CSS that can export to PDF.
+    *   [weasyprint (⭐9.9k)](https://github.com/Kozea/WeasyPrint) - A visual rendering engine for HTML and CSS that can export to PDF.
 *   Markdown
     *   [markdown-it-py (⭐1.4k)](https://github.com/executablebooks/markdown-it-py) - Markdown parser with 100% CommonMark support, extensions, and syntax plugins.
     *   [markdown (⭐4.3k)](https://github.com/Python-Markdown/markdown) - A Python implementation of John Gruber's Markdown.
@@ -1041,7 +1042,7 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
     *   [zipfile](https://docs.python.org/3/library/zipfile.html) - (Python standard library) Read and write ZIP archives.
     *   [py7zr (⭐562)](https://github.com/miurahr/py7zr) - A pure-Python library for reading and writing 7-Zip archives.
     *   [pyzipper (⭐147)](https://github.com/danifus/pyzipper) - Read and write AES-encrypted ZIP files ([zipfile](https://docs.python.org/3/library/zipfile.html) fork).
-    *   [rarfile (⭐269)](https://github.com/markokr/rarfile) - A RAR archive reader with a zipfile-like API.
+    *   [rarfile (⭐270)](https://github.com/markokr/rarfile) - A RAR archive reader with a zipfile-like API.
 
 **Media**
 
@@ -1054,10 +1055,10 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
     *   [scikit-image (⭐6.6k)](https://github.com/scikit-image/scikit-image) - A Python library for (scientific) image processing.
     *   [rembg (⭐26k)](https://github.com/danielgatis/rembg) - A tool to remove image backgrounds.
     *   [wand (⭐1.5k)](https://github.com/emcconville/wand) - Python bindings for [MagickWand](https://imagemagick.org/magick-wand/), C API for ImageMagick.
-    *   [pyvips (⭐816)](https://github.com/libvips/pyvips) - A binding for libvips, a fast image processing library with low memory needs.
+    *   [pyvips (⭐817)](https://github.com/libvips/pyvips) - A binding for libvips, a fast image processing library with low memory needs.
 *   Barcodes and QR Codes
     *   [qrcode (⭐5k)](https://github.com/lincolnloop/python-qrcode) - A pure Python QR Code generator.
-    *   [python-barcode (⭐656)](https://github.com/WhyNotHugo/python-barcode) - Create barcodes in Python with no extra dependencies.
+    *   [python-barcode (⭐655)](https://github.com/WhyNotHugo/python-barcode) - Create barcodes in Python with no extra dependencies.
 *   Image Serving
     *   [thumbor (⭐11k)](https://github.com/thumbor/thumbor) - A smart imaging service. It enables on-demand crop, resizing and flipping of images.
 
@@ -1067,14 +1068,14 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 
 *   Audio
     *   [soundfile (⭐880)](https://github.com/bastibe/python-soundfile) - An audio library for reading and writing sound files, based on libsndfile, CFFI, and NumPy.
-    *   [librosa (⭐9.8k)](https://github.com/librosa/librosa) - Python library for audio and music analysis.
+    *   [librosa (⭐10k)](https://github.com/librosa/librosa) - Python library for audio and music analysis.
     *   [pydub (⭐9.8k)](https://github.com/jiaaro/pydub) - Manipulate audio with a simple and easy, high-level interface.
 *   Video
     *   [av (⭐3.4k)](https://github.com/PyAV-Org/PyAV) - Pythonic bindings for FFmpeg's libraries.
     *   [moviepy (⭐15k)](https://github.com/Zulko/moviepy) - A module for script-based movie editing with many formats, including animated GIFs.
 *   Metadata
     *   [mutagen (⭐2k)](https://github.com/quodlibet/mutagen) - A Python module to handle audio metadata.
-    *   [tinytag (⭐843)](https://github.com/tinytag/tinytag) - A library for reading audio file metadata of MP3, MP4, WAV, OGG, FLAC, WMA, and AIFF files.
+    *   [tinytag (⭐842)](https://github.com/tinytag/tinytag) - A library for reading audio file metadata of MP3, MP4, WAV, OGG, FLAC, WMA, and AIFF files.
     *   [beets (⭐16k)](https://github.com/beetbox/beets) - A music library manager and [MusicBrainz](https://musicbrainz.org/) tagger.
 
 ### Game Development
@@ -1098,7 +1099,7 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 
 *Implementations of Python.*
 
-*   [cpython (⭐78k)](https://github.com/python/cpython) - Default, most widely used implementation of the Python programming language written in C.
+*   [cpython (⭐77k)](https://github.com/python/cpython) - Default, most widely used implementation of the Python programming language written in C.
 *   [micropython (⭐22k)](https://github.com/micropython/micropython) - A lean and efficient Python implementation for microcontrollers and constrained systems.
 *   [pypy (⭐1.8k)](https://github.com/pypy/pypy) - A very fast and compliant implementation of the Python language.
 *   [Cython (⭐11k)](https://github.com/cython/cython) - Optimizing static compiler for Python.
@@ -1172,12 +1173,12 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
     *   [pip (⭐10k)](https://github.com/pypa/pip) - The package installer for Python.
     *   [uv (⭐94k)](https://github.com/astral-sh/uv) - An extremely fast Python version, package and project manager, written in Rust.
     *   [poetry (⭐34k)](https://github.com/python-poetry/poetry) - Python dependency management and packaging made easy.
-    *   [hatch (⭐7.4k)](https://github.com/pypa/hatch) - Modern, extensible Python project manager for environments, builds, and publishing.
+    *   [hatch (⭐7.3k)](https://github.com/pypa/hatch) - Modern, extensible Python project manager for environments, builds, and publishing.
     *   [pipx (⭐13k)](https://github.com/pypa/pipx) - Install and run Python applications in isolated environments. Like `npx` in Node.js.
     *   [conda (⭐7.6k)](https://github.com/conda/conda) - Cross-platform, Python-agnostic binary package manager.
 *   Build Backends
     *   [setuptools (⭐2.9k)](https://github.com/pypa/setuptools) - The historical and still most widely used pyproject build backend.
-    *   [hatchling (⭐7.4k)](https://github.com/pypa/hatch) - Modern, extensible build backend from the hatch project.
+    *   [hatchling (⭐7.3k)](https://github.com/pypa/hatch) - Modern, extensible build backend from the hatch project.
     *   [poetry-core (⭐483)](https://github.com/python-poetry/poetry-core) - Poetry's PEP 517 build backend, usable without Poetry itself.
     *   [flit-core (⭐2.3k)](https://github.com/pypa/flit) - Minimal, dependency-free build backend for pure-Python packages.
     *   [uv-build (⭐94k)](https://github.com/astral-sh/uv) - uv's fast, minimal build backend for pure-Python projects.
@@ -1188,7 +1189,7 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 
 *   [pypiserver (⭐2.1k)](https://github.com/pypiserver/pypiserver) - A minimal PyPI server for uploading and installing packages with pip.
 *   [devpi (⭐1.3k)](https://github.com/devpi/devpi) - PyPI server and packaging/testing/release tool.
-*   [bandersnatch (⭐560)](https://github.com/pypa/bandersnatch) - PyPI mirroring tool provided by the Python Packaging Authority (PyPA).
+*   [bandersnatch (⭐563)](https://github.com/pypa/bandersnatch) - PyPI mirroring tool provided by the Python Packaging Authority (PyPA).
 
 ### Distribution
 
@@ -1241,7 +1242,7 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
     *   [pip-audit (⭐1.4k)](https://github.com/pypa/pip-audit) - Audits Python environments and dependency trees for known vulnerabilities, using the Python Packaging Advisory Database or OSV.
     *   [uv-audit (⭐94k)](https://github.com/astral-sh/uv) - (part of uv) uv's [dependency vulnerability scanning](https://docs.astral.sh/uv/reference/cli/#uv-audit) backed by OSV.
 *   Secret Scanning
-    *   [betterleaks (⭐3.3k)](https://github.com/betterleaks/betterleaks) - Finds leaked secrets in git history, directories, and files, from the original author of gitleaks.
+    *   [betterleaks (⭐3.7k)](https://github.com/betterleaks/betterleaks) - Finds leaked secrets in git history, directories, and files, from the original author of gitleaks.
 
 ### Web Security
 

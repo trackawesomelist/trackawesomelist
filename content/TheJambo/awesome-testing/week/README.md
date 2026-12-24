@@ -13,10 +13,19 @@ A curated list of testing resources
 *   [MySpec](https://myspec.dev/) - Spec-driven development workspace (free tier available) that runs an architect Q\&A to uncover edge cases and generate a 4-file spec contract (constitution, requirements, solution, tasks) with in-context reviews, human sign-off, and MCP sync for Cursor, Claude Code, and Antigravity.
 *   [siever (⭐1)](https://github.com/LeonEvo1103/siever) - Open-source (MIT) periodic GitHub Actions CI & fake-green test audit skill (`siever-ci`), thin 3-tool stdio MCP server, and frozen zero-cgo Go `--prove` CLI that combines microsecond-reconciled job/step timings and layered `actionlint`/`zizmor` security checks with LLM semantic triage, deterministic 3× Red-Green regression proofs, and an empirical post-mortem across 30 Go PRs and 12 historical bug replays.
 *   [Evalkeeper (⭐2)](https://github.com/seanhudson/evalkeeper) - Open-source TypeScript library that keeps a person-confirmed answer key for each AI feature in your app, compares models on accuracy, must-pass misses, speed and cost, and reruns weekly to catch drift.
+*   [gpuemu (⭐1)](https://github.com/skelf-labs/gpuemu) - Open-source CLI, pytest plugin and GitHub Action that fuzz deep-learning GPU kernels (CUDA, Triton) against fp64 CPU references over operator-aware shapes and replay each failure from a seed, to catch kernels, including LLM-written ones, that pass a single-shape `allclose` check but compute the wrong answer.
 
 ### Software / Test Data Management
 
 *   [Mock Jutsu (⭐13)](https://github.com/altansayan/mock-jutsu-api) - Open-source generator of checksum-valid financial and identity test data (IBAN, card numbers, TCKN, ISIN) for Python, Java, REST API, CLI and JMeter.
+
+### Software / Documentation Testing
+
+*   [Readme Replay (⭐0)](https://github.com/jsksjosk199-lang/readme-replay) - Replays a reviewed README example at two Git commits and checks for wrong output even when both commands exit successfully.
+
+### Training (Includes developer training for automation testers) / Static Analysis
+
+*   [QuickSummit redirect regression exercise](https://quicksummit.net/migration-desk-demo/#recheck) - Compare two crawls of 500 URLs in a spreadsheet to find a new redirect error even though the failure count stays the same. Free ZIP with instructions, six CSVs and an answer key.
 
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
@@ -280,7 +289,7 @@ A curated list of testing resources
 ### Software / Test Automation Frameworks
 
 *   [bareenv (⭐0)](https://github.com/Blasword/bareenv) - Runs a command once per environment combination (unset, empty, invalid) and reports the ones that break.
-*   [Cerulion (⭐146)](https://github.com/cerulion-inc/cerulion) - Open-source robot runtime that records each run and re-executes supported native recordings against new code, exiting 1 with the name of the topic that changed, so a recorded robot run becomes a CI regression test.
+*   [Cerulion (⭐148)](https://github.com/cerulion-inc/cerulion) - Open-source robot runtime that records each run and re-executes supported native recordings against new code, exiting 1 with the name of the topic that changed, so a recorded robot run becomes a CI regression test.
 
 ## [Nov 02 - Nov 08, 2026](/content/2026/44/README.md)
 

@@ -2,9 +2,21 @@
 
 A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev
 
-[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/ripienaar/free-for-dev/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) · ⭐ 145K · 🏷️ Miscellaneous
+[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/ripienaar/free-for-dev/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 ripienaar/free-for-dev](https://github.com/ripienaar/free-for-dev) · ⭐ 146K · 🏷️ Miscellaneous
 
 [ Daily / [Weekly](/content/ripienaar/free-for-dev/week/README.md) / [Overview](/content/ripienaar/free-for-dev/readme/README.md) ]
+
+## [Dec 24, 2026](/content/2026/12/24/README.md)
+
+### APIs, Data, and ML
+
+*   [HyJobs](https://hyjobs.io) - European job postings API from 11 countries. Free plan 500 postings per month.
+*   [MailPeel](https://mailpeel.com) - AI email parser that turns forwarded emails into structured JSON for webhooks, Google Sheets, CSV, REST API, and MCP. Free tier includes 50 emails/month, 2 parsers, 1 Google Sheet, and 2 read-only API keys, no credit card required.
+*   [Valinvo](https://valinvo.bmk-hub.com) - API that creates and validates XRechnung, ZUGFeRD / Factur-X and Peppol BIS invoices. Free for 100 documents a month with a free key, or 2 invoices a day without a key.
+
+### PaaS
+
+*   [ZexaHosting](https://zexahost.org) - Deploy Python or Node.js applications on a Swiss infrastructure for absolutely free, no credit card needed. The free tier gives you 0.25vCPU 256MiB RAM and 2GiB Storage, perfect for a simple bot. If we see interest, we will release paid plans as well. One app per user, suspended after 7 days turned off.
 
 ## [Dec 21, 2026](/content/2026/12/21/README.md)
 
@@ -1881,7 +1893,7 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 ### APIs, Data, and ML
 
-*   [IP Geolocation API by ipwho.org](https://ipwho.org/) - 2,000 free requests per day. Fast, enterprise grade API at non-enterprise prices. Trusted by developers, corporate, government and education clients. Servers in 12+ regions.
+*   [IP Geolocation API by ipwho.org](https://ipwho.org/) - 2,000 free requests per day, with every data field and no credit card. $10 a month (billed yearly) buys 250,000 requests per day. Fast, enterprise grade API at non-enterprise prices. Trusted by developers, startups, enterprises, agencies and public-sector teams in 100+ countries. Runs from 16 cities on 6 continents.
 *   [Mockerito](https://mockerito.com/) - Free mock REST API service providing realistic data across 9 domains (e-commerce, finance, healthcare, education, recruitment, social media, stock markets, weather, and aviation). No mandatory signup, no API keys, unlimited requests. Perfect for frontend prototyping, API testing, learning and teaching web development.
 
 ### Code Generation

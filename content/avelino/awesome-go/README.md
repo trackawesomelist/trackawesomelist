@@ -6,6 +6,17 @@ A curated list of awesome Go frameworks, libraries and software
 
 [ Daily / [Weekly](/content/avelino/awesome-go/week/README.md) / [Overview](/content/avelino/awesome-go/readme/README.md) ]
 
+## [Dec 24, 2026](/content/2026/12/24/README.md)
+
+### Artificial Intelligence
+
+*   [galdor (⭐11)](https://github.com/YasserCR/galdor) - Framework for building, orchestrating and observing AI agents.
+*   [milk (⭐8)](https://github.com/scoutme/milk) - Terminal AI coding assistant that routes prompts between a low-cost primary and a premium escalation agent, keeping sessions, memory and context across model switches.
+
+### Code Analysis / Libraries for creating HTTP middleware
+
+*   [gograph (⭐237)](https://github.com/ozgurcd/gograph) - Call graph, change impact, test selection and architecture boundary checks for Go repositories.
+
 ## [Dec 23, 2026](/content/2026/12/23/README.md)
 
 ### Authentication and Authorization
@@ -40,7 +51,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [go-snaps (⭐272)](https://github.com/gkampitakis/go-snaps) - Jest-like snapshot testing in Golang.
 
-### Other Software / Libraries for creating HTTP middlewares
+### Other Software / Libraries for creating HTTP middleware
 
 *   [adOmnia (⭐58)](https://github.com/Andrea-Cavallo/adOmnia) - Local-first desktop application with an API client, mock server, load testing, database and Kafka clients, and a Go IDE with debugging.
 
@@ -60,7 +71,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [haystak-tds-spi (⭐1)](https://github.com/RSKGroup/haystak-tds-spi) - TDS gateway that lets SQL Server clients query MongoDB, Elasticsearch and other non-SQL stores.
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [envdiff (⭐26)](https://github.com/GBerghoff/envdiff) - Snapshot, validate, and diff development environments across machines, CI, and containers.
 *   [infracanvas (⭐90)](https://github.com/bytestrix/InfraCanvas) - Live visual map of containers, pods, volumes, and deployments on any Linux server.
@@ -87,7 +98,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Dec 16, 2026](/content/2026/12/16/README.md)
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [snmp-olt-zte (⭐47)](https://github.com/Cepat-Kilat-Teknologi/snmp-olt-zte) - REST API for monitoring ZTE C320 and C300 GPON OLTs over SNMP.
 
@@ -95,7 +106,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ### Artificial Intelligence
 
-*   [deja-vu (⭐1.8k)](https://github.com/vshulcz/deja-vu) - Local session memory engine and MCP server indexing transcripts across coding agents with BM25 lexical search.
+*   [deja-vu (⭐2k)](https://github.com/vshulcz/deja-vu) - Local session memory engine and MCP server indexing transcripts across coding agents with BM25 lexical search.
 
 ### Continuous Integration
 
@@ -111,7 +122,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [skret (⭐1)](https://github.com/n24q02m/skret) - Secrets CLI wrapping cloud KMS and parameter stores without self-hosted servers.
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [NextDeploy (⭐13)](https://github.com/aynaash/NextDeploy) - Self-hosted deployment tool for Next.js apps on a Linux server, AWS Lambda or Cloudflare Workers.
 
@@ -123,9 +134,9 @@ A curated list of awesome Go frameworks, libraries and software
 
 ### Server Applications
 
-*   [s3-orchestrator (⭐87)](https://github.com/afreidah/s3-orchestrator) - Storage orchestration layer that places, replicates and moves data across S3-compatible providers behind one S3 endpoint, with read failover, per-provider quotas, and optional compression and encryption.
+*   [s3-orchestrator (⭐95)](https://github.com/afreidah/s3-orchestrator) - Storage orchestration layer that places, replicates and moves data across S3-compatible providers behind one S3 endpoint, with read failover, per-provider quotas, and optional compression and encryption.
 
-### Workflow Frameworks / Libraries for creating HTTP middlewares
+### Workflow Frameworks / Libraries for creating HTTP middleware
 
 *   [go-workflow (⭐117)](https://github.com/Azure/go-workflow) - Library to organize steps with dependencies into a DAG and run them concurrently, with per-step retry, timeout and callbacks.
 
@@ -135,7 +146,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [atago (⭐18)](https://github.com/nao1215/atago) - Test CLI behavior from YAML specs: exit codes, output, generated files, snapshots, and interactive terminals (PTY/TUI).
 
-### Code Analysis / Libraries for creating HTTP middlewares
+### Code Analysis / Libraries for creating HTTP middleware
 
 *   [open-code-review (⭐59k)](https://github.com/alibaba/open-code-review) - AI-powered code review CLI that reads Git diffs and generates structured review comments with line-level precision via LLM agents.
 
@@ -153,7 +164,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ### GUI
 
-*   [ImmyGo (⭐15)](https://github.com/amken3d/immygo) - Declarative GUI framework built on Gio, for desktop apps and the web as WebAssembly.
+*   [ImmyGo (⭐18)](https://github.com/amken3d/immygo) - Declarative GUI framework built on Gio, for desktop apps and the web as WebAssembly.
 
 ## [Dec 06, 2026](/content/2026/12/06/README.md)
 
@@ -186,21 +197,21 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [slop-chop (⭐5)](https://github.com/dcadolph/slop-chop) - Deterministic linter that flags and strips AI writing tells such as em dashes, stock phrases, and filler words.
 
-### Middlewares / Actual middlewares
+### Middleware / Actual middleware
 
 *   [kazrl (⭐5)](https://github.com/makennsky/kazrl) - Zero-dependency rate limiter with token bucket, leaky bucket and sliding window algorithms, middleware for net/http, Chi, Gin, Echo and Fiber, and an optional Redis backend.
 
-### Other Software / Libraries for creating HTTP middlewares
+### Other Software / Libraries for creating HTTP middleware
 
 *   [network-doctor (⭐462)](https://github.com/heymaikol/network-doctor) - Cross-platform terminal application for diagnosing DNS, TCP, TLS, HTTP, proxy, and path-MTU failures.
 
 ## [Dec 02, 2026](/content/2026/12/02/README.md)
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [sgh-cli (⭐2)](https://github.com/pradyb/sgh-cli) - CLI for bulk GitHub operations (branches, tags, pull requests, workflow runs, branch protection) across an entire organization.
 
-### Tutorials / Libraries for creating HTTP middlewares
+### Tutorials / Libraries for creating HTTP middleware
 
 *   [golang-bootcamp](https://academy.vivasoftltd.com/en/course-overview/golang-bootcamp) - Free, self-paced Go course in English with practice problems and a REST API project.
 
@@ -218,7 +229,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [miro-cli (⭐3)](https://github.com/olgasafonova/miro-cli) - CLI for the Miro REST API with JSON output, dry-run mode, and a local SQLite mirror for offline board search.
 
-### Middlewares / Actual middlewares
+### Middleware / Actual middleware
 
 *   [gorl (⭐150)](https://github.com/AliRizaAynaci/gorl) - Modular rate limiter with in-memory and atomic Redis Lua backends, four algorithms, and HTTP/Gin/Fiber/Echo middleware.
 
@@ -289,7 +300,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [shak (⭐65)](https://github.com/yashx/shak) - Type-safe validation built from generic, composable rule functions, without reflection or struct tags.
 
-### Other Software / Libraries for creating HTTP middlewares
+### Other Software / Libraries for creating HTTP middleware
 
 *   [go-smart-proxy (⭐0)](https://github.com/apeironlab/go-smart-proxy) - Local HTTP and SOCKS5 proxy that routes by network, destination rules and proxy chains, built for working behind NTLM proxies.
 
@@ -302,9 +313,9 @@ A curated list of awesome Go frameworks, libraries and software
 
 ### Goroutines
 
-*   [agilePool (⭐329)](https://github.com/Yiming1997/agilePool) - Goroutine pool with adaptive worker scaling, bounded concurrency, and overflow task buffering.
+*   [agilePool (⭐335)](https://github.com/Yiming1997/agilePool) - Goroutine pool with adaptive worker scaling, bounded concurrency, and overflow task buffering.
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [glsec (⭐28)](https://github.com/glsec/glsec) - Static security linter for GitLab CI/CD pipelines (.gitlab-ci.yml).
 
@@ -312,7 +323,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ### Blockchain
 
-*   [erpc (⭐817)](https://github.com/erpc/erpc) - Fault-tolerant RPC proxy for EVM and Solana chains with caching, failover, hedging and rate limiting.
+*   [erpc (⭐820)](https://github.com/erpc/erpc) - Fault-tolerant RPC proxy for EVM and Solana chains with caching, failover, hedging and rate limiting.
 
 ### Build Automation
 
@@ -320,9 +331,9 @@ A curated list of awesome Go frameworks, libraries and software
 
 ### Continuous Integration
 
-*   [zanadir (⭐196)](https://github.com/MustacheCase/zanadir) - Reports which security and quality checks a repository's CI is missing, and which cannot fail the build.
+*   [zanadir (⭐205)](https://github.com/MustacheCase/zanadir) - Reports which security and quality checks a repository's CI is missing, and which cannot fail the build.
 
-### Routers / Libraries for creating HTTP middlewares
+### Routers / Libraries for creating HTTP middleware
 
 *   [apex (⭐4)](https://github.com/vroomy/apex) - High-performance, zero-allocation HTTP router with trie-based routing and SIMD-accelerated path matching.
 
@@ -394,15 +405,15 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [BunGo (⭐3)](https://github.com/piotr-nierobisz/BunGo) - Full-stack framework pairing Go handlers with React (JSX/TSX) views compiled by an embedded esbuild, with no Node.js toolchain required.
 
-### Routers / Libraries for creating HTTP middlewares
+### Routers / Libraries for creating HTTP middleware
 
 *   [go-router (⭐2)](https://github.com/donseba/go-router) - Router on top of net/http's ServeMux with named routes, groups, mounts, host routing and middleware.
 
-### Workflow Frameworks / Libraries for creating HTTP middlewares
+### Workflow Frameworks / Libraries for creating HTTP middleware
 
 *   [Dagu (⭐4.9k)](https://github.com/dagucloud/dagu) - Workflow engine that runs DAGs of commands, containers, and HTTP calls defined in YAML.
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [nightingale (⭐14k)](https://github.com/ccfos/nightingale) - Self-hosted monitoring and alerting platform for metrics, logs, and databases.
 
@@ -458,7 +469,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [bus (⭐1)](https://github.com/korableg/bus) - Kafka event bus framework with protobuf-typed producer and consumer groups, retries, batch handlers and automatic offset commits.
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [pattyGraph (⭐4)](https://github.com/jwminton/pattyGraph) - Real-time NGINX log analyzer with an interactive TUI and JSONL output.
 
@@ -492,7 +503,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [PwnedCheck (⭐4)](https://github.com/mohamedation/PwnedCheck) - Command-line tool to check passwords against Have I Been Pwned breaches, with Bitwarden export support.
 
-### Other Software / Libraries for creating HTTP middlewares
+### Other Software / Libraries for creating HTTP middleware
 
 *   [gotermfx (⭐13)](https://github.com/mohamedation/gotermfx) - Zero-dependency terminal animation CLI with built-in effects and a small API for custom animations.
 
@@ -521,7 +532,7 @@ A curated list of awesome Go frameworks, libraries and software
 *   [onvif-go (⭐49)](https://github.com/0x524a/onvif-go) - ONVIF client, WS-Discovery and virtual camera server for IP cameras.
 *   [rtspeek (⭐2)](https://github.com/0x524a/rtspeek) - Library and CLI for probing RTSP streams and reporting reachability, latency, codecs, and resolutions.
 
-### Code Analysis / Libraries for creating HTTP middlewares
+### Code Analysis / Libraries for creating HTTP middleware
 
 *   [gocondense (⭐64)](https://github.com/abemedia/gocondense) - A gofmt-compatible formatter that condenses multi-line constructs onto single lines where they fit.
 
@@ -547,7 +558,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Oct 07, 2026](/content/2026/10/07/README.md)
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [Spinifex (⭐457)](https://github.com/mulgadc/spinifex) - Self-hosted, AWS-compatible cloud platform providing EC2, EBS, S3, VPC and IAM APIs for bare-metal, edge and on-premises infrastructure.
 
@@ -587,7 +598,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [prettycov (⭐3)](https://github.com/screwyprof/prettycov) - Draws a Go coverage profile as a package tree with a total on every row.
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [metricsd (⭐2)](https://github.com/0x524A/metricsd) - Lightweight metrics collector with plugin system, shipping to Prometheus, Splunk HEC, and HTTP JSON endpoints.
 
@@ -625,32 +636,32 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [nanoid (⭐37)](https://github.com/sixafter/nanoid) - Efficient, cryptographically secure generator for fast, concurrent NanoID and UUID creation.
 
-### Middlewares / Actual middlewares
+### Middleware / Actual middleware
 
 *   [apitally (⭐8)](https://github.com/apitally/apitally-go) - API monitoring and analytics middleware with metrics, logging, and alerts. Works with Chi, Echo, Fiber, and Gin.
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [lima (⭐23k)](https://github.com/lima-vm/lima) - Linux virtual machines with a focus on running containers and local VM workloads.
 
-### Other Software / Libraries for creating HTTP middlewares
+### Other Software / Libraries for creating HTTP middleware
 
 *   [claude-grep (⭐3)](https://github.com/evoleinik/claude-grep) - Search Claude Code session history with regex and semantic (vector) search.
 *   [SiteBrush (⭐3)](https://github.com/matveynator/sitebrush) - Keep the website. Retire WordPress. Turn an existing website into editable static HTML without rebuilding its design.
 
-### Conferences / Libraries for creating HTTP middlewares
+### Conferences / Libraries for creating HTTP middleware
 
 *   [GoWest Conference](https://gowestconf.com/) - Lehi, USA.
 
-### Free e-books / Libraries for creating HTTP middlewares
+### Free e-books / Libraries for creating HTTP middleware
 
 *   [An Introduction to Programming in Go](https://web.archive.org/web/20231228173204/https://www.golang-book.com/books/intro)
 
-### Websites / Libraries for creating HTTP middlewares
+### Websites / Libraries for creating HTTP middleware
 
 *   [ReadyToTouch (⭐2.1k)](https://github.com/readytotouch/readytotouch) - Open-source list of [companies](https://readytotouch.com/golang/companies) and [jobs](https://readytotouch.com/golang/jobs) using Go in production.
 
-### Tutorials / Libraries for creating HTTP middlewares
+### Tutorials / Libraries for creating HTTP middleware
 
 *   [Go Language Tutorial](https://www.tpointtech.com/go-tutorial) - Learn Go language Tutorial.
 *   [Programming for Lovers](https://programmingforlovers.com) - Free introductory programming course with Go code-alongs built around scientific applications.
@@ -697,7 +708,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [shadcn-templ (⭐1.8k)](https://github.com/axadrn/shadcn-templ) - Unofficial shadcn/ui port for Go and templ: accessible UI components with CLI and registry.
 
-### WebAssembly / Libraries for creating HTTP middlewares
+### WebAssembly / Libraries for creating HTTP middleware
 
 *   [wasmtime-go (⭐927)](https://github.com/bytecodealliance/wasmtime-go) - Go bindings for the Wasmtime WebAssembly runtime (WASI support, JIT/AOT, secure and fast embedding).
 
@@ -764,7 +775,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [coverage (⭐2)](https://github.com/jbunds/coverage) - A simple Web UI for Go test coverage, and the [go-test-coverage-html-report](https://github.com/marketplace/actions/go-test-coverage-html-report) reusable GitHub Action.
 
-### Workflow Frameworks / Libraries for creating HTTP middlewares
+### Workflow Frameworks / Libraries for creating HTTP middleware
 
 *   [durable-go (⭐5)](https://github.com/agenticenv/durable-go) - Durable execution engine for single-process Go apps and AI agents, with zero dependencies.
 
@@ -780,7 +791,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [geo-engine-go (⭐1)](https://github.com/AlexG695/geo-engine-go) - Official Go SDK for GeoEngine, offering high-performance geospatial data ingestion with single-digit millisecond latency.
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [sortie (⭐248)](https://github.com/sortie-ai/sortie) - Turn tracker tickets into autonomous coding agent sessions.
 
@@ -822,7 +833,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [gslog (⭐3)](https://github.com/maguro/gslog) - Google Cloud Logging handler for log/slog, with OpenTelemetry trace and baggage, and Kubernetes podinfo labels.
 
-### Workflow Frameworks / Libraries for creating HTTP middlewares
+### Workflow Frameworks / Libraries for creating HTTP middleware
 
 *   [GopherFlow (⭐14)](https://github.com/RealZimboGuy/gopherflow) - Durable workflow engine with a built-in web console, backed by Postgres, MySQL or SQLite.
 
@@ -860,7 +871,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [lazyteams (⭐19)](https://github.com/agmonetti/lazyteams) - Keyboard-driven terminal user interface for Microsoft Teams.
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [mq-studio (⭐112)](https://github.com/amigoer/mq-studio) - Cross-platform desktop client for managing and monitoring RocketMQ, RabbitMQ, Kafka, Pulsar, Redis Stream, MQTT, NATS, and ActiveMQ clusters.
 
@@ -874,7 +885,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [Casdoor (⭐15k)](https://github.com/casdoor/casdoor) - Identity and access management (IAM) and single sign-on (SSO) server with a web UI, supporting OAuth 2.0, OIDC, SAML, CAS and LDAP.
 
-### Other Software / Libraries for creating HTTP middlewares
+### Other Software / Libraries for creating HTTP middleware
 
 *   [Plakar (⭐2.5k)](https://github.com/PlakarKorp/plakar) - An encrypted, deduplicated, verifiable, and scalable backup engine with no vendor lock-in.
 
@@ -915,7 +926,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [wsmock (⭐0)](https://github.com/sing198/wsmock) - Expressive, zero-boilerplate WebSocket mock server for testing with fault injection and assertions.
 
-### Other Software / Libraries for creating HTTP middlewares
+### Other Software / Libraries for creating HTTP middleware
 
 *   [dispositio (⭐13)](https://github.com/tsraveling/dispositio) - Terminal tool for planning large projects in simple markdown.
 *   [GURL (⭐5)](https://github.com/matveynator/gurl) - When CURL says your SSL library is too old — use GURL. One file. Zero SSL dependencies.
@@ -946,7 +957,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [ws-reconnect (⭐0)](https://github.com/sing198/ws-reconnect) - Resilient WebSocket client with automatic reconnection, exponential backoff, and heartbeat management.
 
-### Other Software / Libraries for creating HTTP middlewares
+### Other Software / Libraries for creating HTTP middleware
 
 *   [ScheduleGate (⭐2)](https://github.com/gjunqueira-sys/ScheduleGate) - DCMA 14-point schedule assessment CLI for MS Project Excel/CSV exports.
 
@@ -985,7 +996,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Aug 26, 2026](/content/2026/08/26/README.md)
 
-### Other Software / Libraries for creating HTTP middlewares
+### Other Software / Libraries for creating HTTP middleware
 
 *   [KeibiDrop (⭐75)](https://github.com/KeibiSoft/KeibiDrop) - On-demand peer-to-peer filesystem that mounts a remote folder and hides link latency with read-ahead, end-to-end encrypted with hybrid X25519 and ML-KEM-1024.
 
@@ -1052,7 +1063,7 @@ A curated list of awesome Go frameworks, libraries and software
 *   [chicha-ip-proxy (⭐5)](https://github.com/matveynator/chicha-ip-proxy) - Zero-configuration TCP/UDP port proxy with autostart, IP-based access control, and OS-level network stack tuning.
 *   [netchan (⭐9)](https://github.com/matveynator/netchan) - Network Channels (netchan) for Golang: Secure, cluster-ready, supports nested channels & any data type. Inspired by Rob Pike.
 
-### Other Software / Libraries for creating HTTP middlewares
+### Other Software / Libraries for creating HTTP middleware
 
 *   [chicha-isotope-map (⭐15)](https://github.com/matveynator/chicha-isotope-map) - Self-hosted public radiation map for importing, analyzing, and visualizing measurement tracks.
 
@@ -1119,7 +1130,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Aug 04, 2026](/content/2026/08/04/README.md)
 
-### Code Analysis / Libraries for creating HTTP middlewares
+### Code Analysis / Libraries for creating HTTP middleware
 
 *   [deadmono (⭐3)](https://github.com/arxeiss/deadmono) - Wrapper around deadcode for detection of dead code in Go monorepo.
 
@@ -1145,7 +1156,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [roamr (⭐9)](https://github.com/sourabh-khot65/roamr) - CLI that scores nearby saved WiFi networks and tells you which to use, and why.
 
-### Code Analysis / Libraries for creating HTTP middlewares
+### Code Analysis / Libraries for creating HTTP middleware
 
 *   [ast-metrics (⭐183)](https://github.com/ast-metrics/ast-metrics) - Static code analyzer for Go and other languages: complexity, coupling, cohesion and maintainability metrics, with HTML, JSON, Markdown and SARIF reports.
 
@@ -1190,11 +1201,11 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [aichteeteapee (⭐1)](https://github.com/psyb0t/aichteeteapee) - Batteries-included HTTP server library with a router, middleware stack, WebSocket hubs, file uploads, and OpenAPI validation.
 
-### Go Generate Tools / Libraries for creating HTTP middlewares
+### Go Generate Tools / Libraries for creating HTTP middleware
 
 *   [oapixconstgen (⭐0)](https://github.com/psyb0t/oapixconstgen) - Generate typed Go constants from an OpenAPI spec's x-constants extension.
 
-### Go Tools / Libraries for creating HTTP middlewares
+### Go Tools / Libraries for creating HTTP middleware
 
 *   [gofindimpl (⭐4)](https://github.com/psyb0t/gofindimpl) - Find all structs that implement a given Go interface across a codebase.
 
@@ -1301,7 +1312,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Jul 07, 2026](/content/2026/07/07/README.md)
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [gitl (⭐1)](https://github.com/akomyagin/gitl) - AI review of git commit ranges with risk scoring (low/medium/high), changelog generation, and multi-repo activity digest. GitHub Action included.
 
@@ -1313,7 +1324,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Jul 04, 2026](/content/2026/07/04/README.md)
 
-### Other Software / Libraries for creating HTTP middlewares
+### Other Software / Libraries for creating HTTP middleware
 
 *   [LightCMS (⭐38)](https://github.com/jonradoff/lightcms) - Self-hosted content management system with static page generation, role-based access control, and an MCP server for agent-driven content operations.
 
@@ -1415,7 +1426,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [httper (⭐1)](https://github.com/gustofarbi/httper) - CLI runner for JetBrains .http files with scripting, assertions, gRPC, and load testing.
 
-### Style Guides / Libraries for creating HTTP middlewares
+### Style Guides / Libraries for creating HTTP middleware
 
 *   [enra/go-styleguide](https://codeberg.org/enra/go-styleguide)
 
@@ -1447,13 +1458,13 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Jun 14, 2026](/content/2026/06/14/README.md)
 
-### Other Software / Libraries for creating HTTP middlewares
+### Other Software / Libraries for creating HTTP middleware
 
 *   [GooseForum (⭐157)](https://github.com/leancodebox/GooseForum) - Self-hosted forum platform built with Go, Vue, and Tailwind CSS.
 
 ## [Jun 13, 2026](/content/2026/06/13/README.md)
 
-### Webhooks Server / Libraries for creating HTTP middlewares
+### Webhooks Server / Libraries for creating HTTP middleware
 
 *   [HookRun (⭐12)](https://github.com/bluvenr/hookrun) - Lightweight webhook action engine (\~3MB single binary, zero deps) that executes commands and scripts from YAML rules with token/HMAC/IP auth and hot reload.
 
@@ -1558,21 +1569,21 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [GOKe (⭐103)](https://github.com/kjkrol/goke) - Data-Oriented (DOD), archetype-based ECS engine utilizing an L1 cache-aligned chunked SoA layout for predictable, stepless memory growth and zero-allocation execution paths.
 
-### Workflow Frameworks / Libraries for creating HTTP middlewares
+### Workflow Frameworks / Libraries for creating HTTP middleware
 
 *   [Flowbaker (⭐205)](https://github.com/flowbaker/flowbaker) - Self-hosted execution engine for building, connecting, and automating no-code workflows.
 
-### Code Analysis / Libraries for creating HTTP middlewares
+### Code Analysis / Libraries for creating HTTP middleware
 
 *   [structalign (⭐9)](https://github.com/peczenyj/structalign) - Shows how a struct's fields could be reordered to use less memory, printing a diff instead of rewriting files.
 
-### Other Software / Libraries for creating HTTP middlewares
+### Other Software / Libraries for creating HTTP middleware
 
 *   [tldx (⭐1.9k)](https://github.com/brandonyoungdev/tldx) - Bulk domain availability checker using RDAP, DNS, and WHOIS fallback with keyword permutation generation.
 
 ## [May 22, 2026](/content/2026/05/22/README.md)
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [Updatecli (⭐1k)](https://github.com/updatecli/updatecli) - A universal declarative update policy engine.
 
@@ -1590,7 +1601,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [go-testing (⭐6)](https://github.com/tkrop/go-testing) - Go testing extension, that allows a simple setup of strongly isolated unit, component, and integration test providing advanced mock support extending gomock and gock.
 
-### Other Software / Libraries for creating HTTP middlewares
+### Other Software / Libraries for creating HTTP middleware
 
 *   [mdv (⭐3)](https://github.com/Allra-Fintech/mdv) - CLI tool that renders Markdown files in the browser with live reload, GFM, syntax highlighting, Mermaid diagrams, and PDF export.
 
@@ -1699,7 +1710,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [Razify (⭐20)](https://github.com/Hossiy21/razify) - CLI to scan, validate and audit .env files for leaked secrets and environment drift.
 
-### Other Software / Libraries for creating HTTP middlewares
+### Other Software / Libraries for creating HTTP middleware
 
 *   [mac-cleanup-go (⭐470)](https://github.com/2ykwang/mac-cleanup-go) - Preview-first TUI for cleaning macOS caches, logs, and temporary files.
 
@@ -1709,7 +1720,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [tickstem/heartbeat (⭐1)](https://github.com/tickstem/heartbeat) - Go client for dead-man's switch heartbeat monitoring: ping a URL after each job run and get alerted by email if pings stop arriving.
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [tickstem/uptime (⭐2)](https://github.com/tickstem/uptime) - Go client for HTTP uptime monitoring with SSL expiry alerts and configurable response assertions.
 *   [zerohand (⭐1)](https://github.com/nilpoona/zerohand) - A simple and efficient load testing tool for Web APIs.
@@ -1758,7 +1769,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [gomock (⭐7)](https://github.com/vibridi/gomock) - CLI tool to generate typed and framework-agnostic interface mocks, with support for generics.
 
-### Routers / Libraries for creating HTTP middlewares
+### Routers / Libraries for creating HTTP middleware
 
 *   [Fox (⭐14)](https://github.com/fox-toolkit/fox) - A high-performance HTTP router for building reverse proxies and API gateways, with first-class support for mutating routes at runtime.
 
@@ -1812,7 +1823,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [redact (⭐2)](https://github.com/alesr/redact) - Redact sensitive information from slog-based logs using a configurable pipeline.
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [pingtower (⭐8)](https://github.com/crleonard/pingtower) - Lightweight self-hosted uptime monitor for websites and APIs.
 
@@ -1826,7 +1837,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [goshs (⭐1k)](https://github.com/patrickhener/goshs) - SimpleHTTPServer replacement with file upload/download, WebDAV, SFTP, SMB, TLS, authentication, and share links.
 
-### Code Analysis / Libraries for creating HTTP middlewares
+### Code Analysis / Libraries for creating HTTP middleware
 
 *   [gomarklint (⭐21)](https://github.com/shinagawa-web/gomarklint) - Markdown linter with built-in HTTP link validation, single binary, no Node.js required.
 
@@ -1954,7 +1965,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [str (⭐10)](https://github.com/schigh/str) - Pipeline-first string toolkit for composing transformations.
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [aws-doctor (⭐441)](https://github.com/elC0mpa/aws-doctor) - Diagnose AWS costs, detect idle resources, and optimize cloud spending directly from your terminal 🩺 ☁️.
 
@@ -2002,7 +2013,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Mar 22, 2026](/content/2026/03/22/README.md)
 
-### Other Software / Libraries for creating HTTP middlewares
+### Other Software / Libraries for creating HTTP middleware
 
 *   [CrunchyCleaner (⭐197)](https://github.com/Knuspii/CrunchyCleaner) - A lightweight, software cache cleanup tool for Windows & Linux.
 
@@ -2012,7 +2023,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [broker (⭐14)](https://github.com/qvcloud/broker) - Production-grade messaging abstraction with a unified API for various brokers and built-in OpenTelemetry integration.
 
-### Code Analysis / Libraries for creating HTTP middlewares
+### Code Analysis / Libraries for creating HTTP middleware
 
 *   [stto (⭐46)](https://github.com/mainak55512/stto) - A light-weight superfast line of code counter written in pure Go.
 
@@ -2022,7 +2033,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [loom (⭐126)](https://github.com/loom-go/loom) - Signal-based reactive components framework for building TUIs.
 
-### Conferences / Libraries for creating HTTP middlewares
+### Conferences / Libraries for creating HTTP middleware
 
 *   [GopherCon Africa](https://gophercon.africa/) - Nairobi, Kenya.
 
@@ -2116,7 +2127,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Mar 10, 2026](/content/2026/03/10/README.md)
 
-### Other Software / Libraries for creating HTTP middlewares
+### Other Software / Libraries for creating HTTP middleware
 
 *   [onWatch (⭐787)](https://github.com/onllm-dev/onWatch) - Monitor AI API quotas across providers locally with historical tracking, alerts, and a web dashboard to avoid surprise throttling and budget overruns.
 
@@ -2126,7 +2137,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [deheap (⭐18)](https://github.com/aalpar/deheap) - Doubly-ended heap (min-max heap) with O(log n) access to both minimum and maximum elements.
 
-### Benchmarks / Libraries for creating HTTP middlewares
+### Benchmarks / Libraries for creating HTTP middleware
 
 *   [vizb (⭐92)](https://github.com/goptics/vizb) - A CLI tool to visualize Go benchmark data in 4D.
 
@@ -2148,7 +2159,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [pending (⭐7)](https://github.com/kahoon/pending) - ID-based debounced task scheduler for deferred tasks with cancellation, graceful shutdown, and optional concurrency limits.
 
-### Routers / Libraries for creating HTTP middlewares
+### Routers / Libraries for creating HTTP middleware
 
 *   [fursy (⭐16)](https://github.com/coregx/fursy) - HTTP router with type-safe generic handlers, automatic OpenAPI 3.1 generation from code, and RFC 9457 error responses.
 
@@ -2172,7 +2183,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [protoc-gen-httpgo (⭐27)](https://github.com/MUlt1mate/protoc-gen-httpgo) - Generate HTTP server and client from protobuf.
 
-### Conferences / Libraries for creating HTTP middlewares
+### Conferences / Libraries for creating HTTP middleware
 
 *   [GopherCon China](https://gophercon.com.cn) - Shanghai, China.
 
@@ -2194,11 +2205,11 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [go-safecast (⭐91)](https://github.com/ccoVeille/go-safecast) - Safe number type conversion library that prevents integer overflow and underflow (addresses gosec G115 and CWE-190).
 
-### Windows / Libraries for creating HTTP middlewares
+### Windows / Libraries for creating HTTP middleware
 
 *   [windowsupdate (⭐14)](https://github.com/ceshihao/windowsupdate) - A Golang binding for Windows Update Agent API using go-ole.
 
-### Go Tools / Libraries for creating HTTP middlewares
+### Go Tools / Libraries for creating HTTP middleware
 
 *   [govisual (⭐684)](https://github.com/doganarif/govisual) - Zero-config, pure-Go HTTP request visualizer & debugger for local Go web development.
 
@@ -2247,16 +2258,16 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [coregex (⭐328)](https://github.com/coregx/coregex) - Production regex engine with Rust regex-crate architecture: multi-engine DFA/NFA, SIMD prefilters, drop-in stdlib replacement.
 
-### Go Tools / Libraries for creating HTTP middlewares
+### Go Tools / Libraries for creating HTTP middleware
 
 *   [lensm (⭐3.7k)](https://github.com/loov/lensm) - Go assembly and source viewer.
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [colima (⭐32k)](https://github.com/abiosoft/colima) - Container runtimes on macOS (and Linux) with minimal setup.
 *   [kubefwd (⭐4.2k)](https://github.com/txn2/kubefwd) - Bulk Kubernetes port forwarding with unique IPs per service for local development.
 
-### Other Software / Libraries for creating HTTP middlewares
+### Other Software / Libraries for creating HTTP middleware
 
 *   [Backrest (⭐8.2k)](https://github.com/garethgeorge/backrest) - Web-based UI and orchestrator for restic backup.
 
@@ -2282,7 +2293,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Dec 09, 2025](/content/2025/12/09/README.md)
 
-### Tutorials / Libraries for creating HTTP middlewares
+### Tutorials / Libraries for creating HTTP middleware
 
 *   [50 Shades of Go](https://golang50shades.github.io/) - Traps, Gotchas, and Common Mistakes for New Golang Devs.
 
@@ -2498,7 +2509,7 @@ A curated list of awesome Go frameworks, libraries and software
 *   [go-api-boot (⭐35)](https://github.com/SaiNageswarS/go-api-boot) - A gRpc-first micro-service framework. Features include ODM support for Mongo, cloud resource support (AWS/Azure/Google), and a fluent dependency injection which is customized for gRpc. Additionally, grpc-web is supported directly, enabling browser access to all gRpc APIs without a proxy.
 *   [Xun (⭐93)](https://github.com/yaitoo/xun) - Web framework built on Go's built-in html/template and net/http package’s router. It is designed to be lightweight, fast, and easy to use while providing a simple and intuitive API for building web applications with advanced features such as middleware, routing, and template rendering.
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [chaosmonkey (⭐17k)](https://github.com/Netflix/chaosmonkey) - A resiliency tool that helps applications tolerate random instance failures.
 *   [docker-volume-backup (⭐4.1k)](https://github.com/offen/docker-volume-backup) - Backup Docker volumes locally or to any S3, WebDAV, Azure Blob Storage, Dropbox or SSH compatible storage.
@@ -2508,15 +2519,15 @@ A curated list of awesome Go frameworks, libraries and software
 *   [podman-tui (⭐1.3k)](https://github.com/containers/podman-tui) - Terminal UI for Podman management.
 *   [sigma (⭐181)](https://github.com/go-sigma/sigma) - OCI-native container image registry, support OCI-native artifact, scan artifact, image build etc.
 
-### Other Software / Libraries for creating HTTP middlewares
+### Other Software / Libraries for creating HTTP middleware
 
 *   [bluetuith (⭐1.4k)](https://github.com/bluetuith-org/bluetuith) - TUI Bluetooth manager for Linux.
 
-### Free e-books / Libraries for creating HTTP middlewares
+### Free e-books / Libraries for creating HTTP middleware
 
 *   [The Little Go Book (⭐2.4k)](https://github.com/karlseguin/the-little-go-book)
 
-### Websites / Libraries for creating HTTP middlewares
+### Websites / Libraries for creating HTTP middleware
 
 *   [Libs.tech](https://libs.tech/go) – Awesome Go libraries and hidden gems
 
@@ -2600,15 +2611,15 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [guid (⭐75)](https://github.com/sdrapkin/guid) - Fast cryptographically safe Guid generator for Go (\~10x faster than `uuid`).
 
-### Go Tools / Libraries for creating HTTP middlewares
+### Go Tools / Libraries for creating HTTP middleware
 
 *   [gotutor (⭐90)](https://github.com/ahmedakef/gotutor) - Online Go Debugger & Visualizer.
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [dish (⭐279)](https://github.com/thevxn/dish) - A lightweight, remotely configurable monitoring service.
 
-### Guided Learning / Libraries for creating HTTP middlewares
+### Guided Learning / Libraries for creating HTTP middleware
 
 *   [The Go Interview Practice (⭐2.5k)](https://github.com/RezaSi/go-interview-practice) - A GitHub repository offering coding challenges for Go technical interview preparation.
 
@@ -2671,7 +2682,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Mar 26, 2025](/content/2025/03/26/README.md)
 
-### Go Tools / Libraries for creating HTTP middlewares
+### Go Tools / Libraries for creating HTTP middleware
 
 *   [go-template-playground](https://bartventer.github.io/go-template-playground/) - An interactive environment to create and test Go templates.
 
@@ -2701,13 +2712,13 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Feb 21, 2025](/content/2025/02/21/README.md)
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [aptly (⭐2.9k)](https://github.com/aptly-dev/aptly) - aptly is a Debian repository management tool.
 
 ## [Feb 16, 2025](/content/2025/02/16/README.md)
 
-### Meetups / Libraries for creating HTTP middlewares
+### Meetups / Libraries for creating HTTP middleware
 
 *   [Go Ireland - Dublin](https://www.meetup.com/goireland/)
 
@@ -2739,7 +2750,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [embed](https://pkg.go.dev/embed) - Package embed provides access to files embedded in the running Go program.
 
-### Tutorials / Libraries for creating HTTP middlewares
+### Tutorials / Libraries for creating HTTP middleware
 
 *   [How to Implement Role-Based Access Control (RBAC) Authorization in Golang](https://www.permit.io/blog/role-based-access-control-rbac-authorization-in-golang) - A guide to implementing Role-Based Access Control (RBAC) in Golang, including code examples, covering various methods to secure app endpoints with role-based authorization.
 
@@ -2803,17 +2814,17 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [xpool (⭐8)](https://github.com/peczenyj/xpool) - Yet another golang type safe object pool using generics.
 
-### XML / Libraries for creating HTTP middlewares
+### XML / Libraries for creating HTTP middleware
 
 *   [xmlquery (⭐489)](https://github.com/antchfx/xmlquery) - xmlquery is Golang XPath package for XML query.
 
-### Other Software / Libraries for creating HTTP middlewares
+### Other Software / Libraries for creating HTTP middleware
 
 *   [goblin](https://goblin.run) - Cloud builder for CLI's written in go lang
 *   [Layli](https://layli.app) - Draw pretty layout diagrams as code.
 *   [tinycare-tui (⭐22)](https://github.com/DMcP89/tinycare-tui) - Small terminal app that shows git commits from the last 24 hours and week, current weather, some self care advice, a joke, and you current todo list tasks.
 
-### Meetups / Libraries for creating HTTP middlewares
+### Meetups / Libraries for creating HTTP middleware
 
 *   [Golang Milano](https://www.meetup.com/golang-milano/)
 *   [Golang Roma](https://www.meetup.com/golangroma/)
@@ -2852,11 +2863,11 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [entpassgen (⭐7)](https://github.com/andreimerlescu/entpassgen) - Entropy Password Generator with extensive command line arguments to generate random strings securely including digits, passwords, and passwords built using obscure dictionary words mixed with symbols and digits.
 
-### Webhooks Server / Libraries for creating HTTP middlewares
+### Webhooks Server / Libraries for creating HTTP middleware
 
 *   [WebhookX (⭐301)](https://github.com/webhookx-io/webhookx) - A webhooks gateway for message receiving, processing, and reliable delivering.
 
-### Other Software / Libraries for creating HTTP middlewares
+### Other Software / Libraries for creating HTTP middleware
 
 *   [Chapar (⭐764)](https://github.com/chapar-rest/chapar) - Chapar is a cross-platform Postman alternative built with go, aims to help developers to test their api endpoints. it support http and grpc protocols.
 
@@ -2926,7 +2937,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Nov 29, 2024](/content/2024/11/29/README.md)
 
-### Websites / Libraries for creating HTTP middlewares
+### Websites / Libraries for creating HTTP middleware
 
 *   [Golang Nugget](https://golangnugget.com) - A weekly roundup of the best Go content, delivered to your inbox every Monday.
 
@@ -2985,11 +2996,11 @@ A curated list of awesome Go frameworks, libraries and software
 *   [Zog (⭐1.2k)](https://github.com/Oudwins/zog) - A [Zod (⭐45k)](https://github.com/colinhacks/zod) inspired schema builder for runtime value parsing and validation.
     **[⬆ back to top](#contents)**
 
-### Workflow Frameworks / Libraries for creating HTTP middlewares
+### Workflow Frameworks / Libraries for creating HTTP middleware
 
 *   [workflow (⭐265)](https://github.com/luno/workflow) - A tech stack agnostic Event Driven Workflow framework.
 
-### Zero Trust / Libraries for creating HTTP middlewares
+### Zero Trust / Libraries for creating HTTP middleware
 
 *   [OpenZiti (⭐4.5k)](https://github.com/openziti/ziti) - A full, open source zero trust overlay network. Including numerous SDKs for numerous languages such as [golang (⭐134)](https://github.com/openziti/sdk-golang) allowing you to embed zero trust principles directly into your applications. The [OpenZiti Test Kitchen](https://github.com/openziti-test-kitchen) has numerous examples to draw inspiration from including a [zero trust ssh client - zssh (⭐46)](https://github.com/openziti-test-kitchen/zssh)
 
@@ -2999,7 +3010,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [vdf (⭐67)](https://github.com/andygrunwald/vdf) - A Lexer and Parser for Valves Data Format (known as vdf) written in Go.
 
-### Code Analysis / Libraries for creating HTTP middlewares
+### Code Analysis / Libraries for creating HTTP middleware
 
 *   [fatcontext (⭐83)](https://github.com/Crocmagnon/fatcontext) - Fatcontext detects nested contexts in loops or function literals.
 
@@ -3042,7 +3053,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Oct 22, 2024](/content/2024/10/22/README.md)
 
-### Workflow Frameworks / Libraries for creating HTTP middlewares
+### Workflow Frameworks / Libraries for creating HTTP middleware
 
 *   [go-taskflow (⭐646)](https://github.com/noneback/go-taskflow) - A taskflow-like General-purpose Task-parallel Programming Framework with integrated visualizer and profiler.
 
@@ -3058,11 +3069,11 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Oct 17, 2024](/content/2024/10/17/README.md)
 
-### Free e-books / Libraries for creating HTTP middlewares
+### Free e-books / Libraries for creating HTTP middleware
 
 *   [Build a blockchain from scratch in Go with gRPC (⭐555)](https://github.com/volodymyrprokopyuk/go-blockchain) - The foundational and practical guide for effectively learning and progressively building a blockchain from scratch in Go with gRPC.
 
-### Guided Learning / Libraries for creating HTTP middlewares
+### Guided Learning / Libraries for creating HTTP middleware
 
 *   [The Go Skill Tree](https://labex.io/skilltrees/go) - A structured learning path that combines both free and premium resources.
 
@@ -3172,7 +3183,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [abstruse (⭐964)](https://github.com/bleenco/abstruse) - Abstruse is a distributed CI platform.
 
-### Go Tools / Libraries for creating HTTP middlewares
+### Go Tools / Libraries for creating HTTP middleware
 
 *   [MoniGO (⭐413)](https://github.com/iyashjayesh/monigo) - A performance monitoring library for Go applications. It provides real-time insights into application performance! 🚀
 
@@ -3232,16 +3243,16 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [go-yapla](https://gitlab.com/adrienK/go-yapla) - Go client library for the Yapla v2.0 API.
 
-### Code Analysis / Libraries for creating HTTP middlewares
+### Code Analysis / Libraries for creating HTTP middleware
 
 *   [goreturns (⭐538)](https://github.com/sqs/goreturns) - Adds zero-value return statements to match the func return types.
 *   [wrapcheck (⭐375)](https://github.com/tomarrell/wrapcheck) - A linter to check that errors from external packages are wrapped.
 
-### Websites / Libraries for creating HTTP middlewares
+### Websites / Libraries for creating HTTP middleware
 
 *   [Code with Mukesh](https://codewithmukesh.com/categories/golang) - Software Engineer and Blogs @ codewithmukesh.com.
 
-### Tutorials / Libraries for creating HTTP middlewares
+### Tutorials / Libraries for creating HTTP middleware
 
 *   [GraphQL with Go](https://hasura.io/learn/graphql/backend-stack/languages/go/) - Learn how to create a Go GraphQL server and client with code generation. Also includes creating REST endpoints.
 
@@ -3255,7 +3266,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [go-wkhtmltopdf (⭐1.2k)](https://github.com/SebastiaanKlippert/go-wkhtmltopdf) - A package to convert an HTML template to a PDF file.
 
-### Tutorials / Libraries for creating HTTP middlewares
+### Tutorials / Libraries for creating HTTP middleware
 
 *   [golang-examples (⭐1.7k)](https://github.com/SimonWaldherr/golang-examples) - Many examples to learn Golang.
 
@@ -3271,7 +3282,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Sep 02, 2024](/content/2024/09/02/README.md)
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [alaz (⭐707)](https://github.com/ddosify/alaz) - Effortless, Low-Overhead, eBPF-based Kubernetes Monitoring.
 
@@ -3281,7 +3292,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [tun2socks (⭐5.6k)](https://github.com/xjasonlyu/tun2socks) - A pure go implementation of tun2socks powered by [gVisor](https://gvisor.dev/) TCP/IP stack.
 
-### Meetups / Libraries for creating HTTP middlewares
+### Meetups / Libraries for creating HTTP middleware
 
 *   [Nairobi Gophers](https://www.meetup.com/nairobi-gophers/)
 
@@ -3343,7 +3354,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [luks.go (⭐100)](https://github.com/anatol/luks.go) - Pure Golang library to manage LUKS partitions.
 
-### Webhooks Server / Libraries for creating HTTP middlewares
+### Webhooks Server / Libraries for creating HTTP middleware
 
 *   [webhooked (⭐43)](https://github.com/42Atomys/webhooked) - A webhook receiver on steroids: handle, secure, format and store a Webhook payload has never been easier.
 
@@ -3363,7 +3374,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Aug 15, 2024](/content/2024/08/15/README.md)
 
-### Other Software / Libraries for creating HTTP middlewares
+### Other Software / Libraries for creating HTTP middleware
 
 *   [JuiceFS (⭐15k)](https://github.com/juicedata/juicefs) - Distributed POSIX file system built on top of Redis and AWS S3.
 *   [sonic (⭐2.1k)](https://github.com/go-sonic/sonic) - Sonic is a Go Blogging Platform. Simple and Powerful.
@@ -3409,11 +3420,11 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [fastuuid (⭐1)](https://github.com/rekby/fastuuid) - Fast generate UUIDv4 as string or bytes.
 
-### Workflow Frameworks / Libraries for creating HTTP middlewares
+### Workflow Frameworks / Libraries for creating HTTP middleware
 
 *   [Cadence-client (⭐381)](https://github.com/uber-go/cadence-client) - A framework for authoring workflows and activities running on top of the Cadence orchestration engine made by Uber.
 
-### Benchmarks / Libraries for creating HTTP middlewares
+### Benchmarks / Libraries for creating HTTP middleware
 
 *   [golang-benchmarks (⭐144)](https://github.com/SimonWaldherr/golang-benchmarks) - a collection of golang benchmarks.
 
@@ -3457,7 +3468,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [cookie (⭐114)](https://github.com/syntaqx/cookie) - Cookie struct parsing and helper package.
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [KubeVPN (⭐1.4k)](https://github.com/kubenetworks/kubevpn) - KubeVPN offers a Cloud-Native Dev Environment that seamlessly connects to your Kubernetes cluster network.
 
@@ -3469,7 +3480,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Jul 25, 2024](/content/2024/07/25/README.md)
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [tlm (⭐1.5k)](https://github.com/yusufcanb/tlm) - Local cli copilot, powered by CodeLLaMa
 
@@ -3581,11 +3592,11 @@ A curated list of awesome Go frameworks, libraries and software
 *   [Fastschema (⭐576)](https://github.com/fastschema/fastschema) - A flexible Go web framework and Headless CMS.
 *   [Gone (⭐130)](https://github.com/gone-io/gone) - A lightweight dependency injection and web framework inspired by Spring.
 
-### WebAssembly / Libraries for creating HTTP middlewares
+### WebAssembly / Libraries for creating HTTP middleware
 
 *   [Extism Go SDK (⭐187)](https://github.com/extism/go-sdk) - Universal, cross-language WebAssembly framework for building plug-in systems and polyglot apps.
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [KusionStack (⭐1.3k)](https://github.com/KusionStack/kusion) - A unified programmable configuration techstack to deliver modern app in 'platform as code' and 'infra as code' approach.
 
@@ -3688,7 +3699,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [disgo (⭐116)](https://github.com/switchupcb/disgo) - Go API Wrapper for the Discord API.
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [kubeblocks (⭐3.2k)](https://github.com/apecloud/kubeblocks) - KubeBlocks is an open-source control plane that runs and manages databases, message queues and other data infrastructure on K8s.
 *   [podinfo (⭐6.1k)](https://github.com/stefanprodan/podinfo) - Podinfo is a tiny web application made with Go that showcases best practices of running microservices in Kubernetes. Podinfo is used by CNCF projects like Flux and Flagger for end-to-end testing and workshops.
@@ -3731,7 +3742,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [go-astiav (⭐752)](https://github.com/asticode/go-astiav) - Better C bindings for ffmpeg in GO.
 
-### Go Tools / Libraries for creating HTTP middlewares
+### Go Tools / Libraries for creating HTTP middleware
 
 *   [go-size-analyzer (⭐2.2k)](https://github.com/Zxilly/go-size-analyzer) - Analyze and visualize the size of dependencies in compiled Golang binaries, providing insight into their impact on the final build.
 
@@ -3755,7 +3766,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Apr 21, 2024](/content/2024/04/21/README.md)
 
-### Meetups / Libraries for creating HTTP middlewares
+### Meetups / Libraries for creating HTTP middleware
 
 *   [Lagos Gophers](https://www.meetup.com/GolangNigeria/)
 
@@ -3779,7 +3790,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Mar 22, 2024](/content/2024/03/22/README.md)
 
-### Other Software / Libraries for creating HTTP middlewares
+### Other Software / Libraries for creating HTTP middleware
 
 *   [Wave Terminal](https://waveterm.dev) - Wave is an open-source, AI-native terminal built for seamless developer workflows with inline rendering, a modern UI, and persistent sessions.
 
@@ -3807,13 +3818,13 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Mar 09, 2024](/content/2024/03/09/README.md)
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [tau (⭐5.2k)](https://github.com/taubyte/tau) - Easily build Cloud Computing Platforms with features like Serverless WebAssembly Functions, Frontend Hosting, CI/CD, Object Storage, K/V Database, and Pub-Sub Messaging.
 
 ## [Mar 07, 2024](/content/2024/03/07/README.md)
 
-### E-books for purchase / Libraries for creating HTTP middlewares
+### E-books for purchase / Libraries for creating HTTP middleware
 
 *   [Go in Practice, Second Edition](https://www.manning.com/books/go-in-practice-second-edition) - Your practical guide on the ins-and-outs of Go development, covering the standard library and the most important tools from Go’s powerful ecosystem.
 
@@ -3839,11 +3850,11 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [autocert](https://pkg.go.dev/golang.org/x/crypto/acme/autocert) - Auto provision Let's Encrypt certificates and start a TLS server.
 
-### Code Analysis / Libraries for creating HTTP middlewares
+### Code Analysis / Libraries for creating HTTP middleware
 
 *   [goimports](https://pkg.go.dev/golang.org/x/tools/cmd/goimports) - Tool to fix (add, remove) your Go imports automatically.
 
-### Websites / Libraries for creating HTTP middlewares
+### Websites / Libraries for creating HTTP middleware
 
 *   [pkg.go.dev](https://pkg.go.dev/) - Documentation for open source Go packages.
 
@@ -3873,7 +3884,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [CQL (⭐17)](https://github.com/FrancoLiberali/cql) - Built on top of GORM, adds compile-time verified queries based on auto-generated code.
 
-### Tutorials / Libraries for creating HTTP middlewares
+### Tutorials / Libraries for creating HTTP middleware
 
 *   [Understanding Go in a visual way](https://dev.to/aurelievache/series/26234) - Learn Go visually
 
@@ -3919,7 +3930,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [Yokai (⭐838)](https://github.com/ankorstore/yokai) - Simple, modular, and observable Go framework for backend applications.
 
-### Workflow Frameworks / Libraries for creating HTTP middlewares
+### Workflow Frameworks / Libraries for creating HTTP middleware
 
 *   [go-dag (⭐43)](https://github.com/rhosocial/go-dag) - A framework developed in Go that manages the execution of workflows described by directed acyclic graphs.
 
@@ -3951,7 +3962,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [Lit (⭐28)](https://github.com/jvcoutinho/lit) - Highly performant declarative web framework for Golang, aiming for simplicity and quality of life.
 
-### Go Tools / Libraries for creating HTTP middlewares
+### Go Tools / Libraries for creating HTTP middleware
 
 *   [decouple (⭐38)](https://github.com/bobg/decouple) - Find “overspecified” function parameters that could be generalized with interface types.
 
@@ -3999,15 +4010,15 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [GoFr (⭐21k)](https://github.com/gofr-dev/gofr) - Gofr is an opinionated microservice development framework.
 
-### Go Generate Tools / Libraries for creating HTTP middlewares
+### Go Generate Tools / Libraries for creating HTTP middleware
 
 *   [envdoc (⭐101)](https://github.com/g4s8/envdoc) - generate documentation for environment variables from Go source files.
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [decompose (⭐144)](https://github.com/s0rg/decompose) - tool to generate and process Docker containers connections graphs.
 
-### Other Software / Libraries for creating HTTP middlewares
+### Other Software / Libraries for creating HTTP middleware
 
 *   [yai (⭐863)](https://github.com/ekkinox/yai) - AI powered terminal assistant.
 
@@ -4019,14 +4030,14 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Nov 08, 2023](/content/2023/11/08/README.md)
 
-### Meetups / Libraries for creating HTTP middlewares
+### Meetups / Libraries for creating HTTP middleware
 
 *   [Bärner Go Meetup - Berne, Switzerland](https://www.meetup.com/berner-go-meetup/)
 *   [Zürich Gophers - Zurich, Switzerland](https://www.meetup.com/zurich-gophers/)
 
 ## [Nov 07, 2023](/content/2023/11/07/README.md)
 
-### Code Analysis / Libraries for creating HTTP middlewares
+### Code Analysis / Libraries for creating HTTP middleware
 
 *   [golangci-lint (⭐20k)](https://github.com/golangci/golangci-lint) – A fast Go linters runner. It runs linters in parallel, uses caching, supports `yaml` config, has integrations with all major IDE and has dozens of linters included.
 *   [revive (⭐5.6k)](https://github.com/mgechev/revive) – \~6x faster, stricter, configurable, extensible, and beautiful drop-in replacement for `golint`.
@@ -4062,7 +4073,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Oct 20, 2023](/content/2023/10/20/README.md)
 
-### Code Analysis / Libraries for creating HTTP middlewares
+### Code Analysis / Libraries for creating HTTP middleware
 
 *   [vacuum (⭐1.2k)](https://github.com/daveshanley/vacuum) - An ultra-super-fast, lightweight OpenAPI linter and quality checking tool.
 
@@ -4122,7 +4133,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [upterm (⭐1.4k)](https://github.com/owenthereal/upterm) - A tool for developers to share terminal/tmux sessions securely over the web. It’s perfect for remote pair programming, accessing computers behind NATs/firewalls, remote debugging, and more.
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [Flannel (⭐9.6k)](https://github.com/flannel-io/flannel) - Flannel is a network fabric for containers, designed for Kubernetes.
 *   [k3d (⭐6.6k)](https://github.com/k3d-io/k3d) - Little helper to run CNCF's k3s in Docker.
@@ -4131,27 +4142,27 @@ A curated list of awesome Go frameworks, libraries and software
 *   [kind (⭐16k)](https://github.com/kubernetes-sigs/kind) - Kubernetes IN Docker - local clusters for testing Kubernetes.
 *   [minikube (⭐32k)](https://github.com/kubernetes/minikube) - Run Kubernetes locally.
 
-### Other Software / Libraries for creating HTTP middlewares
+### Other Software / Libraries for creating HTTP middleware
 
 *   [fjira (⭐272)](https://github.com/mk-5/fjira) - A fuzzy-search based terminal UI application for Attlasian Jira
 
-### Conferences / Libraries for creating HTTP middlewares
+### Conferences / Libraries for creating HTTP middleware
 
 *   [GopherCon India](https://gopherconindia.org/) - Pune, India.
 
-### Free e-books / Libraries for creating HTTP middlewares
+### Free e-books / Libraries for creating HTTP middleware
 
 *   [Go with the domain](https://threedots.tech/go-with-the-domain/) - A book showing how to apply DDD, Clean Architecture, and CQRS by practical refactoring.
 
 ## [Sep 23, 2023](/content/2023/09/23/README.md)
 
-### Go Generate Tools / Libraries for creating HTTP middlewares
+### Go Generate Tools / Libraries for creating HTTP middleware
 
 *   [re2dfa](https://gitlab.com/opennota/re2dfa) - Transform regular expressions into finite state machines and output Go source code.
 
 ## [Sep 22, 2023](/content/2023/09/22/README.md)
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [PipeCD (⭐1.4k)](https://github.com/pipe-cd/pipecd) - A GitOps-style continuous delivery platform that provides consistent deployment and operations experience for any applications.
 
@@ -4225,7 +4236,7 @@ A curated list of awesome Go frameworks, libraries and software
 *   [go-qr (⭐73)](https://github.com/piglig/go-qr) - A native, high-quality and minimalistic QR code generator.
 *   [yogo (⭐48)](https://github.com/antham/yogo) - Check yopmail mails from command line.
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [kubeshark (⭐12k)](https://github.com/kubeshark/kubeshark) - API traffic analyzer for Kubernetes, inspired by Wireshark, purposely built for Kubernetes.
 
@@ -4253,7 +4264,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [bubble-table (⭐576)](https://github.com/Evertras/bubble-table) - An interactive table component for bubbletea.
 
-### Other Software / Libraries for creating HTTP middlewares
+### Other Software / Libraries for creating HTTP middleware
 
 *   [GoNB (⭐1.1k)](https://github.com/janpfeifer/gonb) - Interactive Go programming with Jupyter Notebooks (also works in VSCode, Binder and Google's Colab).
 
@@ -4263,7 +4274,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [gnet (⭐27)](https://github.com/fish-tennis/gnet) - `gnet` is a high-performance networking framework,especially for game servers.
 
-### Tutorials / Libraries for creating HTTP middlewares
+### Tutorials / Libraries for creating HTTP middleware
 
 *   [Hex Monscape (⭐83)](https://github.com/Haraj-backend/hex-monscape) - Getting started guidelines in writing maintainable code using Hexagonal Architecture.
 
@@ -4395,35 +4406,35 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [GoFrame (⭐13k)](https://github.com/gogf/gf) - GoFrame is a modular, powerful, high-performance and enterprise-class application development framework of Golang.
 
-### Code Analysis / Libraries for creating HTTP middlewares
+### Code Analysis / Libraries for creating HTTP middleware
 
 *   [Chronos (⭐439)](https://github.com/amit-davidson/Chronos) - Detects race conditions statically
 
-### Go Generate Tools / Libraries for creating HTTP middlewares
+### Go Generate Tools / Libraries for creating HTTP middleware
 
 *   [sqlgen (⭐87)](https://github.com/anqiansong/sqlgen) - Generate gorm, xorm, sqlx, bun, sql code from SQL file or DSN.
 
-### Go Tools / Libraries for creating HTTP middlewares
+### Go Tools / Libraries for creating HTTP middleware
 
 *   [textra (⭐7)](https://github.com/ravsii/textra) - Extract Go struct field names, types and tags for filtering and exporting.
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [gobrew (⭐431)](https://github.com/kevincobain2000/gobrew) - Go version manager. Super simple tool to install and manage Go versions. Install go without root. Gobrew doesn't require shell rehash.
 *   [KubeVela (⭐7.9k)](https://github.com/kubevela/kubevela) - Cloud native application delivery.
 *   [tf-profile (⭐162)](https://github.com/datarootsio/tf-profile) - Profiler for Terraform runs. Generate global stats, resource-level stats or visualizations.
 
-### Other Software / Libraries for creating HTTP middlewares
+### Other Software / Libraries for creating HTTP middleware
 
 *   [portal (⭐1.8k)](https://github.com/SpatiumPortae/portal) - Portal is a quick and easy command-line file transfer utility from any computer to another.
 
-### Tutorials / Libraries for creating HTTP middlewares
+### Tutorials / Libraries for creating HTTP middleware
 
 *   [A Comprehensive Guide to Structured Logging in Go](https://betterstack.com/community/guides/logging/logging-in-go/) - Delve deep into the world of structured logging in Go with a specific focus on recently accepted slog proposal which aims to bring high performance structured logging with levels to the standard library.
 *   [Build a Database in 1000 lines of code](https://link.medium.com/O9YQlx89Htb) - Build a NoSQL Database From Zero in 1000 Lines of Code.
 *   [Scaling Go Applications](https://betterstack.com/community/guides/scaling-go/) - Everything about building, deploying and scaling Go applications in production.
 
-### Guided Learning / Libraries for creating HTTP middlewares
+### Guided Learning / Libraries for creating HTTP middleware
 
 *   [The Go Developer Roadmap](https://roadmap.sh/golang) - A visual roadmap that new Go developers can follow through to help them learn Go.
 *   [The Go Learning Path](https://tutorialedge.net/paths/golang/) - A guided learning path containing a mix of free and premium resources.
@@ -4446,7 +4457,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [log (⭐4)](https://github.com/no-src/log) - A simple logging framework out of the box.
 
-### Other Software / Libraries for creating HTTP middlewares
+### Other Software / Libraries for creating HTTP middleware
 
 *   [zs](https://git.mills.io/prologic/zs) - an extremely minimal static site generator.
 
@@ -4469,17 +4480,17 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Apr 16, 2023](/content/2023/04/16/README.md)
 
-### Code Analysis / Libraries for creating HTTP middlewares
+### Code Analysis / Libraries for creating HTTP middleware
 
 *   [blanket](https://gitlab.com/verygoodsoftwarenotvirus/blanket) - blanket is a tool that helps you catch functions which don't have direct unit tests in your Go packages.
 
 ## [Apr 07, 2023](/content/2023/04/07/README.md)
 
-### Twitter / Libraries for creating HTTP middlewares
+### Twitter / Libraries for creating HTTP middleware
 
 *   [@GoDiscussions](https://twitter.com/GoDiscussions)
 
-### Websites / Libraries for creating HTTP middlewares
+### Websites / Libraries for creating HTTP middleware
 
 *   [Golang Weekly](https://discu.eu/weekly/golang/) - Each monday projects, tutorials and articles about Go.
 
@@ -4525,7 +4536,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Mar 12, 2023](/content/2023/03/12/README.md)
 
-### Go Generate Tools / Libraries for creating HTTP middlewares
+### Go Generate Tools / Libraries for creating HTTP middleware
 
 *   [options-gen (⭐110)](https://github.com/kazhuravlev/options-gen) - Functional options described by Dave Cheney's post "Functional options for friendly APIs".
 
@@ -4577,11 +4588,11 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [booster (⭐699)](https://github.com/anatol/booster) - Fast initramfs generator with full-disk encryption support.
 
-### Other Software / Libraries for creating HTTP middlewares
+### Other Software / Libraries for creating HTTP middleware
 
 *   [hotswap (⭐424)](https://github.com/edwingeng/hotswap) - A complete solution to reload your go code without restarting your server, interrupting or blocking any ongoing procedure.
 
-### E-books for purchase / Libraries for creating HTTP middlewares
+### E-books for purchase / Libraries for creating HTTP middleware
 
 *   [Lets-Go-Further](https://lets-go-further.alexedwards.net) - Advanced patterns for building APIs and web applications in Go.
 
@@ -4593,7 +4604,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Feb 11, 2023](/content/2023/02/11/README.md)
 
-### E-books for purchase / Libraries for creating HTTP middlewares
+### E-books for purchase / Libraries for creating HTTP middleware
 
 *   [Lets-Go](https://lets-go.alexedwards.net) - A step-by-step guide to creating fast, secure and maintanable web applications with Go.
 
@@ -4611,7 +4622,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Feb 03, 2023](/content/2023/02/03/README.md)
 
-### Free e-books / Libraries for creating HTTP middlewares
+### Free e-books / Libraries for creating HTTP middleware
 
 *   [Go Faster](https://leanpub.com/gofaster) - This book seeks to shorten your learning curve and help you become a proficient Go programmer, faster.
 
@@ -4639,13 +4650,13 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [jwt-go (⭐9.3k)](https://github.com/golang-jwt/jwt) - A full featured implementation of JSON Web Tokens (JWT). This library supports the parsing and verification as well as the generation and signing of JWTs.
 
-### Style Guides / Libraries for creating HTTP middlewares
+### Style Guides / Libraries for creating HTTP middleware
 
 *   [Google](https://google.github.io/styleguide/go/)
 
 ## [Nov 25, 2022](/content/2022/11/25/README.md)
 
-### Meetups / Libraries for creating HTTP middlewares
+### Meetups / Libraries for creating HTTP middleware
 
 *   [Golang Rotterdam](https://www.meetup.com/golang-rotterdam/)
 
@@ -4726,22 +4737,22 @@ A curated list of awesome Go frameworks, libraries and software
 *   [Atreugo (⭐1.3k)](https://github.com/savsgio/atreugo) - High performance and extensible micro web framework with zero memory allocations in hot paths.
 *   [Hertz (⭐7.4k)](https://github.com/cloudwego/hertz) - A high-performance and strong-extensibility Go HTTP framework that helps developers build microservices.
 
-### E-books for purchase / Libraries for creating HTTP middlewares
+### E-books for purchase / Libraries for creating HTTP middleware
 
 *   [Black Hat Go](https://nostarch.com/blackhatgo) - Go programming for hackers and pentesters.
 *   [Creative DIY Microcontroller Project With TinyGo and WebAssembly](https://www.packtpub.com/product/creative-diy-microcontroller-projects-with-tinygo-and-webassembly/9781800560208) - An introduction into the TinyGo compiler with projects involving Arduino and WebAssembly.
 
-### Free e-books / Libraries for creating HTTP middlewares
+### Free e-books / Libraries for creating HTTP middleware
 
 *   [Go AST Book (Chinese) (⭐5.5k)](https://github.com/chai2010/go-ast-book) - A book focusing on Go `go/*` packages.
 
-### Tutorials / Libraries for creating HTTP middlewares
+### Tutorials / Libraries for creating HTTP middleware
 
 *   [Microservices with Go](https://www.youtube.com/playlist?list=PLmD8u-IFdreyh6EUfevBcbiuCKzFk0EW_) - Dive deep into building microservices using Go, including gRPC.
 
 ## [Oct 25, 2022](/content/2022/10/25/README.md)
 
-### E-books for purchase / Libraries for creating HTTP middlewares
+### E-books for purchase / Libraries for creating HTTP middleware
 
 *   [Effective Go: Elegant, efficient, and testable code](https://www.manning.com/books/effective-go) - Unlock Go’s unique perspective on program design, and start writing simple, maintainable, and testable Go code.
 
@@ -4794,7 +4805,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [starlark-go (⭐2.8k)](https://github.com/google/starlark-go) - Go implementation of Starlark: Python-like language with deterministic evaluation and hermetic execution.
 
-### Tutorials / Libraries for creating HTTP middlewares
+### Tutorials / Libraries for creating HTTP middleware
 
 *   [Go in 7 days (⭐170)](https://github.com/harrytran103/7_days_of_go) - Learn everything about Go in 7 days (from a Nodejs developer).
 *   [W3basic Go Tutorials](https://www.w3basic.com/golang/) - W3Basic provides an in-depth tutorial and well-organized content to learn Golang programming.
@@ -4854,7 +4865,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Sep 18, 2022](/content/2022/09/18/README.md)
 
-### Tutorials / Libraries for creating HTTP middlewares
+### Tutorials / Libraries for creating HTTP middleware
 
 *   [GopherCoding](https://gophercoding.com/) - Collection of code snippets and tutorials to help tackle every day issues.
 
@@ -4888,11 +4899,11 @@ A curated list of awesome Go frameworks, libraries and software
 *   [graterm (⭐30)](https://github.com/skovtunenko/graterm) - Provides primitives to perform ordered (sequential/concurrent) GRAceful TERMination (aka shutdown) in Go application.
 *   [scan (⭐68)](https://github.com/wroge/scan) - Scan sql rows into any type powered by generics.
 
-### Code Analysis / Libraries for creating HTTP middlewares
+### Code Analysis / Libraries for creating HTTP middleware
 
 *   [asty (⭐89)](https://github.com/asty-org/asty) - Converts golang AST to JSON and JSON to AST.
 
-### Tutorials / Libraries for creating HTTP middlewares
+### Tutorials / Libraries for creating HTTP middleware
 
 *   [Games With Go](https://www.youtube.com/watch?v=9D4yH7e_ea8\&list=PLDZujg-VgQlZUy1iCqBbe5faZLMkA3g2x) - A video series teaching programming and game development.
 
@@ -4908,7 +4919,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [remote-touchpad (⭐702)](https://github.com/Unrud/remote-touchpad) - Control mouse and keyboard from a smartphone.
 
-### E-books for purchase / Libraries for creating HTTP middlewares
+### E-books for purchase / Libraries for creating HTTP middleware
 
 *   [The Power of Go: Tests](https://bitfieldconsulting.com/books/tests) - A guide to testing in Go.
 
@@ -4944,7 +4955,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Aug 16, 2022](/content/2022/08/16/README.md)
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [Fleet device management (⭐7.4k)](https://github.com/fleetdm/fleet) - Lightweight, programmable telemetry for servers and workstations.
 
@@ -4970,17 +4981,17 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [cachego (⭐369)](https://github.com/faabiosr/cachego) - Golang Cache component for multiple drivers.
 
-### Middlewares / Actual middlewares
+### Middleware / Actual middleware
 
 *   [echo-middleware (⭐16)](https://github.com/faabiosr/echo-middleware) - Middleware for Echo framework with logging and metrics.
 
-### Code Analysis / Libraries for creating HTTP middlewares
+### Code Analysis / Libraries for creating HTTP middleware
 
 *   [usestdlibvars (⭐48)](https://github.com/sashamelentyev/usestdlibvars) - A linter that detect the possibility to use variables/constants from the Go standard library.
 
 ## [Aug 03, 2022](/content/2022/08/03/README.md)
 
-### Other Software / Libraries for creating HTTP middlewares
+### Other Software / Libraries for creating HTTP middleware
 
 *   [sake (⭐754)](https://github.com/alajmo/sake) - sake is a command runner for local and remote hosts.
 
@@ -5068,7 +5079,7 @@ A curated list of awesome Go frameworks, libraries and software
 *   [evaluator (⭐42)](https://github.com/nullne/evaluator) - Evaluate an expression dynamically based on s-expression. It's simple and easy to extend.
 *   [jsend (⭐22)](https://github.com/clevergo/jsend) - JSend's implementation written in Go.
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [abbreviate (⭐222)](https://github.com/dnnrly/abbreviate) - abbreviate is a tool turning long strings in to shorter ones with configurable separators, for example to embed branch names in to deployment stack IDs.
 
@@ -5106,7 +5117,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [goagi (⭐12)](https://github.com/staskobzar/goagi) - Go library to build Asterisk PBX agi/fastagi applications.
 
-### Tutorials / Libraries for creating HTTP middlewares
+### Tutorials / Libraries for creating HTTP middleware
 
 *   [CodeCrafters Golang Track](https://app.codecrafters.io/tracks/go) - Achieve mastery in advanced Go by building your own Redis, Docker, Git, and SQLite. Featuring goroutines, systems programming, file I/O, and more.
 
@@ -5116,7 +5127,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [go-email-normalizer (⭐79)](https://github.com/dimuska139/go-email-normalizer) - Golang library for providing a canonical representation of email address.
 
-### Go Tools / Libraries for creating HTTP middlewares
+### Go Tools / Libraries for creating HTTP middleware
 
 *   [gotemplate.io](https://gotemplate.io/) - Online tool to preview `text/template` templates live.
 
@@ -5128,11 +5139,11 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Jun 10, 2022](/content/2022/06/10/README.md)
 
-### Conferences / Libraries for creating HTTP middlewares
+### Conferences / Libraries for creating HTTP middleware
 
 *   [GopherCon Europe](https://gophercon.eu/) - Berlin, Germany.
 
-### Free e-books / Libraries for creating HTTP middlewares
+### Free e-books / Libraries for creating HTTP middleware
 
 *   [Network Programming With Go](https://jan.newmarch.name/golang/)
 
@@ -5231,7 +5242,7 @@ A curated list of awesome Go frameworks, libraries and software
 *   [H3 GeoJSON (⭐7)](https://github.com/mmadfox/go-geojson2h3) - Conversion utilities between H3 indexes and GeoJSON.
 *   [H3GeoDist (⭐2)](https://github.com/mmadfox/go-h3geo-dist) - Distribution of Uber H3geo cells by virtual nodes.
 
-### Other Software / Libraries for creating HTTP middlewares
+### Other Software / Libraries for creating HTTP middleware
 
 *   [Gokapi (⭐3.1k)](https://github.com/Forceu/gokapi) - Lightweight server to share files, which expire after a set amount of downloads or days. Similar to Firefox Send, but without public upload.
 
@@ -5310,17 +5321,17 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [fasapay-sdk-go (⭐2)](https://github.com/Kachit/fasapay-sdk-go) - Unofficial Fasapay payment gateway XML API Client for Golang.
 
-### Routers / Libraries for creating HTTP middlewares
+### Routers / Libraries for creating HTTP middleware
 
 *   [GoLobby/Router (⭐22)](https://github.com/golobby/router) - GoLobby Router is a lightweight yet powerful HTTP router for the Go programming language.
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [go-rocket-update (⭐134)](https://github.com/mouuff/go-rocket-update) - A simple way to make self updating Go applications - Supports Github and Gitlab.
 
 ## [Apr 09, 2022](/content/2022/04/09/README.md)
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [wait-for (⭐17)](https://github.com/dnnrly/wait-for) - Wait for something to happen (from the command line) before continuing. Easy orchestration of Docker services and other things.
 
@@ -5503,7 +5514,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [mongo-go-pagination (⭐130)](https://github.com/gobeam/mongo-go-pagination) - Mongodb Pagination for official mongodb/mongo-go-driver package which supports both normal queries and Aggregation pipelines.
 
-### Websites / Libraries for creating HTTP middlewares
+### Websites / Libraries for creating HTTP middleware
 
 *   [justforfunc](https://www.youtube.com/c/justforfunc) - Youtube channel dedicated to Go programming language tips and tricks, hosted by Francesc Campoy [@francesc](https://twitter.com/francesc).
 
@@ -5537,7 +5548,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [pointer (⭐48)](https://github.com/xorcare/pointer) - Package pointer contains helper routines for simplifying the creation of optional fields of basic type.
 
-### Routers / Libraries for creating HTTP middlewares
+### Routers / Libraries for creating HTTP middleware
 
 *   [nchi (⭐19)](https://github.com/muir/nchi) - chi-like router built on httprouter with dependency injection based middleware wrappers
 
@@ -5547,7 +5558,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [Coraza (⭐4.1k)](https://github.com/corazawaf/coraza) - Enterprise-ready, modsecurity and OWASP CRS compatible WAF library.
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [ko (⭐8.6k)](https://github.com/google/ko) - Command line tool for building and deploying Go applications on Kubernetes
 
@@ -5604,7 +5615,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [gldap (⭐122)](https://github.com/jimlambrt/gldap) - gldap provides an ldap server implementation and you provide handlers for its ldap operations.
 
-### E-books for purchase / Libraries for creating HTTP middlewares
+### E-books for purchase / Libraries for creating HTTP middleware
 
 *   [Know Go: Generics](https://bitfieldconsulting.com/books/generics) - A guide to understanding and using generics in Go.
 
@@ -5616,7 +5627,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Mar 15, 2022](/content/2022/03/15/README.md)
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [Mantil (⭐114)](https://github.com/mantil-io/mantil) - Go specific framework for building serverless applications on AWS that enables you to focus on pure Go code while Mantil takes care of the infrastructure.
 
@@ -5742,13 +5753,13 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Mar 12, 2022](/content/2022/03/12/README.md)
 
-### Routers / Libraries for creating HTTP middlewares
+### Routers / Libraries for creating HTTP middleware
 
 *   [goblin (⭐82)](https://github.com/bmf-san/goblin) - A golang http router based on trie tree.
 
 ## [Mar 09, 2022](/content/2022/03/09/README.md)
 
-### Go Tools / Libraries for creating HTTP middlewares
+### Go Tools / Libraries for creating HTTP middleware
 
 *   [gotestdox (⭐205)](https://github.com/bitfield/gotestdox) - Show Go test results as readable sentences.
 
@@ -5826,7 +5837,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Feb 15, 2022](/content/2022/02/15/README.md)
 
-### Other Software / Libraries for creating HTTP middlewares
+### Other Software / Libraries for creating HTTP middleware
 
 *   [stew (⭐365)](https://github.com/marwanhawari/stew) - An independent package manager for compiled binaries.
 
@@ -7438,7 +7449,7 @@ A curated list of awesome Go frameworks, libraries and software
 *   [rux (⭐101)](https://github.com/gookit/rux) - Simple and fast web framework for build golang HTTP applications.
 *   [uAdmin (⭐357)](https://github.com/uadmin/uadmin) - Fully featured web framework for Golang, inspired by Django.
 
-### Middlewares / Actual middlewares
+### Middleware / Actual middleware
 
 *   [client-timing (⭐25)](https://github.com/posener/client-timing) - An HTTP client for Server-Timing header.
 *   [CORS (⭐2.9k)](https://github.com/rs/cors) - Easily add CORS capabilities to your API.
@@ -7452,7 +7463,7 @@ A curated list of awesome Go frameworks, libraries and software
 *   [Tollbooth (⭐2.9k)](https://github.com/didip/tollbooth) - Rate limit HTTP request handler.
 *   [XFF (⭐99)](https://github.com/sebest/xff) - Handle `X-Forwarded-For` header and friends.
 
-### Middlewares / Libraries for creating HTTP middlewares
+### Middleware / Libraries for creating HTTP middleware
 
 *   [alice (⭐3.4k)](https://github.com/justinas/alice) - Painless middleware chaining for Go.
 *   [catena (⭐9)](https://github.com/codemodus/catena) - http.Handler wrapper catenation (same API as "chain").
@@ -7466,7 +7477,7 @@ A curated list of awesome Go frameworks, libraries and software
 *   [renderer (⭐260)](https://github.com/thedevsaddam/renderer) - Simple, lightweight and faster response (JSON, JSONP, XML, YAML, HTML, File) rendering package for Go.
 *   [stats (⭐594)](https://github.com/thoas/stats) - Go middleware that stores various information about your web application.
 
-### Routers / Libraries for creating HTTP middlewares
+### Routers / Libraries for creating HTTP middleware
 
 *   [alien (⭐134)](https://github.com/gernest/alien) - Lightweight and fast http router from outer space.
 *   [bellt (⭐55)](https://github.com/GuilhermeCaruso/bellt) - A simple Go HTTP router.
@@ -7493,7 +7504,7 @@ A curated list of awesome Go frameworks, libraries and software
 *   [xmux (⭐100)](https://github.com/rs/xmux) - High performance muxer based on `httprouter` with `net/context` support.
 *   [xujiajun/gorouter (⭐523)](https://github.com/xujiajun/gorouter) - A simple and fast HTTP router for Go.
 
-### WebAssembly / Libraries for creating HTTP middlewares
+### WebAssembly / Libraries for creating HTTP middleware
 
 *   [dom (⭐505)](https://github.com/dennwc/dom) - DOM library.
 *   [go-canvas (⭐268)](https://github.com/markfarnan/go-canvas) - Library to use HTML5 Canvas, with all drawing within go code.
@@ -7502,17 +7513,17 @@ A curated list of awesome Go frameworks, libraries and software
 *   [wasmbrowsertest (⭐213)](https://github.com/agnivade/wasmbrowsertest) - Run Go WASM tests in your browser.
 *   [webapi (⭐187)](https://github.com/gowebapi/webapi) - Bindings for DOM and HTML generated from WebIDL.
 
-### Webhooks Server / Libraries for creating HTTP middlewares
+### Webhooks Server / Libraries for creating HTTP middleware
 
 *   [webhook (⭐12k)](https://github.com/adnanh/webhook) - Tool which allows user to create HTTP endpoints (hooks) that execute commands on the server.
 
-### Windows / Libraries for creating HTTP middlewares
+### Windows / Libraries for creating HTTP middleware
 
 *   [d3d9 (⭐165)](https://github.com/gonutz/d3d9) - Go bindings for Direct3D9.
 *   [go-ole (⭐1.3k)](https://github.com/go-ole/go-ole) - Win32 OLE implementation for golang.
 *   [gosddl (⭐11)](https://github.com/MonaxGT/gosddl) - Converter from SDDL-string to user-friendly JSON. SDDL consist of four part: Owner, Primary Group, DACL, SACL.
 
-### XML / Libraries for creating HTTP middlewares
+### XML / Libraries for creating HTTP middleware
 
 *   [XML-Comp (⭐21)](https://github.com/xml-comp/xml-comp) - Simple command line XML comparer that generates diffs of folders, files and tags.
 *   [xml2map (⭐65)](https://github.com/sbabiv/xml2map) - XML to MAP converter written Golang.
@@ -7520,14 +7531,14 @@ A curated list of awesome Go frameworks, libraries and software
 *   [xpath (⭐742)](https://github.com/antchfx/xpath) - XPath package for Go.
 *   [zek (⭐820)](https://github.com/miku/zek) - Generate a Go struct from XML.
 
-### Zero Trust / Libraries for creating HTTP middlewares
+### Zero Trust / Libraries for creating HTTP middleware
 
 *   [Cosign (⭐6.5k)](https://github.com/sigstore/cosign) - Container Signing, Verification and Storage in an OCI registry.
 *   [in-toto (⭐153)](https://github.com/in-toto/in-toto-golang) - Go implementation of the in-toto (provides a framework to protect the integrity of the software supply chain) python reference implementation.
 *   [Spiffe-Vault (⭐101)](https://github.com/philips-labs/spiffe-vault) - Utilizes Spiffe JWT authentication with Hashicorp Vault for secretless authentication.
 *   [Spire (⭐2.7k)](https://github.com/spiffe/spire) - SPIRE (the SPIFFE Runtime Environment) is a toolchain of APIs for establishing trust between software systems across a wide variety of hosting platforms.
 
-### Code Analysis / Libraries for creating HTTP middlewares
+### Code Analysis / Libraries for creating HTTP middleware
 
 *   [apicompat (⭐182)](https://github.com/bradleyfalzon/apicompat) - Checks recent changes to a Go project for backwards incompatible changes.
 *   [ChainJacking (⭐65)](https://github.com/Checkmarx/chainjacking) - Find which of your Go lang direct GitHub dependencies is susceptible to ChainJacking attack.
@@ -7550,7 +7561,7 @@ A curated list of awesome Go frameworks, libraries and software
 *   [unconvert (⭐391)](https://github.com/mdempsky/unconvert) - Remove unnecessary type conversions from Go source.
 *   [validate (⭐62)](https://github.com/mccoyst/validate) - Automatically validates struct fields with tags.
 
-### Editor Plugins / Libraries for creating HTTP middlewares
+### Editor Plugins / Libraries for creating HTTP middleware
 
 *   [coc-go language server extension for Vim/Neovim (⭐571)](https://github.com/josa42/coc-go) - This plugin adds [gopls (⭐8k)](https://github.com/golang/tools/blob/master/gopls/README.md) features to Vim/Neovim.
 *   [Go Doc (⭐9)](https://github.com/msyrus/vscode-go-doc) - A Visual Studio Code extension for showing definition in output and generating go doc.
@@ -7566,7 +7577,7 @@ A curated list of awesome Go frameworks, libraries and software
 *   [vscode-go (⭐4.3k)](https://github.com/golang/vscode-go) - Extension for Visual Studio Code (VS Code) which provides support for the Go language.
 *   [Watch (⭐201)](https://github.com/eaburns/Watch) - Runs a command in an acme win on file changes.
 
-### Go Generate Tools / Libraries for creating HTTP middlewares
+### Go Generate Tools / Libraries for creating HTTP middleware
 
 *   [generic (⭐49)](https://github.com/usk81/generic) - flexible data type for Go.
 *   [gocontracts (⭐119)](https://github.com/Parquery/gocontracts) - brings design-by-contract to Go by synchronizing the code with the documentation.
@@ -7578,7 +7589,7 @@ A curated list of awesome Go frameworks, libraries and software
 *   [TOML-to-Go](https://xuri.me/toml-to-go) - Translates TOML into a Go type in the browser instantly.
 *   [xgen (⭐426)](https://github.com/xuri/xgen) - XSD (XML Schema Definition) parser and Go/C/Java/Rust/TypeScript code generator.
 
-### Go Tools / Libraries for creating HTTP middlewares
+### Go Tools / Libraries for creating HTTP middleware
 
 *   [docs (⭐50)](https://github.com/go-oas/docs) - Automatically generate RESTful API documentation for GO projects - aligned with Open API Specification standard.
 *   [go-callvis (⭐6.5k)](https://github.com/TrueFurby/go-callvis) - Visualize call graph of your Go program using dot format.
@@ -7594,7 +7605,7 @@ A curated list of awesome Go frameworks, libraries and software
 *   [rts (⭐258)](https://github.com/galeone/rts) - RTS: response to struct. Generates Go structs from server responses.
 *   [typex (⭐204)](https://github.com/dtgorski/typex) - Examine Go types and their transitive dependencies, alternatively export results as TypeScript value objects (or types) declaration.
 
-### DevOps Tools / Libraries for creating HTTP middlewares
+### DevOps Tools / Libraries for creating HTTP middleware
 
 *   [aurora (⭐599)](https://github.com/xuri/aurora) - Cross-platform web-based Beanstalkd queue server console.
 *   [awsenv (⭐35)](https://github.com/soniah/awsenv) - Small binary that loads Amazon (AWS) environment variables for a profile.
@@ -7660,7 +7671,7 @@ A curated list of awesome Go frameworks, libraries and software
 *   [Wide](https://wide.b3log.org/login) - Web-based IDE for Teams using Golang.
 *   [winrm-cli (⭐171)](https://github.com/masterzen/winrm-cli) - Cli tool to remotely execute commands on Windows machines.
 
-### Other Software / Libraries for creating HTTP middlewares
+### Other Software / Libraries for creating HTTP middleware
 
 *   [Better Go Playground](https://goplay.tools) - Go playground with syntax highlight, code completion and other features.
 *   [blocky (⭐7.3k)](https://github.com/0xERR0R/blocky) - Fast and lightweight DNS proxy as ad-blocker for local network with many features.
@@ -7718,7 +7729,7 @@ A curated list of awesome Go frameworks, libraries and software
 *   [wellington (⭐300)](https://github.com/wellington/wellington) - Sass project management tool, extends the language with sprite functions (like Compass).
 *   [woke (⭐515)](https://github.com/get-woke/woke) - Detect non-inclusive language in your source code.
 
-### Benchmarks / Libraries for creating HTTP middlewares
+### Benchmarks / Libraries for creating HTTP middleware
 
 *   [autobench (⭐100)](https://github.com/davecheney/autobench) - Framework to compare the performance between different Go versions.
 *   [go-benchmark-app (⭐27)](https://github.com/mrLSD/go-benchmark-app) - Powerful HTTP-benchmark tool mixed with Аb, Wrk, Siege tools. Gathering statistics and various parameters for benchmarks and comparison results.
@@ -7734,7 +7745,7 @@ A curated list of awesome Go frameworks, libraries and software
 *   [skynet (⭐1.1k)](https://github.com/atemerev/skynet) - Skynet 1M threads microbenchmark.
 *   [speedtest-resize (⭐242)](https://github.com/fawick/speedtest-resize) - Compare various Image resize algorithms for the Go language.
 
-### Conferences / Libraries for creating HTTP middlewares
+### Conferences / Libraries for creating HTTP middleware
 
 *   [GoCon](https://gocon.connpass.com/) - Tokyo, Japan.
 *   [GoDays](https://www.godays.io/) - Berlin, Germany.
@@ -7747,7 +7758,7 @@ A curated list of awesome Go frameworks, libraries and software
 *   [GopherCon Singapore](https://gophercon.sg) - Mapletree Business City, Singapore.
 *   [GopherCon UK](https://www.gophercon.co.uk/) - London, UK.
 
-### E-books for purchase / Libraries for creating HTTP middlewares
+### E-books for purchase / Libraries for creating HTTP middleware
 
 *   [100 Go Mistakes: How to Avoid Them](https://www.manning.com/books/100-go-mistakes-how-to-avoid-them)
 *   [Build an Orchestrator in Go](https://www.manning.com/books/build-an-orchestrator-in-go)
@@ -7757,7 +7768,7 @@ A curated list of awesome Go frameworks, libraries and software
 *   [Writing A Compiler In Go](https://compilerbook.com)
 *   [Writing An Interpreter In Go](https://interpreterbook.com) - Book that introduces dozens of techniques for writing idiomatic, expressive, and efficient Go code that avoids common pitfalls.
 
-### Free e-books / Libraries for creating HTTP middlewares
+### Free e-books / Libraries for creating HTTP middleware
 
 *   [A Go Developer's Notebook](https://leanpub.com/GoNotebook/read)
 *   [Build Web Application with Golang](https://astaxie.gitbooks.io/build-web-application-with-golang/content/en/)
@@ -7773,7 +7784,7 @@ A curated list of awesome Go frameworks, libraries and software
 *   [The Golang Standard Library by Example (Chinese) (⭐9.5k)](https://github.com/polaris1119/The-Golang-Standard-Library-by-Example)
 *   [Web Application with Go the Anti-Textbook (⭐3.2k)](https://github.com/thewhitetulip/web-dev-golang-anti-textbook/)
 
-### Gophers / Libraries for creating HTTP middlewares
+### Gophers / Libraries for creating HTTP middleware
 
 *   [Free Gophers Pack (⭐4k)](https://github.com/MariaLetta/free-gophers-pack) - Gopher graphics pack by Maria Letta with illustrations and emotional characters in vector and raster.
 *   [Go-gopher-Vector (⭐77)](https://github.com/keygx/Go-gopher-Vector) - Go gopher Vector Data \[.ai, .svg].
@@ -7787,7 +7798,7 @@ A curated list of awesome Go frameworks, libraries and software
 *   [gophers (⭐164)](https://github.com/sillecelik/go-gopher) - Gopher amigurumi toy pattern.
 *   [gophers (⭐36)](https://github.com/scraly/gophers) - Gophers by Aurélie Vache.
 
-### Meetups / Libraries for creating HTTP middlewares
+### Meetups / Libraries for creating HTTP middleware
 
 *   [Basel Go Meetup](https://www.meetup.com/Basel-Go-Meetup/)
 *   [Belfast Gophers](https://www.meetup.com/Belfast-Gophers/)
@@ -7846,7 +7857,7 @@ A curated list of awesome Go frameworks, libraries and software
 *   [Utah Go User Group](https://www.meetup.com/utahgophers/)
 *   [Women Who Go - San Francisco, CA](https://www.meetup.com/Women-Who-Go/)
 
-### Style Guides / Libraries for creating HTTP middlewares
+### Style Guides / Libraries for creating HTTP middleware
 
 *   [CockroachDB (⭐33k)](https://github.com/cockroachdb/cockroach/blob/master/docs/style.md)
 *   [GitLab](https://docs.gitlab.com/ee/development/go_guide/)
@@ -7855,18 +7866,18 @@ A curated list of awesome Go frameworks, libraries and software
 *   [Trybe (⭐306)](https://github.com/betrybe/playbook-go/blob/main/README_EN.md)
 *   [Uber (⭐18k)](https://github.com/uber-go/guide/blob/master/style.md)
 
-### Twitter / Libraries for creating HTTP middlewares
+### Twitter / Libraries for creating HTTP middleware
 
 *   [@golang](https://twitter.com/golang)
 *   [@golang\_news](https://twitter.com/golang_news)
 *   [@golangch](https://twitter.com/golangch)
 *   [@golangweekly](https://twitter.com/golangweekly)
 
-### Reddit / Libraries for creating HTTP middlewares
+### Reddit / Libraries for creating HTTP middleware
 
 *   [r/golang](https://www.reddit.com/r/golang/)
 
-### Websites / Libraries for creating HTTP middlewares
+### Websites / Libraries for creating HTTP middleware
 
 *   [Awesome Go @LibHunt](https://go.libhunt.com) - Your go-to Go Toolbox.
 *   [Awesome Golang Workshops (⭐524)](https://github.com/amit-davidson/awesome-golang-workshops) - A curated list of awesome golang workshops.
@@ -7894,7 +7905,7 @@ A curated list of awesome Go frameworks, libraries and software
 *   [Trending Go repositories on GitHub today](https://github.com/trending?l=go) - Good place to find new Go libraries.
 *   [TutorialEdge - Golang](https://tutorialedge.net/course/golang/)
 
-### Tutorials / Libraries for creating HTTP middlewares
+### Tutorials / Libraries for creating HTTP middleware
 
 *   [A Guide to Golang E-Commerce](https://snipcart.com/blog/golang-ecommerce-ponzu-cms-demo?utm_term=golang-ecommerce-ponzu-cms-demo) - Building a Golang site for e-commerce (demo included).
 *   [A Tour of Go](https://tour.golang.org/) - Interactive tour of Go.

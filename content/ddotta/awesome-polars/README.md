@@ -6,6 +6,12 @@ A curated list of Polars talks, tools, examples & articles. Contributions welcom
 
 [ Daily / [Weekly](/content/ddotta/awesome-polars/week/README.md) / [Overview](/content/ddotta/awesome-polars/readme/README.md) ]
 
+## [Dec 24, 2026](/content/2026/12/24/README.md)
+
+### Rust / Miscellaneous
+
+*   [rusmlai (⭐1)](https://github.com/KartikAg13/rusmlai) - Rust library for tabular machine learning built on Polars, with an API that follows pandas, scikit-learn and seaborn names, by [@KartikAg13](https://github.com/KartikAg13).
+
 ## [Dec 23, 2026](/content/2026/12/23/README.md)
 
 ### Polars plugins / Validation

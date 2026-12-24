@@ -6,6 +6,16 @@
 
 [ Daily / [Weekly](/content/HQarroum/awesome-iot/week/README.md) / [Overview](/content/HQarroum/awesome-iot/readme/README.md) ]
 
+## [Dec 24, 2026](/content/2026/12/24/README.md)
+
+### Software / Frameworks
+
+*   [Tasmota (⭐25k)](https://github.com/arendst/Tasmota) - Alternative open-source firmware for ESP8266 and ESP32 devices with local control, OTA updates, and MQTT automation.
+
+### Software / Middlewares
+
+*   [OpenRemote (⭐2.2k)](https://github.com/openremote/core) - Open-source IoT platform for device integration, automation, and real-time dashboards.
+
 ## [Dec 22, 2026](/content/2026/12/22/README.md)
 
 ### Software / Operating systems
@@ -126,7 +136,7 @@
 
 ### Software / Middlewares
 
-*   [AimDB (⭐104)](https://github.com/aimdb-dev/aimdb) - Data ingestion layer for distributed systems with typed contracts, safe schema evolution and one place to see and manage every node, from microcontroller to cloud. Runs on `no_std` microcontrollers (Embassy) and Tokio, with MQTT, KNX and serial connectors.
+*   [AimDB (⭐105)](https://github.com/aimdb-dev/aimdb) - Data ingestion layer for distributed systems with typed contracts, safe schema evolution and one place to see and manage every node, from microcontroller to cloud. Runs on `no_std` microcontrollers (Embassy) and Tokio, with MQTT, KNX and serial connectors.
 
 ### Software / Libraries and Tools
 

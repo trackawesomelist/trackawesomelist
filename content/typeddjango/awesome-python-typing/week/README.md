@@ -10,7 +10,11 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 
 ### Dynamic type checkers
 
-*   [msgspec (⭐4.2k)](https://github.com/msgspec/msgspec) - Fast serialization and validation library based on Python type hints, with JSON, MessagePack, TOML, and YAML support.
+*   [msgspec (⭐4.3k)](https://github.com/msgspec/msgspec) - Fast serialization and validation library based on Python type hints, with JSON, MessagePack, TOML, and YAML support.
+
+### Stub packages
+
+*   [pandas-stubs (⭐332)](https://github.com/pandas-dev/pandas-stubs) - Public type stubs for [pandas (⭐51k)](https://github.com/pandas-dev/pandas).
 
 ### Tools / Working with types
 
@@ -435,7 +439,7 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 
 ### Stub packages
 
-*   [django-stubs (⭐2k)](https://github.com/typeddjango/django-stubs) - Stubs for [Django (⭐91k)](https://github.com/django/django).
+*   [django-stubs (⭐2k)](https://github.com/typeddjango/django-stubs) - Stubs for [Django (⭐90k)](https://github.com/django/django).
 *   [djangorestframework-stubs (⭐544)](https://github.com/typeddjango/djangorestframework-stubs) - Stubs for [DRF (⭐30k)](https://github.com/encode/django-rest-framework).
 
 ### Tools / Linters

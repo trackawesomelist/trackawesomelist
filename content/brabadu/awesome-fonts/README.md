@@ -6,6 +6,16 @@ Curated list of fonts and everything
 
 [ Daily / [Weekly](/content/brabadu/awesome-fonts/week/README.md) / [Overview](/content/brabadu/awesome-fonts/readme/README.md) ]
 
+## [Dec 24, 2026](/content/2026/12/24/README.md)
+
+### Free fonts / Fonts
+
+*   [Instrument Sans (⭐372)](https://github.com/Instrument/instrument-sans) - A versatile grotesque sans-serif typeface by Instrument.
+
+### Other / Event listeners for fonts loading on a web page
+
+*   [Shellvetica](https://eieio.games/shellvetica/) - Unix-like operating system that runs inside a font using TrueType shaping
+
 ## [Dec 22, 2026](/content/2026/12/22/README.md)
 
 ### Free fonts / Fonts
@@ -48,11 +58,11 @@ Curated list of fonts and everything
 
 ### Free fonts / Fonts
 
-*   [Vazirmatn Soft (⭐6)](https://github.com/truthofmatthew/vazirmatn-soft) - A rounded Persian and Arabic typeface based on Vazirmatn, with a variable weight axis
+*   [Vazirmatn Soft (⭐7)](https://github.com/truthofmatthew/vazirmatn-soft) - A rounded Persian and Arabic typeface based on Vazirmatn, with a variable weight axis
 
 ### JavaScript libs / Programming fonts with ligatures
 
-*   [Font.js (⭐757)](https://github.com/Pomax/Font.js)
+*   [Font.js (⭐759)](https://github.com/Pomax/Font.js)
 
 ## [Nov 21, 2026](/content/2026/11/21/README.md)
 
@@ -70,7 +80,7 @@ Curated list of fonts and everything
 
 ### Free fonts / Fonts
 
-*   [Open Baskerville (⭐390)](https://github.com/klepas/open-baskerville)
+*   [Open Baskerville (⭐391)](https://github.com/klepas/open-baskerville)
 
 ## [Oct 16, 2026](/content/2026/10/16/README.md)
 
@@ -133,7 +143,7 @@ Curated list of fonts and everything
 
 ### Programming fonts / Fonts
 
-*   [Iconic Fonts (⭐70)](https://github.com/iconicFonts/if) - Over 50 Patched Fonts with 60,000+ Icons for Terminal, Window Managers, and More!
+*   [Iconic Fonts](https://github.com/iconicFonts/if) - Over 50 Patched Fonts with 60,000+ Icons for Terminal, Window Managers, and More!
 
 ## [Apr 10, 2023](/content/2023/04/10/README.md)
 
@@ -147,13 +157,13 @@ Curated list of fonts and everything
 
 ### Other / Event listeners for fonts loading on a web page
 
-*   [fnt (⭐658)](https://github.com/alexmyczko/fnt) - Apt for fonts, the missing font manager for macOS/linux
+*   [fnt (⭐672)](https://github.com/alexmyczko/fnt) - Apt for fonts, the missing font manager for macOS/linux
 
 ## [Sep 29, 2022](/content/2022/09/29/README.md)
 
 ### Free fonts / Fonts
 
-*   [Urbanist (⭐579)](https://github.com/coreyhu/Urbanist) - Geometric sans-serif variable font
+*   [Urbanist (⭐578)](https://github.com/coreyhu/Urbanist) - Geometric sans-serif variable font
 
 ## [Jul 07, 2022](/content/2022/07/07/README.md)
 
@@ -191,7 +201,7 @@ Curated list of fonts and everything
 
 ### JavaScript libs / Programming fonts with ligatures
 
-*   [Fontsource (⭐6.3k)](https://github.com/fontsource/fontsource) - Self-host Open Source fonts in neatly bundled NPM packages
+*   [Fontsource (⭐6.4k)](https://github.com/fontsource/fontsource) - Self-host Open Source fonts in neatly bundled NPM packages
 
 ## [Feb 26, 2020](/content/2020/02/26/README.md)
 
@@ -258,13 +268,13 @@ Curated list of fonts and everything
 
 ### Free fonts / Fonts
 
-*   [Barlow (⭐844)](https://github.com/jpt/barlow) - A grotesk variable font superfamily
+*   [Barlow (⭐850)](https://github.com/jpt/barlow) - A grotesk variable font superfamily
 
 ## [Mar 06, 2018](/content/2018/03/06/README.md)
 
 ### Free fonts / Fonts
 
-*   [Amstelvar (⭐374)](https://github.com/TypeNetwork/Amstelvar) - A parametric variable font
+*   [Amstelvar (⭐376)](https://github.com/TypeNetwork/Amstelvar) - A parametric variable font
 *   [Inter (⭐20k)](https://github.com/rsms/inter) - A typeface specially designed for user interfaces
 
 ## [Mar 05, 2018](/content/2018/03/05/README.md)
@@ -293,7 +303,7 @@ Curated list of fonts and everything
 
 ### Programming fonts / Fonts
 
-*   [Lab Mono (⭐155)](https://github.com/hatsumatsu/Lab-Mono) - Geometric monospaced typeface
+*   [Lab Mono](https://github.com/hatsumatsu/Lab-Mono) - Geometric monospaced typeface
 
 ## [Feb 27, 2018](/content/2018/02/27/README.md)
 
@@ -305,7 +315,7 @@ Curated list of fonts and everything
 
 ### Free fonts / Collections
 
-*   [Zilla Slab (⭐462)](https://github.com/mozilla/zilla-slab) - Mozilla font
+*   [Zilla Slab (⭐463)](https://github.com/mozilla/zilla-slab) - Mozilla font
 
 ### Programming fonts / Fonts
 
@@ -331,7 +341,7 @@ Curated list of fonts and everything
 
 ### Emojis / Fonts
 
-*   [emojify.js (⭐1.8k)](https://github.com/emojione/emojify.js) - A Javascript module to convert Emoji keywords to images
+*   [emojify.js](https://github.com/emojione/emojify.js) - A Javascript module to convert Emoji keywords to images
 *   [emojione (⭐4.4k)](https://github.com/emojione/emojione) - EmojiOne™ is the open emoji standard
 
 ### Programming fonts / Fonts
@@ -360,14 +370,14 @@ Curated list of fonts and everything
 
 ### Emojis / Fonts
 
-*   [alfred-emoji-workflow (⭐633)](https://github.com/carlosgaldino/alfred-emoji-workflow) - Alfred 2 workflow for searching emoji codes
+*   [alfred-emoji-workflow](https://github.com/carlosgaldino/alfred-emoji-workflow) - Alfred 2 workflow for searching emoji codes
 *   [emoji-cheat-sheet.com (⭐6.3k)](https://github.com/WebpageFX/emoji-cheat-sheet.com) - A one pager for emojis on Campfire and GitHub
-*   [emoji-data-js (⭐65)](https://github.com/mroth/emoji-data-js) - Emoji encoding swiss army knife for NodeJS
+*   [emoji-data-js](https://github.com/mroth/emoji-data-js) - Emoji encoding swiss army knife for NodeJS
 *   [emoji-minesweeper (⭐906)](https://github.com/muan/emoji-minesweeper) - Minesweeper game made with emojis
 *   [emoji-regex (⭐1.9k)](https://github.com/mathiasbynens/emoji-regex) - A regular expression to match all Emoji-only symbols as per the Unicode Standard
 *   [emoji-rspec (⭐172)](https://github.com/cupakromer/emoji-rspec) - Custom Emoji Formatters for RSpec
 *   [emoji-translate (⭐1.7k)](https://github.com/notwaldorf/emoji-translate) - Translate text to emoji
-*   [emoji (⭐304)](https://github.com/leereilly/emoji) - All of the emoji supported on GitHub pull requests, issues, comments, commit messages, markdown files, etc
+*   [emoji (⭐303)](https://github.com/leereilly/emoji) - All of the emoji supported on GitHub pull requests, issues, comments, commit messages, markdown files, etc
 *   [emoji (⭐2.3k)](https://github.com/muan/emoji) - Find the emoji that echoes your mind
 *   [emoji (⭐441)](https://github.com/wpeterson/emoji) - A gem. For Emoji. For everyone.
 *   [emojidex (⭐10)](https://github.com/emojidex/emojidex) - Emoji-as-a-service provider and set of tools and assets
@@ -427,7 +437,7 @@ Curated list of fonts and everything
 *   [icono](https://saeedalipoor.github.io/icono/) - One tag One icon, no font or svg, Pure CSS
 *   [ionicons](http://ionicons.com/) - The premium icon font for Ionic
 *   [Map Icons (⭐1k)](https://github.com/scottdejonge/map-icons) - Font for use with Google Maps API and Google Places API using SVG markers and icon labels
-*   [Material design icons (⭐54k)](https://github.com/google/material-design-icons) - Official icon set from Google
+*   [Material design icons (⭐55k)](https://github.com/google/material-design-icons) - Official icon set from Google
 *   [mfglabs-iconset](http://mfglabs.github.io/mfglabs-iconset/) - Awesome web font icon by MFG Labs
 *   [Micon (⭐199)](https://github.com/xtoolkit/Micon) - Iconic Windows 10 font and CSS toolkit
 *   [octicons](https://octicons.github.com/) - GitHub's icon font
@@ -445,7 +455,7 @@ Curated list of fonts and everything
     *   [Source Han Serif (⭐9.9k)](https://github.com/adobe-fonts/source-han-serif)
     *   [Source Sans Pro (⭐3.8k)](https://github.com/adobe-fonts/source-sans-pro)
     *   [Source Serif Pro (⭐2.4k)](https://github.com/adobe-fonts/source-serif-pro)
-*   [Codeface (⭐6.5k)](https://github.com/chrissimpkins/codeface) - Gallery of monospaced fonts for developers
+*   [Codeface (⭐6.6k)](https://github.com/chrissimpkins/codeface) - Gallery of monospaced fonts for developers
 *   [Go Fonts](https://blog.golang.org/go-fonts) - Open source fonts from Golang Project
 *   [Meslo-Font (⭐2.7k)](https://github.com/andreberg/Meslo-Font) - Customized version of Apple's Menlo font
 *   [Nerd Fonts (⭐65k)](https://github.com/ryanoasis/nerd-fonts) - Collection of over 20 patched fonts for Powerline, Font Awesome, Octicons, Devicons, and Vim Devicons
@@ -453,7 +463,7 @@ Curated list of fonts and everything
 ### Programming fonts / Programming fonts with ligatures
 
 *   [FiraCode (⭐82k)](https://github.com/tonsky/FiraCode) - Monospaced font with programming ligatures
-    *   [FiraD2 (⭐5)](https://github.com/partrita/FiraD2) - FiraCode with Hangul glyphs from D2Coding
+    *   [FiraD2 (⭐6)](https://github.com/partrita/FiraD2) - FiraCode with Hangul glyphs from D2Coding
 *   [Fixedsys Excelsior (⭐1.4k)](https://github.com/kika/fixedsys)
 *   [Iosevka (⭐24k)](https://github.com/be5invis/Iosevka) - Spatially efficient monospace font family for programming. Built from code.
 *   [PragmataPro](https://www.fsd.it/shop/fonts/pragmatapro/) - Proprietary font with special ligatures for Haskell, Agda, APL, etc
@@ -461,13 +471,13 @@ Curated list of fonts and everything
 ### JavaScript libs / Programming fonts with ligatures
 
 *   [fontmin (⭐6.2k)](https://github.com/ecomfe/fontmin) - Font minifier
-*   [localFont (⭐843)](https://github.com/jaicab/localFont) - Save fonts in localStorage
+*   [localFont (⭐841)](https://github.com/jaicab/localFont) - Save fonts in localStorage
 *   [opentype.js (⭐5.1k)](https://github.com/nodebox/opentype.js) - Parser and writer for TrueType and OpenType fonts
 *   [Typr.js (⭐1k)](https://github.com/photopea/Typr.js) - Parser and utility for working with fonts (TTF, OTF)
 
 ### Other / Event listeners for fonts loading on a web page
 
-*   [FontForge (⭐8.1k)](https://github.com/fontforge/fontforge) - Cross-platform font editor
+*   [FontForge (⭐8.2k)](https://github.com/fontforge/fontforge) - Cross-platform font editor
 *   [Powerline Fonts (⭐26k)](https://github.com/powerline/fonts) - Patched fonts for Powerline users
 
 ## [Nov 09, 2016](/content/2016/11/09/README.md)

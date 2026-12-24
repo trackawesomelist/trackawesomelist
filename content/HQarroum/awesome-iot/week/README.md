@@ -19,10 +19,12 @@
 ### Software / Frameworks
 
 *   [Matter.js (⭐948)](https://github.com/matter-js/matter.js) - Complete TypeScript implementation of the Matter protocol specification with a full test suite.
+*   [Tasmota (⭐25k)](https://github.com/arendst/Tasmota) - Alternative open-source firmware for ESP8266 and ESP32 devices with local control, OTA updates, and MQTT automation.
 
 ### Software / Middlewares
 
 *   [Home Assistant MCP (⭐8.5k)](https://github.com/homeassistant-ai/ha-mcp) - Configure and automate Home Assistant with Claude, ChatGPT and other AI assistants through MCP.
+*   [OpenRemote (⭐2.2k)](https://github.com/openremote/core) - Open-source IoT platform for device integration, automation, and real-time dashboards.
 
 ### Software / Libraries and Tools
 
@@ -94,7 +96,7 @@
 
 ### Software / Middlewares
 
-*   [AimDB (⭐104)](https://github.com/aimdb-dev/aimdb) - Data ingestion layer for distributed systems with typed contracts, safe schema evolution and one place to see and manage every node, from microcontroller to cloud. Runs on `no_std` microcontrollers (Embassy) and Tokio, with MQTT, KNX and serial connectors.
+*   [AimDB (⭐105)](https://github.com/aimdb-dev/aimdb) - Data ingestion layer for distributed systems with typed contracts, safe schema evolution and one place to see and manage every node, from microcontroller to cloud. Runs on `no_std` microcontrollers (Embassy) and Tokio, with MQTT, KNX and serial connectors.
 
 ### Software / Libraries and Tools
 

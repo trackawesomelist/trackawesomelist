@@ -12,6 +12,10 @@ A curated list of Polars talks, tools, examples & articles. Contributions welcom
 
 *   [datagrade (⭐1)](https://github.com/ohalukdemirhan/datagrade/tree/main/python) - Data quality scores for Polars and pandas DataFrames on the ISO/IEC 25012 model, with no schema or data dictionary needed, by [@ohalukdemirhan](https://github.com/ohalukdemirhan).
 
+### Rust / Miscellaneous
+
+*   [rusmlai (⭐1)](https://github.com/KartikAg13/rusmlai) - Rust library for tabular machine learning built on Polars, with an API that follows pandas, scikit-learn and seaborn names, by [@KartikAg13](https://github.com/KartikAg13).
+
 ### Tools Built with Polars / Miscellaneous
 
 *   [AMBER ABM (⭐8)](https://github.com/a11to1n3/AMBER) - High-performance agent-based modeling in Python built on Polars DataFrames, with automatic batching, optional GPU execution, and an inline Three.js viewer by [@a11to1n3](https://github.com/a11to1n3).

@@ -53,7 +53,7 @@ A curated list of fonts and typography resources.
     *   [League Gothic](https://www.theleagueofmoveabletype.com/league-gothic)
     *   ... And more
 *   [Overpass](http://overpassfont.org/) - An open source font family inspired by Highway Gothic
-*   [Zilla Slab (⭐462)](https://github.com/mozilla/zilla-slab) - Mozilla font
+*   [Zilla Slab (⭐463)](https://github.com/mozilla/zilla-slab) - Mozilla font
 *   [Plex (⭐12k)](https://github.com/IBM/plex) - IBM's open source font
 *   [The Ultimate Oldschool PC Font Pack](http://int10h.org/oldschool-pc-fonts/) - A collection of text mode fonts, system fonts and BIOS fonts from DOS-era PCs
 *   [USWDS](https://github.com/uswds) - U.S. Web Design System
@@ -61,41 +61,42 @@ A curated list of fonts and typography resources.
 
 #### Fonts
 
-*   [Amstelvar (⭐374)](https://github.com/TypeNetwork/Amstelvar) - A parametric variable font
+*   [Amstelvar (⭐376)](https://github.com/TypeNetwork/Amstelvar) - A parametric variable font
 *   [AtF Spark (⭐2.4k)](https://github.com/aftertheflood/sparks) - Font designed to create sparklines
-*   [Barlow (⭐844)](https://github.com/jpt/barlow) - A grotesk variable font superfamily
+*   [Barlow (⭐850)](https://github.com/jpt/barlow) - A grotesk variable font superfamily
 *   [Datatype](https://franktisellano.github.io/datatype/) - Variable font that turns text expressions into inline bar charts, sparklines and pie charts
 *   [Decoy Font](https://www.mixfont.com/experiments/decoy-font) - A TTF font that hides what you're typing from AI
 *   [Geist](https://vercel.com/font) - Sans, Serif, Mono and Pixel font family from Vercel's Geist Design System
+*   [Instrument Sans (⭐372)](https://github.com/Instrument/instrument-sans) - A versatile grotesque sans-serif typeface by Instrument.
 *   [Inter (⭐20k)](https://github.com/rsms/inter) - A typeface specially designed for user interfaces
 *   [Libre Franklin (⭐429)](https://github.com/impallari/Libre-Franklin) - An interpretation and expansion based on Morris Fuller Benton’s 1912 classic
 *   [Martian Mono (⭐2.8k)](https://github.com/evilmartians/mono) - Free and open-source monospaced font from Evil Martians
 *   [Monaspace (⭐20k)](https://github.com/githubnext/monaspace) - An innovative superfamily of fonts for code
-*   [Open Baskerville (⭐390)](https://github.com/klepas/open-baskerville)
+*   [Open Baskerville (⭐391)](https://github.com/klepas/open-baskerville)
 *   [Redacted (⭐5.4k)](https://github.com/christiannaths/Redacted-Font) - Keep your wireframes free of distracting Lorem Ipsum
 *   [SansBullshitSans (⭐324)](https://github.com/RoelN/SansBullshitSans)
 *   [Sixrow (⭐0)](https://github.com/excellent-so/sixrow) - Scanline display variable font with an adjustable gap between six rows, plus a mono
-*   [Urbanist (⭐579)](https://github.com/coreyhu/Urbanist) - Geometric sans-serif variable font
-*   [Vazirmatn Soft (⭐6)](https://github.com/truthofmatthew/vazirmatn-soft) - A rounded Persian and Arabic typeface based on Vazirmatn, with a variable weight axis
+*   [Urbanist (⭐578)](https://github.com/coreyhu/Urbanist) - Geometric sans-serif variable font
+*   [Vazirmatn Soft (⭐7)](https://github.com/truthofmatthew/vazirmatn-soft) - A rounded Persian and Arabic typeface based on Vazirmatn, with a variable weight axis
 *   [Vigil (⭐4)](https://github.com/vigilantkeno/vigilfont) - A softened geometric grotesk for body copy, rounded by hierarchy rather than uniformly
 *   [WorkSans (⭐1.7k)](https://github.com/weiweihuanghuang/Work-Sans)
 *   [xkcd-font (⭐1.4k)](https://github.com/ipython/xkcd-font) - Fonts derived from the handwriting of xkcd author Randall Munroe (CC BY-NC 3.0)
 
 ## Emojis
 
-*   [alfred-emoji-workflow (⭐633)](https://github.com/carlosgaldino/alfred-emoji-workflow) - Alfred 2 workflow for searching emoji codes
+*   [alfred-emoji-workflow](https://github.com/carlosgaldino/alfred-emoji-workflow) - Alfred 2 workflow for searching emoji codes
 *   [Crypto Puzzles (⭐37)](https://github.com/2d4d/crypto_puzzles)
 *   [emoji-cheat-sheet.com (⭐6.3k)](https://github.com/WebpageFX/emoji-cheat-sheet.com) - A one pager for emojis on Campfire and GitHub
-*   [emoji-data-js (⭐65)](https://github.com/mroth/emoji-data-js) - Emoji encoding swiss army knife for NodeJS
+*   [emoji-data-js](https://github.com/mroth/emoji-data-js) - Emoji encoding swiss army knife for NodeJS
 *   [emoji-minesweeper (⭐906)](https://github.com/muan/emoji-minesweeper) - Minesweeper game made with emojis
 *   [emoji-regex (⭐1.9k)](https://github.com/mathiasbynens/emoji-regex) - A regular expression to match all Emoji-only symbols as per the Unicode Standard
 *   [emoji-rspec (⭐172)](https://github.com/cupakromer/emoji-rspec) - Custom Emoji Formatters for RSpec
 *   [emoji-translate (⭐1.7k)](https://github.com/notwaldorf/emoji-translate) - Translate text to emoji
-*   [emoji (⭐304)](https://github.com/leereilly/emoji) - All of the emoji supported on GitHub pull requests, issues, comments, commit messages, markdown files, etc
+*   [emoji (⭐303)](https://github.com/leereilly/emoji) - All of the emoji supported on GitHub pull requests, issues, comments, commit messages, markdown files, etc
 *   [emoji (⭐2.3k)](https://github.com/muan/emoji) - Find the emoji that echoes your mind
 *   [emoji (⭐441)](https://github.com/wpeterson/emoji) - A gem. For Emoji. For everyone.
 *   [emojidex (⭐10)](https://github.com/emojidex/emojidex) - Emoji-as-a-service provider and set of tools and assets
-*   [emojify.js (⭐1.8k)](https://github.com/emojione/emojify.js) - A Javascript module to convert Emoji keywords to images
+*   [emojify.js](https://github.com/emojione/emojify.js) - A Javascript module to convert Emoji keywords to images
 *   [emojify (⭐1.6k)](https://github.com/mrowa44/emojify) - Emoji on the command line
 *   [emojilib (⭐1.8k)](https://github.com/muan/emojilib) - Emoji keyword library
 *   [emojillate (⭐351)](https://github.com/notwaldorf/emojillate) - Pixellate an image into emoji
@@ -131,7 +132,7 @@ A curated list of fonts and typography resources.
 *   [icono](https://saeedalipoor.github.io/icono/) - One tag One icon, no font or svg, Pure CSS
 *   [ionicons](http://ionicons.com/) - The premium icon font for Ionic
 *   [Map Icons (⭐1k)](https://github.com/scottdejonge/map-icons) - Font for use with Google Maps API and Google Places API using SVG markers and icon labels
-*   [Material design icons (⭐54k)](https://github.com/google/material-design-icons) - Official icon set from Google
+*   [Material design icons (⭐55k)](https://github.com/google/material-design-icons) - Official icon set from Google
 *   [mfglabs-iconset](http://mfglabs.github.io/mfglabs-iconset/) - Awesome web font icon by MFG Labs
 *   [Micon (⭐199)](https://github.com/xtoolkit/Micon) - Iconic Windows 10 font and CSS toolkit
 *   [octicons](https://octicons.github.com/) - GitHub's icon font
@@ -159,14 +160,14 @@ A curated list of fonts and typography resources.
 *   [agave (⭐1.1k)](https://github.com/blobject/agave) - Fixed-width outline typeface, designed and produced by type agaric
 *   [Anonymous Pro](https://www.marksimonson.com/fonts/view/anonymous-pro)
 *   [Berkeley Mono](https://usgraphics.com/products/berkeley-mono) - a love letter to the golden era of computing
-*   [Codeface (⭐6.5k)](https://github.com/chrissimpkins/codeface) - Gallery of monospaced fonts for developers
+*   [Codeface (⭐6.6k)](https://github.com/chrissimpkins/codeface) - Gallery of monospaced fonts for developers
 *   [Classic Console](https://webdraft.hu/fonts/classic-console/)
 *   [Fantasque Sans Mono (⭐7.5k)](https://github.com/belluzj/fantasque-sans)
 *   [Go Fonts](https://blog.golang.org/go-fonts) - Open source fonts from Golang Project
 *   [JGS Font](https://adelfaure.net/tools/jgs/)
 *   [Hack (⭐17k)](https://github.com/source-foundry/Hack)
 *   [Inconsolata](http://levien.com/type/myfonts/inconsolata.html)
-*   [Lab Mono (⭐155)](https://github.com/hatsumatsu/Lab-Mono) - Geometric monospaced typeface
+*   [Lab Mono](https://github.com/hatsumatsu/Lab-Mono) - Geometric monospaced typeface
 *   [Luciole Mono](https://scriptor-pro.github.io/luciole-mono/) - Monospaced version of Luciole, a typeface designed for visually impaired readers, with clearly distinguishable characters
 *   [Maple Mono](https://font.subf.dev/en/) - Smooth your coding flow
 *   [Meslo-Font (⭐2.7k)](https://github.com/andreberg/Meslo-Font) - Customized version of Apple's Menlo font
@@ -175,13 +176,13 @@ A curated list of fonts and typography resources.
 *   [Nerd Fonts (⭐65k)](https://github.com/ryanoasis/nerd-fonts) - Collection of over 20 patched fonts for Powerline, Font Awesome, Octicons, Devicons, and Vim Devicons
 *   [Operator Mono](https://www.typography.com/fonts/operator/styles/) — A $200 premium programming typeface inspired by traditions of typewriting
 *   [Recursive Sans & Mono (⭐3.9k)](https://github.com/arrowtype/recursive/) - A variable font family for code & UI
-*   [Iconic Fonts (⭐70)](https://github.com/iconicFonts/if) - Over 50 Patched Fonts with 60,000+ Icons for Terminal, Window Managers, and More!
+*   [Iconic Fonts](https://github.com/iconicFonts/if) - Over 50 Patched Fonts with 60,000+ Icons for Terminal, Window Managers, and More!
 
 #### Programming fonts with ligatures
 
 *   [Cascadia Code (⭐28k)](https://github.com/microsoft/cascadia-code) - Monospaced font by Microsoft designed to enhance the modern look and feel of the Windows Terminal
 *   [FiraCode (⭐82k)](https://github.com/tonsky/FiraCode) - Monospaced font with programming ligatures
-    *   [FiraD2 (⭐5)](https://github.com/partrita/FiraD2) - FiraCode with Hangul glyphs from D2Coding
+    *   [FiraD2 (⭐6)](https://github.com/partrita/FiraD2) - FiraCode with Hangul glyphs from D2Coding
 *   [Fixedsys Excelsior (⭐1.4k)](https://github.com/kika/fixedsys)
 *   [Hasklig (⭐5.7k)](https://github.com/i-tu/Hasklig)
 *   [Iosevka (⭐24k)](https://github.com/be5invis/Iosevka) - Spatially efficient monospace font family for programming. Built from code.
@@ -196,12 +197,12 @@ A curated list of fonts and typography resources.
 ## JavaScript libs
 
 *   [Beatrix (⭐50)](https://github.com/funbox/beatrix) - A tool to chop off useless fonts glyphs and convert TTF/OTF into WOFF & WOFF2
-*   [Font.js (⭐757)](https://github.com/Pomax/Font.js)
+*   [Font.js (⭐759)](https://github.com/Pomax/Font.js)
 *   [fontkit (⭐1.7k)](https://github.com/devongovett/fontkit) - An advanced font engine for Node and the browser ([demo](https://fontkit-demo.now.sh/))
 *   [fontmin (⭐6.2k)](https://github.com/ecomfe/fontmin) - Font minifier
-*   [Fontsource (⭐6.3k)](https://github.com/fontsource/fontsource) - Self-host Open Source fonts in neatly bundled NPM packages
+*   [Fontsource (⭐6.4k)](https://github.com/fontsource/fontsource) - Self-host Open Source fonts in neatly bundled NPM packages
 *   [Lettering.js (⭐5.3k)](https://github.com/davatron5000/Lettering.js)
-*   [localFont (⭐843)](https://github.com/jaicab/localFont) - Save fonts in localStorage
+*   [localFont (⭐841)](https://github.com/jaicab/localFont) - Save fonts in localStorage
 *   [opentype.js (⭐5.1k)](https://github.com/nodebox/opentype.js) - Parser and writer for TrueType and OpenType fonts
 *   [Typeset.js (⭐2.7k)](https://github.com/davidmerfield/typeset) - HTML pre-processor for web typography
 *   [Typr.js (⭐1k)](https://github.com/photopea/Typr.js) - Parser and utility for working with fonts (TTF, OTF)
@@ -226,10 +227,11 @@ A curated list of fonts and typography resources.
 
 *   [Command line font-manager (⭐20)](https://github.com/alyssais/font)
 *   [Ductus](https://ductus.sorenblank.com/) - Turn your own handwriting into a font right in the browser
-*   [fnt (⭐658)](https://github.com/alexmyczko/fnt) - Apt for fonts, the missing font manager for macOS/linux
-*   [FontForge (⭐8.1k)](https://github.com/fontforge/fontforge) - Cross-platform font editor
+*   [fnt (⭐672)](https://github.com/alexmyczko/fnt) - Apt for fonts, the missing font manager for macOS/linux
+*   [FontForge (⭐8.2k)](https://github.com/fontforge/fontforge) - Cross-platform font editor
 *   [OneFont (⭐2)](https://github.com/recursive-ai-oss/onefont-csharp) - Font loading, OpenType shaping, subsetting and WOFF2 output for .NET in pure C#
 *   [Powerline Fonts (⭐26k)](https://github.com/powerline/fonts) - Patched fonts for Powerline users
+*   [Shellvetica](https://eieio.games/shellvetica/) - Unix-like operating system that runs inside a font using TrueType shaping
 *   [TruFont (⭐505)](https://github.com/trufont/trufont) - a streamlined and hackable font editor
 
 ## License
