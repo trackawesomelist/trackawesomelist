@@ -2,9 +2,151 @@
 
 :octocat: git and git flow cheat sheet
 
-[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/arslanbilal/git-cheat-sheet/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 arslanbilal/git-cheat-sheet](https://github.com/arslanbilal/git-cheat-sheet) · ⭐ 7.1K · 🏷️ Development Environment
+[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/arslanbilal/git-cheat-sheet/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 arslanbilal/git-cheat-sheet](https://github.com/arslanbilal/git-cheat-sheet) · ⭐ 7.5K · 🏷️ Development Environment
 
 [ Daily / [Weekly](/content/arslanbilal/git-cheat-sheet/week/README.md) / [Overview](/content/arslanbilal/git-cheat-sheet/readme/README.md) ]
+
+## [Dec 25, 2026](/content/2026/12/25/README.md)
+
+### 📖 Commit History
+
+## 📖 Commit History
+
+### Basic History
+
+**Show all commits (detailed):**
+
+```bash
+git log
+```
+
+**Show commits (one line each):**
+
+```bash
+git log --oneline
+```
+
+**Show commits by specific author:**
+
+```bash
+git log --author="username"
+```
+
+**Show changes for specific file:**
+
+```bash
+git log -p <file>
+```
+
+### Advanced History
+
+**Compare branches:**
+
+```bash
+git log --oneline <origin/master>...<remote/master> --left-right
+```
+
+**Show who changed what and when:**
+
+```bash
+git blame <file>
+```
+
+### Reference Logs
+
+**Show reference log:**
+
+```bash
+git reflog show
+```
+
+**Delete reference log:**
+
+```bash
+git reflog delete HEAD@{1}
+```
+
+### 🔀 Merge & Rebase
+
+## 🔀 Merge & Rebase
+
+### Merge Operations
+
+**Merge branch into current HEAD:**
+
+```bash
+git merge <branch>
+```
+
+**Configure merge tool globally:**
+
+```bash
+git config --global merge.tool meld
+```
+
+**Use configured merge tool:**
+
+```bash
+git mergetool
+```
+
+### Rebase Operations
+
+> ⚠️ **Warning:** Don't rebase published commits!
+
+**Rebase current HEAD onto branch:**
+
+```bash
+git rebase <branch>
+```
+
+**Abort rebase:**
+
+```bash
+git rebase --abort
+```
+
+**Continue rebase after resolving conflicts:**
+
+```bash
+git rebase --continue
+```
+
+### Conflict Resolution
+
+**Mark file as resolved:**
+
+```bash
+git add <resolved-file>
+```
+
+**Remove resolved file:**
+
+```bash
+git rm <resolved-file>
+```
+
+### Squashing Commits
+
+**Interactive rebase for squashing:**
+
+```bash
+git rebase -i <commit-just-before-first>
+```
+
+**Example squash configuration:**
+
+```text
+# Before
+pick <commit_id>
+pick <commit_id2>
+pick <commit_id3>
+
+# After (squash commit_id2 and commit_id3 into commit_id)
+pick <commit_id>
+squash <commit_id2>
+squash <commit_id3>
+```
 
 ## [Jul 14, 2025](/content/2025/07/14/README.md)
 
@@ -297,64 +439,6 @@ git log -S 'keyword'
 git log -S 'keyword' --pickaxe-regex
 ```
 
-### 📖 Commit History
-
-## 📖 Commit History
-
-### Basic History
-
-**Show all commits (detailed):**
-
-```bash
-git log
-```
-
-**Show commits (one line each):**
-
-```bash
-git log --oneline
-```
-
-**Show commits by specific author:**
-
-```bash
-git log --author="username"
-```
-
-**Show changes for specific file:**
-
-```bash
-git log -p <file>
-```
-
-### Advanced History
-
-**Compare branches:**
-
-```bash
-git log --oneline <origin/master>..<remote/master> --left-right
-```
-
-**Show who changed what and when:**
-
-```bash
-git blame <file>
-```
-
-### Reference Logs
-
-**Show reference log:**
-
-```bash
-git reflog show
-```
-
-**Delete reference log:**
-
-```bash
-git reflog delete
-```
-
 ### 📁 Move / Rename
 
 ## 📁 Move / Rename
@@ -593,86 +677,6 @@ git push <remote> :<branch>
 git push --tags
 ```
 
-### 🔀 Merge & Rebase
-
-## 🔀 Merge & Rebase
-
-### Merge Operations
-
-**Merge branch into current HEAD:**
-
-```bash
-git merge <branch>
-```
-
-**Configure merge tool globally:**
-
-```bash
-git config --global merge.tool meld
-```
-
-**Use configured merge tool:**
-
-```bash
-git mergetool
-```
-
-### Rebase Operations
-
-> ⚠️ **Warning:** Don't rebase published commits!
-
-**Rebase current HEAD onto branch:**
-
-```bash
-git rebase <branch>
-```
-
-**Abort rebase:**
-
-```bash
-git rebase --abort
-```
-
-**Continue rebase after resolving conflicts:**
-
-```bash
-git rebase --continue
-```
-
-### Conflict Resolution
-
-**Mark file as resolved:**
-
-```bash
-git add <resolved-file>
-```
-
-**Remove resolved file:**
-
-```bash
-git rm <resolved-file>
-```
-
-### Squashing Commits
-
-**Interactive rebase for squashing:**
-
-```bash
-git rebase -i <commit-just-before-first>
-```
-
-**Example squash configuration:**
-
-    # Before
-    pick <commit_id>
-    pick <commit_id2>
-    pick <commit_id3>
-
-    # After (squash commit_id2 and commit_id3 into commit_id)
-    pick <commit_id>
-    squash <commit_id2>
-    squash <commit_id3>
-
 ### ↩️ Undo
 
 ## ↩️ Undo
@@ -750,7 +754,7 @@ git commit -m "remove ignored files"
 
 ### 📋 Table of Contents
 
-### 🔧 Setup {#setup-1}
+### 🔧 Setup
 
 > **Prerequisite:** Working Git installation required. Git-flow works on macOS, Linux, and Windows.
 
@@ -900,13 +904,13 @@ git flow hotfix finish VERSION
 ### 📊 Commands Overview
 
 <p align="center">
-    <img alt="Git Flow Commands" src="https://github.com/arslanbilal/git-cheat-sheet/raw/master/./Img/git-flow-commands.png" height="270" width="460">
+    <img alt="Git Flow Commands" src="https://github.com/arslanbilal/git-cheat-sheet/raw/main/./Img/git-flow-commands.png" height="270" width="460">
 </p>
 
 ### 🌊 Git Flow Schema
 
 <p align="center">
-    <img alt="Git Flow Schema" src="https://github.com/arslanbilal/git-cheat-sheet/raw/master/Img/git-flow-commands-without-flow.png">
+    <img alt="Git Flow Schema" src="https://github.com/arslanbilal/git-cheat-sheet/raw/main/./Img/git-flow-commands-without-flow.png">
 </p>
 
 ### 🌍 Other Languages
@@ -915,19 +919,19 @@ git flow hotfix finish VERSION
 
 This cheat sheet is available in multiple languages:
 
-| Language                  | Link                                                                                                                                      |
-| ------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| 🇸🇦 Arabic               | [git-cheat-sheet-ar.md](https://github.com/arslanbilal/git-cheat-sheet/blob/master/README.md/./other-sheets/git-cheat-sheet-ar.md)        |
-| 🇧🇩 Bengali              | [git-cheat-sheet-bn.md](https://github.com/arslanbilal/git-cheat-sheet/blob/master/README.md/./other-sheets/git-cheat-sheet-bn.md)        |
-| 🇧🇷 Brazilian Portuguese | [git-cheat-sheet-pt\_BR.md](https://github.com/arslanbilal/git-cheat-sheet/blob/master/README.md/./other-sheets/git-cheat-sheet-pt_BR.md) |
-| 🇨🇳 Chinese              | [git-cheat-sheet-zh.md](https://github.com/arslanbilal/git-cheat-sheet/blob/master/README.md/./other-sheets/git-cheat-sheet-zh.md)        |
-| 🇩🇪 German               | [git-cheat-sheet-de.md](https://github.com/arslanbilal/git-cheat-sheet/blob/master/README.md/./other-sheets/git-cheat-sheet-de.md)        |
-| 🇬🇷 Greek                | [git-cheat-sheet-el.md](https://github.com/arslanbilal/git-cheat-sheet/blob/master/README.md/./other-sheets/git-cheat-sheet-el.md)        |
-| 🇮🇳 Hindi                | [git-cheat-sheet-hi.md](https://github.com/arslanbilal/git-cheat-sheet/blob/master/README.md/./other-sheets/git-cheat-sheet-hi.md)        |
-| 🇰🇷 Korean               | [git-cheat-sheet-ko.md](https://github.com/arslanbilal/git-cheat-sheet/blob/master/README.md/./other-sheets/git-cheat-sheet-ko.md)        |
-| 🇵🇱 Polish               | [git-cheat-sheet-pl.md](https://github.com/arslanbilal/git-cheat-sheet/blob/master/README.md/./other-sheets/git-cheat-sheet-pl.md)        |
-| 🇪🇸 Spanish              | [git-cheat-sheet-es.md](https://github.com/arslanbilal/git-cheat-sheet/blob/master/README.md/./other-sheets/git-cheat-sheet-es.md)        |
-| 🇹🇷 Turkish              | [git-cheat-sheet-tr.md](https://github.com/arslanbilal/git-cheat-sheet/blob/master/README.md/./other-sheets/git-cheat-sheet-tr.md)        |
+| Language                  | Link                                                                                                                                    |
+| ------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| 🇸🇦 Arabic               | [git-cheat-sheet-ar.md](https://github.com/arslanbilal/git-cheat-sheet/blob/main/README.md/./other-sheets/git-cheat-sheet-ar.md)        |
+| 🇧🇩 Bengali              | [git-cheat-sheet-bn.md](https://github.com/arslanbilal/git-cheat-sheet/blob/main/README.md/./other-sheets/git-cheat-sheet-bn.md)        |
+| 🇧🇷 Brazilian Portuguese | [git-cheat-sheet-pt\_BR.md](https://github.com/arslanbilal/git-cheat-sheet/blob/main/README.md/./other-sheets/git-cheat-sheet-pt_BR.md) |
+| 🇨🇳 Chinese              | [git-cheat-sheet-zh.md](https://github.com/arslanbilal/git-cheat-sheet/blob/main/README.md/./other-sheets/git-cheat-sheet-zh.md)        |
+| 🇩🇪 German               | [git-cheat-sheet-de.md](https://github.com/arslanbilal/git-cheat-sheet/blob/main/README.md/./other-sheets/git-cheat-sheet-de.md)        |
+| 🇬🇷 Greek                | [git-cheat-sheet-el.md](https://github.com/arslanbilal/git-cheat-sheet/blob/main/README.md/./other-sheets/git-cheat-sheet-el.md)        |
+| 🇮🇳 Hindi                | [git-cheat-sheet-hi.md](https://github.com/arslanbilal/git-cheat-sheet/blob/main/README.md/./other-sheets/git-cheat-sheet-hi.md)        |
+| 🇰🇷 Korean               | [git-cheat-sheet-ko.md](https://github.com/arslanbilal/git-cheat-sheet/blob/main/README.md/./other-sheets/git-cheat-sheet-ko.md)        |
+| 🇵🇱 Polish               | [git-cheat-sheet-pl.md](https://github.com/arslanbilal/git-cheat-sheet/blob/main/README.md/./other-sheets/git-cheat-sheet-pl.md)        |
+| 🇪🇸 Spanish              | [git-cheat-sheet-es.md](https://github.com/arslanbilal/git-cheat-sheet/blob/main/README.md/./other-sheets/git-cheat-sheet-es.md)        |
+| 🇹🇷 Turkish              | [git-cheat-sheet-tr.md](https://github.com/arslanbilal/git-cheat-sheet/blob/main/README.md/./other-sheets/git-cheat-sheet-tr.md)        |
 
 ### 🤝 Contributing
 
@@ -953,7 +957,7 @@ We welcome contributions! You can:
 
 ## 📄 License
 
-This project is open source and available under the [MIT License](https://github.com/arslanbilal/git-cheat-sheet/blob/master/README.md/LICENSE).
+This project is open source and available under the [MIT License](https://github.com/arslanbilal/git-cheat-sheet/blob/main/README.md/LICENSE).
 
 <p align="center">
     <b>⭐ Star this repository if you found it helpful!</b>

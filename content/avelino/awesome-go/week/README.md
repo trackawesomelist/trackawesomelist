@@ -17,6 +17,10 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [clear-wicket (⭐0)](https://github.com/itsbrody/clear-wicket) - Lightweight passwordless TOTP forward-auth gateway for Traefik.
 
+### Blockchain
+
+*   [bip39-hdwallet (⭐4)](https://github.com/kslamph/bip39-hdwallet) - Go implementations of BIP39 mnemonic codes and BIP32/BIP44 hierarchical deterministic wallets.
+
 ### Data Integration Frameworks
 
 *   [CloudQuery (⭐6.6k)](https://github.com/cloudquery/cloudquery) - A high-performance ELT data integration framework with pluggable architecture.
@@ -48,6 +52,11 @@ A curated list of awesome Go frameworks, libraries and software
 ### Code Analysis / Libraries for creating HTTP middleware
 
 *   [gograph (⭐237)](https://github.com/ozgurcd/gograph) - Call graph, change impact, test selection and architecture boundary checks for Go repositories.
+
+### DevOps Tools / Libraries for creating HTTP middleware
+
+*   [portwing (⭐7)](https://github.com/CodesWhat/portwing) - Remote Docker agent that exposes an authenticated Docker API proxy or connects out over WebSocket.
+*   [sockguard (⭐22)](https://github.com/CodesWhat/sockguard) - Default-deny Docker socket proxy with YAML rules by method and path, request body inspection and JSON audit logs.
 
 ### Other Software / Libraries for creating HTTP middleware
 

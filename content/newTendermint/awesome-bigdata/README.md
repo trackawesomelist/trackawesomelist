@@ -6,11 +6,27 @@ A curated list of awesome big data frameworks, ressources and other awesomeness.
 
 [ Daily / [Weekly](/content/newTendermint/awesome-bigdata/week/README.md) / [Overview](/content/newTendermint/awesome-bigdata/readme/README.md) ]
 
+## [Dec 25, 2026](/content/2026/12/25/README.md)
+
+### Data Ingestion
+
+*   [Filament (⭐383)](https://github.com/galaxy-io/filament) - open source data replication engine written in Go that moves data between databases, APIs, queues and warehouses using full, incremental or change data capture (CDC) replication, with durable checkpoints and batch verification.
+
+### Data Quality and Observability
+
+*   [quorumproof-verify (⭐0)](https://github.com/Quorum-Proof/quorumproof-verify) - open-source Python 3.10+ CLI and offline stdio MCP server for exact-decimal .NET vs SQL Server rounding tie-outs across CSV/TSV/JSON batches, multiset duplicate-row reconciliation, and SHA-256/Ed25519 release artifact verification.
+
+### Business Intelligence
+
+*   [DbSchema](https://dbschema.com/) - desktop SQL client and database design tool that draws ER diagrams from warehouses and databases such as Snowflake, Redshift, ClickHouse and Hive.
+*   [Maestro B2B Ad Library](https://maestrogtm.com/b2b-ad-library/) - searchable LinkedIn and Meta ad archive with weekly counts of distinct ads and median run times by advertiser.
+*   [schemagate (⭐130)](https://github.com/ashishsinha1602/schemagate) - picks the few tables (and the joins between them) a question needs from a large schema, so text-to-SQL prompts stay small, with role-based table and column access rules. Python library, MCP server and CLI.
+
 ## [Dec 18, 2026](/content/2026/12/18/README.md)
 
 ### Distributed Filesystem
 
-*   [s3-orchestrator (⭐87)](https://github.com/afreidah/s3-orchestrator) - storage orchestration layer that places, replicates and moves data across S3-compatible providers behind one S3 endpoint, with read failover, per-provider quotas, and optional compression and encryption.
+*   [s3-orchestrator (⭐95)](https://github.com/afreidah/s3-orchestrator) - storage orchestration layer that places, replicates and moves data across S3-compatible providers behind one S3 endpoint, with read failover, per-provider quotas, and optional compression and encryption.
 
 ### Columnar Databases
 
@@ -18,7 +34,7 @@ A curated list of awesome big data frameworks, ressources and other awesomeness.
 
 ### Vector Databases
 
-*   [Infino (⭐200)](https://github.com/infino-ai/infino) - open-source embedded library for BM25, vector and SQL search, with the index stored inside standard Parquet files on local disk or object storage.
+*   [Infino (⭐241)](https://github.com/infino-ai/infino) - open-source embedded library for BM25, vector and SQL search, with the index stored inside standard Parquet files on local disk or object storage.
 
 ### Data Ingestion
 
@@ -68,7 +84,7 @@ A curated list of awesome big data frameworks, ressources and other awesomeness.
 
 ### Business Intelligence
 
-*   [MAD Designer (⭐2)](https://github.com/mthomason/MAD) - open-source ad-hoc SQL query builder, banded report designer, and headless rendering engine for PostgreSQL, MySQL/MariaDB, SQL Server, and SQLite.
+*   [MAD Designer (⭐4)](https://github.com/mthomason/MAD) - open-source ad-hoc SQL query builder, banded report designer, and headless rendering engine for PostgreSQL, MySQL/MariaDB, SQL Server, and SQLite.
 
 ## [Oct 30, 2026](/content/2026/10/30/README.md)
 
@@ -78,7 +94,7 @@ A curated list of awesome big data frameworks, ressources and other awesomeness.
 
 ### Data Quality and Observability
 
-*   [Dex (⭐165)](https://github.com/exmergo/dex) - open-source agent skills for analytics engineering that profile warehouse tables read-only, flag PII and grain problems, verify joins, and detect schema, volume, and grain drift in dbt projects.
+*   [Dex (⭐169)](https://github.com/exmergo/dex) - open-source agent skills for analytics engineering that profile warehouse tables read-only, flag PII and grain problems, verify joins, and detect schema, volume, and grain drift in dbt projects.
 
 ### Business Intelligence
 
@@ -103,7 +119,7 @@ A curated list of awesome big data frameworks, ressources and other awesomeness.
 ### Data Ingestion
 
 *   [Datanika](https://datanika.io) - open-source ELT platform pairing dlt extract-and-load with dbt-core transformations, plus scheduling and run history in one self-hosted UI.
-*   [OLake (⭐2.6k)](https://github.com/datazip-inc/olake) - Open-source replication of Postgres, MySQL, MongoDB, Oracle, SQL Server, DB2, Kafka and S3 into Apache Iceberg, with CDC and table maintenance. Written in Go.
+*   [OLake (⭐2.8k)](https://github.com/datazip-inc/olake) - Open-source replication of Postgres, MySQL, MongoDB, Oracle, SQL Server, DB2, Kafka and S3 into Apache Iceberg, with CDC and table maintenance. Written in Go.
 
 ### Benchmarking
 
@@ -444,7 +460,7 @@ A curated list of awesome big data frameworks, ressources and other awesomeness.
 
 ### Machine Learning
 
-*   [Little Ball of Fur (⭐716)](https://github.com/benedekrozemberczki/littleballoffur) - A subsampling library for graph structured data. Python
+*   [Little Ball of Fur (⭐715)](https://github.com/benedekrozemberczki/littleballoffur) - A subsampling library for graph structured data. Python
 
 ## [May 07, 2020](/content/2020/05/07/README.md)
 
@@ -456,7 +472,7 @@ A curated list of awesome big data frameworks, ressources and other awesomeness.
 
 ### Data Ingestion
 
-*   [Gazette (⭐800)](https://github.com/gazette/core) - Distributed streaming infrastructure built on cloud storage which makes it easy to mix and match batch and streaming paradigms.
+*   [Gazette (⭐802)](https://github.com/gazette/core) - Distributed streaming infrastructure built on cloud storage which makes it easy to mix and match batch and streaming paradigms.
 
 ## [Mar 08, 2020](/content/2020/03/08/README.md)
 
@@ -1243,7 +1259,7 @@ A curated list of awesome big data frameworks, ressources and other awesomeness.
 *   [ND4J](https://github.com/deeplearning4j/nd4j) - A matrix library for the JVM. Numpy for Java.
 *   [RL4J](https://github.com/deeplearning4j/rl4j) - Reinforcement learning for Java and Scala. Includes Deep-Q learning and A3C algorithms, and integrates with Open AI's Gym. Runs in the Deeplearning4j ecosystem.
 *   [Sibyl](https://users.soe.ucsc.edu/~niejiazhong/slides/chandra.pdf) - System for Large Scale Machine Learning at Google.
-*   [TensorFlow (⭐201k)](https://github.com/tensorflow/tensorflow) - Library from Google for machine learning using data flow graphs.
+*   [TensorFlow (⭐200k)](https://github.com/tensorflow/tensorflow) - Library from Google for machine learning using data flow graphs.
 *   [Theano](https://github.com/theano) - A Python-focused machine learning library supported by the University of Montreal.
 *   [Torch](https://github.com/torch) - A deep learning library with a Lua API, supported by NYU and Facebook.
 *   [Velox (⭐110)](https://github.com/amplab/velox-modelserver) - System for serving machine learning predictions.
@@ -1640,7 +1656,7 @@ A curated list of awesome big data frameworks, ressources and other awesomeness.
 
 ### Distributed Filesystem
 
-*   [Seaweed-FS (⭐46)](https://github.com/chrislusf/seaweedfs) - simple and highly scalable distributed file system.
+*   [Seaweed-FS (⭐47)](https://github.com/chrislusf/seaweedfs) - simple and highly scalable distributed file system.
 
 ## [Jul 03, 2015](/content/2015/07/03/README.md)
 

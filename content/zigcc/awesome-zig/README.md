@@ -6,6 +6,12 @@ A collaborative list of awesome Zig libraries and resources.
 
 [ Daily / [Weekly](/content/zigcc/awesome-zig/week/README.md) / [Overview](/content/zigcc/awesome-zig/readme/README.md) ]
 
+## [Dec 25, 2026](/content/2026/12/25/README.md)
+
+### Systems Programming / Kernel and Containers
+
+*   [thorcon (⭐0)](https://github.com/navidys/thorcon) - A linux container runtime written in Zig. AI-assisted.
+
 ## [Dec 22, 2026](/content/2026/12/22/README.md)
 
 ### Network & Web / Web Framework
@@ -74,11 +80,11 @@ A collaborative list of awesome Zig libraries and resources.
 
 ### Data & Science / Large Language Model
 
-*   [efesozen/codebale (⭐0)](https://github.com/efesozen/codebale) - Pack a codebase into one prompt-ready file for LLMs, following nested `.gitignore` rules, redacting well-known API key formats and fitting a calibrated token budget. Single binary, no dependencies. AI-generated.
+*   [efesozen/codebale (⭐1)](https://github.com/efesozen/codebale) - Pack a codebase into one prompt-ready file for LLMs, following nested `.gitignore` rules, redacting well-known API key formats and fitting a calibrated token budget. Single binary, no dependencies. AI-generated.
 
 ### Interoperability / Zig Progress Protocol
 
-*   [zpg (⭐7)](https://github.com/asciimoth/zpg) - CLI supervisor that runs commands and displays their progress tree in the terminal. AI-assisted.
+*   [zpg (⭐9)](https://github.com/asciimoth/zpg) - CLI supervisor that runs commands and displays their progress tree in the terminal. AI-assisted.
 
 ## [Dec 06, 2026](/content/2026/12/06/README.md)
 
@@ -436,7 +442,7 @@ A collaborative list of awesome Zig libraries and resources.
 
 ### Network & Web / Web3 Framework
 
-*   [cryptuon/zig-evm (⭐7)](https://github.com/cryptuon/zig-evm) - A high-performance, embeddable EVM with wave-based parallel transaction execution, work-stealing thread pool, 96+ opcodes, and precompiles (blake2f, BN254, ripemd160). Targets L2/Rollup execution with C/Python/Rust/JS FFI bindings.
+*   [cryptuon/zig-evm (⭐7)](https://github.com/cryptuon/zig-evm) - Research prototype of an embeddable EVM, with a single-threaded Block-STM reference executor, experimental parallel schedulers, and a C ABI with Python and Rust bindings. AI-assisted.
 
 ## [Jun 07, 2026](/content/2026/06/07/README.md)
 

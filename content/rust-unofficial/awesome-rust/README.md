@@ -8,6 +8,26 @@ A curated list of Rust code and resources.
 
 ## [Dec 25, 2026](/content/2026/12/25/README.md)
 
+### Applications / System tools
+
+*   [MertBak/battray (⭐47)](https://github.com/MertBak/battray) - Lightweight (\~1 MB) pure Rust + Win32 Windows taskbar battery widget for wireless mice, keyboards, headsets, controllers, and Bluetooth devices [![CI & Release](https://github.com/MertBak/battray/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/MertBak/battray/actions/workflows/ci.yml)
+
+### Applications / Utilities
+
+*   [Przemotar/hubdeck (⭐65)](https://github.com/Przemotar/hubdeck) - Desktop app for the Cooler Master MasterHUB modular deck: LCD keys, dial, knobs, faders and rollers, with Stream Deck plugins. [![CI](https://github.com/Przemotar/hubdeck/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Przemotar/hubdeck/actions/workflows/ci.yml)
+
+### Applications / Video
+
+*   [lefinehq/nakkash (⭐117)](https://github.com/lefinehq/nakkash) \[[nakkash](https://crates.io/crates/nakkash)] - Motion graphics engine for AI agents: renders JSON scenes to video without a browser, and checks them for layout, contrast and timing problems in text. [![CI](https://github.com/lefinehq/nakkash/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/lefinehq/nakkash/actions/workflows/ci.yml)
+
+### Development tools / Workflow Automation
+
+*   [linuztx/alter-zero (⭐214)](https://github.com/linuztx/alter-zero) - A RAM and CPU efficient terminal agent harness for coding, cybersecurity, and automation [![CI](https://github.com/linuztx/alter-zero/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/linuztx/alter-zero/actions/workflows/ci.yml)
+
+### Libraries / Finance
+
+*   [sigmafieldlabs/finalytics (⭐81)](https://github.com/sigmafieldlabs/finalytics) \[[finalytics](https://crates.io/crates/finalytics)] - Portfolio optimization, risk decomposition, multi-currency performance attribution, and Monte Carlo goal planning in Rust with Python and WebAssembly bindings. [![CI](https://github.com/sigmafieldlabs/finalytics/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/sigmafieldlabs/finalytics/actions/workflows/ci.yml)
+
 ### Libraries / Graphics
 
 *   [UverseLabs/crater (⭐55)](https://github.com/UverseLabs/crater) \[[crater-mesh](https://crates.io/crates/crater-mesh)] - Fast mesh geometry engine with exact Booleans, repair, simplification and queries on the CPU, the GPU (wgpu) and in the browser. [![CI](https://github.com/UverseLabs/crater/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/UverseLabs/crater/actions/workflows/ci.yml)
@@ -2110,6 +2130,7 @@ A curated list of Rust code and resources.
 *   Discord
     *   [concord (⭐1.7k)](https://github.com/chojs23/concord) - A feature-rich TUI client for Discord.
     *   [Dorion (⭐2.8k)](https://github.com/SpikeHD/Dorion) - Tiny alternative Discord client with a smaller footprint, snappier startup, themes, plugins and more! ![build](https://img.shields.io/github/actions/workflow/status/SpikeHD/Dorion/build.yml)
+    *   [Nanda070/phoecord (⭐88)](https://github.com/Nanda070/phoecord) - A mod loader for Discord's native Rust client (GPUI), with built-in plugins, themes and WASM plugins [![CI](https://github.com/Nanda070/phoecord/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Nanda070/phoecord/actions/workflows/ci.yml)
 
 ### Libraries / Email
 

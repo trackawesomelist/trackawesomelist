@@ -6,6 +6,156 @@ A curated list of awesome Web Components resources.
 
 [ [Daily](/content/mateusortiz/webcomponents-the-right-way/README.md) / Weekly / [Overview](/content/mateusortiz/webcomponents-the-right-way/readme/README.md) ]
 
+## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
+
+### Introduction
+
+*   [What are browser-native web components?](https://gomakethings.com/articles/what-are-browser-native-web-components/)
+
+### Custom Elements
+
+*   [Custom Elements v1: Reusable Web Components](https://web.dev/articles/custom-elements-v1)
+*   [MDN - `:state()` CSS pseudo-class](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Selectors/:state)
+*   [MDN - Using Custom Elements](https://developer.mozilla.org/en-US/docs/Web/API/Web_components/Using_custom_elements)
+
+### Scoped Custom Element Registries
+
+*   [Make custom elements behave with scoped registries](https://developer.chrome.com/blog/scoped-registries)
+*   [MDN - CustomElementRegistry() constructor](https://developer.mozilla.org/en-US/docs/Web/API/CustomElementRegistry/CustomElementRegistry)
+
+### Shadow DOM
+
+*   [A complete guide on shadow DOM and event propagation](https://pm.dartus.fr/posts/2021/shadow-dom-and-event-propagation/)
+*   [Constructable stylesheets](https://web.dev/articles/constructable-stylesheets)
+*   [MDN - Using Shadow DOM](https://developer.mozilla.org/en-US/docs/Web/API/Web_components/Using_shadow_DOM)
+*   [Shadow DOM v1: Self-Contained Web Components](https://web.dev/articles/shadowdom-v1)
+
+### Declarative Shadow DOM
+
+*   [Declarative Shadow DOM](https://web.dev/articles/declarative-shadow-dom) by web.dev
+*   [Declarative Shadow DOM](https://webkit.org/blog/13851/declarative-shadow-dom/) by WebKit
+
+### HTML Templates
+
+*   [HTML templates with vanilla JavaScript](https://gomakethings.com/articles/html-templates-with-vanilla-javascript/)
+*   [MDN - \<template>: The Content Template element](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/template)
+*   [MDN - Using templates and slots](https://developer.mozilla.org/en-US/docs/Web/API/Web_components/Using_templates_and_slots)
+
+### Accessibility
+
+*   [Reference Target for Cross-Root ARIA (⭐4.5k)](https://github.com/WICG/webcomponents/blob/gh-pages/proposals/reference-target-explainer.md)
+
+### Best Practices
+
+*   [Custom Element Best Practices](https://web.dev/articles/custom-elements-best-practices)
+
+### Server-Side Rendering
+
+*   [Isomorphic Web Components](https://jakelazaroff.com/words/isomorphic-web-components/)
+*   [Running Lit SSR in Web Awesome](https://www.konnorrogers.com/posts/2024/running-lit-ssr-in-web-awesome)
+*   [Server-first Web Components with DSD, HTMX, and Islands](https://tympanus.net/codrops/2024/08/20/server-first-web-components-with-dsd-htmx-and-islands/)
+*   [Streaming HTML out of order without JavaScript](https://lamplightdev.com/blog/2024/01/10/streaming-html-out-of-order-without-javascript/)
+*   [The Quest for SSR with Web Components: A Stencil Developer's Journey](https://ionic.io/blog/the-quest-for-ssr-with-web-components-a-stencil-developers-journey)
+*   [Web Components and SSR - 2024 Edition](https://dev.to/stuffbreaker/web-components-and-ssr-2024-edition-1nel)
+
+### Styling
+
+*   [How Nordhealth uses Custom Properties in Web Components](https://web.dev/articles/custom-properties-web-components)
+
+### Tutorials
+
+*   [HowTo Components – `<howto-checkbox>`](https://web.dev/articles/components-howto-checkbox)
+*   [HowTo Components – `<howto-tabs>`](https://web.dev/articles/components-howto-tabs)
+*   [HowTo Components – `<howto-tooltip>`](https://web.dev/articles/components-howto-tooltip)
+
+### Examples
+
+*   [Nude UI (⭐235)](https://github.com/nudeui/nudeui) - Collection of accessible, customizable, ultra-light web components.
+
+### Case Studies
+
+*   [How we use Web Components at GitHub](https://blog.github.com/engineering/architecture-optimization/how-we-use-web-components-at-github/)
+*   [Using web components to encapsulate CSS and resolve design system conflicts](https://about.gitlab.com/blog/using-web-components-to-encapsulate-css-and-resolve-design-system-conflicts/)
+*   [web.dev engineering blog #1: How we build the site and use Web Components](https://web.dev/articles/how-we-build-webdev-and-use-web-components)
+
+### Component Libraries
+
+*   [Furo Webcomponents (⭐11)](https://github.com/eclipse-furo/eclipsefuro-web) - Enterprise ready set of web components which work best with Eclipse Furo.
+*   [HAXTheWeb (⭐281)](https://github.com/haxtheweb/webcomponents) - Monorepo of HAX web components built with Lit and the DDD design system.
+*   [Playground Elements (⭐656)](https://github.com/google/playground-elements) - Serverless code experiences with web components.
+*   [Smart Web Components (⭐488)](https://github.com/HTMLElements/Smart.UI) - Web components for business applications.
+
+### Design Systems
+
+*   [Crayons (⭐248)](https://github.com/freshworks-oss/crayons) - Collection of web components that adheres to the Freshworks Design System.
+
+### Functional
+
+*   [Solid Element (⭐37k)](https://github.com/solidjs/solid/tree/main/packages/element) - Library that extends Solid adding Custom Web Components and extensions.
+
+### React
+
+*   [React 19 and Web Component Examples](https://blog.master.dev/react-19-and-web-component-examples/)
+*   [React Docs: Custom HTML elements](https://react.dev/reference/react-dom/components#custom-html-elements)
+
+### Vue
+
+*   [Vue and Web Components](https://vuejs.org/guide/extras/web-components.html)
+
+### Svelte
+
+*   [How to build Web Components with Svelte](https://mainmatter.com/blog/2025/06/25/web-components-with-svelte/)
+
+### Meta Frameworks
+
+*   [EHTML (⭐312)](https://github.com/Guseyn/EHTML) - Library of custom elements for data loading, templating, forms, and web sockets in HTML.
+*   [Gemkit (⭐56)](https://github.com/mantou132/gem/tree/main/packages/gemkit) - Full-stack Web Components framework built on Gem and Rsbuild.
+
+### Testing Solutions
+
+*   [How To Automate Shadow DOM In Selenium WebDriver](https://www.testmuai.com/blog/shadow-dom-in-selenium/) - Locating Shadow DOM elements using Selenium WebDriver in a Maven project.
+
+### Tools
+
+*   [Web Component Designer (⭐189)](https://github.com/node-projects/web-component-designer) - WYSIWYG designer for HTML pages and components, built as a web component.
+
+### Polyfills / Customized Built-in Elements polyfills
+
+*   [@ungap/custom-elements (⭐268)](https://github.com/ungap/custom-elements#readme) - Custom Elements polyfill with customized built-in elements support by [ungap project](https://ungap.github.io).
+
+### History / 2020
+
+*   *2020-04-17* [The Perks Of Web Components](https://www.thinktecture.com/web-components/web-components-perks/)
+
+### History / 2018
+
+*   *2018-05-23* [Web Components Introduction: Creating Custom HTML Elements in 2018](https://developer.mescius.com/blogs/web-components-introduction-creating-custom-html-elements-2018)
+
+### History / 2017
+
+*   *2017-10-02* [The future of accessibility for custom elements](https://robdodson.me/posts/the-future-of-accessibility-for-custom-elements/)
+*   *2017-01-10* [Web Components v1 - the next generation](https://web.dev/articles/webcomponents-org)
+
+### History / 2016
+
+*   [Custom Elements That Work Anywhere](https://robdodson.me/posts/interoperable-custom-elements/)
+
+### History / 2014
+
+*   [A No-Nonsense Guide to Web Components, Part 1: The Specs](https://cbateman.com/blog/a-no-nonsense-guide-to-web-components-part-1-the-specs/)
+*   [A No-Nonsense Guide to Web Components, Part 2: Practical Use](https://cbateman.com/blog/a-no-nonsense-guide-to-web-components-part-2-practical-use/)
+*   [The State of the Componentised Web](https://www.leggetter.co.uk/blog/state-componentised-web/)
+*   [Using Polymer to Create Web Components](https://webdesign.tutsplus.com/using-polymer-to-create-web-components--cms-20475t)
+
+### History / 2013
+
+*   [Working with Custom Elements](https://web.dev/articles/customelements)
+*   [Breaking Development: Web Components](https://www.lukew.com/ff/1752/breaking-development-web-components)
+*   [Shadow DOM 101](https://web.dev/articles/shadowdom)
+*   [Shadow DOM 201](https://web.dev/articles/shadowdom-201)
+*   [Shadow DOM 301](https://web.dev/articles/shadowdom-301)
+*   [HTML's New Template Tag](https://web.dev/articles/webcomponents-template)
+
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
 ### Styling
@@ -17,7 +167,6 @@ A curated list of awesome Web Components resources.
 ### Component Libraries
 
 *   [AWC UI (⭐25)](https://github.com/awc-ui/core) - Material Design 3 component library built with Stencil and shipped as custom elements.
-*   [IconOven](https://www.npmjs.com/package/@iconoven/web-component) - 85,000+ UI Icons as a Web Component on One 24 px Grid, Free in the Stroke Style Under MIT.
 
 ## [Oct 12 - Oct 18, 2026](/content/2026/41/README.md)
 
@@ -29,16 +178,11 @@ A curated list of awesome Web Components resources.
 
 *   [CSS Shadow Parts Module Level 1](https://www.w3.org/TR/css-shadow-parts-1/)
 
-### Component Libraries
-
-*   [Accesserty UI Kit (⭐3)](https://github.com/Accesserty/UI-Kit) - HTML-first accessible web components with built-in keyboard behavior, state handling, and i18n. No runtime dependencies.
-*   [Marvelous UI (⭐1)](https://github.com/marvelous-ui/marvelous-ui) - Framework-agnostic custom elements and CSS components with design tokens and no runtime dependencies.
-
 ### Web Platform Tests
 
+*   [wpt/css-shadow (⭐6.3k)](https://github.com/web-platform-tests/wpt/tree/master/css/css-shadow/part)
 *   [wpt/custom-elements (⭐6.3k)](https://github.com/web-platform-tests/wpt/tree/master/custom-elements)
 *   [wpt/shadow-dom (⭐6.3k)](https://github.com/web-platform-tests/wpt/tree/master/shadow-dom)
-*   [wpt/css-shadow (⭐6.3k)](https://github.com/web-platform-tests/wpt/tree/master/css/css-shadow/part)
 *   [wpt/template-element (⭐6.3k)](https://github.com/web-platform-tests/wpt/tree/master/html/semantics/scripting-1/the-template-element)
 
 ## [Oct 05 - Oct 11, 2026](/content/2026/40/README.md)
@@ -46,12 +190,6 @@ A curated list of awesome Web Components resources.
 ### Design Systems
 
 *   [Carbon Web Components (⭐298)](https://github.com/carbon-design-system/carbon-for-ibm-dotcom/tree/main/packages/web-components) - Carbon Design System variant on top of Web Components.
-
-## [Sep 28 - Oct 04, 2026](/content/2026/39/README.md)
-
-### Component Libraries
-
-*   [seele (⭐25)](https://github.com/vollowx/seele) - An extensible Web Components library, with Material Design 3 components pre-provided.
 
 ## [Sep 14 - Sep 20, 2026](/content/2026/37/README.md)
 
@@ -65,15 +203,15 @@ A curated list of awesome Web Components resources.
 *   [Shadow DOM Focus Delegation: Getting delegatesFocus Right](https://blog.master.dev/shadow-dom-focus-delegation-getting-delegatesfocus-right/)
 *   [Web Components and accessibility](https://www.accessibility-developer-guide.com/knowledge/web-components/)
 
-### Usage Patterns
+### Best Practices
 
 *   [Managing event listeners in custom elements](https://knowler.dev/blog/managing-event-listeners-in-custom-elements)
 
-### Interoperability
+### Tutorials
 
-*   [JavaScript frameworks, meet Web Components](https://www.voorhoede.nl/en/blog/javascript-frameworks-meet-web-components/)
+*   [The Missing Link for Web Components](https://blog.master.dev/the-missing-link-for-web-components/)
 
-### Opinions
+### Advocacy
 
 *   [Liskov's Gun: The parallel evolution of React and Web Components](https://www.baldurbjarnason.com/2024/liskovs-gun/)
 *   [Web Components are not Framework Components — and That’s Okay](https://lea.verou.me/blog/2024/wcs-vs-frameworks/)
@@ -82,38 +220,29 @@ A curated list of awesome Web Components resources.
 
 ### Case Studies
 
+*   [Post Mortem: Rewriting AgnosticUI with Lit Web Components](https://blog.master.dev/post-mortem-rewriting-agnosticui-with-lit-web-components/)
 *   [Under the hood of MDN's new frontend](https://developer.mozilla.org/en-US/blog/mdn-front-end-deep-dive/)
-
-### Component Libraries
-
-*   [Morpheus (⭐34)](https://github.com/romshark/morpheus) - An experimental web components UI kit.
-*   [Snice](https://snice.dev) - Comprehensive and full-featured component library and web component design system.
 
 ### Design Systems
 
-*   [PIE Design System](https://pie.design) - Just Eat Takeaway.com’s global design system
+*   [PIE Design System](https://pie.design) - Just Eat Takeaway.com’s global design system.
 *   [Porsche Design System](https://designsystem.porsche.com/v4/) - Toolkit for creating web applications based on Web Components.
-
-### Use Cases
-
-*   [Post Mortem: Rewriting AgnosticUI with Lit Web Components](https://blog.master.dev/post-mortem-rewriting-agnosticui-with-lit-web-components/)
 
 ### Class Based
 
-*   [Snice](https://gitlab.com/Hedzer/snice) - Elegant decorators for building web components declaratively or imperatively.
 *   [Stencil (⭐13k)](https://github.com/stenciljs/core) - Compiler for generating Web Components.
 
 ### Functional
 
 *   [pion (⭐125)](https://github.com/pionjs/pion) - React's Hooks API for web components with lit-html.
 
-### Tutorials
-
-*   [The Missing Link for Web Components](https://blog.master.dev/the-missing-link-for-web-components/)
-
-### Podcasts
+### Talks and Podcasts
 
 *   [ShopTalk Show, episode 657: David Darnes on Web Components and Design Systems](https://shoptalkshow.com/657/)
+
+### History / 2018
+
+*   *2018-12-17* [JavaScript frameworks, meet Web Components](https://www.voorhoede.nl/en/blog/javascript-frameworks-meet-web-components/)
 
 ### History / 2016
 
@@ -143,20 +272,19 @@ A curated list of awesome Web Components resources.
 ### CSS Shadow Parts
 
 *   [CSS shadow parts](https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Shadow_parts)
-*   [web-platform-tests (⭐6.3k)](https://github.com/web-platform-tests/wpt/tree/master/css/css-shadow/part)
 
 ### Form Associated Custom Elements
 
-*   [HTML Living Standard: Creating a form-associated custom element](https://html.spec.whatwg.org/dev/custom-elements.html#custom-elements-face-example)
-*   [Form-Associated Custom Elements: Web Components That Belong in a Form](https://dev.to/grimicorn/form-associated-custom-elements-web-components-that-belong-in-a-form-19kd)
-*   [Form-Associated Custom Elements in Practice](https://blog.master.dev/form-associated-custom-elements-in-practice/)
 *   [ElementInternals and Form-Associated Custom Elements](https://webkit.org/blog/13711/elementinternals-and-form-associated-custom-elements/)
+*   [Form-Associated Custom Elements in Practice](https://blog.master.dev/form-associated-custom-elements-in-practice/)
+*   [Form-Associated Custom Elements: Web Components That Belong in a Form](https://dev.to/grimicorn/form-associated-custom-elements-web-components-that-belong-in-a-form-19kd)
+*   [HTML Living Standard: Creating a form-associated custom element](https://html.spec.whatwg.org/dev/custom-elements.html#custom-elements-face-example)
 
 ### Accessibility
 
 *   [Accessibility for Web Components](https://developer.salesforce.com/blogs/2020/01/accessibility-for-web-components)
 
-### Opinions
+### Advocacy
 
 *   [Web components are okay](https://nolanlawson.com/2024/09/28/web-components-are-okay/)
 *   [Web Components Are Not the Future — They’re the Present](https://www.abeautifulsite.net/posts/web-components-are-not-the-future-they-re-the-present/)
@@ -168,13 +296,6 @@ A curated list of awesome Web Components resources.
 *   [Why it’s okay for web components to use frameworks](https://nolanlawson.com/2021/08/01/why-its-okay-for-web-components-to-use-frameworks/)
 *   [Misadventures in web components](https://www.falldowngoboone.com/blog/misadventures-in-web-components/)
 *   [What happened to web components?](https://blog.logrocket.com/what-happened-to-web-components/)
-*   [The Failed Criticism of Web Components](https://www.dannymoerkerke.com/blog/the-failed-criticism-of-web-components/)
-*   [The failed promise of Web Components](https://lea.verou.me/blog/2020/09/the-failed-promise-of-web-components/)
-*   [The Flaws Of Web Components (And Possible Solutions)](https://www.thinktecture.com/web-components/web-components-flaws/)
-*   [The Perks Of Web Components](https://www.thinktecture.com/web-components/web-components-perks/")
-*   [There’s No Need To Hate Web Components](https://www.dannymoerkerke.com/blog/theres-no-need-to-hate-web-components/)
-*   [Why I don't use web components](https://dev.to/richharris/why-i-don-t-use-web-components-2cia)
-*   [The Web Components journey: wrong ways, lacking parts and promising paths](https://dev.to/webpadawan/the-journey-of-web-components-wrong-ways-lacking-parts-and-promising-paths-1d5a)
 
 ### Component Libraries
 
@@ -186,30 +307,22 @@ A curated list of awesome Web Components resources.
 *   [Calcite Design System (⭐392)](https://github.com/Esri/calcite-design-system) - Web Components for Esri's Calcite design framework.
 *   [Lyne Components (⭐72)](https://github.com/sbb-design-systems/lyne-components) - Building blocks of the Lyne Design System are based on Web Components.
 *   [Momentum UI Web Components (⭐214)](https://github.com/momentum-design/momentum-ui/tree/main/web-components) - Set of UI components based on Momentum Design.
-*   [Nessie Design System](https://design.ns.nl) - Web components  by NS Dutch Railways for consumer (external) applications.
+*   [Nessie Design System](https://design.ns.nl) - Web components by NS Dutch Railways for consumer (external) applications.
 *   [Nucleus design system](https://britishgas.design/introduction/) - Standardised set of reusable components for British Gas.
 *   [Polaris web components](https://shopify.dev/docs/api/app-home/latest/web-components) - Native UI elements that follow Shopify's design system.
-*   [Tractie — NS Design System](https://tractie.ns.nl) -  Web components by NS Dutch Railways for employee internal applications.
+*   [Tractie — NS Design System](https://tractie.ns.nl) - Web components by NS Dutch Railways for employee internal applications.
 *   [UI5 Web Components (⭐1.8k)](https://github.com/UI5/webcomponents) - Set of reusable UI elements implementing SAP Fiori Design Guidelines.
-
-### Use Cases
-
-*   [Why we use Web Components](https://arielsalminen.com/2019/why-we-use-web-components/)
 
 ### Class Based
 
 *   [FAST Element (⭐9.7k)](https://github.com/microsoft/fast/tree/main/packages/fast-element) - Lightweight library for building performant, memory-efficient, standards-compliant Web Components.
 
-### Benchmarks
-
-*   [web-components-todo (⭐417)](https://github.com/shprink/web-components-todo) - The same todo application built in different Web Components libraries for benchmark purpose.
-
 ### Angular
 
-*   [Web Components in Angular: Integrating React Components Across Framework Boundaries](https://dev.to/ujja/web-components-in-angular-integrating-react-components-across-framework-boundaries-29l5)
-*   [Web Components in Angular - Why Passing Inputs Breaks on Navigation](https://dev.to/playfulprogramming-angular/web-components-in-angular-why-passing-inputs-breaks-on-navigation-52b6)
 *   [Angular Elements Overview](https://angular.dev/guide/elements)
 *   [Building and consuming Angular Elements as Web Components](https://angular.love/building-and-consuming-angular-elements-as-web-components)
+*   [Web Components in Angular: Integrating React Components Across Framework Boundaries](https://dev.to/ujja/web-components-in-angular-integrating-react-components-across-framework-boundaries-29l5)
+*   [Web Components in Angular - Why Passing Inputs Breaks on Navigation](https://dev.to/playfulprogramming-angular/web-components-in-angular-why-passing-inputs-breaks-on-navigation-52b6)
 
 ### Svelte
 
@@ -220,22 +333,23 @@ A curated list of awesome Web Components resources.
 *   [Custom Elements Manifest](https://custom-elements-manifest.open-wc.org/) - Codegen for Web Components.
 *   [@web/storybook-builder](https://modern-web.dev/docs/storybook-builder/overview/) - Storybook builder with support for Web Components.
 
-### Tutorials
+### Talks and Podcasts
 
-*   [Getting started with LitElement and TypeScript](https://www.thisdot.co/blog/getting-started-with-litelement-and-typescript)
-*   [Web Components Tools: A Comparison](https://developer.vonage.com/en/blog/web-components-tools-a-comparison)
-
-### Podcasts
-
-*   [Code\[ish\], episode 38: Building with Web Components](https://www.heroku.com/codeish-podcasts/38-building-with-web-components/)
-*   [JSJ 424: UI5 and web components with Peter Muessig](https://www.youtube.com/watch?v=LPzYKrBzUoY)
-*   [Real Talk JavaScript, episode 7: Custom Web Components with Rob Wormald](https://www.devshows.dev/podcasts/web-rush/episode-7-custom-web-components-with-rob-wormald)
-*   [Real Talk JavaScript, episode 101: Back to Basics with Native HTML and LitElement](https://www.devshows.dev/podcasts/web-rush/episode-101-back-to-basics-with-native-html-and-litelement)
-
-### Presentations
-
-*   [Frontend Architecture for Scalable Design Systems](https://speakerdeck.com/sghoweri/frontend-architecture-for-scalable-design-systems) by [@salem\_cobalt](https://twitter.com/salem_cobalt)
 *   [Mastering Shadow DOM](https://martine.dev/publications/mastering-shadow-dom) by [@Martine\_Dowden](https://twitter.com/Martine_Dowden)
+
+### History / 2020
+
+*   *2020-09-27* [The Failed Criticism of Web Components](https://www.dannymoerkerke.com/blog/the-failed-criticism-of-web-components/)
+*   *2020-09-24* [The failed promise of Web Components](https://lea.verou.me/blog/2020/09/the-failed-promise-of-web-components/)
+*   *2020-05-13* [The Flaws Of Web Components (And Possible Solutions)](https://www.thinktecture.com/web-components/web-components-flaws/)
+*   *2020-01-21* [There’s No Need To Hate Web Components](https://www.dannymoerkerke.com/blog/theres-no-need-to-hate-web-components/)
+
+### History / 2019
+
+*   *2019-12-28* [Why we use Web Components](https://arielsalminen.com/2019/why-we-use-web-components/)
+*   *2019-06-20* [Why I don't use web components](https://dev.to/richharris/why-i-don-t-use-web-components-2cia)
+*   *2019-04-16* [The Web Components journey: wrong ways, lacking parts and promising paths](https://dev.to/webpadawan/the-journey-of-web-components-wrong-ways-lacking-parts-and-promising-paths-1d5a)
+*   *2019-04-10* [Frontend Architecture for Scalable Design Systems](https://speakerdeck.com/sghoweri/frontend-architecture-for-scalable-design-systems) by [@salem\_cobalt](https://twitter.com/salem_cobalt)
 
 ### History / 2017
 
@@ -243,23 +357,11 @@ A curated list of awesome Web Components resources.
 *   *2017-03-16* [The broken promise of Web Components](https://dmitriid.com/the-broken-promise-of-web-components)
 *   *2017-03-16* [Regarding the broken promise of Web Components](https://robdodson.me/posts/regarding-the-broken-promise-of-web-components/)
 
-## [Aug 31 - Sep 06, 2026](/content/2026/35/README.md)
-
-### Components
-
-*   [`<aura-router>`](https://github.com/aura-ui/router) - HTML-first client-side router web component.
-
 ## [Aug 24 - Aug 30, 2026](/content/2026/34/README.md)
 
 ### Component Libraries
 
-*   [PlayCanvas Web Components (⭐114)](https://github.com/playcanvas/web-components) - Custom elements for building 3D interactive web apps with the PlayCanvas Engine.
-
-## [Jun 15 - Jun 21, 2026](/content/2026/24/README.md)
-
-### Components
-
-*   [`<phantom-ui>`](https://github.com/Aejkatappaja/phantom-ui) - Skeleton loader that measures your real DOM to render matching shimmer placeholders.
+*   [PlayCanvas Web Components (⭐117)](https://github.com/playcanvas/web-components) - Custom elements for building 3D interactive web apps with the PlayCanvas Engine.
 
 ## [Jun 08 - Jun 14, 2026](/content/2026/23/README.md)
 
@@ -273,67 +375,23 @@ A curated list of awesome Web Components resources.
 
 *   [NVIDIA Elements (⭐125)](https://github.com/nvidia/elements) - The Design Language and UI Agent Harness for AI/ML Factories, Robotics, and Autonomous Vehicles.
 
-## [Apr 27 - May 03, 2026](/content/2026/17/README.md)
-
-### Component Libraries
-
-*   [Burnish Components (⭐2)](https://github.com/danfking/burnish/tree/main/packages/components) - Web components for rendering MCP tool-call output as UI.
-
-## [Mar 02 - Mar 08, 2026](/content/2026/9/README.md)
-
-### Components
-
-*   [`<notectl-editor>`](https://github.com/Samyssmile/notectl) - Modern rich text editor with plugin architecture, immutable state, and zero-config framework-agnostic deployment.
-*   [`<pdfjs-viewer-element>`](https://github.com/alekswebnet/pdfjs-viewer-element) - Custom element that embeds PDF.js default viewer.
-
 ## [Jan 05 - Jan 11, 2026](/content/2026/1/README.md)
 
 ### Component Libraries
 
-*   [AgnosticUI (⭐836)](https://github.com/AgnosticUI/agnosticui) - A CLI-based UI component library that copies Lit web components directly into your project. Full React and Vue wrappers for native framework experience.
-
-## [Dec 01 - Dec 07, 2025](/content/2025/48/README.md)
-
-### Functional
-
-*   [Elemento (⭐7)](https://github.com/dsolimando/elemento) - A lightweight library for building functional web components using signals and Lit.
+*   [AgnosticUI (⭐836)](https://github.com/AgnosticUI/agnosticui) - CLI-based UI component library that copies Lit web components directly into your project, with React and Vue wrappers.
 
 ## [Aug 25 - Aug 31, 2025](/content/2025/34/README.md)
 
 ### Class Based
 
 *   [Lume Element (⭐191)](https://github.com/lume/element) - Write custom elements with reactivity and templating powered by Solid.js signals and effects.
-*   [ReadyMade (⭐68)](https://github.com/readymade-ui/readymade/tree/main/src/modules/core) - Write custom element classes with decorators. No dependencies.
-
-## [Feb 26 - Mar 03, 2024](/content/2024/9/README.md)
-
-### Class Based
-
-*   [WebCell (⭐175)](https://github.com/EasyWebApp/WebCell) - Web Components engine based on VDOM, JSX, MobX & TypeScript.
-
-## [Dec 25 - Dec 31, 2023](/content/2023/52/README.md)
-
-### Component Libraries
-
-*   [AnywhereUI (⭐40)](https://github.com/adaleks/anywhere-ui) - Collection of rich web components that includes framework bindings. Created with StencilJS.
 
 ## [Nov 13 - Nov 19, 2023](/content/2023/46/README.md)
 
-### Components
-
-*   [`<qr-code>`](https://github.com/bitjson/qr-code) – Web component for rendering customizable, animate-able, SVG-based QR codes.
-
 ### Component Libraries
 
-*   [LDRS (⭐2.2k)](https://github.com/GriffinJohnston/ldrs) - Lightweight, customizable loading animations/spinners.
 *   [TrendChart Elements (⭐67)](https://github.com/WebLogin/trendchart-elements) - Components to generate simple, light and responsive charts.
-
-## [Oct 09 - Oct 15, 2023](/content/2023/41/README.md)
-
-### Components
-
-*   [`<active-table>`](https://github.com/OvidijusParsiunas/active-table) - Editable table web component.
-*   [`<deep-chat>`](https://github.com/OvidijusParsiunas/deep-chat) - Web component for chat with AI capabilities.
 
 ## [Feb 13 - Feb 19, 2023](/content/2023/7/README.md)
 
@@ -345,7 +403,6 @@ A curated list of awesome Web Components resources.
 
 ### Introduction
 
-*   [The Motivation For Using Web Components, an Introduction](https://www.thinktecture.com/web-components/introduction-and-motivation/)
 *   [Web Components: From the orbital height](https://javascript.info/webcomponents-intro)
 
 ### Custom Elements
@@ -355,7 +412,6 @@ A curated list of awesome Web Components resources.
 
 ### Shadow DOM
 
-*   [A complete guide on shadow DOM and event propagation](https://pm.dartus.fr/blog/a-complete-guide-on-shadow-dom-and-event-propagation/)
 *   [Mind the document.activeElement!](https://dev.to/open-wc/mind-the-document-activeelement-2o9a)
 *   [Shadow DOM](https://javascript.info/shadow-dom)
 *   [Shadow DOM and events](https://javascript.info/shadow-dom-events)
@@ -364,31 +420,25 @@ A curated list of awesome Web Components resources.
 
 ### HTML Templates
 
-*   [Crafting Reusable HTML Templates](https://css-tricks.com/crafting-reusable-html-templates/)
-*   [HTML templates with vanilla JavaScript](https://gomakethings.com/html-templates-with-vanilla-javascript/)
 *   [Template element](https://javascript.info/template-element)
 *   [Templating in HTML](https://kittygiraudel.com/2022/09/30/templating-in-html/)
-*   [The HTML5 template element](https://dev.to/ahferroin7/the-html5-template-element-26b6)
 *   [Understanding The Template Element In HTML](https://blog.openreplay.com/understanding-the-template-element-in-html/)
 
-### Usage Patterns
+### Best Practices
 
 *   [Who doesn't love some slots?](https://dev.to/westbrook/who-doesnt-love-some-s-3de0)
 *   [Your Content in Shadow DOM Portals](https://dev.to/westbrook/your-content-in-shadow-dom-portals-3cdb)
 
-### Codelabs
+### Tutorials
 
-*   [HowTo Components –`<howto-checkbox>`](https://web.dev/components-howto-checkbox/)
-*   [HowTo Components –`<howto-tabs>`](https://web.dev/components-howto-tabs/)
-*   [HowTo Components – `<howto-tooltip>`](https://web.dev/components-howto-tooltip/)
 *   [Lit: basics](https://open-wc.org/codelabs/basics/lit-html.html#0)
-*   [Lit: intermediate](https://open-wc.org/codelabs/intermediate/lit-html.html#0)
 *   [Lit for React Developers](https://codelabs.developers.google.com/codelabs/lit-2-for-react-devs#0)
+*   [Lit: intermediate](https://open-wc.org/codelabs/intermediate/lit-html.html#0)
+*   [Using Modern Web Components](https://coryrylan.com/blog/using-modern-web-components)
+*   [Using Web Components in WordPress is Easier Than You Think](https://css-tricks.com/using-web-components-in-wordpress-is-easier-than-you-think/)
+*   [Web Components 101: Lit Framework](https://coderpad.io/blog/development/web-components-101-lit-framework/)
 *   [Web Components: basics](https://open-wc.org/codelabs/basics/web-components.html#0)
-
-### Interoperability
-
-*   [Advanced Tooling for Web Components](https://css-tricks.com/advanced-tooling-for-web-components/)
+*   [Web Components: from zero to hero](https://dev.to/thepassle/web-components-from-zero-to-hero-4n4m)
 
 ### Class Based
 
@@ -397,43 +447,26 @@ A curated list of awesome Web Components resources.
 ### Meta Frameworks
 
 *   [Enhance](https://enhance.dev/docs/) - Web standards-based HTML framework for building lightweight web applications.
-*   [luna-js (⭐10)](https://github.com/webtides/luna-js) - SSR framework that makes working with the WebComponents standard a breeze.
 *   [Rocket](https://rocket.modern-web.dev) - Modern web setup for static sites with a sprinkle of JavaScript.
 *   [Web Components Compiler (⭐126)](https://github.com/ProjectEvergreen/wcc) - Compiler to make server-side rendering of native web components easier.
 *   [WebC (⭐1.4k)](https://github.com/11ty/webc) - Framework-independent standalone HTML serializer for generating markup for web components.
 
 ### Testing Solutions
 
-*   [capybara-shadowdom (⭐15)](https://github.com/yuki24/capybara-shadowdom) - Ruby gem that adds basic support for the Shadow DOM to Capybara.
 *   [Cypress component tests for Lit](https://dev.to/simonireilly/cypress-component-tests-for-lit-elements-web-components-45oj) - How to run component tests for a Lit web component with Cypress.
-*   [cypress-lit (⭐25)](https://github.com/simonireilly/cypress-lit) - Test your Lit elements and native web components in Cypress with all the modern browsers.
 *   [Developing Components: Testing](https://open-wc.org/guides/developing-components/testing/) - Using @web/test-runner for testing web components in a real browser.
-*   [How To Automate Shadow DOM In Selenium WebDriver](https://www.lambdatest.com/blog/shadow-dom-in-selenium/) - Locating Shadow DOM elements using Selenium WebDriver in a Maven project.
-*   [Native Automation support for Shadow DOM](https://staleelement.medium.com/native-automation-support-for-shadow-dom-with-webdriverio-and-cypress-chapter-3-26249a589f5e) - Shadow DOM and open-source testing frameworks.
 *   [Open Web Components: Testing](https://open-wc.org/docs/testing/testing-package/) - Opinionated package that combines and configures testing libraries.
-*   [query-selector-shadow-dom (⭐261)](https://github.com/webdriverio/query-selector-shadow-dom) - querySelector that can pierce Shadow DOM roots, useful for automated testing.
 *   [Test web components with Playwright](https://alexbilson.dev/plants/technology/test-web-components-with-playwright/) - So you’ve created a native web component or two. How do you test them in popular browsers?
-*   [W3C Webdriver conquering automation of Shadow DOM](https://staleelement.medium.com/w3c-webdriver-conquering-automation-of-shadow-dom-chapter-2-d92c7fe9e74c) - Shadow DOM tree and its interaction with the W3C Webdriver.
 
-### Tutorials
+### History / 2020
 
-*   [Creating a Custom Element from Scratch](https://css-tricks.com/creating-a-custom-element-from-scratch/)
-*   [Encapsulating Style and Structure with Shadow DOM](https://css-tricks.com/encapsulating-style-and-structure-with-shadow-dom/)
-*   [Web Components: from zero to hero](https://dev.to/thepassle/web-components-from-zero-to-hero-4n4m)
-*   [Deep Dive: Web Components & Dependency Injection – The Experiment](https://www.thinktecture.com/web-components/dependency-injection/)
-*   [Stencil – Web Components On Steroids](https://www.thinktecture.com/web-components/stenciljs-web-components-on-steroids/)
-*   [Using Modern Web Components](https://coryrylan.com/blog/using-modern-web-components)
-*   [Using Web Components in WordPress is Easier Than You Think](https://css-tricks.com/using-web-components-in-wordpress-is-easier-than-you-think/)
-*   [Web Components 101: Framework Comparison](https://coderpad.io/blog/development/web-components-101-framework-comparison/)
-*   [Web Components 101: Lit Framework](https://coderpad.io/blog/development/web-components-101-lit-framework/)
-*   [Where to begin building Web Components? - The Basics](https://dev.to/alangdm/where-to-begin-building-web-components-the-basics-3b78)
-*   [Where to begin building Web Components? - Class-based Libraries](https://dev.to/alangdm/where-to-begin-building-web-components-class-based-libraries-18m6)
+*   *2020-04-17* [The Motivation For Using Web Components, an Introduction](https://www.thinktecture.com/web-components/introduction-and-motivation/)
+
+### History / 2019
+
+*   *2019-03-22* [Advanced Tooling for Web Components](https://css-tricks.com/advanced-tooling-for-web-components/)
 
 ## [Dec 19 - Dec 25, 2022](/content/2022/51/README.md)
-
-### Components
-
-*   [`<theme-switch>`](https://github.com/mahozad/theme-switch) - Animated toggle button to switch between light, dark, and system theme.
 
 ### Maintainers / 2011
 
@@ -441,10 +474,6 @@ A curated list of awesome Web Components resources.
 *   Maintained by [@web-padawan](https://github.com/web-padawan) since 2018.
 
 ## [Dec 05 - Dec 11, 2022](/content/2022/49/README.md)
-
-### Introduction
-
-*   [What are browser-native web components?](https://gomakethings.com/what-are-browser-native-web-components/)
 
 ### Accessibility
 
@@ -474,7 +503,6 @@ A curated list of awesome Web Components resources.
 *   *2017-08-22* [Evolving the Next Generation of Polymer Elements (Polymer Summit 2017)](https://youtu.be/rvpJ5O0W_6A)
 *   *2017-08-22* [Polymer @ YouTube (Polymer Summit 2017)](https://youtu.be/tNulrEbTQf8)
 *   *2017-08-22* [Web Components for CMS (Polymer Summit 2017)](https://youtu.be/c-WDHG6rrdU)
-*   *2017-01-10* [Web Components v1 - the next generation](https://web.dev/webcomponents-org/)
 
 ### History / 2016
 
@@ -485,14 +513,11 @@ A curated list of awesome Web Components resources.
 ### History / 2015
 
 *   [There is an Element for that](https://medium.com/synsugar/there-is-an-element-for-that-a9fcdafe4a25)
-*   [What happened to Web Components?](https://2ality.com/2015/08/web-component-status.html)
 *   [Why Web Components will make the web a better place for our users](https://medium.com/@kaelig/why-web-components-will-make-the-web-a-better-place-for-our-users-38dc3154fc1d)
 *   [Practical Questions around Web Components](https://www.ianfeather.co.uk/practical-questions-around-web-components/)
 
 ### History / 2014
 
-*   [A No-Nonsense Guide to Web Components, Part 1: The Specs](http://cbateman.com/blog/a-no-nonsense-guide-to-web-components-part-1-the-specs/)
-*   [A No-Nonsense Guide to Web Components, Part 2: Practical Use](http://cbateman.com/blog/a-no-nonsense-guide-to-web-components-part-2-practical-use/)
 *   [Web Components + Backbone: A Game-Changing Combination](https://youtu.be/dztuKgjk0Bg)
 *   [Server-less applications powered by Web Components](https://youtu.be/MdcD1rNkNLE)
 *   [Web Components and the Future of CSS](https://youtu.be/QHxrr6Q82yI)
@@ -516,9 +541,7 @@ A curated list of awesome Web Components resources.
 *   [Web Components: A chance to create the future](https://youtu.be/JUzjr1bIRUg)
 *   [Web Component Mashups at 3 a.m.](https://youtu.be/75EuHl6CSTo)
 *   [Web Components Tools & Libraries](https://youtu.be/iPmN4CvLGJc)
-*   [Web Components Can Do That?!](https://addyosmani.com/fitc-wccdt/)
 *   [HTML as Custom Elements (⭐262)](https://github.com/domenic/html-as-custom-elements)
-*   [Using Polymer to Create Web Components](https://code.tutsplus.com/tutorials/using-polymer-to-create-web-components--cms-20475)
 
 ### History / 2013
 
@@ -529,15 +552,9 @@ A curated list of awesome Web Components resources.
 *   [Yo Polymer: a new way of building web apps](https://youtu.be/booRxAJblwM)
 *   [Web Components Revolution](https://robdodson.github.io/webcomponents-revolution/)
 *   [Return of Inspector Web: Web Components a Year Later](https://vimeo.com/78899868)
-*   [Working with Custom Elements](https://web.dev/customelements/)
-*   [Breaking Development: Web Components](https://www.lukew.com/ff/entry.asp?1752)
 *   [Web Components: A Tectonic Shift for Web Development - Google I/O 2013](https://youtu.be/fqULJBBEVQE)
-*   [Shadow DOM 101](https://web.dev/shadowdom/)
-*   [Shadow DOM 201](https://web.dev/shadowdom-201/)
-*   [Shadow DOM 301](https://web.dev/shadowdom-301/)
 *   [Visualizing shadow DOM concepts](https://developer.chrome.com/blog/visualizing-shadow-dom-concepts/)
 *   [Web components and the future of web development](https://youtu.be/pb6DsPNdoXk)
-*   [HTML's New Template Tag](https://web.dev/webcomponents-template/)
 
 ### History / 2012
 
@@ -569,62 +586,34 @@ A curated list of awesome Web Components resources.
 
 ## [Oct 31 - Nov 06, 2022](/content/2022/44/README.md)
 
-### Custom Elements
+### Form Associated Custom Elements
 
-*   [Custom Elements v1: Reusable Web Components](https://web.dev/custom-elements-v1/)
-
-### Shadow DOM
-
-*   [Shadow DOM v1: Self-Contained Web Components](https://web.dev/shadowdom-v1/)
+*   [Creating Custom Form Controls with ElementInternals](https://css-tricks.com/creating-custom-form-controls-with-elementinternals/)
 
 ### Accessibility
 
 *   [Dialogs and shadow DOM: can we make it accessible?](https://nolanlawson.com/2022/06/14/dialogs-and-shadow-dom-can-we-make-it-accessible/)
 *   [Managing focus in the shadow DOM](https://nolanlawson.com/2021/02/13/managing-focus-in-the-shadow-dom/)
 
-### Best Practices
-
-*   [Custom Element Best Practices](https://web.dev/custom-elements-best-practices/)
-
-### Codelabs
-
-*   [Creating Custom Form Controls with ElementInternals](https://css-tricks.com/creating-custom-form-controls-with-elementinternals/)
-
-### Examples
-
-*   [Nude UI (⭐235)](https://github.com/LeaVerou/nudeui) - Collection of accessible, customizable, ultra-light web components.
-
 ### Styling
 
 *   [Does shadow DOM improve style performance?](https://nolanlawson.com/2021/08/15/does-shadow-dom-improve-style-performance/)
-*   [Eschewing Shadow DOM](https://every-layout.dev/blog/eschewing-shadow-dom/)
-*   [How Nordhealth uses Custom Properties in Web Components](https://web.dev/custom-properties-web-components/)
 *   [Style scoping versus shadow DOM: which is fastest?](https://nolanlawson.com/2022/06/22/style-scoping-versus-shadow-dom-which-is-fastest/)
 *   [Web Component Pseudo-Classes and Pseudo-Elements are Easier Than You Think](https://css-tricks.com/web-component-pseudo-classes-and-pseudo-elements/)
 
 ### Component Libraries
 
-*   [AXA Pattern Library](https://github.com/axa-ch-webhub-cloud/pattern-library) - AXA CH UI components library built with Web Components.
-*   [Curvenote (⭐200)](https://github.com/curvenote/article) - Web components for creating interactive scientific articles.
 *   [Dile Components (⭐106)](https://github.com/Polydile/dile-components) - General use Web Components for websites and applications.
-*   [Furo Webcomponents (⭐11)](https://github.com/eclipse/eclipsefuro-web) - Enterprise ready set of web components which work best with Eclipse Furo.
-*   [Fusion Web Components (⭐13)](https://github.com/equinor/fusion-web-components) - Ser of web components used by Equinor Fusion.
+*   [Fusion Web Components (⭐13)](https://github.com/equinor/fusion-web-components) - Set of web components used by Equinor Fusion.
 *   [Ignite UI Web Components (⭐170)](https://github.com/IgniteUI/igniteui-webcomponents) - Complete library of UI components from Infragistics.
-*   [Medblocks UI (⭐76)](https://github.com/medblocks/medblocks-ui) - Web Components for rapid development of openEHR and FHIR systems.
-*   [Mutation testing elements (⭐31)](https://github.com/stryker-mutator/mutation-testing-elements) - A schema for mutation testing results with the web components to visualize it.
-*   [One Platform Components (⭐34)](https://github.com/1-Platform/op-components) - Set of web components for Red Hat One Platform.
-*   [Playground Elements (⭐650)](https://github.com/PolymerLabs/playground-elements) - Serverless code experiences with web components.
-*   [Stripe Elements (⭐84)](https://github.com/bennypowers/stripe-elements) - Custom Element Wrapper for Stripe.js v3 Elements.
+*   [Mutation testing elements (⭐31)](https://github.com/stryker-mutator/mutation-testing-elements) - Schema for mutation testing results with web components to visualize them.
 *   [Titanium Elements (⭐20)](https://github.com/LeavittSoftware/titanium-elements) - Collection of lightweight web components used by Leavitt Group Enterprises.
 *   [Umbraco UI Components (⭐151)](https://github.com/umbraco/Umbraco.UI) - Collection of user interface web components for Umbraco CMS.
-*   [Webmarkets web components (⭐1)](https://github.com/Webmarkets/wm-web-components) - Set of Webmarkets' public web components.
 
 ### Design Systems
 
 *   [Forge Components (⭐76)](https://github.com/tyler-technologies-oss/forge) - Library of Web Components adhering to the Forge Design System.
-*   [Liquid (⭐88)](https://github.com/emdgroup-liquid/liquid) - UI component library based on the Liquid Design System.
 *   [Material Web Components (⭐12k)](https://github.com/material-components/material-web) - Material Design implemented as Web Components.
-*   [OutlineJS (⭐130)](https://github.com/phase2/outline) - Web component based design system starter kit.
 *   [Pharos Design System (⭐135)](https://github.com/ithaka/pharos) - JSTOR's design system to create cohesive, supportive, and beautiful experiences.
 *   [Red Hat Design System (⭐158)](https://github.com/RedHat-UX/red-hat-design-system) - Web components for building uniform experiences with the Red Hat brand.
 *   [Siemens iX Web Components (⭐404)](https://github.com/siemens/ix/tree/main/packages/core) - Web Components implementing Siemens iX design system.
@@ -634,48 +623,17 @@ A curated list of awesome Web Components resources.
 *   [Joist (⭐134)](https://github.com/joist-framework/joist) - Set of small libraries designed to add the bare minimum to web components to make you productive.
 *   [Lit](https://lit.dev) - Simple library for building fast, lightweight web components.
 
-### Functional
+### History / 2019
 
-*   [Solid Element (⭐37k)](https://github.com/solidjs/solid/tree/main/packages/solid-element) - Library that extends Solid adding Custom Web Components and extensions.
-
-### Integrations
-
-*   [nuxt-custom-elements (⭐82)](https://github.com/GrabarzUndPartner/nuxt-custom-elements) - Export your project components as custom elements for integration into external pages.
-
-### React
-
-*   [3 Approaches to Integrate React with Custom Elements](https://css-tricks.com/3-approaches-to-integrate-react-with-custom-elements/)
-*   [Building Interoperable Web Components That Even Work With React](https://css-tricks.com/building-interoperable-web-components-react/)
-*   [Using Web Components With Next (or Any SSR Framework)](https://css-tricks.com/using-web-components-with-next-or-any-ssr-framework/)
+*   *2019-06-14* [Eschewing Shadow DOM](https://every-layout.dev/blog/eschewing-shadow-dom/)
 
 ## [Jun 21 - Jun 27, 2021](/content/2021/25/README.md)
-
-### Accessibility
-
-*   [Web Components punch list](https://www.tpgi.com/web-components-punch-list/)
 
 ### Examples
 
 *   [open-wc code examples](https://open-wc.org/guides/developing-components/code-examples/) - Collection of best practices and design patterns for developing web components.
 
-## [May 17 - May 23, 2021](/content/2021/20/README.md)
-
-### Introduction
-
-*   [Web Components 101](https://nhswd.com/blog/web-components-101-what-are-web-components/)
-
-## [May 10 - May 16, 2021](/content/2021/19/README.md)
-
-### Case Studies
-
-*   [Get moving with Microsoft’s FAST web components](https://www.infoworld.com/article/3618410/get-moving-with-microsofts-fast-web-components.html)
-
 ## [May 03 - May 09, 2021](/content/2021/18/README.md)
-
-### Case Studies
-
-*   [How we use Web Components at GitHub](https://github.blog/2021-05-04-how-we-use-web-components-at-github/)
-*   [Using web components to encapsulate CSS and resolve design system conflicts](https://about.gitlab.com/blog/2021/05/03/using-web-components-to-encapsulate-css-and-resolve-design-system-conflicts/)
 
 ### Component Libraries
 
@@ -690,17 +648,17 @@ A curated list of awesome Web Components resources.
 
 ## [Jan 04 - Jan 10, 2021](/content/2021/1/README.md)
 
-### Usage Patterns
+### Best Practices
 
 *   [Handy Custom Elements' Patterns](https://gist.github.com/WebReflection/ec9f6687842aa385477c4afca625bbf4)
-
-### Codelabs
-
-*   [From Web Component to Lit Element](https://codelabs.developers.google.com/codelabs/the-lit-path)
 
 ### Styling
 
 *   [Options for styling web components](https://nolanlawson.com/2021/01/03/options-for-styling-web-components/)
+
+### Tutorials
+
+*   [From Web Component to Lit Element](https://codelabs.developers.google.com/codelabs/the-lit-path)
 
 ## [Nov 16 - Nov 22, 2020](/content/2020/46/README.md)
 
@@ -712,19 +670,6 @@ A curated list of awesome Web Components resources.
 
 *   [Create Open Web Components](https://open-wc.org/docs/development/generator/) - Web component project scaffolding.
 
-## [Oct 05 - Oct 11, 2020](/content/2020/40/README.md)
-
-### Components
-
-*   [`<player-x>`](https://github.com/playerxo/playerx) - Media player web component.
-*   [`<vime-player>`](https://github.com/vime-js/vime) - Customizable, extensible, accessible and framework agnostic media player.
-
-## [Sep 14 - Sep 20, 2020](/content/2020/37/README.md)
-
-### Component Libraries
-
-*   [Joomla UI custom elements (⭐31)](https://github.com/joomla-projects/custom-elements) - Compilation of Joomla 4 Custom Elements.
-
 ## [Sep 07 - Sep 13, 2020](/content/2020/36/README.md)
 
 ### Shadow DOM
@@ -733,84 +678,37 @@ A curated list of awesome Web Components resources.
 
 ### Case Studies
 
-*   [Web Components at GitHub - Web Components SF Meetup](https://www.infoq.com/news/2020/08/web-components-sf-meetup-2020/)
-
-### Components
-
-*   [`<fg-modal>`](https://github.com/filamentgroup/fg-modal) - Accessible modal dialog web component.
+*   [How searching for a bundle-free React led me to web components](https://www.bryanbraun.com/2020/08/31/how-searching-for-a-bundle-free-react-led-me-to-web-components/)
 
 ### Design Systems
 
 *   [Fluent UI Web Components (⭐20k)](https://github.com/microsoft/fluentui/tree/master/packages/web-components) - Library of Web Components that supports Microsoft's Fluent design language.
 
-### Use Cases
-
-*   [How searching for a bundle-free React led me to web components](https://www.bryanbraun.com/2020/08/31/how-searching-for-a-bundle-free-react-led-me-to-web-components/)
-
 ## [Aug 31 - Sep 06, 2020](/content/2020/35/README.md)
-
-### Case Studies
-
-*   [Web Development At Scale: Composable Applications With Web Components](https://medium.com/@jarrodek/composable-applications-with-web-components-ebe5158387be)
-
-### Components
-
-*   [`<api-viewer>`](https://github.com/web-padawan/api-viewer-element) - API documentation and live playground for Web Components.
-*   [`<chess-board>`](https://github.com/justinfagnani/chessboard-element) - Standalone chess board web component.
-*   [`<css-doodle>`](https://github.com/css-doodle/css-doodle) - Web component for drawing patterns with CSS.
-*   [`<dark-mode-toggle>`](https://github.com/GoogleChromeLabs/dark-mode-toggle) - Custom element that allows to create a dark mode toggle or switch.
-*   [`<emoji-picker>`](https://github.com/nolanlawson/emoji-picker-element) - Lightweight emoji picker, distributed as a web component.
-*   [`<file-viewer>`](https://github.com/avipunes/file-viewer) - Web component built with Svelte to view files.
-*   [`<json-viewer>`](https://github.com/alenaksu/json-viewer) - Web component to visualize JSON data in a tree view.
-*   [`<lite-youtube>`](https://github.com/paulirish/lite-youtube-embed) - Lite YouTube embed with a focus on visual performance.
-*   [`<midi-player>`](https://github.com/cifkao/html-midi-player) - MIDI file player and visualizer web components.
-*   [`<model-viewer>`](https://github.com/google/model-viewer) - Web component for rendering interactive 3D models.
-*   [`<progressive-image>`](https://github.com/andreruffert/progressive-image-element) - Custom element to progressively enhance image placeholders.
-*   [`<range-slider>`](https://github.com/andreruffert/range-slider-element) - Accessible range slider custom element with keyboard support.
-*   [`<rapi-doc>`](https://github.com/mrin9/RapiDoc) - Web component for creating documentation from OpenAPI Specification.
-*   [`<shader-doodle>`](https://github.com/halvves/shader-doodle) - Web component for writing and rendering shaders.
-*   [`<trix-editor>`](https://github.com/basecamp/trix) - Rich text editor custom element for everyday writing.
-*   [`<web-vitals>`](https://github.com/stefanjudis/web-vitals-element) - Bring [web vitals (⭐8.7k)](https://github.com/GoogleChrome/web-vitals) quickly into your page using custom elements.
-
-### Class Based
-
-*   [Panel (⭐275)](https://github.com/mixpanel/panel) - Web Components + Virtual DOM: web standards for powerful UIs.
 
 ### Tutorials
 
 *   [Creating a Reusable Avatar Web Component](https://marcoslooten.com/blog/creating-a-reusable-avatar-web-component/)
 
+### Case Studies
+
+*   [Web Development At Scale: Composable Applications With Web Components](https://medium.com/@jarrodek/composable-applications-with-web-components-ebe5158387be)
+
+### Class Based
+
+*   [Panel (⭐275)](https://github.com/mixpanel/panel) - Web Components + Virtual DOM: web standards for powerful UIs.
+
 ## [Aug 24 - Aug 30, 2020](/content/2020/34/README.md)
-
-### Component Libraries
-
-*   [Smart Web Components (⭐489)](https://github.com/HTMLElements/smart-webcomponents) - Web components for business applications.
 
 ### Tools
 
-*   [Custom Elements Locator (⭐38)](https://github.com/open-wc/locator) - Chrome extension to find custom elements on a page.
 *   [@storybook/web-components](https://www.npmjs.com/package/@storybook/web-components) - UI development environment for plain web-component snippets.
-
-## [Jul 20 - Jul 26, 2020](/content/2020/29/README.md)
-
-### Integrations
-
-*   [reactify-wc (⭐178)](https://github.com/BBKolton/reactify-wc) - Use web components with React properties and functions.
 
 ## [Jul 13 - Jul 19, 2020](/content/2020/28/README.md)
 
 ### Component Libraries
 
 *   [Ketch.UP (⭐11)](https://github.com/smeup/ketchup) - Web components library for Sme.UP.
-*   [Open Business Application Platform Web Components (⭐14)](https://github.com/openbap/obap-elements) - Collection of web components designed for business applications.
-
-### Integrations
-
-*   [@adobe/react-webcomponent (⭐104)](https://github.com/adobe/react-webcomponent) - Automate the wrapping of a React component in a custom element.
-
-### Tools
-
-*   [Web Components Codemods (⭐10)](https://github.com/kcmr/web-components-codemods) - Codemods for Web Components.
 
 ### History / 2013
 
@@ -820,31 +718,20 @@ A curated list of awesome Web Components resources.
 
 ## [Jul 06 - Jul 12, 2020](/content/2020/27/README.md)
 
-### Component Libraries
-
-*   [Pixano Elements (⭐44)](https://github.com/pixano/pixano-elements) - Re-usable web components dedicated to data annotation tasks.
-
-### Presentations
+### Talks and Podcasts
 
 *   [Shadow DOM: off the beaten track](https://docs.google.com/presentation/d/1wi74YiTLtLSfgjyccKm5LxYp9k8aeJda0AekWV5mqJI/edit?usp=sharing) by [@serhiikulykov](https://twitter.com/serhiikulykov)
 
 ## [Jun 22 - Jun 28, 2020](/content/2020/25/README.md)
 
-### Limitations
-
-*   [Custom elements, shadow DOM and implicit form submission](https://www.hjorthhansen.dev/shadow-dom-and-forms/)
-*   [You might not need shadow DOM](https://www.hjorthhansen.dev/you-might-not-need-shadow-dom/)
-
 ### Styling
 
-*   [Styling a Web Component](https://css-tricks.com/styling-a-web-component/)
 *   [Styling in the Shadow DOM With CSS Shadow Parts](https://css-tricks.com/styling-in-the-shadow-dom-with-css-shadow-parts/)
-*   [Thinking Through Styling Options for Web Components](https://css-tricks.com/thinking-through-styling-options-for-web-components/)
-*   [Web Standards Meet User-Land: Using CSS-in-JS to Style Custom Elements](https://css-tricks.com/web-standards-meet-user-land-using-css-in-js-to-style-custom-elements/)
 
-### Component Libraries
+### Advocacy
 
-*   [XWeather (⭐7)](https://github.com/kherrick/x-weather) - Collection of web components implementing portions of the OpenWeatherMap API.
+*   [You might not need shadow DOM](https://www.hjorthhansen.dev/you-might-not-need-shadow-dom/)
+*   [Custom elements, shadow DOM and implicit form submission](https://www.hjorthhansen.dev/shadow-dom-and-forms/)
 
 ### History / 2019
 
@@ -857,14 +744,6 @@ A curated list of awesome Web Components resources.
 
 ## [Jun 15 - Jun 21, 2020](/content/2020/24/README.md)
 
-### Component Libraries
-
-*   [Blaze UI Atoms (⭐1.5k)](https://github.com/BlazeSoftware/atoms) - Set of web components powered by Blaze CSS.
-
-### Benchmarks
-
-*   [All the Ways to Make a Web Component](https://webcomponents.dev/blog/all-the-ways-to-make-a-web-component/)
-
 ### Testing Solutions
 
 *   [shadow-automation-selenium (⭐117)](https://github.com/sukgu/shadow-automation-selenium) - Shadow DOM automation using Selenium.
@@ -875,57 +754,44 @@ A curated list of awesome Web Components resources.
 
 ## [Jun 08 - Jun 14, 2020](/content/2020/23/README.md)
 
-### Architecture
-
-*   [A deep analysis into isomorphic, autonomous cross-framework usage #MicroFrontends](https://itnext.io/a-deep-analysis-into-isomorphic-autonomous-cross-framework-usage-microfrontends-364271dc5fa9)
-*   [Generating Config driven Dynamic Forms using Web Components](https://codeburst.io/generating-config-driven-dynamic-forms-using-web-components-7c8d400f7f2e)
-
 ### Component Libraries
 
 *   [Nightingale (⭐151)](https://github.com/ebi-webcomponents/nightingale) - Data visualisation web components for the life sciences.
 *   [TEI Publisher Components (⭐18)](https://github.com/eeditiones/tei-publisher-components) - Collection of web components used by TEI Publisher and apps generated by it.
 
-### Integrations
-
-*   [ember-custom-elements (⭐15)](https://github.com/Ravenstine/ember-custom-elements) - Render Ember and Glimmer components using custom elements.
-*   [react-shadow (⭐1.4k)](https://github.com/Wildhoney/ReactShadow) - Utilise Shadow DOM in React with all the benefits of style encapsulation.
-
 ### Angular
 
 *   [How to use Angular ngModel and ngForms with WebComponents](https://itnext.io/how-to-use-angular-ngmodel-and-ngforms-with-webcomponents-802bd9e1d3d7)
 
-### Talks
+### Talks and Podcasts
 
 *   [Custom Web Shadow Elements, or Whatever…](https://vimeo.com/364370506) by [@aerotwist](https://twitter.com/aerotwist)
+
+### History / 2020
+
+*   *2020-03-17* [A deep analysis into isomorphic, autonomous cross-framework usage #MicroFrontends](https://itnext.io/a-deep-analysis-into-isomorphic-autonomous-cross-framework-usage-microfrontends-364271dc5fa9)
+
+### History / 2019
+
+*   *2019-03-08* [Generating Config driven Dynamic Forms using Web Components](https://codeburst.io/generating-config-driven-dynamic-forms-using-web-components-7c8d400f7f2e)
 
 ## [Jun 01 - Jun 07, 2020](/content/2020/22/README.md)
 
 ### Accessibility
 
 *   [How to Make Accessible Web Components — a Brief Guide](https://www.sitepoint.com/accessible-web-components/)
-*   [The future of accessibility for custom elements](https://robdodson.me/the-future-of-accessibility-for-custom-elements/)
 *   [The Guide to Accessible Web Components](https://www.erikkroes.nl/blog/accessibility/the-guide-to-accessible-web-components-draft/)
-*   [Web components still need to be accessible](https://www.24a11y.com/2018/web-components-still-need-to-be-accessible/)
 
-### Examples
+### Best Practices
 
-*   [generic-components (⭐573)](https://github.com/thepassle/generic-components) - Collection of generic web components with a focus on accessibility, and ease of use.
-*   [howto-components (⭐872)](https://github.com/GoogleChromeLabs/howto-components) - Collection of web components that implement common web UI patterns.
-*   [vanilla-retro-js (⭐16)](https://github.com/martine-dowden/vanilla-retro-js) - Vanilla JS UI component library of HTML deprecated tags.
-*   [web-components-examples (⭐3.4k)](https://github.com/mdn/web-components-examples) - Series of web components examples, related to the MDN web components documentation.
-
-### Architecture
-
-*   [Frankenstein Migration: Framework-Agnostic Approach (Part 1)](https://www.smashingmagazine.com/2019/09/frankenstein-migration-framework-agnostic-approach-part-1/)
-*   [Frankenstein Migration: Framework-Agnostic Approach (Part 2)](https://www.smashingmagazine.com/2019/09/frankenstein-migration-framework-agnostic-approach-part-2/)
 *   [Hiding internal framework methods and properties from web component APIs](https://component.kitchen/blog/posts/hiding-internal-framework-methods-and-properties-from-web-component-apis)
 *   [How to deliver Custom Elements](https://medium.com/@WebReflection/how-to-deliver-custom-elements-702fae32d25c)
 *   [Making Web Components for Different Contexts](https://css-tricks.com/making-web-components-for-different-contexts/)
 *   [Supporting both automatic and manual registration of custom elements](https://component.kitchen/blog/posts/supporting-both-automatic-and-manual-registration-of-custom-elements)
 
-### Case Studies
+### Examples
 
-*   [Looking back on five years of web components](https://bitworking.org/news/2019/07/looking-back-on-five-years-of-web-components)
+*   [web-components-examples (⭐3.4k)](https://github.com/mdn/web-components-examples) - Series of web components examples, related to the MDN web components documentation.
 
 ### Component Libraries
 
@@ -933,17 +799,12 @@ A curated list of awesome Web Components resources.
 *   [Blackstone UI (⭐110)](https://github.com/kjantzer/bui) - Web components for creating interfaces by Blackstone Publishing.
 *   [Lume (⭐1.7k)](https://github.com/lume/lume) - Custom elements for 3D graphics. Built with Three.js for WebGL/WebGPU rendering, and Solid.js for reactivity and templating.
 
-### Design Systems
-
-*   [Crayons (⭐248)](https://github.com/freshdesk/crayons) - Collection of web components that adheres to the Freshworks Design System.
-
 ### Starter Kits
 
 *   [custom-element-boilerplate (⭐178)](https://github.com/github/custom-element-boilerplate) - Boilerplate for creating a custom element.
-*   [hello-web-components (⭐31)](https://github.com/fernandopasik/hello-web-components) - Simple starter hello world web component written in TypeScript.
 *   [nutmeg (⭐118)](https://github.com/abraham/nutmeg) - Build, test, and publish vanilla Web Components with a little spice.
 
-### Talks
+### Talks and Podcasts
 
 *   [Better Apps: Delivering Universal UI Patterns as Web Components](https://youtu.be/mtHf7crZZIQ) by [@janmiksovsky](https://twitter.com/janmiksovsky)
 *   [Styling and Theming Web Components](https://youtu.be/FM7ROEVPA4k) by [@justinfagnani](https://twitter.com/justinfagnani)
@@ -952,32 +813,31 @@ A curated list of awesome Web Components resources.
 ### History / 2019
 
 *   *2019-12-02* [Web Components and the Accessibility Object model (AOM)](https://www.24a11y.com/2019/web-components-and-the-aom/)
+*   *2019-09-27* [Frankenstein Migration: Framework-Agnostic Approach (Part 2)](https://www.smashingmagazine.com/2019/09/frankenstein-migration-framework-agnostic-approach-part-2/)
+*   *2019-09-26* [Frankenstein Migration: Framework-Agnostic Approach (Part 1)](https://www.smashingmagazine.com/2019/09/frankenstein-migration-framework-agnostic-approach-part-1/)
+*   *2019-07-27* [Looking back on five years of web components](https://bitworking.org/news/2019/07/looking-back-on-five-years-of-web-components)
+
+### History / 2018
+
+*   *2018-12-20* [Web components still need to be accessible](https://www.24a11y.com/2018/web-components-still-need-to-be-accessible/)
 
 ## [May 25 - May 31, 2020](/content/2020/21/README.md)
 
-### Interoperability
+### Examples
 
-*   [Web Components aren't a framework replacement - they're better than that](https://lamplightdev.com/blog/2020/01/18/web-components-arent-a-framework-replacement-theyre-better-than-that/)
+*   [Elix (⭐836)](https://github.com/elix/elix) - High-quality, customizable web components for common user interface patterns.
 
 ### Case Studies
 
 *   [Implementing a Design Language System with Stencil.js](https://medium.com/@Danetag/implementing-a-design-language-system-with-stencil-js-515432918eb5)
 
-### Meta Frameworks
-
-*   [AMP (⭐15k)](https://github.com/ampproject/amphtml) - Web component framework to easily create user-first experiences for the web.
-
 ### Component Libraries
 
 *   [Brightspace UI core (⭐82)](https://github.com/BrightspaceUI/core) - Collection of web components for building Brightspace applications.
 *   [Clever components (⭐239)](https://github.com/CleverCloud/clever-components) - Collection of Web Components made by Clever Cloud.
-*   [DataFormsJS (⭐197)](https://github.com/dataformsjs/dataformsjs) - Standalone Components for SPA routing, displaying data from web services, and more.
-*   [Elix (⭐836)](https://github.com/elix/elix) - High-quality, customizable web components for common user interface patterns.
 *   [Lion Web Components (⭐2k)](https://github.com/ing-bank/lion) - Set of highly performant, accessible and flexible Web Components.
-*   [LRNWebComponents (⭐281)](https://github.com/elmsln/lrnwebcomponents/) - ELMS:LN produced web components for any project.
 *   [Nuxeo Elements (⭐29)](https://github.com/nuxeo/nuxeo-elements) - Components for building web applications with Nuxeo using Web Components.
 *   [Tradeshift Elements (⭐18)](https://github.com/Tradeshift/elements) - Reusable Tradeshift UI Components as Web Components.
-*   [Wired Elements (⭐11k)](https://github.com/wiredjs/wired-elements) - Set of common UI elements with a hand-drawn, sketchy look.
 *   [Wokwi Elements (⭐276)](https://github.com/wokwi/wokwi-elements) - Web Components for Arduino and various electronic parts.
 
 ### Design Systems
@@ -989,21 +849,23 @@ A curated list of awesome Web Components resources.
 
 *   [DNA (⭐60)](https://github.com/chialab/dna) - Progressive Web Components library.
 
-### Integrations
+### Functional
 
 *   [preact-custom-element (⭐404)](https://github.com/preactjs/preact-custom-element) - Generate/register a custom element from a preact component.
 
-### Benchmarks
+### Meta Frameworks
 
-*   [web-components-benchmark](https://vogloblinsky.github.io/web-components-benchmark/) - Benchmark Web Components technologies with various examples.
+*   [AMP (⭐15k)](https://github.com/ampproject/amphtml) - Web component framework to easily create user-first experiences for the web.
 
-### Presentations
+### History / 2020
 
-*   [Are Web Components the Betamax of web development?](https://noti.st/lostinbrittany/EjUZyd/are-web-components-the-betamax-of-web-development) by [@lostinbrittany](https://twitter.com/lostinbrittany)
-*   [lit-apollo: Data-Driven Components that Use the Platform](https://apolloelements.dev/using-lit-apollo/) by [@PowersBenny](https://twitter.com/PowersBenny)
-*   [Modernizing Large Frontends with Web Components](https://speakerdeck.com/samjulien/modernizing-large-frontends-with-web-components) by [@samjulien](https://twitter.com/samjulien)
-*   [Using Web Components to Build a Framework-agnostic UI Library](https://gotochgo.com/2019/sessions/866/using-web-components-to-build-a-framework-agnostic-ui-library) by [@brianbouril](https://twitter.com/brianbouril) and [@danciupuliga](https://twitter.com/danciupuliga)
-*   [Web Components can do that?!](https://slides.com/vogloblinsky/web-components-can-do-that) by [@vogloblinsky](https://twitter.com/vogloblinsky)
+*   *2020-01-31* [Modernizing Large Frontends with Web Components](https://speakerdeck.com/samjulien/modernizing-large-frontends-with-web-components) by [@samjulien](https://twitter.com/samjulien)
+*   *2020-01-18* [Web Components aren't a framework replacement - they're better than that](https://lamplightdev.com/blog/2020/01/18/web-components-arent-a-framework-replacement-theyre-better-than-that/)
+
+### History / 2019
+
+*   *2019-09-24* [Are Web Components the Betamax of web development?](https://noti.st/lostinbrittany/EjUZyd/are-web-components-the-betamax-of-web-development) by [@lostinbrittany](https://twitter.com/lostinbrittany)
+*   *2019-06-13* [Web Components can do that?!](https://slides.com/vogloblinsky/web-components-can-do-that) by [@vogloblinsky](https://twitter.com/vogloblinsky)
 
 ### History / 2017
 
@@ -1011,31 +873,17 @@ A curated list of awesome Web Components resources.
 
 ## [May 18 - May 24, 2020](/content/2020/20/README.md)
 
-### Codelabs
+### Case Studies
 
 *   [Building Custom Elements with Web Components for the 2020 Elections](https://medium.com/stories-from-upstatement/building-custom-elements-with-web-components-for-the-2020-elections-f767ff9e9c6a)
-
-### Use Cases
-
 *   [How we chose to build our Design System using StencilJS Web Components](https://medium.com/8451/how-we-chose-to-build-our-design-system-using-stenciljs-web-components-4878c36743c5)
-*   [Reasons Web Components are perfect for a big company](https://medium.com/@sergicontre/reasons-web-components-are-perfect-for-a-big-company-28790d712ad5)
-*   [5 Reasons Web Components Are Perfect for Design Systems](https://ionicframework.com/blog/5-reasons-web-components-are-perfect-for-design-systems/)
-*   [Web components: the secret ingredient helping power the web](https://web.dev/web-components-io-2019/)
-*   [Web Components for Enterprise. Part 1: Salesforce, Oracle, SAP](https://dev.to/webpadawan/web-components-for-enterprise-part-1-salesforce-oracle-sap-e70)
-*   [Web Components for Enterprise. Part 2: Nuxeo, Ionic, Vaadin](https://dev.to/webpadawan/web-components-for-enterprise-part-2-nuxeo-ionic-vaadin-22l7)
-*   [Why I use Web Components - My use cases](https://dev.to/shihn/why-i-use-web-components-my-use-cases-1nip)
-*   [Why we use Web Components](https://dev.to/ionic/why-we-use-web-components-2c1i)
 
-### React
+### History / 2019
 
-*   [Rendering React Components With Custom Elements](https://guillaumebriday.fr/rendering-react-components-with-custom-elements)
-
-### Tutorials
-
-*   [Building Web Components with Vanilla JavaScript](https://dev.to/aspittel/building-web-components-with-vanilla-javascript--jho)
-*   [Creating Web Components with Stencil](https://auth0.com/blog/creating-web-components-with-stencil/)
-*   [Recreating The Arduino Pushbutton Using SVG And `<lit-element>`](https://www.smashingmagazine.com/2020/01/recreating-arduino-pushbutton-svg/)
-*   [Snake-Eating Game Making with Web Components of Omi and MVP Architecture](https://dev.to/dntzhang/snake-eating-game-making-with-web-components-of-omi-and-mvp-architecture-206)
+*   *2019-07-23* [Web Components for Enterprise. Part 2: Nuxeo, Ionic, Vaadin](https://dev.to/webpadawan/web-components-for-enterprise-part-2-nuxeo-ionic-vaadin-22l7)
+*   *2019-07-08* [Why we use Web Components](https://dev.to/ionic/why-we-use-web-components-2c1i)
+*   *2019-07-02* [Web Components for Enterprise. Part 1: Salesforce, Oracle, SAP](https://dev.to/webpadawan/web-components-for-enterprise-part-1-salesforce-oracle-sap-e70)
+*   *2019-03-27* [Reasons Web Components are perfect for a big company](https://medium.com/@sergicontre/reasons-web-components-are-perfect-for-a-big-company-28790d712ad5)
 
 ### History / 2018
 
@@ -1043,38 +891,13 @@ A curated list of awesome Web Components resources.
 
 ## [May 11 - May 17, 2020](/content/2020/19/README.md)
 
-### Custom Elements
-
-*   [MDN - Using Custom Elements](https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_custom_elements)
-
-### Shadow DOM
-
-*   [MDN - Using Shadow DOM](https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_shadow_DOM)
-
-### HTML Templates
-
-*   [MDN - \<template>: The Content Template element](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/template)
-*   [MDN - Using templates and slots](https://developer.mozilla.org/en-US/docs/Web/Web_Components/Using_templates_and_slots)
-
 ### Best Practices
 
 *   [How to Publish Web Components to NPM](https://justinfagnani.com/2019/11/01/how-to-publish-web-components-to-npm/)
 
-### Codelabs
-
-*   [Build a Story Web Component with LitElement](https://dev.to/straversi/build-a-story-web-component-with-litelement-e59)
-
-### Case Studies
-
-*   [Apple Just Shipped Web Components to Production and You Probably Missed It](https://dev.to/ionic/apple-just-shipped-web-components-to-production-and-you-probably-missed-it-57pf)
-
-### Svelte
-
-*   [How to Create a Web Component in Svelte](https://dev.to/silvio/how-to-create-a-web-components-in-svelte-2g4j)
-*   [Svelte Web Component — 5.4KB](https://itnext.io/svelte-web-component-5-4kb-4afe46590d99)
-
 ### History / 2019
 
+*   *2019-09-06* [Apple Just Shipped Web Components to Production and You Probably Missed It](https://dev.to/ionic/apple-just-shipped-web-components-to-production-and-you-probably-missed-it-57pf)
 *   *2019-04-08* [A history of the HTML slot element](https://component.kitchen/blog/posts/a-history-of-the-html-slot-element)
 
 ### History / 2017
@@ -1097,50 +920,23 @@ A curated list of awesome Web Components resources.
 
 *   [HTML Living Standard: The `template` element](https://html.spec.whatwg.org/multipage/scripting.html#the-template-element)
 
-### CSS Shadow Parts
-
-*   [CSS Shadow Parts are coming!](https://dev.to/webpadawan/css-shadow-parts-are-coming-mi5)
-
-### Interoperability
-
-*   [Custom Elements Everywhere](https://custom-elements-everywhere.com)
-
-### Case Studies
-
-*   [Bringing Order to Web Design Chaos (with Web Components)](https://dev.to/thatjoemoore/bringing-order-to-web-design-chaos--3fhb)
-*   [The Firefox UI is now built with Web Components](https://briangrinstead.com/blog/firefox-webcomponents/)
-*   [web.dev engineering blog #1: How we build the site and use Web Components](https://web.dev/how-we-build-webdev-and-use-web-components/)
-
-### React
-
-*   [How to use Web Components in React](https://www.robinwieruch.de/react-web-components)
-
 ### Usage Metrics
 
 *   [Chrome Platform Status: `CustomElementRegistryDefine`](https://chromestatus.com/metrics/feature/timeline/popularity/1689)
 *   [Chrome Platform Status: `ElementAttachShadow`](https://chromestatus.com/metrics/feature/timeline/popularity/804)
 *   [Chrome Platform Status: `HTMLTemplateElement`](https://chromestatus.com/metrics/feature/timeline/popularity/2769)
 
-### Constructable Stylesheet Objects
+### Case Studies
 
-*   [Specification Draft](https://wicg.github.io/construct-stylesheets/)
-*   [Explainer (⭐138)](https://github.com/WICG/construct-stylesheets/blob/gh-pages/explainer.md)
-*   [Constructable Stylesheets](https://www.chromestatus.com/feature/5394843094220800) - Feature in Chrome platform status.
-
-### Custom State Pseudo Class
-
-*   [Blink: Intent to implement](https://groups.google.com/a/chromium.org/forum/#!topic/blink-dev/CApU9QIu3TM)
-*   [`ElementInternals`'s `states` property and the `:state()` pseudo class](https://github.com/w3c/webcomponents/blob/gh-pages/proposals/custom-states-and-state-pseudo-class.md)
+*   [The Firefox UI is now built with Web Components](https://briangrinstead.com/blog/firefox-webcomponents/)
 
 ### Polyfills / Custom Elements polyfills
 
 *   [@webcomponents/custom-elements (⭐1.2k)](https://github.com/webcomponents/polyfills/tree/master/packages/custom-elements) - Custom Elements polyfill by Polymer team.
-*   [document-register-element (⭐1.1k)](https://github.com/WebReflection/document-register-element) - Custom Elements polyfill by Andrea Giammarchi.
 
 ### Polyfills / Customized Built-in Elements polyfills
 
 *   [@corpuscule/custom-builtin-elements (⭐12)](https://github.com/corpusculejs/custom-builtin-elements) - Customized built-in elements polyfill by [CorpusculeJS](https://github.com/corpusculejs).
-*   [@ungap/custom-elements-builtin (⭐103)](https://github.com/ungap/custom-elements-builtin) - Customized built-in elements polyfill by [ungap project](https://ungap.github.io).
 
 ### Polyfills / Shadow DOM shims
 
@@ -1151,7 +947,11 @@ A curated list of awesome Web Components resources.
 ### Polyfills / HTML Templates polyfills
 
 *   [@webcomponents/template (⭐1.2k)](https://github.com/webcomponents/polyfills/tree/master/packages/template) - Minimal polyfill for `<template>`.
-*   [@ungap/import-node (⭐7)](https://github.com/ungap/import-node) - An `importNode` polyfill for IE11 by [ungap project](https://ungap.github.io).
+*   [@ungap/import-node (⭐7)](https://github.com/ungap/import-node) - Polyfill for `importNode` in IE11 by [ungap project](https://ungap.github.io).
+
+### History / 2020
+
+*   *2020-01-07* [CSS Shadow Parts are coming!](https://dev.to/webpadawan/css-shadow-parts-are-coming-mi5)
 
 ### History / 2018
 
@@ -1160,12 +960,13 @@ A curated list of awesome Web Components resources.
 *   *2018-11-08* [A Guide to Custom Elements for React Developers](https://css-tricks.com/a-guide-to-custom-elements-for-react-developers/)
 *   *2018-08-21* [All about HTML Custom Elements (⭐202)](https://github.com/shawnbot/custom-elements)
 *   *2018-07-16* [The Holy Grail Of Reusable Components: Custom Elements, Shadow DOM, And NPM](https://www.smashingmagazine.com/2018/07/reusable-components-custom-elements-shadow-dom-npm/)
+*   *2018-02-09* [Bringing Order to Web Design Chaos (with Web Components)](https://dev.to/thatjoemoore/bringing-order-to-web-design-chaos--3fhb)
 
 ## [Apr 27 - May 03, 2020](/content/2020/17/README.md)
 
-### Case Studies
+### History / 2020
 
-*   [Shipping Web Components in 2020](https://dev.to/joe8bit/shipping-web-components-in-2020-2h54)
+*   *2020-04-21* [Shipping Web Components in 2020](https://dev.to/joe8bit/shipping-web-components-in-2020-2h54)
 
 ### History / 2016
 
@@ -1183,14 +984,9 @@ A curated list of awesome Web Components resources.
 
 *   [Using Web Components in Angular](https://coryrylan.com/blog/using-web-components-in-angular)
 
-### Vue
-
-*   [Using Web Components in Vue](https://coryrylan.com/blog/using-web-components-in-vue)
-
 ### History / 2018
 
 *   *2018-11-28* [Web Components 101: An Introduction to Web Components](https://www.telerik.com/blogs/web-components-101-an-introduction-to-web-components)
-*   *2018-05-23* [Web Components Introduction: Creating Custom HTML Elements in 2018](https://www.grapecity.com/en/blogs/web-components-introduction-creating-custom-html-elements-2018)
 
 ### History / 2016
 
@@ -1205,36 +1001,11 @@ A curated list of awesome Web Components resources.
 *   [The Shadow DOM Diaries](https://gist.github.com/dglazkov/efd2deec54f65aa86f2e)
 *   [A Detailed Introduction To Custom Elements](https://www.smashingmagazine.com/2014/03/introduction-to-custom-elements/)
 
-## [Sep 30 - Oct 06, 2019](/content/2019/39/README.md)
-
-### Integrations
-
-*   [@riotjs/custom-elements (⭐40)](https://github.com/riot/custom-elements) - Simple API to create vanilla custom elements with Riot.js.
-
 ## [Aug 19 - Aug 25, 2019](/content/2019/33/README.md)
 
-### Interoperability
+### History / 2019
 
-*   [Custom Elements That Work Anywhere](https://robdodson.me/interoperable-custom-elements/)
-*   [Web Components: Seamlessly interoperable](https://medium.com/@sergicontre/web-components-seamlessly-interoperable-82efd6989ca4)
-
-## [Aug 05 - Aug 11, 2019](/content/2019/31/README.md)
-
-### Podcasts
-
-*   [Frontend Happy Hour, episode 62: Web Components - shots of shadow DOM](https://frontendhappyhour.com/episodes/web-components-shots-of-shadow-dom/)
-
-## [Jul 22 - Jul 28, 2019](/content/2019/29/README.md)
-
-### Tools
-
-*   [web-component-analyzer (⭐519)](https://github.com/runem/web-component-analyzer) - CLI that analyzes web components and emits documentation / diagnostics.
-
-## [Jul 15 - Jul 21, 2019](/content/2019/28/README.md)
-
-### Miscellaneous
-
-*   [Vaadin Directory](https://vaadin.com/directory) - Publish, discuss and rate web components
+*   *2019-04-15* [Web Components: Seamlessly interoperable](https://medium.com/@sergicontre/web-components-seamlessly-interoperable-82efd6989ca4)
 
 ## [Jul 01 - Jul 07, 2019](/content/2019/26/README.md)
 
@@ -1243,36 +1014,17 @@ A curated list of awesome Web Components resources.
 *   [atomico (⭐1.3k)](https://github.com/atomicojs/atomico) - Small library for the creation of interfaces based on web components using functions and hooks.
 *   [haunted (⭐2.7k)](https://github.com/matthewp/haunted) - React's Hooks API implemented for web components.
 
-## [Jun 17 - Jun 23, 2019](/content/2019/24/README.md)
-
-### Miscellaneous
-
-*   [bruck (⭐515)](https://github.com/Heydon/bruck) - Prototyping system built with web components and the Houdini Paint API.
-*   [webcomponents.org](http://webcomponents.org/) - Discuss & share web components.
-
 ## [Jun 10 - Jun 16, 2019](/content/2019/23/README.md)
 
 ### Class Based
 
-*   [Lightning Web Components (⭐1.8k)](https://github.com/salesforce/lwc) - blazing fast, enterprise-grade Web Components foundation.
-
-## [Apr 22 - Apr 28, 2019](/content/2019/16/README.md)
-
-### History / 2011
-
-*   [Web Components and Model Driven Views by Alex Russell](https://fronteers.nl/congres/2011/sessions/web-components-and-model-driven-views-alex-russell)
-
-## [Mar 25 - Mar 31, 2019](/content/2019/12/README.md)
-
-### Integrations
-
-*   [remount (⭐718)](https://github.com/rstacruz/remount) - Mount React components to the DOM using custom elements.
+*   [Lightning Web Components (⭐1.8k)](https://github.com/salesforce/lwc) - Enterprise-grade Web Components foundation.
 
 ## [Mar 18 - Mar 24, 2019](/content/2019/11/README.md)
 
-### Case Studies
+### History / 2019
 
-*   [ING ❤ Web Components](https://dev.to/thepassle/ing--web-components-aef)
+*   *2019-03-17* [ING ❤ Web Components](https://dev.to/thepassle/ing--web-components-aef)
 
 ## [Jan 07 - Jan 13, 2019](/content/2019/1/README.md)
 
@@ -1288,8 +1040,8 @@ A curated list of awesome Web Components resources.
 
 ### Books
 
-*   [Web Components in Action](https://www.manning.com/books/web-components-in-action) - Book by Ben Farrell, available at Manning early release program.
-*   [Web Component Essentials](https://leanpub.com/web-component-essentials) - Book by Cory Rylan, early preview edition available at Leanpub.
+*   [Web Component Essentials](https://leanpub.com/web-component-essentials) - Book by Cory Rylan, available at Leanpub.
+*   [Web Components in Action](https://www.manning.com/books/web-components-in-action) - Book by Ben Farrell, published by Manning.
 
 ## [Dec 10 - Dec 16, 2018](/content/2018/50/README.md)
 
@@ -1342,7 +1094,6 @@ A curated list of awesome Web Components resources.
 
 ### History / 2014
 
-*   [The State of the Componentised Web](https://www.leggetter.co.uk/2014/08/06/state-componentised-web.html)
 *   [Web Components and you – dangers to avoid](https://christianheilmann.com/2014/04/18/web-components-and-you-dangers-to-avoid/)
 *   [The Web's Declarative, Composable Future](https://addyosmani.com/blog/the-webs-declarative-composable-future/)
 

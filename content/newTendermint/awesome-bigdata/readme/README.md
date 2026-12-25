@@ -157,11 +157,11 @@ Your contributions are always welcome!
 *   [Microsoft Azure Data Lake Store](https://hadoop.apache.org/docs/current/hadoop-azure-datalake/index.html) - HDFS-compatible storage in Azure cloud
 *   [Quantcast File System QFS](https://www.quantcast.com/about-us/quantcast-file-system/) - open-source distributed file system.
 *   [Red Hat GlusterFS](http://gluster.org/) - scale-out network-attached storage file system.
-*   [Seaweed-FS (⭐46)](https://github.com/chrislusf/seaweedfs) - simple and highly scalable distributed file system.
+*   [Seaweed-FS (⭐47)](https://github.com/chrislusf/seaweedfs) - simple and highly scalable distributed file system.
 *   [Alluxio](http://www.alluxio.org/) - reliable file sharing at memory speed across cluster frameworks.
 *   [Tahoe-LAFS](https://www.tahoe-lafs.org/trac/tahoe-lafs) - decentralized cloud storage system.
 *   [Baidu File System (⭐2.8k)](https://github.com/baidu/bfs) - distributed filesystem.
-*   [s3-orchestrator (⭐87)](https://github.com/afreidah/s3-orchestrator) - storage orchestration layer that places, replicates and moves data across S3-compatible providers behind one S3 endpoint, with read failover, per-provider quotas, and optional compression and encryption.
+*   [s3-orchestrator (⭐95)](https://github.com/afreidah/s3-orchestrator) - storage orchestration layer that places, replicates and moves data across S3-compatible providers behind one S3 endpoint, with read failover, per-provider quotas, and optional compression and encryption.
 
 ## Distributed Index
 
@@ -391,7 +391,7 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 
 *   [Chroma](https://www.trychroma.com/) - open-source embedding database for AI applications.
 *   [Infinity (⭐4.8k)](https://github.com/infiniflow/infinity) - AI-native database for hybrid vector, sparse vector, tensor, full-text, and structured search.
-*   [Infino (⭐200)](https://github.com/infino-ai/infino) - open-source embedded library for BM25, vector and SQL search, with the index stored inside standard Parquet files on local disk or object storage.
+*   [Infino (⭐241)](https://github.com/infino-ai/infino) - open-source embedded library for BM25, vector and SQL search, with the index stored inside standard Parquet files on local disk or object storage.
 *   [LanceDB](https://www.lancedb.com/) - open-source embedded vector database built on the Lance columnar format.
 *   [Milvus (⭐47k)](https://github.com/milvus-io/milvus) - open-source vector database for scalable similarity search.
 *   [Qdrant](https://qdrant.tech/) - vector database and similarity search engine with REST, gRPC, and client SDKs.
@@ -422,9 +422,10 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 *   [Embulk](http://www.embulk.org) - open-source bulk data loader that helps data transfer between various databases, storages, file formats, and cloud services.
 *   [Estuary](https://estuary.dev) - SaaS platform based on Gazette with plug-and-play connectors.
 *   [Facebook Scribe (⭐3.9k)](https://github.com/facebookarchive/scribe) - streamed log data aggregator.
+*   [Filament (⭐383)](https://github.com/galaxy-io/filament) - open source data replication engine written in Go that moves data between databases, APIs, queues and warehouses using full, incremental or change data capture (CDC) replication, with durable checkpoints and batch verification.
 *   [Flink CDC](https://nightlies.apache.org/flink/flink-cdc-docs-stable/) - streaming data integration tool powered by Apache Flink.
 *   [Fluentd](http://www.fluentd.org) - tool to collect events and logs.
-*   [Gazette (⭐800)](https://github.com/gazette/core) - Distributed streaming infrastructure built on cloud storage which makes it easy to mix and match batch and streaming paradigms.
+*   [Gazette (⭐802)](https://github.com/gazette/core) - Distributed streaming infrastructure built on cloud storage which makes it easy to mix and match batch and streaming paradigms.
 *   [Google Photon](https://research.google.com/pubs/pub41318.html) - geographically distributed system for joining multiple continuously flowing streams of data in real-time with high scalability and low latency.
 *   [Graylog](https://www.graylog.org/) - log management platform for collecting, storing, searching, and alerting on machine data.
 *   [Heka (⭐3.4k)](https://github.com/mozilla-services/heka) - open source stream processing software system.
@@ -440,7 +441,7 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 *   [Logstash](https://www.elastic.co/products/logstash) - a tool for managing events and logs.
 *   [Metricbeat](https://www.elastic.co/beats/metricbeat) - lightweight shipper for system and service metrics.
 *   [Netflix Suro (⭐798)](https://github.com/Netflix/suro) - log agregattor like Storm and Samza based on Chukwa.
-*   [OLake (⭐2.6k)](https://github.com/datazip-inc/olake) - Open-source replication of Postgres, MySQL, MongoDB, Oracle, SQL Server, DB2, Kafka and S3 into Apache Iceberg, with CDC and table maintenance. Written in Go.
+*   [OLake (⭐2.8k)](https://github.com/datazip-inc/olake) - Open-source replication of Postgres, MySQL, MongoDB, Oracle, SQL Server, DB2, Kafka and S3 into Apache Iceberg, with CDC and table maintenance. Written in Go.
 *   [Pinterest Secor (⭐1.9k)](https://github.com/pinterest/secor) - is a service implementing Kafka log persistance.
 *   [Linkedin Gobblin (⭐2.3k)](https://github.com/linkedin/gobblin) - linkedin's universal data ingestion framework.
 *   [Skizze (⭐773)](https://github.com/skizzehq/skizze) - sketch data store to deal with all problems around counting and sketching using probabilistic data-structures.
@@ -455,10 +456,11 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 *   [Data Contract CLI](https://cli.datacontract.com) - open-source CLI for testing data in Spark, Databricks, Snowflake, BigQuery, Kafka and other sources against data contracts in the Open Data Contract Standard (ODCS).
 *   [DataKitchen Open Source Data Observability](https://docs.datakitchen.io/observability/get-started/) - open-source data observability for monitoring data journeys, data quality, and pipeline events.
 *   [DataOps TestGen (⭐82)](https://github.com/DataKitchen/dataops-testgen) - open-source data quality tool that profiles tables, generates tests from the profiling results, and monitors freshness, volume, and schema, with a web UI.
-*   [Dex (⭐165)](https://github.com/exmergo/dex) - open-source agent skills for analytics engineering that profile warehouse tables read-only, flag PII and grain problems, verify joins, and detect schema, volume, and grain drift in dbt projects.
+*   [Dex (⭐169)](https://github.com/exmergo/dex) - open-source agent skills for analytics engineering that profile warehouse tables read-only, flag PII and grain problems, verify joins, and detect schema, volume, and grain drift in dbt projects.
 *   [Great Expectations](https://greatexpectations.io/) - open-source framework for validating, documenting, and testing data quality.
 *   [market-data-sanity-checker (⭐5)](https://github.com/pacocartones/market-data-sanity-checker) - open-source CLI, TypeScript library and GitHub Action with 39 built-in data quality rules for daily market data (prices, volumes, splits, dividends, fundamentals), a 0-100 score and cross-source comparison.
 *   [OpenLineage](https://openlineage.io/) - open standard and reference implementation for collecting lineage metadata from data pipelines.
+*   [quorumproof-verify (⭐0)](https://github.com/Quorum-Proof/quorumproof-verify) - open-source Python 3.10+ CLI and offline stdio MCP server for exact-decimal .NET vs SQL Server rounding tie-outs across CSV/TSV/JSON batches, multiset duplicate-row reconciliation, and SHA-256/Ed25519 release artifact verification.
 *   [Soda Core](https://docs.soda.io/soda-core/overview-main.html) - open-source Python library and CLI for data quality tests.
 
 ## Service Programming
@@ -515,7 +517,7 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 *   [Karate Club (⭐2.3k)](https://github.com/benedekrozemberczki/karateclub) - An unsupervised machine learning library for graph structured data. Python
 *   [Keras (⭐64k)](https://github.com/fchollet/keras) - An intuitive neural net API inspired by Torch that runs atop Theano and Tensorflow.
 *   [Lambdo (⭐1)](https://github.com/johnsonc/lambdo) - Lambdo is a workflow engine which significantly simplifies the analysis process by unifying feature engineering and machine learning operations.
-*   [Little Ball of Fur (⭐716)](https://github.com/benedekrozemberczki/littleballoffur) - A subsampling library for graph structured data. Python
+*   [Little Ball of Fur (⭐715)](https://github.com/benedekrozemberczki/littleballoffur) - A subsampling library for graph structured data. Python
 *   [Mahout](http://mahout.apache.org/) - An Apache-backed machine learning library for Hadoop.
 *   [MLbase](http://www.mlbase.org/) - distributed machine learning libraries for the BDAS stack.
 *   [MLPNeuralNet (⭐897)](https://github.com/nikolaypavlov/MLPNeuralNet) - Fast multilayer perceptron neural network library for iOS and Mac OS X.
@@ -533,7 +535,7 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 *   [Shapley (⭐228)](https://github.com/benedekrozemberczki/shapley) - A data-driven framework to quantify the value of classifiers in a machine learning ensemble.
 *   [Spark MLlib](http://spark.apache.org/docs/0.9.0/mllib-guide.html) - a Spark implementation of some common machine learning (ML) functionality.
 *   [Sibyl](https://users.soe.ucsc.edu/~niejiazhong/slides/chandra.pdf) - System for Large Scale Machine Learning at Google.
-*   [TensorFlow (⭐201k)](https://github.com/tensorflow/tensorflow) - Library from Google for machine learning using data flow graphs.
+*   [TensorFlow (⭐200k)](https://github.com/tensorflow/tensorflow) - Library from Google for machine learning using data flow graphs.
 *   [Theano](https://github.com/theano) - A Python-focused machine learning library supported by the University of Montreal.
 *   [Torch](https://github.com/torch) - A deep learning library with a Lua API, supported by NYU and Facebook.
 *   [Velox (⭐110)](https://github.com/amplab/velox-modelserver) - System for serving machine learning predictions.
@@ -699,6 +701,7 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 *   [Count](https://count.co) - notebook-based anlytics and visualisation platform using SQL or drag-and-drop.
 *   [DAC (⭐812)](https://github.com/bruin-data/dac) - dashboard-as-code tool defining dashboards in YAML and TSX, with a built-in semantic layer.
 *   [datapine](https://www.datapine.com/) - self-service business intelligence tool in the cloud.
+*   [DbSchema](https://dbschema.com/) - desktop SQL client and database design tool that draws ER diagrams from warehouses and databases such as Snowflake, Redshift, ClickHouse and Hive.
 *   [Dekart](https://dekart.xyz/) - Large scale geospatial analytics for Google BigQuery based on Kepler.gl.
 *   [GoodData](https://www.gooddata.com/) - platform for data products and embedded analytics.
 *   [Improvado AI Agent](https://improvado.io/products/ai-agent) - Hosted marketing analytics for comparing campaign performance and building dashboards from connected advertising and analytics data.
@@ -707,7 +710,8 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 *   [Jethrodata](https://jethro.io/) - Interactive Big Data Analytics.
 *   [intermix.io](https://intermix.io/) - Performance Monitoring for Amazon Redshift
 *   [Lightdash (⭐6.3k)](https://github.com/lightdash/lightdash) - The open source Looker alternative built on dbt
-*   [MAD Designer (⭐2)](https://github.com/mthomason/MAD) - open-source ad-hoc SQL query builder, banded report designer, and headless rendering engine for PostgreSQL, MySQL/MariaDB, SQL Server, and SQLite.
+*   [MAD Designer (⭐4)](https://github.com/mthomason/MAD) - open-source ad-hoc SQL query builder, banded report designer, and headless rendering engine for PostgreSQL, MySQL/MariaDB, SQL Server, and SQLite.
+*   [Maestro B2B Ad Library](https://maestrogtm.com/b2b-ad-library/) - searchable LinkedIn and Meta ad archive with weekly counts of distinct ads and median run times by advertiser.
 *   [Metabase (⭐51k)](https://github.com/metabase/metabase) - The simplest, fastest way to get business intelligence and analytics to everyone in your company.
 *   [Microsoft](http://www.microsoft.com/en-us/server-cloud/solutions/business-intelligence/default.aspx) - business intelligence software and platform.
 *   [Microstrategy](https://www.microstrategy.com/) - software platforms for business intelligence, mobile intelligence, and network applications.
@@ -719,6 +723,7 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 *   [Datapallas](https://datapallas.com/) - BI and data platform with AI exploration, dashboards, and pixel-perfect report generation; formerly ReportBurster.
 *   [Saiku Analytics](https://www.meteorite.bi/) - Open source analytics platform.
 *   [Knowage](https://www.knowage-suite.com/) - open source business intelligence platform. (former [SpagoBi](http://www.spagobi.org/))
+*   [schemagate (⭐130)](https://github.com/ashishsinha1602/schemagate) - picks the few tables (and the joins between them) a question needs from a large schema, so text-to-SQL prompts stay small, with role-based table and column access rules. Python library, MCP server and CLI.
 *   [SparklineData SNAP](http://sparklinedata.com/) - modern B.I platform powered by Apache Spark.
 *   [Tableau](https://www.tableau.com/) - business intelligence platform.
 *   [Zoomdata](https://www.zoomdata.com/) - Big Data Analytics.

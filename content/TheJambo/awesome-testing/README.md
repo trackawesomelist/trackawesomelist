@@ -12,6 +12,10 @@ A curated list of testing resources
 
 *   [Tolkira (⭐0)](https://github.com/Silasoa/tolkira) - Offline single-file HTML reports for Cucumber legacy JSON, Messages, JUnit XML and Playwright JSON.
 
+### Software / Documentation Testing
+
+*   [verify-citations-action (⭐1)](https://github.com/lewis-hue/verify-citations-action) - Open-source (MIT) GitHub Action that audits Markdown, LaTeX, and BibTeX DOIs against live Crossref and OpenAlex APIs to fail builds on fabricated or retracted citations.
+
 ## [Dec 24, 2026](/content/2026/12/24/README.md)
 
 ### Software / AI & LLM Testing

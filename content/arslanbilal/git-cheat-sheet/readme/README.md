@@ -2,7 +2,7 @@
 
 :octocat: git and git flow cheat sheet
 
-[🏠 Home](/README.md) · [🔥 Feed](https://www.trackawesomelist.com/arslanbilal/git-cheat-sheet/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 arslanbilal/git-cheat-sheet](https://github.com/arslanbilal/git-cheat-sheet) · ⭐ 7.1K · 🏷️ Development Environment
+[🏠 Home](/README.md) · [🔥 Feed](https://www.trackawesomelist.com/arslanbilal/git-cheat-sheet/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 arslanbilal/git-cheat-sheet](https://github.com/arslanbilal/git-cheat-sheet) · ⭐ 7.5K · 🏷️ Development Environment
 
 [ [Daily](/content/arslanbilal/git-cheat-sheet/README.md) / [Weekly](/content/arslanbilal/git-cheat-sheet/week/README.md) / Overview ]
 
@@ -10,10 +10,10 @@
 
 # Git and Git Flow Cheat Sheet
 
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
+[![Awesome](https://awesome.re/badge.svg)](https://github.com/sindresorhus/awesome)
 
 <p align="center">
-    <img alt="Git" src="https://github.com/arslanbilal/git-cheat-sheet/raw/master/./Img/git-logo.png" height="190" width="455">
+    <img alt="Git" src="https://github.com/arslanbilal/git-cheat-sheet/raw/main/./Img/git-logo.png" height="190" width="455">
 </p>
 
 ***
@@ -354,7 +354,7 @@ git log -p <file>
 **Compare branches:**
 
 ```bash
-git log --oneline <origin/master>..<remote/master> --left-right
+git log --oneline <origin/master>...<remote/master> --left-right
 ```
 
 **Show who changed what and when:**
@@ -374,7 +374,7 @@ git reflog show
 **Delete reference log:**
 
 ```bash
-git reflog delete
+git reflog delete HEAD@{1}
 ```
 
 ***
@@ -685,15 +685,17 @@ git rebase -i <commit-just-before-first>
 
 **Example squash configuration:**
 
-    # Before
-    pick <commit_id>
-    pick <commit_id2>
-    pick <commit_id3>
+```text
+# Before
+pick <commit_id>
+pick <commit_id2>
+pick <commit_id3>
 
-    # After (squash commit_id2 and commit_id3 into commit_id)
-    pick <commit_id>
-    squash <commit_id2>
-    squash <commit_id3>
+# After (squash commit_id2 and commit_id3 into commit_id)
+pick <commit_id>
+squash <commit_id2>
+squash <commit_id3>
+```
 
 ***
 
@@ -772,16 +774,16 @@ git commit -m "remove ignored files"
 
 ### 📋 Table of Contents
 
-*   [🔧 Setup](#setup-1)
-*   [🚀 Getting Started](#getting-started)
-*   [✨ Features](#features)
-*   [🎁 Make a Release](#make-a-release)
-*   [🔥 Hotfixes](#hotfixes)
-*   [📊 Commands Overview](#commands-overview)
+*   [🔧 Setup](#-setup-1)
+*   [🚀 Getting Started](#-getting-started)
+*   [✨ Features](#-features)
+*   [🎁 Make a Release](#-make-a-release)
+*   [🔥 Hotfixes](#-hotfixes)
+*   [📊 Commands Overview](#-commands-overview)
 
 ***
 
-### 🔧 Setup {#setup-1}
+### 🔧 Setup
 
 > **Prerequisite:** Working Git installation required. Git-flow works on macOS, Linux, and Windows.
 
@@ -941,13 +943,13 @@ git flow hotfix finish VERSION
 ### 📊 Commands Overview
 
 <p align="center">
-    <img alt="Git Flow Commands" src="https://github.com/arslanbilal/git-cheat-sheet/raw/master/./Img/git-flow-commands.png" height="270" width="460">
+    <img alt="Git Flow Commands" src="https://github.com/arslanbilal/git-cheat-sheet/raw/main/./Img/git-flow-commands.png" height="270" width="460">
 </p>
 
 ### 🌊 Git Flow Schema
 
 <p align="center">
-    <img alt="Git Flow Schema" src="https://github.com/arslanbilal/git-cheat-sheet/raw/master/Img/git-flow-commands-without-flow.png">
+    <img alt="Git Flow Schema" src="https://github.com/arslanbilal/git-cheat-sheet/raw/main/./Img/git-flow-commands-without-flow.png">
 </p>
 
 ***
@@ -956,19 +958,19 @@ git flow hotfix finish VERSION
 
 This cheat sheet is available in multiple languages:
 
-| Language                  | Link                                                                                                                                      |
-| ------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
-| 🇸🇦 Arabic               | [git-cheat-sheet-ar.md](https://github.com/arslanbilal/git-cheat-sheet/blob/master/README.md/./other-sheets/git-cheat-sheet-ar.md)        |
-| 🇧🇩 Bengali              | [git-cheat-sheet-bn.md](https://github.com/arslanbilal/git-cheat-sheet/blob/master/README.md/./other-sheets/git-cheat-sheet-bn.md)        |
-| 🇧🇷 Brazilian Portuguese | [git-cheat-sheet-pt\_BR.md](https://github.com/arslanbilal/git-cheat-sheet/blob/master/README.md/./other-sheets/git-cheat-sheet-pt_BR.md) |
-| 🇨🇳 Chinese              | [git-cheat-sheet-zh.md](https://github.com/arslanbilal/git-cheat-sheet/blob/master/README.md/./other-sheets/git-cheat-sheet-zh.md)        |
-| 🇩🇪 German               | [git-cheat-sheet-de.md](https://github.com/arslanbilal/git-cheat-sheet/blob/master/README.md/./other-sheets/git-cheat-sheet-de.md)        |
-| 🇬🇷 Greek                | [git-cheat-sheet-el.md](https://github.com/arslanbilal/git-cheat-sheet/blob/master/README.md/./other-sheets/git-cheat-sheet-el.md)        |
-| 🇮🇳 Hindi                | [git-cheat-sheet-hi.md](https://github.com/arslanbilal/git-cheat-sheet/blob/master/README.md/./other-sheets/git-cheat-sheet-hi.md)        |
-| 🇰🇷 Korean               | [git-cheat-sheet-ko.md](https://github.com/arslanbilal/git-cheat-sheet/blob/master/README.md/./other-sheets/git-cheat-sheet-ko.md)        |
-| 🇵🇱 Polish               | [git-cheat-sheet-pl.md](https://github.com/arslanbilal/git-cheat-sheet/blob/master/README.md/./other-sheets/git-cheat-sheet-pl.md)        |
-| 🇪🇸 Spanish              | [git-cheat-sheet-es.md](https://github.com/arslanbilal/git-cheat-sheet/blob/master/README.md/./other-sheets/git-cheat-sheet-es.md)        |
-| 🇹🇷 Turkish              | [git-cheat-sheet-tr.md](https://github.com/arslanbilal/git-cheat-sheet/blob/master/README.md/./other-sheets/git-cheat-sheet-tr.md)        |
+| Language                  | Link                                                                                                                                    |
+| ------------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| 🇸🇦 Arabic               | [git-cheat-sheet-ar.md](https://github.com/arslanbilal/git-cheat-sheet/blob/main/README.md/./other-sheets/git-cheat-sheet-ar.md)        |
+| 🇧🇩 Bengali              | [git-cheat-sheet-bn.md](https://github.com/arslanbilal/git-cheat-sheet/blob/main/README.md/./other-sheets/git-cheat-sheet-bn.md)        |
+| 🇧🇷 Brazilian Portuguese | [git-cheat-sheet-pt\_BR.md](https://github.com/arslanbilal/git-cheat-sheet/blob/main/README.md/./other-sheets/git-cheat-sheet-pt_BR.md) |
+| 🇨🇳 Chinese              | [git-cheat-sheet-zh.md](https://github.com/arslanbilal/git-cheat-sheet/blob/main/README.md/./other-sheets/git-cheat-sheet-zh.md)        |
+| 🇩🇪 German               | [git-cheat-sheet-de.md](https://github.com/arslanbilal/git-cheat-sheet/blob/main/README.md/./other-sheets/git-cheat-sheet-de.md)        |
+| 🇬🇷 Greek                | [git-cheat-sheet-el.md](https://github.com/arslanbilal/git-cheat-sheet/blob/main/README.md/./other-sheets/git-cheat-sheet-el.md)        |
+| 🇮🇳 Hindi                | [git-cheat-sheet-hi.md](https://github.com/arslanbilal/git-cheat-sheet/blob/main/README.md/./other-sheets/git-cheat-sheet-hi.md)        |
+| 🇰🇷 Korean               | [git-cheat-sheet-ko.md](https://github.com/arslanbilal/git-cheat-sheet/blob/main/README.md/./other-sheets/git-cheat-sheet-ko.md)        |
+| 🇵🇱 Polish               | [git-cheat-sheet-pl.md](https://github.com/arslanbilal/git-cheat-sheet/blob/main/README.md/./other-sheets/git-cheat-sheet-pl.md)        |
+| 🇪🇸 Spanish              | [git-cheat-sheet-es.md](https://github.com/arslanbilal/git-cheat-sheet/blob/main/README.md/./other-sheets/git-cheat-sheet-es.md)        |
+| 🇹🇷 Turkish              | [git-cheat-sheet-tr.md](https://github.com/arslanbilal/git-cheat-sheet/blob/main/README.md/./other-sheets/git-cheat-sheet-tr.md)        |
 
 ***
 
@@ -994,7 +996,7 @@ We welcome contributions! You can:
 
 ## 📄 License
 
-This project is open source and available under the [MIT License](https://github.com/arslanbilal/git-cheat-sheet/blob/master/README.md/LICENSE).
+This project is open source and available under the [MIT License](https://github.com/arslanbilal/git-cheat-sheet/blob/main/README.md/LICENSE).
 
 ***
 

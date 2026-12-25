@@ -6,6 +6,25 @@ Collections of awesome neovim plugins.
 
 [ Daily / [Weekly](/content/rockerBOO/awesome-neovim/week/README.md) / [Overview](/content/rockerBOO/awesome-neovim/readme/README.md) ]
 
+## [Dec 25, 2026](/content/2026/12/25/README.md)
+
+### AI / Diagnostics
+
+*   [drealform/contrepoint.nvim (⭐1)](https://github.com/drealform/contrepoint.nvim) - Apply AI-generated code from the Contrepoint app one change at a time, so you understand and decide what lands.
+*   [akyTheDev/iz.nvim (⭐3)](https://github.com/akyTheDev/iz.nvim) - Review loop for AI coding agents: stage hunks to approve them, send line comments to the agent, and check its replies in the diff.
+
+### Startup / Cursorline
+
+*   [shellheim/ashaar.nvim (⭐7)](https://github.com/shellheim/ashaar.nvim) - Random Urdu couplets in Roman script for the footer of an `alpha` start screen.
+
+### Neovim Lua Development / Quickfix
+
+*   [olimorris/agentsdk.nvim (⭐15)](https://github.com/olimorris/agentsdk.nvim) - SDK for connecting plugins to LLMs and agents, over HTTP and ACP.
+
+### Database / Stats Tracking
+
+*   [luigimorel/schemalint.nvim (⭐2)](https://github.com/luigimorel/schemalint.nvim) - An adapter for [schemalint (⭐446)](https://github.com/kristiandupont/schemalint), the PostgreSQL database-schema linter.
+
 ## [Dec 23, 2026](/content/2026/12/23/README.md)
 
 ### Colorscheme / Markdown and LaTeX
@@ -90,13 +109,13 @@ Collections of awesome neovim plugins.
 
 ### AI / Diagnostics
 
-*   [pyman666/agent-buffer.nvim (⭐17)](https://github.com/pyman666/agent-buffer.nvim) - Run any CLI coding agent as a native terminal buffer, with agent-to-agent messaging.
+*   [pyman666/agent-buffer.nvim (⭐86)](https://github.com/pyman666/agent-buffer.nvim) - Run any CLI coding agent as a native terminal buffer, with agent-to-agent messaging.
 
 ## [Dec 08, 2026](/content/2026/12/08/README.md)
 
 ### Colorscheme / Markdown and LaTeX
 
-*   [alibi85/blade-runner.nvim (⭐38)](https://github.com/alibi85/blade-runner.nvim) - ***`[TS][LSP][Lua]`*** Neon-noir dark colorscheme with optional selective bloom shaders.
+*   [alibi85/blade-runner.nvim (⭐52)](https://github.com/alibi85/blade-runner.nvim) - ***`[TS][LSP][Lua]`*** Neon-noir dark colorscheme with optional selective bloom shaders.
 
 ### Session / Indent
 
@@ -104,11 +123,11 @@ Collections of awesome neovim plugins.
 
 ### Workflow / Competitive Programming
 
-*   [jaipandya/vimninja.nvim (⭐0)](https://github.com/jaipandya/vimninja.nvim) - Coach that spots slow editing habits as you type and shows the faster Vim way, with lessons, a daily review and Vim golf.
+*   [jaipandya/vimninja.nvim (⭐1)](https://github.com/jaipandya/vimninja.nvim) - Coach that spots slow editing habits as you type and shows the faster Vim way, with lessons, a daily review and Vim golf.
 
 ### Pre-made Configuration / Stats Tracking
 
-*   [sazardev/leader (⭐1)](https://github.com/sazardev/leader) - A fast, opinionated configuration with its own GPU window (Rust + wgpu), Zed-like menus, project sessions and an inline AI agent.
+*   [sazardev/leader (⭐2)](https://github.com/sazardev/leader) - A fast, opinionated configuration with its own GPU window (Rust + wgpu), Zed-like menus, project sessions and an inline AI agent.
 
 ## [Dec 07, 2026](/content/2026/12/07/README.md)
 
@@ -206,7 +225,7 @@ Collections of awesome neovim plugins.
 
 ### Colorscheme / Colorscheme Creation
 
-*   [Malick-Tammal/chroma.nvim (⭐93)](https://github.com/Malick-Tammal/chroma.nvim) - Fast, customizable Lua theming engine for Neovim with 99+ base46-compatible colorschemes.
+*   [Malick-Tammal/chroma.nvim (⭐105)](https://github.com/Malick-Tammal/chroma.nvim) - Fast, customizable Lua theming engine for Neovim with 99+ base46-compatible colorschemes.
 
 ### Utility / Cursorline
 
@@ -240,7 +259,7 @@ Collections of awesome neovim plugins.
 
 ### AI / Diagnostics
 
-*   [vshulcz/deja-vu (⭐1.8k)](https://github.com/vshulcz/deja-vu) - Local session search, line-level blame, and cross-agent handoff via Snacks, Telescope, or `fzf-lua`.
+*   [vshulcz/deja-vu (⭐2k)](https://github.com/vshulcz/deja-vu) - Local session search, line-level blame, and cross-agent handoff via Snacks, Telescope, or `fzf-lua`.
 
 ### Colorscheme / Markdown and LaTeX
 
@@ -292,11 +311,11 @@ Collections of awesome neovim plugins.
 
 ### Buffers / Markdown and LaTeX
 
-*   [tiagovla/scope.nvim (⭐547)](https://github.com/tiagovla/scope.nvim) - Scope buffers to individual tabs while keeping native buffer navigation commands.
+*   [tiagovla/scope.nvim (⭐546)](https://github.com/tiagovla/scope.nvim) - Scope buffers to individual tabs while keeping native buffer navigation commands.
 
 ### Colorscheme / Markdown and LaTeX
 
-*   [tiagovla/tokyodark.nvim (⭐618)](https://github.com/tiagovla/tokyodark.nvim) - ***`[TS][LSP][Lua]`*** A clean and customizable dark colorscheme.
+*   [tiagovla/tokyodark.nvim (⭐619)](https://github.com/tiagovla/tokyodark.nvim) - ***`[TS][LSP][Lua]`*** A clean and customizable dark colorscheme.
 
 ## [Nov 08, 2026](/content/2026/11/08/README.md)
 
@@ -451,7 +470,7 @@ Collections of awesome neovim plugins.
 ### Colorscheme / Markdown and LaTeX
 
 *   [daaanny90/zed.nvim (⭐2)](https://github.com/daaanny90/zed.nvim) - ***`[TS][LSP][Lua]`*** Zed editor look with six dark variants, plus tmux and iTerm2 extras.
-*   [daaanny90/claude-desktop.nvim (⭐4)](https://github.com/daaanny90/claude-desktop.nvim) - ***`[TS][LSP][Lua]`*** Warm dark colorscheme matching the Claude Desktop app, with tmux and iTerm2 extras.
+*   [daaanny90/claude-desktop.nvim (⭐5)](https://github.com/daaanny90/claude-desktop.nvim) - ***`[TS][LSP][Lua]`*** Warm dark colorscheme matching the Claude Desktop app, with tmux and iTerm2 extras.
 *   [daaanny90/iterm2-dark-background.nvim (⭐2)](https://github.com/daaanny90/iterm2-dark-background.nvim) - ***`[TS][LSP][Lua]`*** Muted dark colorscheme inspired by iTerm2's Dark Background preset.
 *   [oxidescheme/nvim (⭐40)](https://github.com/oxidescheme/nvim) - ***`[TS][LSP][Lua]`*** Minimalist dark colorscheme built on an OKLCH palette with a monochrome-first UI.
 
@@ -540,7 +559,7 @@ Collections of awesome neovim plugins.
 
 ### LSP
 
-*   [carldaws/miser.nvim (⭐37)](https://github.com/carldaws/miser.nvim) - Start LSP servers, run formatters on save, and launch tasks straight from the tools declared in a project's `mise.toml`.
+*   [carldaws/miser.nvim (⭐39)](https://github.com/carldaws/miser.nvim) - Start LSP servers, run formatters on save, and launch tasks straight from the tools declared in a project's `mise.toml`.
 
 ### AI / Diagnostics
 
@@ -558,13 +577,13 @@ Collections of awesome neovim plugins.
 
 ### Command Line / Indent
 
-*   [juniorsundar/cling.nvim (⭐28)](https://github.com/juniorsundar/cling.nvim) - Provides Emacs' `M-x compile`, and the ability to wrap CLIs and TUIs as regular commands for your command line, with auto-generated tab-completions.
+*   [juniorsundar/cling.nvim (⭐29)](https://github.com/juniorsundar/cling.nvim) - Provides Emacs' `M-x compile`, and the ability to wrap CLIs and TUIs as regular commands for your command line, with auto-generated tab-completions.
 
 ## [Sep 19, 2026](/content/2026/09/19/README.md)
 
 ### Animation / CSV Files
 
-*   [RedEye-Developers/starfall.nvim (⭐13)](https://github.com/RedEye-Developers/starfall.nvim) - Star twinkling, falling and shooting star crossing animation in background.
+*   [RedEye-Developers/starfall.nvim (⭐14)](https://github.com/RedEye-Developers/starfall.nvim) - Star twinkling, falling and shooting star crossing animation in background.
 
 ## [Sep 17, 2026](/content/2026/09/17/README.md)
 
@@ -684,7 +703,7 @@ Collections of awesome neovim plugins.
 
 ### AI / Diagnostics
 
-*   [saya-ashen/agent-workbench.nvim (⭐27)](https://github.com/saya-ashen/agent-workbench.nvim) - Workspace frontend for pi.dev with sessions, diff review, and persistent shell worksheets.
+*   [saya-ashen/agent-workbench.nvim (⭐28)](https://github.com/saya-ashen/agent-workbench.nvim) - Workspace frontend for pi.dev with sessions, diff review, and persistent shell worksheets.
 
 ### File Explorer / Markdown and LaTeX
 
@@ -736,7 +755,7 @@ Collections of awesome neovim plugins.
 
 ### Icon / Cursorline
 
-*   [Mirsmog/real-icons.nvim (⭐100)](https://github.com/Mirsmog/real-icons.nvim) - Renders PNG and SVG file icons in explorers, pickers, statuslines, and tablines through kitty's graphics protocol.
+*   [Mirsmog/real-icons.nvim (⭐102)](https://github.com/Mirsmog/real-icons.nvim) - Renders PNG and SVG file icons in explorers, pickers, statuslines, and tablines through kitty's graphics protocol.
 
 ## [Aug 04, 2026](/content/2026/08/04/README.md)
 
@@ -759,7 +778,7 @@ Collections of awesome neovim plugins.
 
 ### Colorscheme / Markdown and LaTeX
 
-*   [mitander/flume.nvim (⭐77)](https://github.com/mitander/flume.nvim) - ***`[TS][LSP][L/D][Lua]`*** Four-palette color system with consistent semantic roles and matching generated themes for terminal and developer tools.
+*   [mitander/flume.nvim (⭐76)](https://github.com/mitander/flume.nvim) - ***`[TS][LSP][L/D][Lua]`*** Four-palette color system with consistent semantic roles and matching generated themes for terminal and developer tools.
 
 ## [Aug 01, 2026](/content/2026/08/01/README.md)
 
@@ -918,7 +937,7 @@ Collections of awesome neovim plugins.
 
 ### Note Taking / Cursorline
 
-*   [jjuchara/obsidian-tasks.nvim (⭐8)](https://github.com/jjuchara/obsidian-tasks.nvim) - Keyboard-first Obsidian task management across multiple vaults with ordered tag trees.
+*   [jjuchara/obsidian-tasks.nvim (⭐9)](https://github.com/jjuchara/obsidian-tasks.nvim) - Keyboard-first Obsidian task management across multiple vaults with ordered tag trees.
 
 ## [Jul 02, 2026](/content/2026/07/02/README.md)
 
@@ -978,7 +997,7 @@ Collections of awesome neovim plugins.
 
 ### Programming Languages Support / Markdown and LaTeX
 
-*   [gunasekar/markview-smart-tables.nvim (⭐16)](https://github.com/gunasekar/markview-smart-tables.nvim) - Auto-fit and word-wrap wide Markdown tables in `markview.nvim`.
+*   [gunasekar/markview-smart-tables.nvim (⭐17)](https://github.com/gunasekar/markview-smart-tables.nvim) - Auto-fit and word-wrap wide Markdown tables in `markview.nvim`.
 
 ### Database / Stats Tracking
 

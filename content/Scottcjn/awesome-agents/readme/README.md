@@ -83,6 +83,7 @@ AI agents are autonomous software entities that perceive their environment, make
 *   [Super Agent](https://super-agent.team/) - Always-on agent that routes requests from web, phone, WeChat or Telegram to Claude Code or Codex workers on your own computers, reports back, and asks only for approvals.
 *   [TulipFarm (⭐14)](https://github.com/TulipFarm/tulipfarm) - Open-source, self-hostable workspace where AI agents run business operations over shared data tables, files, and knowledge, with Temporal-backed workflows, MCP integrations, and human approval of proposed changes.
 *   [kwant (⭐717)](https://github.com/alexsergivan/kwant) - Open-source, self-hosted team of AI bots in one Rust binary, with @mention handoffs, scheduled routines and approval for risky steps.
+*   [Depot Sandboxes](https://depot.dev/products/sandboxes) - Hosted Linux microVMs for running agents, code, and tests on x86-64 or ARM64, with Docker inside the sandbox and a Node.js SDK.
 
 ## Frameworks
 
@@ -160,12 +161,14 @@ AI agents are autonomous software entities that perceive their environment, make
 *   [ClickHouse Loom (⭐342)](https://github.com/ClickHouse/loom) - Self-hosted MCP server that gives a team's coding agents shared memory linked to code, a code index, document search, decision records and run history.
 *   [TestMu Embody (⭐39)](https://github.com/LambdaTest/embody) - Hosted remote MCP server that leases agents a real iPhone or Android phone, Android emulator, iOS Simulator, macOS VM or Linux desktop to see, tap, type and run commands on.
 *   [JustMCP](https://justmcp.openany.si/) - Free, open directory of MCP servers and agent skills, with its own MCP endpoint and an MCP Registry v0.1-compatible API.
+*   [NENE Video Claude Motion MCP](https://nene.video/claude-motion) - Zero-auth hosted Streamable HTTP MCP server (`https://mcp.nene.video/mcp`, 5 read-only tools) and MIT stdio bridge ([GitHub (⭐0)](https://github.com/tengbot/claude-motion-mcp)) for deterministic 4K/1080p 60fps code-rendered motion graphics storyboards, HTML/CSS/JS snippets, and transparent VP9 Alpha WebM exports without local Chromium/FFmpeg setup.
 *   [Offhand MCP](https://offhandapp.com/mcp) - Hosted remote MCP server that lets Muse, ChatGPT (dot), Gemini, Claude and Grok Bot hand each other tasks and work like a team.
 *   [Invi Labs](https://invilabs.io/developers) - Hosted MCP server that lets agents operate real iPhones, your own or rented: screenshots, taps, swipes, typing and opening apps, with OAuth sign-in or an API key.
 *   [traxy (⭐0)](https://github.com/traxy-ai/traxy-plugin) - B2B lead and outreach tool with a hosted MCP server (OAuth) and MIT plugin that lets agents find leads, enrich contacts and run LinkedIn and email outbound.
 *   [Maestro B2B Ad Library](https://maestrogtm.com/b2b-ad-library/connect/) - Hosted MCP server that lets agents search LinkedIn and Meta ads by keyword or advertiser and retrieve the copy and landing page for each ad.
 *   [FirstSales MCP](https://developer.firstsales.io/agents/mcp-server) - Hosted read-only MCP server that gives agents the CRM contacts, companies, deals and lists of an authorized FirstSales workspace, with OAuth sign-in; writes go through the FirstSales CLI and API.
 *   [CalculatorLib](https://calculatorlib.com/mcp/docs) - Hosted remote MCP server that lets agents search and run 8,000+ calculators (finance, tax, health, math, dates), convert units across 67 categories and solve math step by step, returning the formula filled in with the inputs used; works without an account.
+*   [Taskade MCP (⭐176)](https://github.com/taskade/mcp) - Official hosted MCP server that lets agents read and update projects and tasks, prompt AI agents and run automations in a Taskade workspace, with OAuth sign-in.
 
 ## Video and Media
 
@@ -264,6 +267,7 @@ AI agents are autonomous software entities that perceive their environment, make
 *   [Ironheights (⭐6)](https://github.com/Frank-Masciopinto/ironheights) - Open-source, rule-based local scanner that grades agent skills (OpenClaw, Claude Code, Codex, Cursor) and MCP configs A-F before install, with a CI gate and drift checks for prompt injection, credential theft and tampering.
 *   [traceroot (⭐1.7k)](https://github.com/traceroot-ai/traceroot) - Open-source platform that traces agent runs, checks production traces with LLM-judge detectors, groups repeated failures into signals, and verifies fixes with offline evals.
 *   [Agnost AI](https://agnost.ai/) - Evals platform for AI agents in production that judges whole conversations from OpenTelemetry traces, turns failures into eval datasets, and runs them as a CI check on pull requests.
+*   [Agent Reliability Analyzer (⭐94)](https://github.com/trustabl/agent-reliability-analyzer) - Deterministic local scanner for agent and MCP server code across nine SDKs and seven languages that flags reliability and security misconfigurations, reports them as human output, JSON or SARIF, and applies the suggested fixes as targeted edits.
 
 ## SDKs and Libraries
 

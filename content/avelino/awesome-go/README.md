@@ -8,9 +8,18 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Dec 25, 2026](/content/2026/12/25/README.md)
 
+### Blockchain
+
+*   [bip39-hdwallet (⭐4)](https://github.com/kslamph/bip39-hdwallet) - Go implementations of BIP39 mnemonic codes and BIP32/BIP44 hierarchical deterministic wallets.
+
 ### Server Applications
 
 *   [go-wind-admin (⭐613)](https://github.com/tx7do/go-wind-admin) - Admin scaffold with a Go backend and a choice of Vue or React frontends, featuring multi-tenant RBAC, code generation, AI and workflow modules.
+
+### DevOps Tools / Libraries for creating HTTP middleware
+
+*   [portwing (⭐7)](https://github.com/CodesWhat/portwing) - Remote Docker agent that exposes an authenticated Docker API proxy or connects out over WebSocket.
+*   [sockguard (⭐22)](https://github.com/CodesWhat/sockguard) - Default-deny Docker socket proxy with YAML rules by method and path, request body inspection and JSON audit logs.
 
 ## [Dec 24, 2026](/content/2026/12/24/README.md)
 

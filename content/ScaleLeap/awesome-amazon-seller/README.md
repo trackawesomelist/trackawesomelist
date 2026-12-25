@@ -6,6 +6,17 @@ A curated list of tools and resources for Amazon sellers.
 
 [ Daily / [Weekly](/content/ScaleLeap/awesome-amazon-seller/week/README.md) / [Overview](/content/ScaleLeap/awesome-amazon-seller/readme/README.md) ]
 
+## [Dec 25, 2026](/content/2026/12/25/README.md)
+
+### Software and Tools
+
+*   [Amazon Listing Suppression Guard](https://velvetjourneys.github.io/amazon-listing-suppression-guard/) - Checks main images (pure white background, 85% product fill, zoom size) and the 249-byte limit of backend search terms before upload. Runs in the browser with no upload. Free and MIT-licensed. [GitHub (⭐0)](https://github.com/VelvetJourneys/amazon-listing-suppression-guard)
+*   [Atlas DataWorks Amazon Price Tracker](https://apify.com/atlasdataworks/amazon-unified-extractor) - Gets products by keyword, Best Sellers category or ASIN from 9 Amazon stores, and reports price and Buy Box changes between runs. Runs on Apify, pay per result.
+*   [CreatAiGenie](https://creataigenie.com/) - Amazon Ads software that previews each change, logs it with the reason and a 7-day result, and can roll it back. Also shows profit per SKU and alerts on Buy Box loss, low stock and listing edits. 14-day free trial.
+*   [GulfMargin](https://gulfmargin.com/en/) - Calculates Amazon and noon profit for sellers in Saudi Arabia and the UAE, comparing both marketplaces after referral and fulfilment fees, VAT, ads and returns. Free, no sign-up.
+*   [JieFengXP](https://www.jiefengxp.com/) - Product research, keyword and ad placement tracking every 2 hours, and competitor price, coupon and listing change history for 14 marketplaces. Browser extension and MCP server. Interface in Chinese. Free tier.
+*   [Retail Data Insights ROAS and ACoS Calculator](https://retail-data-insights.com/tools/roas-acos-calculator/) - Converts ACoS to ROAS and back, with TACoS, break-even ACoS, the formulas and a converter table. Free.
+
 ## [Dec 24, 2026](/content/2026/12/24/README.md)
 
 ### Software and Tools

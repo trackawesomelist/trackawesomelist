@@ -463,6 +463,7 @@ A collaborative list of awesome Zig libraries and resources.
 
 *   [zbpf (⭐287)](https://github.com/tw4452852/zbpf) - Writing eBPF in Zig.
 *   [oci-spec-zig (⭐13)](https://github.com/navidys/oci-spec-zig) - OCI (Open Container Initiative) runtime, image and distribution spec in Zig.
+*   [thorcon (⭐0)](https://github.com/navidys/thorcon) - A linux container runtime written in Zig. AI-assisted.
 
 ## Network & Web
 
@@ -551,7 +552,7 @@ A collaborative list of awesome Zig libraries and resources.
 *   [StrobeLabs/eth.zig (⭐88)](https://github.com/StrobeLabs/eth.zig) - Pure Zig Ethereum client library. Zero dependencies, comptime-first.
 *   [ch4r10t33r/zigeth (⭐21)](https://github.com/ch4r10t33r/zigeth) - Zig package to interact with Ethereum (inspired from alloy-rs).
 *   [gballet/zevem (⭐1)](https://github.com/gballet/zevem/) - Ethereum Virtual Machine written in Zig.
-*   [cryptuon/zig-evm (⭐7)](https://github.com/cryptuon/zig-evm) - A high-performance, embeddable EVM with wave-based parallel transaction execution, work-stealing thread pool, 96+ opcodes, and precompiles (blake2f, BN254, ripemd160). Targets L2/Rollup execution with C/Python/Rust/JS FFI bindings.
+*   [cryptuon/zig-evm (⭐7)](https://github.com/cryptuon/zig-evm) - Research prototype of an embeddable EVM, with a single-threaded Block-STM reference executor, experimental parallel schedulers, and a C ABI with Python and Rust bindings. AI-assisted.
 *   [blockblaz/ssz.zig (⭐34)](https://github.com/blockblaz/ssz.zig) - A Zig implementation of the [SSZ serialization protocol (⭐4k)](https://github.com/ethereum/eth2.0-specs/blob/dev/ssz/simple-serialize.md).
 *   [blockblaz/zeam (⭐98)](https://github.com/blockblaz/zeam) - A [Beam Chain (⭐98)](https://github.com/blockblaz/zeam/blob/main/resources/beam.md) written in Zig.
 *   [blockblaz/hash-zig (⭐11)](https://github.com/blockblaz/hash-zig) - A pure Zig implementation of hash based signatures inspired from the rust implementation.
@@ -659,7 +660,7 @@ A collaborative list of awesome Zig libraries and resources.
 *   [h0rv/openai.zig (⭐2)](https://github.com/h0rv/openai.zig) - Generated SDK for the OpenAI API. AI-assisted.
 *   [h0rv/anthropic.zig (⭐0)](https://github.com/h0rv/anthropic.zig) - Generated SDK for the Anthropic API. AI-assisted.
 *   [h0rv/openresponses.zig (⭐0)](https://github.com/h0rv/openresponses.zig) - Generated SDK for the Open Responses API specification. AI-assisted.
-*   [efesozen/codebale (⭐0)](https://github.com/efesozen/codebale) - Pack a codebase into one prompt-ready file for LLMs, following nested `.gitignore` rules, redacting well-known API key formats and fitting a calibrated token budget. Single binary, no dependencies. AI-generated.
+*   [efesozen/codebale (⭐1)](https://github.com/efesozen/codebale) - Pack a codebase into one prompt-ready file for LLMs, following nested `.gitignore` rules, redacting well-known API key formats and fitting a calibrated token budget. Single binary, no dependencies. AI-generated.
 *   [syuchua/zpi (⭐13)](https://github.com/syuchua/zpi) - Native Zig 0.17 terminal coding agent with default OS sandboxing (Seatbelt/Landlock), pure-Zig BM25 Context Mode, Code Mode, and zero-Node pure-Zig plugins. MIT. AI-assisted.
 *   [chy3xyz/zaif (⭐0)](https://github.com/chy3xyz/zaif) - A terminal-native personal AI agent: one static Zig binary, persistent persona and memory, an MCP bridge, hooks, and an optional sandbox. AI-assisted.
 
@@ -888,5 +889,5 @@ Existing C/C++ projects that have replaced their original build systems with Zig
 
 The [Zig Progress Protocol](https://andrewkelley.me/post/zig-new-cli-progress-bar-explained.html#the-zig-progress-protocol-specification) lets a worker send progress updates to a supervisor through a pipe. Updates describe tasks and subtasks with completed and total item counts. The protocol has potential for wide adoption across languages and ecosystems, but remains little used outside Zig tooling. Use it in your projects to help make it a de facto standard for command-line progress reporting.
 
-*   [zpg (⭐7)](https://github.com/asciimoth/zpg) - CLI supervisor that runs commands and displays their progress tree in the terminal. AI-assisted.
+*   [zpg (⭐9)](https://github.com/asciimoth/zpg) - CLI supervisor that runs commands and displays their progress tree in the terminal. AI-assisted.
 

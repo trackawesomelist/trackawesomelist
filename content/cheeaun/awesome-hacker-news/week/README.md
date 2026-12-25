@@ -6,6 +6,12 @@ Awesome Hacker News: a collection of awesome Hacker News apps, libraries, resour
 
 [ [Daily](/content/cheeaun/awesome-hacker-news/README.md) / Weekly / [Overview](/content/cheeaun/awesome-hacker-news/readme/README.md) ]
 
+## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
+
+### Web
+
+*   [Made the Front](https://madethefront.com) - Tracks Hacker News front page rankings and gives each story a badge for its best placement.
+
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
 ### Command Line / Nevix
@@ -304,7 +310,7 @@ Awesome Hacker News: a collection of awesome Hacker News apps, libraries, resour
 
 ### Android / Nevix
 
-*   [Hacki for Hacker News (⭐1.6k)](https://github.com/Livinglist/Hacki)
+*   [Hacki for Hacker News (⭐1.7k)](https://github.com/Livinglist/Hacki)
 
 ## [Jan 10 - Jan 16, 2022](/content/2022/2/README.md)
 
