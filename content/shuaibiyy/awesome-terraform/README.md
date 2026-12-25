@@ -6,6 +6,118 @@ Curated list of resources on HashiCorp's Terraform and OpenTofu
 
 [ Daily / [Weekly](/content/shuaibiyy/awesome-terraform/week/README.md) / [Overview](/content/shuaibiyy/awesome-terraform/readme/README.md) ]
 
+## [Dec 25, 2026](/content/2026/12/25/README.md)
+
+### Learning and Studying
+
+*   [BytePatterns: Terraform Associate (004) practice exam](https://bytepatterns.com/certifications/terraform-associate) - Free timed 57-question practice exam for the HashiCorp Terraform Associate (004) exam, no signup, with every answer option explained. Further exams are paid. :heavy\_dollar\_sign:
+*   [IT Playbook: Terraform on AWS](https://itplaybook.org/courses/terraform-aws-deep-dive/index.html) - Text course in 13 chapters with audio narration covering state, modules, providers, testing, CI and production operations, with AWS as the example provider. A [Google Cloud edition](https://itplaybook.org/courses/terraform-gcp-deep-dive/index.html) covers the same ground on GCP. Chapter 1 of each is free without an account. :heavy\_dollar\_sign:
+
+### Tutorials and Blog Posts / Beginner Guides
+
+*   [Terraform Security Guide](https://www.sysdig.com/blog/terraform-security-best-practices) - Blog post describing security best practices when working with Terraform
+
+### Tutorials and Blog Posts / How-To
+
+*   [Terraform for Indie Hackers: Just Enough Infrastructure as Code](https://hboon.com/terraform-for-indie-hackers-just-enough-infrastructure-as-code/) - Four-file setup for one Hetzner Cloud server with cloud-init, a cloud firewall and Cloudflare DNS records, with Kamal handling app deploys.
+*   [Terraform moved blocks: refactor into a module and switch count to for\_each without a destroy](https://runbook-lab.pages.dev/posts/terraform-moved-block-module-count-to-for-each/) - Plan output with and without moved blocks, run on Terraform 1.17.2 with the local provider.
+
+### Tutorials and Blog Posts / Multi-Environment Configuration
+
+*   [Terraform, VPC, and why you want a tfstate file per env](https://charity.wtf/p/terraform-vpc-and-why-you-want-a-tfstate-file-per-env) - Some gotchas surrounding using Terraform in large projects with multiple environments and how to avoid them.
+
+### Tutorials and Blog Posts / Miscellaneous
+
+*   [Two Weeks with Terraform](https://charity.wtf/p/two-weeks-with-terraform) - Some hard-earned experience from using Terraform in the wild, and some operational wisdom.
+
+### Community Modules / Miscellaneous
+
+*   [azure-integration-platform (⭐9)](https://github.com/rozekszymon/azure-integration-platform) - Layered azurerm modules for Azure integration platforms (Service Bus, Function Apps, Key Vault, API Management, Logic Apps), with mocked `terraform test` examples and OIDC pipelines for GitHub Actions and Azure DevOps.
+*   [terraform-azurerm-firewall-forced-tunneling (⭐0)](https://github.com/dwoitzik/terraform-azurerm-firewall-forced-tunneling) - Azure Firewall with forced tunneling, KMS and Entra ID bypass routes, IP Groups and baseline FQDN policies, structured to avoid the route table / firewall dependency cycle.
+*   [terraform-azurerm-hub-spoke (⭐0)](https://github.com/dwoitzik/terraform-azurerm-hub-spoke) - Azure hub and spoke network with NSGs, centralized Private DNS zones linked to every VNet, and lifecycle handling for DeployIfNotExists policy changes.
+
+### Managed Registries / Miscellaneous
+
+*   [Depot Packages](https://depot.dev/docs/packages/terraform) - Managed private registry for Terraform and OpenTofu modules and providers, with caching for public provider downloads. :heavy\_dollar\_sign:
+
+### Providers / Vendor supported providers
+
+*   [terraform-provider-autotouch (⭐0)](https://github.com/Autotouch-AI/terraform-provider-autotouch) - Provider for [Autotouch AI](https://www.autotouch.ai) to manage B2B leads, companies, and API authentication checks.
+*   [terraform-provider-ffxf (⭐0)](https://github.com/ffxfnet/terraform-provider-ffxf) - Provider for [FFxF](https://ffxf.net): VMs, private networks, firewalls and load balancers in Montréal, Canada. Terraform + OpenTofu.
+*   [terraform-provider-levelrail (⭐2)](https://github.com/glincker/terraform-provider-levelrail) - Terraform and OpenTofu provider for Levelrail, a self-hosted deployment platform.
+*   [terraform-provider-linode (⭐219)](https://github.com/linode/terraform-provider-linode) - Provider for Linode.
+*   [terraform-provider-noderings (⭐0)](https://github.com/noderings/terraform-provider-noderings) - Provider for the [NodeRings](https://noderings.com) infrastructure marketplace.
+*   [terraform-provider-odinex (⭐0)](https://github.com/odinex-cloud/terraform-provider-odinex) - Provider for [Odinex Cloud](https://odinex.cloud) servers, volumes, networks, firewalls and load balancers. :heavy\_dollar\_sign:
+*   [terraform-provider-phase (⭐5)](https://github.com/phasehq/terraform-provider-phase) - Provider for [Phase](https://phase.dev/), an open-source secrets manager.
+*   [terraform-provider-probectl (⭐0)](https://github.com/ctlplne/probectl/tree/main/cmd/terraform-provider-probectl) - Manage synthetic tests and SNMP trap alert routes in [probectl (⭐0)](https://github.com/ctlplne/probectl/blob/main/deploy/terraform/README.md#native-probectl-provider).
+*   [terraform-provider-runcrate (⭐0)](https://github.com/runcrateai/terraform-provider-runcrate) - Provider for [Runcrate](https://www.runcrate.ai/): manage on-demand GPU instances, SSH keys, firewall rules, storage volumes, and managed HTTPS links on Terraform and OpenTofu.
+*   [terraform-provider-statusdrift (⭐0)](https://github.com/apptlysoft/terraform-provider-statusdrift) - Provider for [StatusDrift](https://statusdrift.com) uptime monitoring: monitors, incidents, status pages and on-call schedules.
+*   [terraform-provider-systeam (⭐0)](https://github.com/systeampl/terraform-provider-systeam) - Provider for [SysChecks](https://syschecks.com) uptime monitoring: checks, on-call schedules, escalation policies and status pages as code. Works with Terraform and OpenTofu. :heavy\_dollar\_sign:
+*   [terraform-provider-trstctl (⭐25)](https://github.com/ctlplne/trstctl/tree/main/clients/terraform) - Manage certificate profiles and application secrets in [trstctl (⭐25)](https://github.com/ctlplne/trstctl/blob/main/docs/terraform-provider.md).
+*   [terraform-provider-twelvehappy (⭐0)](https://github.com/12happyhq/terraform-provider-twelvehappy) - Provider for [12happy](https://www.12hpy.com) uptime monitoring: monitors, alert channels, status pages and maintenance windows as code.
+*   [terraform-provider-underpass (⭐0)](https://github.com/GetUnderpass/terraform-provider-underpass) - Provider for the [Underpass](https://getunderpass.com/) mesh VPN: auth keys, access rules, settings, DNS and machines.
+
+### Providers / Community providers
+
+*   [terraform-provider-s3-orchestrator (⭐95)](https://github.com/afreidah/s3-orchestrator/tree/main/terraform/terraform-provider-s3-orchestrator) - Terraform provider for s3-orchestrator, managing virtual buckets and their compression and encryption, users, credentials and grants on a deployment that orchestrates data across S3-compatible providers.
+*   [terraform-provider-nemo (⭐1)](https://github.com/sntns/terraform-provider-nemo) - Deploys applications made of containers on Docker hosts, with Compose or Swarm, as versioned bundles built from compose files. Terraform + OpenTofu.
+*   [terraform-provider-netcup (⭐4)](https://github.com/hornc-greedy/terraform-provider-netcup) - Terraform provider for netcup: DNS on CCP and CloudDNS, and existing servers via the SCP REST API.
+*   [terraform-provider-swarm (⭐2)](https://github.com/sntns/terraform-provider-swarm) - Inits or adopts a Docker Swarm cluster and keeps its nodes' roles, labels and availability. Terraform + OpenTofu.
+
+### Testing / Community providers
+
+*   [cloudemu (⭐259)](https://github.com/stackshy/cloudemu) - Local emulator for AWS, Azure, GCP, OCI and Kubernetes APIs; point the Terraform providers at it to plan and apply without a cloud account.
+*   [HomeCloud (⭐11)](https://github.com/solinode/homecloud) - Self-hosted, AWS-compatible cloud in a single binary. Point the `hashicorp/aws` provider at it to apply, test and destroy AWS configurations against local containers and VMs.
+
+### Tools / Community providers
+
+*   [applygate (⭐9)](https://github.com/Flurit/applygate) - Hook for AI coding agents (Claude Code, Codex) that blocks or asks before Terraform and cloud commands run, and a plan check that judges saved plans in CI for destroyed databases, lost protection and IAM wildcards. Also available as a [GitHub Action (⭐9)](https://github.com/Flurit/applygate/blob/main/docs/ci.md). Pre-1.0, and not a sandbox.
+*   [balcony](https://balcony.og-y.com/) - CLI tool for easy AWS API reads. Also generates Terraform import-blocks, and actual Terraform Resource code.
+*   [c3x (⭐38)](https://github.com/c3xdev/c3x) - Open source cost estimation for Terraform, OpenTofu, Terragrunt and CloudFormation, in the CLI and as a pull request comment. No account or API key; works offline.
+*   [cloud-drift-report (⭐5)](https://github.com/orchesterra/cloud-drift-report) - Read-only CLI that compares a live AWS account with Terraform/OpenTofu state or CloudFormation stacks, ranks drift by risk, lists resources no IaC manages with generated `import` blocks, and flags idle resources. Outputs Markdown, HTML, JSON and SARIF; also runs as a GitHub Action.
+*   [CloudForge Terraform Validator](https://cloud4ge.com/tools/terraform-validator) - Browser-based HCL syntax and static checks with SARIF export, without initializing providers.
+*   [Compass (⭐0)](https://github.com/beamreach-ai/compass) - Maps an AWS account to the Terraform state and module that manages each resource, and opens pull requests with generated configuration and import blocks for unmanaged or drifted resources. [Install guide](https://beamreach.ai/compass/install.html).
+*   [Hozo (⭐0)](https://github.com/unz47/hozo) - Browser-based AWS diagram editor that writes Terraform (awscc and aws providers), CloudFormation and CDK from the diagram. Generated code is checked with `terraform validate` in CI.
+*   [InfraForge Terraform plan check](https://infraforge.agency/tools/terraform-plan-check/) - Free browser-based check of a terraform plan or its JSON that lists the changes to read before applying: data-holding resources replaced or destroyed, resources destroyed because they left the code, and access opened to the internet.
+*   [Infraglass (⭐0)](https://github.com/ityashag/infraglass) - Reads a Terraform plan and ranks the changes to review: stateful resources replaced or deleted, failed checks, drift, broad IAM statements and the blast radius of each change. Local, read-only, with a CI gate and GitHub Action.
+*   [Ironlined AWS egress analyzer (⭐0)](https://github.com/Ironlined/aws-readiness-tools/blob/main/guides/egress-plan.md) - Checks Terraform plan JSON locally for broad outbound rules, gateway endpoints and potential NAT processing savings.
+*   [kadet-hub](https://kadet-hub.org) - Catalog of Kapitan generators, including Terraform generators for AWS, AzureRM, Google Cloud and Open Telekom Cloud, published as OCI artifacts with SBOMs.
+*   [Loom (⭐342)](https://github.com/ClickHouse/loom) - Self-hosted memory and code index for coding agents. Resolves Terraform and Terragrunt references and local module sources, among other languages.
+*   [oxid (⭐80)](https://github.com/ops0-ai/oxid) - Pre-1.0 open-source engine written in Rust that runs Terraform and OpenTofu configurations with the same providers, without the terraform binary. State is kept in SQLite or PostgreSQL with a lock per resource, and state and run history can be queried with read-only SQL.
+*   [provlift (⭐2)](https://github.com/provlift/provlift) - Upgrade provider version constraints across every module in a repository, respecting ceilings declared by shared modules, and regenerate lock files for each target platform. Supports OpenTofu.
+*   [rds-pg14-audit (⭐0)](https://github.com/stephanet88/rds-pg14-audit) - Scans Terraform, CDK, and CloudFormation for AWS RDS PostgreSQL 11 to 14 instances and estimates their Extended Support surcharges.
+*   [Terradart (⭐54)](https://github.com/nozomi-koborinai/terradart) - Define infrastructure in Dart, synthesize standard Terraform JSON, and plan or apply with OpenTofu or Terraform.
+*   [Terraform Plan Viewer](https://freetools.nife.io/terraform-plan-viewer/) - Browser-based viewer for Terraform plan and state JSON that processes files locally.
+*   [terraform-ui (⭐6)](https://github.com/lmarqs/terraform-ui) - Terminal UI for reviewing Terraform and OpenTofu plans as a tree, with risk levels and targeted apply.
+*   [terragrunt-atlantis-config (⭐6)](https://github.com/dbccompany/terragrunt-atlantis-config) - Generate Atlantis config for Terragrunt projects.
+*   [VPC Subnet Planner](https://jhooq.com/tools/vpc-subnet-planner/) - Browser-based planner that lays out VPC subnets per availability zone, checks the CIDR against ranges already in use, and exports the AWS plan as Terraform that derives each subnet with `cidrsubnet()`.
+
+### Tools / CI
+
+*   [neptune (⭐6)](https://github.com/devopsfactory-io/neptune) - Runs Terraform and OpenTofu plan and apply on pull requests in GitHub Actions, with stack locks in GCS or S3.
+*   [terragrunt-plan-summary (⭐1)](https://github.com/leohori/terragrunt-plan-summary) - GitHub Action that summarizes a `terragrunt run --all plan` in one pull request comment from the JSON plans: per-unit changes, the reason for each replacement or destroy, security-sensitive AWS changes, protected resources and units whose plan failed. Also on the [GitHub Marketplace](https://github.com/marketplace/actions/terragrunt-plan-summary).
+
+### Tools / VS Code Extensions
+
+*   [TerraformGuard (⭐0)](https://github.com/loaitayem/terraformguard-hcl-audit) - VS Code extension that flags risky Terraform and cloud IAM settings offline as you edit.
+
+### Boilerplates / VS Code Extensions
+
+*   [Cloud Reference Architectures (⭐1)](https://github.com/antoniopaya22/cloud-reference-architectures) - The same architecture problems solved on AWS, Azure, Google Cloud and on-premises. Ten of the 32 cases include Terraform for the three clouds, tested offline with `terraform test` and mock providers.
+
+### Self-hosted Terraform Platforms / VS Code Extensions
+
+*   [OpenTaco (⭐5.1k)](https://github.com/diggerhq/digger) (formerly Digger) - Open Source Alternative to Terraform Cloud - Run Terraform plan & apply jobs in your CI.
+*   [Stack Lifecycle Deployment (⭐259)](https://github.com/D10S0VSkY-OSS/Stack-Lifecycle-Deployment) - Open source, self-hosted portal to plan, approve, deploy, detect drift and destroy Terraform, OpenTofu, Pulumi, CloudFormation, CDK, Ansible, Helm and Kustomize stacks, with workflows, schedules, cost estimates and an MCP server.
+*   [Stategraph Orchestration](https://stategraph.com/product/orchestration) (formerly Terrateam) - Plans, approves and applies Terraform and OpenTofu changes from pull requests, on your own GitHub Actions or GitLab CI runners. [Open source (⭐1.4k)](https://github.com/stategraph/stategraph).
+*   [Nojam](https://nojam.io) - Self-hosted orchestrator that plans and applies Terraform and OpenTofu changes to HashiCorp Vault and OpenBao from pull requests. Applies only the approved plan, with a short-lived Vault credential for each job, holds destructive Vault changes for a person, and keeps a hash-chained audit log. Closed source; free Community edition. :heavy\_dollar\_sign:
+*   [Stackorder (⭐2)](https://github.com/stackorder/stackorder) - Open-source Terraform and OpenTofu orchestrator on GitHub Actions that plans affected stacks on pull requests and applies them in dependency waves without storing state or cloud credentials on the server.
+
+### Managed Terraform Platforms :heavy_dollar_sign: / VS Code Extensions
+
+*   [Stategraph Infrastructure as a Database](https://stategraph.com/product/infrastructure-as-a-database) - Keeps Terraform and OpenTofu state in PostgreSQL as a graph instead of a file, so that teams can run plans and applies in parallel and query the state. :heavy\_dollar\_sign:
+*   [ops0](https://ops0.com/) - Cloud operations platform that discovers existing AWS, Azure, Google Cloud and Kubernetes resources, generates Terraform or OpenTofu code for unmanaged ones, detects drift, and runs plans through policy checks and approvals. :heavy\_dollar\_sign:
+
 ## [Dec 24, 2026](/content/2026/12/24/README.md)
 
 ### Managed Terraform Platforms :heavy_dollar_sign: / VS Code Extensions
@@ -214,13 +326,12 @@ Curated list of resources on HashiCorp's Terraform and OpenTofu
 
 ### Learning and Studying
 
-*   [Terraform Academy](https://www.terraformacademy.app) - Interactive Terraform / IaC learning platform with hands-on labs, certification prep (HashiCorp, AWS, GCP, Azure, Docker, Kubernetes, GitOps), AI coaching, and progress tracking. See also the [SRE Pro Tips blog](https://www.terraformacademy.app/protips/?cat=sre-pro-tips) and the mobile/PWA apps below.
+*   [Terraform Academy](https://www.terraformacademy.app) - Interactive Terraform / IaC learning platform with hands-on labs, certification prep (HashiCorp, AWS, GCP, Azure, Docker, Kubernetes, GitOps), AI coaching, and progress tracking. See also the [SRE Pro Tips blog](https://www.terraformacademy.app/protips/?cat=sre-pro-tips) and the mobile apps below. It also installs as a web app that works offline.
 
 ### Apps
 
 *   [Terraform Academy — iOS](https://apps.apple.com/us/app/terraform-academy/id6745738634) - Native iOS app for the Terraform Academy interactive learning platform. Hands-on labs, certification prep (HashiCorp, AWS, GCP, Azure, Docker, Kubernetes, GitOps), AI coaching, and progress sync across devices.
 *   [Terraform Academy — Android](https://play.google.com/store/apps/details?id=com.terraformacade1.app) - Native Android app for the Terraform Academy learning platform with the same labs, cert prep, and AI coaching as the iOS and web versions.
-*   [Terraform Academy — PWA / Web App](https://www.terraformacademy.app/) - Installable Progressive Web App version of Terraform Academy. Works offline, installs to home screen on any platform, and syncs progress with the mobile apps.
 
 ### Tutorials and Blog Posts / Beginner Guides
 
@@ -359,12 +470,6 @@ Curated list of resources on HashiCorp's Terraform and OpenTofu
 
 *   [terravision (⭐1.7k)](https://github.com/patrickchugh/terravision) - Generates professional cloud architecture diagrams from Terraform code using official AWS/Azure/GCP icons and design standards. Runs 100% client-side with CI/CD integration.
 
-## [Mar 27, 2026](/content/2026/03/27/README.md)
-
-### Managed Terraform Platforms :heavy_dollar_sign: / VS Code Extensions
-
-*   [Stategraph](https://stategraph.com) - Terraform and OpenTofu without the state file bottleneck. Replace the flat state file with a real database. Teams plan in parallel, state is queryable via SQL, and plans run in seconds instead of minutes. :heavy\_dollar\_sign:
-
 ## [Mar 18, 2026](/content/2026/03/18/README.md)
 
 ### Tools / Community providers
@@ -473,7 +578,7 @@ Curated list of resources on HashiCorp's Terraform and OpenTofu
 
 ### Tutorials and Blog Posts / Miscellaneous
 
-*   [The Segment AWS Stack](https://web.archive.org/web/20250322120753/https://segment.com/blog/the-segment-aws-stack/) - Shows the behind the scenes of the infrastructure powered by Terraform that solved [The Million Dollar Engineering Problem](https://segment.com/blog/the-million-dollar-eng-problem/) at [Segment](https://segment.com/).
+*   [The Segment AWS Stack](https://web.archive.org/web/20250322120753/https://segment.com/blog/the-segment-aws-stack/) - Shows the behind the scenes of the infrastructure powered by Terraform that solved [The Million Dollar Engineering Problem](https://web.archive.org/web/20221207170844/https://segment.com/blog/the-million-dollar-eng-problem/) at [Segment](https://segment.com/).
 
 ## [Mar 11, 2025](/content/2025/03/11/README.md)
 
@@ -679,15 +784,15 @@ Curated list of resources on HashiCorp's Terraform and OpenTofu
 ### Tools / Community providers
 
 *   [layerform (⭐1.2k)](https://github.com/briefercloud/layerform) - Layerform helps engineers create reusable environment stacks using plain .tf files. Ideal for multiple "staging" environments. :skull:
-*   [terraform-bundle (⭐50k)](https://github.com/hashicorp/terraform/tree/main/tools/terraform-bundle) - Easily builds bundles containing a Terraform binary as well as provider binaries. Useful for CI and air-gapped Terraform Enterprise.
+*   [terraform-bundle (⭐50k)](https://github.com/hashicorp/terraform/tree/main/tools/terraform-bundle) - Easily builds bundles containing a Terraform binary as well as provider binaries. Useful for CI and air-gapped Terraform Enterprise. :skull:
 *   [terraform-operator (⭐378)](https://github.com/GalleyBytes/terraform-operator) - A Kubernetes CRD to handle Terraform operations.
 *   [terraform.py (⭐451)](https://github.com/mantl/terraform.py) - Ansible dynamic inventory script for parsing Terraform state files. :skull:
 *   [terrahub (⭐225)](https://github.com/tfxor/terrahub) - TerraHub is terraform automation and orchestration tool. Seamlessly integrated into console.terrahub.io, enterprise friendly GUI to show realtime terraform executions, as well as auditing and reporting capabilities for historical terraform runs. :heavy\_dollar\_sign:
 *   [terramate (⭐3.7k)](https://github.com/terramate-io/terramate) - Tool for managing multiple Terraform stacks that comes with support for change detection and code generation
-*   [terrascan (⭐5.2k)](https://github.com/tenable/terrascan) - Collection of security and best practice test for static code analysis of terraform templates
+*   [terrascan (⭐5.2k)](https://github.com/tenable/terrascan) - Collection of security and best practice test for static code analysis of terraform templates :skull:
 *   [tfautomv (⭐898)](https://github.com/busser/tfautomv) - Generate Terraform `moved` blocks automatically for painless refactoring
 *   [tfmask (⭐202)](https://github.com/cloudposse-archives/tfmask) - Terraform utility to mask select output from `terraform plan` and `terraform apply` :skull:
-*   [tgf (⭐107)](https://github.com/coveooss/tgf) - Terragrunt frontend for executing Terragrunt/Terraform through Docker.
+*   [tgf (⭐107)](https://github.com/coveooss/tgf) - Terragrunt frontend for executing Terragrunt/Terraform through Docker. :skull:
 
 ### Managed Terraform Platforms :heavy_dollar_sign: / VS Code Extensions
 
@@ -720,12 +825,6 @@ Curated list of resources on HashiCorp's Terraform and OpenTofu
 
 *   [Terraform for Ops e-book](https://www.terraformforops.com)
 
-## [Dec 10, 2023](/content/2023/12/10/README.md)
-
-### Self-hosted Terraform Platforms / VS Code Extensions
-
-*   [Stack-Lifecycle-Deployment (⭐259)](https://github.com/D10S0VSkY-OSS/Stack-Lifecycle-Deployment) - OpenSource solution that defines and manages the complete lifecycle of resources used and provisioned into a cloud.
-
 ## [Dec 07, 2023](/content/2023/12/07/README.md)
 
 ### Providers / Vendor supported providers
@@ -753,7 +852,6 @@ Curated list of resources on HashiCorp's Terraform and OpenTofu
 
 ### Tools / Community providers
 
-*   [balcony](https://oguzhan-yilmaz.github.io/balcony/) - CLI tool for easy AWS API reads. Also generates Terraform import-blocks, and actual Terraform Resource code.
 *   [cfnctl (⭐135)](https://github.com/rogerwelin/cfnctl) - Cfnctl brings the Terraform cli experience to AWS Cloudformation.
 *   [coretech/terrafile (⭐137)](https://github.com/coretech/terrafile) - Systematically manage external modules from Github for use in Terraform (written in Go). :skull:
 *   [dxw/terrafile (⭐2)](https://github.com/dxw/terrafile) - Systematically manage external modules from Github for use in Terraform (written in Ruby).
@@ -807,10 +905,6 @@ Curated list of resources on HashiCorp's Terraform and OpenTofu
 
 ## [Jul 21, 2023](/content/2023/07/21/README.md)
 
-### Tools / Community providers
-
-*   [terragrunt-atlantis-config (⭐750)](https://github.com/transcend-io/terragrunt-atlantis-config) - Generate Atlantis config for Terragrunt projects.
-
 ### Self-hosted Terraform Platforms / VS Code Extensions
 
 *   [cloud-concierge (⭐248)](https://github.com/dragondrop-cloud/cloud-concierge) - Open Source, codify unmanaged resources as Terraform, detect drift, and cloud cost and security analysis, delivered as a Pull Request.
@@ -850,7 +944,7 @@ Curated list of resources on HashiCorp's Terraform and OpenTofu
 
 ### Tools / Community providers
 
-*   [tf-profile (⭐162)](https://github.com/datarootsio/tf-profile/) - Profiler for Terraform runs. Generate global stats, resource-level stats or visualizations.
+*   [tf-profile (⭐162)](https://github.com/datarootsio/tf-profile/) - Profiler for Terraform runs. Generate global stats, resource-level stats or visualizations. :skull:
 
 ## [May 21, 2023](/content/2023/05/21/README.md)
 
@@ -882,12 +976,6 @@ Curated list of resources on HashiCorp's Terraform and OpenTofu
 
 *   [tftarget (⭐275)](https://github.com/future-architect/tftarget) - CLI Tool to do `terraform xxx -target={...}` interactively.
 
-## [Mar 22, 2023](/content/2023/03/22/README.md)
-
-### Tutorials and Blog Posts / Beginner Guides
-
-*   [Terraform Security Guide](https://sysdig.com/blog/terraform-security-best-practices/) - Blog post describing security best practices when working with Terraform
-
 ## [Mar 11, 2023](/content/2023/03/11/README.md)
 
 ### Providers / Vendor supported providers
@@ -903,23 +991,11 @@ Curated list of resources on HashiCorp's Terraform and OpenTofu
 
 *   [aztfexport (⭐1.9k)](https://github.com/Azure/aztfexport) - A tool to bring existing Azure resources under Terraform's management.
 
-## [Mar 09, 2023](/content/2023/03/09/README.md)
-
-### Self-hosted Terraform Platforms / VS Code Extensions
-
-*   [Digger](https://digger.dev) - Open Source Alternative to Terraform Cloud - Run Terraform plan & apply jobs in your CI.
-
 ## [Feb 17, 2023](/content/2023/02/17/README.md)
 
 ### Self-Hosted Registries / Miscellaneous
 
 *   [tapir (⭐239)](https://github.com/PacoVK/tapir) - Private Terraform Registry.
-
-## [Jan 08, 2023](/content/2023/01/08/README.md)
-
-### Self-hosted Terraform Platforms / VS Code Extensions
-
-*   [Terrateam](https://terrateam.io) - Open-source alternative to Terraform Cloud/Enterprise, GitOps-first with native GitHub integration and designed for scale, security, and reliability.
 
 ## [Dec 13, 2022](/content/2022/12/13/README.md)
 
@@ -1024,8 +1100,6 @@ Curated list of resources on HashiCorp's Terraform and OpenTofu
 ### Community
 
 *   [Terraform Twitter Community](https://twitter.com/i/communities/1501688565884928007) <!-- markdown-link-check-disable-line -->
-*   Language-specific communities:
-    *   [Telegram (Ukrainian speak community)](https://t.me/terraform_ukraine)
 
 ### Tutorials and Blog Posts / Writing Custom Providers
 
@@ -1067,7 +1141,6 @@ Curated list of resources on HashiCorp's Terraform and OpenTofu
 *   [terraform-provider-hcloud (⭐754)](https://github.com/hetznercloud/terraform-provider-hcloud) - Provider for Hetzner Cloud.
 *   [terraform-provider-heroku (⭐101)](https://github.com/heroku/terraform-provider-heroku) - Provider for Heroku.
 *   [terraform-provider-ibm (⭐360)](https://github.com/IBM-Cloud/terraform-provider-ibm) - Provider for IBM Cloud.
-*   [terraform-provider-linode (⭐70)](https://github.com/btobolaski/terraform-provider-linode) - Provider for Linode.
 *   [terraform-provider-spinnaker (⭐141)](https://github.com/armory-io/terraform-provider-spinnaker) - Provider for [Spinnaker](https://spinnaker.io/).
 *   [terraform-provider-spotinst (⭐65)](https://github.com/spotinst/terraform-provider-spotinst) - Provider for spotinst.
 
@@ -1236,13 +1309,13 @@ Curated list of resources on HashiCorp's Terraform and OpenTofu
 
 ### Tools / Community providers
 
-*   [tfmigrator (⭐34)](https://github.com/tfmigrator/cli) - Go library and CLI to migrate Terraform Configuration and State
+*   [tfmigrator (⭐34)](https://github.com/tfmigrator/cli) - Go library and CLI to migrate Terraform Configuration and State :skull:
 
 ## [Sep 08, 2021](/content/2021/09/08/README.md)
 
 ### Tools / Community providers
 
-*   [Shisho (⭐383)](https://github.com/flatt-security/shisho) - Lightweight static analyzer for Terraform.
+*   [Shisho (⭐383)](https://github.com/flatt-security/shisho) - Lightweight static analyzer for Terraform. :skull:
 
 ## [Aug 16, 2021](/content/2021/08/16/README.md)
 
@@ -1282,7 +1355,7 @@ Curated list of resources on HashiCorp's Terraform and OpenTofu
 
 ### Tools / Community providers
 
-*   [terraform-cdk (⭐5k)](https://github.com/hashicorp/terraform-cdk) - CDK (Cloud Development Kit) for Terraform allows developers to use familiar programming languages to define cloud infrastructure and provision it through HashiCorp Terraform.
+*   [terraform-cdk (⭐5k)](https://github.com/hashicorp/terraform-cdk) - CDK (Cloud Development Kit) for Terraform allows developers to use familiar programming languages to define cloud infrastructure and provision it through HashiCorp Terraform. :skull:
 
 ### Videos / VS Code Extensions
 
@@ -1347,7 +1420,7 @@ Curated list of resources on HashiCorp's Terraform and OpenTofu
 
 *   [astro (⭐436)](https://github.com/uber/astro/) - Astro is a tool for managing multiple Terraform executions as a single command. :ghost:
 *   [blast radius (⭐2.2k)](https://github.com/28mm/blast-radius) - Interactive visualizations of Terraform dependency graphs. :skull:
-*   [json2hcl (⭐518)](https://github.com/kvz/json2hcl) - Convert JSON to HCL and vice versa. :ghost:
+*   [json2hcl (⭐518)](https://github.com/kvz/json2hcl) - Convert JSON to HCL and vice versa. :ghost: :skull:
 *   [para (⭐57)](https://github.com/paraterraform/para) - The missing 3rd-party plugin manager and a "Swiss army knife" for Terraform/Terragrunt - just 1 tool to facilitate all workflows. :skull:
 *   [scenery (⭐360)](https://github.com/dmlittle/scenery) - Another Terraform plan output prettifier. :ghost: :skull:
 *   [terraform-plan-parser (⭐155)](https://github.com/lifeomic/terraform-plan-parser) - Command line utility and JavaScript API for parsing stdout from `terraform plan` and converting it to JSON. :ghost:
@@ -1380,7 +1453,7 @@ Curated list of resources on HashiCorp's Terraform and OpenTofu
 ### Books
 
 *   [Terraform Best Practices](https://www.terraform-best-practices.com/) - [open-source ebook (⭐2.6k)](https://github.com/antonbabenko/terraform-best-practices)
-*   [The Terraform Book](https://terraformbook.com/)
+*   [The Terraform Book](https://terraformbook.com/) :skull:
 
 ### Community Modules / Miscellaneous
 
@@ -1435,7 +1508,6 @@ Curated list of resources on HashiCorp's Terraform and OpenTofu
 
 ### Tutorials and Blog Posts / Multi-Environment Configuration
 
-*   [Terraform, VPC, and why you want a tfstate file per env](https://charity.wtf/2016/03/30/terraform-vpc-and-why-you-want-a-tfstate-file-per-env/) - Some gotchas surrounding using Terraform in large projects with multiple environments and how to avoid them.
 *   [Using Pipelines to Manage Environments with Infrastructure as Code](https://medium.com/@kief/https-medium-com-kief-using-pipelines-to-manage-environments-with-infrastructure-as-code-b37285a1cbf5) - Explains different approaches for building a pipeline to handle infrastructure changes moving from one environment to the next.
 
 ### Tutorials and Blog Posts / Azure
@@ -1446,7 +1518,6 @@ Curated list of resources on HashiCorp's Terraform and OpenTofu
 ### Tutorials and Blog Posts / Miscellaneous
 
 *   [Top 3 Terraform Testing Strategies for Ultra-Reliable Infrastructure-as-Code](https://www.contino.io/insights/top-3-terraform-testing-strategies-for-ultra-reliable-infrastructure-as-code)
-*   [Two Weeks with Terraform](https://charity.wtf/2016/02/23/two-weeks-with-terraform/) - Some hard-earned experience from using Terraform in the wild, and some operational wisdom.
 *   [Terraform: Beyond the Basics with AWS](https://aws.amazon.com/blogs/apn/terraform-beyond-the-basics-with-aws/) - Explanation of a demo using Terraform to provision a sample AWS architecture.
 *   [Terraform cost estimation (⭐730)](https://github.com/antonbabenko/terraform-cost-estimation) - Anonymized, free cost estimation from a Terraform plan (0.12+) or state file. Also available in the browser at [terraform-cost-estimation.com](https://terraform-cost-estimation.com).
 
@@ -1511,7 +1582,7 @@ Curated list of resources on HashiCorp's Terraform and OpenTofu
 *   [python-terrafile (⭐38)](https://github.com/claranet/python-terrafile) - Systematically manage external modules from Github for use in Terraform.
 *   [ruby-terraform (⭐112)](https://github.com/infrablocks/ruby_terraform) - Simple Ruby wrapper for invoking terraform commands.
 *   [scratchrelaxtv (⭐34)](https://github.com/YakDriver/scratchrelaxtv) - Simple Python tool to help with module development - extract vars from `main.tf` to generate `variables.tf` and make module usage stub from `variables.tf`.
-*   [tads-boilerplate (⭐779)](https://github.com/Thomvaill/tads-boilerplate) - The power of Ansible and Terraform + the simplicity of Docker Swarm = Infrastructure as Code and DevOps best practices.
+*   [tads-boilerplate (⭐779)](https://github.com/Thomvaill/tads-boilerplate) - The power of Ansible and Terraform + the simplicity of Docker Swarm = Infrastructure as Code and DevOps best practices. :skull:
 *   [tau (⭐73)](https://github.com/avinor/tau) - Tau is a thin wrapper on top of terraform to manage multiple deployments, dependencies, and secrets. :skull:
 *   [terraboard (⭐2k)](https://github.com/camptocamp/terraboard) - Web dashboard to inspect Terraform States.
 *   [terraboot (⭐38)](https://github.com/MastodonC/terraboot) - DSL to generate a terraform configuration and run it.
@@ -1524,7 +1595,7 @@ Curated list of resources on HashiCorp's Terraform and OpenTofu
 *   [tfscaffold (⭐280)](https://github.com/tfutils/tfscaffold) - Framework for controlling multi-environment multi-component terraform-managed AWS infrastructure.
 *   [tfschema (⭐315)](https://github.com/minamijoyo/tfschema) - Schema inspector for Terraform providers.
 *   [tfupdate (⭐659)](https://github.com/minamijoyo/tfupdate) - Update version constraints in your Terraform configurations.
-*   [tfwrapper (⭐8)](https://github.com/manheim/tfwrapper) - Rubygem providing rake tasks for running Hashicorp Terraform sanely.
+*   [tfwrapper (⭐8)](https://github.com/manheim/tfwrapper) - Rubygem providing rake tasks for running Hashicorp Terraform sanely. :skull:
 *   [xterrafile (⭐66)](https://github.com/devopsmakers/xterrafile) - Systematically manage external modules from the module registry, git, or local directories for use in Terraform (written in Go). :skull:
 
 ### Libraries / VS Code Extensions
@@ -1534,8 +1605,8 @@ Curated list of resources on HashiCorp's Terraform and OpenTofu
 
 ### Terraform Enterprise Tooling / VS Code Extensions
 
-*   [terraform-enterprise-cli (⭐12)](https://github.com/skierkowski/terraform-enterprise-cli) - Terraform Enterprise Command Line Interface.
-*   [terraform-enterprise-client (⭐8)](https://github.com/skierkowski/terraform-enterprise-client) - Terraform Enterprise API Ruby Client and Command Line tool.
+*   [terraform-enterprise-cli (⭐12)](https://github.com/skierkowski/terraform-enterprise-cli) - Terraform Enterprise Command Line Interface. :skull:
+*   [terraform-enterprise-client (⭐8)](https://github.com/skierkowski/terraform-enterprise-client) - Terraform Enterprise API Ruby Client and Command Line tool. :skull:
 
 ### Videos / VS Code Extensions
 

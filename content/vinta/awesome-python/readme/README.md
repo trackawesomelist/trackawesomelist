@@ -113,6 +113,7 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 **Python Language**
 
 *   [Implementations](#implementations)
+*   [C and C++ Bindings](#c-and-c-bindings)
 *   [Built-in Classes Enhancement](#built-in-classes-enhancement)
 *   [Functional Programming](#functional-programming)
 *   [Asynchronous Programming](#asynchronous-programming)
@@ -200,6 +201,7 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
     *   [faster-whisper (⭐28k)](https://github.com/SYSTRAN/faster-whisper) - A Whisper reimplementation on CTranslate2, up to 4 times faster than openai-whisper with less memory.
     *   [openai-whisper (⭐115k)](https://github.com/openai/whisper) - A general-purpose automatic speech recognition model trained on 680k hours of multilingual and multitask supervised data.
     *   [gTTS (⭐2.6k)](https://github.com/pndurette/gTTS) - Python library and CLI tool for converting text to speech using Google Translate TTS.
+    *   [mlx-audio (⭐8.5k)](https://github.com/Neywa-Labs/mlx-audio) - Run text-to-speech and speech-to-text models locally on Apple Silicon with MLX.
     *   [funasr (⭐21k)](https://github.com/modelscope/FunASR) - Industrial-grade speech recognition toolkit with speaker diarization and emotion detection.
 
 ### Deep Learning
@@ -625,6 +627,9 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
     *   [networkx (⭐17k)](https://github.com/networkx/networkx) - High-productivity software for complex networks.
 *   Computational Geometry
     *   [shapely (⭐4.6k)](https://github.com/shapely/shapely) - Manipulation and analysis of geometric objects in the Cartesian plane.
+    *   [trimesh (⭐3.8k)](https://github.com/mikedh/trimesh) - Loads, analyzes, and edits triangular meshes, such as STL files.
+    *   [cadquery (⭐6.4k)](https://github.com/CadQuery/cadquery) - A parametric CAD scripting framework built on Open Cascade.
+    *   [build123d (⭐4.3k)](https://github.com/build123d/build123d) - A Pythonic CAD library derived from CadQuery.
 *   Other
     *   [colour-science (⭐2.7k)](https://github.com/colour-science/colour) - Implementing a comprehensive number of colour theory transformations and algorithms.
     *   [manim (⭐45k)](https://github.com/ManimCommunity/manim) - An animation engine for explanatory math videos.
@@ -668,7 +673,7 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 
 *   General
     *   [import-linter (⭐1.3k)](https://github.com/import-linter/import-linter) - A linter that enforces architectural constraints on imports between Python modules.
-    *   [vulture (⭐5k)](https://github.com/jendrikseipp/vulture) - A tool for finding and analyzing dead Python code.
+    *   [vulture (⭐5.1k)](https://github.com/jendrikseipp/vulture) - A tool for finding and analyzing dead Python code.
     *   [deptry (⭐1.5k)](https://github.com/osprey-oss/deptry) - A tool that finds unused, missing, and transitive dependencies in a project.
     *   [complexipy (⭐955)](https://github.com/rohaquinlop/complexipy) - Cognitive complexity analysis for Python code, written in Rust.
 *   Git Hooks
@@ -812,11 +817,14 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 *   Deployment
     *   [fabric (⭐16k)](https://github.com/fabric/fabric) - A simple, Pythonic tool for remote execution and deployment.
     *   [chalice (⭐11k)](https://github.com/aws/chalice) - A Python serverless microframework for AWS.
-*   Monitoring and Processes
-    *   [psutil (⭐11k)](https://github.com/giampaolo/psutil) - A cross-platform process and system utilities module.
+*   Monitoring
+    *   [opentelemetry-sdk (⭐2.8k)](https://github.com/open-telemetry/opentelemetry-python) - Collect and export traces, metrics, and logs from Python applications.
+    *   [prometheus-client (⭐4.4k)](https://github.com/prometheus/client_python) - The official Prometheus client, for exposing metrics from Python applications.
     *   [sentry-sdk (⭐2.2k)](https://github.com/getsentry/sentry-python) - Sentry SDK for Python.
-    *   [supervisor (⭐9.2k)](https://github.com/Supervisor/supervisor) - Supervisor process control system for UNIX.
     *   [flower (⭐7.2k)](https://github.com/mher/flower) - A real-time monitor and web admin for Celery task queues.
+*   Processes
+    *   [psutil (⭐11k)](https://github.com/giampaolo/psutil) - A cross-platform process and system utilities module.
+    *   [supervisor (⭐9.2k)](https://github.com/Supervisor/supervisor) - Supervisor process control system for UNIX.
     *   [sh (⭐7.2k)](https://github.com/amoffat/sh) - A full-fledged subprocess replacement for Python.
 *   Backup
     *   [borgbackup (⭐14k)](https://github.com/borgbackup/borg) - A deduplicating archiver with compression and encryption.
@@ -949,10 +957,11 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 
 ### Text Processing
 
-*Libraries for parsing and manipulating plain text.*
+*Libraries for parsing and manipulating plain text, and for comparing text or Python objects.*
 
 *   Diffs
     *   [difflib](https://docs.python.org/3/library/difflib.html) - (Python standard library) Helpers for computing deltas.
+    *   [deepdiff (⭐2.5k)](https://github.com/qlustered/deepdiff) - Finds differences between nested Python objects, such as dicts and lists.
 *   Encoding and Unicode
     *   [charset-normalizer (⭐814)](https://github.com/jawah/charset_normalizer) - Universal character encoding detector, and a dependency of requests.
     *   [chardet (⭐2.7k)](https://github.com/chardet/chardet) - Python character encoding detector.
@@ -1105,6 +1114,15 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 *   [Cython (⭐11k)](https://github.com/cython/cython) - Optimizing static compiler for Python.
 *   [pyodide (⭐15k)](https://github.com/pyodide/pyodide) - Python distribution for the browser and Node.js based on WebAssembly.
 
+### C and C++ Bindings
+
+*Libraries for calling C and C++ code from Python. Also see Cython in [Implementations](#implementations).*
+
+*   [ctypes](https://docs.python.org/3/library/ctypes.html) - (Python standard library) Calls functions in C shared libraries.
+*   [cffi (⭐298)](https://github.com/python-cffi/cffi) - Calls C libraries from Python using C-like declarations.
+*   [pybind11 (⭐18k)](https://github.com/pybind/pybind11) - A header-only library for exposing C++ code to Python.
+*   [nanobind (⭐3.8k)](https://github.com/wjakob/nanobind) - C++ bindings with smaller binaries and faster builds than pybind11.
+
 ### Built-in Classes Enhancement
 
 *Libraries for enhancing Python built-in classes.*
@@ -1205,13 +1223,17 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 
 ### Configuration Files
 
-*Libraries for storing and parsing configuration options.*
+*Libraries for storing and parsing configuration options and secrets.*
 
-*   [configparser](https://docs.python.org/3/library/configparser.html) - (Python standard library) INI file parser.
-*   [python-dotenv (⭐8.9k)](https://github.com/theskumar/python-dotenv) - Reads key-value pairs from a `.env` file and sets them as environment variables.
-*   [pydantic-settings (⭐1.5k)](https://github.com/pydantic/pydantic-settings) - Settings management using Pydantic models with validation, loading from environment variables and secrets files.
-*   [hydra-core (⭐11k)](https://github.com/hydra-ecosystem/hydra) - Hydra is a framework for elegantly configuring complex applications.
-*   [dynaconf (⭐4.3k)](https://github.com/dynaconf/dynaconf) - Dynaconf is a configuration manager with plugins for Django and Flask.
+*   General
+    *   [configparser](https://docs.python.org/3/library/configparser.html) - (Python standard library) INI file parser.
+    *   [python-dotenv (⭐8.9k)](https://github.com/theskumar/python-dotenv) - Reads key-value pairs from a `.env` file and sets them as environment variables.
+    *   [pydantic-settings (⭐1.5k)](https://github.com/pydantic/pydantic-settings) - Settings management using Pydantic models with validation, loading from environment variables and secrets files.
+    *   [hydra-core (⭐11k)](https://github.com/hydra-ecosystem/hydra) - Hydra is a framework for elegantly configuring complex applications.
+    *   [dynaconf (⭐4.3k)](https://github.com/dynaconf/dynaconf) - Dynaconf is a configuration manager with plugins for Django and Flask.
+*   Secret Storage
+    *   [keyring (⭐1.5k)](https://github.com/jaraco/keyring) - Stores and reads passwords in the operating system's keychain.
+    *   [hvac (⭐1.3k)](https://github.com/hvac/hvac) - A Python client for HashiCorp Vault.
 
 **Security**
 
@@ -1228,7 +1250,7 @@ An opinionated guide to the best Python frameworks, libraries, and tools.
 
 *Frameworks and tools for penetration testing.*
 
-*   [mitmproxy (⭐47k)](https://github.com/mitmproxy/mitmproxy) - An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.
+*   [mitmproxy (⭐48k)](https://github.com/mitmproxy/mitmproxy) - An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers.
 *   [impacket (⭐16k)](https://github.com/fortra/impacket) - A collection of Python classes for working with network protocols, widely used for Windows and Active Directory testing.
 *   [sqlmap (⭐39k)](https://github.com/sqlmapproject/sqlmap) - Automatic SQL injection and database takeover tool.
 *   [pwntools (⭐14k)](https://github.com/Gallopsled/pwntools) - A CTF framework and exploit development library.

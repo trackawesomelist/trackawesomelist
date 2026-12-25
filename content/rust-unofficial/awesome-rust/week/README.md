@@ -156,6 +156,10 @@ A curated list of Rust code and resources.
 *   [dsse (⭐39)](https://github.com/probityai/agent-evidence-vectors/tree/main/crates/dsse) \[[dsse](https://crates.io/crates/dsse)] - DSSE (Dead Simple Signing Envelope) envelopes with PAE pre-authentication encoding: construction, signing and threshold verification, as used by in-toto and Sigstore attestations.
 *   [meta/opaque-ke (⭐431)](https://github.com/meta/opaque-ke) - Implementation of the recent [OPAQUE](https://datatracker.ietf.org/doc/draft-krawczyk-cfrg-opaque/) password-authenticated key exchange. [![build badge](https://github.com/meta/opaque-ke/workflows/Rust%20CI/badge.svg?branch=master)](https://github.com/meta/opaque-ke)
 
+### Libraries / Graphics
+
+*   [UverseLabs/crater (⭐55)](https://github.com/UverseLabs/crater) \[[crater-mesh](https://crates.io/crates/crater-mesh)] - Fast mesh geometry engine with exact Booleans, repair, simplification and queries on the CPU, the GPU (wgpu) and in the browser. [![CI](https://github.com/UverseLabs/crater/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/UverseLabs/crater/actions/workflows/ci.yml)
+
 ### Libraries / GUI
 
 *   [sauravsc/nfd-rs (⭐157)](https://github.com/sauravsc/nfd-rs) - [nativefiledialog (⭐2k)](https://github.com/mlabbe/nativefiledialog) bindings
@@ -632,7 +636,7 @@ A curated list of Rust code and resources.
 
 ### Applications / Productivity
 
-*   [glimpse-hq/Glimpse (⭐65)](https://github.com/glimpse-hq/Glimpse) - Local voice dictation and meeting transcription for macOS and Windows, built with Tauri. Speech recognition and speaker labels run on your computer.
+*   [glimpse-hq/Glimpse (⭐67)](https://github.com/glimpse-hq/Glimpse) - Local voice dictation and meeting transcription for macOS and Windows, built with Tauri. Speech recognition and speaker labels run on your computer.
 *   [madebyzan/knovum (⭐236)](https://github.com/madebyzan/knovum) - A local-first AI knowledge workspace that turns scattered notes, PDFs and recordings into connected knowledge, cited answers and finished work. Built on a Rust core with a Tauri 2 desktop shell.
 
 ### Applications / Security tools

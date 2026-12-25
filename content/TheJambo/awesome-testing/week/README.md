@@ -15,6 +15,10 @@ A curated list of testing resources
 *   [Evalkeeper (⭐2)](https://github.com/seanhudson/evalkeeper) - Open-source TypeScript library that keeps a person-confirmed answer key for each AI feature in your app, compares models on accuracy, must-pass misses, speed and cost, and reruns weekly to catch drift.
 *   [gpuemu (⭐1)](https://github.com/skelf-labs/gpuemu) - Open-source CLI, pytest plugin and GitHub Action that fuzz deep-learning GPU kernels (CUDA, Triton) against fp64 CPU references over operator-aware shapes and replay each failure from a seed, to catch kernels, including LLM-written ones, that pass a single-shape `allclose` check but compute the wrong answer.
 
+### Software / Test Report Diagnostics
+
+*   [Tolkira (⭐0)](https://github.com/Silasoa/tolkira) - Offline single-file HTML reports for Cucumber legacy JSON, Messages, JUnit XML and Playwright JSON.
+
 ### Software / Test Data Management
 
 *   [Mock Jutsu (⭐13)](https://github.com/altansayan/mock-jutsu-api) - Open-source generator of checksum-valid financial and identity test data (IBAN, card numbers, TCKN, ISIN) for Python, Java, REST API, CLI and JMeter.

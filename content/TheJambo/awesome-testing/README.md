@@ -6,6 +6,12 @@ A curated list of testing resources
 
 [ Daily / [Weekly](/content/TheJambo/awesome-testing/week/README.md) / [Overview](/content/TheJambo/awesome-testing/readme/README.md) ]
 
+## [Dec 25, 2026](/content/2026/12/25/README.md)
+
+### Software / Test Report Diagnostics
+
+*   [Tolkira (⭐0)](https://github.com/Silasoa/tolkira) - Offline single-file HTML reports for Cucumber legacy JSON, Messages, JUnit XML and Playwright JSON.
+
 ## [Dec 24, 2026](/content/2026/12/24/README.md)
 
 ### Software / AI & LLM Testing

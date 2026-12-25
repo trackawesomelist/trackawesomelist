@@ -6,6 +6,12 @@ A hand-picked collection of the finest of resources for the most awesome of agen
 
 [ Daily / [Weekly](/content/hesreallyhim/awesome-claude-code/week/README.md) / [Overview](/content/hesreallyhim/awesome-claude-code/readme/README.md) ]
 
+## [Dec 25, 2026](/content/2026/12/25/README.md)
+
+### Documentation, Knowledge & Learning
+
+*   [Learn Everything (⭐7)](https://github.com/DiegoRecover8/learn-everything) by [DiegoRecover8](https://github.com/DiegoRecover8) - A plugin that turns a student's own notes (PDFs, slides, photos) into an exam roadmap and a day-by-day study plan. It uses that material to explain the topics and can produce quizzes with spaced repetition and mock exams that can mirror a past exam's format, with streaks and a local HTML dashboard.\ <img src="https://img.shields.io/github/created-at/DiegoRecover8/learn-everything?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="created">  <img src="https://img.shields.io/github/last-commit/DiegoRecover8/learn-everything?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="last-commit">  <img src="https://img.shields.io/github/license/DiegoRecover8/learn-everything?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="license">  <img src="https://img.shields.io/github/stars/DiegoRecover8/learn-everything?style=flat-square&labelColor=2b2b2b&color=6b6b6b" alt="stars">
+
 ## [Dec 24, 2026](/content/2026/12/24/README.md)
 
 ### Documentation, Knowledge & Learning / Data Visualization
