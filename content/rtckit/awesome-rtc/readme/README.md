@@ -66,7 +66,7 @@
 
 ### Media Servers
 
-*   [Janus](https://janus.conf.meetecho.com) - Lightweight open source, general purpose, WebRTC gateway.
+*   [Janus (⭐9.2k)](https://github.com/meetecho/janus-gateway) - Lightweight open source, general purpose, WebRTC gateway.
 *   [LiveKit (⭐23k)](https://github.com/livekit/livekit) - Open source WebRTC server and SDK ecosystem for real-time audio, video and data.
 *   [RTPProxy](https://www.rtpproxy.org) - General purpose high performance RTP proxy.
 *   [rtpengine (⭐1k)](https://github.com/sipwise/rtpengine) - RTP and UDP based media traffic proxy, usable as a kernel module.
@@ -114,6 +114,7 @@
 *   [Firefox about:webrtc](https://source.firefox.dev/docs/contributing/debugging/debugging_webrtc_calls.html) - Firefox inspection page for peer connections, ICE state and WebRTC call statistics.
 *   [SIP3 Community Edition](https://sip3.io/docs/InstallationGuide.html) - Open source SIP/RTP capture, analysis and monitoring components with community deployment tooling.
 *   [YAMS Analyzer (⭐1)](https://github.com/Leonezz/media-server) - Desktop tool for inspecting frame timestamps and codec headers in RTSP and Media over QUIC streams.
+*   [CUBE SIP Debug Analyzer](https://iptbuzz.github.io/cube-sip-debug-analyzer/) - Browser tool that turns Cisco CUBE SIP debug output into a call ladder and shows which side ended the call.
 
 ### Testing
 
@@ -127,6 +128,7 @@
 *   [LiveKit CLI load testing](https://docs.livekit.io/reference/developer-tools/livekit-cli/perf/) - Command-line load testing for LiveKit rooms with configurable publishers and subscribers.
 *   [natcheck (⭐4)](https://github.com/1mb-dev/natcheck) - NAT diagnosis CLI that probes STUN servers and reports mapping behaviour and a WebRTC P2P forecast.
 *   [WebRTC Web Platform Tests](https://wpt.fyi/results/webrtc) - Cross-browser test results and cases for WebRTC APIs.
+*   [YAMS Client (⭐1)](https://github.com/Leonezz/media-server/blob/master/README.md#yams-client) - Command-line tool for publishing WHIP test streams and checking codecs, frame counts and time to first media frame over WHEP.
 
 ### Web/API Interfaces
 
@@ -171,6 +173,7 @@
 *   [Trystero (⭐2.9k)](https://github.com/dmotz/trystero) - Browser WebRTC library for peer-to-peer rooms, media and data with interchangeable signaling strategies.
 *   [werift (⭐655)](https://github.com/shinyoshiaki/werift-webrtc) - TypeScript WebRTC implementation for Node.js with media, data channels and RTP/RTCP APIs.
 *   [Longpipe](https://longpipe.dev) - Real-time video effects for WebRTC streams in the browser: virtual background, background blur, face touch-up and auto-reframe.
+*   [pbx-g711-wav (⭐0)](https://github.com/Siim/pbx-g711-wav) - TypeScript library that writes mono 8 kHz G.711 A-law, mu-law and PCM16 WAV prompts for Asterisk, FreePBX, 3CX and other phone systems.
 
 ### C/C++ Libraries
 

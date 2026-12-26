@@ -6,6 +6,12 @@ A curated list of testing resources
 
 [ Daily / [Weekly](/content/TheJambo/awesome-testing/week/README.md) / [Overview](/content/TheJambo/awesome-testing/readme/README.md) ]
 
+## [Dec 26, 2026](/content/2026/12/26/README.md)
+
+### Software / UI & End-to-End Testing
+
+*   [FlaUI for Python (⭐19)](https://github.com/amruthvvkp/flaui-uiautomation-wrapper) - Open-source (MIT) Python library for testing Windows desktop apps (WinForms, WPF, Win32 and Store apps) through UI Automation. Typed port of the C# FlaUI library that works with pytest, behave, unittest or Robot Framework.
+
 ## [Dec 25, 2026](/content/2026/12/25/README.md)
 
 ### Software / Test Report Diagnostics

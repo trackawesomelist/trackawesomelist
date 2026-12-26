@@ -17,6 +17,10 @@ A curated list of awesome Jupyter projects, libraries and resources
 
 *   [dataviz (⭐39)](https://github.com/dataviz-rs/dataviz/tree/main/python) - Plotting library with a Rust renderer, an interactive widget and a matplotlib-style API.
 
+### JupyterLab Extensions
+
+*   [qrcode-barcode-scanner (⭐11)](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/integrations/jupyterlab) - Read QR codes and barcodes from images in the JupyterLab file browser.
+
 ## [Oct 12 - Oct 18, 2026](/content/2026/41/README.md)
 
 ### Rendering/Publishing/Conversion

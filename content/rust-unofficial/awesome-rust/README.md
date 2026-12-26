@@ -6,6 +6,16 @@ A curated list of Rust code and resources.
 
 [ Daily / [Weekly](/content/rust-unofficial/awesome-rust/week/README.md) / [Overview](/content/rust-unofficial/awesome-rust/readme/README.md) ]
 
+## [Dec 26, 2026](/content/2026/12/26/README.md)
+
+### Applications
+
+*   [ftooling/fcode (⭐355)](https://github.com/ftooling/fcode) - Native Rust coding-agent harness with a single SQLite WAL daemon serving a CLI, Ratatui TUI, Tauri v2 desktop app, MCP/ACP clients, and OS-native shell sandboxing (Landlock, Seatbelt, AppContainer). [![CI](https://github.com/ftooling/fcode/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ftooling/fcode/actions/workflows/ci.yml)
+
+### Applications / Security tools
+
+*   [Corgea/Sighthound (⭐290)](https://github.com/Corgea/Sighthound) - Static vulnerability scanner built on tree-sitter, with pattern matching and taint-flow analysis for Python, JavaScript, TypeScript, Java, PHP, C#, Go and Ruby [![CI](https://github.com/Corgea/Sighthound/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Corgea/Sighthound/actions/workflows/ci.yml)
+
 ## [Dec 25, 2026](/content/2026/12/25/README.md)
 
 ### Applications / System tools

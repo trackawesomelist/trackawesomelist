@@ -40,6 +40,7 @@ A curated list of awesome Go frameworks, libraries and software
 ### Server Applications
 
 *   [go-wind-admin (⭐613)](https://github.com/tx7do/go-wind-admin) - Admin scaffold with a Go backend and a choice of Vue or React frontends, featuring multi-tenant RBAC, code generation, AI and workflow modules.
+*   [open-streamer (⭐6)](https://github.com/ntt0601zcoder/open-streamer) - Live media server with RTMP, RTSP, SRT, HLS and DASH, input failover, transcoding, DVR, a REST API and a web console.
 
 ### Testing Frameworks
 

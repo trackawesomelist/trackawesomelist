@@ -8,15 +8,34 @@ Curated list of MQTT brokers, clients, tools, resources and more.
 
 ## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
 
+### Brokers
+
+*   [FlashMQ (⭐248)](https://github.com/halfgaar/FlashMQ) - High-performance, multi-threaded MQTT broker written in C++, supporting MQTT 3.1, 3.1.1 and 5.
+*   [IndiMQ (⭐1)](https://github.com/kovaiedge/indiMQ) - MQTT 3.1.1 and 5 broker in Rust with clustering, persistence, a SQL rule engine, Sparkplug B, MQTT-SN, QUIC and a web dashboard.
+*   [LocalBro (⭐2)](https://github.com/Ksiw/LocalBro) - High-performance open-source MQTT 3.1.1 and 5.0 broker written in Rust, optimized for embedded Linux and single-board computers, with a mouse-enabled TUI for configuration and management, CLI, and daemon mode.
+
 ### Tools
 
 *   [MQTT Pilot (⭐3)](https://github.com/onlytl/mqtt-pilot) - Open-source desktop MQTT 5.0 / 3.1.1 client with a live topic tree, telemetry charts, broker $SYS metrics, auto-reply rules, and multi-device simulation for Windows, macOS, and Linux.
+*   [MQTT Explorer Rust (⭐16)](https://github.com/HanHan666666/MQTT-Explorer-Rust) - Independent Rust and GPUI reimplementation inspired by Thomas Nordquist's original MQTT Explorer, with MQTT 3.1.1/5.0 support, a live topic tree, charts, local message history, and optional local CLI/MCP integration.
 *   [sinqtt (⭐6)](https://github.com/hardwario/sinqtt) - MQTT to InfluxDB bridge written in Rust that maps topics and JSON payloads to points, configured in one YAML file.
 *   [Voltrus MQTT Explorer](https://voltrus.id/mqtt-explorer/) - MQTT client for macOS with topic table, tree and history, Sparkplug B decoding and an embedded test broker; open source (GPL-3.0).
 
 ### Makers / Firmwares for ESP based Devices
 
 *   [OpenXtraflame (⭐6)](https://github.com/Isno-Open/OpenXtraflame) - ESP32 firmware for Extraflame and Micronova pellet stoves that replaces the vendor cloud with local MQTT control, with Home Assistant discovery.
+
+### Smart Home Hardware Interfaces / Firmwares for ESP based Devices
+
+*   [Beacon Cooked (⭐0)](https://github.com/MadeinTaly/beacon-cooked) - Local Bluetooth gateway for Tuya Beacon lights with an optional MQTT bridge and Home Assistant discovery. No cloud account needed.
+
+### Home Entertainment / Firmwares for ESP based Devices
+
+*   [Herald (⭐37)](https://github.com/iwinties/herald) - Open-source TV overlay receiver for Android TV, Google TV, Fire TV, LG webOS and Samsung Tizen that displays notification cards, live cameras, and remote-control replies over MQTT.
+
+### Misc / Firmwares for ESP based Devices
+
+*   [aumrie (⭐0)](https://github.com/darg-labs/aumrie) - Kitchen and pantry perception with local vision-language models that publishes the live inventory and take/put events to MQTT, with Home Assistant discovery. Early prototype; its perception has not been evaluated against human-checked labels.
 
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
@@ -74,7 +93,7 @@ Curated list of MQTT brokers, clients, tools, resources and more.
 
 ### Platforms
 
-*   [Voltrus SCADA (⭐10)](https://github.com/VoltrusID/voltrus-scada) - Self-hosted SCADA in one Rust binary with an embedded MQTT broker, MQTT-triggered flows, PLC drivers, historian and dashboards.
+*   [Voltrus SCADA (⭐12)](https://github.com/VoltrusID/voltrus-scada) - Self-hosted SCADA in one Rust binary with an embedded MQTT broker, MQTT-triggered flows, PLC drivers, historian and dashboards.
 
 ### Tools
 
@@ -169,7 +188,7 @@ Curated list of MQTT brokers, clients, tools, resources and more.
 
 ### Rust
 
-*   [AimDB (⭐104)](https://github.com/aimdb-dev/aimdb) - Typed, versioned data contracts over MQTT from `no_std` microcontrollers (Embassy) to the cloud (Tokio), with schema migrations at the hub.
+*   [AimDB (⭐105)](https://github.com/aimdb-dev/aimdb) - Typed, versioned data contracts over MQTT from `no_std` microcontrollers (Embassy) to the cloud (Tokio), with schema migrations at the hub.
 
 ## [Oct 05 - Oct 11, 2026](/content/2026/40/README.md)
 
@@ -268,7 +287,7 @@ Curated list of MQTT brokers, clients, tools, resources and more.
 
 ### Platforms
 
-*   [ForestHub](https://foresthub.ai) - Edge AI agent platform; its open-source runtime [edge-agents (⭐108)](https://github.com/ForestHubAI/edge-agents) orchestrates AI agents on Linux edge gateways with MQTT as a first-class workflow transport, running offline with local SLMs alongside cloud LLMs.
+*   [ForestHub](https://foresthub.ai) - Edge AI agent platform; its open-source runtime [edge-agents (⭐110)](https://github.com/ForestHubAI/edge-agents) orchestrates AI agents on Linux edge gateways with MQTT as a first-class workflow transport, running offline with local SLMs alongside cloud LLMs.
 
 ## [May 25 - May 31, 2026](/content/2026/21/README.md)
 
@@ -349,7 +368,7 @@ Curated list of MQTT brokers, clients, tools, resources and more.
 
 ### Smart Home Hardware Interfaces / Firmwares for ESP based Devices
 
-*   [ble-scale-sync (⭐238)](https://github.com/KristianP26/ble-scale-sync) - BLE-to-MQTT bridge for smart scales (23 brands) with Home Assistant auto-discovery. Reads weight + impedance, calculates body composition, publishes all 11 metrics with LWT and display precision. [Website](https://blescalesync.dev).
+*   [ble-scale-sync (⭐246)](https://github.com/KristianP26/ble-scale-sync) - BLE-to-MQTT bridge for smart scales (23 brands) with Home Assistant auto-discovery. Reads weight + impedance, calculates body composition, publishes all 11 metrics with LWT and display precision. [Website](https://blescalesync.dev).
 
 ## [Feb 09 - Feb 15, 2026](/content/2026/6/README.md)
 
@@ -393,7 +412,7 @@ Curated list of MQTT brokers, clients, tools, resources and more.
 
 ### Smart Metering / Firmwares for ESP based Devices
 
-*   [rpi-mqtt-monitor (⭐335)](https://github.com/hjelev/rpi-mqtt-monitor) - The easiest way to track your Raspberry Pi or Ubuntu computer system health and performance in Home Assistant via MQTT.
+*   [rpi-mqtt-monitor (⭐337)](https://github.com/hjelev/rpi-mqtt-monitor) - The easiest way to track your Raspberry Pi or Ubuntu computer system health and performance in Home Assistant via MQTT.
 
 ### Misc / Firmwares for ESP based Devices
 

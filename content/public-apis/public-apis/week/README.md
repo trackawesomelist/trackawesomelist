@@ -10,6 +10,17 @@ A collective list of free APIs
 
 ### APILayer APIs
 
+- Name: [AI Trainers Jobs](https://aitrainers.jobs/developers)
+
+  Description: Search open paid AI training jobs from 70+ platforms by country, work, language and pay
+
+  Auth: No
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/jobs.aitrainers/search) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=jobs.aitrainers)
+
+
 - Name: [BLIA](https://www.bliahub.com/mcp-guide.html)
 
   Description: Bank account terms as banks publish them, dated: fees, waivers, offers. Read-only. Canada today
@@ -19,6 +30,17 @@ A collective list of free APIs
   Transport: `HTTP`
 
   Install: [Glama](https://glama.ai/mcp/connectors/com.bliahub/blia-catalogue) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.bliahub)
+
+
+- Name: [Cannonball](https://cannonballdata.com/docs/mcp)
+
+  Description: AU and NZ supermarket, liquor and hardware prices by state, with daily history; 7 read-only tools
+
+  Auth: `OAuth`
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/io.github.cannonballdata/prices) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.cannonballdata/prices)
 
 
 - Name: [ChangedOn (⭐1)](https://github.com/changedon/changedon)
@@ -32,6 +54,17 @@ A collective list of free APIs
   Install: [Glama](https://glama.ai/mcp/connectors/com.changedon/changedon) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.changedon)
 
 
+- Name: [DataToll](https://datatoll.app/developers)
+
+  Description: Live public commercial data: Google Ads, ATS jobs, Shopify stores, YouTube transcripts and patents
+
+  Auth: No
+
+  Transport: `stdio`, `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/app.datatoll/commercial-intel) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=app.datatoll)
+
+
 - Name: [ebbr](https://ebbr.dev/en/mcp)
 
   Description: Search published in-stock VPS availability and monthly prices
@@ -43,6 +76,17 @@ A collective list of free APIs
   Install: [Glama](https://glama.ai/mcp/connectors/dev.ebbr/mcp)
 
 
+- Name: [FarOut](https://farout.now/mcp-server)
+
+  Description: Search 672+ global expeditions, 2027 permits, operator prices and evacuation rules; 20 tools
+
+  Auth: No
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/now.farout/experiences) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=now.farout/experiences)
+
+
 - Name: [FilmeeAi](https://filmee.app/developers)
 
   Description: Turn a story idea into a narrated anime video, or auto-edit a talk video with subtitles and BGM
@@ -52,6 +96,75 @@ A collective list of free APIs
   Transport: `HTTP`
 
   Install: [Glama](https://glama.ai/mcp/connectors/app.filmee/anime-video) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=app.filmee)
+
+
+- Name: [filmstills](https://filmstills.io/api)
+
+  Description: Search real film stills by description, image or line of dialogue, and get clips of the shots
+
+  Auth: `OAuth`
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/io.filmstills/filmstills) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.filmstills)
+
+
+- Name: [Jobicy (⭐2)](https://github.com/Jobicy/remote-jobs-mcp-server)
+
+  Description: Remote job search, salary insights and company data; 15 tools
+
+  Auth: No
+
+  Transport: `HTTP`
+
+  Install: [Claude](https://claude.ai/directory/connectors/remote)
+
+
+- Name: [Layercity](https://layercity.com/docs)
+
+  Description: Real estate listings, sold prices and rents: NYC (StreetEasy), Canada and US commercial
+
+  Auth: `OAuth`
+
+  Transport: `HTTP`
+
+  Install: [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.layercity)
+
+
+- Name: [ReceiptEdit](https://receiptedit.com/developers/mcp)
+
+  Description: Create invoice, receipt and EU e-invoice PDFs, validate e-invoices and look up US sales tax by ZIP
+
+  Auth: No
+
+  Transport: `HTTP`
+
+  Install: [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.receiptedit)
+
+
+- Name: [SuZhe AI Pricing (⭐0)](https://github.com/suzhe-ai/ai-pricing-mcp)
+
+  Description: AI subscription vs API cost math (15 models), 15-min provider status and 23 error codes
+
+  Auth: No
+
+  Transport: `stdio`, `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/io.github.suzhe-ai/ai-pricing-mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.suzhe-ai/ai-pricing-mcp)
+
+
+
+### Animals
+
+- API: [Petlium](https://petlium.dev/docs/api)
+
+  Description: Animal species, breeds, coat colors and scientific names in multiple languages
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: No
 
 
 
@@ -96,6 +209,17 @@ A collective list of free APIs
   CORS: Unknown
 
 
+- API: [Gainflow](https://docs.gainflow.ai/guides/company-logo-api)
+
+  Description: Company logos by domain with a publishable token and a configurable fallback
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
 
 ### Calendar
 
@@ -135,6 +259,39 @@ A collective list of free APIs
 
 ### Cryptocurrency
 
+- API: [Bitcoin Holding Difficulty](https://hollandparkcap.com/holding-difficulty-index)
+
+  Description: Live 0-100 score of how hard it is to hold bitcoin, from 22 on-chain and market factors
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [Bitpont Public Market Data](https://www.bitpont.com/developers/free-access/)
+
+  Description: DeFi lending reserves, yield maturities and perpetual markets across blockchains
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [CapTicker](https://capticker.com/developers)
+
+  Description: Crypto prices from 13 exchanges, why coins moved, whale positions, liquidation levels, ETF flows
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
 - API: [CurveCheck](https://memecoin-launch-production.up.railway.app/api)
 
   Description: Free pump.fun rug-risk score with plain-English reasons for any token address, plus SVG badge
@@ -168,9 +325,31 @@ A collective list of free APIs
   CORS: No
 
 
+- API: [SleuthXBT](https://sleuthxbt.com/docs)
+
+  Description: Onchain answers in plain English: token safety, wallet funding trails, Hyperliquid positions
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
 - API: [Strata Solana Token Safety](https://strataagent.pythonanywhere.com/tools/token-check)
 
   Description: Mint and freeze authority, top-10 holder share and a 0-100 safety score for any Solana token
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [TraderMarketCap](https://tradermarketcap.com/api)
+
+  Description: Prices, market caps and volume for 600+ coins, each market with its public source URL
 
   Auth: No
 
@@ -191,6 +370,17 @@ A collective list of free APIs
   HTTPS: Yes
 
   CORS: Unknown
+
+
+- API: [Chartsly](https://chartsly.com/docs)
+
+  Description: Chart images and embeds from data, and images from templates with named layers
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
 
 
 - API: [GP Digital Web Data](https://rapidapi.com/gpdigitaltools/api/gp-digital-web-data-api-2)
@@ -274,6 +464,20 @@ A collective list of free APIs
 
 
 
+### Email
+
+- API: [Emailit](https://emailit.com/docs/api-reference/)
+
+  Description: EU-hosted transactional email API, inbound email, webhooks and DMARC (3,000 free/mo)
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
+
+
 ### Finance
 
 - API: [Agents Unite (⭐1)](https://github.com/rahiakil/agents-unite)
@@ -300,8 +504,32 @@ A collective list of free APIs
   CORS: Yes
 
 
+- API: [Sheru Wealth](https://www.sheruwealth.com/api-docs)
+
+  Description: Fundamentals, ratios, shareholding and filings for 2,650 NSE (India) companies as free JSON
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+  : 
+
+
 
 ### Food & Drink
+
+- API: [Cannonball](https://cannonballdata.com/docs)
+
+  Description: Daily prices and history at 15 Australian and New Zealand supermarket, liquor and hardware chains
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
 
 - API: [Espresso Map](https://espressomap.app/agents)
 
@@ -320,6 +548,17 @@ A collective list of free APIs
 - API: [PalBreeder](https://palbreeder.org/developers)
 
   Description: Palworld breeding data: 299 Pals, parent combos and passive skills
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [SlotAudit](https://slotaudit.com/data)
+
+  Description: Slot RTP as studios state it, counted demo rounds, and the RTP licensed casinos state
 
   Auth: No
 
@@ -365,6 +604,17 @@ A collective list of free APIs
   HTTPS: Yes
 
   CORS: Yes
+
+
+- API: [Label Clerk](https://labelclerk.com/docs/)
+
+  Description: 18 public U.S. FDA food ingredient and food-contact inventories with parsed GRAS response letters
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: No
 
 
 
@@ -459,6 +709,28 @@ A collective list of free APIs
   CORS: Yes
 
 
+- API: [North Korea Hub](https://northkoreahub.com/data/api/)
+
+  Description: North Korea access rules by nationality, checked against official sources
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [ParcelPermit](https://parcelpermit.com/docs)
+
+  Description: Public US municipal building permit lookups and filing histories across 20 major metros
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: No
+
+
 - API: [Reference Source](https://referencesource.org/api/)
 
   Description: Regulatory thresholds, deadlines and end-of-support dates, each with its source URL and quote
@@ -498,6 +770,20 @@ A collective list of free APIs
 - API: [DEEPER Questions](https://game.dientuductho.com/api)
 
   Description: 250 deep conversation questions in English and Vietnamese, random or filtered by level and topic
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Science & Math
+
+- API: [AuroraOval](https://auroraoval.com/docs)
+
+  Description: Live NOAA SWPC solar wind, Kp index and aurora cloud-cover forecasts for 500+ viewing hubs
 
   Auth: No
 
@@ -584,8 +870,58 @@ A collective list of free APIs
   CORS: Yes
 
 
+- API: [Fine Print NBA](https://fineprintanalytics.com/api)
+
+  Description: NBA injury impact: who plays more when a player is out, stats without a teammate, projected minutes
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Test Data
+
+- API: [FakeXLab](https://fakexlab.com/fake-data-api/)
+
+  Description: Fictional identity and address records for testing
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Text Analysis
+
+- API: [LocRank](https://locrank.com/api/)
+
+  Description: Check Chinese text for Mainland terms and simplified glyphs that read wrong in Taiwan
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
+
 
 ### Transportation
+
+- API: [Ktemia](https://www.ktemia.com/docs/api/)
+
+  Description: Flight, hotel and car rental prices from 100+ airlines and booking sites, with booking links
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
 
 - API: [WayMatrix](https://docs.waymatrix.io/api)
 
@@ -601,11 +937,36 @@ A collective list of free APIs
 
 ### Video
 
+- API: [filmstills](https://filmstills.io/docs/api)
+
+  Description: Search real film stills by description, image or line of dialogue, and get clips of the shots
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
 - API: [TranscriptMagic](https://transcriptmagic.com/api/)
 
   Description: Transcripts of YouTube, Instagram, TikTok, Facebook and X videos and podcast episodes, with timing
 
   Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Weather
+
+- API: [BaroWatch](https://barowatch.com/docs)
+
+  Description: Barometric pressure-drop velocity forecasts (96-hour) for migraine risk and fishing outlooks
+
+  Auth: No
 
   HTTPS: Yes
 
@@ -9277,7 +9638,7 @@ A collective list of free APIs
   Install: [Cursor](https://cursor.directory/plugins/shapeless) · [Glama](https://glama.ai/mcp/connectors/com.shapelessai/shapeless)
 
 
-- Name: [SkyAccess (⭐6)](https://github.com/sky-access/skyaccess-mcp)
+- Name: [SkyAccess (⭐8)](https://github.com/sky-access/skyaccess-mcp)
 
   Description: Search 5,000+ live empty leg flights, get charter price estimates and booking links
 

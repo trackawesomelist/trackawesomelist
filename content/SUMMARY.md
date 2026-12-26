@@ -2146,6 +2146,7 @@
 - [Days](daily/README.md)
   - [2026](2026/month/README.md)
     - [12](2026/12/day/README.md)
+      - [Dec 26, 2026](2026/12/26/README.md)
       - [Dec 25, 2026](2026/12/25/README.md)
       - [Dec 24, 2026](2026/12/24/README.md)
       - [Dec 23, 2026](2026/12/23/README.md)

@@ -6,6 +6,24 @@
 
 [ Daily / [Weekly](/content/rtckit/awesome-rtc/week/README.md) / [Overview](/content/rtckit/awesome-rtc/readme/README.md) ]
 
+## [Dec 26, 2026](/content/2026/12/26/README.md)
+
+### Server Software / Media Servers
+
+*   [Janus (⭐9.2k)](https://github.com/meetecho/janus-gateway) - Lightweight open source, general purpose, WebRTC gateway.
+
+### Operations / Monitoring
+
+*   [CUBE SIP Debug Analyzer](https://iptbuzz.github.io/cube-sip-debug-analyzer/) - Browser tool that turns Cisco CUBE SIP debug output into a call ladder and shows which side ended the call.
+
+### Operations / Testing
+
+*   [YAMS Client (⭐1)](https://github.com/Leonezz/media-server/blob/master/README.md#yams-client) - Command-line tool for publishing WHIP test streams and checking codecs, frame counts and time to first media frame over WHEP.
+
+### Developer Resources / JavaScript Libraries
+
+*   [pbx-g711-wav (⭐0)](https://github.com/Siim/pbx-g711-wav) - TypeScript library that writes mono 8 kHz G.711 A-law, mu-law and PCM16 WAV prompts for Asterisk, FreePBX, 3CX and other phone systems.
+
 ## [Dec 22, 2026](/content/2026/12/22/README.md)
 
 ### Operations / Monitoring
@@ -361,7 +379,6 @@
 
 ### Server Software / Media Servers
 
-*   [Janus](https://janus.conf.meetecho.com) - Lightweight open source, general purpose, WebRTC gateway.
 *   [RTPProxy](https://www.rtpproxy.org) - General purpose high performance RTP proxy.
 *   [mediasoup](https://mediasoup.org) - Specialized WebRTC conferencing system.
 *   [SEMS (⭐192)](https://github.com/sems-server/sems) - Open source media and application server for SIP based VoIP services.
