@@ -28,6 +28,10 @@
 
 *   [OxideTerm](https://oxideterm.app) - An all-in-one, high-performance native SSH client and terminal built in Rust + GPUI to manage more sessions with less memory. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/AnalyseDeCircuit/oxideterm) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
+### Design and Product / Design Tools
+
+*   [SparkLine Studio](https://sparkline.studio/en/) - Open-source 2D CAD for laser cutting and engraving. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/FerX/sparkline-studio) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+
 ### Design and Product / Screenshot Tools
 
 *   [ScrCtl](https://bloodkilory.github.io/ScrCtl/en/) - Open-source native Swift menu bar tool for multi-display freeze screenshots, unobtrusive annotation with curve smoothing, scrolling capture, desktop pins, MP4/GIF recording, and local image editing. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/bloodkilory/ScrCtl) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
@@ -51,6 +55,7 @@
 
 ### Communication / Collaboration and Team Tools
 
+*   [Meet Float (⭐1)](https://github.com/chdominguez/meet-float) - Open-source always-on-top floating window with call controls for Google Meet in Safari. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/chdominguez/meet-float) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [OwnTalk (⭐2)](https://github.com/nks-hub/nks-nextcloud-talk) - Nextcloud Talk client for chat and calls, with accounts on several servers. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/nks-hub/nks-nextcloud-talk) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ### Input Methods / Audio Record and Process
@@ -99,6 +104,10 @@
 
 *   [DockDart](https://www.dockdart.com) - Dock sidebar for one-click access to apps, open browser tabs, AI chats, Notion notes, live window previews, and everyday Mac utilities. ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 *   [NimbleTab (⭐4)](https://github.com/zzzziqi/nimbletab) - Open-source window switcher with live previews and a command line that coding agents can use. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/zzzziqi/nimbletab) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+
+### Utilities / Finder Tools
+
+*   [MergeFolders (⭐2)](https://github.com/Davin-X/mergefolders) - Open-source Finder extension and CLI that merges folders and keeps same-named files instead of overwriting them. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Davin-X/mergefolders) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ### Utilities / System Related Tools
 
@@ -281,7 +290,7 @@
 
 ### Gaming Software / System Related Tools
 
-*   [DualSenseMac (⭐20)](https://github.com/samuelsluiter-cyber/DualSenseMac) - Native Swift 6 macOS app for PS5 DualSense & DualShock 4 controllers with custom Adaptive Triggers, live USB-C Audio-to-Haptics (no BlackHole), full couch Mac control, and Wine/CrossOver UDP bridge support. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software") ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")](https://github.com/samuelsluiter-cyber/DualSenseMac)
+*   [DualSenseMac (⭐38)](https://github.com/samuelsluiter-cyber/DualSenseMac) - Native Swift 6 macOS app for PS5 DualSense & DualShock 4 controllers with custom Adaptive Triggers, live USB-C Audio-to-Haptics (no BlackHole), full couch Mac control, and Wine/CrossOver UDP bridge support. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software") ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")](https://github.com/samuelsluiter-cyber/DualSenseMac)
 
 ### Third Party App Markets / Package Managers
 
@@ -291,7 +300,7 @@
 
 ### Reading and Writing Tools / Text Editors
 
-*   [MacPad (⭐5)](https://github.com/nks-hub/nks-macpad) - Native tabbed text editor with draft recovery and pinned notes, currently built from source. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/nks-hub/nks-macpad) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [MacPad (⭐8)](https://github.com/nks-hub/nks-macpad) - Native tabbed text editor with draft recovery and pinned notes, currently built from source. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/nks-hub/nks-macpad) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [Textida (⭐28)](https://github.com/nks-hub/textida) - Text editor for large files with hex, Markdown and structured data views. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/nks-hub/textida) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ### Reading and Writing Tools / Markdown Tools [![](https://jaywcjlove.github.io/sb/ico/min-awesome.svg "Awesome List")](https://github.com/BubuAnabelas/awesome-markdown#tools)
@@ -358,7 +367,7 @@
 *   [Openpals (⭐10)](https://github.com/borjasolerme/Openpals) - Open-source, self-hosted chat app where every contact is an AI bot with its own memory, skills, automations and connected apps, running on the Claude Code or Codex plan you already have. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/borjasolerme/Openpals) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [Oya Factory (Keel)](https://oyafactory.com) - Desktop software factory for running coding agents on separate Git branches and reviewing their changes and test results. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/OyadotAI/keel)
 *   [Verre (⭐154)](https://github.com/EveningStudy/verre) - Lightweight (\~14 MB) open-source Rust and Tauri workspace for running Claude Code, Codex, and 20+ coding agent CLIs in one window with zero prompt injection, raw JSON logs, and Tailscale remote approvals. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/EveningStudy/verre) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
-*   [YUI (⭐27)](https://github.com/yw0nam/YUI) - Desktop app where a VRM character lives on your screen as the body of the AI agent you already run (OpenClaw, Hermes Agent, or any OpenAI-compatible model), talking with her own voice. ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [YUI (⭐30)](https://github.com/yw0nam/YUI) - Desktop app where a VRM character lives on your screen as the body of the AI agent you already run (OpenClaw, Hermes Agent, or any OpenAI-compatible model), talking with her own voice. ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ### Audio and Video Tools / File Sharing
 
@@ -367,7 +376,7 @@
 *   [Nightingale](https://nightingale.cafe) - Open-source karaoke player that separates vocals and syncs lyrics from your own music library, then scores your pitch. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/rzru/nightingale) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [Needle](https://yorben.me/needle/) - Shows what's playing in the empty corner beside the Dock: the cover, and the title in the cover's colour. Works with Music, Spotify and any app in Now Playing. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Yvsleyen00941/Needle) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 *   [OpenCaptions](https://opencaptions.app) - Open-source animated word-by-word captions for your videos, transcribed on the device with nothing uploaded. Also on iPhone and iPad. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/leogaudin/opencaptions) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") [![](https://jaywcjlove.github.io/sb/ico/min-app-store.svg "App Store Software")](https://apps.apple.com/app/id6820548922?platform=mac)
-*   [Plays (⭐14)](https://github.com/velocityzen/Plays) - Open-source video and audio player that plays many files at once, side by side, each in a block of its own. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/velocityzen/Plays) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [Plays (⭐21)](https://github.com/velocityzen/Plays) - Open-source video and audio player that plays many files at once, side by side, each in a block of its own. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/velocityzen/Plays) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [VanishCam (⭐5)](https://github.com/Virtualriotc/Vanish-cam) - Offline virtual camera that replaces you with a 3D volumetric smoke cloud in Zoom, Teams, or Google Meet on a peace sign, namaste, or wave gesture. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Virtualriotc/Vanish-cam) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ### Audio and Video Tools / Audio Record and Process
@@ -417,7 +426,7 @@
 
 ### Utilities / Menu Bar Tools
 
-*   [Activity Switchboard (⭐14)](https://github.com/hugocomunica/activity-switchboard) - Lightweight menu bar system monitor for Apple silicon with CPU, memory and temperature, a tab to close unused apps, and manual fan control. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/hugocomunica/activity-switchboard) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+*   [Activity Switchboard (⭐49)](https://github.com/hugocomunica/activity-switchboard) - Lightweight menu bar system monitor for Apple silicon with CPU, memory and temperature, a tab to close unused apps, and manual fan control. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/hugocomunica/activity-switchboard) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 *   [Bartu (⭐2)](https://github.com/bvrtu/bartu) - Open-source Dynamic Island for the notch with your macOS and iPhone notifications, Now Playing, live activities, a file shelf, clipboard history and status cards for coding agents. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/bvrtu/bartu) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 *   [Notch Studio](https://dark-shaun.github.io/NotchStudio/) - Open-source editor for designing your own notch island by dragging in widgets like a focus timer, Now Playing, your next meeting and a word goal, then publishing it to the real notch. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Dark-Shaun/NotchStudio) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 *   [Openbar](https://openbar.run) - Lists Claude Code, Codex and 29 more coding agent sessions in the notch, where you allow tool calls with the full command or diff in view, answer questions and send replies. Comes with a menu bar toolkit. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/wrr-studio/OpenBar) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
@@ -434,11 +443,11 @@
 
 *   [DIYPets (⭐12)](https://github.com/smresponsibilities/diypets) - Cross-platform Rust desktop mascot engine with multi-pet herds, a sprite studio, and a built-in MCP server that lets coding agents trigger reactions, speech bubbles, and toys. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/smresponsibilities/diypets) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 *   [Mirrorcord](https://az-13.github.io/mirrorcord/) - Open-source app for seeing and controlling a USB-connected iPhone in a window, for Macs that can't run iPhone Mirroring. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/az-13/mirrorcord) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
-*   [Velvane (⭐3)](https://github.com/aonetimeusername/velvane) - Live wallpaper, a notch island for music and files, and clocks, text and pictures on the desktop. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/aonetimeusername/velvane) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+*   [Velvane (⭐9)](https://github.com/aonetimeusername/velvane) - Live wallpaper, a notch island for music and files, and clocks, text and pictures on the desktop. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/aonetimeusername/velvane) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
 ### Utilities / Productivity
 
-*   [Clickless (⭐1)](https://github.com/smresponsibilities/clickless) - Keyboard-driven pointer navigation with on-screen target grids and Vim-style movement (experimental macOS support). [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/smresponsibilities/clickless) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [Clickless (⭐4)](https://github.com/smresponsibilities/clickless) - Keyboard-driven pointer navigation with on-screen target grids and Vim-style movement (experimental macOS support). [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/smresponsibilities/clickless) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [TaBear](https://www.tabear.app/) - Open-source browser picker that asks which browser or browser profile should open each link, with rules by site or by the app the link came from. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/rgdevment/LinkUnbound) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [LoopIt](https://itchworks.net/en/loopit) - Records keyboard and mouse actions once and plays them back as many times as you like, with F8 to record and F9 to play. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/taeStyle/LoopIt) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
@@ -715,7 +724,7 @@
 
 ### Audio and Video Tools / File Sharing
 
-*   [CutVoke (⭐66)](https://github.com/frankShan001/CutVoke) - Open-source, local-first video editor with a built-in MCP server, so AI agents and you edit the same multi-track timeline. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/frankShan001/CutVoke) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [CutVoke (⭐76)](https://github.com/frankShan001/CutVoke) - Open-source, local-first video editor with a built-in MCP server, so AI agents and you edit the same multi-track timeline. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/frankShan001/CutVoke) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [Nuclear](https://nuclearplayer.com/) -  Streaming music player that finds free music for you. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/nukeop/nuclear) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [MySpotify](https://margbug01.github.io/MySpotify/en.html) - Unofficial lightweight native Spotify desktop client built in Go (MyGo), with floating desktop lyrics, synced lyrics fallback, music videos, video podcasts, and notch player. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/margbug01/MySpotify) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 *   [SpatialAudio (⭐8)](https://github.com/vladsboev-web/SpatialAudio) - System-wide Apple HRTFHQ spatial soundstage and speaker virtualization for any headphones in the menu bar. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/vladsboev-web/SpatialAudio) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
@@ -747,7 +756,7 @@
 *   [CapyBar (⭐219)](https://github.com/stepn1k/CapyBar) - Menu bar manager for macOS 27 that hides icons, including ones behind the notch, in a panel opened from the capybara icon. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/stepn1k/CapyBar) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 *   [Nook (⭐10)](https://github.com/siliconile/Nook) - Open-source notch app with Now Playing for any player including browsers, a volume and brightness HUD, a focus timer, Reminders, tasks, Markdown notes and a file shelf. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/siliconile/Nook) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 *   [Out to Sea](https://sea.cwdx.md) - Menu bar break reminders: a live-rendered sea fills the screen when it is time to look into the distance, then guides a minute of slow breathing. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/cwdx/out-to-sea) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
-*   [Relaycat (⭐11)](https://github.com/krutikJain/relaycat) - Runs several Claude desktop accounts, switches between them in one click, brings chats along and shows each account's session and weekly limits. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/krutikJain/relaycat) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [Relaycat (⭐13)](https://github.com/krutikJain/relaycat) - Runs several Claude desktop accounts, switches between them in one click, brings chats along and shows each account's session and weekly limits. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/krutikJain/relaycat) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [Roomie](https://lesheess.github.io/small-living-things/) - A pair of cartoon eyes that lives in the menu bar, reacts to what you do, and pops out of the notch to remind you to rest your eyes, take a walk and go to bed. ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 *   [Not Boring Notch (⭐13)](https://github.com/AllenReder/not-boring-notch) - Notch app for coding agent status (Claude Code, Codex, pi, OpenCode), music with synced lyrics, a file shelf and an app launcher. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/AllenReder/not-boring-notch) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 *   [CablePeek](https://cablepeek.pages.dev) - Shows the USB-C link speed at the screen edge next to the port when you plug in, with eject on hover. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/diegobruegger-prog/cablepeek) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
@@ -762,7 +771,7 @@
 ### Utilities / File Organization Tools
 
 *   [Squeeze7z (⭐5)](https://github.com/Camponotus-vagus/Squeeze7z) - Open-source tool that repacks folders and archives into smaller 7z files, choosing the method for each file type and verifying every file before keeping the result. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Camponotus-vagus/Squeeze7z) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
-*   [Tidywise (⭐13)](https://github.com/floorianmb/tidywise) - Local-first menu bar app that sorts loose Mac files into Markdown-indexed topic folders with Ollama, with full undo and a read-only MCP server for AI assistants. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/floorianmb/tidywise) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+*   [Tidywise (⭐14)](https://github.com/floorianmb/tidywise) - Local-first menu bar app that sorts loose Mac files into Markdown-indexed topic folders with Ollama, with full undo and a read-only MCP server for AI assistants. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/floorianmb/tidywise) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
 ### Utilities / General Tools
 
@@ -1279,7 +1288,7 @@
 
 ### Developer Tools / Developer Utilities
 
-*   [Loupe (⭐136)](https://github.com/britchie4/Loupe) - Accessibility inspector that generates AI-agent-ready output. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/britchie4/Loupe) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [Loupe (⭐142)](https://github.com/britchie4/Loupe) - Accessibility inspector that generates AI-agent-ready output. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/britchie4/Loupe) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [SpawnSweep (⭐4)](https://github.com/samirmaikap/spawnsweep) - Menu bar app that shows the dev servers, simulators and build data AI coding agents leave running, and cleans up with a preview first. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/samirmaikap/spawnsweep) ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 *   [tapflow](https://tapflow.dev) - Self-hosted tool for testing iOS simulators and Android emulators from the browser, on Macs your team already owns. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/jo-duchan/tapflow) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
@@ -1647,7 +1656,7 @@
 
 ### Developer Tools / Developer Utilities
 
-*   [Device Hub Pro (⭐205)](https://github.com/gitemre/device-hub-pro) - Mirror, control and test Android emulators and phones, iOS simulators and iPhones side by side. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/gitemre/device-hub-pro) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+*   [Device Hub Pro (⭐224)](https://github.com/gitemre/device-hub-pro) - Mirror, control and test Android emulators and phones, iOS simulators and iPhones side by side. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/gitemre/device-hub-pro) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 *   [TunnelFlow (⭐10)](https://github.com/XRSec/TunnelFlow) - Modern SSH tunnel and port forwarding manager supporting local, remote, and dynamic SOCKS5 forwards. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/XRSec/TunnelFlow) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ### Terminal Apps / Databases
@@ -1660,7 +1669,7 @@
 
 ### Design and Product / Screen Recording
 
-*   [Caplo (⭐343)](https://github.com/icloudza/caplo) - Screen recorder and editor with automatic camera moves, cursor effects, canvas, and captions.
+*   [Caplo (⭐347)](https://github.com/icloudza/caplo) - Screen recorder and editor with automatic camera moves, cursor effects, canvas, and captions.
 
 ### AI Tools / Other Tools
 
@@ -1688,7 +1697,7 @@
 
 ### Utilities / Cleanup and Uninstall
 
-*   [Boost (⭐31)](https://github.com/Kernel-Hunter/boost) - Free memory without closing apps, freeze apps and restore them exactly as they were, and find disk space that's genuinely safe to reclaim. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Kernel-Hunter/boost) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [Boost (⭐35)](https://github.com/Kernel-Hunter/boost) - Free memory without closing apps, freeze apps and restore them exactly as they were, and find disk space that's genuinely safe to reclaim. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Kernel-Hunter/boost) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [MAC-LIMPO](https://alexkads.github.io/MAC-LIMPO/) - Menu bar cleaner for developer caches (Xcode, Docker, simulators, node\_modules) with a 2D/3D disk usage treemap. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/alexkads/MAC-LIMPO) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ### Utilities / Productivity
@@ -1698,7 +1707,7 @@
 
 ### Utilities / Finder Tools
 
-*   [FinderRight (⭐83)](https://github.com/funny-dog/FinderRight) - Open-source Finder extension that adds new file, open in terminal, copy path, and cut & paste to the right-click menu. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/funny-dog/FinderRight) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [FinderRight (⭐104)](https://github.com/funny-dog/FinderRight) - Open-source Finder extension that adds new file, open in terminal, copy path, and cut & paste to the right-click menu. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/funny-dog/FinderRight) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ## [Oct 05 - Oct 11, 2026](/content/2026/40/README.md)
 

@@ -81,13 +81,14 @@ A curated list of fonts and typography resources.
 *   [Vigil (⭐4)](https://github.com/vigilantkeno/vigilfont) - A softened geometric grotesk for body copy, rounded by hierarchy rather than uniformly
 *   [WorkSans (⭐1.7k)](https://github.com/weiweihuanghuang/Work-Sans)
 *   [xkcd-font (⭐1.4k)](https://github.com/ipython/xkcd-font) - Fonts derived from the handwriting of xkcd author Randall Munroe (CC BY-NC 3.0)
+*   [Yafta (⭐2)](https://github.com/elalmy/yafta) - Bold Arabic and Latin marker display font under the SIL OFL
 
 ## Emojis
 
-*   [alfred-emoji-workflow](https://github.com/carlosgaldino/alfred-emoji-workflow) - Alfred 2 workflow for searching emoji codes
+*   [alfred-emoji-workflow (⭐633)](https://github.com/carlosgaldino/alfred-emoji-workflow) - Alfred 2 workflow for searching emoji codes
 *   [Crypto Puzzles (⭐37)](https://github.com/2d4d/crypto_puzzles)
 *   [emoji-cheat-sheet.com (⭐6.3k)](https://github.com/WebpageFX/emoji-cheat-sheet.com) - A one pager for emojis on Campfire and GitHub
-*   [emoji-data-js](https://github.com/mroth/emoji-data-js) - Emoji encoding swiss army knife for NodeJS
+*   [emoji-data-js (⭐65)](https://github.com/mroth/emoji-data-js) - Emoji encoding swiss army knife for NodeJS
 *   [emoji-minesweeper (⭐906)](https://github.com/muan/emoji-minesweeper) - Minesweeper game made with emojis
 *   [emoji-regex (⭐1.9k)](https://github.com/mathiasbynens/emoji-regex) - A regular expression to match all Emoji-only symbols as per the Unicode Standard
 *   [emoji-rspec (⭐172)](https://github.com/cupakromer/emoji-rspec) - Custom Emoji Formatters for RSpec
@@ -96,7 +97,7 @@ A curated list of fonts and typography resources.
 *   [emoji (⭐2.3k)](https://github.com/muan/emoji) - Find the emoji that echoes your mind
 *   [emoji (⭐441)](https://github.com/wpeterson/emoji) - A gem. For Emoji. For everyone.
 *   [emojidex (⭐10)](https://github.com/emojidex/emojidex) - Emoji-as-a-service provider and set of tools and assets
-*   [emojify.js](https://github.com/emojione/emojify.js) - A Javascript module to convert Emoji keywords to images
+*   [emojify.js (⭐1.8k)](https://github.com/emojione/emojify.js) - A Javascript module to convert Emoji keywords to images
 *   [emojify (⭐1.6k)](https://github.com/mrowa44/emojify) - Emoji on the command line
 *   [emojilib (⭐1.8k)](https://github.com/muan/emojilib) - Emoji keyword library
 *   [emojillate (⭐351)](https://github.com/notwaldorf/emojillate) - Pixellate an image into emoji
@@ -167,7 +168,7 @@ A curated list of fonts and typography resources.
 *   [JGS Font](https://adelfaure.net/tools/jgs/)
 *   [Hack (⭐17k)](https://github.com/source-foundry/Hack)
 *   [Inconsolata](http://levien.com/type/myfonts/inconsolata.html)
-*   [Lab Mono](https://github.com/hatsumatsu/Lab-Mono) - Geometric monospaced typeface
+*   [Lab Mono (⭐155)](https://github.com/hatsumatsu/Lab-Mono) - Geometric monospaced typeface
 *   [Luciole Mono](https://scriptor-pro.github.io/luciole-mono/) - Monospaced version of Luciole, a typeface designed for visually impaired readers, with clearly distinguishable characters
 *   [Maple Mono](https://font.subf.dev/en/) - Smooth your coding flow
 *   [Meslo-Font (⭐2.7k)](https://github.com/andreberg/Meslo-Font) - Customized version of Apple's Menlo font
@@ -176,7 +177,7 @@ A curated list of fonts and typography resources.
 *   [Nerd Fonts (⭐65k)](https://github.com/ryanoasis/nerd-fonts) - Collection of over 20 patched fonts for Powerline, Font Awesome, Octicons, Devicons, and Vim Devicons
 *   [Operator Mono](https://www.typography.com/fonts/operator/styles/) — A $200 premium programming typeface inspired by traditions of typewriting
 *   [Recursive Sans & Mono (⭐3.9k)](https://github.com/arrowtype/recursive/) - A variable font family for code & UI
-*   [Iconic Fonts](https://github.com/iconicFonts/if) - Over 50 Patched Fonts with 60,000+ Icons for Terminal, Window Managers, and More!
+*   [Iconic Fonts (⭐70)](https://github.com/iconicFonts/if) - Over 50 Patched Fonts with 60,000+ Icons for Terminal, Window Managers, and More!
 
 #### Programming fonts with ligatures
 
@@ -232,6 +233,7 @@ A curated list of fonts and typography resources.
 *   [OneFont (⭐2)](https://github.com/recursive-ai-oss/onefont-csharp) - Font loading, OpenType shaping, subsetting and WOFF2 output for .NET in pure C#
 *   [Powerline Fonts (⭐26k)](https://github.com/powerline/fonts) - Patched fonts for Powerline users
 *   [Shellvetica](https://eieio.games/shellvetica/) - Unix-like operating system that runs inside a font using TrueType shaping
+*   [squigglist (⭐0)](https://github.com/monlex13/squigglist) - Command line tool that builds a font which underlines the words and phrases on your list
 *   [TruFont (⭐505)](https://github.com/trufont/trufont) - a streamlined and hackable font editor
 
 ## License

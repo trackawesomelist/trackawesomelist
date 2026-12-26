@@ -511,7 +511,7 @@ Also check out the sister project, [awesome-dynamic-analysis (⭐1.1k)](https://
 
 *   [test](https://pkg.go.dev/testing) — Show location of test failures from the stdlib testing module.
 
-*   [unconvert (⭐391)](https://github.com/mdempsky/unconvert) — Detect redundant type conversions.
+*   [unconvert (⭐390)](https://github.com/mdempsky/unconvert) — Detect redundant type conversions.
 
 *   [unparam (⭐579)](https://github.com/mvdan/unparam) — Find unused function parameters.
 
@@ -1032,7 +1032,7 @@ Also check out the sister project, [awesome-dynamic-analysis (⭐1.1k)](https://
 
 *   [unimport](https://unimport.hakancelik.dev) — A linter, formatter for finding and removing unused import statements.
 
-*   [vulture (⭐5k)](https://github.com/jendrikseipp/vulture) — Find unused classes, functions and variables in Python code.
+*   [vulture (⭐5.1k)](https://github.com/jendrikseipp/vulture) — Find unused classes, functions and variables in Python code.
 
 *   [wemake-python-styleguide](https://wemake-python-styleguide.rtfd.io/) — The strictest and most opinionated python linter ever.
 
@@ -1625,6 +1625,8 @@ Also check out the sister project, [awesome-dynamic-analysis (⭐1.1k)](https://
 *   [OpenTaint](https://opentaint.org) — Open-source taint analysis engine for Java and Kotlin applications, formerly Seqra. Tracks data flow across function boundaries to find security vulnerabilities, with Spring support, YAML rules, and CI integrations.
 
 *   [oxc (⭐24k)](https://github.com/web-infra-dev/oxc) — The Oxidation Compiler is creating a suite of high-performance tools for the JavaScript / TypeScript language re-written in Rust.
+
+*   [Oxlint](https://oxc.rs/docs/guide/usage/linter) — A high-performance linter for JavaScript and TypeScript built on the Oxc compiler stack. It is 50 to 100 times faster than ESLint and includes more than 885 rules covering ESLint core, TypeScript, React, Jest and other popular plugins, with useful defaults and no configuration required.
 
 *   [parasoft](https://www.parasoft.com/) :copyright: — Automated Software Testing Solutions for unit-, API-, and web UI testing. Complies with MISRA, OWASP, and others.
 

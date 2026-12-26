@@ -10,6 +10,7 @@ A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny
 
 ### Graphics
 
+*   [fastgltf (⭐641)](https://github.com/spnda/fastgltf) - A modern C++17/C++20 glTF 2.0 library focused on speed, correctness, and usability. \[MIT]
 *   [Slang (⭐5.9k)](https://github.com/shader-slang/slang) - Shader compiler and language for cross-platform GPU programming. \[Apache2] [website](https://shader-slang.com/)
 *   [volk (⭐2k)](https://github.com/zeux/volk) - Meta-loader for Vulkan that dynamically loads Vulkan functions and extensions. \[MIT]
 
@@ -4950,7 +4951,7 @@ A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny
 
 ### GUI
 
-*   [imgui (⭐77k)](https://github.com/ocornut/imgui) - Immediate Mode Graphical User Interface with minimal dependencies. \[MIT]
+*   [imgui (⭐78k)](https://github.com/ocornut/imgui) - Immediate Mode Graphical User Interface with minimal dependencies. \[MIT]
 
 ### Graphics
 

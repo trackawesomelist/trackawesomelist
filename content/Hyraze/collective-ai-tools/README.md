@@ -6,6 +6,40 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 
 [ Daily / [Weekly](/content/Hyraze/collective-ai-tools/week/README.md) / [Overview](/content/Hyraze/collective-ai-tools/readme/README.md) ]
 
+## [Dec 26, 2026](/content/2026/12/26/README.md)
+
+### Developer Tools
+
+*   [9RouterX](https://9routerx.yanstd.dev/) - MIT-licensed, self-hosted single-binary Go LLM gateway and token saver with an embedded dashboard, routing coding agents across 416 provider entries and 248 free models with OpenAI, Anthropic, and Gemini format translation ([GitHub (⭐425)](https://github.com/yanstd888/9routerx)). `#free` `#opensource` `#api`
+
+### E-Commerce
+
+*   [SellVivid](https://sellvivid.com/) - AI product photography for marketplace sellers, with listing image sets, optional paid video and separate free browser-based marketplace checkers; generated details require review. `#freemium` `#product-photography`
+
+### Real Estate
+
+*   [Baywick](https://www.baywick.co.uk/developers/mcp/) - Hosted, read-only MCP server that lets AI assistants compare recorded house sales in England and Wales, check a budget and explain a home estimate. `#free` `#mcp`
+
+### SEO
+
+*   [AskSERP](https://askserp.com/) - Hosted MCP server that lets AI assistants read your Google Search Console, Google Analytics and Bing Webmaster data; 15 free lookups, then a one-time payment. `#paid` `#mcp`
+*   [GSC PAP](https://gscpap.com/) - Hosted MCP server that lets Claude, ChatGPT and Cursor read your own Search Console, GA4 and Bing data after a Google sign-in. Read-only on Google and Bing. `#free` `#mcp`
+*   [QueryMint](https://querymint.pages.dev/) - Free browser-only Google Search Console CSV analyzer that detects keyword cannibalization, striking-distance CTR opportunities, and topic clusters locally with zero upload and instant CSV/Markdown fix plans. `#free` `#seo`
+*   [The SEO Agent](https://www.theseoagent.ai) - Finds keywords with real search data, shows an outline to approve, writes a fact-checked article, publishes to WordPress, Webflow, Shopify, Ghost, and others, and has a hosted MCP server. `#paid` `#seo` `#mcp`
+
+### Search Engine
+
+*   [ZoneIA](https://zoneia.fr/) - French-language directory of 480+ AI tools, with dated prices and their sources, comparisons, and a read-only API and remote MCP server without a key. `#free` `#mcp`
+
+### Video
+
+*   [AIVD](https://aivd.ai/) - Multi-model pay-per-clip AI video studio (Seedance 2.6, Veo 3.1, Kling 4.5, Wan 3.0) with live per-second cost benchmark; packs from $4.90. `#paid`
+*   [Movoa](https://movoa.ai/) - Unlimited AI video generator with sound: on paid plans the tenth take of a shot costs what the first did, and your first clip is free to make right now. Includes a hosted MCP server for Claude, Cursor, and ChatGPT. `#freemium` `#mcp`
+
+### Writing
+
+*   [fluff-scan (⭐0)](https://github.com/tonydzi/fluff-scan) - Offline command-line scanner that marks filler words, bureaucratese, unsupported praise and typical AI-slop phrases in English and Russian text, with line and column for each hit and an exit code for CI. `#opensource` `#free` `#writing`
+
 ## [Dec 25, 2026](/content/2026/12/25/README.md)
 
 ### App Builder
@@ -787,7 +821,7 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 
 ### Video
 
-*   [CutVoke (⭐66)](https://github.com/frankShan001/CutVoke) - Local-first desktop video editor where Claude Code, Codex, Cursor or any MCP client edits the same multi-track timeline you finish by hand. `#free` `#opensource`
+*   [CutVoke (⭐76)](https://github.com/frankShan001/CutVoke) - Local-first desktop video editor where Claude Code, Codex, Cursor or any MCP client edits the same multi-track timeline you finish by hand. `#free` `#opensource`
 *   [Ziztu Clip Maker](https://getziztu.com/clipper) - Turns YouTube, Twitch and Kick streams (up to 10 hours) into vertical clips with word-timed captions, hook titles and facecam layouts. `#paid`
 
 ## [Nov 22, 2026](/content/2026/11/22/README.md)
@@ -1480,7 +1514,6 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 
 *   [Codex Quota Overlay (⭐3)](https://github.com/cpys/codex-quota-overlay) - Independent desktop companion showing Codex quota, reset time, and reset credits beside the conversation title on Windows and macOS. `#free` `#opensource`
 *   [Cortex (⭐3.3k)](https://github.com/cortex-docs/cortex) - Generates API documentation, typed SDKs, and MCP servers from API specifications and Markdown. `#free` `#opensource`
-*   [Vend](https://extract.paypercall.dev) - Pay-per-call web intel and data-extraction API: IP geolocation, domain WHOIS/DNS/SSL checks, URL health, web search, and page content extraction. Settled in Nano (XNO), no signup or API key needed. `#paid`
 
 ## [Sep 23, 2026](/content/2026/09/23/README.md)
 

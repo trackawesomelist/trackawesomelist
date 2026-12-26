@@ -64,6 +64,7 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 
 ### Developer Tools
 
+*   [9RouterX](https://9routerx.yanstd.dev/) - MIT-licensed, self-hosted single-binary Go LLM gateway and token saver with an embedded dashboard, routing coding agents across 416 provider entries and 248 free models with OpenAI, Anthropic, and Gemini format translation ([GitHub (⭐425)](https://github.com/yanstd888/9routerx)). `#free` `#opensource` `#api`
 *   [AssemblyAI](https://www.assemblyai.com) - A speech API for transcribing recorded and streaming audio, with speaker labels, summaries and other audio-understanding features. `#freemium`
 *   [Atoms](https://atoms.dev) - An AI app-builder agent that turns prompts into working web apps with code, data and deployment handled in one flow. `#freemium`
 *   [AX Engine SGLang (⭐0)](https://github.com/defai-digital/ax-engine-sglang) - Apache-2.0 CUDA add-on to SGLang that optimizes DFlash2 speculative verification for supported recurrent models through accepted-prefix state replay and optional tree verification. `#opensource` `#free` `#llm`
@@ -95,6 +96,7 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 ### E-Commerce
 
 *   [PixGT](https://www.pixgt.cn) - AI e-commerce visual studio that turns white-background product photos into commercial scenes, virtual clothing try-on, model swaps, accessory try-on, and short showcase videos. `#ecommerce` `#product-photography` `#freemium`
+*   [SellVivid](https://sellvivid.com/) - AI product photography for marketplace sellers, with listing image sets, optional paid video and separate free browser-based marketplace checkers; generated details require review. `#freemium` `#product-photography`
 
 ### Education
 
@@ -167,6 +169,10 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 *   [Offhand MCP](https://offhandapp.com/) - Free MCP server that lets AI agents work together like a team, so Meta Muse, ChatGPT, Claude, Gemini, Grok Bot, Cursor and Codex can hand tasks to each other from their existing chats. `#free` `#mcp`
 *   [Skywork](https://skywork.ai) - Agent workspace whose Super Agents produce documents, slides, sheets, research and websites from one prompt. `#freemium`
 
+### Real Estate
+
+*   [Baywick](https://www.baywick.co.uk/developers/mcp/) - Hosted, read-only MCP server that lets AI assistants compare recorded house sales in England and Wales, check a budget and explain a home estimate. `#free` `#mcp`
+
 ### Research
 
 *   [AI Fusion One](https://theaiworldnetwork.com/) - Pay-per-call API and remote MCP server for AI agents with source-attributed lookups, verification evidence and public-data checks such as SEC filings, sanctions screening, recalls and weather alerts; 3 free trial calls a day. `#mcp` `#freemium` `#research`
@@ -174,16 +180,21 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 
 ### SEO
 
+*   [AskSERP](https://askserp.com/) - Hosted MCP server that lets AI assistants read your Google Search Console, Google Analytics and Bing Webmaster data; 15 free lookups, then a one-time payment. `#paid` `#mcp`
 *   [BirchSeek](https://birchseek.com/) - Writes SEO articles from your Search Console and the pages that rank today, checks each claim against the page it cites, waits for your approval at topic, brief, draft and publish, and publishes to your own site or lets AI agents drive it through MCP. `#paid` `#seo` `#mcp`
 *   [Blazly](https://www.blazly.ai/) - AI agents for SEO, GEO and AI search visibility: tracks brands in ChatGPT, Gemini, Claude, Grok and AI Overviews, audits sites, fixes issues and publishes blogs. `#freemium` `#seo` `#mcp`
+*   [GSC PAP](https://gscpap.com/) - Hosted MCP server that lets Claude, ChatGPT and Cursor read your own Search Console, GA4 and Bing data after a Google sign-in. Read-only on Google and Bing. `#free` `#mcp`
 *   [Originality.ai](https://originality.ai) - AI and plagiarism checker aimed at publishers and SEO teams vetting freelance and AI-assisted content. `#freemium`
+*   [QueryMint](https://querymint.pages.dev/) - Free browser-only Google Search Console CSV analyzer that detects keyword cannibalization, striking-distance CTR opportunities, and topic clusters locally with zero upload and instant CSV/Markdown fix plans. `#free` `#seo`
 *   [Seonix](https://seonix.ai/) - Audits a website, plans topics, writes and publishes SEO articles to WordPress, Shopify, Webflow, Ghost or Wix, and connects AI agents through an MCP server. `#freemium` `#seo` `#mcp`
+*   [The SEO Agent](https://www.theseoagent.ai) - Finds keywords with real search data, shows an outline to approve, writes a fact-checked article, publishes to WordPress, Webflow, Shopify, Ghost, and others, and has a hosted MCP server. `#paid` `#seo` `#mcp`
 
 ### Search Engine
 
 *   [Felo](https://felo.ai) - Multilingual AI search that answers with citations from sources in other languages, plus slides and research agents. `#freemium`
 *   [Genspark](https://www.genspark.ai) - AI search and agent workspace that turns questions into researched answers, slides, docs and sheets. `#freemium`
 *   [Glean](https://www.glean.com) - Enterprise AI search and assistant that answers from your company's own apps while respecting source permissions. `#paid`
+*   [ZoneIA](https://zoneia.fr/) - French-language directory of 480+ AI tools, with dated prices and their sources, comparisons, and a read-only API and remote MCP server without a key. `#free` `#mcp`
 
 ### Social Media
 
@@ -192,14 +203,17 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 
 ### Video
 
+*   [AIVD](https://aivd.ai/) - Multi-model pay-per-clip AI video studio (Seedance 2.6, Veo 3.1, Kling 4.5, Wan 3.0) with live per-second cost benchmark; packs from $4.90. `#paid`
 *   [Capsule](https://capsule.video) - An AI video editor and agent that turns brand context and source material into on-brand marketing videos for teams. `#freemium`
 *   [Everygen](https://everygen.ai/) - AI video and image generator with Seedance, Kling and Nano Banana, plus MCP for Claude and ChatGPT. `#paid`
 *   [EveryGen AI (everygen-ai.co)](https://everygen-ai.co/) - Browser-based creative studio for generating AI videos from images or text, comparing multiple models and credit quotes, using video templates, and trimming or reframing clips with a free local editor. `#freemium` `#video`
 *   [Looptake](https://looptake.com/) - Open-source AI video studio with every Higgsfield feature. Make clips, ads, music videos and series. `#opensource` `#freemium`
+*   [Movoa](https://movoa.ai/) - Unlimited AI video generator with sound: on paid plans the tenth take of a shot costs what the first did, and your first clip is free to make right now. Includes a hosted MCP server for Claude, Cursor, and ChatGPT. `#freemium` `#mcp`
 *   [Screentell](https://screentell.com/) - Browser-based screen recorder and video editor: record screen, camera and audio in the browser, then add focus zoom, 3D motion and annotations on a multi-track timeline. `#freemium` `#video`
 
 ### Writing
 
+*   [fluff-scan (⭐0)](https://github.com/tonydzi/fluff-scan) - Offline command-line scanner that marks filler words, bureaucratese, unsupported praise and typical AI-slop phrases in English and Russian text, with line and column for each hit and an exit code for CI. `#opensource` `#free` `#writing`
 *   [Quarry](https://thestoryshack.com/writer/ai-assisted-writing/) - Check a scene against linked character notes with an AI assistant you connect via MCP. `#freemium` `#writing`
 
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
@@ -646,7 +660,7 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 
 ### Video
 
-*   [CutVoke (⭐66)](https://github.com/frankShan001/CutVoke) - Local-first desktop video editor where Claude Code, Codex, Cursor or any MCP client edits the same multi-track timeline you finish by hand. `#free` `#opensource`
+*   [CutVoke (⭐76)](https://github.com/frankShan001/CutVoke) - Local-first desktop video editor where Claude Code, Codex, Cursor or any MCP client edits the same multi-track timeline you finish by hand. `#free` `#opensource`
 *   [LiveFaceSwap Pro](https://livefaceswap.pro/) - Real-time webcam face swap in the browser; no GPU or install, output to OBS for streams and video calls. `#paid`
 *   [RapVideo AI](https://rapvideoai.com/) - Turns photos into lip-synced AI rap songs, dance videos and meme effects; also works in ChatGPT, Claude, Cursor and other MCP clients through a hosted MCP server. `#paid`
 *   [Ziztu Clip Maker](https://getziztu.com/clipper) - Turns YouTube, Twitch and Kick streams (up to 10 hours) into vertical clips with word-timed captions, hook titles and facecam layouts. `#paid`
@@ -1228,7 +1242,6 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 
 *   [Codex Quota Overlay (⭐3)](https://github.com/cpys/codex-quota-overlay) - Independent desktop companion showing Codex quota, reset time, and reset credits beside the conversation title on Windows and macOS. `#free` `#opensource`
 *   [Cortex (⭐3.3k)](https://github.com/cortex-docs/cortex) - Generates API documentation, typed SDKs, and MCP servers from API specifications and Markdown. `#free` `#opensource`
-*   [Vend](https://extract.paypercall.dev) - Pay-per-call web intel and data-extraction API: IP geolocation, domain WHOIS/DNS/SSL checks, URL health, web search, and page content extraction. Settled in Nano (XNO), no signup or API key needed. `#paid`
 
 ### Human Resources
 

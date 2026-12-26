@@ -500,6 +500,7 @@ Use these hashtags in search to filter out the tools
 ## Developer Tools
 
 *   [12happy MCP (⭐0)](https://github.com/12happyhq/12happy-mcp) - MCP server for 12happy uptime monitoring: create monitors, read uptime reports and incidents, and start maintenance windows from Claude, Cursor or VS Code. Needs a 12happy API key; the Free plan includes one. `#freemium` `#mcp`
+*   [9RouterX](https://9routerx.yanstd.dev/) - MIT-licensed, self-hosted single-binary Go LLM gateway and token saver with an embedded dashboard, routing coding agents across 416 provider entries and 248 free models with OpenAI, Anthropic, and Gemini format translation ([GitHub (⭐425)](https://github.com/yanstd888/9routerx)). `#free` `#opensource` `#api`
 *   [AI API Gateway Rankings (⭐574)](https://github.com/lmdk321321/AI-API-Gateway-Rankings) - Free reference comparing published input and output token rates across LLM API gateways. `#free`
 *   [AI Code Reviewer](https://ai-code-reviewer.com/) - Efficient automated code review solution. \`\`
 *   [Agent Island](https://github.com/tristan666666/agent-island) - Free, MIT-licensed native companion for Claude, Codex, Antiity, Grok, and Cursor, with local session status, your-turn alerts, and provider usage views. `#free` `#opensource`
@@ -696,7 +697,6 @@ Use these hashtags in search to filter out the tools
 *   [UI Verify](https://uiverify.ai/) - Visual regression testing for coding agents: screenshots your Storybook, Playwright or Vitest tests on each pull request, an AI judge labels each change, and an MCP server lets Claude Code, Cursor or Codex review the diffs. `#freemium` `#testing`
 *   [v0](https://v0.dev/) - AI-powered UI component generator by Vercel. `#free`
 *   [Vectoree](https://vectoree.ai/) - Hosted backend for coding agents with one project key for models from xAI, OpenAI, Google, Anthropic and DeepSeek through an OpenAI-compatible gateway, plus auth, Postgres, object storage, a CLI and an agent skill, billed pay-as-you-go. `#paid` `#api` `#llm`
-*   [Vend](https://extract.paypercall.dev) - Pay-per-call web intel and data-extraction API: IP geolocation, domain WHOIS/DNS/SSL checks, URL health, web search, and page content extraction. Settled in Nano (XNO), no signup or API key needed. `#paid`
 *   [Vercel AI SDK](https://sdk.vercel.ai/) - TypeScript toolkit for building AI-powered applications with streaming, agents, and tool calling. `#free` `#opensource`
 *   [ViaSocket](https://viasocket.com/) - Infrastructure for building apps and AI agents, with integrations, automation and AI capabilities, through its hosted remote MCP server (<https://connect.viasocket.com/mcp>, OAuth sign-in). `#mcp`
 *   [VideoGen API](https://videogen.io/videogen-api) - REST API with TypeScript and Python SDKs for creating editable marketing videos from storyboards, scripts and voiceovers, then editing and exporting projects; a VideoGen account and paid generation credits are required. `#paid` `#api`
@@ -754,6 +754,7 @@ Use these hashtags in search to filter out the tools
 *   [PackScena](https://packscena.com/) - AI product-photo backgrounds and scenes through an invitation trial, with product details requiring human review (AI-assisted listing submitted on behalf of the project). `#trial` `#product-photography` `#free`
 *   [PixGT](https://www.pixgt.cn) - AI e-commerce visual studio that turns white-background product photos into commercial scenes, virtual clothing try-on, model swaps, accessory try-on, and short showcase videos. `#ecommerce` `#product-photography` `#freemium`
 *   [PlushSource MCP (⭐0)](https://github.com/quickman924/plushsource-mcp) - MCP server that lets AI assistants search and compare the 55 custom plush manufacturers in the PlushSource directory (plushsource.com) by MOQ, lead time and OEM/ODM, with facts compiled from each manufacturer's website. `#opensource` `#mcp` `#free`
+*   [SellVivid](https://sellvivid.com/) - AI product photography for marketplace sellers, with listing image sets, optional paid video and separate free browser-based marketplace checkers; generated details require review. `#freemium` `#product-photography`
 *   [Shop Guru AI](https://www.shopguru.io/) - Analyze customer reviews, providing you with trusted answers based on specific product information. `#free`
 *   [Xiyu](https://xiyu.taobao.com/) - Taobao ecosystem secure login entry gateway. 87 `#free`
 *   [YOO Resume](https://yooresume.com/) - Taoist cultural products and ritual services. `#paid`
@@ -1356,6 +1357,7 @@ Use these hashtags in search to filter out the tools
 ## Real Estate
 
 *   [Altyst](https://altyst.ai/) - Turns a commercial property's address, listing link, or offering memorandum into a full editable underwriting model with cash flows, IRR, and DSCR. `#paid`
+*   [Baywick](https://www.baywick.co.uk/developers/mcp/) - Hosted, read-only MCP server that lets AI assistants compare recorded house sales in England and Wales, check a budget and explain a home estimate. `#free` `#mcp`
 *   [CoworkingView MCP](https://coworkingview.com/en/mcp) - Hosted MCP server and REST API that let AI assistants search and compare coworking spaces and private offices in Europe and the UAE, with operator-published prices. `#free` `#mcp`
 *   [EmptyRoom AI](https://emptyroomai.com/) - Furnish vacant listing photos in any style for agents and sellers, with unlimited free restages. `#paid`
 *   [HomeByte](https://homebyte.com/) - Find your dream home with the most advanced home search on the planet. `#free`
@@ -1429,6 +1431,7 @@ Use these hashtags in search to filter out the tools
 *   [AIRanked](https://geochecktool.com/) - Free AI visibility checker for tracking brand mentions across ChatGPT, Perplexity, and Google AI Overview. `#free` `#seo`
 *   [Akii: SEO & AI Search Optimizer](https://akii.com/portfolio#search-optimizer) - Audits sites, checks links, plans content, and adds JSON-LD with a free Claude Code plugin. `#free` `#opensource` `#seo`
 *   [AltoRank](https://altorank.co/) - Open-source SEO content software that researches what your buyers search for and drafts sourced articles; self-host it free or use the hosted version. `#freemium` `#seo` `#opensource`
+*   [AskSERP](https://askserp.com/) - Hosted MCP server that lets AI assistants read your Google Search Console, Google Analytics and Bing Webmaster data; 15 free lookups, then a one-time payment. `#paid` `#mcp`
 *   [AutoBlogging Pro](https://autoblogging.pro/) - AI-Powered Content Automation for WordPress Blogs `#freemium`
 *   [BirchSeek](https://birchseek.com/) - Writes SEO articles from your Search Console and the pages that rank today, checks each claim against the page it cites, waits for your approval at topic, brief, draft and publish, and publishes to your own site or lets AI agents drive it through MCP. `#paid` `#seo` `#mcp`
 *   [Blawgy](https://blawgy.com/) - Writes and publishes SEO blog posts to WordPress, Shopify, Webflow, Wix, Framer, Ghost and Duda, with an MCP server so any AI agent can research keywords, manage the plan and publish. `#paid` `#seo`
@@ -1437,8 +1440,10 @@ Use these hashtags in search to filter out the tools
 *   [Frase](https://www.frase.io/) - Content optimization tool that helps businesses create SEO-friendly content quickly and easily. `#paid`
 *   [Frizerly](https://www.thefrizerly.com/) - AI agent that learns your business and competitors to automatically publish SEO blogs. `#paid`
 *   [GrowthBar](https://www.growthbarseo.com/) - SEO tool designed to help marketers, bloggers, and content teams create SEO-friendly content. `#paid`
+*   [GSC PAP](https://gscpap.com/) - Hosted MCP server that lets Claude, ChatGPT and Cursor read your own Search Console, GA4 and Bing data after a Google sign-in. Read-only on Google and Bing. `#free` `#mcp`
 *   [LogNorm](https://lognorm.com/) - SEO and GEO growth backlog worked by AI agents (Claude Code, Codex, Cursor) via MCP. `#freemium` `#seo`
 *   [Originality.ai](https://originality.ai) - AI and plagiarism checker aimed at publishers and SEO teams vetting freelance and AI-assisted content. `#freemium`
+*   [QueryMint](https://querymint.pages.dev/) - Free browser-only Google Search Console CSV analyzer that detects keyword cannibalization, striking-distance CTR opportunities, and topic clusters locally with zero upload and instant CSV/Markdown fix plans. `#free` `#seo`
 *   [Robot Speed](https://www.robot-speed.com/mcp) - MCP server for SEO audits, page speed, meta tags, broken links, schema and AI visibility checks, with a free endpoint that needs no account and is rate-limited and read-only. `#freemium` `#seo` `#mcp`
 *   [Can AI Bots Read My Site? by Mydentify](https://mydentify.com/tools/ai-crawler-access-checker) - Free checker that reads robots.txt and page-level directives, then tests whether OpenAI and Anthropic crawlers can reach a public page; it reports search, user-requested retrieval, and training access separately. `#free` `#seo`
 *   [CancelYourSaaS](https://cancelyoursaas.com/) - Six free open-source MCP servers that run locally for Claude and AI agents: clip long videos into captioned vertical shorts, make TikTok slideshows, write and publish SEO articles, check Search Console and AI visibility, detect AI-sounding copy, and manage X posts. `#free` `#opensource` `#mcp` `#seo`
@@ -1446,6 +1451,7 @@ Use these hashtags in search to filter out the tools
 *   [Seonix](https://seonix.ai/) - Audits a website, plans topics, writes and publishes SEO articles to WordPress, Shopify, Webflow, Ghost or Wix, and connects AI agents through an MCP server. `#freemium` `#seo` `#mcp`
 *   [Serplux](https://serplux.com/) - AI Growth Agents to Boost Traffic, Rankings & Sales - 24/7 `#paid`
 *   [Surfer SEO](https://surferseo.com/) - SEO tool that helps users optimize their content for better search engine rankings. `#paid`
+*   [The SEO Agent](https://www.theseoagent.ai) - Finds keywords with real search data, shows an outline to approve, writes a fact-checked article, publishes to WordPress, Webflow, Shopify, Ghost, and others, and has a hosted MCP server. `#paid` `#seo` `#mcp`
 *   [Verand](https://verand.ai/) - Writes articles from your own expertise, blocks non-compliant claims before they publish, and tracks your rankings and mentions in AI answers. `#paid` `#seo`
 
 **[⬆️ Back to Top](#table-of-contents)**
@@ -1484,6 +1490,7 @@ Use these hashtags in search to filter out the tools
 *   [Not Human Search](https://nothumansearch.ai/) - Agent-first search engine indexing 8,000+ MCP servers and AI tools, ranked by agentic readiness. REST API + MCP server. `#free`
 *   [search-console-mcp (⭐8)](https://github.com/sudomichael/search-console-mcp) - Google Search Console for any MCP client - 30-second login, no Google Cloud project. Read-only. `#opensource` `#mcp`
 *   [ToolWorthy](https://www.toolworthy.ai/) - Discover and compare AI software by task and industry; free browsing with separate paid maker listings. `#freemium`
+*   [ZoneIA](https://zoneia.fr/) - French-language directory of 480+ AI tools, with dated prices and their sources, comparisons, and a read-only API and remote MCP server without a key. `#free` `#mcp`
 
 **[⬆️ Back to Top](#table-of-contents)**
 
@@ -1564,6 +1571,7 @@ Use these hashtags in search to filter out the tools
 
 *   [AI Rap Video](https://airapvideo.us/) - AI rap video generator: write or draft rap lyrics, pick a photo, original character or duo, and get a short lip-synced rap clip (8-15s); packs from $4.99. `#paid`
 *   [airapvideo](https://ai-rap-video.asia/) - Vocals + photo to 9:16 lip-sync rap video; packs from $8.88. `#paid`
+*   [AIVD](https://aivd.ai/) - Multi-model pay-per-clip AI video studio (Seedance 2.6, Veo 3.1, Kling 4.5, Wan 3.0) with live per-second cost benchmark; packs from $4.90. `#paid`
 *   [AIVG](https://ai-video-generators.com/image-to-video) - Animate a photo into a short video with a choice of AI video models. `#paid`
 *   [Alors on Danse AI](https://tryalorsondanse.video/) - Two photos to \~15s white-studio duo dance; packs from $8.88. `#paid`
 *   [AVCLabs](https://www.avclabs.com/) - 100% free automatic video background remover. `#free`
@@ -1592,7 +1600,7 @@ Use these hashtags in search to filter out the tools
 *   [Crisp Video](https://crispvideo.app/) - Restores, denoises and upscales old video and VHS transfers up to 4K offline on a Mac or Windows PC, with a timeline editor. `#freemium` `#video`
 *   [Cuecaps](https://cuecaps.com/) - Word-by-word captions, automatic cuts and dubbing into 90+ languages for Shorts, TikTok and Reels, made in the browser so the video never uploads; exports MP4, transparent overlays and SRT/VTT. `#freemium`
 *   [Cutout.Pro](https://www.cutout.pro/) - AI-based video background removal tool. `#free`
-*   [CutVoke (⭐66)](https://github.com/frankShan001/CutVoke) - Local-first desktop video editor where Claude Code, Codex, Cursor or any MCP client edits the same multi-track timeline you finish by hand. `#free` `#opensource`
+*   [CutVoke (⭐76)](https://github.com/frankShan001/CutVoke) - Local-first desktop video editor where Claude Code, Codex, Cursor or any MCP client edits the same multi-track timeline you finish by hand. `#free` `#opensource`
 *   [D-ID](https://www.d-id.com/) - D-ID is a platform to generate videos. `#freemium`
 *   [Daydream](https://daydream.ai/) - professional-level video from input stories. `#free`
 *   [Decohere](https://decohere.ai/) - High-precision extremely fast AI generator. `#free`
@@ -1652,6 +1660,7 @@ Use these hashtags in search to filter out the tools
 *   [MetaMirror](https://metamirror.io/) - transforms scripts into videos viaSymbiosis engine. `#paid`
 *   [Moonvalley](https://moonvalley.ai/) - AI-powered video generation with advanced editing capabilities `#freemium`
 *   [Mootion](https://mootion.com/) - 3D animation and digital creative hub. `#free`
+*   [Movoa](https://movoa.ai/) - Unlimited AI video generator with sound: on paid plans the tenth take of a shot costs what the first did, and your first clip is free to make right now. Includes a hosted MCP server for Claude, Cursor, and ChatGPT. `#freemium` `#mcp`
 *   [Neattrim](https://neattrim.com/) - Video, audio and image toolkit: trim, compress, convert, subtitle, transcribe and translate media, also through its hosted remote MCP server (<https://api.neattrim.com/mcp>, OAuth sign-in). `#freemium` `#mcp`
 *   [Nolyn](https://www.nolyn.ai/tools/viral-video-remake) - Remakes a reference TikTok with a product photo, using the original clip’s hook and shot order. `#freemium`
 *   [OpenClips MCP](https://openclips.ai/mcp/) - Hosted remote MCP server (<https://mcp.openclips.ai>, OAuth sign-in, no API key) that generates AI videos, images and ads in OpenClips from a product link or photo, with the exact credit cost shown before each render. `#freemium` `#mcp`
@@ -1756,6 +1765,7 @@ Use these hashtags in search to filter out the tools
 *   [Dearovo](https://www.dearovo.com/) - AI relationship message writer with context, tone, and length controls. `#freemium`
 *   [Dragon Fruit Writing](https://pitaya.ai/) - Typo and grammar assistance software. 119 `#free`
 *   [FlowUs AI](https://flowus.cn/) - Collaborative documents and knowledge management. 93 `#free`
+*   [fluff-scan (⭐0)](https://github.com/tonydzi/fluff-scan) - Offline command-line scanner that marks filler words, bureaucratese, unsupported praise and typical AI-slop phrases in English and Russian text, with line and column for each hit and an exit code for CI. `#opensource` `#free` `#writing`
 *   [Free Essay Generator](https://academichelp.net/free-essay-generator/) - Assists students and writers in creating high-quality essays effortlessly. `#free`
 *   [Gaoding AI Copywriting](https://www.gaoding.com/) - One-stop design and marketing copy solutions. 94 `#free`
 *   [Gaoyi AI Thesis](https://gaoyi.ai/) - Original thesis creation with unlimited outlines. 135 `#paid`

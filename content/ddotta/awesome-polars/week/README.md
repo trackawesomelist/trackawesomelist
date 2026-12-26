@@ -12,8 +12,13 @@ A curated list of Polars talks, tools, examples & articles. Contributions welcom
 
 *   [datagrade (⭐1)](https://github.com/ohalukdemirhan/datagrade/tree/main/python) - Data quality scores for Polars and pandas DataFrames on the ISO/IEC 25012 model, with no schema or data dictionary needed, by [@ohalukdemirhan](https://github.com/ohalukdemirhan).
 
+### Polars plugins / Finance
+
+*   [fin-primitives](https://gitlab.com/mattbusel/fin-primitives) - Trading indicators from a Rust core with a `pl.col(...).fp` expression namespace (SMA, EMA, RSI, MACD, works per group with `.over()`) and a `df.fp` DataFrame namespace (ATR, MACD, Bollinger Bands) by [@mattbusel](https://gitlab.com/mattbusel).
+
 ### Rust / Miscellaneous
 
+*   [GeoPolars (⭐1k)](https://github.com/pola-rs/geopolars) - Geospatial data types and operations for Polars.
 *   [rusmlai (⭐1)](https://github.com/KartikAg13/rusmlai) - Rust library for tabular machine learning built on Polars, with an API that follows pandas, scikit-learn and seaborn names, by [@KartikAg13](https://github.com/KartikAg13).
 
 ### Tools Built with Polars / Miscellaneous
@@ -22,6 +27,7 @@ A curated list of Polars talks, tools, examples & articles. Contributions welcom
 
 ### Tutorials & workshops / Miscellaneous
 
+*   [Python-Polars-Tips-and-Tricks (⭐31)](https://github.com/yuki-kakegawa/Python-Polars-Tips-and-Tricks) - Collection of source code demonstrating tips and tricks in Polars by [@yuki-kakegawa](https://github.com/yuki-kakegawa).
 *   [Weighted percentages with Polars](https://maestrogtm.com/linkedin-ad-format-study/polars/) - Calculate weighted and unweighted shares from a CSV, check repeated totals, and keep groups with zero matches using conditional aggregation in Python.
 
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
@@ -65,10 +71,6 @@ A curated list of Polars talks, tools, examples & articles. Contributions welcom
 ### Polars plugins / Data Manipulation
 
 *   [polars-bigquery-client (⭐17)](https://github.com/pola-rs/polars-bigquery-client) - BigQuery client for Polars by [@pola-rs](https://github.com/pola-rs).
-
-### Polars plugins / Finance
-
-*   [fin-primitives (⭐19)](https://github.com/Mattbusel/fin-primitives) - Trading indicators from a Rust core with a `pl.col(...).fp` expression namespace (SMA, EMA, RSI, MACD, works per group with `.over()`) and a `df.fp` DataFrame namespace (ATR, MACD, Bollinger Bands) by [@Mattbusel](https://github.com/Mattbusel).
 
 ## [Nov 09 - Nov 15, 2026](/content/2026/45/README.md)
 
@@ -303,10 +305,6 @@ A curated list of Polars talks, tools, examples & articles. Contributions welcom
 ### Polars plugins / Data Manipulation
 
 *   [diffly (⭐50)](https://github.com/Quantco/diffly) - Python utility for programatically identifying differences between Polars DataFrames including schema differences, row-level mismatches, and column value changes by [@Quantco](https://github.com/Quantco).
-
-### Polars plugins / Miscellaneous
-
-*   [raffalib-python](https://github.com/raffaem/raffalib-python) - [STATA](https://www.stata.com/)-like logging capabilities by [@raffaem](https://github.com/raffaem).
 
 ## [Feb 16 - Feb 22, 2026](/content/2026/7/README.md)
 
@@ -804,7 +802,7 @@ A curated list of Polars talks, tools, examples & articles. Contributions welcom
 ### Talks and videos / Miscellaneous
 
 *   [Polars - An Optimized Dataframe Library](https://www.youtube.com/watch?v=6FEvTwmMbOo) ⏳ 84 min - A video that compares the main features of Polars with those of Pandas, with a focus on speeding up your data pipeline by [@mattharrison](https://github.com/mattharrison).
-*   [DataFrames on steroids with Polars](https://www.youtube.com/watch?v=U5Gl_X6Z7Lk) ⏳ 42 min - A video that demonstrates Polars for Python and shows how much faster it is compared to pandas while remaining just as convenient by [@prosoitos](https://github.com/prosoitos). Slides are available [here](https://mint.westdri.ca/python/wb_polars_slides#/title-slide).
+*   [DataFrames on steroids with Polars](https://www.youtube.com/watch?v=U5Gl_X6Z7Lk) ⏳ 42 min - A video that demonstrates Polars for Python and shows how much faster it is compared to pandas while remaining just as convenient by [@mhburle](https://github.com/mhburle). Slides are available [here](https://mint.westdri.ca/python/pl/wb_polars_slides.html).
 
 ## [Apr 22 - Apr 28, 2024](/content/2024/17/README.md)
 
@@ -818,19 +816,15 @@ A curated list of Polars talks, tools, examples & articles. Contributions welcom
 
 ## [Apr 08 - Apr 14, 2024](/content/2024/15/README.md)
 
-### Tutorials & workshops / Miscellaneous
-
-*   [Python-Polars-Tips-and-Tricks (⭐31)](https://github.com/StuffbyYuki/Python-Polars-Tips-and-Tricks) - Collection of source code demonstrating tips and tricks in Polars by [@StuffbyYuki](https://github.com/StuffbyYuki).
-
 ### Blog posts / Miscellaneous
 
 *   [How to JOIN datasets in Polars … compared to Pandas](https://www.confessionsofadataguy.com/how-to-join-datasets-in-polars-compared-to-pandas/) - A blog post compares dataframe joins in Polars vs Pandas by [@danielbeach](https://github.com/danielbeach).
-*   [DuckDB vs Polars - Which One Is Faster?](https://medium.com/@yukithejapanese/duckdb-vs-polars-which-one-is-faster-61e73a7680e0) - An unofficial benchmark on DuckDB and Polars by [@StuffbyYuki](https://github.com/StuffbyYuki).
+*   [DuckDB vs Polars - Which One Is Faster?](https://medium.com/@yukithejapanese/duckdb-vs-polars-which-one-is-faster-61e73a7680e0) - An unofficial benchmark on DuckDB and Polars by [@yuki-kakegawa](https://github.com/yuki-kakegawa).
 
 ### Talks and videos / Miscellaneous
 
 *   [Polars is the Pandas killer | PyData Tel Aviv 2024](https://www.youtube.com/watch?v=sepiszMSvBs) ⏳ 22 min - A video that  shows how Polars is competing head to head with scale, speed and ease of use for dataframe solution in python by Igor Mintz.
-*   [Polars-Cookbook in Python (⭐364)](https://github.com/PacktPublishing/Polars-Cookbook) - Polars cookbook with organized by Python notebooks and chapter by [@StuffbyYuki](https://github.com/StuffbyYuki).
+*   [Polars-Cookbook in Python (⭐364)](https://github.com/PacktPublishing/Polars-Cookbook) - Polars cookbook with organized by Python notebooks and chapter by [@yuki-kakegawa](https://github.com/yuki-kakegawa).
 
 ## [Apr 01 - Apr 07, 2024](/content/2024/14/README.md)
 
@@ -1103,8 +1097,8 @@ A curated list of Polars talks, tools, examples & articles. Contributions welcom
 
 ### Blog posts / Miscellaneous
 
-*   [Pandas vs Polars – Speed Comparison](https://stuffbyyuki.com/pandas-vs-polars-speed-comparison/) - A blog post that compares the performance of Polars, Pandas and Pandas 2.0 by [@StuffbyYuki](https://github.com/StuffbyYuki). Code used is available on Github [here (⭐31)](https://github.com/StuffbyYuki/Python-Polars-Tips-and-Tricks/tree/main/pandas_vs_polars).
-*   [LazyFrame vs DataFrame in Polars – Performance Comparison](https://stuffbyyuki.com/lazyframe-vs-dataframe-in-polars-performance-comparison/) - A blog post that introduces what LazyFrame is in Polars and its performance gain compared to DataFrame by [@StuffbyYuki](https://github.com/StuffbyYuki). Code used is available on Github [here (⭐31)](https://github.com/StuffbyYuki/Python-Polars-Tips-and-Tricks/tree/main/lazyframe_vs_dataframe).
+*   [Pandas vs Polars – Speed Comparison](https://stuffbyyuki.com/pandas-vs-polars-speed-comparison/) - A blog post that compares the performance of Polars, Pandas and Pandas 2.0 by [@yuki-kakegawa](https://github.com/yuki-kakegawa). Code used is available on Github [here (⭐31)](https://github.com/yuki-kakegawa/Python-Polars-Tips-and-Tricks/tree/main/pandas_vs_polars).
+*   [LazyFrame vs DataFrame in Polars – Performance Comparison](https://stuffbyyuki.com/lazyframe-vs-dataframe-in-polars-performance-comparison/) - A blog post that introduces what LazyFrame is in Polars and its performance gain compared to DataFrame by [@yuki-kakegawa](https://github.com/yuki-kakegawa). Code used is available on Github [here (⭐31)](https://github.com/yuki-kakegawa/Python-Polars-Tips-and-Tricks/tree/main/lazyframe_vs_dataframe).
 
 ## [May 29 - Jun 04, 2023](/content/2023/22/README.md)
 
@@ -1239,10 +1233,6 @@ A curated list of Polars talks, tools, examples & articles. Contributions welcom
 ### Polars plugins / General utilities / Performance
 
 *   [polars for Python (⭐41k)](https://github.com/pola-rs/polars/tree/master/py-polars) - [Python](https://www.python.org/) `polars` package to use polars DataFrame from Python.
-
-### Rust / Miscellaneous
-
-*   [GeoPolars](https://geopolars.org/) `Geopolars` pre-alpha Rust crate that extends the Polars DataFrame library for use with geospatial data (not in active development - see [top of readme (⭐1k)](https://github.com/geopolars/geopolars)).
 
 ### R / Miscellaneous
 

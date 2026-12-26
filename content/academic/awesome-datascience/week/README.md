@@ -8,6 +8,10 @@
 
 ## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
 
+### Tools
+
+*   [Dex (⭐169)](https://github.com/exmergo/dex) - Open-source agent skills for analytics engineering: profile warehouse tables read-only with PII flags and verified joins, author dbt models and semantic layers as reviewable diffs, and detect schema drift.
+
 ### Tutorials
 
 *   [The Data Science Journey (⭐14)](https://github.com/Kanakbaghel/The_Data_Science_Journey) - An open-source learning hub with structured notes, cheat sheets, and curated tutorials covering Python, SQL, Machine Learning algorithms, NLP, Business Analytics, and GenAI.
@@ -221,10 +225,6 @@
 *   [Awesome Python Math Packages (⭐19)](https://github.com/VascoSch92/awesome-python-math-packages) - A curated list of Python packages for mathematics, from linear algebra and optimization to statistics and topology.
 
 ## [Oct 26 - Nov 01, 2026](/content/2026/43/README.md)
-
-### Tools
-
-*   [Dex (⭐165)](https://github.com/exmergo/dex) - Open-source agent skills for analytics engineering: profile warehouse tables read-only with PII flags and verified joins, author dbt models and semantic layers as reviewable diffs, and detect schema drift.
 
 ### Tutorials
 
@@ -570,7 +570,7 @@
 
 ### General Machine Learning Packages / Deep Learning architectures
 
-*   [jSciPy (⭐26)](https://github.com/hissain/jscipy) - A Java port of SciPy's signal processing module, offering filters, transformations, and other scientific computing utilities.
+*   [jSciPy (⭐27)](https://github.com/hissain/jscipy) - A Java port of SciPy's signal processing module, offering filters, transformations, and other scientific computing utilities.
 
 ### Books / Visualization Tools
 
@@ -771,7 +771,7 @@
 ### General Machine Learning Packages / Deep Learning architectures
 
 *   [XGBoost (⭐29k)](https://github.com/dmlc/xgboost)
-*   [CatBoost (⭐9.2k)](https://github.com/catboost/catboost)
+*   [CatBoost (⭐9.3k)](https://github.com/catboost/catboost)
 
 ### Deep Learning Packages / Visualization Tools
 
@@ -1558,7 +1558,7 @@
 *   [sklearn-crfsuite (⭐441)](https://github.com/TeamHG-Memex/sklearn-crfsuite)
 *   [sklearn-deap (⭐772)](https://github.com/rsteca/sklearn-deap)
 *   [sklearn-evaluation (⭐3)](https://github.com/edublancas/sklearn-evaluation)
-*   [scikit-image (⭐6.6k)](https://github.com/scikit-image/scikit-image)
+*   [scikit-image (⭐6.7k)](https://github.com/scikit-image/scikit-image)
 *   [scikit-opt (⭐6.7k)](https://github.com/guofei9987/scikit-opt)
 *   [scikit-posthocs (⭐389)](https://github.com/maximtrp/scikit-posthocs)
 *   [pystruct (⭐668)](https://github.com/pystruct/pystruct)

@@ -12,6 +12,10 @@
 
 *   **CodeDepends** :warning: — Static Code Analysis for R.
 
+### Multiple languages / [Other](#other-1)
+
+*   [Oxlint](https://oxc.rs/docs/guide/usage/linter) — A high-performance linter for JavaScript and TypeScript built on the Oxc compiler stack. It is 50 to 100 times faster than ESLint and includes more than 885 rules covering ESLint core, TypeScript, React, Jest and other popular plugins, with useful defaults and no configuration required.
+
 ### Other / [Other](#other-1)
 
 *   [qark (⭐3.4k)](https://github.com/linkedin/qark) — Tool to look for several security related Android application vulnerabilities.
@@ -215,7 +219,7 @@
 *   **effective\_dart** :warning: — Linter rules corresponding to the guidelines in Effective Dart
 *   **sobelow** :warning: — Security-focused static analysis for the Phoenix Framework.
 *   **Primitive Erlang Security Tool (PEST)** :warning: — A tool to do a basic scan of Erlang source code and report any function calls that may cause Erlang source code to be insecure.
-*   [unconvert (⭐391)](https://github.com/mdempsky/unconvert) — Detect redundant type conversions.
+*   [unconvert (⭐390)](https://github.com/mdempsky/unconvert) — Detect redundant type conversions.
 *   **deadcode** :warning: — Finds unused code.
 *   **dogsled** :warning: — Finds assignments/declarations with too many blank identifiers.
 *   **golint** :warning: — Prints out coding style mistakes in Go source code.
@@ -1269,7 +1273,7 @@
 *   [Pysa](https://pyre-check.org/docs/pysa-basics.html) — A tool based on Facebook's pyre-check to identify potential security issues in Python code identified with taint analysis.
 *   [pytype](https://google.github.io/pytype) — A static type analyzer for Python code.
 *   [unimport](https://unimport.hakancelik.dev) — A linter, formatter for finding and removing unused import statements.
-*   [vulture (⭐5k)](https://github.com/jendrikseipp/vulture) — Find unused classes, functions and variables in Python code.
+*   [vulture (⭐5.1k)](https://github.com/jendrikseipp/vulture) — Find unused classes, functions and variables in Python code.
 *   [lintr (⭐1.3k)](https://github.com/jimhester/lintr) — Static Code Analysis for R.
 *   [styler](https://styler.r-lib.org) — Formatting of R source code files and pretty-printing of R code.
 *   [bundler-audit (⭐2.8k)](https://github.com/rubysec/bundler-audit) — Audit Gemfile.lock for gems with security vulnerabilities reported in [Ruby Advisory Database (⭐1.1k)](https://github.com/rubysec/ruby-advisory-db).

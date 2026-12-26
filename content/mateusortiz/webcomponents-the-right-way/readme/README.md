@@ -33,6 +33,8 @@ A curated list of awesome Web Components resources.
 *   [Guides](#guides)
     *   [Accessibility](#accessibility)
     *   [Best Practices](#best-practices)
+    *   [Custom Elements Manifest](#custom-elements-manifest)
+    *   [Performance and Internals](#performance-and-internals)
     *   [Server-Side Rendering](#server-side-rendering)
     *   [Styling](#styling)
     *   [Tutorials](#tutorials)
@@ -168,6 +170,7 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 *   [How to Make Accessible Web Components — a Brief Guide](https://www.sitepoint.com/accessible-web-components/)
 *   [Managing focus in the shadow DOM](https://nolanlawson.com/2021/02/13/managing-focus-in-the-shadow-dom/)
 *   [Reference Target for Cross-Root ARIA (⭐4.5k)](https://github.com/WICG/webcomponents/blob/gh-pages/proposals/reference-target-explainer.md)
+*   [Shadow DOM and accessibility: the trouble with ARIA](https://nolanlawson.com/2022/11/28/shadow-dom-and-accessibility-the-trouble-with-aria/)
 *   [Shadow DOM Focus Delegation: Getting delegatesFocus Right](https://blog.master.dev/shadow-dom-focus-delegation-getting-delegatesfocus-right/)
 *   [The Guide to Accessible Web Components](https://www.erikkroes.nl/blog/accessibility/the-guide-to-accessible-web-components-draft/)
 *   [Web Components and accessibility](https://www.accessibility-developer-guide.com/knowledge/web-components/)
@@ -186,8 +189,31 @@ CSS Shadow Parts allow developers to expose certain elements inside Shadow DOM f
 *   [Managing event listeners in custom elements](https://knowler.dev/blog/managing-event-listeners-in-custom-elements)
 *   [Open Web Components Recommendations](https://open-wc.org)
 *   [Supporting both automatic and manual registration of custom elements](https://component.kitchen/blog/posts/supporting-both-automatic-and-manual-registration-of-custom-elements)
+*   [Web Component Best Practices](https://cianfrani.dev/posts/web-component-best-practices/)
+*   [Web Components as Progressive Enhancement](https://cloudfour.com/thinks/web-components-as-progressive-enhancement/)
+*   [Web Components Orientation](https://developer.chrome.com/docs/modern-web-guidance/guides/html/web-components)
 *   [Who doesn't love some slots?](https://dev.to/westbrook/who-doesnt-love-some-s-3de0)
 *   [Your Content in Shadow DOM Portals](https://dev.to/westbrook/your-content-in-shadow-dom-portals-3cdb)
+
+### Custom Elements Manifest
+
+*   [cem](https://bennypowers.dev/cem/) - Command-line tool with a manifest generator, development server, language server, and MCP server.
+*   [Custom Elements Manifest Analyzer](https://custom-elements-manifest.open-wc.org) - Generates a manifest from the source code of web components.
+*   [Custom Elements Manifest schema (⭐514)](https://github.com/webcomponents/custom-elements-manifest)
+*   [The killer feature of Web Components](https://daverupert.com/2025/10/custom-elements-manifest-killer-feature/)
+*   [The Missing Link for Web Components](https://blog.master.dev/the-missing-link-for-web-components/)
+*   [WC Toolkit](https://wc-toolkit.com) - Tools for documentation, validation, editor support, and framework integrations based on the Custom Elements Manifest.
+*   [You Should Be Shipping a Manifest with Your Web Components](https://dev.to/stuffbreaker/you-should-be-shipping-a-manifest-with-your-web-components-2da0)
+
+### Performance and Internals
+
+*   [Does shadow DOM improve style performance?](https://nolanlawson.com/2021/08/15/does-shadow-dom-improve-style-performance/)
+*   [How fast are web components?](https://plainvanillaweb.com/blog/articles/2024-09-06-how-fast-are-web-components/)
+*   [How Firefox renders web components](https://castastrophe.blog/guides/gecko-web-components-rendering/)
+*   [Making Your Data-Intensive Custom Elements Faster](https://dev.to/stuffbreaker/making-your-data-intensive-custom-elements-faster-25if)
+*   [Performance monitoring for web components](https://castastrophe.blog/performance-monitoring-for-web-components/)
+*   [Style scoping versus shadow DOM: which is fastest?](https://nolanlawson.com/2022/06/22/style-scoping-versus-shadow-dom-which-is-fastest/)
+*   [WPE performance considerations: shadow DOM](https://blogs.igalia.com/plampe/wpe-performance-considerations-shadow-dom/)
 
 ### Server-Side Rendering
 
@@ -202,11 +228,12 @@ Articles about rendering web components on the server, with or without Declarati
 
 ### Styling
 
+*   [A mental model for styling the Shadow DOM](https://knowler.dev/blog/a-mental-model-for-styling-the-shadow-dom)
 *   [Cross-Boundary CSS Features for Theming and Layout in Shadow DOM](https://shadow-dom-css.adobe.com/articles/cross-boundary-css-theming-layout-shadow-dom/)
-*   [Does shadow DOM improve style performance?](https://nolanlawson.com/2021/08/15/does-shadow-dom-improve-style-performance/)
+*   [Don't Rely on Default Attribute Values For Styling Web Components](https://dev.to/stuffbreaker/dont-rely-on-default-attribute-values-for-styling-web-components-1i1k)
 *   [How Nordhealth uses Custom Properties in Web Components](https://web.dev/articles/custom-properties-web-components)
 *   [Options for styling web components](https://nolanlawson.com/2021/01/03/options-for-styling-web-components/)
-*   [Style scoping versus shadow DOM: which is fastest?](https://nolanlawson.com/2022/06/22/style-scoping-versus-shadow-dom-which-is-fastest/)
+*   [Pros and cons of using Shadow DOM and style encapsulation](https://www.matuzo.at/blog/2023/pros-and-cons-of-shadow-dom)
 *   [Styling in the Shadow DOM With CSS Shadow Parts](https://css-tricks.com/styling-in-the-shadow-dom-with-css-shadow-parts/)
 *   [Web Component Pseudo-Classes and Pseudo-Elements are Easier Than You Think](https://css-tricks.com/web-component-pseudo-classes-and-pseudo-elements/)
 
@@ -220,7 +247,6 @@ Articles about rendering web components on the server, with or without Declarati
 *   [Lit: basics](https://open-wc.org/codelabs/basics/lit-html.html#0)
 *   [Lit for React Developers](https://codelabs.developers.google.com/codelabs/lit-2-for-react-devs#0)
 *   [Lit: intermediate](https://open-wc.org/codelabs/intermediate/lit-html.html#0)
-*   [The Missing Link for Web Components](https://blog.master.dev/the-missing-link-for-web-components/)
 *   [Using Modern Web Components](https://coryrylan.com/blog/using-modern-web-components)
 *   [Using Web Components in WordPress is Easier Than You Think](https://css-tricks.com/using-web-components-in-wordpress-is-easier-than-you-think/)
 *   [Web Components 101: Lit Framework](https://coderpad.io/blog/development/web-components-101-lit-framework/)
@@ -240,6 +266,8 @@ Articles about rendering web components on the server, with or without Declarati
 
 Opinionated articles and debates about the strengths and limitations of Web Components, with the newest listed first.
 
+*   [On writing the custom elements section for Modern Web Guidance](https://castastrophe.blog/on-writing-the-custom-elements-section-for-modern-web-guidance/)
+*   [Do web components have a future if nobody is writing them?](https://nolanlawson.com/2026/10/19/do-web-components-have-a-future-if-nobody-is-writing-them/)
 *   [Liskov's Gun: The parallel evolution of React and Web Components](https://www.baldurbjarnason.com/2024/liskovs-gun/)
 *   [Web Components are not Framework Components — and That’s Okay](https://lea.verou.me/blog/2024/wcs-vs-frameworks/)
 *   [Web components are okay](https://nolanlawson.com/2024/09/28/web-components-are-okay/)
@@ -418,7 +446,6 @@ Web Components can be used [with any framework](https://custom-elements-everywhe
 
 ### Tools
 
-*   [Custom Elements Manifest](https://custom-elements-manifest.open-wc.org/) - Codegen for Web Components.
 *   [@storybook/web-components](https://www.npmjs.com/package/@storybook/web-components) - UI development environment for plain web-component snippets.
 *   [@web/storybook-builder](https://modern-web.dev/docs/storybook-builder/overview/) - Storybook builder with support for Web Components.
 *   [Web Component Designer (⭐189)](https://github.com/node-projects/web-component-designer) - WYSIWYG designer for HTML pages and components, built as a web component.

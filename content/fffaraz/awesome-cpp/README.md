@@ -6,6 +6,12 @@ A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny
 
 [ Daily / [Weekly](/content/fffaraz/awesome-cpp/week/README.md) / [Overview](/content/fffaraz/awesome-cpp/readme/README.md) ]
 
+## [Dec 26, 2026](/content/2026/12/26/README.md)
+
+### Graphics
+
+*   [fastgltf (⭐641)](https://github.com/spnda/fastgltf) - A modern C++17/C++20 glTF 2.0 library focused on speed, correctness, and usability. \[MIT]
+
 ## [Dec 25, 2026](/content/2026/12/25/README.md)
 
 ### Graphics
@@ -5539,7 +5545,7 @@ A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny
 
 ### GUI
 
-*   [imgui (⭐77k)](https://github.com/ocornut/imgui) - Immediate Mode Graphical User Interface with minimal dependencies. \[MIT]
+*   [imgui (⭐78k)](https://github.com/ocornut/imgui) - Immediate Mode Graphical User Interface with minimal dependencies. \[MIT]
 
 ### Graphics
 

@@ -6,6 +6,16 @@ Curated list of fonts and everything
 
 [ Daily / [Weekly](/content/brabadu/awesome-fonts/week/README.md) / [Overview](/content/brabadu/awesome-fonts/readme/README.md) ]
 
+## [Dec 26, 2026](/content/2026/12/26/README.md)
+
+### Free fonts / Fonts
+
+*   [Yafta (⭐2)](https://github.com/elalmy/yafta) - Bold Arabic and Latin marker display font under the SIL OFL
+
+### Other / Event listeners for fonts loading on a web page
+
+*   [squigglist (⭐0)](https://github.com/monlex13/squigglist) - Command line tool that builds a font which underlines the words and phrases on your list
+
 ## [Dec 24, 2026](/content/2026/12/24/README.md)
 
 ### Free fonts / Fonts
@@ -143,7 +153,7 @@ Curated list of fonts and everything
 
 ### Programming fonts / Fonts
 
-*   [Iconic Fonts](https://github.com/iconicFonts/if) - Over 50 Patched Fonts with 60,000+ Icons for Terminal, Window Managers, and More!
+*   [Iconic Fonts (⭐70)](https://github.com/iconicFonts/if) - Over 50 Patched Fonts with 60,000+ Icons for Terminal, Window Managers, and More!
 
 ## [Apr 10, 2023](/content/2023/04/10/README.md)
 
@@ -303,7 +313,7 @@ Curated list of fonts and everything
 
 ### Programming fonts / Fonts
 
-*   [Lab Mono](https://github.com/hatsumatsu/Lab-Mono) - Geometric monospaced typeface
+*   [Lab Mono (⭐155)](https://github.com/hatsumatsu/Lab-Mono) - Geometric monospaced typeface
 
 ## [Feb 27, 2018](/content/2018/02/27/README.md)
 
@@ -341,7 +351,7 @@ Curated list of fonts and everything
 
 ### Emojis / Fonts
 
-*   [emojify.js](https://github.com/emojione/emojify.js) - A Javascript module to convert Emoji keywords to images
+*   [emojify.js (⭐1.8k)](https://github.com/emojione/emojify.js) - A Javascript module to convert Emoji keywords to images
 *   [emojione (⭐4.4k)](https://github.com/emojione/emojione) - EmojiOne™ is the open emoji standard
 
 ### Programming fonts / Fonts
@@ -370,9 +380,9 @@ Curated list of fonts and everything
 
 ### Emojis / Fonts
 
-*   [alfred-emoji-workflow](https://github.com/carlosgaldino/alfred-emoji-workflow) - Alfred 2 workflow for searching emoji codes
+*   [alfred-emoji-workflow (⭐633)](https://github.com/carlosgaldino/alfred-emoji-workflow) - Alfred 2 workflow for searching emoji codes
 *   [emoji-cheat-sheet.com (⭐6.3k)](https://github.com/WebpageFX/emoji-cheat-sheet.com) - A one pager for emojis on Campfire and GitHub
-*   [emoji-data-js](https://github.com/mroth/emoji-data-js) - Emoji encoding swiss army knife for NodeJS
+*   [emoji-data-js (⭐65)](https://github.com/mroth/emoji-data-js) - Emoji encoding swiss army knife for NodeJS
 *   [emoji-minesweeper (⭐906)](https://github.com/muan/emoji-minesweeper) - Minesweeper game made with emojis
 *   [emoji-regex (⭐1.9k)](https://github.com/mathiasbynens/emoji-regex) - A regular expression to match all Emoji-only symbols as per the Unicode Standard
 *   [emoji-rspec (⭐172)](https://github.com/cupakromer/emoji-rspec) - Custom Emoji Formatters for RSpec

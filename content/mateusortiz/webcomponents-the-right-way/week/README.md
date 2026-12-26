@@ -44,10 +44,31 @@ A curated list of awesome Web Components resources.
 ### Accessibility
 
 *   [Reference Target for Cross-Root ARIA (⭐4.5k)](https://github.com/WICG/webcomponents/blob/gh-pages/proposals/reference-target-explainer.md)
+*   [Shadow DOM and accessibility: the trouble with ARIA](https://nolanlawson.com/2022/11/28/shadow-dom-and-accessibility-the-trouble-with-aria/)
 
 ### Best Practices
 
 *   [Custom Element Best Practices](https://web.dev/articles/custom-elements-best-practices)
+*   [Web Component Best Practices](https://cianfrani.dev/posts/web-component-best-practices/)
+*   [Web Components as Progressive Enhancement](https://cloudfour.com/thinks/web-components-as-progressive-enhancement/)
+*   [Web Components Orientation](https://developer.chrome.com/docs/modern-web-guidance/guides/html/web-components)
+
+### Custom Elements Manifest
+
+*   [cem](https://bennypowers.dev/cem/) - Command-line tool with a manifest generator, development server, language server, and MCP server.
+*   [Custom Elements Manifest Analyzer](https://custom-elements-manifest.open-wc.org) - Generates a manifest from the source code of web components.
+*   [Custom Elements Manifest schema (⭐514)](https://github.com/webcomponents/custom-elements-manifest)
+*   [The killer feature of Web Components](https://daverupert.com/2025/10/custom-elements-manifest-killer-feature/)
+*   [WC Toolkit](https://wc-toolkit.com) - Tools for documentation, validation, editor support, and framework integrations based on the Custom Elements Manifest.
+*   [You Should Be Shipping a Manifest with Your Web Components](https://dev.to/stuffbreaker/you-should-be-shipping-a-manifest-with-your-web-components-2da0)
+
+### Performance and Internals
+
+*   [How fast are web components?](https://plainvanillaweb.com/blog/articles/2024-09-06-how-fast-are-web-components/)
+*   [How Firefox renders web components](https://castastrophe.blog/guides/gecko-web-components-rendering/)
+*   [Making Your Data-Intensive Custom Elements Faster](https://dev.to/stuffbreaker/making-your-data-intensive-custom-elements-faster-25if)
+*   [Performance monitoring for web components](https://castastrophe.blog/performance-monitoring-for-web-components/)
+*   [WPE performance considerations: shadow DOM](https://blogs.igalia.com/plampe/wpe-performance-considerations-shadow-dom/)
 
 ### Server-Side Rendering
 
@@ -60,7 +81,10 @@ A curated list of awesome Web Components resources.
 
 ### Styling
 
+*   [A mental model for styling the Shadow DOM](https://knowler.dev/blog/a-mental-model-for-styling-the-shadow-dom)
+*   [Don't Rely on Default Attribute Values For Styling Web Components](https://dev.to/stuffbreaker/dont-rely-on-default-attribute-values-for-styling-web-components-1i1k)
 *   [How Nordhealth uses Custom Properties in Web Components](https://web.dev/articles/custom-properties-web-components)
+*   [Pros and cons of using Shadow DOM and style encapsulation](https://www.matuzo.at/blog/2023/pros-and-cons-of-shadow-dom)
 
 ### Tutorials
 
@@ -71,6 +95,11 @@ A curated list of awesome Web Components resources.
 ### Examples
 
 *   [Nude UI (⭐235)](https://github.com/nudeui/nudeui) - Collection of accessible, customizable, ultra-light web components.
+
+### Advocacy
+
+*   [On writing the custom elements section for Modern Web Guidance](https://castastrophe.blog/on-writing-the-custom-elements-section-for-modern-web-guidance/)
+*   [Do web components have a future if nobody is writing them?](https://nolanlawson.com/2026/10/19/do-web-components-have-a-future-if-nobody-is-writing-them/)
 
 ### Case Studies
 
@@ -207,7 +236,7 @@ A curated list of awesome Web Components resources.
 
 *   [Managing event listeners in custom elements](https://knowler.dev/blog/managing-event-listeners-in-custom-elements)
 
-### Tutorials
+### Custom Elements Manifest
 
 *   [The Missing Link for Web Components](https://blog.master.dev/the-missing-link-for-web-components/)
 
@@ -330,7 +359,6 @@ A curated list of awesome Web Components resources.
 
 ### Tools
 
-*   [Custom Elements Manifest](https://custom-elements-manifest.open-wc.org/) - Codegen for Web Components.
 *   [@web/storybook-builder](https://modern-web.dev/docs/storybook-builder/overview/) - Storybook builder with support for Web Components.
 
 ### Talks and Podcasts
@@ -595,10 +623,13 @@ A curated list of awesome Web Components resources.
 *   [Dialogs and shadow DOM: can we make it accessible?](https://nolanlawson.com/2022/06/14/dialogs-and-shadow-dom-can-we-make-it-accessible/)
 *   [Managing focus in the shadow DOM](https://nolanlawson.com/2021/02/13/managing-focus-in-the-shadow-dom/)
 
-### Styling
+### Performance and Internals
 
 *   [Does shadow DOM improve style performance?](https://nolanlawson.com/2021/08/15/does-shadow-dom-improve-style-performance/)
 *   [Style scoping versus shadow DOM: which is fastest?](https://nolanlawson.com/2022/06/22/style-scoping-versus-shadow-dom-which-is-fastest/)
+
+### Styling
+
 *   [Web Component Pseudo-Classes and Pseudo-Elements are Easier Than You Think](https://css-tricks.com/web-component-pseudo-classes-and-pseudo-elements/)
 
 ### Component Libraries

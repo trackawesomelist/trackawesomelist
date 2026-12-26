@@ -6,6 +6,73 @@ A curated, self-refreshing directory of real open-source application codebases -
 
 [ Daily / [Weekly](/content/tortuvshin/open-source-flutter-apps/week/README.md) / [Overview](/content/tortuvshin/open-source-flutter-apps/readme/README.md) ]
 
+## [Dec 26, 2026](/content/2026/12/26/README.md)
+
+### Productivity
+
+*   [Biz Novel Studio](https://openappscout.com/apps/biz-novel-studio/) - An open-source AI novel writing studio that plans and writes a complete long-form novel chapter by chapter from a single idea, with the author in control. ([Source (⭐3.9k)](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant))
+*   [Graphite Flow](https://openappscout.com/apps/graphite-flow/) - A free, open-source Android notes app with Markdown, folders, reminders, widgets and encrypted backups. Designed for organizing personal notes entirely offline without accounts or cloud dependencies. ([Source (⭐53)](https://github.com/Webforgelabs-projects/Notes))
+*   [kwant](https://openappscout.com/apps/kwant/) - kwant is an open-source (AGPL-3.0), self-hosted team of AI agents in one Rust binary with a web UI. It is an open-source, self-hosted alternative to Grok Bot, Claude Duet and OpenAI Dots, run on a laptop, a VPS or with Docker. ([Source (⭐717)](https://github.com/alexsergivan/kwant))
+*   [Notchi](https://openappscout.com/apps/notchi/) - Notchi is a personal AI that lives in the Mac notch and menu bar. One conversation combines memory, reminders and web search, and connects Gmail, Calendar, Slack and 50+ apps. Chats stay on the Mac, there is no account, and models are managed models or bring your own key (BYOK). It is open source. ([Source (⭐41)](https://github.com/cyrus-cai/notchi))
+*   [OmegaStar](https://openappscout.com/apps/omegastar/) - Desktop app for building AI agents by describing who you'd hire and teaching them in conversation, run through your own Claude Code or Codex. ([Source (⭐21)](https://github.com/itsfutsy/OmegaStar))
+*   [Open Contexts](https://openappscout.com/apps/open-contexts/) - A free, open-source macOS window switcher and app bar that lets you switch by window title or pinyin and group windows by project. ([Source (⭐83)](https://github.com/zshnb/open-contexts))
+*   [Scanly](https://openappscout.com/apps/scanly/) - Document scanner and PDF toolbox for Android. It scans pages to PDF, recognizes text on the phone, reads barcodes and QR codes, and edits and converts PDF files offline. ([Source (⭐109)](https://github.com/Azyrn/Scanly))
+*   [Stenografista](https://openappscout.com/apps/stenografista/) - Call recorder for macOS that transcribes calls, labels speakers and writes summaries with local models. ([Source (⭐15)](https://github.com/pantafive/stenografista))
+*   [Voconly](https://openappscout.com/apps/voconly/) - Desktop dictation for Windows and Mac with local speech recognition and optional AI text cleanup. ([Source (⭐186)](https://github.com/xinkyle/Voconly))
+*   [Yogurt](https://openappscout.com/apps/yogurt/) - Meeting notes app for Mac, Windows and Linux that records, transcribes and summarizes meetings on your own computer, with no meeting bot and no account. ([Source (⭐5.3k)](https://github.com/FrigadeHQ/yogurt))
+
+### Finance
+
+*   [MASHINA](https://openappscout.com/apps/mashina/) - Track fuel, repairs and running costs for each car in a logbook hosted on your own server. ([Source (⭐55)](https://github.com/kosavan/mashina))
+*   [Natrium](https://openappscout.com/apps/natrium/) - Self-custodial wallet for the Nano (XNO) cryptocurrency on Android and iOS, with contacts, QR payments and biometric unlock. ([Source (⭐909)](https://github.com/appditto/natrium_wallet_flutter))
+*   [Outlayr](https://openappscout.com/apps/outlayr/) - Open source expense tracker, budget app and subscription tracker for iPhone, Android and the web. ([Source (⭐118)](https://github.com/tryoutlayr/outlayr))
+
+### Tools
+
+*   [Donut Browser](https://openappscout.com/apps/donut-browser/) - Anti-detect browser for macOS, Windows and Linux that gives each account its own profile, fingerprint, cookies and proxy or VPN. ([Source (⭐5.1k)](https://github.com/donutbrowser/donutbrowser))
+*   [ezNTFS](https://openappscout.com/apps/ezntfs/) - Write to an external Windows NTFS drive from Finder, verify important copies, and safely eject the disk. ([Source (⭐483)](https://github.com/ixiehao/ezNTFS))
+*   [Fader](https://openappscout.com/apps/fader/) - Menu bar mixer for macOS with output switching, per-app volume and per-app output device. ([Source (⭐103)](https://github.com/pantafive/fader))
+*   [Horizon One](https://openappscout.com/apps/horizon-one/) - A modern, lightweight, open-source Android browser with organized tab spaces, private browsing and a refined user experience. ([Source (⭐61)](https://github.com/Webforgelabs-projects/horizon-one))
+*   [Peek](https://openappscout.com/apps/peek/) - A native macOS menu bar utility for live system metrics, interactive disk usage analysis, and app uninstallation with leftover-file previews. ([Source (⭐88)](https://github.com/athlan20/peek))
+*   [Proxy Workbench](https://openappscout.com/apps/proxy-workbench/) - A free VPN and free proxies in one app that finds the servers itself and keeps the ones that work now. ([Source (⭐25)](https://github.com/DavidVoitenko/proxy-workbench))
+
+### Developer Tools
+
+*   [9RouterX](https://openappscout.com/apps/9routerx/) - Single-binary Go LLM gateway with an embedded dashboard for multi-provider routing, automatic fallback, and token savings. ([Source (⭐425)](https://github.com/yanstd888/9routerx))
+*   [Alook](https://openappscout.com/apps/alook/) - Collaborative workspace where teammates and local AI coding agents share channels, threads, and direct messages. ([Source (⭐1.7k)](https://github.com/alookai/alook))
+*   [AntelopeJS DMS](https://openappscout.com/apps/dms/) - Open-source back office for your product. Connect Postgres, MySQL/MariaDB or MongoDB, mock up the dashboard with your coding agent, then it builds the pages as TypeScript in your repo. Self-hosted. ([Source (⭐70)](https://github.com/AntelopeJS/dms))
+*   [kruftle](https://openappscout.com/apps/kruftle/) - Reclaim disk space from build artifacts across every project on your machine. A developer-oriented desktop cleaner that runs each toolchain's own clean command. ([Source (⭐10)](https://github.com/dizitart/kruftle))
+*   [Mirabase](https://openappscout.com/apps/mirabase/) - Shared versioned files, search and cited memory for AI agents, with a web console to browse them. ([Source (⭐1.7k)](https://github.com/mirabase/mirabase))
+*   [Muxflow](https://openappscout.com/apps/muxflow/) - A tmux workspace for local and remote coding agents with desktop and phone notifications when a session needs input. ([Source (⭐133)](https://github.com/gal064/muxflow))
+*   [ProPR](https://openappscout.com/apps/propr/) - Self-hosted coding-agent orchestration for GitHub issues and pull requests. ([Source (⭐53)](https://github.com/integry/propr))
+*   [Spug](https://openappscout.com/apps/spug/) - Self-hosted web dashboard for Linux host groups, batch SSH commands, browser terminals and deployment workflows. ([Source (⭐11k)](https://github.com/openspug/spug))
+*   [Superagent](https://openappscout.com/apps/superagent/) - Desktop app where one chat runs a team of Claude Code, Codex and Antigravity agents, each on its own git branch, with a built-in browser. ([Source (⭐41)](https://github.com/pungme/superagent-desktop))
+*   [Textida](https://openappscout.com/apps/textida/) - Text editor for Windows, macOS and Linux that reads large files from disk in pages, so a log bigger than the computer's memory still opens. ([Source (⭐28)](https://github.com/nks-hub/textida))
+*   [Threadlines](https://openappscout.com/apps/threadlines/) - Run several coding agents in one desktop app, with Git worktrees, pull requests and a browser beside the chat. ([Source (⭐66)](https://github.com/Threadlines/threadlines))
+*   [Widefleet](https://openappscout.com/apps/widefleet/) - Widefleet is a self-hostable platform for deploying internal tools built with Claude Code, Codex, ChatGPT or other AI agents. Each app gets company sign-in, access controls, a database, file storage and logs. ([Source (⭐109)](https://github.com/widefleet/widefleet))
+
+### Communication
+
+*   [ReactPing](https://openappscout.com/apps/reactping/) - ReactPing sends you a Slack DM when someone reacts to your message, with their name, the emoji and a link back to the conversation. ([Source (⭐0)](https://github.com/ElliotDrel/reactping))
+
+### Health and Fitness
+
+*   [Bloodboy](https://openappscout.com/apps/bloodboy/) - Browser app that keeps a history of blood test results and charts biomarker trends. ([Source (⭐26)](https://github.com/ashugaev/bloodboy-biomarkers-tracker))
+
+### Business
+
+*   [Colliedesk](https://openappscout.com/apps/colliedesk/) - Open-source helpdesk for small support teams, with a shared email inbox, a help center, AI reply drafts and an MCP server. ([Source (⭐2)](https://github.com/colliedesk/colliedesk))
+
+### Media
+
+*   [Nexior](https://openappscout.com/apps/nexior/) - Self-hostable workspace for model chat, image editing, and video and music jobs. ([Source (⭐407)](https://github.com/AceDataCloud/Nexior))
+*   [NotchMuse](https://openappscout.com/apps/notchmuse/) - Real-time synced lyrics on your Mac menu bar, MacBook notch, or Windows taskbar, for 39+ music players. ([Source (⭐12)](https://github.com/Xiye88/NotchMuse))
+
+### Travel
+
+*   [Dawarich](https://openappscout.com/apps/dawarich/) - Import GPS history and browse your trips on a map hosted on your own server. ([Source (⭐11k)](https://github.com/Freika/dawarich))
+*   [Velorki](https://openappscout.com/apps/velorki/) - Bike route planner and ride recorder for Android, iOS and the web, with routing, maps and place search that work offline. ([Source (⭐14)](https://github.com/orkitec/velorki))
+
 ## [Dec 18, 2026](/content/2026/12/18/README.md)
 
 ### Productivity
@@ -16,11 +83,11 @@ A curated, self-refreshing directory of real open-source application codebases -
 
 ### Productivity
 
-*   [Knovum](https://openappscout.com/apps/knovum/) - A local-first AI knowledge workspace that turns scattered notes, PDFs and recordings into connected knowledge, cited answers and finished work. ([Source (⭐161)](https://github.com/madebyzan/knovum))
+*   [Knovum](https://openappscout.com/apps/knovum/) - A local-first AI knowledge workspace that turns scattered notes, PDFs and recordings into connected knowledge, cited answers and finished work. ([Source (⭐236)](https://github.com/madebyzan/knovum))
 
 ### Finance
 
-*   [OpenWick](https://openappscout.com/apps/openwick/) - Desktop charting app for stocks, indices, crypto and forex in six markets, with a screener, alerts and a trade journal, keeping your data on your computer. ([Source (⭐15)](https://github.com/openwickhq/OpenWick))
+*   [OpenWick](https://openappscout.com/apps/openwick/) - Desktop charting app for stocks, indices, crypto and forex in six markets, with a screener, alerts and a trade journal, keeping your data on your computer. ([Source (⭐20)](https://github.com/openwickhq/OpenWick))
 
 ## [Dec 03, 2026](/content/2026/12/03/README.md)
 
@@ -32,17 +99,17 @@ A curated, self-refreshing directory of real open-source application codebases -
 
 ### Productivity
 
-*   [MyAgents](https://openappscout.com/apps/myagents/) - Desktop workspace for running AI agents with different runtimes and scheduling recurring tasks. ([Source (⭐614)](https://github.com/hAcKlyc/MyAgents))
-*   [Off Grid AI Desktop](https://openappscout.com/apps/off-grid-ai-desktop/) - Run open AI models on your own computer for chat, images, voice and document search, with no account. ([Source (⭐199)](https://github.com/off-grid-ai/OGAD))
-*   [Purr](https://openappscout.com/apps/purr/) - Mac dictation and bot-free meeting notes, with speech recognition and summaries running on your own computer. ([Source (⭐113)](https://github.com/iamarunbrahma/purr))
+*   [MyAgents](https://openappscout.com/apps/myagents/) - Local-first personal AI assistant workbench and autonomous task system with zero-token conditional triggers, multi-runtime handoff, and IM sync. ([Source (⭐608)](https://github.com/hAcKlyc/MyAgents))
+*   [Off Grid AI Desktop](https://openappscout.com/apps/off-grid-ai-desktop/) - Run open AI models on your own computer for chat, images, voice and document search, with no account. ([Source (⭐226)](https://github.com/off-grid-ai/OGAD))
+*   [Purr](https://openappscout.com/apps/purr/) - Mac dictation and bot-free meeting notes, with speech recognition and summaries running on your own computer. ([Source (⭐117)](https://github.com/iamarunbrahma/purr))
 
 ### Tools
 
-*   [FileCat](https://openappscout.com/apps/filecat/) - Multi-panel file manager with tabs, built-in viewers, archive browsing, and remote access. ([Source](https://github.com/benny-cz/FileCat))
+*   [FileCat](https://openappscout.com/apps/filecat/) - Multi-panel file manager with tabs, built-in viewers, archive browsing, and remote access. ([Source (⭐57)](https://github.com/benny-cz/FileCat))
 
 ### Developer Tools
 
-*   [Mercury CLI](https://openappscout.com/apps/mercury-cli/) - Terminal coding agent that runs parallel sessions and delegates to crewmates in isolated git worktrees, on 20+ model providers or local models. ([Source (⭐90)](https://github.com/Whq02/MercuryCLI))
+*   [Mercury CLI](https://openappscout.com/apps/mercury-cli/) - Terminal coding agent that runs parallel sessions and delegates to crewmates in isolated git worktrees, on 80+ model providers or local models. ([Source (⭐94)](https://github.com/Whq02/MercuryCLI))
 *   [OpenMeld](https://openappscout.com/apps/openmeld/) - Shared workspace where people, a hosted coordinator agent and your own coding agents work on the same tasks and files. ([Source (⭐1.4k)](https://github.com/amplifthq/openmeld))
 *   [rfig](https://openappscout.com/apps/rfig/) - Command completion menus and directory-scoped history suggestions for zsh, Bash and Fish on macOS and Linux. ([Source (⭐32)](https://github.com/tamia6/rfig))
 *   [Terax](https://openappscout.com/apps/terax-ai/) - Small terminal-first workspace with an editor, git graph and AI panel that uses your own keys or local models. ([Source (⭐9.5k)](https://github.com/crynta/terax-ai))
@@ -50,10 +117,10 @@ A curated, self-refreshing directory of real open-source application codebases -
 
 ### Media
 
-*   [Clips Kitty](https://openappscout.com/apps/clips-kitty/) - Free desktop app that cuts long videos and streams into captioned vertical clips on your own PC. ([Source (⭐840)](https://github.com/ColinGPT9/clips-studio))
-*   [LumaView](https://openappscout.com/apps/lumaview/) - Browse images in a folder with the keyboard, inspect EXIF details, and read PDFs. ([Source (⭐29)](https://github.com/ixiehao/LumaView))
+*   [Clips Kitty](https://openappscout.com/apps/clips-kitty/) - Free desktop app that cuts long videos and streams into captioned vertical clips on your own PC. ([Source (⭐936)](https://github.com/ColinGPT9/clips-studio))
+*   [LumaView](https://openappscout.com/apps/lumaview/) - Browse images in a folder with the keyboard, inspect EXIF details, and read PDFs. ([Source (⭐31)](https://github.com/ixiehao/LumaView))
 *   [PT Tools](https://openappscout.com/apps/pt-tools/) - Self-hosted private tracker manager: RSS downloads, seeding, cross-seeding, show subscriptions into the media library and daily check-ins, plus an Android app. ([Source (⭐241)](https://github.com/sunerpy/pt-tools))
-*   [ShotMap](https://openappscout.com/apps/shotmap/) - Turn each video into a grid of timecoded screenshots to review footage before editing. ([Source (⭐11)](https://github.com/ixiehao/ShotMap))
+*   [ShotMap](https://openappscout.com/apps/shotmap/) - Turn each video into a grid of timecoded screenshots to review footage before editing. ([Source (⭐12)](https://github.com/ixiehao/ShotMap))
 *   [SplitAudio](https://openappscout.com/apps/splitaudio/) - Keeps the music app on Bluetooth and sends every other app to the phone speaker, on Android phones without root. ([Source (⭐30)](https://github.com/monarchsofchaos004-gif/splitaudio))
 
 ## [Nov 30, 2026](/content/2026/11/30/README.md)
@@ -76,7 +143,7 @@ A curated, self-refreshing directory of real open-source application codebases -
 
 ### Tools
 
-*   [LayoutKeeper](https://openappscout.com/apps/layoutkeeper/) - macOS menu bar app that saves window layouts per external monitor and restores positions, sizes, and Spaces on reconnect. ([Source (⭐39)](https://github.com/tumingke0/LayoutKeeper))
+*   [LayoutKeeper](https://openappscout.com/apps/layoutkeeper/) - macOS menu bar app that saves window layouts per external monitor and restores positions, sizes, and Spaces on reconnect. ([Source (⭐40)](https://github.com/tumingke0/LayoutKeeper))
 
 ### Developer Tools
 
@@ -98,7 +165,7 @@ A curated, self-refreshing directory of real open-source application codebases -
 
 ### Tools
 
-*   [AppDuo](https://openappscout.com/apps/appduo/) - Native macOS app cloner with separate data directories and custom names and icons for work and personal accounts. ([Source (⭐134)](https://github.com/tamia6/AppDuo))
+*   [AppDuo](https://openappscout.com/apps/appduo/) - Native macOS app cloner with separate data directories and custom names and icons for work and personal accounts. ([Source (⭐142)](https://github.com/tamia6/AppDuo))
 
 ### Developer Tools
 
@@ -115,7 +182,7 @@ A curated, self-refreshing directory of real open-source application codebases -
 *   [Daily You](https://openappscout.com/apps/daily_you/) - A private daily journal with moods, photos and Markdown notes, stored on your device with no account. ([Source (⭐1.5k)](https://github.com/Demizo/Daily_You))
 *   [LocalMind](https://openappscout.com/apps/localmind/) - Chat with AI models offline on your phone or through your own Ollama or LM Studio server. ([Source (⭐374)](https://github.com/abdulmominsakib/localmind))
 *   [StoryPad](https://openappscout.com/apps/storypad/) - A private diary app with a timeline, mood tags, photos, a PIN or biometric lock and optional Google Drive sync. ([Source (⭐1.1k)](https://github.com/theachoem/storypad))
-*   [Table Habit](https://openappscout.com/apps/mhabit/) - Habit tracker with growth-curve scores, local storage and WebDAV sync, for Android, iOS and desktop. ([Source (⭐1.7k)](https://github.com/FriesI23/mhabit))
+*   [Table Habit](https://openappscout.com/apps/mhabit/) - Habit tracker with growth-curve scores, local storage and WebDAV sync, for Android, iOS and desktop. ([Source (⭐1.8k)](https://github.com/FriesI23/mhabit))
 
 ### Finance
 
@@ -130,7 +197,7 @@ A curated, self-refreshing directory of real open-source application codebases -
 
 *   [API Dash](https://openappscout.com/apps/apidash/) - A cross-platform API client for testing web APIs, with code generation for 20+ languages. ([Source (⭐3k)](https://github.com/foss42/apidash))
 *   [Brethap](https://openappscout.com/apps/brethap/) - A breathing and meditation timer with custom breathing patterns, tones, vibration and a session log. ([Source (⭐88)](https://github.com/jithware/brethap))
-*   [Glim](https://openappscout.com/apps/glim/) - A free Mac file viewer for Markdown, PDFs, images, JSON, CSV and code in one workspace. ([Source (⭐58)](https://github.com/glimapp/glim))
+*   [Glim](https://openappscout.com/apps/glim/) - A free Mac file viewer for Markdown, PDFs, images, JSON, CSV and code in one workspace. ([Source (⭐63)](https://github.com/glimapp/glim))
 *   [Onion Browser](https://openappscout.com/apps/onionbrowser/) - Private web browser for iPhone and iPad that routes your browsing through the Tor network. ([Source (⭐2.7k)](https://github.com/OnionBrowser/OnionBrowser))
 *   [ServerBox](https://openappscout.com/apps/flutter_server_box/) - Monitor and manage your servers over SSH with live charts, a terminal and SFTP, on phone and desktop. ([Source (⭐9.2k)](https://github.com/lollipopkit/flutter_server_box))
 
@@ -169,7 +236,7 @@ A curated, self-refreshing directory of real open-source application codebases -
 
 ### Productivity
 
-*   [akou](https://openappscout.com/apps/akou/) - Records and transcribes calls on your Mac with speaker labels, no meeting bot and no account. ([Source (⭐25)](https://github.com/GeiserX/akou))
+*   [akou](https://openappscout.com/apps/akou/) - Records and transcribes calls on your Mac with speaker labels, no meeting bot and no account. ([Source (⭐29)](https://github.com/GeiserX/akou))
 
 ### Tools
 
@@ -177,7 +244,7 @@ A curated, self-refreshing directory of real open-source application codebases -
 
 ### Developer Tools
 
-*   [Device Hub Pro](https://openappscout.com/apps/device-hub-pro/) - Mirror and control Android emulators, phones, iOS simulators and iPhones side by side on your Mac. ([Source (⭐205)](https://github.com/gitemre/device-hub-pro))
+*   [Device Hub Pro](https://openappscout.com/apps/device-hub-pro/) - Mirror and control Android emulators, phones, iOS simulators and iPhones side by side on your Mac. ([Source (⭐224)](https://github.com/gitemre/device-hub-pro))
 *   [Orbi](https://openappscout.com/apps/orbi/) - Self-hosted AI agent that turns labelled GitHub issues into reviewed, merged pull requests and releases. ([Source (⭐270)](https://github.com/orbi-build/orbi))
 *   [SolidPing](https://openappscout.com/apps/solidping/) - Uptime monitoring with alerts and status pages, self-hosted as one server or on a free hosted plan. ([Source (⭐85)](https://github.com/fclairamb/solidping))
 
@@ -243,10 +310,10 @@ A curated, self-refreshing directory of real open-source application codebases -
 *   [SpeakoFlow](https://openappscout.com/apps/speakoflow/) - Offline voice dictation for Windows, macOS and Linux, with a voice assistant that drafts replies. ([Source (⭐425)](https://github.com/AbhishekBarali/SpeakoFlow))
 *   [Taiga](https://openappscout.com/apps/taiga/) - Agile project management with Scrum backlogs, sprints and Kanban boards, self-hosted or hosted. ([Source (⭐858)](https://github.com/taigaio/taiga-back))
 *   [Teable](https://openappscout.com/apps/teable/) - A self-hosted Airtable-style spreadsheet database with views, formulas, automations and an API. ([Source (⭐22k)](https://github.com/teableio/teable))
-*   [Vane](https://openappscout.com/apps/vane/) - A self-hosted Perplexity-style AI search engine that answers with sources, using local or cloud models. ([Source (⭐38k)](https://github.com/ItzCrazyKns/Vane))
+*   [Vane](https://openappscout.com/apps/vane/) - A self-hosted Perplexity-style AI search engine that answers with sources, using local or cloud models. ([Source (⭐39k)](https://github.com/ItzCrazyKns/Vane))
 *   [Vicinae](https://openappscout.com/apps/vicinae/) - A Raycast-style keyboard launcher for Linux, macOS and Windows that runs many Raycast extensions. ([Source (⭐11k)](https://github.com/vicinaehq/vicinae))
 *   [Vikunja](https://openappscout.com/apps/vikunja/) - A self-hosted to-do and project app with list, Kanban and Gantt views and import from Todoist and Trello. ([Source (⭐6.4k)](https://github.com/go-vikunja/vikunja))
-*   [VoiceInk](https://openappscout.com/apps/voiceink/) - Mac dictation that transcribes on your device and adapts the text to the app you are typing in. ([Source (⭐7.3k)](https://github.com/Beingpax/VoiceInk))
+*   [VoiceInk](https://openappscout.com/apps/voiceink/) - Mac dictation that transcribes on your device and adapts the text to the app you are typing in. ([Source (⭐7.5k)](https://github.com/Beingpax/VoiceInk))
 *   [Voicetypr](https://openappscout.com/apps/voicetypr/) - Offline dictation for Windows and Mac that types at your cursor, with optional AI formatting. ([Source (⭐745)](https://github.com/ideaplexa/voicetypr))
 *   [Voquill](https://openappscout.com/apps/voquill/) - Voice typing for Mac, Windows and Linux with AI cleanup and a personal glossary for names and terms. ([Source (⭐1k)](https://github.com/voquill/voquill))
 *   [WeKan](https://openappscout.com/apps/wekan/) - A self-hosted, real-time Kanban board for teams, with swimlanes and import from Trello. ([Source (⭐21k)](https://github.com/wekan/wekan))
@@ -270,7 +337,7 @@ A curated, self-refreshing directory of real open-source application codebases -
 *   [Keycloak](https://openappscout.com/apps/keycloak/) - Add single sign-on, social login and user management to your apps with a self-hosted server. ([Source (⭐38k)](https://github.com/keycloak/keycloak))
 *   [Kilo Code](https://openappscout.com/apps/kilo-code/) - An AI coding agent and autocomplete for VS Code, JetBrains and the terminal, with any model. ([Source (⭐28k)](https://github.com/Kilo-Org/kilocode))
 *   [Oh My Android](https://openappscout.com/apps/oh-my-android/) - Mac control panel for the Android Emulator and phones, with an MCP server for AI coding agents. ([Source (⭐171)](https://github.com/ateymoori/oh-my-android))
-*   [OpenCode](https://openappscout.com/apps/opencode/) - AI coding agent for the terminal that works with any model, including local ones, plus a desktop app. ([Source (⭐231k)](https://github.com/anomalyco/opencode))
+*   [OpenCode](https://openappscout.com/apps/opencode/) - AI coding agent for the terminal that works with any model, including local ones, plus a desktop app. ([Source (⭐235k)](https://github.com/anomalyco/opencode))
 *   [opendray](https://openappscout.com/apps/opendray/) - Self-hosted gateway that keeps AI coding agents running on your server so you can resume from browser, phone or chat. ([Source (⭐73)](https://github.com/Opendray/opendray))
 *   [OpenHands](https://openappscout.com/apps/openhands/) - Self-hosted control center for AI coding agents, with tasks triggered on a schedule or from Slack and GitHub. ([Source (⭐96k)](https://github.com/OpenHands/OpenHands))
 *   [Penpot](https://openappscout.com/apps/penpot/) - Browser-based design and prototyping tool for product teams, a self-hostable Figma alternative. ([Source (⭐64k)](https://github.com/penpot/penpot))
@@ -342,7 +409,7 @@ A curated, self-refreshing directory of real open-source application codebases -
 *   [Blink Comparison](https://openappscout.com/apps/blink-comparison/) - Check tamper-evident seals on Android by flicking between a reference photo and a new one. ([Source (⭐303)](https://github.com/proninyaroslav/blink-comparison))
 *   [Cap](https://openappscout.com/apps/cap/) - Record your screen, mic and camera and share a link that plays in any browser, like Loom. ([Source (⭐27k)](https://github.com/CapSoftware/Cap))
 *   [Ejimo](https://openappscout.com/apps/ejimo/) - Search and copy from 1,800+ emoji and 17,000+ symbols on desktop and mobile, offline. ([Source (⭐60)](https://github.com/albemala/emoji-picker))
-*   [MangoDisk](https://openappscout.com/apps/mangodisk/) - Find what fills your disk on Mac and Windows and review every file before it is removed. ([Source (⭐6.5k)](https://github.com/harry0703/MangoDisk))
+*   [MangoDisk](https://openappscout.com/apps/mangodisk/) - Find what fills your disk on Mac and Windows and review every file before it is removed. ([Source (⭐7.4k)](https://github.com/harry0703/MangoDisk))
 *   [SubnetDesk](https://openappscout.com/apps/subnetdesk/) - Remote desktop for computers on the same LAN or VPN, with direct connections and no cloud account. ([Source (⭐881)](https://github.com/zibo-chen/SubnetDesk))
 *   [UTM](https://openappscout.com/apps/utm/) - Run Windows, Linux and retro operating systems as virtual machines on Mac, iPhone and iPad. ([Source (⭐37k)](https://github.com/utmapp/UTM))
 
@@ -372,7 +439,7 @@ A curated, self-refreshing directory of real open-source application codebases -
 ### Business
 
 *   [OpenPost](https://openappscout.com/apps/openpost/) - Self-hosted social media scheduler to prepare, review, schedule and track posts across networks. ([Source (⭐1.2k)](https://github.com/getopenpost/openpost))
-*   [Posnic POS](https://openappscout.com/apps/posnic-pos/) - Free offline POS and billing software for shops and restaurants, with inventory, reports and receipts. ([Source (⭐45)](https://github.com/Posnic/POS))
+*   [Posnic POS](https://openappscout.com/apps/posnic-pos/) - Free offline POS and billing software for shops and restaurants, with inventory, reports and receipts. ([Source (⭐59)](https://github.com/Posnic/POS))
 *   [Twenty](https://openappscout.com/apps/twenty/) - A modern Salesforce-style CRM with custom objects, workflows and AI agents, self-hosted or in the cloud. ([Source (⭐62k)](https://github.com/twentyhq/twenty))
 
 ### Media
@@ -387,7 +454,7 @@ A curated, self-refreshing directory of real open-source application codebases -
 
 ### News and Magazine
 
-*   [Hacki](https://openappscout.com/apps/hacki/) - A Hacker News reader for iOS and Android with login, reply alerts, search and offline mode. ([Source (⭐1.6k)](https://github.com/Livinglist/Hacki))
+*   [Hacki](https://openappscout.com/apps/hacki/) - A Hacker News reader for iOS and Android with login, reply alerts, search and offline mode. ([Source (⭐1.7k)](https://github.com/Livinglist/Hacki))
 
 ### About this project
 
