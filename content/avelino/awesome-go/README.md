@@ -13,6 +13,10 @@ A curated list of awesome Go frameworks, libraries and software
 *   [hedge (⭐24)](https://github.com/flowerinthenight/hedge) - Cluster membership management library built on Cloud Spanner and spindle.
 *   [spindle (⭐60)](https://github.com/flowerinthenight/spindle) - Distributed locking library built on Google Cloud Spanner and TrueTime.
 
+### Middleware / Actual middleware
+
+*   [rateshield (⭐0)](https://github.com/bshome19/rateshield) - Rate limiter with in-memory and Redis stores that falls back to per-server limits when Redis is unavailable, with middleware for net/http, Gin, Echo, Fiber and Chi.
+
 ## [Dec 26, 2026](/content/2026/12/26/README.md)
 
 ### Server Applications
@@ -176,7 +180,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ### Code Analysis / Libraries for creating HTTP middleware
 
-*   [open-code-review (⭐59k)](https://github.com/alibaba/open-code-review) - AI-powered code review CLI that reads Git diffs and generates structured review comments with line-level precision via LLM agents.
+*   [open-code-review (⭐62k)](https://github.com/alibaba/open-code-review) - AI-powered code review CLI that reads Git diffs and generates structured review comments with line-level precision via LLM agents.
 
 ## [Dec 10, 2026](/content/2026/12/10/README.md)
 
@@ -302,7 +306,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ### HTTP Clients
 
-*   [failnext (⭐31)](https://github.com/yermakovsa/failnext) - HTTP transport for client-side failover across priority-ordered endpoints.
+*   [failnext (⭐32)](https://github.com/yermakovsa/failnext) - HTTP transport for client-side failover across priority-ordered endpoints.
 
 ## [Nov 25, 2026](/content/2026/11/25/README.md)
 
@@ -620,7 +624,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ### Security
 
-*   [FCaptcha (⭐308)](https://github.com/WebDecoy/FCaptcha) - Self-hosted CAPTCHA server and Go client that detects bots, AI agents, and headless browsers through behavioral analysis and proof of work.
+*   [FCaptcha (⭐325)](https://github.com/WebDecoy/FCaptcha) - Self-hosted CAPTCHA server and Go client that detects bots, AI agents, and headless browsers through behavioral analysis and proof of work.
 
 ### Testing Frameworks
 
@@ -7670,7 +7674,7 @@ A curated list of awesome Go frameworks, libraries and software
 *   [jcli (⭐430)](https://github.com/jenkins-zh/jenkins-cli) - Jenkins CLI allows you manage your Jenkins as an easy way.
 *   [kala (⭐2.2k)](https://github.com/ajvb/kala) - Simplistic, modern, and performant job scheduler.
 *   [kcli (⭐225)](https://github.com/cswank/kcli) - Command line tool for inspecting kafka topics/partitions/messages.
-*   [kool (⭐725)](https://github.com/kool-dev/kool) - Command line tool for managing Docker environments as an easy way.
+*   [kool (⭐727)](https://github.com/kool-dev/kool) - Command line tool for managing Docker environments as an easy way.
 *   [kubernetes (⭐129k)](https://github.com/kubernetes/kubernetes) - Container Cluster Manager from Google.
 *   [kwatch (⭐1k)](https://github.com/abahmed/kwatch) - Monitor & detect crashes in your Kubernetes(K8s) cluster instantly.
 *   [lstags (⭐341)](https://github.com/ivanilves/lstags) - Tool and API to sync Docker images across different registries.

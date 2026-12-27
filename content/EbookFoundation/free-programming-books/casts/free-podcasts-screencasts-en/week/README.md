@@ -2,9 +2,27 @@
 
 :books: Freely available programming books
 
-[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/EbookFoundation/free-programming-books/casts/free-podcasts-screencasts-en/week/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books/blob/main/casts/free-podcasts-screencasts-en.md) · ⭐ 336K · 🏷️ Books
+[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/EbookFoundation/free-programming-books/casts/free-podcasts-screencasts-en/week/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 EbookFoundation/free-programming-books](https://github.com/EbookFoundation/free-programming-books/blob/main/casts/free-podcasts-screencasts-en.md) · ⭐ 404K · 🏷️ Books
 
 [ [Daily](/content/EbookFoundation/free-programming-books/casts/free-podcasts-screencasts-en/README.md) / Weekly / [Overview](/content/EbookFoundation/free-programming-books/casts/free-podcasts-screencasts-en/readme/README.md) ]
+
+## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
+
+### JavaScript / React.js
+
+*   [React Universe On Air](https://www.callstack.com/podcast) - Mike Grabowski, Mike Chudziak, Satyajit Sahoo, Michał Pierzchała, et al. (podcast)
+
+## [Nov 24 - Nov 30, 2025](/content/2025/47/README.md)
+
+### C#
+
+*   [NET Rocks!](https://dotnetrocks.com) - Carl Franklin, Richard Campbell (podcast)
+
+## [Nov 03 - Nov 09, 2025](/content/2025/44/README.md)
+
+### C#
+
+*   [Coding After Work](https://poddtoppen.se/podcast/1076724955/coding-after-work-podcast) - Jessica Engström, Jimmy Engström (podcast)
 
 ## [Oct 21 - Oct 27, 2024](/content/2024/43/README.md)
 
@@ -18,12 +36,6 @@
 
 *   [The Junior Jobs Podcast](https://podcasters.spotify.com/pod/show/junior-jobs/episodes/59--The-Problem-With-Changing-Careers-and-How-To-Overcome-It--Junior-Jobs-e2lnm9f) - Erik Andersen (podcast)
 *   [Virtual Coffee](https://virtualcoffee.io/podcast) - Bekah Hawrot Weigel, Dan Ott, Meghan Gutshall, Kirk Shillingford (podcast)
-
-## [Nov 13 - Nov 19, 2023](/content/2023/46/README.md)
-
-### JavaScript
-
-*   [20 Min JS](https://20minjs.com) - Agustinus Theodorus, Chris Bongers, Mark Volkmann, et al. (podcast)
 
 ## [Oct 23 - Oct 29, 2023](/content/2023/43/README.md)
 
@@ -65,7 +77,7 @@
 
 ### C#
 
-*   [General .NET videos](https://www.youtube.com/playlist?list=PLUOequmGnXxPjam--7GAls6Tb1fSmL9mL) - Nick Chapsas(screencast)
+*   [General .NET videos](https://www.youtube.com/playlist?list=PLUOequmGnXxPjam--7GAls6Tb1fSmL9mL) - Nick Chapsas (screencast)
 
 ### PostgreSQL / React.js
 
@@ -121,7 +133,6 @@
 ### JavaScript / React.js
 
 *   [Epic React](https://epicreact.dev/podcast) - Kent C. Dodds (podcast)
-*   [React Native Nerds](https://www.reactnativenerds.com) - Spencer Carli, Jonathan Wheat (podcast)
 
 ### Language Agnostic / React.js
 
@@ -401,8 +412,7 @@
 *   [React Native Radio](https://www.reactnativeradio.com/episodes) - Jamon Holmgren, Robin Heinze, Mazen Chami, Jon Major (podcast)
 *   [React Podcast](https://reactpodcast.simplecast.fm) - Michael Chan (podcast)
 *   [React Round Up](https://reactroundup.com/episodes) - Carl Mungazi, Charles Max Wood, TJ VanToll, Paige Niedringhaus, Jack Herrington, et al. (podcast)
-*   [ReactCasts](https://www.youtube.com/channel/UCZkjWyyLvzWeoVWEpRemrDQ) - Cassio Zen (screencast, [:package: code sources (⭐649)](https://github.com/cassiozen/ReactCasts)
-*   [The React Native Show](https://www.callstack.com/podcast-react-native-show) - Mike Grabowski, Mike Chudziak, Satyajit Sahoo, Michał Pierzchała, et al. (screencast)
+*   [ReactCasts](https://www.youtube.com/channel/UCZkjWyyLvzWeoVWEpRemrDQ) - Cassio Zen (screencast, [:package: code sources](https://github.com/cassiozen/ReactCasts)
 
 ### Kotlin / React.js
 
@@ -414,7 +424,6 @@
 *   [Concerning AI](https://concerning.ai) - Brandon Sanders, Ted Sarvata (podcast)
 *   [Emerj: The AI in Business Podcast](https://emerj.com/artificial-intelligence-podcast/) - Daniel Faggella (podcast)
 *   [Emerj: The AI in Financial Services Podcast](https://emerj.com/ai-in-financial-services-podcast/) - Daniel Faggella (podcast)
-*   [High-performance computing and AI podcast](https://developer.ibm.com/podcasts/high-performance-computing-and-ai-podcast/) - IBM (podcast)
 *   [Learning Machines 101](http://www.learningmachines101.com) - Richard M. Golden (podcast)
 *   [Machine learning](https://anchor.fm/david-nishimoto) - David Nishimoto (podcast)
 *   [Talking Machines](http://www.thetalkingmachines.com) - Katherine Gorman, Neil Lawrence (podcast)
@@ -463,7 +472,6 @@
 *   [Ruby Tapas | Free Screencasts](https://www.rubytapas.com/category/episodes/) - Avdi Grimm (screencast)
 *   [The Bike Shed](https://www.bikeshed.fm) - Chris Toomey, Steph Viccari (podcast)
 *   [The Ruby on Rails Podcast](https://www.therubyonrailspodcast.com) - Brittany Martin, Brian Mariani, Jemma Issroff, Nick Schwaderer (podcast)
-*   [The Ruby Show](http://rubyshow.com) - Peter Cooper, Jason Seifer (podcast)
 
 ### Rust / React.js
 
@@ -487,7 +495,6 @@
 ### Language Agnostic / React.js
 
 *   [IBM Developer Podcast](https://developer.ibm.com/podcasts/ibm_developer_podcast/) - IBM (podcast)
-*   [In the Open with Luke and Joe](https://developer.ibm.com/podcasts/in-the-open-with-luke-and-joe/) - Luke Schantz, Joe Sepi (podcast)
 
 ## [Oct 04 - Oct 10, 2021](/content/2021/40/README.md)
 

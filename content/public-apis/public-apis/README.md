@@ -6,6 +6,576 @@ A collective list of free APIs
 
 [ Daily / [Weekly](/content/public-apis/public-apis/week/README.md) / [Overview](/content/public-apis/public-apis/readme/README.md) ]
 
+## [Dec 27, 2026](/content/2026/12/27/README.md)
+
+### APILayer APIs
+
+- Name: [1club](https://1club.me/mcp)
+
+  Description: Find sports clubs, courts, classes and coaches with live free times and prices, then book
+
+  Auth: No
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/me.1club/1club) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=me.1club)
+
+
+- Name: [Bitpont](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/)
+
+  Description: Look up token addresses, compare bridge quotes and submit wallet-signed transactions
+
+  Auth: No
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/com.bitpont/mcp)
+
+
+- Name: [ETFIQ](https://etfiq.com/mcp/)
+
+  Description: US ETF holdings, flows, fees, returns and scorecards, dated and sourced, recomputed nightly
+
+  Auth: No
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/com.etfiq/etfiq)
+
+
+- Name: [GivAgent](https://givagent.io/llms-install.md)
+
+  Description: Clean Markdown docs, OpenAPI specs, package CVEs, official errors, LLM prices and verified fixes
+
+  Auth: No
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/io.givagent/givagent-hub) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.givagent/givagent-hub)
+
+
+- Name: [Maestro Ad Library](https://maestrogtm.com/b2b-ad-library/connect/)
+
+  Description: Search LinkedIn and Meta ads by copy or image and look up video transcripts
+
+  Auth: No
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/com.maestrogtm/ad-library)
+
+
+- Name: [Micro-API Lab AI Document Tools](https://mcpize.com/mcp/ai-document-tools-pdf-office-html-to-markdown-rag-chunking)
+
+  Description: PDF, Office files and web pages to clean Markdown for LLMs, with RAG chunking and language detection
+
+  Auth: `apiKey`
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/io.github.dealerstealer/ai-document-tools) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.dealerstealer/ai-document-tools)
+
+
+- Name: [Project Consulting Index (⭐0)](https://github.com/ramirkoz/project-consulting-mcp)
+
+  Description: Search MCP servers by task, compare publisher metadata and look up declared install packages
+
+  Auth: No
+
+  Transport: `stdio`
+
+  Install: [npm](https://www.npmjs.com/package/@ramirkoz/project-consulting-mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.github.ramirkoz/project-consulting) · [Glama](https://glama.ai/mcp/servers/ramirkoz/project-consulting-mcp)
+
+
+- Name: [SealQR](https://sealqr.codes/developers#mcp)
+
+  Description: Create QR codes and barcodes, find the smallest print size and check links for malware and phishing
+
+  Auth: No
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/codes.sealqr/qr-tools) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=codes.sealqr/qr-tools)
+
+
+- Name: [SimOwl](https://simowl.com/ai-assistants)
+
+  Description: Find travel eSIM plans for 200+ countries and 10 regions with prices; check phone eSIM support
+
+  Auth: No
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/com.simowl/esim) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.simowl/esim)
+
+
+- Name: [Web checks](https://webchecks.app/integrations/mcp)
+
+  Description: Free AI visibility, accessibility, design, speed, email and sport blocks checks for any website
+
+  Auth: No
+
+  Transport: `HTTP`
+
+  Install: [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=co.simpleandpretty/webchecks)
+
+
+- Name: [ZecBlock](https://zecblock.com/docs/mcp)
+
+  Description: Read-only Zcash blocks, transactions, addresses, mempool and shielded pools
+
+  Auth: No
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/com.zecblock/zcash)
+
+
+
+### Animals
+
+- API: [Iiinu Dog Breeds (⭐8)](https://github.com/doocts/iiinu-dog-breeds-api/blob/main/docs/api.md)
+
+  Description: Data on 1,000+ dog breeds in English and Japanese, via GraphQL
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Authentication & Authorization
+
+- API: [Studid](https://studid.io/docs)
+
+  Description: Verify students and staff through their university login (SAML/eduGAIN), no account needed
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+
+### Blockchain
+
+- API: [Bitview](https://bitview.space/api/)
+
+  Description: Bitcoin on-chain metrics, blocks, mempool, fees and mining
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [ZecBlock](https://zecblock.com/docs)
+
+  Description: Zcash blocks, transactions, addresses, mempool and shielded pool balances
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Calendar
+
+- API: [k7labs Date Maths](https://k7labs.dev/dates/)
+
+  Description: ISO week numbers, business days that skip public holidays, and holiday lists
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Cryptocurrency
+
+- API: [BTCMox](https://www.btcmox.com/api-documentation/#public-research-api)
+
+  Description: Bitcoin fee estimates, order book slippage and perpetual funding calculations
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+- API: [Crypto Papi](https://cryptopapi.dev/en/docs)
+
+  Description: Crypto prices since 2011 in 170+ fiat currencies at central-bank rates, with OHLCV and conversion
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [SomeNano](https://node.somenano.com)
+
+  Description: Free public Nano (XNO) node RPC: account balances, history, blocks and network status
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Development
+
+- API: [Fileion](https://developers.fileion.com/api)
+
+  Description: Software versions, official download sources and SHA-256 hashes, plus free tools, Q\&A and articles
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [uaid](https://ua.tn3w.dev/docs)
+
+  Description: Browser, system, device or crawler from a user agent, and whether a crawler is genuine
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [Web checks](https://webchecks.app/integrations/api)
+
+  Description: Free website checks: AI visibility, security, accessibility, design and speed, with fix guides
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+- API: [Wuqiongzhiwai llms.txt Validator](https://gate.wuqiongzhiwai.com/llms-check)
+
+  Description: Validate llms.txt drafts, detect soft-404 and missing files
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
+
+
+### Email
+
+- API: [EmailDomainCheck](https://emaildomaincheck.com/email-api)
+
+  Description: Disposable email domain check against four open blocklists, domain only
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Finance
+
+- API: [Divr](https://api.divr.es/docs)
+
+  Description: Dividends, dividend calendar and prices of listed companies in Spain, US, UK and the euro zone
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+- API: [GoldPrice Earth](https://goldprice.earth/api)
+
+  Description: Live gold price in 199 countries with import duty, VAT and dealer premium
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+  : 
+
+
+- API: [PSX Lens](https://api.psxlens.com/docs)
+
+  Description: Pakistan Stock Exchange quotes, dividends, financials and company announcements
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Geocoding
+
+- API: [iplore](https://ip.tn3w.dev/docs)
+
+  Description: IP location, network, VPN, proxy, Tor and risk, plus domains, companies and reverse DNS
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [OpenTopography Catalog](https://portal.opentopography.org/apidocs/)
+
+  Description: Find lidar point clouds and raster elevation datasets within a geographic bounding box
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Government
+
+- API: [Koubo Radar](https://koubo-radar-ivory.vercel.app/agents/)
+
+  Description: Japanese municipal public procurement notices (open sample, no key)
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Health
+
+- API: [VerifiedDose](https://verifieddose.com/data/)
+
+  Description: US GLP-1 telehealth prices, each with the date we read it on the provider's own page
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Jobs
+
+- API: [DealMahal](https://dealmahal.com/api)
+
+  Description: Who is hiring and what jobs pay, from employers' own job boards; free MCP server
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Machine Learning
+
+- API: [Agnost AI](https://docs.agnost.ai/developer-resources)
+
+  Description: Capture AI agent conversations and traces, then query evals, datasets, experiments and tool errors
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [Moderator Labs](https://moderatorlabs.com/docs)
+
+  Description: Says if anyone in a real or AI-generated photo looks under 18, with an age per face; free tier
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+
+### Open Data
+
+- API: [Cellect Data](https://www.cellect.ai/data/api)
+
+  Description: US municipal property tax rates, rents, building permits and zoning limits from public records
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [La Grande Carte](https://lagrandecarte.fr/api-doc)
+
+  Description: French cadastral parcels and communes: property sales, energy ratings, natural risks, census data
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Personality
+
+- API: [Presagiora](https://www.presagiora.com/en/developers)
+
+  Description: Astrology: natal charts, transits, solar returns and synastry, readings in English and Spanish
+
+  Auth: `X-Mashape-Key`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Science & Math
+
+- API: [FeuTex](https://feutex.com/developers/api-reference/)
+
+  Description: Convert units of measurement and look up supported conversion pairs
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+- API: [Harvard Dataverse](https://guides.dataverse.org/en/latest/api/search.html)
+
+  Description: Search public research datasets, files and collections in Harvard Dataverse
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [Paleobiology Database](https://paleobiodb.org/data1.2/)
+
+  Description: Search fossil occurrences, collections and taxonomic records by location and geological age
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Shopping
+
+- API: [Arkhas Feen](https://arkhasfeen.com/api/v1/openapi.json)
+
+  Description: Egyptian electronics and appliance prices across 100+ stores, cheapest store first, dated
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [Commercelogica](https://commercelogica.com/api/)
+
+  Description: E-commerce software plans, prices and US marketplace seller fees
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Sports & Fitness
+
+- API: [1club](https://docs.1club.ai/api-reference/marketplace-api)
+
+  Description: Search sports clubs, gyms and studios, and find bookable court times with exact prices
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+- API: [CrossFit Results](https://crossfitapi.com/docs)
+
+  Description: CrossFit Open since 2011, the Games, athlete careers, workout scores and affiliate gyms
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+- API: [OddsGrid](https://oddsgrid.dev/docs/)
+
+  Description: Football odds, live and pre-match, with closing prices, history and match stats
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Transportation
+
+- API: [PlaneTrack](https://planetrack.ai/docs.html)
+
+  Description: Live and historical aircraft positions, flight history and US flight status from ADS-B and FAA data
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+
 ## [Dec 26, 2026](/content/2026/12/26/README.md)
 
 ### APILayer APIs
@@ -2723,7 +3293,7 @@ A collective list of free APIs
 
 ### Art & Design
 
-- API: [favicons (⭐183)](https://github.com/peleda-app/favicons/blob/main/docs/API.md)
+- API: [favicons (⭐197)](https://github.com/peleda-app/favicons/blob/main/docs/API.md)
 
   Description: Any website's icon as a sandboxed 128x128 SVG with light/dark theme colors, plus 17 icon packs
 
@@ -35361,9 +35931,9 @@ A collective list of free APIs
 
   Auth: No
 
-  HTTPS: No
+  HTTPS: Yes
 
-  CORS: Unknown
+  CORS: Yes
 
 
 

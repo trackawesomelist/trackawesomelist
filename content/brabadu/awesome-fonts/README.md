@@ -6,6 +6,12 @@ Curated list of fonts and everything
 
 [ Daily / [Weekly](/content/brabadu/awesome-fonts/week/README.md) / [Overview](/content/brabadu/awesome-fonts/readme/README.md) ]
 
+## [Dec 27, 2026](/content/2026/12/27/README.md)
+
+### Other / Event listeners for fonts loading on a web page
+
+*   [Moonotype](https://moonotype.jross.dev/) - Font that runs Lua programs and draws their output using glyph substitution rules
+
 ## [Dec 26, 2026](/content/2026/12/26/README.md)
 
 ### Free fonts / Fonts

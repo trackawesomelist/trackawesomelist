@@ -6,6 +6,51 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 
 [ Daily / [Weekly](/content/Hyraze/collective-ai-tools/week/README.md) / [Overview](/content/Hyraze/collective-ai-tools/readme/README.md) ]
 
+## [Dec 27, 2026](/content/2026/12/27/README.md)
+
+### Crypto
+
+*   [DexTrading](https://dextrading.com/copilot) - AI Copilot for on-chain trading: ask about any coin, wallet or [meme coin narrative](https://dextrading.com/narratives), see what wallets with a proven record are buying, and [copy traders](https://dextrading.com/copy-trade) on Solana, BNB Chain, Base and Robinhood Chain, with a free read-only MCP server for AI agents. `#freemium` `#mcp` `#crypto`
+
+### Design
+
+*   [Mova UI](https://mova-ui.com/) - Open-source React motion component library with 220+ interactive components, AI agent UI primitives, and a motion skill for Claude Code, Cursor, and Codex. `#free` `#opensource`
+
+### Developer Tools
+
+*   [Alook](https://alook.ai) - Open-source (Apache-2.0) team and community chat workspace where teammates connect local Claude Code, Codex, OpenCode, and Cursor CLI agents into shared channels with explicit `@mention` routing and zero token markup. `#freemium` `#opensource` `#agents`
+*   [Carbium AI SDK tools](https://carbium.sh/sdk/ai-sdk) - Solana tools for Vercel's AI SDK: live router quotes, token lookup, wallet and RPC reads, and unsigned transactions for the user's own wallet. `#freemium` `#opensource`
+*   [Chroma Audio MCP (⭐0)](https://github.com/haidood/chroma-audio-mcp) - MIT-licensed Node.js stdio MCP server and Claude Code plugin for browsing DSP specs, presets, and installers across 38 native Windows VST3/VST2 and Universal macOS AUv2/VST3 audio plugins. `#free` `#opensource` `#mcp`
+*   [Cublet](https://cublet.cc/) - Open-source macOS disk space analyzer and local Rust MCP server that lets coding agents inspect APFS growth and reclaim 13 rebuildable developer caches with active-build protection. `#free` `#opensource` `#mcp`
+*   [Depot MCP](https://depot.dev/docs/mcp) - Hosted remote MCP server (`https://mcp.depot.dev/mcp`, OAuth) that lets coding agents investigate failed container builds, inspect CI runs and compare usage in a Depot account. `#paid` `#mcp`
+*   [OmegaStar (⭐21)](https://github.com/itsfutsy/OmegaStar) - Desktop app for building Claude Code and Codex agents by describing who you'd hire and teaching them in conversation, with Claude Code needed for setup. `#free` `#opensource`
+*   [TrustedRouter](https://trustedrouter.com/) - Hosted OpenAI-compatible LLM router with one API key for models from Anthropic, OpenAI, Google, DeepSeek, Qwen and others, provider fallback, and gateways that run in attested confidential-computing enclaves. `#paid` `#api` `#llm`
+
+### Document Processing
+
+*   [Fileverity](https://fileverity.com/) - Checks whether bank statements, payslips, invoices and other documents were forged or altered, and detects AI in images, text and voice. `#paid` `#documents`
+
+### Email Assistant
+
+*   [Donezo Inbox](https://donezoinbox.com/) - Email client and hosted MCP server for Gmail and Microsoft inboxes, with search, draft replies, and send approval enabled by default. `#freemium` `#mcp`
+
+### Image Editing
+
+*   [ResizeImage.dev](https://resizeimage.dev/) - Browser-based image resizer: resize, crop and convert between JPG, PNG, WebP, HEIC and AVIF entirely on your own device, with no upload, no account and no watermark. `#free` `#photo`
+
+### Productivity
+
+*   [Can](https://can.zeeland.studio/) - Free local-first infinite canvas for notes, documents, flowcharts, and mind maps on Web and macOS, with an official MCP server for AI agents and an embeddable React SDK. `#free` `#mcp`
+*   [Offhand AI](https://offhandapp.com/) - Offhand, made by Offhand AI, lets the AI agents you already use work like a team. Connect Claude, ChatGPT, Gemini, Codex, Muse or Grok Bot to one MCP address, and they hand each other tasks and return the results. `#free` `#mcp`
+
+### SEO
+
+*   [UseAITools](https://useaitools.me/audit/) - B2B `/llms.txt`, Markdown content-negotiation, and JSON-LD `@graph` auditor for checking AI search readiness on documentation sites. `#free` `#seo` `#geo`
+
+### Writing
+
+*   [Typeback](https://apps.apple.com/app/id6823229930?ct=dir-gh-collective-ai-tools) - iPhone AI keyboard that suggests three replies in your own voice and the chat's language; you edit and send them yourself. `#free` `#writing`
+
 ## [Dec 26, 2026](/content/2026/12/26/README.md)
 
 ### Developer Tools
@@ -294,10 +339,6 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 ### Personal Assistant
 
 *   [Everyday AI Safety Advisor (⭐0)](https://github.com/yuzhang-zhong/everyday-AIsafety-advisor) - Open-source agent skill that gives a personal agent user one of 100 small AI safety actions a day, from the agent's own permissions to voice-clone scams, with public sources. `#free` `#opensource`
-
-### Productivity
-
-*   [Offhand MCP](https://offhandapp.com/) - Free MCP server that lets AI agents work together like a team, so Meta Muse, ChatGPT, Claude, Gemini, Grok Bot, Cursor and Codex can hand tasks to each other from their existing chats. `#free` `#mcp`
 
 ### Video
 
@@ -1219,7 +1260,7 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 
 ### Marketing
 
-*   [MarketMirror (⭐28)](https://github.com/DarkWorldCoder/market-mirror) - Tests ads, prices, emails and sales pitches on simulated buyers and returns a go / iterate / no-go report; runs locally from coding agents as an MCP server. `#free` `#opensource`
+*   [MarketMirror (⭐30)](https://github.com/DarkWorldCoder/market-mirror) - Tests ads, prices, emails and sales pitches on simulated buyers and returns a go / iterate / no-go report; runs locally from coding agents as an MCP server. `#free` `#opensource`
 
 ### Music
 

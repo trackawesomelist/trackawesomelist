@@ -10,7 +10,11 @@
 
 ### C bindings
 
-*   [serialport.cr (⭐14)](https://github.com/Sija/serialport.cr) - Bindings for [libserialport](https://github.com/sigrokproject/libserialport) library
+*   [serialport.cr (⭐14)](https://github.com/Sija/serialport.cr) - Bindings for [libserialport (⭐261)](https://github.com/sigrokproject/libserialport) library
+
+### Database Drivers/Clients
+
+*   [crystal-click (⭐7)](https://github.com/skuznetsov/crystal-click) - ClickHouse client with Native TCP, HTTP and offline MergeTree reads
 
 ### ORM/ODM Extensions
 
@@ -577,7 +581,7 @@
 
 ### CLI Utils
 
-*   [coin](https://github.com/caian-org/coin) - Command-line application that performs currency conversion via the [Fixer API](https://fixer.io)
+*   [coin (⭐7)](https://github.com/caian-org/coin) - Command-line application that performs currency conversion via the [Fixer API](https://fixer.io)
 
 ### Debugging
 
@@ -651,7 +655,7 @@
 
 ### Data Formats
 
-*   [Crystalizer](https://github.com/j8r/crystalizer) - (De)serialize any Crystal object; supporting JSON, YAML, and Byte formats out of the box
+*   [Crystalizer (⭐39)](https://github.com/j8r/crystalizer) - (De)serialize any Crystal object; supporting JSON, YAML, and Byte formats out of the box
 
 ### Validation
 
@@ -704,11 +708,11 @@
 ### Game Development
 
 *   [crystal-chipmunk (⭐45)](https://github.com/oprypin/crystal-chipmunk) - Bindings to [Chipmunk](http://chipmunk-physics.net/), a fast and lightweight 2D game physics library
-*   [crystal-imgui-sfml (⭐18)](https://github.com/oprypin/crystal-imgui-sfml) - Bindings to integrate [Dear ImGui (⭐77k)](https://github.com/ocornut/imgui) into an [SFML](https://www.sfml-dev.org/) project
+*   [crystal-imgui-sfml (⭐18)](https://github.com/oprypin/crystal-imgui-sfml) - Bindings to integrate [Dear ImGui (⭐78k)](https://github.com/ocornut/imgui) into an [SFML](https://www.sfml-dev.org/) project
 
 ### GUI Development
 
-*   [crystal-imgui (⭐75)](https://github.com/oprypin/crystal-imgui) - Bindings to [Dear ImGui (⭐77k)](https://github.com/ocornut/imgui), an immediate-mode graphical UI library
+*   [crystal-imgui (⭐75)](https://github.com/oprypin/crystal-imgui) - Bindings to [Dear ImGui (⭐78k)](https://github.com/ocornut/imgui), an immediate-mode graphical UI library
 
 ## [Sep 07 - Sep 13, 2020](/content/2020/36/README.md)
 
@@ -929,7 +933,7 @@
 
 ### Data Formats
 
-*   [JSON::OnSteroids](https://github.com/anykeyh/json_on_steroids) - handle and mutate JSON document easily
+*   [JSON::OnSteroids (⭐24)](https://github.com/anykeyh/json_on_steroids) - handle and mutate JSON document easily
 
 ### Shell plugins
 
@@ -1136,7 +1140,7 @@
 
 ### CLI Utils
 
-*   [tallboy](https://github.com/epoch/tallboy) - Generate ASCII character tables with support for spanning cells over multiple columns
+*   [tallboy (⭐62)](https://github.com/epoch/tallboy) - Generate ASCII character tables with support for spanning cells over multiple columns
 
 ### HTML Builders
 
@@ -1287,7 +1291,7 @@
 
 ### Algorithms and Data structures
 
-*   [ksuid.cr](https://github.com/Sija/ksuid.cr) - K-Sortable Globally Unique IDs
+*   [ksuid.cr (⭐17)](https://github.com/Sija/ksuid.cr) - K-Sortable Globally Unique IDs
 
 ## [Aug 20 - Aug 26, 2018](/content/2018/34/README.md)
 
@@ -1365,7 +1369,7 @@
 
 ### Framework Components
 
-*   [device\_detector](https://github.com/creadone/device_detector) - Shard for detect device by user agent string
+*   [device\_detector (⭐24)](https://github.com/creadone/device_detector) - Shard for detect device by user agent string
 
 ### Unofficial
 
@@ -1422,7 +1426,7 @@
 
 ### Data Formats
 
-*   [crinder](https://github.com/c910335/crinder) - Class based json renderer
+*   [crinder (⭐28)](https://github.com/c910335/crinder) - Class based json renderer
 
 ### HTTP
 
@@ -1678,7 +1682,7 @@
 
 ### Email
 
-*   [crystal-email](https://github.com/arcage/crystal-email) - Simple e-mail sending library
+*   [crystal-email (⭐115)](https://github.com/arcage/crystal-email) - Simple e-mail sending library
 
 ### Science and Data analysis
 
@@ -1692,7 +1696,7 @@
 
 ### CLI Utils
 
-*   [progress\_bar.cr](https://github.com/TPei/progress_bar.cr) - A simple and customizable progress bar
+*   [progress\_bar.cr (⭐17)](https://github.com/TPei/progress_bar.cr) - A simple and customizable progress bar
 
 ## [May 29 - Jun 04, 2017](/content/2017/22/README.md)
 
@@ -1814,7 +1818,7 @@
 
 ### CLI Builders
 
-*   [admiral](https://github.com/jwaldrip/admiral.cr) - A robust DSL for writing command line interfaces
+*   [admiral (⭐143)](https://github.com/jwaldrip/admiral.cr) - A robust DSL for writing command line interfaces
 
 ## [Jan 16 - Jan 22, 2017](/content/2017/3/README.md)
 

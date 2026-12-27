@@ -230,6 +230,7 @@ A curated list of fonts and typography resources.
 *   [Ductus](https://ductus.sorenblank.com/) - Turn your own handwriting into a font right in the browser
 *   [fnt (⭐672)](https://github.com/alexmyczko/fnt) - Apt for fonts, the missing font manager for macOS/linux
 *   [FontForge (⭐8.2k)](https://github.com/fontforge/fontforge) - Cross-platform font editor
+*   [Moonotype](https://moonotype.jross.dev/) - Font that runs Lua programs and draws their output using glyph substitution rules
 *   [OneFont (⭐2)](https://github.com/recursive-ai-oss/onefont-csharp) - Font loading, OpenType shaping, subsetting and WOFF2 output for .NET in pure C#
 *   [Powerline Fonts (⭐26k)](https://github.com/powerline/fonts) - Patched fonts for Powerline users
 *   [Shellvetica](https://eieio.games/shellvetica/) - Unix-like operating system that runs inside a font using TrueType shaping

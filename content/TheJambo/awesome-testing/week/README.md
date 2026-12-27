@@ -27,6 +27,10 @@ A curated list of testing resources
 
 *   [Mock Jutsu (⭐13)](https://github.com/altansayan/mock-jutsu-api) - Open-source generator of checksum-valid financial and identity test data (IBAN, card numbers, TCKN, ISIN) for Python, Java, REST API, CLI and JMeter.
 
+### Software / Accessibility & Usability Testing
+
+*   [Prism (⭐0)](https://github.com/ThamaraiselvanS2005/prism) - Checks translated interfaces for clipped text and compares JSON dictionaries for lost placeholders.
+
 ### Software / Test Automation Frameworks
 
 *   [shopify-function-tester (⭐1)](https://github.com/Rabin-p/shopify-function-tester) - Fails tests when a Shopify Function goes over the instruction limit or has an input query Shopify would reject. Includes a CLI check plus Vitest and Jest matchers.
@@ -118,7 +122,7 @@ A curated list of testing resources
 
 *   [SurfaceLoom (⭐6)](https://github.com/LeonEvo1103/surfaceloom) - Experimental open-source (MIT) TypeScript framework (`@surfaceloom/*` on npm) for testing AI agent tool approvals and side effects in a real Playwright browser against a closed tool-call ledger and independent resource probes, with typed native desktop surfaces (macOS Accessibility, Windows UI Automation), a `stdio`/loopback MCP server for agent-triggered runs, and opt-in evidence-bound LLM-as-a-Judge checks.
 *   [Agentiqa](https://agentiqa.com/) - AI agent testing: connect an agent you built from the CLI, give it a task, and check what changed in the files and folders you name; checks you write can look for a false "done", wrong data, duplicate writes and partial writes. Free Community Edition with 20 runs a month.
-*   [pi-coding-harness (⭐0)](https://github.com/0xZeus1111/pi-coding-harness) - Constraints and verification layer that turns a coding agent's "done" into a machine verdict: exit-code gates as the only completion criterion, a human-confirmation gate that blocks source edits until a human replies, enforced red-green TDD, and read-only review subagents. Built for the pi harness, portable by design; zero dependencies, MIT.
+*   [pi-coding-harness (⭐6)](https://github.com/0xZeus1111/pi-coding-harness) - Constraints and verification layer that turns a coding agent's "done" into a machine verdict: exit-code gates as the only completion criterion, a human-confirmation gate that blocks source edits until a human replies, enforced red-green TDD, and read-only review subagents. Built for the pi harness, portable by design; zero dependencies, MIT.
 
 ### Software / Visual Testing
 
@@ -212,7 +216,7 @@ A curated list of testing resources
 ### Software / Test Management
 
 *   [Gitoza (⭐5)](https://github.com/gitoza-io/gitoza) - Open-source desktop test and task management that stores tickets, wiki, cases, and runs as Markdown in Git.
-*   [wardenIQ (⭐21)](https://github.com/adlerqa/wardeniq) - Open-source (MIT), self-hosted test intelligence: generates test cases from requirement documents with an LLM and checks the real code against them for coverage.
+*   [wardenIQ (⭐25)](https://github.com/adlerqa/wardeniq) - Open-source (MIT), self-hosted test intelligence: generates test cases from requirement documents with an LLM and checks the real code against them for coverage.
 
 ### Software / Browser Extensions & Utilities
 

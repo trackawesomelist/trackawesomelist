@@ -6,6 +6,12 @@ A curated list of awesome Machine Learning frameworks, libraries and software.
 
 [ Daily / [Weekly](/content/josephmisiti/awesome-machine-learning/week/README.md) / [Overview](/content/josephmisiti/awesome-machine-learning/readme/README.md) ]
 
+## [Dec 27, 2026](/content/2026/12/27/README.md)
+
+### Python / General-Purpose Machine Learning
+
+*   [pdll](https://github.com/Karim-53/pdll) - scikit-learn compatible meta-learner that boosts tabular classifiers by learning from pairs of points — turns multiclass into a binary 'same or different?' task.
+
 ## [Dec 21, 2026](/content/2026/12/21/README.md)
 
 ### JavaScript / General-Purpose Machine Learning
@@ -36,19 +42,19 @@ A curated list of awesome Machine Learning frameworks, libraries and software.
 
 ### Python / Natural Language Processing
 
-*   [Lipi (⭐5)](https://github.com/A35-777/lipi) - Offline language identification and word-span code-mixing library for 22 scheduled Indian languages (native and Romanized) and English, with Python and JS/TS SDKs.
+*   [Lipi](https://github.com/A35-777/lipi) - Offline language identification and word-span code-mixing library for 22 scheduled Indian languages (native and Romanized) and English, with Python and JS/TS SDKs.
 
 ## [Dec 11, 2026](/content/2026/12/11/README.md)
 
 ### Python / General-Purpose Machine Learning
 
-*   [scikit-link (⭐1)](https://github.com/rodrigo-arenas/scikit-link) - Machine learning on multiple related tables with the scikit-learn API: relational features fitted inside each CV fold, plus relational decision trees, random forests and gradient boosting.
+*   [scikit-link](https://github.com/rodrigo-arenas/scikit-link) - Machine learning on multiple related tables with the scikit-learn API: relational features fitted inside each CV fold, plus relational decision trees, random forests and gradient boosting.
 
 ## [Dec 08, 2026](/content/2026/12/08/README.md)
 
 ### Tools / Misc
 
-*   [SpontAlign-Autoresearch (⭐7)](https://github.com/GitsSaikat/SpontAlign-Autoresearch) - Open-source library of 1,077 scientific research skills for AI coding agents across 20 domains (ML, quantum computing, physics, chemistry, biology, economics, finance, and social science), with structured workflows, built-in checks, and upstream source provenance for reproducible research.
+*   [SpontAlign-Autoresearch](https://github.com/GitsSaikat/SpontAlign-Autoresearch) - Open-source library of 1,077 scientific research skills for AI coding agents across 20 domains (ML, quantum computing, physics, chemistry, biology, economics, finance, and social science), with structured workflows, built-in checks, and upstream source provenance for reproducible research.
 
 ## [Dec 04, 2026](/content/2026/12/04/README.md)
 
@@ -72,7 +78,7 @@ A curated list of awesome Machine Learning frameworks, libraries and software.
 
 ### Python / General-Purpose Machine Learning
 
-*   [aidflow (⭐8)](https://github.com/aigensys-labs/aidflow) - Pipeline-first framework for building reproducible, audit-ready production credit scorecards in regulated finance (banking, insurance, fintech). One call — or an interactive UI — drives the whole pipeline (stabilize, WOE-encode, train an ensemble, promote a champion) and exports a self-contained scoring artifact with full feature lineage and SHAP for regulatory review.
+*   [aidflow](https://github.com/aigensys-labs/aidflow) - Pipeline-first framework for building reproducible, audit-ready production credit scorecards in regulated finance (banking, insurance, fintech). One call — or an interactive UI — drives the whole pipeline (stabilize, WOE-encode, train an ensemble, promote a champion) and exports a self-contained scoring artifact with full feature lineage and SHAP for regulatory review.
 
 ## [Nov 12, 2026](/content/2026/11/12/README.md)
 
@@ -84,7 +90,7 @@ A curated list of awesome Machine Learning frameworks, libraries and software.
 
 ### Python / General-Purpose Machine Learning
 
-*   [GNN Fraud Ring Detection (⭐1)](https://github.com/RishabhPande/GNN-fraud-ring-detection) - GraphSAGE, GAT, GCN and GIN implemented from scratch in pure Python to detect synthetic fraud rings and money-mule chains.
+*   [GNN Fraud Ring Detection](https://github.com/RishabhPande/GNN-fraud-ring-detection) - GraphSAGE, GAT, GCN and GIN implemented from scratch in pure Python to detect synthetic fraud rings and money-mule chains.
 
 ## [Oct 28, 2026](/content/2026/10/28/README.md)
 
@@ -100,7 +106,7 @@ A curated list of awesome Machine Learning frameworks, libraries and software.
 
 ### Python / General-Purpose Machine Learning
 
-*   [Future AGI (⭐2.4k)](https://github.com/future-agi/future-agi) - Open-source, self-hostable platform to evaluate, trace, and guard LLM applications and AI agents.
+*   [Future AGI (⭐6.3k)](https://github.com/future-agi/future-agi) - Open-source, self-hostable platform to evaluate, trace, and guard LLM applications and AI agents.
 
 ## [Oct 22, 2026](/content/2026/10/22/README.md)
 
@@ -231,7 +237,7 @@ A curated list of awesome Machine Learning frameworks, libraries and software.
 
 ### Rust / Natural Language Processing
 
-*   [shimmytok (⭐27)](https://github.com/Michael-A-Kuykendall/shimmytok) - Pure-Rust tokenizer for GGUF models, compatible with llama.cpp tokenization.
+*   [shimmytok (⭐28)](https://github.com/Michael-A-Kuykendall/shimmytok) - Pure-Rust tokenizer for GGUF models, compatible with llama.cpp tokenization.
 
 ## [Jul 14, 2026](/content/2026/07/14/README.md)
 
@@ -346,7 +352,7 @@ A curated list of awesome Machine Learning frameworks, libraries and software.
 
 ### Java / General-Purpose Machine Learning
 
-*   [jSciPy (⭐26)](https://github.com/hissain/jscipy) - A Java port of SciPy's signal processing module, offering filters, transformations, and other scientific computing utilities.
+*   [jSciPy (⭐27)](https://github.com/hissain/jscipy) - A Java port of SciPy's signal processing module, offering filters, transformations, and other scientific computing utilities.
 
 ### JavaScript / General-Purpose Machine Learning
 
@@ -526,7 +532,7 @@ A curated list of awesome Machine Learning frameworks, libraries and software.
 
 ### Tools / Misc
 
-*   [Hamilton (⭐2.7k)](https://github.com/dagworks-inc/hamilton) - a lightweight library to define data transformations as a directed-acyclic graph (DAG). It helps author reliable feature engineering and machine learning pipelines, and more.
+*   [Hamilton](https://github.com/dagworks-inc/hamilton) - a lightweight library to define data transformations as a directed-acyclic graph (DAG). It helps author reliable feature engineering and machine learning pipelines, and more.
 
 ## [Nov 12, 2024](/content/2024/11/12/README.md)
 
@@ -683,7 +689,7 @@ A curated list of awesome Machine Learning frameworks, libraries and software.
 
 ### Python / General-Purpose Machine Learning
 
-*   [Aim (⭐6.3k)](https://github.com/aimhubio/aim) -> An easy-to-use & supercharged open-source AI metadata tracker.
+*   [Aim](https://github.com/aimhubio/aim) -> An easy-to-use & supercharged open-source AI metadata tracker.
 
 ## [May 31, 2023](/content/2023/05/31/README.md)
 
@@ -927,7 +933,7 @@ A curated list of awesome Machine Learning frameworks, libraries and software.
 
 ### Tools / Misc
 
-*   [Chaos Genius (⭐776)](https://github.com/chaos-genius/chaos_genius/) - ML powered analytics engine for outlier/anomaly detection and root cause analysis.
+*   [Chaos Genius (⭐777)](https://github.com/chaos-genius/chaos_genius/) - ML powered analytics engine for outlier/anomaly detection and root cause analysis.
 
 ## [Jan 31, 2022](/content/2022/01/31/README.md)
 
@@ -961,7 +967,7 @@ A curated list of awesome Machine Learning frameworks, libraries and software.
 ### Python / General-Purpose Machine Learning
 
 *   [RexMex (⭐276)](https://github.com/AstraZeneca/rexmex) -> A general purpose recommender metrics library for fair evaluation.
-*   [ChemicalX (⭐790)](https://github.com/AstraZeneca/chemicalx) -> A PyTorch based deep learning library for drug pair scoring
+*   [ChemicalX (⭐792)](https://github.com/AstraZeneca/chemicalx) -> A PyTorch based deep learning library for drug pair scoring
 
 ## [Dec 29, 2021](/content/2021/12/29/README.md)
 
@@ -1218,7 +1224,7 @@ A curated list of awesome Machine Learning frameworks, libraries and software.
 
 ### Scala / General-Purpose Machine Learning
 
-*   [ONNX-Scala (⭐151)](https://github.com/EmergentOrder/onnx-scala) - An ONNX (Open Neural Network eXchange) API and backend for typeful, functional deep learning in Scala (3).
+*   [ONNX-Scala](https://github.com/EmergentOrder/onnx-scala) - An ONNX (Open Neural Network eXchange) API and backend for typeful, functional deep learning in Scala (3).
 
 ## [Apr 13, 2021](/content/2021/04/13/README.md)
 
@@ -1242,7 +1248,7 @@ A curated list of awesome Machine Learning frameworks, libraries and software.
 
 ### Python / General-Purpose Machine Learning
 
-*   [River (⭐6.2k)](https://github.com/online-ml/river): A framework for general purpose online machine learning.
+*   [River](https://github.com/online-ml/river): A framework for general purpose online machine learning.
 
 ## [Mar 09, 2021](/content/2021/03/09/README.md)
 
@@ -1423,7 +1429,7 @@ A curated list of awesome Machine Learning frameworks, libraries and software.
 ### .NET / General-Purpose Machine Learning
 
 *   [Infer.NET](https://dotnet.github.io/infer/) - Infer.NET is a framework for running Bayesian inference in graphical models. One can use Infer.NET to solve many different kinds of machine learning problems, from standard problems like classification, recommendation or clustering through customized solutions to domain-specific problems. Infer.NET has been used in a wide variety of domains including information retrieval, bioinformatics, epidemiology, vision, and many others.
-*   [Synapses (⭐74)](https://github.com/mrdimosthenis/Synapses) - Neural network library in F#.
+*   [Synapses](https://github.com/mrdimosthenis/Synapses) - Neural network library in F#.
 
 ### General-Purpose Machine Learning / Data Analysis / Data Visualization
 
@@ -1655,7 +1661,7 @@ A curated list of awesome Machine Learning frameworks, libraries and software.
 
 ### Python / General-Purpose Machine Learning
 
-*   [Little Ball of Fur (⭐716)](https://github.com/benedekrozemberczki/littleballoffur) -> A graph sampling extension library for NetworkX with a Scikit-Learn like API.
+*   [Little Ball of Fur (⭐715)](https://github.com/benedekrozemberczki/littleballoffur) -> A graph sampling extension library for NetworkX with a Scikit-Learn like API.
 
 ## [May 15, 2020](/content/2020/05/15/README.md)
 
@@ -2334,7 +2340,7 @@ A curated list of awesome Machine Learning frameworks, libraries and software.
 *   [Kmeans.js (⭐46)](https://github.com/emilbayes/kMeans.js) - Simple JavaScript implementation of the k-means algorithm, for node.js and the browser. **\[Deprecated]**
 *   [Learning.js (⭐64)](https://github.com/yandongliu/learningjs) - JavaScript implementation of logistic regression/c4.5 decision tree **\[Deprecated]**
 *   [machinelearn.js (⭐540)](https://github.com/machinelearnjs/machinelearnjs) - Machine Learning library for the web, Node.js and developers
-*   [Brain.js (⭐15k)](https://github.com/BrainJS/brain.js) - Neural networks in JavaScript - continued community fork of [Brain (⭐8k)](https://github.com/harthur/brain).
+*   [Brain.js (⭐15k)](https://github.com/BrainJS/brain.js) - Neural networks in JavaScript - continued community fork of [Brain](https://github.com/harthur/brain).
 *   [Bayesian-Bandit (⭐45)](https://github.com/omphalos/bayesian-bandit.js) - Bayesian bandit implementation for Node and the browser. **\[Deprecated]**
 *   [NeuralN (⭐274)](https://github.com/totemstech/neuraln) - C++ Neural Network library for Node.js. It has advantage on large dataset and multi-threaded training. **\[Deprecated]**
 *   [kalman (⭐118)](https://github.com/itamarwe/kalman) - Kalman filter for JavaScript. **\[Deprecated]**
@@ -2458,7 +2464,7 @@ A curated list of awesome Machine Learning frameworks, libraries and software.
 *   [cerebro2](https://github.com/numenta/nupic.cerebro2) A web-based visualization and debugging platform for NuPIC. **\[Deprecated]**
 *   [NuPIC Studio (⭐95)](https://github.com/htm-community/nupic.studio) An all-in-one NuPIC Hierarchical Temporal Memory visualization and debugging super-tool! **\[Deprecated]**
 *   [Seaborn](https://seaborn.pydata.org/) - A python visualization library based on matplotlib.
-*   [Superset (⭐76k)](https://github.com/apache/incubator-superset) - A data exploration platform designed to be visual, intuitive, and interactive.
+*   [Superset](https://github.com/apache/incubator-superset) - A data exploration platform designed to be visual, intuitive, and interactive.
 *   [visualize\_ML (⭐210)](https://github.com/ayush1997/visualize_ML) - A python package for data exploration and data analysis. **\[Deprecated]**
 
 ### Python / Misc Scripts / iPython Notebooks / Codebases
@@ -2559,7 +2565,7 @@ A curated list of awesome Machine Learning frameworks, libraries and software.
 
 ### Python / General-Purpose Machine Learning
 
-*   [MindsDB (⭐40k)](https://github.com/mindsdb/mindsdb) - Open Source framework to streamline use of neural networks.
+*   [MindsDB](https://github.com/mindsdb/mindsdb) - Open Source framework to streamline use of neural networks.
 
 ### Python / Misc Scripts / iPython Notebooks / Codebases
 
@@ -2754,8 +2760,8 @@ A curated list of awesome Machine Learning frameworks, libraries and software.
 
 ### JavaScript / Demos and Scripts
 
-*   [The Bot (⭐6)](https://github.com/sta-ger/TheBot) - Example of how the neural network learns to predict the angle between two points created with [Synaptic (⭐6.9k)](https://github.com/cazala/synaptic).
-*   [Half Beer (⭐6)](https://github.com/sta-ger/HalfBeer) - Beer glass classifier created with [Synaptic (⭐6.9k)](https://github.com/cazala/synaptic).
+*   [The Bot (⭐6)](https://github.com/sta-ger/TheBot) - Example of how the neural network learns to predict the angle between two points created with [Synaptic](https://github.com/cazala/synaptic).
+*   [Half Beer (⭐6)](https://github.com/sta-ger/HalfBeer) - Beer glass classifier created with [Synaptic](https://github.com/cazala/synaptic).
 
 ## [Jun 25, 2018](/content/2018/06/25/README.md)
 
@@ -2837,7 +2843,7 @@ A curated list of awesome Machine Learning frameworks, libraries and software.
 
 ### R / General-Purpose Machine Learning
 
-*   [CatBoost (⭐9.2k)](https://github.com/catboost/catboost) - General purpose gradient boosting on decision trees library with categorical features support out of the box for R.
+*   [CatBoost (⭐9.3k)](https://github.com/catboost/catboost) - General purpose gradient boosting on decision trees library with categorical features support out of the box for R.
 
 ### Python / Misc Scripts / iPython Notebooks / Codebases
 
@@ -2975,7 +2981,7 @@ A curated list of awesome Machine Learning frameworks, libraries and software.
 *   [figue](https://code.google.com/archive/p/figue) - K-means, fuzzy c-means and agglomerative clustering.
 *   [Gaussian Mixture Model (⭐31)](https://github.com/lukapopijac/gaussian-mixture-model) - Unsupervised machine learning with multivariate Gaussian mixture model.
 *   [mil-tokyo](https://github.com/mil-tokyo) - List of several machine learning libraries.
-*   [Synaptic (⭐6.9k)](https://github.com/cazala/synaptic) - Architecture-free neural network library for Node.js and the browser.
+*   [Synaptic](https://github.com/cazala/synaptic) - Architecture-free neural network library for Node.js and the browser.
 *   [kNear (⭐47)](https://github.com/NathanEpstein/kNear) - JavaScript implementation of the k nearest neighbors algorithm for supervised learning.
 *   [Pavlov.js (⭐497)](https://github.com/NathanEpstein/Pavlov.js) - Reinforcement learning using Markov Decision Processes.
 
@@ -3097,7 +3103,7 @@ A curated list of awesome Machine Learning frameworks, libraries and software.
 ### Scala / Data Analysis / Data Visualization
 
 *   [Scalding (⭐3.5k)](https://github.com/twitter/scalding) - A Scala API for Cascading.
-*   [Summing Bird (⭐2.1k)](https://github.com/twitter/summingbird) - Streaming MapReduce with Scalding and Storm.
+*   [Summing Bird](https://github.com/twitter/summingbird) - Streaming MapReduce with Scalding and Storm.
 *   [Algebird (⭐2.3k)](https://github.com/twitter/algebird) - Abstract Algebra for Scala.
 
 ### Scala / General-Purpose Machine Learning
@@ -3166,7 +3172,7 @@ A curated list of awesome Machine Learning frameworks, libraries and software.
 
 ### Java / Data Analysis / Data Visualization
 
-*   [Onyx (⭐2k)](https://github.com/onyx-platform/onyx) - Distributed, masterless, high performance, fault tolerant data processing. Written entirely in Clojure.
+*   [Onyx](https://github.com/onyx-platform/onyx) - Distributed, masterless, high performance, fault tolerant data processing. Written entirely in Clojure.
 
 ## [Jul 14, 2017](/content/2017/07/14/README.md)
 
@@ -3508,7 +3514,7 @@ A curated list of awesome Machine Learning frameworks, libraries and software.
 
 ### JavaScript / General-Purpose Machine Learning
 
-*   [Brain (⭐8k)](https://github.com/harthur/brain) - Neural networks in JavaScript **\[Deprecated]**
+*   [Brain](https://github.com/harthur/brain) - Neural networks in JavaScript **\[Deprecated]**
 
 ### Rust / General-Purpose Machine Learning
 
@@ -3565,11 +3571,11 @@ A curated list of awesome Machine Learning frameworks, libraries and software.
 
 ### Natural Language Processing / Data Analysis / Data Visualization
 
-*   [jieba-php (⭐1.4k)](https://github.com/fukuball/jieba-php) - Chinese Words Segmentation Utilities.
+*   [jieba-php](https://github.com/fukuball/jieba-php) - Chinese Words Segmentation Utilities.
 
 ### Python / Computer Vision
 
-*   [Scikit-Image (⭐6.6k)](https://github.com/scikit-image/scikit-image) - A collection of algorithms for image processing in Python.
+*   [Scikit-Image (⭐6.7k)](https://github.com/scikit-image/scikit-image) - A collection of algorithms for image processing in Python.
 
 ## [Dec 13, 2015](/content/2015/12/13/README.md)
 

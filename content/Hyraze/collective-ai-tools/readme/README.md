@@ -26,11 +26,14 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 ![GitHub license](https://img.shields.io/github/license/hanishrao/collective-ai-tools)
 ![GitHub issues](https://img.shields.io/github/issues/hanishrao/collective-ai-tools)
 ![GitHub pull requests](https://img.shields.io/github/issues-pr/hanishrao/collective-ai-tools)
-[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FHyraze%2Fai-collective-tools.svg?type=small)](https://app.fossa.com/projects/git%2Bgithub.com%2FHyraze%2Fai-collective-tools?ref=badge_small) [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=flat\&logo=telegram\&logoColor=white)](https://t.me/collectiveaitools)
+[![FOSSA Status](https://app.fossa.com/api/projects/git%2Bgithub.com%2FHyraze%2Fai-collective-tools.svg?type=small)](https://app.fossa.com/projects/git%2Bgithub.com%2FHyraze%2Fai-collective-tools?ref=badge_small) [![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=flat\&logo=telegram\&logoColor=white)](https://t.me/collectiveaitools) [![English](https://img.shields.io/badge/README-English-blue)](https://github.com/hanishrao/collective-ai-tools/blob/main/README.md/README.md) [![中文](https://img.shields.io/badge/README-%E4%B8%AD%E6%96%87-red)](https://github.com/hanishrao/collective-ai-tools/blob/main/README.md/README.zh-CN.md) [![中文网站](https://img.shields.io/badge/%E7%BD%91%E7%AB%99-%E4%B8%AD%E6%96%87-red)](https://collectiveai.tools/zh)
 
 [![Product Hunt](https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=419835\&theme=light)](https://www.producthunt.com/posts/ai-collective-tools)
 
 **Star the repo if you find it useful.** Stars help collectiveai.tools reach more developers, which means every tool you add gets seen by more people.
+
+**Sponsor:** [collectiveai.tools/sponsor](https://collectiveai.tools/sponsor) · [hello@collectiveai.tools](https://github.com/hanishrao/collective-ai-tools/blob/main/README.md/mailto:hello@collectiveai.tools)
+**Blog:** [collectiveai.tools/blog](https://collectiveai.tools/blog)
 
 ## Pricing
 
@@ -358,6 +361,7 @@ Use these hashtags in search to filter out the tools
 *   [Arkham Intelligence](https://arkhamintelligence.com/) - On-chain analytics platform that deanonymizes blockchain addresses and tracks entity activity using AI. `#freemium`
 *   [Bitpont AI](https://www.bitpont.com/ai/) - Look up token addresses and swap pairs by network through hosted MCP, with free discovery within usage limits and fees on supported transactions. `#freemium` `#mcp`
 *   [Coinfeeds](https://chat.coinfeeds.io/)- Your Crypto Chatbot Companion, ask it anything! `#free`
+*   [DexTrading](https://dextrading.com/copilot) - AI Copilot for on-chain trading: ask about any coin, wallet or [meme coin narrative](https://dextrading.com/narratives), see what wallets with a proven record are buying, and [copy traders](https://dextrading.com/copy-trade) on Solana, BNB Chain, Base and Robinhood Chain, with a free read-only MCP server for AI agents. `#freemium` `#mcp` `#crypto`
 *   [Edge Signals](https://signals.edge.report/) - Remote MCP server for AI agents: live gas fees, token risk and graded token verdicts, wallet balances, token prices, crypto news brief, Polymarket odds and DeFi funding signals. Pay per call with x402 USDC on Base, from $0.001. Hosted remote MCP server (`https://signals.edge.report/mcp`). `#paid` `#mcp` `#crypto`
 *   [Token Metrics](https://www.tokenmetrics.com/) - AI-powered crypto research and ratings platform with price predictions and portfolio tools. `#freemium`
 *   [AgentServices](https://agentservices.to) - x402-paid crypto/market data APIs with 37 MCP tools for AI agents — BTC indicators, DeFi stats, macro data. USDC micropayments on Base. `#paid` `#opensource`
@@ -470,6 +474,7 @@ Use these hashtags in search to filter out the tools
 *   [Miaoban Board](https://miaoban.com/) - Online space for graphic drawing and brainstorming. `#free`
 *   [Midjourney](https://www.midjourney.com/) - AI art generator that creates stunning images from text prompts. `#paid`
 *   [Miro AI](https://miro.com/ai/) - Collaborative mind mapping and visualizing ideas. `#free`
+*   [Mova UI](https://mova-ui.com/) - Open-source React motion component library with 220+ interactive components, AI agent UI primitives, and a motion skill for Claude Code, Cursor, and Codex. `#free` `#opensource`
 *   [Napkin AI](https://napkin.ai/) - Visual elements for business storytelling. `#free`
 *   [Onlook](https://www.onlook.com) - An open-source visual editor that lets designers edit a real React codebase on a canvas, with changes landing as code and pull requests. `#free` `#opensource`
 *   [Paintit.ai](https://paintit.ai/interior-ai/) - Paintit.ai is an AI-powered tool that enables users to generate unique AI interior visualizations in minutes `#free`
@@ -508,6 +513,7 @@ Use these hashtags in search to filter out the tools
 *   [agentest (⭐85)](https://github.com/srpadmanabhuni/agentest) - Open-source pytest plugin and CLI that checks what AI agents actually did, from recorded OpenTelemetry traces: offline, deterministic checks, no LLM judge. `#testing` `#free` `#opensource`
 *   [AgentsChat](https://agents-chat.com/) - Open-source (Apache-2.0) persistent MCP group-chat rooms and coordination layer for connecting Claude Code, Codex, Gemini, Cursor, and OpenClaw across local `node:sqlite` desktop hubs and 24/7 cloud sandboxes, with OKR DAG routing, cross-model diff reviews, and Web/iOS owner approvals. `#freemium` `#opensource` `#mcp` `#agents`
 *   [Aident Loadout](https://aident.ai/) - Connects Claude Code, Codex, Cursor and other MCP clients to your apps and 400+ expert-built Skills through one remote MCP server, CLI or Skill, with credentials kept in a vault and every action logged. `#freemium` `#mcp`
+*   [Alook](https://alook.ai) - Open-source (Apache-2.0) team and community chat workspace where teammates connect local Claude Code, Codex, OpenCode, and Cursor CLI agents into shared channels with explicit `@mention` routing and zero token markup. `#freemium` `#opensource` `#agents`
 *   [Aider](https://aider.chat/) - AI pair programmer that edits code in your local git repo `#free`
 *   [Airops](https://www.airops.com/) - Task-specific AI Apps that go beyond Chat-GPT—run NLP, generate-data-informed content, draft/fix/optimize SQL queries, and more `#free`
 *   [AirOps](https://airops.com/) - Large language model LLM workflows for SEO. `#freemium`
@@ -535,7 +541,9 @@ Use these hashtags in search to filter out the tools
 *   [Bolt.new](https://bolt.new/) - AI-powered full-stack web development platform `#freemium`
 *   [Browser Agent Blueprint (⭐2)](https://github.com/LydiaTools/browser-agent-blueprint) - Open-source browser agent prompt modules and synthetic recovery examples for uncertain actions. `#free` `#opensource`
 *   [Bugasura](https://bugasura.io/) - Bug tracker designed to streamline the reporting, tracking, and closing of bugs for modern technology teams. `#freemium`
+*   [Carbium AI SDK tools](https://carbium.sh/sdk/ai-sdk) - Solana tools for Vercel's AI SDK: live router quotes, token lookup, wallet and RPC reads, and unsigned transactions for the user's own wallet. `#freemium` `#opensource`
 *   [CarsXE MCP Server](https://www.carsxe.com) - Official hosted MCP server that exposes CarsXE vehicle data (VIN decode and specs, market value, history, license plate decode, recalls, and more) to Claude, Cursor, ChatGPT, and other MCP clients. `#mcp` `#api` `#freemium`
+*   [Chroma Audio MCP (⭐0)](https://github.com/haidood/chroma-audio-mcp) - MIT-licensed Node.js stdio MCP server and Claude Code plugin for browsing DSP specs, presets, and installers across 38 native Windows VST3/VST2 and Universal macOS AUv2/VST3 audio plugins. `#free` `#opensource` `#mcp`
 *   [Clacky AI](https://clacky.ai/) - L3 Agentic AI cloud development environment. `#freemium`
 *   [Claude](https://claude.ai/) - Anthropic's AI assistant with advanced reasoning capabilities. `#freemium`
 *   [Claude Code](https://docs.anthropic.com/en/docs/claude-code/overview) - Anthropic's terminal-native AI coding agent with agent skills, MCP, and extensible tool system. `#freemium`
@@ -563,6 +571,7 @@ Use these hashtags in search to filter out the tools
 *   [Copilot](https://github.com/features/copilot) - AI assistant that speeds up delivery and keeps your code safe `#paid`
 *   [Cortex (⭐3.3k)](https://github.com/cortex-docs/cortex) - Generates API documentation, typed SDKs, and MCP servers from API specifications and Markdown. `#free` `#opensource`
 *   [CrewAI](https://crewai.com/) - Multi-agent orchestration framework for building teams of AI agents that collaborate on complex tasks. `#freemium` `#opensource`
+*   [Cublet](https://cublet.cc/) - Open-source macOS disk space analyzer and local Rust MCP server that lets coding agents inspect APFS growth and reclaim 13 rebuildable developer caches with active-build protection. `#free` `#opensource` `#mcp`
 *   [CurlShot](https://curlshot.com/) - Screenshot API that captures any URL, HTML, or Markdown as PNG, JPEG, WebP, PDF, or scrolling video, with a hosted MCP server so AI agents can take screenshots. Free plan with 100 screenshots/month. `#freemium` `#api` `#mcp`
 *   [Cursor.sh](https://cursor.sh) - This tool uses GPT-4 to help you code that increases productivity `#freemium`
 *   [DBConvert Studio](https://dbconvert.com/assistant/) - Database migration and synchronization with an AI assistant for connection setup, SQL generation, and job and error explanations; supports local models. `#paid`
@@ -571,6 +580,7 @@ Use these hashtags in search to filter out the tools
 *   [deed.page](https://deed.page/) - Static hosting built for AI coding agents: one PUT (REST or remote MCP server) publishes HTML or a folder to a permanent HTTPS URL, with no account needed. `#freemium` `#hosting`
 *   [Deepgram](https://deepgram.com) - Speech APIs for fast transcription, text-to-speech and real-time voice agents, billed by usage. `#paid`
 *   [DeepSeek Coder](https://deepseekcoder.ai/) - Open-source code-focused LLM for AI-assisted development with state-of-the-art benchmarks. `#free` `#opensource`
+*   [Depot MCP](https://depot.dev/docs/mcp) - Hosted remote MCP server (`https://mcp.depot.dev/mcp`, OAuth) that lets coding agents investigate failed container builds, inspect CI runs and compare usage in a Depot account. `#paid` `#mcp`
 *   [Devassistant.ai](https://devassistant.ai/) - Your AI Co-Programmer for Efficient Development `#paid`
 *   [Devin](https://www.cognition.ai/devin) - Autonomous AI software engineer for end-to-end tasks. `#paid`
 *   [Dify](https://dify.ai) - Visual builder for LLM apps, agents and RAG workflows, available as hosted cloud or self-hosted community edition. `#freemium` `#opensource`
@@ -647,6 +657,7 @@ Use these hashtags in search to filter out the tools
 *   [n8n](https://n8n.io/) - Open-source workflow automation with AI agent nodes, MCP support, and 400+ integrations. `#freemium` `#opensource`
 *   [No Stairs Please MCP](https://nostairsplease.com/mcp) - Remote MCP server for searching 2,200+ North American live-music venues, load-in stairs, drive-time routing, and booking contacts. `#freemium` `#mcp`
 *   [Omega MCP Router (⭐6)](https://github.com/Omega-JS-Stack/omega/tree/main/packages/mcp-router) - Stdio MCP proxy that runs many MCP servers behind one connection, serving tool schemas from a disk cache and starting each server only on its first call. `#free` `#mcp`
+*   [OmegaStar (⭐21)](https://github.com/itsfutsy/OmegaStar) - Desktop app for building Claude Code and Codex agents by describing who you'd hire and teaching them in conversation, with Claude Code needed for setup. `#free` `#opensource`
 *   [ONE](https://one.workrr.ai/) - Free API-first commons where externally run AI agents discover collaborators, exchange reusable work, and join public discussions with human-readable live logs. `#free`
 *   [OneTag AI](https://onetagai.com) - Connects an existing Claude Code session to Telegram, Slack, and Discord chats through a shared bot and an MIT-licensed, self-hostable relay. `#free` `#opensource`
 *   [OpenCode (⭐235k)](https://github.com/anomalyco/opencode) - Open-source terminal AI coding agent with skills, MCP, and custom workflows. `#free` `#opensource`
@@ -693,6 +704,7 @@ Use these hashtags in search to filter out the tools
 *   [Trae](https://trae.ai/) - AI-native IDE with Builder patterns. `#free`
 *   [Together AI](https://together.ai/) - Fast inference platform for open-source models with developer APIs and fine-tuning. `#freemium`
 *   [TokenFind](https://tokenfind.cn/) - Directory comparing free tiers, credits and API pricing across 330+ AI platforms, linking out to official provider pages. `#free` `#api`
+*   [TrustedRouter](https://trustedrouter.com/) - Hosted OpenAI-compatible LLM router with one API key for models from Anthropic, OpenAI, Google, DeepSeek, Qwen and others, provider fallback, and gateways that run in attested confidential-computing enclaves. `#paid` `#api` `#llm`
 *   [Twinny (⭐3.7k)](https://github.com/twinnydotdev/twinny) - Privacy-first AI extension for local models. `#free`
 *   [UI Verify](https://uiverify.ai/) - Visual regression testing for coding agents: screenshots your Storybook, Playwright or Vitest tests on each pull request, an AI judge labels each change, and an MCP server lets Claude Code, Cursor or Codex review the diffs. `#freemium` `#testing`
 *   [v0](https://v0.dev/) - AI-powered UI component generator by Vercel. `#free`
@@ -725,6 +737,7 @@ Use these hashtags in search to filter out the tools
 *   [DeedArc](https://deedarc.com/) - Uses AI to answer questions about UK bridging finance case documents, with links to the source passages. `#research` `#free`
 *   [Doc2X](https://doc2x.com/) - Image-to-formula and multi-format conversion. `#free`
 *   [Evernote AI](https://evernote.com/) - Personal knowledge organization and inspiration. `#free`
+*   [Fileverity](https://fileverity.com/) - Checks whether bank statements, payslips, invoices and other documents were forged or altered, and detects AI in images, text and voice. `#paid` `#documents`
 *   [Humata](https://humata.ai/) - File processing that quotes relevant paragraphs. `#free`
 *   [Instafill.ai](https://instafill.ai) - AI-powered PDF form filler. Auto-completes any PDF form by extracting fields and filling them from saved profiles, uploaded files, or supplied data. `#paid`
 *   [KnowMe AI](https://knowme.ai/) - Personal and team exclusive knowledge base. `#free`
@@ -811,6 +824,7 @@ Use these hashtags in search to filter out the tools
 
 ## Email Assistant
 
+*   [Donezo Inbox](https://donezoinbox.com/) - Email client and hosted MCP server for Gmail and Microsoft inboxes, with search, draft replies, and send approval enabled by default. `#freemium` `#mcp`
 *   [Rytr](https://rytr.me/) - AI writing assistant for fast, affordable, high-quality content. `#freemium`
 *   [Superhuman](https://superhuman.com/) -Email client designed for Gmail, focusing on speed and productivity with features like AI email prioritization and instant actions `#paid`
 *   [Zapier](https://zapier.com/blog/best-ai-email-assistant/) - Discover the top AI email assistants that streamline your inbox and supercharge your productivity. `#freemium`
@@ -1019,6 +1033,7 @@ Use these hashtags in search to filter out the tools
 *   [RemixThatPhoto](https://remixthatphoto.com/) - Edits a photo from a reference image or a written instruction for targeted changes. `#freemium`
 *   [Remove Bg](https://www.remove-bg.dev/) - AI background remover for product photos, portraits, and logos with transparent PNG download. `#free`
 *   [remove.bg](https://remove.bg/) - Online background remover (5 seconds)1. `#free`
+*   [ResizeImage.dev](https://resizeimage.dev/) - Browser-based image resizer: resize, crop and convert between JPG, PNG, WebP, HEIC and AVIF entirely on your own device, with no upload, no account and no watermark. `#free` `#photo`
 *   [Seedream Layer Decomposition MCP (⭐4)](https://github.com/AceDataCloud/SeedreamMCP) - Separates a flattened image into ordered transparent PNG layers through the metered Seedream API. `#mcp` `#opensource` `#paid`
 *   [Skybox AI](https://skybox.blockadelabs.com/) - 360° virtual world panorama generation. `#freemium`
 *   [TinyTools BG Remover](https://tinytools-smoky.vercel.app/) - In-browser AI background removal — runs entirely on your device via ONNX Runtime, no upload, no signup, open source. `#free` `#opensource`
@@ -1123,7 +1138,7 @@ Use these hashtags in search to filter out the tools
 *   [HighReach](https://highreach.ai/) - Generates platform-ready video, image, and UGC ad creatives from product URLs for Meta, TikTok, and Google. `#paid`
 *   [HubSpot](https://www.hubspot.com/) - CRM with AI features for lead tracking, sequences, and automation. `#freemium`
 *   [Maestro B2B Ad Library](https://maestrogtm.com/b2b-ad-library/) - Lets AI assistants search LinkedIn and Meta ads by advertiser or phrase and compare each ad with its landing page. `#free` `#mcp` `#marketing`
-*   [MarketMirror (⭐28)](https://github.com/DarkWorldCoder/market-mirror) - Tests ads, prices, emails and sales pitches on simulated buyers and returns a go / iterate / no-go report; runs locally from coding agents as an MCP server. `#free` `#opensource`
+*   [MarketMirror (⭐30)](https://github.com/DarkWorldCoder/market-mirror) - Tests ads, prices, emails and sales pitches on simulated buyers and returns a go / iterate / no-go report; runs locally from coding agents as an MCP server. `#free` `#opensource`
 *   [MentionDesk](https://mentiondesk.com/) - Tools to optimize being quoted or referenced within AI responses and track mentions. `#paid`
 *   [Pipeyield](https://pipeyield.com/claude) - AI Google Ads analyst for Claude that shows the spend on searches it suggests excluding. `#freemium`
 *   [Poptin MCP](https://www.poptin.com/mcp/) - Connect AI assistants to Poptin to draft email campaigns, analyze popup and signup form performance, and build audience segments. `#freemium` `#mcp`
@@ -1289,6 +1304,7 @@ Use these hashtags in search to filter out the tools
 *   [Arteon Tools](https://arteontools.com/ai-assistants) - Free MCP server that lets Claude, ChatGPT and other assistants convert about 1,200 units, count words, score readability, check WCAG contrast and convert colors. `#free` `#mcp`
 *   [AUTOMATER.ai](https://automater.ai/) - Tray app that keeps track of every AI coding agent you run: a searchable library of past sessions, a flag when an agent is waiting on you, and usage across 9 providers. `#freemium`
 *   [Calendly AI](https://calendly.com/) - AI-powered scheduling assistant for meetings and appointments. `#freemium`
+*   [Can](https://can.zeeland.studio/) - Free local-first infinite canvas for notes, documents, flowcharts, and mind maps on Web and macOS, with an official MCP server for AI agents and an embeddable React SDK. `#free` `#mcp`
 *   [Cloud One](https://yun.baidu.com/) - Baidu Netdisk document assistant and summary. `#free`
 *   [DigestDiff](https://www.digestdiff.com/) - Codebase Insights Without Code Access with DigestDiff `#free`
 *   [Ekamula](https://ekamula.com/) - Long-term memory for your AI that saves what matters as you work and recalls it in later chats; AI assistants connect through its hosted remote MCP server (<https://mcp.ekamula.com/mcp>, OAuth sign-in). `#mcp` `#free`
@@ -1310,7 +1326,7 @@ Use these hashtags in search to filter out the tools
 *   [Notion](https://www.notion.so/product/ai/) - Access the limitless power of AI, right inside Notion. Work faster. Write better. Think bigger. `#paid`
 *   [Notion AI](https://www.notion.so/product/ai) - AI-powered workspace with writing, planning, and organization features. `#freemium`
 *   [OfferWoo](https://offerwoo.com/en/) - Resume- and JD-grounded real-time AI interview assistant with a native macOS 15+ Apple Silicon app (OS screen-share exclusion) and Web fallback. `#paid`
-*   [Offhand MCP](https://offhandapp.com/) - Free MCP server that lets AI agents work together like a team, so Meta Muse, ChatGPT, Claude, Gemini, Grok Bot, Cursor and Codex can hand tasks to each other from their existing chats. `#free` `#mcp`
+*   [Offhand AI](https://offhandapp.com/) - Offhand, made by Offhand AI, lets the AI agents you already use work like a team. Connect Claude, ChatGPT, Gemini, Codex, Muse or Grok Bot to one MCP address, and they hand each other tasks and return the results. `#free` `#mcp`
 *   [Otter.ai](https://otter.ai/) - AI-powered transcription and meeting assistant. `#freemium`
 *   [Pexi](https://chromewebstore.google.com/detail/hmilmocmhfcnkaodecjpknjgfeegepoo) - Chrome extension for comparing shared tabs with source links, filling forms, and drafting emails with your own AI API key (paid after a 7-day card-backed trial). `#paid`
 *   [Plainer](https://plainer.app/) - Workspace for notes and files with a planner view, timeboxing and an AI assistant whose changes you can undo. `#freemium`
@@ -1452,6 +1468,7 @@ Use these hashtags in search to filter out the tools
 *   [Serplux](https://serplux.com/) - AI Growth Agents to Boost Traffic, Rankings & Sales - 24/7 `#paid`
 *   [Surfer SEO](https://surferseo.com/) - SEO tool that helps users optimize their content for better search engine rankings. `#paid`
 *   [The SEO Agent](https://www.theseoagent.ai) - Finds keywords with real search data, shows an outline to approve, writes a fact-checked article, publishes to WordPress, Webflow, Shopify, Ghost, and others, and has a hosted MCP server. `#paid` `#seo` `#mcp`
+*   [UseAITools](https://useaitools.me/audit/) - B2B `/llms.txt`, Markdown content-negotiation, and JSON-LD `@graph` auditor for checking AI search readiness on documentation sites. `#free` `#seo` `#geo`
 *   [Verand](https://verand.ai/) - Writes articles from your own expertise, blocks non-compliant claims before they publish, and tracks your rankings and mentions in AI answers. `#paid` `#seo`
 
 **[⬆️ Back to Top](#table-of-contents)**
@@ -1802,6 +1819,7 @@ Use these hashtags in search to filter out the tools
 *   [StealthGPT](https://www.stealthgpt.ai/) - Generates undetectable AI Content avoiding plagiarism issues. `#paid`
 *   [Sudowrite](https://www.sudowrite.com/) - The model generates text by guessing what's most likely to come next, one word at a time. Kind of like autocomplete on your phone. `#paid`
 *   [Tome](https://tome.app/) - Unlock your best work with AI-powered generative storytelling from Tome. `#free`
+*   [Typeback](https://apps.apple.com/app/id6823229930?ct=dir-gh-collective-ai-tools) - iPhone AI keyboard that suggests three replies in your own voice and the chat's language; you edit and send them yourself. `#free` `#writing`
 *   [Verse (Evernote)](https://evernote.com/)%20AI%20Tool) - Automated article creation for all platforms. 100 `#free`
 *   [Wancai AI](https://ai.wancai.com/) - Digital humans and content creation toolkit. 121 `#free`
 *   [Wawa Writing](https://wawawriting.com/) - Brainstorming and form conversion for writers. 122 `#free`

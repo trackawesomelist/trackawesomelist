@@ -434,7 +434,7 @@ Inspired by [Awesome lists (⭐554k)](https://github.com/sindresorhus/awesome) a
 *   [Aktuell](https://appssalon.de/en/aktuell/) [![Mac][Mac icon]](https://itunes.apple.com/app/aktuell/id1014032627?ls=1\&mt=8)
 *   [Feed Wrangler](https://feedwrangler.net/welcome.html) [![Online][Online icon]](https://feedwrangler.net/sessions/new)[![iOS][iPhone icon]](https://itunes.apple.com/us/app/feed-wrangler/id634486174?ls=1\&mt=8\&at=10l3KS\&ct=fw)
 *   [Web Subscriber](https://zoziapps.ch/web-subscriber/) [![iOS][iPhone icon]](https://itunes.apple.com/us/app/web-subscriber/id511900080)
-*   [baRSS (⭐158)](https://github.com/relikd/baRSS) <sup>[799](https://t.me/s/aboutrss/799)</sup> [![Mac][Mac icon]](https://github.com/relikd/baRSS/releases)![Freeware][freeware icon]
+*   [baRSS (⭐159)](https://github.com/relikd/baRSS) <sup>[799](https://t.me/s/aboutrss/799)</sup> [![Mac][Mac icon]](https://github.com/relikd/baRSS/releases)![Freeware][freeware icon]
 *   [Yarr (⭐4.1k)](https://github.com/nkanaev/yarr) <sup>[822](https://t.me/s/aboutrss/822)</sup> ![Mac][Mac icon]![Windows][Windows icon]![Linux][Linux icon][![Open-Source Software][oss icon]](https://github.com/nkanaev/yarr)![Freeware][freeware icon]
 *   [Elytra](https://elytra.app/) <sup>[824](https://t.me/s/aboutrss/824), [873](https://t.me/s/aboutrss/873), [888](https://t.me/s/aboutrss/888)</sup> [![iOS][iPhone icon]](https://itunes.apple.com/us/app/elytra/id1433266971?ls=1\&mt=8)[![Mac][Mac icon]](https://elytra.app/mac)
 *   [FeedIt](https://feedit.sk/) <sup>[840](https://t.me/s/aboutrss/840), [876](https://t.me/s/aboutrss/876)</sup> [![iOS][iPhone icon]](https://apps.apple.com/us/app/feedit-rss-reader/id1538541609)[![Android][Android icon]](https://play.google.com/store/apps/details?id=sk.feedit)[![Online][Online icon]](https://feedit.sk)
@@ -514,6 +514,7 @@ Inspired by [Awesome lists (⭐554k)](https://github.com/sindresorhus/awesome) a
 *   [NitroFeed](https://getapps.cafe/app/nitrofeed) : a desktop RSS reader that pulls the full article into the reader, plays podcasts inline and can summarize with your own AI key ![Windows][Windows icon]![Mac][Mac icon]![AI][AI icon]
 *   [Newsbin](https://xetabit.com/apps/newsbin/) : a native RSS reader for iPhone, iPad, Mac and Apple Watch with optional on-device AI, free to try [![iPhone][iPhone icon]](https://apps.apple.com/us/app/newsbin/id6737723338)[![Mac][Mac icon]](https://apps.apple.com/us/app/newsbin/id6737723338)
 *   [Feedler](https://feedlerapp.com/) : a smart RSS reader with an in-house full-article parser and cross-source Trending Stories, free for five feeds then €9.99/year [![iPhone][iPhone icon]](https://apps.apple.com/app/id6777101828)
+*   [Feedlight](https://www.feedlight.app) : a private RSS reader for Mac with AI key points and chat on a local model (Ollama) and read aloud with the Mac's built-in voices [![Mac][Mac icon]](https://github.com/Nishanshetty/feedlight/releases/latest)[![Open-Source Software][oss icon]](https://github.com/Nishanshetty/feedlight)![Freeware][freeware icon]![AI][AI icon]
 
 ### Wechat Mini Apps
 
@@ -622,6 +623,7 @@ Inspired by [Awesome lists (⭐554k)](https://github.com/sindresorhus/awesome) a
 *   [IntelCue RSS Reader](https://www.intelcue.ai/tools/rss-reader): free web reader with no signup and no feed limit, keeps subscriptions, read marks and saved items in browser local storage, auto-discovers a feed from a site URL, and supports OPML import/export, full-text search and a keyword watchlist ![Online][Online icon]![Freeware][freeware icon]
 *   [Feeddi](https://feeddi.com/) ![Online][Online icon][![Android][Android icon]](https://play.google.com/store/apps/details?id=com.feeddi)[![Chrome][Chrome icon]](https://chromewebstore.google.com/detail/feeddide-abone-ol/hdiigdlnndhpjdcjbgddiddnboobphpc)[![Firefox][Firefox icon]](https://addons.mozilla.org/addon/subscribe-in-feeddi/)![Freeware][freeware icon]
 *   [Sublime Feed](https://sublimefeed.com/) : an RSS reader without unread counts, free for five feeds then $4/month or $40/year ![Online][Online icon]
+*   [FeedNest](https://www.feednest.com/) : a hosted RSS reader for sites, blogs, podcasts and YouTube channels, with a free tier of 150 feeds, and an MCP server ![Online][Online icon][![iOS][iPhone icon]](https://apps.apple.com/app/id6770888729)[![Android][Android icon]](https://play.google.com/store/apps/details?id=com.feednest.android.app)[![MCP][MCP icon]](https://www.feednest.com/integrations)
 
 ### Self Hosted Readers
 
@@ -1040,6 +1042,7 @@ Inspired by [Awesome lists (⭐554k)](https://github.com/sindresorhus/awesome) a
 *   [Castbee](https://castbee.net/) <sup>[864](https://t.me/s/aboutrss/864), [883](https://t.me/s/aboutrss/883)</sup> ![Online][Online icon][![Chrome][Chrome icon]](https://chrome.google.com/webstore/detail/castbee-news-subscriber/pmggohjclghclepgangbbgakapljlnnc)
 *   [InBrief (⭐60)](https://github.com/frankzch/ai-news-brief) [![Open-Source Software][oss icon]](https://github.com/frankzch/ai-news-brief)![AI][AI icon]
 *   [Trace](https://www.yourtrace.online/): tech and AI news from 100+ sources (RSS/Atom feeds, Hacker News, Reddit, Product Hunt), merged into one story per event with every source linked; a web page, a daily email and public daily briefs, self-hostable with Docker Compose [![Online][Online icon]](https://www.yourtrace.online/)[![Chrome][Chrome icon]](https://chromewebstore.google.com/detail/trace-ai-tech-news-in-eve/cblkklekbejbbpcaihfogdmaoofmikbk)[![Open-Source Software][oss icon]](https://github.com/TarunTomar122/trace)![Freeware][freeware icon]![AI][AI icon][![MCP][MCP icon]](https://www.yourtrace.online/agents)
+*   [KioskNews](https://kiosknews.app/) : headlines from about 250 newspapers in 41 countries, read from the publishers' RSS feeds and linked to the original articles; Stories group one event across countries; interface in 17 languages; publishes its own feeds ([Stories](https://kiosknews.app/feeds/stories.xml), [Daily Briefing](https://kiosknews.app/feeds/briefing.xml)) [![Online][Online icon]](https://kiosknews.app/)![Freeware][freeware icon]
 
 ## 🛠 RSS Feed Generation
 

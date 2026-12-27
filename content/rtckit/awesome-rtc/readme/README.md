@@ -134,7 +134,7 @@
 
 *   [Eqivo](https://eqivo.org) - Open source programmable-voice/telephony API platform.
 *   [Kazoo (⭐993)](https://github.com/2600hz/kazoo/tree/4.3) - Legacy open source VoIP API platform built on FreeSWITCH and Kamailio, available in the public 4.3 branch.
-*   [FusionPBX](https://www.fusionpbx.com) - Multitenant system built on top of FreeSWITCH.
+*   [FusionPBX (⭐1.1k)](https://github.com/fusionpbx/fusionpbx) - Multitenant system built on top of FreeSWITCH.
 *   [FreePBX](https://www.freepbx.org) - Web Manager for Asterisk.
 *   [Fonoster (⭐8.2k)](https://github.com/fonoster/fonoster) - Open source platform for programmable voice and voice AI applications.
 *   [Wazo](https://wazo-platform.org) - VoIP API platform built on top of Asterisk, Kamailio and RTPEngine.
@@ -160,6 +160,7 @@
 *   [MDN WebRTC Perfect Negotiation](https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API/Perfect_negotiation) - WebRTC guide and example for handling simultaneous offers with the perfect negotiation pattern.
 *   [WebRTC Samples](https://webrtc.github.io/samples) - Collection of samples demonstrating various parts of the WebRTC APIs.
 *   [WebRTC for the Curious](https://webrtcforthecurious.com/) - Open book explaining WebRTC protocols, architecture and practical debugging.
+*   [WebRTC feedback across a MediaMTX adapter (⭐1)](https://github.com/rstreamlabs/rstream-examples/blob/c10c237b989a3614505c287a213c4f0ab6e0248a/webrtc-video/distributor/docs/002-lifecycle.md) - Follow a keyframe request back to the source and see how the adapter handles retransmissions and congestion feedback on each connection.
 
 ### JavaScript Libraries
 

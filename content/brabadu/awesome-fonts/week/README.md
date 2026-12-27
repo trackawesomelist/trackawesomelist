@@ -17,6 +17,7 @@ Curated list of fonts and everything
 
 ### Other / Event listeners for fonts loading on a web page
 
+*   [Moonotype](https://moonotype.jross.dev/) - Font that runs Lua programs and draws their output using glyph substitution rules
 *   [Shellvetica](https://eieio.games/shellvetica/) - Unix-like operating system that runs inside a font using TrueType shaping
 *   [squigglist (⭐0)](https://github.com/monlex13/squigglist) - Command line tool that builds a font which underlines the words and phrases on your list
 

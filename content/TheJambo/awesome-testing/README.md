@@ -8,6 +8,10 @@ A curated list of testing resources
 
 ## [Dec 27, 2026](/content/2026/12/27/README.md)
 
+### Software / Accessibility & Usability Testing
+
+*   [Prism (⭐0)](https://github.com/ThamaraiselvanS2005/prism) - Checks translated interfaces for clipped text and compares JSON dictionaries for lost placeholders.
+
 ### Software / Test Automation Frameworks
 
 *   [shopify-function-tester (⭐1)](https://github.com/Rabin-p/shopify-function-tester) - Fails tests when a Shopify Function goes over the instruction limit or has an input query Shopify would reject. Includes a CLI check plus Vitest and Jest matchers.
@@ -185,7 +189,7 @@ A curated list of testing resources
 
 ### Software / AI & LLM Testing
 
-*   [pi-coding-harness (⭐0)](https://github.com/0xZeus1111/pi-coding-harness) - Constraints and verification layer that turns a coding agent's "done" into a machine verdict: exit-code gates as the only completion criterion, a human-confirmation gate that blocks source edits until a human replies, enforced red-green TDD, and read-only review subagents. Built for the pi harness, portable by design; zero dependencies, MIT.
+*   [pi-coding-harness (⭐6)](https://github.com/0xZeus1111/pi-coding-harness) - Constraints and verification layer that turns a coding agent's "done" into a machine verdict: exit-code gates as the only completion criterion, a human-confirmation gate that blocks source edits until a human replies, enforced red-green TDD, and read-only review subagents. Built for the pi harness, portable by design; zero dependencies, MIT.
 
 ## [Dec 11, 2026](/content/2026/12/11/README.md)
 
@@ -320,7 +324,7 @@ A curated list of testing resources
 
 ### Software / Test Management
 
-*   [wardenIQ (⭐21)](https://github.com/adlerqa/wardeniq) - Open-source (MIT), self-hosted test intelligence: generates test cases from requirement documents with an LLM and checks the real code against them for coverage.
+*   [wardenIQ (⭐25)](https://github.com/adlerqa/wardeniq) - Open-source (MIT), self-hosted test intelligence: generates test cases from requirement documents with an LLM and checks the real code against them for coverage.
 
 ## [Nov 25, 2026](/content/2026/11/25/README.md)
 

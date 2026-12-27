@@ -6,6 +6,16 @@
 
 [ Daily / [Weekly](/content/rtckit/awesome-rtc/week/README.md) / [Overview](/content/rtckit/awesome-rtc/readme/README.md) ]
 
+## [Dec 27, 2026](/content/2026/12/27/README.md)
+
+### Operations / Web/API Interfaces
+
+*   [FusionPBX (⭐1.1k)](https://github.com/fusionpbx/fusionpbx) - Multitenant system built on top of FreeSWITCH.
+
+### Developer Resources / Tutorials
+
+*   [WebRTC feedback across a MediaMTX adapter (⭐1)](https://github.com/rstreamlabs/rstream-examples/blob/c10c237b989a3614505c287a213c4f0ab6e0248a/webrtc-video/distributor/docs/002-lifecycle.md) - Follow a keyframe request back to the source and see how the adapter handles retransmissions and congestion feedback on each connection.
+
 ## [Dec 26, 2026](/content/2026/12/26/README.md)
 
 ### Server Software / Media Servers
@@ -402,7 +412,6 @@
 
 ### Operations / Web/API Interfaces
 
-*   [FusionPBX](https://www.fusionpbx.com) - Multitenant system built on top of FreeSWITCH.
 *   [FreePBX](https://www.freepbx.org) - Web Manager for Asterisk.
 
 ### Developer Resources / Tutorials

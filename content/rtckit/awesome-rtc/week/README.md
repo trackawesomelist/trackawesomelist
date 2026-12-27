@@ -22,6 +22,14 @@
 
 *   [YAMS Client (⭐1)](https://github.com/Leonezz/media-server/blob/master/README.md#yams-client) - Command-line tool for publishing WHIP test streams and checking codecs, frame counts and time to first media frame over WHEP.
 
+### Operations / Web/API Interfaces
+
+*   [FusionPBX (⭐1.1k)](https://github.com/fusionpbx/fusionpbx) - Multitenant system built on top of FreeSWITCH.
+
+### Developer Resources / Tutorials
+
+*   [WebRTC feedback across a MediaMTX adapter (⭐1)](https://github.com/rstreamlabs/rstream-examples/blob/c10c237b989a3614505c287a213c4f0ab6e0248a/webrtc-video/distributor/docs/002-lifecycle.md) - Follow a keyframe request back to the source and see how the adapter handles retransmissions and congestion feedback on each connection.
+
 ### Developer Resources / JavaScript Libraries
 
 *   [pbx-g711-wav (⭐0)](https://github.com/Siim/pbx-g711-wav) - TypeScript library that writes mono 8 kHz G.711 A-law, mu-law and PCM16 WAV prompts for Asterisk, FreePBX, 3CX and other phone systems.
@@ -379,7 +387,6 @@
 
 ### Operations / Web/API Interfaces
 
-*   [FusionPBX](https://www.fusionpbx.com) - Multitenant system built on top of FreeSWITCH.
 *   [FreePBX](https://www.freepbx.org) - Web Manager for Asterisk.
 
 ### Developer Resources / Tutorials

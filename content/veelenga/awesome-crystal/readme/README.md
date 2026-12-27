@@ -107,7 +107,7 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
 *   [haversine (⭐19)](https://github.com/geocrystal/haversine) - An Implementation of the Haversine formula
 *   [HKDF (⭐1)](https://github.com/spider-gazelle/HKDF) - HMAC-based Extract-and-Expand Key Derivation Function [rfc5869](https://www.rfc-editor.org/rfc/rfc5869)
 *   [kd\_tree (⭐19)](https://github.com/geocrystal/kd_tree) - An implementation of "K-Dimensional Tree" and "N-Nearest Neighbors"
-*   [ksuid.cr](https://github.com/Sija/ksuid.cr) - K-Sortable Globally Unique IDs
+*   [ksuid.cr (⭐17)](https://github.com/Sija/ksuid.cr) - K-Sortable Globally Unique IDs
 *   [markov (⭐20)](https://github.com/mccallofthewild/markov) - Build Markov Chains and run Markov Processes
 *   [multiset.cr (⭐4)](https://github.com/tcrouch/multiset.cr) - Implementation of a multiset
 *   [named\_information (⭐0)](https://github.com/spider-gazelle/named_information) - Naming Things with Hashes [rfc6920](https://datatracker.ietf.org/doc/html/rfc6920)
@@ -142,7 +142,7 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
 *   [nlopt.cr (⭐3)](https://github.com/konovod/nlopt.cr) - Bindings for [NLOpt](https://nlopt.readthedocs.io/en/latest/)
 *   [pcap.cr (⭐29)](https://github.com/maiha/pcap.cr) - Bindings for libpcap
 *   [pledge.cr (⭐10)](https://github.com/chris-huxtable/pledge.cr) - Bindings for OpenBSD's `pledge(2)`
-*   [serialport.cr (⭐14)](https://github.com/Sija/serialport.cr) - Bindings for [libserialport](https://github.com/sigrokproject/libserialport) library
+*   [serialport.cr (⭐14)](https://github.com/Sija/serialport.cr) - Bindings for [libserialport (⭐261)](https://github.com/sigrokproject/libserialport) library
 *   [ssh2.cr (⭐51)](https://github.com/spider-gazelle/ssh2.cr) - Bindings for libssh2 library
 *   [syslog.cr (⭐11)](https://github.com/chris-huxtable/syslog.cr) - Bindings for `syslog`
 *   [v4l2.cr (⭐5)](https://github.com/spider-gazelle/v4l2.cr) - Bindings for [Video4Linux2](https://en.wikipedia.org/wiki/Video4Linux)
@@ -159,7 +159,7 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
 
 ## CLI Builders
 
-*   [admiral](https://github.com/jwaldrip/admiral.cr) - A robust DSL for writing command line interfaces
+*   [admiral (⭐143)](https://github.com/jwaldrip/admiral.cr) - A robust DSL for writing command line interfaces
 *   [Athena Console (⭐23)](https://github.com/athena-framework/console) - Allows for the creation of CLI based commands
 *   [clicr (⭐31)](https://github.com/j8r/clicr) -  A simple declarative command line interface builder
 *   [clim (⭐126)](https://github.com/at-grandpa/clim) - Slim command line interface builder
@@ -172,16 +172,16 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
 ## CLI Utils
 
 *   [climate (⭐16)](https://github.com/Sija/climate.cr) - Tiny tool to make your CLI output 🌈  coloured
-*   [coin](https://github.com/caian-org/coin) - Command-line application that performs currency conversion via the [Fixer API](https://fixer.io)
+*   [coin (⭐7)](https://github.com/caian-org/coin) - Command-line application that performs currency conversion via the [Fixer API](https://fixer.io)
 *   [cride (⭐53)](https://github.com/j8r/cride) - A light CLI text editor/IDE
 *   [git-repository (⭐6)](https://github.com/place-labs/git-repository) - A git cli wrapper querying and cloning remote repositories with minimal data transfer
 *   [hetzner-k3s (⭐3.7k)](https://github.com/vitobotta/hetzner-k3s) - A CLI tool to quickly create and manage Kubernetes clusters in Hetzner Cloud
 *   [lff (⭐19)](https://github.com/mkdika/lff-cr) - Simple and straightforward large files finder utility in command line
 *   [meet (⭐41)](https://github.com/ryanprior/meet) - Start a jitsi meeting quickly from the comfort of your command line
 *   [oq (⭐207)](https://github.com/Blacksmoke16/oq) - A performant, and portable jq wrapper to facilitate the consumption and output of formats other than JSON; using [jq (⭐37k)](https://github.com/stedolan/jq) filters to transform the data
-*   [progress\_bar.cr](https://github.com/TPei/progress_bar.cr) - A simple and customizable progress bar
+*   [progress\_bar.cr (⭐17)](https://github.com/TPei/progress_bar.cr) - A simple and customizable progress bar
 *   [tablo (⭐39)](https://github.com/hutou/tablo) - A flexible terminal table generator
-*   [tallboy](https://github.com/epoch/tallboy) - Generate ASCII character tables with support for spanning cells over multiple columns
+*   [tallboy (⭐62)](https://github.com/epoch/tallboy) - Generate ASCII character tables with support for spanning cells over multiple columns
 
 ## Code Analysis and Metrics
 
@@ -229,8 +229,8 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
 
 *   [BinData (⭐50)](https://github.com/spider-gazelle/bindata) - Binary data parser helper with an [ASN.1](https://en.wikipedia.org/wiki/Abstract_Syntax_Notation_One) parser
 *   [config.cr (⭐14)](https://github.com/chris-huxtable/config.cr) - Easy to use configuration format parser
-*   [crinder](https://github.com/c910335/crinder) - Class based json renderer
-*   [Crystalizer](https://github.com/j8r/crystalizer) - (De)serialize any Crystal object; supporting JSON, YAML, and Byte formats out of the box
+*   [crinder (⭐28)](https://github.com/c910335/crinder) - Class based json renderer
+*   [Crystalizer (⭐39)](https://github.com/j8r/crystalizer) - (De)serialize any Crystal object; supporting JSON, YAML, and Byte formats out of the box
 *   [CSV](https://crystal-lang.org/api/CSV.html) - parsing and generating for comma-separated values (Crystal stdlib)
 *   [front\_matter.cr (⭐15)](https://github.com/chris-huxtable/front_matter.cr) - Separates a files front matter from its content
 *   [geoip2.cr (⭐20)](https://github.com/delef/geoip2.cr) - GeoIP2 reader
@@ -239,7 +239,7 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
 *   [jmespath.cr (⭐12)](https://github.com/qequ/jmespath.cr) - Crystal implementation of JMESPath, a query language for JSON
 *   [JSON](https://crystal-lang.org/api/JSON.html) - parsing and generating JSON documents (Crystal stdlib)
 *   [json-schema (⭐17)](https://github.com/spider-gazelle/json-schema) - convert JSON serializable classes into a [JSON Schema](https://json-schema.org/) representation
-*   [JSON::OnSteroids](https://github.com/anykeyh/json_on_steroids) - handle and mutate JSON document easily
+*   [JSON::OnSteroids (⭐24)](https://github.com/anykeyh/json_on_steroids) - handle and mutate JSON document easily
 *   [maxminddb.cr (⭐28)](https://github.com/delef/maxminddb.cr) - MaxMindDB reader
 *   [toml.cr (⭐64)](https://github.com/crystal-community/toml.cr) - TOML parser
 *   [toon-crystal (⭐10)](https://github.com/mamantoha/toon-crystal) - TOON (Token-Oriented Object Notation) parser
@@ -256,6 +256,7 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
 
 *   [couchdb.cr (⭐14)](https://github.com/TechMagister/couchdb.cr) - CouchDB client
 *   [cryomongo (⭐77)](https://github.com/elbywan/cryomongo) - MongoDB driver
+*   [crystal-click (⭐7)](https://github.com/skuznetsov/crystal-click) - ClickHouse client with Native TCP, HTTP and offline MergeTree reads
 *   [crystal-db (⭐314)](https://github.com/crystal-lang/crystal-db) - Common db api
 *   [crystal-ldap (⭐20)](https://github.com/spider-gazelle/crystal-ldap) - LDAP client
 *   [crystal-mysql (⭐109)](https://github.com/crystal-lang/crystal-mysql) - MySQL connector for Crystal
@@ -286,7 +287,7 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
 ## Email
 
 *   [carbon (⭐87)](https://github.com/luckyframework/carbon) - Fun, testable, and adapter-based email library
-*   [crystal-email](https://github.com/arcage/crystal-email) - Simple e-mail sending library
+*   [crystal-email (⭐115)](https://github.com/arcage/crystal-email) - Simple e-mail sending library
 *   [CrystalEmail](https://git.sceptique.eu/Sceptique/CrystalEmail) - A RFC compliant Email validator
 *   [sendgrid.cr (⭐16)](https://github.com/dlanileonardo/sendgrid.cr) - Simple Sendgrid Client
 
@@ -309,7 +310,7 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
 
 *   [Athena Event Dispatcher (⭐15)](https://github.com/athena-framework/event-dispatcher) - A Mediator and Observer pattern event library
 *   [Athena Negotiation (⭐5)](https://github.com/athena-framework/negotiation) - Framework agnostic content negotiation library
-*   [device\_detector](https://github.com/creadone/device_detector) - Shard for detect device by user agent string
+*   [device\_detector (⭐24)](https://github.com/creadone/device_detector) - Shard for detect device by user agent string
 *   [Exception Page (⭐73)](https://github.com/crystal-loot/exception_page) - An exceptional exception page for Crystal web libraries and frameworks
 *   [graphql (⭐139)](https://github.com/graphql-crystal/graphql) - Type-safe [GraphQL](http://graphql.org) server implementation
 *   [graphql-crystal (⭐211)](https://github.com/ziprandom/graphql-crystal) - [GraphQL](http://graphql.org) implementation
@@ -328,7 +329,7 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
 
 *   [CrSFML (⭐354)](https://github.com/oprypin/crsfml) - Bindings to [SFML](https://www.sfml-dev.org/) multimedia/game library
 *   [crystal-chipmunk (⭐45)](https://github.com/oprypin/crystal-chipmunk) - Bindings to [Chipmunk](http://chipmunk-physics.net/), a fast and lightweight 2D game physics library
-*   [crystal-imgui-sfml (⭐18)](https://github.com/oprypin/crystal-imgui-sfml) - Bindings to integrate [Dear ImGui (⭐77k)](https://github.com/ocornut/imgui) into an [SFML](https://www.sfml-dev.org/) project
+*   [crystal-imgui-sfml (⭐18)](https://github.com/oprypin/crystal-imgui-sfml) - Bindings to integrate [Dear ImGui (⭐78k)](https://github.com/ocornut/imgui) into an [SFML](https://www.sfml-dev.org/) project
 *   [entitas.cr (⭐38)](https://github.com/spoved/entitas.cr) - A Entity Component System Framework for Crystal
 *   [MyECS (⭐21)](https://github.com/konovod/myecs) - A Sparse Entity Component System Framework for Crystal
 *   [Raylib-cr (⭐122)](https://github.com/sol-vin/raylib-cr) - Direct bindings to [Raylib](https://raylib.com), which supports Linux, Windows, and Mac
@@ -337,7 +338,7 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
 ## GUI Development
 
 *   [CrymbleUI (⭐54)](https://github.com/wolfgang371/crymbleui) - A nice and fast GUI framework for Crystal. Declarative DSL, Reactive State, Performant, Rich Widget Set including VirtualMatrix and RecursiveGrid
-*   [crystal-imgui (⭐75)](https://github.com/oprypin/crystal-imgui) - Bindings to [Dear ImGui (⭐77k)](https://github.com/ocornut/imgui), an immediate-mode graphical UI library
+*   [crystal-imgui (⭐75)](https://github.com/oprypin/crystal-imgui) - Bindings to [Dear ImGui (⭐78k)](https://github.com/ocornut/imgui), an immediate-mode graphical UI library
 *   [GTK4.cr (⭐128)](https://github.com/hugopl/gtk4.cr) - Bindings for [GTK4](https://docs.gtk.org/gtk4/overview.html) with Crystalized API
 *   [Iu (⭐77)](https://github.com/grkek/iu) - UI framework based on the [Fusion/libui.cr (⭐181)](https://github.com/Fusion/libui.cr) library, with custom elements and modified bindings from [hedron-crystal/hedron (⭐88)](https://github.com/hedron-crystal/hedron)
 *   [Ultimate GTK4 Crystal Guide](https://ultimate-gtk4-crystal-guide.geopjr.dev/) - Learn how to create premium GTK4 apps in Crystal
