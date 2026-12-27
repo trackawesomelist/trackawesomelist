@@ -27,6 +27,10 @@ A curated list of testing resources
 
 *   [Mock Jutsu (⭐13)](https://github.com/altansayan/mock-jutsu-api) - Open-source generator of checksum-valid financial and identity test data (IBAN, card numbers, TCKN, ISIN) for Python, Java, REST API, CLI and JMeter.
 
+### Software / Test Automation Frameworks
+
+*   [shopify-function-tester (⭐1)](https://github.com/Rabin-p/shopify-function-tester) - Fails tests when a Shopify Function goes over the instruction limit or has an input query Shopify would reject. Includes a CLI check plus Vitest and Jest matchers.
+
 ### Software / Documentation Testing
 
 *   [Readme Replay (⭐0)](https://github.com/jsksjosk199-lang/readme-replay) - Replays a reviewed README example at two Git commits and checks for wrong output even when both commands exit successfully.

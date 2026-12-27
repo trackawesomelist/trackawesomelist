@@ -33,6 +33,11 @@ A curated list of awesome Go frameworks, libraries and software
 
 *   [rueidis (⭐3k)](https://github.com/rueian/rueidis) - Fast Redis RESP3 client with auto pipelining and server-assisted client side caching.
 
+### Distributed Systems
+
+*   [hedge (⭐24)](https://github.com/flowerinthenight/hedge) - Cluster membership management library built on Cloud Spanner and spindle.
+*   [spindle (⭐60)](https://github.com/flowerinthenight/spindle) - Distributed locking library built on Google Cloud Spanner and TrueTime.
+
 ### Dependency Injection
 
 *   [boot-go (⭐36)](https://github.com/boot-go/boot) - Component-based development with dependency injection using reflections for Go developers.
@@ -1350,7 +1355,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ### Databases Implemented in Go
 
-*   [lynxdb (⭐511)](https://github.com/lynxbase/lynxdb) - Lightweight columnar log analytics database with a pipe-style query language inspired by SPL.
+*   [lynxdb (⭐511)](https://github.com/lynxbase/lynxdb) - S3-native search and columnar analytics database for logs and unstructured data, with PPL, SQL and LogSQL query frontends.
 
 ### Database Tools
 
@@ -2612,7 +2617,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ### GUI
 
-*   [cimgui-go (⭐543)](https://github.com/AllenDang/cimgui-go) - Auto generated Go wrapper for [Dear ImGui (⭐77k)](https://github.com/ocornut/imgui) via [cimgui (⭐2k)](https://github.com/cimgui/cimgui).
+*   [cimgui-go (⭐543)](https://github.com/AllenDang/cimgui-go) - Auto generated Go wrapper for [Dear ImGui (⭐78k)](https://github.com/ocornut/imgui) via [cimgui (⭐2k)](https://github.com/cimgui/cimgui).
 
 ### Science and Data Analysis
 
@@ -6859,7 +6864,7 @@ A curated list of awesome Go frameworks, libraries and software
 ### Other Software / Libraries for creating HTTP middleware
 
 *   [Better Go Playground](https://goplay.tools) - Go playground with syntax highlight, code completion and other features.
-*   [blocky (⭐7.3k)](https://github.com/0xERR0R/blocky) - Fast and lightweight DNS proxy as ad-blocker for local network with many features.
+*   [blocky (⭐7.4k)](https://github.com/0xERR0R/blocky) - Fast and lightweight DNS proxy as ad-blocker for local network with many features.
 *   [borg (⭐1.6k)](https://github.com/crufter/borg) - Terminal based search engine for bash snippets.
 *   [boxed (⭐78)](https://github.com/tejo/boxed) - Dropbox based blog engine.
 *   [Cherry (⭐299)](https://github.com/rafael-santiago/cherry) - Tiny webchat server in Go.

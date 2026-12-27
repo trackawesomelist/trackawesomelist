@@ -915,6 +915,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 *   [Screenshots](https://ciromaciel.click/tools/screenshots) - Open-source menu bar tool for screenshots, scrolling capture, OCR, annotation, pinning, and MP4 or GIF screen recording, with no network code. [![][OSS]](https://github.com/ciro-maciel/screenshots) ![][FREE] ![][NAT]
 *   [Shookshok](https://shookshok.link/en/) - Free screen toolkit with region capture and markup, pinned screenshots, on-screen drawing, live zoom and clipboard history, each on a single shortcut. [![][OSS]](https://github.com/djqanrudgns12/screen-ink) ![][FREE]
 *   [Shottr](https://shottr.cc/) - Screen capture application with features like Scrolling capture, OCR and markup.
+*   [Shotty](https://sanyyxx.github.io/Shotty/) - Open-source clipboard-first screenshot tool with a floating drag-out history, scrolling capture, blur, OCR, and GIF or MP4 recording. [![][OSS]](https://github.com/sanyyxx/Shotty) ![][FREE] ![][NAT]
 *   [Shutterbar (⭐1)](https://github.com/mucahitimre/Shutterbar) - ShareX-style screenshots with ⌘C-to-clipboard, after-capture tasks, last-region recapture and scrolling capture. [![][OSS]](https://github.com/mucahitimre/Shutterbar) ![][FREE] ![][NAT]
 *   [Sitch](https://phalladar.github.io/Sitch/) - Skitch-style screenshot annotation with tapered arrows, blur, and pixelate, fully offline. [![][OSS]](https://github.com/phalladar/Sitch) ![][FREE]
 *   [Skitch](https://evernote.com/skitch/) - Screen capture application with a powerful annotation capabilities. ![][FREE]
@@ -1004,6 +1005,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 *   [qView](https://interversehq.com/qview/) - qView is an image viewer designed with minimalism and usability in mind. [![][OSS] ![][FREE]](https://github.com/jurplel/qView)
 *   [Refbin (⭐10)](https://github.com/unreadcode/refbin) - Open-source reference library that organizes images, videos, fonts and design assets in place, with OCR and color search. [![][OSS]](https://github.com/unreadcode/refbin) ![][FREE] ![][NAT]
 *   [Resize Master](https://www.boltnev.com/resizemaster/) - Batch resize and watermark your images fast and easy.  [![][APP]](https://apps.apple.com/app/resize-master/id1025306797?platform=mac)
+*   [Riffle (⭐6)](https://github.com/khlq29/riffle) - Open-source full-screen photo viewer: open one photo, then swipe, scroll or use the arrow keys to go through the whole folder. [![][OSS]](https://github.com/khlq29/riffle) ![][FREE] ![][NAT]
 *   [RightFont](https://rightfontapp.com/) - Preview, sync, install and manage fonts on Mac, Dropbox or Google Drive.
 *   [Siliconed](https://gwenn-ha-dev.github.io/Siliconed/) - Open-source app for local AI image generation and instruction-based image editing on Apple silicon, written in Swift and Metal. [![][OSS]](https://github.com/gwenn-ha-dev/Siliconed) ![][FREE]
 *   [Snagit](https://www.techsmith.com/snagit.html) - Simple, Powerful Screen Capture Software and Screen Recorder.
@@ -1577,6 +1579,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 *   [OpenWick](https://openwick.netlify.app) - Charting app for stocks, indices, crypto and forex in six markets, with 92 indicators, a screener, alerts and a trade journal; no account, and your data stays on your Mac. [![][OSS]](https://github.com/openwickhq/OpenWick) ![][FREE]
 *   [Posnic](https://www.posnic.com/) - Offline-first open-source POS and billing software for retail shops and restaurants. [![][OSS]](https://github.com/Posnic/POS)
 *   [Pulse](https://www.pulseticker.app/) - Native menu bar market tracker for US, Hong Kong and China stocks, crypto, indices, ETFs and portfolio P\&L. [![][OSS]](https://github.com/fatwang2/Pulse) ![][FREE]
+*   [Skyrocket](https://skyrocket-downloads.pages.dev/) - Floating Mac window for stock prices, intraday charts, and target-price alerts. [![][OSS]](https://github.com/1056572031-boop/StockFloat-TargetPrice-Releases) ![][FREE]
 *   [SubManager](https://submanager.app) - Subscription tracker with renewal reminders. [![][APP]](https://apps.apple.com/app/submanager-subscription-list/id1632853914?platform=mac)
 *   [SubList](https://apps.apple.com/app/sublist-subscription-list/id6757860829?platform=mac) - Track subscriptions, renewals, and spending in one place with reminders, analytics, and iCloud sync.
 *   [StockDock (⭐64)](https://github.com/simonsruggi/StockDock) - Menu bar app for real-time stocks, ETFs, crypto and portfolio P\&L. Privacy-first, no account, multi-currency. [![][OSS]](https://github.com/simonsruggi/StockDock) ![][FREE]

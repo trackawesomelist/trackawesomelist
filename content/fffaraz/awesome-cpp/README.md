@@ -6,6 +6,12 @@ A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny
 
 [ Daily / [Weekly](/content/fffaraz/awesome-cpp/week/README.md) / [Overview](/content/fffaraz/awesome-cpp/readme/README.md) ]
 
+## [Dec 27, 2026](/content/2026/12/27/README.md)
+
+### Compiler
+
+*   [ftlc (⭐1.1k)](https://github.com/rysana-os/ftlc) - A fast C23 and C++23 compiler with its own runtime and library. \[MIT]
+
 ## [Dec 26, 2026](/content/2026/12/26/README.md)
 
 ### Graphics

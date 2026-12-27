@@ -19,6 +19,10 @@ A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny
 *   [libgit2 (⭐11k)](https://github.com/libgit2/libgit2) - A portable, pure C implementation of Git. \[GPL2 with linking exception]
 *   [Patternia (⭐191)](https://github.com/patternia/patternia) - Providing pattern matching for modern c++. \[MIT] [website](https://patternia.cc/)
 
+### Compiler
+
+*   [ftlc (⭐1.1k)](https://github.com/rysana-os/ftlc) - A fast C23 and C++23 compiler with its own runtime and library. \[MIT]
+
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
 ### Game Engine

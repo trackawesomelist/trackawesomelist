@@ -6,6 +6,12 @@ A curated list of awesome Jupyter projects, libraries and resources
 
 [ Daily / [Weekly](/content/markusschanta/awesome-jupyter/week/README.md) / [Overview](/content/markusschanta/awesome-jupyter/readme/README.md) ]
 
+## [Dec 27, 2026](/content/2026/12/27/README.md)
+
+### Articles/Guides/Tutorials
+
+*   [Online Python Tools for Teaching Electronics (⭐1)](https://github.com/vim4all/Jupyter_workshop) - Workshop on teaching electronics with Jupyter (in Ukrainian).
+
 ## [Dec 26, 2026](/content/2026/12/26/README.md)
 
 ### JupyterLab Extensions

@@ -6,6 +6,12 @@
 
 [ Daily / [Weekly](/content/kyrolabs/awesome-langchain/week/README.md) / [Overview](/content/kyrolabs/awesome-langchain/readme/README.md) ]
 
+## [Dec 27, 2026](/content/2026/12/27/README.md)
+
+### Tools / Services
+
+*   [traceroot (⭐1.7k)](https://github.com/traceroot-ai/traceroot): Agent observability and improvement platform with LangChain and LangGraph tracing. ![GitHub Repo stars](https://img.shields.io/github/stars/traceroot-ai/traceroot?style=social)
+
 ## [Dec 23, 2026](/content/2026/12/23/README.md)
 
 ### Tools / Services
@@ -70,7 +76,7 @@
 
 ### Tools / Services
 
-*   [Tenuo (⭐114)](https://github.com/tenuo-ai/tenuo): Per-call authorization for LangChain and LangGraph tools. Each call is checked at the argument level, and authority is traced across delegation chains. ![GitHub Repo stars](https://img.shields.io/github/stars/tenuo-ai/tenuo?style=social)
+*   [Tenuo (⭐116)](https://github.com/tenuo-ai/tenuo): Per-call authorization for LangChain and LangGraph tools. Each call is checked at the argument level, and authority is traced across delegation chains. ![GitHub Repo stars](https://img.shields.io/github/stars/tenuo-ai/tenuo?style=social)
 
 ## [Aug 11, 2026](/content/2026/08/11/README.md)
 

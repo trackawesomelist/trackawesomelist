@@ -15,6 +15,7 @@
 ### Multiple languages / [Other](#other-1)
 
 *   [Oxlint](https://oxc.rs/docs/guide/usage/linter) — A high-performance linter for JavaScript and TypeScript built on the Oxc compiler stack. It is 50 to 100 times faster than ESLint and includes more than 885 rules covering ESLint core, TypeScript, React, Jest and other popular plugins, with useful defaults and no configuration required.
+*   [Sighthound](https://corgea.com/sighthound) — Tree-sitter based static vulnerability scanner with pattern matching and taint-flow analysis. Ships bundled security rules for Python, JavaScript, TypeScript, Java, PHP, C#, Go, Ruby, ObjectScript and HTML templates, loads custom rules from a folder, and outputs findings as text, JSON, CSV or SARIF.
 
 ### Other / [Other](#other-1)
 

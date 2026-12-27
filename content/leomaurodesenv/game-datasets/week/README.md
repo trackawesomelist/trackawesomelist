@@ -6,6 +6,12 @@
 
 [ [Daily](/content/leomaurodesenv/game-datasets/README.md) / Weekly / [Overview](/content/leomaurodesenv/game-datasets/readme/README.md) ]
 
+## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
+
+### API
+
+*   [Firecrawl Alexandria](https://alexandria.firecrawl.dev/providers/store-steampowered-com?utm_source=game-datasets\&utm_medium=integration) - Steam store game search, app details, regional prices, reviews, news, most-played and top-seller charts.
+
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
 ### API

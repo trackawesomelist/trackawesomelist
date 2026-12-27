@@ -11,6 +11,7 @@
 ### Tools / Services
 
 *   [ClickHouse Loom (⭐342)](https://github.com/ClickHouse/loom): Self-hosted memory and document search server for agents, with LangChain retrievers for Python and LangChain.js. ![GitHub Repo stars](https://img.shields.io/github/stars/ClickHouse/loom?style=social)
+*   [traceroot (⭐1.7k)](https://github.com/traceroot-ai/traceroot): Agent observability and improvement platform with LangChain and LangGraph tracing. ![GitHub Repo stars](https://img.shields.io/github/stars/traceroot-ai/traceroot?style=social)
 
 ## [Dec 07 - Dec 13, 2026](/content/2026/49/README.md)
 
@@ -62,7 +63,7 @@
 
 ### Tools / Services
 
-*   [Tenuo (⭐114)](https://github.com/tenuo-ai/tenuo): Per-call authorization for LangChain and LangGraph tools. Each call is checked at the argument level, and authority is traced across delegation chains. ![GitHub Repo stars](https://img.shields.io/github/stars/tenuo-ai/tenuo?style=social)
+*   [Tenuo (⭐116)](https://github.com/tenuo-ai/tenuo): Per-call authorization for LangChain and LangGraph tools. Each call is checked at the argument level, and authority is traced across delegation chains. ![GitHub Repo stars](https://img.shields.io/github/stars/tenuo-ai/tenuo?style=social)
 
 ### Tools / Platforms
 

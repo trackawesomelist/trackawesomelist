@@ -21,6 +21,10 @@ A curated list of awesome Jupyter projects, libraries and resources
 
 *   [qrcode-barcode-scanner (⭐11)](https://github.com/qrcode-ai-com/qrcode-barcode-scanner-rust/tree/main/integrations/jupyterlab) - Read QR codes and barcodes from images in the JupyterLab file browser.
 
+### Articles/Guides/Tutorials
+
+*   [Online Python Tools for Teaching Electronics (⭐1)](https://github.com/vim4all/Jupyter_workshop) - Workshop on teaching electronics with Jupyter (in Ukrainian).
+
 ## [Oct 12 - Oct 18, 2026](/content/2026/41/README.md)
 
 ### Rendering/Publishing/Conversion
