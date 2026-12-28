@@ -801,6 +801,7 @@ then it is not supported:
 
 <!--lint enable awesome-list-item-->
 
+*   [vague-theme/vague.nvim (⭐1.2k)](https://github.com/vague-theme/vague.nvim) - ***`[TS][LSP][Lua]`*** Dark, pastel (yet vivid), low-contrast colorscheme.
 *   [dusk1644/loong.nvim (⭐21)](https://github.com/dusk1644/loong.nvim) - ***`[TS][LSP][L/D][Lua]`*** Traditional Chinese Han-style colorscheme.
 *   [vishnupeas/patagonia.nvim (⭐7)](https://github.com/vishnupeas/patagonia.nvim) - ***`[TS][LSP][L/D][Lua]`*** Purple colorscheme with gold accents, with a matching lualine theme.
 *   [alibi85/blade-runner.nvim (⭐52)](https://github.com/alibi85/blade-runner.nvim) - ***`[TS][LSP][Lua]`*** Neon-noir dark colorscheme with optional selective bloom shaders.
@@ -1041,7 +1042,7 @@ then it is not supported:
 *   [OXY2DEV/bars.nvim (⭐95)](https://github.com/OXY2DEV/bars.nvim) - A starting point/guide for creating custom statusline, statuscolumn, tabline and winbar.
 *   [zaakiy/line-justice.nvim (⭐16)](https://github.com/zaakiy/line-justice.nvim) - Shows both absolute and relative line numbers simultaneously.
 *   [nvim-mini/mini.nvim#mini.statuscolumn (⭐9.7k)](https://github.com/nvim-mini/mini.nvim/blob/main/readmes/mini-statuscolumn.md) - Module of `mini.nvim` for statuscolumn. Fast and improved defaults, fully customizable content, automatic dimming inside inactive windows.
-*   [olivgr/winbarbuf.nvim](https://github.com/olivgr/winbarbuf.nvim) - Clickable buffer list in the winbar.
+*   [olivgr/winbarbuf.nvim (⭐2)](https://github.com/olivgr/winbarbuf.nvim) - Clickable buffer list in the winbar.
 
 ### Statusline
 
@@ -1443,7 +1444,7 @@ then it is not supported:
 *   [wsdjeg/code-runner.nvim (⭐6)](https://github.com/wsdjeg/code-runner.nvim) - Async code runner with range support.
 *   [bytehound-labs/nvim-flow (⭐7)](https://github.com/bytehound-labs/nvim-flow) - File-scoped command runner with YAML configuration, command preview, debug integration, and traceback quickfix.
 *   [negativo/nx-nvim (⭐5)](https://github.com/negativo/nx-nvim) - Telescope picker for NX monorepo projects and targets, running the selected one in a split terminal.
-*   [lewistg/pesto.nvim](https://github.com/lewistg/pesto.nvim) - - Bazel integration through its *Build Event Protocol* to find, fetch, and parse error logs for failed build actions, including logs stored remotely.
+*   [lewistg/pesto.nvim (⭐9)](https://github.com/lewistg/pesto.nvim) - - Bazel integration through its *Build Event Protocol* to find, fetch, and parse error logs for failed build actions, including logs stored remotely.
 *   [wsdjeg/tasks.nvim (⭐33)](https://github.com/wsdjeg/tasks.nvim) - A tasks manager that integrates with external tools, inspired by VSCode's tasks-manager.
 *   [JulOuellet/bzl.nvim (⭐2)](https://github.com/JulOuellet/bzl.nvim) - Bazel integration: target picker and tree, run/test/build with streaming output, and LSP support for Bazel-managed dependencies.
 *   [caskstrength/nvim-soil](https://codeberg.org/caskstrength/nvim-soil) - Run PlantUML script and generate UML design.
@@ -1934,6 +1935,12 @@ then it is not supported:
 *   [nosduco/remote-sshfs.nvim (⭐430)](https://github.com/nosduco/remote-sshfs.nvim) - Explore, edit, and develop on a remote machine via SSHFS.
 *   [azratul/live-share.nvim (⭐300)](https://github.com/azratul/live-share.nvim) - Provides remote collaboration capabilities from anywhere, making it ideal for pair-programming scenarios.
 *   [bradley101/nvim-remote-ssh (⭐5)](https://github.com/bradley101/nvim-remote-ssh) - Work on a remote machine, similar to VSCode's "Remote-SSH" plugin.
+
+<!--lint disable double-link -->
+
+*   [digi-lab-io/neovim-coder (⭐1)](https://github.com/digi-lab-io/neovim-coder) - Open a [Coder](https://coder.com) workspace: downloads the CLI, starts the workspace, and registers it as an SSH host.
+
+<!--lint enable double-link -->
 
 <!--lint disable double-link -->
 

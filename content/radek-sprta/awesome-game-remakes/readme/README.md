@@ -38,6 +38,7 @@ If you are looking for not only remakes have a look at:
 *   [Racing](#racing)
 *   [Simulator](#simulator)
 *   [Strategy](#strategy)
+*   [Visual Novel](#visual-novel)
 
 ## Action
 
@@ -114,6 +115,7 @@ If you are looking for not only remakes have a look at:
 *   [guardian (⭐0)](https://github.com/LaughingInPurgatory/guardian) - A modern, endless remake of the classic arcade game Defender
 *   [GradiusRemake (⭐0)](https://github.com/luisfae/GradiusRemake) - Remake of the game Gradius (NES - 1986)
 *   [Kdo chce bít milionáře (⭐0)](https://github.com/007hacky007/kdo-chce-bit-milionare) - Engine reimplementation in Rust of Who Wants to Beat Up a Millionaire (2000, Czech release) for macOS and Windows. Requires the original CD.
+*   [KSPS-Rust (⭐0)](https://github.com/jakequicksilver9/KSPS-Rust) - Reimplementation of Kelly Slater's Pro Surfer (2003, PC) in Rust and Bevy. Free surf only, no career mode. Building it requires the original game files. Playable at <https://ksps.io>.
 *   [Maze-Runner-FPS](https://github.com/IbsYoussef/Maze-Runner-FPS) - Remake of classic Maze Runner game from the 70s -- written in Rust
 *   [Metal-Slug-Remake (⭐6)](https://github.com/ahmadraza2730/Metal-Slug-Remake) - A Metal Slug-inspired 2D action game built in C++ with SFML — featuring enemy AI, procedural terrain via Perlin noise, and a full weapon/damage system. OOP course project (CS-1004).
 *   [Mr.Boom (⭐233)](https://github.com/Javanaise/mrboom-libretro) - 8-player Bomberman clone for RetroArch/Libretro.
@@ -220,6 +222,7 @@ If you are looking for not only remakes have a look at:
 *   [RedneckGDX](https://gitlab.com/m210/RedneckGDX) - Port of Redneck Rampage.
 *   [SeriousSamClassic-VK (⭐168)](https://github.com/tx00100xt/SeriousSamClassic-VK) - Open source game engine for Serious Sam Classic with Vulkan support.
 *   [SeriousSamAlphaRemake (⭐35)](https://github.com/tx00100xt/SeriousSamAlphaRemake) - Serious Sam Alpha Remake open source project based.
+*   [ShogoKai (⭐0)](https://github.com/Dinth/shogokai) - Reimplementation of Shogo: Mobile Armor Division on Godot to Windows and Linux.
 *   [spearmint (⭐282)](https://github.com/clover-moe/spearmint) - Spearmint — an updated id Tech 3 engine for continuing the classics and creating new games.
 *   [SurrealEngine (⭐1.2k)](https://github.com/dpjudas/SurrealEngine) - The goal of this project is to reimplement enough of the original Unreal Engine to make the Unreal Tournament (UT99) maps playable.
 *   [Taradino (⭐63)](https://github.com/fabiangreffrath/taradino) - SDL2 port of Rise of the Triad.
@@ -328,6 +331,7 @@ If you are looking for not only remakes have a look at:
 *   [SDLPoP (⭐1.3k)](https://github.com/NagyD/SDLPoP) - Port of Prince of Persia, based on the disassembly of the DOS version.
 *   [sm64js (⭐10)](https://github.com/sm64jsarchive/sm64jsarchive) - Super Mario 64 reimplementation in JavaScript.
 *   [SMS Launcher (⭐676)](https://github.com/chasem-dev/sms-launcher) - Recomp of Super Mario Sunshine.
+*   [The Castles of Dr. Creep HD (⭐0)](https://github.com/Eclet74/castles-of-dr-creep-hd) - HD remaster of the 1984 Commodore 64 puzzle platformer, built on a C++/SDL2 reimplementation of the original game logic, for Windows and web browsers. Requires the original .d64 disk image, which is not included. GPL v3.
 *   [The Secret Chronicles of Dr. M (⭐225)](https://github.com/secretchronicles/TSC) - Adaptation of Secret Mario Chronicles. :flower\_playing\_cards:
 *   [UnleashedRecomp (⭐5.5k)](https://github.com/hedge-dev/UnleashedRecomp) - An unofficial PC port of the Xbox 360 version of Sonic Unleashed created through the process of static recompilation.
 *   [VVVVV (⭐8.1k)](https://github.com/TerryCavanagh/vvvvvv) - The source code to VVVVVV.
@@ -421,9 +425,11 @@ If you are looking for not only remakes have a look at:
 *   [wc1-re (⭐87)](https://github.com/neuromancer/wc1-re) - Open-source recomp of Wing Commander I.
 *   [wc2-re (⭐50)](https://github.com/neuromancer/wc2-re) - Open-source recomp of Wing Commander II.
 *   [Wing Commander 1 Reloaded](https://wingcomreloaded.itch.io/wingcommander1reloaded) - Modern recreation of Wing Commander I.
+*   [WCCF Online (⭐0)](https://github.com/Mine-FNL/wccf-online) - Browser-based fan recreation of Sega's World Club Champion Football arcade collectible-card football manager, with its own bundled card database and no original game files required. :flower\_playing\_cards:
 
 ## Strategy
 
+*   [aak2 (⭐5)](https://github.com/rowanseymour/aak2) - Work-in-progress reimplementation of Axis & Allies (2004) and Kohan II: Kings of War in Rust and Bevy, for Windows, Linux and macOS. Requires the original game files.
 *   [aeon](https://github.com/lordbasilaiassistant-sudo/aeon) - Open-source browser god-game & civilization sim where every creature is a real, evolving neural network. Fusion of WorldBox (god sandbox) and Civ (deep progression) - lead a people in Survival or shape the world in Creative. Artificial life, genetic evolution, emergent societies.
 *   [1oom (⭐121)](https://github.com/1oom-fork/1oom) - 1oom is a Master of Orion Classic (1993) game engine recreation that requires the original files to run.
 *   [Allure](https://github.com/LixieWulf/Allure) - A massive HJSON mod focusing around quick-action, immersive RTS gameplay. Lore package included.
@@ -480,7 +486,7 @@ If you are looking for not only remakes have a look at:
 *   [openage (⭐15k)](https://github.com/SFTtech/openage) - Clone of the Age of Empires II engine.
 *   [OpenApocalypse (⭐614)](https://github.com/OpenApoc/OpenApoc) - Rebuild of the X-COM: Apocalypse engine.
 *   [openblack (⭐1.6k)](https://github.com/openblack/openblack) - Reimplementation of Black & White.
-*   [OpenCan (⭐2)](https://github.com/krazyjakee/OpenCan) - Modern Rust port and faithful engine reimplementation of Worms 2 (1997) for Windows, macOS, and Linux.
+*   [OpenCan (⭐6)](https://github.com/krazyjakee/OpenCan) - Modern Rust port and faithful engine reimplementation of Worms 2 (1997) for Windows, macOS, and Linux.
 *   [OpenDungeonsPlus (⭐27)](https://github.com/tomluchowski/OpenDungeonsPlus) - Open source game inspired by Dungeon Keeper - Dark, damp and dangerous...
 *   [OpenE2140 (⭐82)](https://github.com/OpenE2140/OpenE2140) - Remake of Earth 2140 based on [the OpenRA engine (⭐18k)](https://github.com/OpenRA/OpenRA)
 *   [OpenDUNE (⭐1.7k)](https://github.com/OpenDUNE/OpenDUNE) - Recreation of the popular game Dune II.
@@ -557,4 +563,6 @@ If you are looking for not only remakes have a look at:
 *   [Zed Online](https://sourceforge.net/projects/zedonline/) - Remake of the 1996 classic game Z.
 *   [Zero Hour Reforged (⭐375)](https://github.com/olcayseygan/CnCGeneralsZH-Reforged) - Command & Conquer: Generals - Zero Hour source port: 64-bit, Direct3D 11, VS2022/CMake, original bugs fixed and a skirmish AI that builds a base. Uses the data files from a retail copy.
 *   [Zero-K (⭐893)](https://github.com/ZeroK-RTS/Zero-K) - Open source RTS game running on the Spring/Recoil engine
+
+## Visual Novel
 

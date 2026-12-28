@@ -624,6 +624,7 @@ Inspired by [Awesome lists (⭐554k)](https://github.com/sindresorhus/awesome) a
 *   [Feeddi](https://feeddi.com/) ![Online][Online icon][![Android][Android icon]](https://play.google.com/store/apps/details?id=com.feeddi)[![Chrome][Chrome icon]](https://chromewebstore.google.com/detail/feeddide-abone-ol/hdiigdlnndhpjdcjbgddiddnboobphpc)[![Firefox][Firefox icon]](https://addons.mozilla.org/addon/subscribe-in-feeddi/)![Freeware][freeware icon]
 *   [Sublime Feed](https://sublimefeed.com/) : an RSS reader without unread counts, free for five feeds then $4/month or $40/year ![Online][Online icon]
 *   [FeedNest](https://www.feednest.com/) : a hosted RSS reader for sites, blogs, podcasts and YouTube channels, with a free tier of 150 feeds, and an MCP server ![Online][Online icon][![iOS][iPhone icon]](https://apps.apple.com/app/id6770888729)[![Android][Android icon]](https://play.google.com/store/apps/details?id=com.feednest.android.app)[![MCP][MCP icon]](https://www.feednest.com/integrations)
+*   [Canopy Reader](https://canopyreader.com/) : a reader for RSS/Atom feeds, email newsletters, podcasts and YouTube channels in one timeline; sign-in with a random account code, no email address; publisher media stays off until you load it; OPML import/export; paid, with a free demo ![Online][Online icon]
 
 ### Self Hosted Readers
 
@@ -1875,6 +1876,7 @@ So a new user can see something other than a wall of raw XML.  Note that XSLT is
 *   [MoreRSS](https://morerss.com/index.php) <sup>[1442](https://t.me/s/aboutrss/1442)</sup>
 *   [Awesome RSSHub Routes (⭐985)](https://github.com/JackyST0/awesome-rsshub-routes) [![Open-Source Software][oss icon]](https://github.com/JackyST0/awesome-rsshub-routes) ![Freeware][freeware icon]
 *   [MyFeed](https://myfeed.space/explore) : 103 public topic feeds (AI, Rust, security, privacy and more), each built from hundreds of RSS sources and news outlets and AI-picked into one feed; every topic publishes its own RSS, e.g. [AI](https://myfeed.space/ai/rss.xml), [Rust](https://myfeed.space/rust/rss.xml) and [Privacy](https://myfeed.space/explore/privacy/rss.xml) ![Online][Online icon]![AI][AI icon]
+*   [Reference Source feeds](https://referencesource.org/feeds/) : 200+ Atom feeds in [one OPML file](https://referencesource.org/feeds.opml), sorted into 17 folders by subject. Most are one per dataset of checked reference facts (AI model retirement dates, AI-law effective dates, FIPS 140 module status, federal rules taking effect, product recalls and more), and such a feed carries an item only when a value is found to have changed at its source, with what was published before, what the source says now and a link to the quoted passage. The rest cover news by beat, dated events, upcoming changes and [one for everything](https://referencesource.org/changes.xml) ![Online][Online icon]![Freeware][freeware icon]![AI][AI icon]
 
 ### Aggregators of Indieblogs
 

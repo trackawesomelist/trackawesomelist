@@ -6,6 +6,16 @@
 
 [ Daily / [Weekly](/content/analysis-tools-dev/static-analysis/week/README.md) / [Overview](/content/analysis-tools-dev/static-analysis/readme/README.md) ]
 
+## [Dec 28, 2026](/content/2026/12/28/README.md)
+
+### Programming Languages / [Other](#other-1)
+
+*   **gocyclo** :warning: — Calculate cyclomatic complexities of functions in Go source code.
+
+### Other / [Other](#other-1)
+
+*   [testbud](https://testbud.dev) — Like ESLint for your Claude Code setup: checks CLAUDE.md, skills, subagents and hooks. Finds subagents asking for tools that don't exist, skills that look the same, hooks that point at missing scripts, and agents that can leak your secrets. Runs in CI with a GitHub Action, without calling a model. It can also test that a hook blocks what it should and that a skill fires.
+
 ## [Dec 27, 2026](/content/2026/12/27/README.md)
 
 ### Multiple languages / [Other](#other-1)
@@ -477,7 +487,7 @@
 
 ### Programming Languages / [Other](#other-1)
 
-*   [dupl (⭐373)](https://github.com/mibk/dupl) — Reports potentially duplicated code.
+*   [dupl (⭐374)](https://github.com/mibk/dupl) — Reports potentially duplicated code.
 
 ### Multiple languages / [Other](#other-1)
 
@@ -571,12 +581,6 @@
 ### Multiple languages / [Other](#other-1)
 
 *   [Rev-dep (⭐272)](https://github.com/jayu/rev-dep) — Dependency analysis and optimization toolkit for modern JavaScript and TypeScript projects. Trace imports, identify circular dependencies, find unused code, clean node modules.
-
-## [Dec 29, 2025](/content/2025/12/29/README.md)
-
-### Programming Languages / [Other](#other-1)
-
-*   [gocyclo (⭐1.6k)](https://github.com/fzipp/gocyclo) — Calculate cyclomatic complexities of functions in Go source code.
 
 ## [Dec 27, 2025](/content/2025/12/27/README.md)
 

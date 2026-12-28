@@ -6,6 +6,12 @@ A curated list of amazingly awesome open-source sysadmin resources.
 
 [ Daily / [Weekly](/content/awesome-foss/awesome-sysadmin/week/README.md) / [Overview](/content/awesome-foss/awesome-sysadmin/readme/README.md) ]
 
+## [Dec 28, 2026](/content/2026/12/28/README.md)
+
+### Software / Monitoring & Status Pages
+
+*   [Nightingale](https://n9e.io/) - Alerting platform that evaluates rules against metrics, logs and SQL data sources, processes events and routes notifications. ([Source Code (⭐14k)](https://github.com/ccfos/nightingale)) `Apache-2.0` `Go/Docker/K8S`
+
 ## [Dec 20, 2026](/content/2026/12/20/README.md)
 
 ### Software / Backups
@@ -140,7 +146,7 @@ A curated list of amazingly awesome open-source sysadmin resources.
 
 ### Software / Software Containers
 
-*   [Incus](https://linuxcontainers.org/incus/) - Container "hypervisor" and a better UX for LXC. ([Source Code (⭐6.9k)](https://github.com/lxc/incus)) `Apache-2.0` `Go`
+*   [Incus](https://linuxcontainers.org/incus/) - Container "hypervisor" and a better UX for LXC. ([Source Code (⭐7k)](https://github.com/lxc/incus)) `Apache-2.0` `Go`
 
 ## [Apr 24, 2026](/content/2026/04/24/README.md)
 
@@ -187,7 +193,7 @@ A curated list of amazingly awesome open-source sysadmin resources.
 
 ### Software / Control Panels
 
-*   [MeshCentral](https://meshcentral.com) - A complete web-based remote monitoring and management web site. ([Source Code (⭐7.9k)](https://github.com/ylianst/meshcentral)) `Apache-2.0` `JavaScript/HTML`
+*   [MeshCentral](https://meshcentral.com) - A complete web-based remote monitoring and management web site. ([Source Code (⭐8k)](https://github.com/MeshCentral-org/MeshCentral)) `Apache-2.0` `JavaScript/HTML`
 
 ## [Mar 19, 2026](/content/2026/03/19/README.md)
 
@@ -397,7 +403,7 @@ A curated list of amazingly awesome open-source sysadmin resources.
 *   [Geany](https://www.geany.org/) - GTK2 text editor. ([Source Code (⭐3.8k)](https://github.com/geany/geany)) `GPL-2.0` `C/C++`
 *   [GNU Emacs](https://www.gnu.org/software/emacs/) - An extensible, customizable text editor-and more. ([Source Code (⭐5.3k)](https://github.com/emacs-mirror/emacs)) `GPL-3.0` `C`
 *   [Nano](https://nano-editor.org) - Easy to use, customizable text editor. ([Source Code](https://git.savannah.gnu.org/cgit/nano.git/tree/)) `GPL-3.0` `C`
-*   [Vim](https://www.vim.org) - A highly configurable text editor built to enable efficient editing. ([Source Code (⭐41k)](https://github.com/vim/vim)) `Vim` `C`
+*   [Vim](https://www.vim.org) - A highly configurable text editor built to enable efficient editing. ([Source Code (⭐42k)](https://github.com/vim/vim)) `Vim` `C`
 
 ### Software / IT Asset Management
 
@@ -436,7 +442,7 @@ A curated list of amazingly awesome open-source sysadmin resources.
 
 ### Software / Troubleshooting
 
-*   [mitmproxy](https://mitmproxy.org/) - A Python tool used for intercepting, viewing and modifying network traffic. Invaluable in troubleshooting certain problems. ([Source Code (⭐47k)](https://github.com/mitmproxy/mitmproxy)) `MIT` `Python`
+*   [mitmproxy](https://mitmproxy.org/) - A Python tool used for intercepting, viewing and modifying network traffic. Invaluable in troubleshooting certain problems. ([Source Code (⭐48k)](https://github.com/mitmproxy/mitmproxy)) `MIT` `Python`
 *   [Sysdig](https://www.sysdig.com/) - Capture system state and activity from a running Linux instance, then save, filter and analyze. ([Source Code (⭐8.3k)](https://github.com/draios/sysdig)) `Apache-2.0` `Docker/Lua/C`
 
 ### Software / Virtualization
@@ -497,7 +503,7 @@ A curated list of amazingly awesome open-source sysadmin resources.
 
 ### Software / Editors
 
-*   [VSCodium](https://vscodium.com/) - An open source cross-platform extensible code editor based on [VS Code by Microsoft](https://code.visualstudio.com/) removing their non-free additions. ([Source Code (⭐34k)](https://github.com/VSCodium/vscodium)) `MIT` `TypeScript`
+*   [VSCodium](https://vscodium.com/) - An open source cross-platform extensible code editor based on [VS Code by Microsoft](https://code.visualstudio.com/) removing their non-free additions. ([Source Code (⭐35k)](https://github.com/VSCodium/vscodium)) `MIT` `TypeScript`
 
 ### Software / Identity Management - Tools and web interfaces
 
@@ -581,7 +587,7 @@ A curated list of amazingly awesome open-source sysadmin resources.
 *   [Duplicati](https://www.duplicati.com) - Backup client that securely stores encrypted, incremental, compressed backups on cloud storage services and remote file servers. ([Source Code (⭐15k)](https://github.com/duplicati/duplicati)) `LGPL-2.1` `C#`
 *   [Proxmox Backup Server](https://www.proxmox.com/en/proxmox-backup-server) - Proxmox Backup Server is an enterprise-class, client-server backup solution thatis capable of backing up virtual machines, containers, and physical hosts. ([Source Code](https://git.proxmox.com/?p=proxmox-backup.git;a=tree)) `GPL-3.0` `Rust`
 *   [Rdiff-backup](https://rdiff-backup.net/) - Reverse differential backup tool, over a network or locally. ([Source Code (⭐1.3k)](https://github.com/rdiff-backup/rdiff-backup)) `GPL-2.0` `Python`
-*   [UrBackup](https://www.urbackup.org/) - Client/Server Open Source Network Backup for Windows, MacOS and Linux. ([Source Code (⭐961)](https://github.com/uroni/urbackup_backend)) `AGPL-3.0` `C/C++`
+*   [UrBackup](https://www.urbackup.org/) - Client/Server Open Source Network Backup for Windows, MacOS and Linux. ([Source Code (⭐976)](https://github.com/uroni/urbackup_backend)) `AGPL-3.0` `C/C++`
 
 ### Software / Monitoring & Status Pages
 
@@ -631,7 +637,7 @@ A curated list of amazingly awesome open-source sysadmin resources.
 
 *   [Beats](https://www.elastic.co/beats/) - Single-purpose data shippers that send data from hundreds or thousands of machines and systems to Logstash or Elasticsearch. ([Source Code (⭐13k)](https://github.com/elastic/beats)) `Apache-2.0` `Go`
 *   [Collectd](https://collectd.org/) - System statistics collection daemon. ([Source Code (⭐3.4k)](https://github.com/collectd/collectd)) `MIT` `C`
-*   [Grafana](https://grafana.com/) - A Graphite & InfluxDB Dashboard and Graph Editor. ([Source Code (⭐78k)](https://github.com/grafana/grafana)) `AGPL-3.0` `Go`
+*   [Grafana](https://grafana.com/) - A Graphite & InfluxDB Dashboard and Graph Editor. ([Source Code (⭐79k)](https://github.com/grafana/grafana)) `AGPL-3.0` `Go`
 *   [Graphite](https://graphite.readthedocs.org/en/latest/) - Scalable graphing server. ([Source Code (⭐6.1k)](https://github.com/graphite-project/graphite-web)) `Apache-2.0` `Python`
 *   [RRDtool](https://oss.oetiker.ch/rrdtool/) - Industry standard, high performance data logging and graphing system for time series data. ([Source Code (⭐1.1k)](https://github.com/oetiker/rrdtool-1.x)) `GPL-2.0` `C`
 *   [Telegraf (⭐18k)](https://github.com/influxdata/telegraf) - Plugin-driven server agent for collecting, processing, aggregating, and writing metrics. `MIT` `Go`
@@ -739,7 +745,7 @@ A curated list of amazingly awesome open-source sysadmin resources.
 
 ### Software / Continuous Integration & Continuous Deployment
 
-*   [Woodpecker](https://woodpecker-ci.org/) - Community fork of Drone that uses Docker containers. ([Source Code (⭐8.4k)](https://github.com/woodpecker-ci/woodpecker)) `Apache-2.0` `Go`
+*   [Woodpecker](https://woodpecker-ci.org/) - Community fork of Drone that uses Docker containers. ([Source Code (⭐8.5k)](https://github.com/woodpecker-ci/woodpecker)) `Apache-2.0` `Go`
 
 ### Software / Router
 
@@ -751,7 +757,7 @@ A curated list of amazingly awesome open-source sysadmin resources.
 
 ### Software / Software Containers
 
-*   [Docker Compose](https://docs.docker.com/compose/) - Define and run multi-container Docker applications. ([Source Code (⭐39k)](https://github.com/docker/compose)) `Apache-2.0` `Go`
+*   [Docker Compose](https://docs.docker.com/compose/) - Define and run multi-container Docker applications. ([Source Code (⭐40k)](https://github.com/docker/compose)) `Apache-2.0` `Go`
 *   [Docker Swarm](https://docs.docker.com/engine/swarm/) - Manage cluster of Docker Engines. ([Source Code (⭐3.7k)](https://github.com/moby/swarmkit)) `Apache-2.0` `Go`
 
 ## [Nov 04, 2022](/content/2022/11/04/README.md)
@@ -807,7 +813,7 @@ A curated list of amazingly awesome open-source sysadmin resources.
 
 ### Software / Log Management
 
-*   [Loki](https://grafana.com/oss/loki/) - Log aggregation system designed to store and query logs from all your applications and infrastructure. ([Source Code (⭐29k)](https://github.com/grafana/loki)) `AGPL-3.0` `Go`
+*   [Loki](https://grafana.com/oss/loki/) - Log aggregation system designed to store and query logs from all your applications and infrastructure. ([Source Code (⭐30k)](https://github.com/grafana/loki)) `AGPL-3.0` `Go`
 
 ## [Nov 15, 2021](/content/2021/11/15/README.md)
 
@@ -879,7 +885,7 @@ A curated list of amazingly awesome open-source sysadmin resources.
 
 ### Software / Identity Management - Tools and web interfaces
 
-*   [Smallstep Certificates](https://smallstep.com/certificates/) - A private certificate authority (X.509 & SSH) and related tools for secure automated certificate management. ([Source Code (⭐9.1k)](https://github.com/smallstep/certificates)) `Apache-2.0` `Go`
+*   [Smallstep Certificates](https://smallstep.com/certificates/) - A private certificate authority (X.509 & SSH) and related tools for secure automated certificate management. ([Source Code (⭐9.2k)](https://github.com/smallstep/certificates)) `Apache-2.0` `Go`
 
 ## [Jul 17, 2019](/content/2019/07/17/README.md)
 
@@ -895,7 +901,7 @@ A curated list of amazingly awesome open-source sysadmin resources.
 
 ### Software / Identity Management - Tools and web interfaces
 
-*   [Pomerium](https://www.pomerium.io/) - An identity and context aware access-proxy inspired by BeyondCorp. ([Source Code (⭐5.1k)](https://github.com/pomerium/pomerium)) `Apache-2.0` `Docker/Go`
+*   [Pomerium](https://www.pomerium.io/) - An identity and context aware access-proxy inspired by BeyondCorp. ([Source Code (⭐5.2k)](https://github.com/pomerium/pomerium)) `Apache-2.0` `Docker/Go`
 
 ## [Mar 10, 2019](/content/2019/03/10/README.md)
 
@@ -914,7 +920,7 @@ A curated list of amazingly awesome open-source sysadmin resources.
 
 ### Software / DNS - Servers
 
-*   [CoreDNS](https://coredns.io/) - Flexible DNS server. ([Source Code (⭐14k)](https://github.com/coredns/coredns)) `Apache-2.0` `Go`
+*   [CoreDNS](https://coredns.io/) - Flexible DNS server. ([Source Code (⭐15k)](https://github.com/coredns/coredns)) `Apache-2.0` `Go`
 
 ## [Apr 12, 2018](/content/2018/04/12/README.md)
 

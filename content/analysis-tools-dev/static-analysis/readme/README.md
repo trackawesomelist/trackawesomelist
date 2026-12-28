@@ -460,7 +460,7 @@ Also check out the sister project, [awesome-dynamic-analysis (⭐1.1k)](https://
 
 *   [bodyclose (⭐325)](https://github.com/timakin/bodyclose) — Checks whether HTTP response body is closed.
 
-*   [dupl (⭐373)](https://github.com/mibk/dupl) — Reports potentially duplicated code.
+*   [dupl (⭐374)](https://github.com/mibk/dupl) — Reports potentially duplicated code.
 
 *   [errcheck (⭐2.5k)](https://github.com/kisielk/errcheck) — Check that error return values are used.
 
@@ -477,8 +477,6 @@ Also check out the sister project, [awesome-dynamic-analysis (⭐1.1k)](https://
 *   [goast (⭐80)](https://github.com/m-mizutani/goast) — Go AST (Abstract Syntax Tree) based static analysis tool with Rego.
 
 *   [goconst (⭐320)](https://github.com/jgautheron/goconst) — Finds repeated strings that could be replaced by a constant.
-
-*   [gocyclo (⭐1.6k)](https://github.com/fzipp/gocyclo) — Calculate cyclomatic complexities of functions in Go source code.
 
 *   [gofmt -s](https://golang.org/cmd/gofmt) — Checks if the code is properly formatted and could not be further simplified.
 
@@ -535,6 +533,8 @@ Also check out the sister project, [awesome-dynamic-analysis (⭐1.1k)](https://
 *   **go-consistent** :warning: — Analyzer that helps you to make your Go programs more consistent.
 
 *   **gochecknoglobals** :warning: — Checks that no globals are present.
+
+*   **gocyclo** :warning: — Calculate cyclomatic complexities of functions in Go source code.
 
 *   **gokart** :warning: — Golang security analysis with a focus on minimizing false positives. It is capable of tracing the source of variables and function arguments  to determine whether input sources are safe.
 
@@ -1839,6 +1839,8 @@ Also check out the sister project, [awesome-dynamic-analysis (⭐1.1k)](https://
 
 *   [skillsaw](https://skillsaw.org/) — Configurable linter for the files that steer AI coding agents, including skills, plugins, instruction files, hooks, and related configuration. Detects structural, content-quality, and security issues and provides deterministic autofixes, baselines, and CI-ready output.
 
+*   [testbud](https://testbud.dev) — Like ESLint for your Claude Code setup: checks CLAUDE.md, skills, subagents and hooks. Finds subagents asking for tools that don't exist, skills that look the same, hooks that point at missing scripts, and agents that can leak your secrets. Runs in CI with a GitHub Action, without calling a model. It can also test that a hook blocks what it should and that a skill fires.
+
 *   [trentclaw](https://trent.ai/) — Security assessment for your OpenClaw agent environment. Flags misconfigurations and risky skills — prompt injection, permission escalation, data exfiltration — and the chained attack paths between them, across gateway config, tool permissions, MCP servers, and plugins.
 
 <a id="ansible"></a>
@@ -1987,6 +1989,8 @@ Also check out the sister project, [awesome-dynamic-analysis (⭐1.1k)](https://
 
 *   [skillsaw](https://skillsaw.org/) — Configurable linter for the files that steer AI coding agents, including skills, plugins, instruction files, hooks, and related configuration. Detects structural, content-quality, and security issues and provides deterministic autofixes, baselines, and CI-ready output.
 
+*   [testbud](https://testbud.dev) — Like ESLint for your Claude Code setup: checks CLAUDE.md, skills, subagents and hooks. Finds subagents asking for tools that don't exist, skills that look the same, hooks that point at missing scripts, and agents that can leak your secrets. Runs in CI with a GitHub Action, without calling a model. It can also test that a hook blocks what it should and that a skill fires.
+
 <details>
 <summary>Show Deprecated</summary>
 
@@ -2126,6 +2130,8 @@ Also check out the sister project, [awesome-dynamic-analysis (⭐1.1k)](https://
 
 *   [TangleGuard](https://tangleguard.com/) :copyright: — Helps you understand and maintain a scalable software architecture. To do so, it generates a interactive, nested dependency graph out of the source code. You can choose the level of details and get the portion of your codebase that matters to you.
 
+*   [testbud](https://testbud.dev) — Like ESLint for your Claude Code setup: checks CLAUDE.md, skills, subagents and hooks. Finds subagents asking for tools that don't exist, skills that look the same, hooks that point at missing scripts, and agents that can leak your secrets. Runs in CI with a GitHub Action, without calling a model. It can also test that a hook blocks what it should and that a skill fires.
+
 *   [trentclaw](https://trent.ai/) — Security assessment for your OpenClaw agent environment. Flags misconfigurations and risky skills — prompt injection, permission escalation, data exfiltration — and the chained attack paths between them, across gateway config, tool permissions, MCP servers, and plugins.
 
 *   [vestige](https://samvallad33.github.io/vestige/) — Local Rust AI coding agent safety kernel, SARIF 2.1.0 security scanner, and deterministic causal audit engine.
@@ -2250,6 +2256,8 @@ Also check out the sister project, [awesome-dynamic-analysis (⭐1.1k)](https://
 
 *   [Spectral](https://stoplight.io/open-source/spectral) — A flexible JSON/YAML linter, with out-of-the-box support for OpenAPI v2/v3 and AsyncAPI v2.
 
+*   [testbud](https://testbud.dev) — Like ESLint for your Claude Code setup: checks CLAUDE.md, skills, subagents and hooks. Finds subagents asking for tools that don't exist, skills that look the same, hooks that point at missing scripts, and agents that can leak your secrets. Runs in CI with a GitHub Action, without calling a model. It can also test that a hook blocks what it should and that a skill fires.
+
 <details>
 <summary>Show Deprecated</summary>
 
@@ -2357,6 +2365,8 @@ but with the following improvements:
 *   [remark-lint](https://remark.js.org) — Pluggable Markdown code style linter written in JavaScript.
 
 *   [skillsaw](https://skillsaw.org/) — Configurable linter for the files that steer AI coding agents, including skills, plugins, instruction files, hooks, and related configuration. Detects structural, content-quality, and security issues and provides deterministic autofixes, baselines, and CI-ready output.
+
+*   [testbud](https://testbud.dev) — Like ESLint for your Claude Code setup: checks CLAUDE.md, skills, subagents and hooks. Finds subagents asking for tools that don't exist, skills that look the same, hooks that point at missing scripts, and agents that can leak your secrets. Runs in CI with a GitHub Action, without calling a model. It can also test that a hook blocks what it should and that a skill fires.
 
 *   [textlint](https://textlint.github.io/) — textlint is an open source text linting utility written in JavaScript.
 
@@ -2768,6 +2778,8 @@ but with the following improvements:
 *   [skillsaw](https://skillsaw.org/) — Configurable linter for the files that steer AI coding agents, including skills, plugins, instruction files, hooks, and related configuration. Detects structural, content-quality, and security issues and provides deterministic autofixes, baselines, and CI-ready output.
 
 *   [Spectral](https://stoplight.io/open-source/spectral) — A flexible JSON/YAML linter, with out-of-the-box support for OpenAPI v2/v3 and AsyncAPI v2.
+
+*   [testbud](https://testbud.dev) — Like ESLint for your Claude Code setup: checks CLAUDE.md, skills, subagents and hooks. Finds subagents asking for tools that don't exist, skills that look the same, hooks that point at missing scripts, and agents that can leak your secrets. Runs in CI with a GitHub Action, without calling a model. It can also test that a hook blocks what it should and that a skill fires.
 
 *   [yamllint](https://yamllint.readthedocs.io) — Checks YAML files for syntax validity, key repetition and cosmetic problems such as lines length, trailing spaces, and indentation.
 

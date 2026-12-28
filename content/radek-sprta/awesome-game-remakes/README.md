@@ -6,6 +6,28 @@ Actively maintained open-source game remakes.
 
 [ Daily / [Weekly](/content/radek-sprta/awesome-game-remakes/week/README.md) / [Overview](/content/radek-sprta/awesome-game-remakes/readme/README.md) ]
 
+## [Dec 28, 2026](/content/2026/12/28/README.md)
+
+### Arcade
+
+*   [KSPS-Rust (⭐0)](https://github.com/jakequicksilver9/KSPS-Rust) - Reimplementation of Kelly Slater's Pro Surfer (2003, PC) in Rust and Bevy. Free surf only, no career mode. Building it requires the original game files. Playable at <https://ksps.io>.
+
+### FPS
+
+*   [ShogoKai (⭐0)](https://github.com/Dinth/shogokai) - Reimplementation of Shogo: Mobile Armor Division on Godot to Windows and Linux.
+
+### Platformer
+
+*   [The Castles of Dr. Creep HD (⭐0)](https://github.com/Eclet74/castles-of-dr-creep-hd) - HD remaster of the 1984 Commodore 64 puzzle platformer, built on a C++/SDL2 reimplementation of the original game logic, for Windows and web browsers. Requires the original .d64 disk image, which is not included. GPL v3.
+
+### Simulator
+
+*   [WCCF Online (⭐0)](https://github.com/Mine-FNL/wccf-online) - Browser-based fan recreation of Sega's World Club Champion Football arcade collectible-card football manager, with its own bundled card database and no original game files required. :flower\_playing\_cards:
+
+### Strategy
+
+*   [aak2 (⭐5)](https://github.com/rowanseymour/aak2) - Work-in-progress reimplementation of Axis & Allies (2004) and Kohan II: Kings of War in Rust and Bevy, for Windows, Linux and macOS. Requires the original game files.
+
 ## [Dec 20, 2026](/content/2026/12/20/README.md)
 
 ### FPS
@@ -34,7 +56,7 @@ Actively maintained open-source game remakes.
 
 ### Strategy
 
-*   [OpenCan (⭐2)](https://github.com/krazyjakee/OpenCan) - Modern Rust port and faithful engine reimplementation of Worms 2 (1997) for Windows, macOS, and Linux.
+*   [OpenCan (⭐6)](https://github.com/krazyjakee/OpenCan) - Modern Rust port and faithful engine reimplementation of Worms 2 (1997) for Windows, macOS, and Linux.
 
 ## [Dec 03, 2026](/content/2026/12/03/README.md)
 

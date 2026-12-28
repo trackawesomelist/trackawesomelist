@@ -12,6 +12,14 @@ Collections of awesome neovim plugins.
 
 *   [cxwx/cxrefine.nvim (⭐2)](https://github.com/cxwx/cxrefine.nvim) - Grammar and fluency checks with your own OpenAI-compatible endpoint, a free alternative to the `Refine` app.
 
+### Colorscheme / Markdown and LaTeX
+
+*   [vague-theme/vague.nvim (⭐1.2k)](https://github.com/vague-theme/vague.nvim) - ***`[TS][LSP][Lua]`*** Dark, pastel (yet vivid), low-contrast colorscheme.
+
+### Remote Development / Indent
+
+*   [digi-lab-io/neovim-coder (⭐1)](https://github.com/digi-lab-io/neovim-coder) - Open a [Coder](https://coder.com) workspace: downloads the CLI, starts the workspace, and registers it as an SSH host.
+
 ## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
 
 ### AI / Diagnostics
@@ -512,7 +520,7 @@ Collections of awesome neovim plugins.
 ### Bars and Lines / Colorscheme Switchers
 
 *   [nvim-mini/mini.nvim#mini.statuscolumn (⭐9.7k)](https://github.com/nvim-mini/mini.nvim/blob/main/readmes/mini-statuscolumn.md) - Module of `mini.nvim` for statuscolumn. Fast and improved defaults, fully customizable content, automatic dimming inside inactive windows.
-*   [olivgr/winbarbuf.nvim](https://github.com/olivgr/winbarbuf.nvim) - Clickable buffer list in the winbar.
+*   [olivgr/winbarbuf.nvim (⭐2)](https://github.com/olivgr/winbarbuf.nvim) - Clickable buffer list in the winbar.
 
 ### Utility / Cursorline
 
@@ -736,7 +744,7 @@ Collections of awesome neovim plugins.
 
 ### Code Runner / Quickfix
 
-*   [lewistg/pesto.nvim](https://github.com/lewistg/pesto.nvim) - - Bazel integration through its *Build Event Protocol* to find, fetch, and parse error logs for failed build actions, including logs stored remotely.
+*   [lewistg/pesto.nvim (⭐9)](https://github.com/lewistg/pesto.nvim) - - Bazel integration through its *Build Event Protocol* to find, fetch, and parse error logs for failed build actions, including logs stored remotely.
 
 ## [Jul 06 - Jul 12, 2026](/content/2026/27/README.md)
 

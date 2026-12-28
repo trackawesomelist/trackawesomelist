@@ -83,6 +83,7 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 *   [returns (⭐4.4k)](https://github.com/dry-python/returns) - Make your functions return something meaningful, typed, and safe.
 *   [safetywrap (⭐47)](https://github.com/mplanchard/safetywrap) - Fully typesafe, Rust-like `Result` and `Option` types.
 *   [useful-types (⭐153)](https://github.com/hauntsaninja/useful_types) - Collection of useful protocols and type aliases.
+*   [mypy\_extensions (⭐158)](https://github.com/python/mypy_extensions) - Defines extensions to the Python standard library typing module that are supported by the mypy type checker and the mypyc compiler.
 
 ## Backports and improvements
 
@@ -200,7 +201,7 @@ Collection of awesome Python types, stubs, plugins, and tools to work with them.
 
 ## Related
 
-*   [awesome-python (⭐340k)](https://github.com/vinta/awesome-python) - Curated list of awesome Python frameworks, libraries, software and resources.
+*   [awesome-python (⭐343k)](https://github.com/vinta/awesome-python) - Curated list of awesome Python frameworks, libraries, software and resources.
 *   [Python Developer Tooling Handbook](https://pydevtools.com/) - Comprehensive handbook covering Python type checkers, linters, and development tools with reference pages for [mypy](https://pydevtools.com/handbook/reference/mypy/), [Pyright](https://pydevtools.com/handbook/reference/pyright/), and [ty](https://pydevtools.com/handbook/reference/ty/).
 *   [python-typecheckers (⭐77)](https://github.com/ethanhs/python-typecheckers) - List of Python type checkers: static and runtime.
 

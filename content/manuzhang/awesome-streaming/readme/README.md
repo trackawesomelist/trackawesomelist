@@ -32,6 +32,7 @@ A curated list of awesome [streaming (stream processing)](http://radar.oreilly.c
 *   [Apache Apex (⭐350)](https://github.com/apache/apex-core) <sub>![Archived][archived-badge]</sub> <sub>![Java][language-java]</sub> - Unified platform for big data stream and batch processing.
 *   [Apache Flink (⭐27k)](https://github.com/apache/flink) <sub>![Java][language-java]</sub> - Distributed engine for stateful computation over bounded and unbounded data streams.
 *   [Apache Heron (⭐3.6k)](https://github.com/apache/incubator-heron) <sub>![Archived][archived-badge]</sub> <sub>![Java][language-java]</sub> - Retired distributed, fault-tolerant stream processing engine originally developed at Twitter.
+*   [Apache Iggy (⭐5.4k)](https://github.com/apache/iggy) <sub>![Rust][language-rust]</sub> - Persistent message streaming platform with topic-based partitioning, consumer groups and low-latency streaming.
 *   [Apache Kafka (⭐35k)](https://github.com/apache/kafka) <sub>![Java/Scala][language-java-scala]</sub> - Distributed event streaming platform for high-performance data pipelines and applications.
 *   [Apache Pulsar (⭐15k)](https://github.com/apache/pulsar) <sub>![Java][language-java]</sub> - Distributed pub-sub messaging and event streaming platform.
 *   [Apache RocketMQ (⭐23k)](https://github.com/apache/rocketmq) <sub>![Java][language-java]</sub> - Cloud-native messaging and streaming platform for event-driven applications.
@@ -48,12 +49,11 @@ A curated list of awesome [streaming (stream processing)](http://radar.oreilly.c
 *   [eKuiper (⭐1.8k)](https://github.com/lf-edge/ekuiper) <sub>![Go][language-go]</sub> - Lightweight data stream processing engine for resource-constrained IoT edge devices.
 *   [Esper (⭐875)](https://github.com/espertechinc/esper) <sub>![Archived][archived-badge]</sub> <sub>![Java][language-java]</sub> - Complex event processing, Streaming SQL, and event series analysis engine.
 *   [Fluvio (⭐5.3k)](https://github.com/fluvio-community/fluvio) <sub>![Rust/WASM][language-rust-wasm]</sub> - Composable, stateful data streaming system with programmable in-line computation.
-*   [Gazette (⭐800)](https://github.com/gazette/core) <sub>![Go][language-go]</sub> - Cloud-storage-backed streaming infrastructure that combines SQL, batch, and millisecond-latency stream processing.
+*   [Gazette (⭐802)](https://github.com/gazette/core) <sub>![Go][language-go]</sub> - Cloud-storage-backed streaming infrastructure that combines SQL, batch, and millisecond-latency stream processing.
 *   [Gearpump (⭐757)](https://github.com/gearpump/gearpump) <sub>![Scala][language-scala]</sub> - Lightweight real-time distributed streaming engine built on Akka.
 *   [hailstorm (⭐93)](https://github.com/hailstorm-hs/hailstorm) <sub>![Archived][archived-badge]</sub> <sub>![Haskell][language-haskell]</sub> - Distributed stream processing with exactly-once semantics based on Storm.
 *   [Hazelcast Jet (⭐1.1k)](https://github.com/hazelcast/hazelcast-jet) <sub>![Archived][archived-badge]</sub> <sub>![Java][language-java]</sub> - Stream and batch processing engine whose development moved into Hazelcast Platform.
-*   [HStreamDB (⭐723)](https://github.com/hstreamdb/hstream) <sub>![Haskell][language-haskell]</sub> - Cloud-native streaming database for IoT data storage and real-time processing.
-*   [Iggy (⭐5.4k)](https://github.com/apache/iggy) <sub>![Rust][language-rust]</sub> - Persistent message streaming platform with topic-based partitioning, consumer groups and low-latency streaming.
+*   [HStreamDB (⭐723)](https://github.com/hstreamdb/hstream) <sub>![Archived][archived-badge]</sub> <sub>![Haskell][language-haskell]</sub> - Cloud-native streaming database for IoT data storage and real-time processing.
 *   [ksqlDB (⭐322)](https://github.com/confluentinc/ksql) <sub>![Java][language-java]</sub> - Source-available database purpose-built for stream processing applications.
 *   [LaminarDB (⭐52)](https://github.com/laminardb/laminardb) <sub>![Rust][language-rust]</sub> - Embeddable streaming SQL engine built on Apache Arrow and DataFusion.
 *   [LightSaber (⭐73)](https://github.com/lsds/LightSaber) <sub>![Archived][archived-badge]</sub> <sub>![C++][language-cpp]</sub> - Multi-core stream processing engine using code generation for window aggregation.
@@ -141,9 +141,9 @@ A curated list of awesome [streaming (stream processing)](http://radar.oreilly.c
 *   [Bruin (⭐1.8k)](https://github.com/bruin-data/bruin) <sub>![Go][language-go]</sub> - End-to-end data pipeline tool combining ingestion, SQL and Python transformations, and data quality checks.
 *   [Camus (⭐878)](https://github.com/LinkedInAttic/camus) <sub>![Archived][archived-badge]</sub> <sub>![Java][language-java]</sub> - LinkedIn's retired, previous-generation Kafka-to-HDFS pipeline.
 *   [CocoIndex (⭐12k)](https://github.com/cocoindex-io/cocoindex) <sub>![Rust/Python][language-rust-python]</sub> - Incremental data transformation engine for continuously updated AI and agent workloads.
-*   [Contrast Flow (⭐113)](https://github.com/contrastdata/flow) <sub>![Rust][language-rust]</sub> - Realtime Postgres to Apache Iceberg replication in one Rust binary. Sub-second latency, no Kafka.
+*   [Contrast Flow (⭐121)](https://github.com/contrastdata/flow) <sub>![Rust][language-rust]</sub> - Realtime Postgres to Apache Iceberg replication in one Rust binary. Sub-second latency, no Kafka.
 *   [Databus (⭐3.7k)](https://github.com/linkedin/databus) <sub>![Archived][archived-badge]</sub> <sub>![Java][language-java]</sub> - LinkedIn source-agnostic distributed change data capture system.
-*   [faucet-stream (⭐24)](https://github.com/faucet-hq/faucet-stream) <sub>![Rust][language-rust]</sub> - Config-driven platform and embeddable library for ETL, CDC, and streaming data movement.
+*   [faucet-stream (⭐25)](https://github.com/faucet-hq/faucet-stream) <sub>![Rust][language-rust]</sub> - Config-driven platform and embeddable library for ETL, CDC, and streaming data movement.
 *   [Filament (⭐383)](https://github.com/galaxy-io/filament) <sub>![Go][language-go]</sub> - Data replication engine that moves data between databases, SaaS APIs, streams and object storage with full and incremental sync.
 *   [inGestr (⭐4.1k)](https://github.com/bruin-data/ingestr) <sub>![Go/Python][language-go-python]</sub> - Command-line application and Python SDK for copying data between databases, SaaS applications, and data warehouses.
 *   [mq-bridge (⭐30)](https://github.com/marcomq/mq-bridge) <sub>![Rust][language-rust]</sub> - Embeddable library and CLI for moving data between brokers, databases incl. CDC, object storage and HTTP, usable from Rust, Python and Node.js.

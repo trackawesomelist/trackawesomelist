@@ -6,6 +6,16 @@
 
 [ [Daily](/content/analysis-tools-dev/static-analysis/README.md) / Weekly / [Overview](/content/analysis-tools-dev/static-analysis/readme/README.md) ]
 
+## [Jan 04 - Jan 10, 2027](/content/2026/53/README.md)
+
+### Programming Languages / [Other](#other-1)
+
+*   **gocyclo** :warning: — Calculate cyclomatic complexities of functions in Go source code.
+
+### Other / [Other](#other-1)
+
+*   [testbud](https://testbud.dev) — Like ESLint for your Claude Code setup: checks CLAUDE.md, skills, subagents and hooks. Finds subagents asking for tools that don't exist, skills that look the same, hooks that point at missing scripts, and agents that can leak your secrets. Runs in CI with a GitHub Action, without calling a model. It can also test that a hook blocks what it should and that a skill fires.
+
 ## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
 
 ### Programming Languages / [Other](#other-1)
@@ -405,7 +415,7 @@
 
 ### Programming Languages / [Other](#other-1)
 
-*   [dupl (⭐373)](https://github.com/mibk/dupl) — Reports potentially duplicated code.
+*   [dupl (⭐374)](https://github.com/mibk/dupl) — Reports potentially duplicated code.
 
 ### Multiple languages / [Other](#other-1)
 
@@ -488,10 +498,6 @@
 *   [pdepend](https://pdepend.org) — Calculates software metrics like cyclomatic complexity for PHP code.
 
 ## [Jan 05 - Jan 11, 2026](/content/2026/1/README.md)
-
-### Programming Languages / [Other](#other-1)
-
-*   [gocyclo (⭐1.6k)](https://github.com/fzipp/gocyclo) — Calculate cyclomatic complexities of functions in Go source code.
 
 ### Multiple languages / [Other](#other-1)
 

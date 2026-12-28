@@ -6,6 +6,16 @@ This is list of discounts on software (SaaS, PaaS, IaaS, etc.) and other offerin
 
 [ Daily / [Weekly](/content/AchoArnold/discount-for-student-dev/week/README.md) / [Overview](/content/AchoArnold/discount-for-student-dev/readme/README.md) ]
 
+## [Dec 28, 2026](/content/2026/12/28/README.md)
+
+### IDE and Code Editing
+
+*   [Mint](https://mintstorage.app/students) \[DISCOUNT] - Mac app that gets storage and memory back, including the space Xcode, Claude Code, Codex and Cursor leave behind. Students get 30% off the one-time license for 1 Mac ($27.99 instead of $39.99) with a school email.
+
+### Lists and trackers
+
+*   [Free With Your Student ID](https://free.akashmuni.com/student/) \[FREE] - Student offers for India, the US, the UK and Canada, each checked on the company's own page. Shows what proof each one needs, and marks the offers that have ended.
+
 ## [Dec 22, 2026](/content/2026/12/22/README.md)
 
 ### Learning Resources
@@ -496,7 +506,6 @@ This is list of discounts on software (SaaS, PaaS, IaaS, etc.) and other offerin
 
 ### SaaS
 
-*   [Taskade - Team Productivity](https://www.taskade.com/) \[DISCOUNT] -  Students get 50% permanent discount on Taskade Pro subscriptions. Use the coupon code "students50" on checkout and start collaborating on Taskade with team task, notes and chat.
 *   [Netlicensing](https://netlicensing.io/github-students/) \[FREE] - A cost-effective and integrated Licensing-as-a-Service (LaaS) solution for your software on any platform from Desktop to IoT and SaaS. Basic Plan free while you are a student at [GitHub Student Developer Pack](https://education.github.com/pack).
 
 ### PaaS

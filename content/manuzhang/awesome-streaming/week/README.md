@@ -6,11 +6,13 @@ a curated list of awesome streaming frameworks, applications, etc
 
 [ [Daily](/content/manuzhang/awesome-streaming/README.md) / Weekly / [Overview](/content/manuzhang/awesome-streaming/readme/README.md) ]
 
-## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
+## [Jan 04 - Jan 10, 2027](/content/2026/53/README.md)
 
 ### Table of Contents / Engines and Platforms
 
-*   [Iggy (⭐5.4k)](https://github.com/apache/iggy) <sub>![Rust](https://img.shields.io/badge/language-Rust-blue)</sub> - Persistent message streaming platform with topic-based partitioning, consumer groups and low-latency streaming.
+*   [Apache Iggy (⭐5.4k)](https://github.com/apache/iggy) <sub>![Rust](https://img.shields.io/badge/language-Rust-blue)</sub> - Persistent message streaming platform with topic-based partitioning, consumer groups and low-latency streaming.
+
+## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
 ### Table of Contents / Libraries, SDKs, and Programming Models
 
@@ -24,7 +26,7 @@ a curated list of awesome streaming frameworks, applications, etc
 
 ### Table of Contents / Data Integration and Pipelines
 
-*   [Contrast Flow (⭐113)](https://github.com/contrastdata/flow) <sub>![Rust](https://img.shields.io/badge/language-Rust-blue)</sub> - Realtime Postgres to Apache Iceberg replication in one Rust binary. Sub-second latency, no Kafka.
+*   [Contrast Flow (⭐121)](https://github.com/contrastdata/flow) <sub>![Rust](https://img.shields.io/badge/language-Rust-blue)</sub> - Realtime Postgres to Apache Iceberg replication in one Rust binary. Sub-second latency, no Kafka.
 
 ## [Nov 30 - Dec 06, 2026](/content/2026/48/README.md)
 
@@ -141,7 +143,7 @@ a curated list of awesome streaming frameworks, applications, etc
 *   [Brooklin (⭐974)](https://github.com/linkedin/Brooklin) <sub>![Java](https://img.shields.io/badge/language-Java-blue)</sub> - Distributed system for reliable nearline data streaming between heterogeneous systems at scale.
 *   [Camus (⭐878)](https://github.com/LinkedInAttic/camus) <sub>![Archived](https://img.shields.io/badge/status-archived-lightgrey)</sub> <sub>![Java](https://img.shields.io/badge/language-Java-blue)</sub> - LinkedIn's retired, previous-generation Kafka-to-HDFS pipeline.
 *   [Databus (⭐3.7k)](https://github.com/linkedin/databus) <sub>![Archived](https://img.shields.io/badge/status-archived-lightgrey)</sub> <sub>![Java](https://img.shields.io/badge/language-Java-blue)</sub> - LinkedIn source-agnostic distributed change data capture system.
-*   [faucet-stream (⭐24)](https://github.com/faucet-hq/faucet-stream) <sub>![Rust](https://img.shields.io/badge/language-Rust-blue)</sub> - Config-driven platform and embeddable library for ETL, CDC, and streaming data movement.
+*   [faucet-stream (⭐25)](https://github.com/faucet-hq/faucet-stream) <sub>![Rust](https://img.shields.io/badge/language-Rust-blue)</sub> - Config-driven platform and embeddable library for ETL, CDC, and streaming data movement.
 *   [inGestr (⭐4.1k)](https://github.com/bruin-data/ingestr) <sub>![Go/Python](https://img.shields.io/badge/language-Go%2FPython-blue)</sub> - Command-line application and Python SDK for copying data between databases, SaaS applications, and data warehouses.
 *   [Redpanda Connect (⭐8.8k)](https://github.com/redpanda-data/connect) <sub>![Go](https://img.shields.io/badge/language-Go-blue)</sub> - Declarative stream processor for moving, enriching, transforming, and filtering data between sources and sinks.
 *   [Suro (⭐798)](https://github.com/Netflix/suro) <sub>![Archived](https://img.shields.io/badge/status-archived-lightgrey)</sub> <sub>![Java](https://img.shields.io/badge/language-Java-blue)</sub> - Netflix data pipeline for collecting, aggregating, and dispatching application events.
@@ -345,7 +347,7 @@ a curated list of awesome streaming frameworks, applications, etc
 
 ### Table of Contents / Engines and Platforms
 
-*   [HStreamDB (⭐723)](https://github.com/hstreamdb/hstream) <sub>![Haskell](https://img.shields.io/badge/language-Haskell-blue)</sub> - Cloud-native streaming database for IoT data storage and real-time processing.
+*   [HStreamDB (⭐723)](https://github.com/hstreamdb/hstream) <sub>![Archived](https://img.shields.io/badge/status-archived-lightgrey)</sub> <sub>![Haskell](https://img.shields.io/badge/language-Haskell-blue)</sub> - Cloud-native streaming database for IoT data storage and real-time processing.
 
 ## [Feb 15 - Feb 21, 2021](/content/2021/7/README.md)
 
@@ -369,7 +371,7 @@ a curated list of awesome streaming frameworks, applications, etc
 
 ### Table of Contents / Engines and Platforms
 
-*   [Gazette (⭐800)](https://github.com/gazette/core) <sub>![Go](https://img.shields.io/badge/language-Go-blue)</sub> - Cloud-storage-backed streaming infrastructure that combines SQL, batch, and millisecond-latency stream processing.
+*   [Gazette (⭐802)](https://github.com/gazette/core) <sub>![Go](https://img.shields.io/badge/language-Go-blue)</sub> - Cloud-storage-backed streaming infrastructure that combines SQL, batch, and millisecond-latency stream processing.
 
 ## [Mar 23 - Mar 29, 2020](/content/2020/12/README.md)
 

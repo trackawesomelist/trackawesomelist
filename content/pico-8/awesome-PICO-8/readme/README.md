@@ -127,6 +127,7 @@ PICO-8 is a fantasy console for making, sharing and playing tiny games and other
 *   [p8-canvas](https://codeberg.org/wellspring-labs/p8-canvas) - A high performance infinite canvas/texture library.
 *   [pico8-physics (⭐56)](https://github.com/jamesedge/pico8-physics) - Pico8 implementation of Box2d with 8 demos.
 *   [SCUMM-8 (⭐362)](https://github.com/Liquidream/scumm-8) - De-make of the SCUMM engine for making point-and-click classic adventures.
+*   [pico8lib (⭐46)](https://github.com/sparr/pico8lib) - Library of useful functions and snippets for PICO-8, designed to be included in carts with minimal token cost.
 
 ### Assets
 

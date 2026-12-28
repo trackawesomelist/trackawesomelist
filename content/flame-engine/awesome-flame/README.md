@@ -8,6 +8,10 @@ An awesome list that curates the best Flame games, projects, libraries, tools, t
 
 ## [Dec 28, 2026](/content/2026/12/28/README.md)
 
+### App Releases / Casual
+
+*   Critter Flick - [Android](https://play.google.com/store/apps/details?id=com.critterflick.game) - A cozy one-thumb flick-and-catch game: bounce a glowing orb off rocks and walls to catch 64 critters across 80 levels, with Gym bosses, a Daily Challenge and Nearby Battle for two phones without internet. Fully offline. By [NotifyHub Apps](https://linktr.ee/critterflick).
+
 ### App Releases / Puzzle Games
 
 *   Tiny Keepers: Arcade Quest - [Android](https://play.google.com/store/apps/details?id=com.tinykeepers.tiny_keepers) - Match tiles to defend a garden gate from slimes and play 16 mini-games in the Arcade Hall. By [Oyuncaklı Şeyler](https://oyuncakliseyler.net/tiny-keepers/)

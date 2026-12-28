@@ -6,13 +6,223 @@
 
 [ Daily / [Weekly](/content/daviddias/awesome-hacking-locations/week/README.md) / [Overview](/content/daviddias/awesome-hacking-locations/readme/README.md) ]
 
+## [Dec 28, 2026](/content/2026/12/28/README.md)
+
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / France 🇫🇷
+
+#### K-Space
+
+> *   Chaostreff weekly on Thursdays @ 18:00
+> *   The only hackerspace with a server room (according to [hackerspaces.org](https://wiki.hackerspaces.org/K-space.ee))
+> *   Various equipment to print, engrave and cut (everything but yourself)
+> *   Bees, honey
+> *   Quiet office, if you don't have time for fun
+
+Webpage: <https://k-space.ee/>
+
+| Wifi    | Power      | Coffee | Food | Shower | Address                                                             | Open Hours |
+| ------- | ---------- | ------ | ---- | ------ | ------------------------------------------------------------------- | ---------- |
+| 10G+10G | 25kW + UPS | ✔      | ✔    | ✔      | [Akadeemia tee 21/1](https://what3words.com/firm.promises.dolphins) | 24/7       |
+
+Food: Vending Machine + Cafés and Diners + Convenience stores
+
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Germany 🇩🇪
+
+#### Anticafé Strasbourg
+
+> Coffee-coworking space near Place Kléber, run as CoworKing Café by Anticafé. Pay €6 per hour, capped at €29 per day, with drinks, snacks, fibre wifi, and sockets at every seat included. No membership required.
+
+Webpage: <https://anticafe.eu/en/strasbourg>
+
+| Wifi | Power | Address                                                                                                                                                                                           | Open Hours                              |
+| ---- | ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------- |
+| ✔    | ✔     | [1 rue de la Division Leclerc, 67000 Strasbourg](https://www.google.com/maps/search/?api=1\&query=Anticaf%C3%A9%20Strasbourg%2C%201%20rue%20de%20la%20Division%20Leclerc%2C%2067000%20Strasbourg) | Mon-Fri 9:00-20:00, Sat-Sun 10:00-20:00 |
+#### ascii
+
+> Café inside the faculty of Computer Science of the Dresden University of Technology;
+> always filled with friendly and helpful people, no matter the topic
+
+Webpage: <http://ascii-dresden.de>
+
+| Wifi           | Power | Address                                                              | Open Hours                         |
+| -------------- | ----- | -------------------------------------------------------------------- | ---------------------------------- |
+| (eduroam only) | ✔     | [Nöthnitzerstr. 46, 01187 Dresden](https://goo.gl/maps/74VwX2opdDG2) | Mon-Thu 9:00-17:00; Fri 9:00-15:00 |
+#### attraktor
+
+> Makerspace with lots of tools. You may need a member to let you in.
+
+Webpage: <https://blog.attraktor.org/>
+
+| Wifi | Power | Address                                                         | Open Hours                                             |
+| ---- | ----- | --------------------------------------------------------------- | ------------------------------------------------------ |
+| ✔    | ✔     | [Eschelsweg 4, 22767 Hamburg](https://goo.gl/maps/hYt8h5hKfgF2) | [Variable](https://blog.attraktor.org/tuerstatus-faq/) |
+#### CCC Hamburg
+
+> Hackerspace of the CCC Hamburg. You may need a member to let you in.
+
+Webpage: <https://www.hamburg.ccc.de/>
+
+| Wifi | Power | Address                                                      | Open Hours                                       |
+| ---- | ----- | ------------------------------------------------------------ | ------------------------------------------------ |
+| ✔    | ✔     | [Zeiseweg 9, 22765 Hamburg](https://goo.gl/maps/kBtfZNjEfjv) | [Variable](https://wiki.hamburg.ccc.de/Calendar) |
+
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Italy 🇮🇹
+
+#### Lost Weekend
+
+> Trendy coffee place + bookstore + vegan food; always filled with students during the weekend
+
+Webpage: <http://lostweekend.de>
+
+| Wifi | Power | Address                                                           | Open Hours                                           |
+| ---- | ----- | ----------------------------------------------------------------- | ---------------------------------------------------- |
+| ✔    | ✔     | [Schellingstr. 3, 80799 Munich](https://goo.gl/maps/XjseoLrhLS92) | Mon-Fri 8:00-20:00; Sat 10:00-20:00; Sun 12:00-18:00 |
+
+> Missing Hacking Locations after the closure of Pink Coffee
+
+> Missing Hacking Locations after the closure of  Whiteboard Cafe
+
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Netherlands 🇳🇱
+
+#### Dwaze Zaken
+
+> Near the Amsterdam Central Station; Good food; Live music every Monday starting at 20:00
+
+Webpage: <http://www.dwazezaken.nl/>
+
+| Wifi | Power | Address                                                                                 | Open Hours                         |
+| ---- | ----- | --------------------------------------------------------------------------------------- | ---------------------------------- |
+| ✔    | ✔     | [Prins Hendrikkade 50, 1012 AC Amsterdam, Netherlands](https://goo.gl/maps/fZ1feyFpyMn) | Mon-Sat 9:00-00:00, Sun 9:00-17:30 |
+
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Norway 🇳🇴
+
+#### Kek
+
+> Near the Delft Central Station; Good food; Hipster place; Has a small store (great for last minute gifts)
+
+Webpage: <http://www.kekdelft.nl/>
+
+| Wifi | Power | Address                                                                  | Open Hours                             |
+| ---- | ----- | ------------------------------------------------------------------------ | -------------------------------------- |
+| ✔    | ✔     | [Voldersgracht 27, Delft, Netherlands](https://goo.gl/maps/PUKMd1YMKPD2) | Mon-Fri 8:30-18:00, Sat-Sun 9:00-18:00 |
+
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Portugal 🇵🇹
+
+#### NATA Lisboa
+
+> Small modern place in the  city "centre". Calm, clean, a good variety of tapas to eat. Speciality natas.
+
+Webpage: <https://natalisboa.com>
+
+| Wifi | Power | Address                                                                         | Open Hours          |
+| ---- | ----- | ------------------------------------------------------------------------------- | ------------------- |
+| ✔    | ✔     | [Praça Marquês de Pombal 3, 3810-076 Aveiro](https://g.page/nata-lisboa-aveiro) | Tue-Sun 09:00-19:00 |
+#### Choupana Caffé
+
+> Spacious brunch café near Saldanha, popular with people working on laptops. Gets busy at lunch, and some visitors report unreliable wifi.
+
+Webpage: <https://choupanacaffe.eatbu.com/>
+
+| Wifi | Power | Address                                                                                                                                                                     | Open Hours       |
+| ---- | ----- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------- |
+| ✔    | ✔     | [Av. da República 25A, 1050-186 Lisboa](https://www.google.com/maps/search/?api=1\&query=Choupana%20Caff%C3%A9%2C%20Av.%20da%20Rep%C3%BAblica%2025A%2C%201050-186%20Lisboa) | Daily 7:00-20:00 |
+#### Padaria Portuguesa - Cais do Sodré
+
+> One of the many Padaria Portuguesa bakeries, delivious sweets and sandwiches.
+
+Webpage: <https://apadariaportuguesa.pt>
+
+| Wifi | Power | Climatization | Address                                                                | Open Hours    |
+| ---- | ----- | ------------- | ---------------------------------------------------------------------- | ------------- |
+| ✔    | ✔     | ❄️            | [Av. 24 de Julho 1G, 1200-425 Lisboa](https://goo.gl/maps/6szBk5Tsaaq) | 7am - 10:45pm |
+
+![](http://beta.speedtest.net/result/6946089256.png)
+
+Wifi pw: `portuguesa`
+#### Biblioteca de São Lázaro
+
+> Lisbon's oldest public library, opened in 1883, with a historic reading room. Free to use. It is small, and visitors mention noise from the kindergarten next door at times.
+
+Webpage: <https://blx.cm-lisboa.pt/horarios-e-contactos/biblioteca-de-sao-lazaro/>
+
+| Wifi | Power | Address                                                                                                                                                                     | Open Hours                                                                                                        |
+| ---- | ----- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- |
+| ✔    | ✔     | [Rua do Saco 1, 1150-283 Lisboa](https://www.google.com/maps/search/?api=1\&query=Biblioteca%20de%20S%C3%A3o%20L%C3%A1zaro%2C%20Rua%20do%20Saco%201%2C%201150-283%20Lisboa) | Mon-Sat 11:00-13:00 and 14:00-19:00. Last Wednesday of the month 14:00-19:00. Closed Sundays and public holidays. |
+#### Biblioteca Palácio Galveias
+
+> Public library in a 17th-century palace at Campo Pequeno, renovated between 2015 and 2017. Free to use, and some reading rooms stay open until midnight.
+
+Webpage: <https://blx.cm-lisboa.pt/horarios-e-contactos/biblioteca-palacio-galveias/>
+
+| Wifi | Power | Address                                                                                                                                                             | Open Hours                                                                                                                                                                                         |
+| ---- | ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| ✔    | ✔     | [Campo Pequeno, 1049-064 Lisboa](https://www.google.com/maps/search/?api=1\&query=Biblioteca%20Pal%C3%A1cio%20Galveias%2C%20Campo%20Pequeno%2C%201049-064%20Lisboa) | Mon-Sat 10:00-24:00. From 20:00 only the José Saramago room and reading rooms 1-3 are open, without staff service. Last Wednesday of the month opens at 15:00. Closed Sundays and public holidays. |
+#### Biblioteca de Arte Gulbenkian
+
+> Art library and archives of the Calouste Gulbenkian Foundation, on the lower floor of the museum building. The reading room is reserved for consulting the library and archive collections.
+
+Webpage: <https://gulbenkian.pt/biblioteca-arte/en/>
+
+| Wifi | Power | Address                                                                                                                                                                      | Open Hours                                                                                  |
+| ---- | ----- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| ✔    | ?     | [Av. de Berna 45A, 1067-001 Lisboa](https://www.google.com/maps/search/?api=1\&query=Biblioteca%20de%20Arte%20Gulbenkian%2C%20Av.%20de%20Berna%2045A%2C%201067-001%20Lisboa) | Mon-Fri 10:00-19:00. 15 July-15 September 10:00-17:30. Closed weekends and public holidays. |
+
+Requires a free user card, which can be issued on site at the reference desk (10:00-17:30). Entry to the reading room also requires a document request and an available seat.
+#### Picoas Plaza
+
+> Small shopping and office complex near Picoas metro, with a central square surrounded by cafés and restaurants.
+
+| Wifi | Power | Address                                                                                                                                                              | Open Hours                           |
+| ---- | ----- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------ |
+| ?    | ?     | [Rua Tomás Ribeiro 65, 1050-227 Lisboa](https://www.google.com/maps/search/?api=1\&query=Picoas%20Plaza%2C%20Rua%20Tom%C3%A1s%20Ribeiro%2065%2C%201050-227%20Lisboa) | Mon-Sat 10:00-20:00. Closed Sundays. |
+#### Embaixada
+
+> Quiet cafe with nice music, empty upstairs, great salad, and cool dances at night.
+
+Webpage: <https://embaixadaporto.com>
+
+| Wifi | Power | Address                                                                         | Open Hours |
+| ---- | ----- | ------------------------------------------------------------------------------- | ---------- |
+| ✔    | ✔     | [Praça de Carlos Alberto 121, Porto, Portugal](https://goo.gl/maps/EkUoagQm5Ym) |            |
+
+![](http://www.speedtest.net/result/5456704202.png)
+
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Spain 🇪🇸
+
+#### Origin. Speciality Coffee
+
+> Coffeshop with a Zen vibe. Quite nice place to work at if you have to focus.
+>
+> ⛔ Phone Calls and Conference Calls are not allowed.
+
+| Wifi | Power | Climatization | Address                                          | Open Hours               |
+| ---- | ----- | ------------- | ------------------------------------------------ | ------------------------ |
+| ✔    | ⛔     | ✔             | Carrer de Manso, 17, L'Eixample, 08015 Barcelona | Tue-Sun 09:00 - 06:00 pm |
+
+![Speedtest result](https://www.speedtest.net/result/18052522866.png)
+
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / United States 🇺🇸
+
+#### Tucson, AZ
+
+> No hacking locations reported after the closure of Shot in the Dark Cafe.
+#### San Jose, CA
+
+> No locations recommended after the closure of the Caffe Frascati.
+#### Santa Monica, CA
+
+> No locations recommended after the closure of the Refinery.
+#### Minneapolis, MN
+
+> No hacking locations recommended after the closure of Peace Coffee
+
 ## [Nov 24, 2025](/content/2025/11/24/README.md)
 
-### France 🇫🇷 / Paris
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / France 🇫🇷
 
 #### Copenhagen Coffee Lab
 
-Copenhagen Coffee Lab is a coffee shop chain that provides a functional environment for remote work. Its locations are equipped with Wi-Fi and power outlets. The interiors feature a minimalist design, and the menu includes coffee roasted in-house, as well as a selection of food. It is a suitable option for individuals seeking a place to work.
+> Copenhagen Coffee Lab is a coffee shop chain that provides a functional environment for remote work. Its locations are equipped with Wi-Fi and power outlets. The interiors feature a minimalist design, and the menu includes coffee roasted in-house, as well as a selection of food. It is a suitable option for individuals seeking a place to work.
 
 Webpage: <https://copenhagencoffeelab.com/cafes/cafes-france/nice>
 
@@ -28,7 +238,7 @@ Webpage: <https://copenhagencoffeelab.com/cafes/cafes-france/nice>
 | ---- | ----- | ---------------------------------------------------------------------------- | --------------------------------------- |
 | ✔    | ✘     | [53 Avenue Trudaine, 75009 Paris](https://maps.app.goo.gl/tSkP9PHT5PUPPGMW9) | Mon-Fri 7:30-18:30, Sat-Sun: 9:00-18:30 |
 
-### Germany 🇩🇪 / Munich
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Germany 🇩🇪
 
 #### Café Rossi
 
@@ -39,7 +249,7 @@ Webpage: <https://copenhagencoffeelab.com/cafes/cafes-france/nice>
 | ---- | ----- | ---------------------------------------------------------------------- | ------------------------------------ |
 | ✔    | ✔     | [Krautgasse 26, 07743 Jena](https://maps.app.goo.gl/QaMgf3d5WXtuJRvPA) | Mon-Fri 07:30–19:00; Sat 10:00–17:00 |
 
-### Norway 🇳🇴 / Ålesund
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Norway 🇳🇴
 
 #### Kokko
 
@@ -51,23 +261,9 @@ Webpage: <https://kokkostore.no/>
 | ---- | ----- | -------------------------------------------------------- | --------------------------------------------------------- |
 | ✔    | ✔     | [Østervåg 43](https://maps.app.goo.gl/4zyiRWxnrjWX4cH3A) | Mon-Thu 10:00-19:00, Fri-Sat 10:00-01:00, Sun 11:00-18:00 |
 
-No Hacking locations reported after the closure of Lugar 34
+> No Hacking locations reported after the closure of Lugar 34
 
-### Spain 🇪🇸 / Barcelona
-
-#### Origin. Speciality Coffee
-
-> Coffeshop with a Zen vibe. Quite nice place to work at if you have to focus.
->
-> ⛔ Phone Calls and Conference Calls are not allowed.
-
-| Wifi | Power | Climatization | Address                                                                                                                           | Open Hours               |
-| ---- | ----- | ------------- | --------------------------------------------------------------------------------------------------------------------------------- | ------------------------ |
-| ✔    | ⛔     | ✔             | [Carrer de Manso, 17, L'Eixample, 08015 Barcelona](https://github.com/daviddias/awesome-hacking-locations/blob/master/README.md/) | Tue-Sun 09:00 - 06:00 pm |
-
-![Speedtest result](https://www.speedtest.net/result/18052522866.png)
-
-### Spain 🇪🇸 / Oviedo
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Spain 🇪🇸
 
 #### Santander Work Café - Banco Santander
 
@@ -79,9 +275,11 @@ Webpage: <https://www.workcafe.es/en/home/oficinas-work-cafe/120-8920--PAIS-VASC
 | ---- | ----- | ------------- | ------------------------------------------------------------------------------------------------------ | ------------------------------------- |
 | ✔    | ✔     | ✔             | [Federico Moyúa Plaza, 8, Abando, 48009 Bilbao, Bizkaia, Spain](https://goo.gl/maps/2vtSB2ojg1rP9mY28) | Mo-Fr 8:30am - 7pm (2:30pm in August) |
 
-### United States 🇺🇸 / California <a id="california"></a>
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / United States 🇺🇸
 
-#### Hudson Bay Cafe
+#### Oakland, CA
+
+##### Hudson Bay Cafe
 
 > Very sunny, cozy spot with tasty coffee and food. Right on the street corner
 > for optimal people-watching.
@@ -92,11 +290,11 @@ Webpage: <https://www.workcafe.es/en/home/oficinas-work-cafe/120-8920--PAIS-VASC
 
 ## [Jun 26, 2023](/content/2023/06/26/README.md)
 
-### France 🇫🇷 / Nice
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / France 🇫🇷
 
 #### Café Citoyen
 
-Community-owned (see their website for details of their organisation) and encouraging of event hosting and other activities. Café with great food and many speciality beers.
+> Community-owned (see their website for details of their organisation) and encouraging of event hosting and other activities. Café with great food and many speciality beers.
 
 Webpage: <https://cafecitoyen.org/>
 
@@ -104,7 +302,7 @@ Webpage: <https://cafecitoyen.org/>
 | ---- | ----- | ------------- | --------------------------------------------------------------------------------------- | --------------------------------------------------------------------------- |
 | ✔    | ?     | ?             | [7 Pl. du Vieux Marché aux Chevaux, 59000 Lille](https://goo.gl/maps/DC4ge4iJMVLaS7vt7) | Mon-Tues 11:02 AM-10:01 PM, Wed-Fri 11:00 AM-11:58PM, Sat 14:00 PM-11:58 PM |
 
-### Spain 🇪🇸 / Barcelona
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Spain 🇪🇸
 
 #### Morrow Coffee
 
@@ -127,7 +325,7 @@ Webpage: <https://www.instagram.com/osskaffe.es/>
 
 ## [Aug 09, 2022](/content/2022/08/09/README.md)
 
-### Portugal 🇵🇹 / Porto
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Portugal 🇵🇹
 
 #### Armazem do caffe - Leca da Palmeira
 
@@ -141,7 +339,7 @@ Webpage: <https://www.instagram.com/osskaffe.es/>
 
 ## [Jun 29, 2021](/content/2021/06/29/README.md)
 
-### Spain 🇪🇸 / Bilbao
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Spain 🇪🇸
 
 #### 52 Moments
 
@@ -155,7 +353,7 @@ Webpage: <https://www.instagram.com/osskaffe.es/>
 
 ## [Jun 04, 2021](/content/2021/06/04/README.md)
 
-### Portugal 🇵🇹 / Lisbon
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Portugal 🇵🇹
 
 #### Espaço Guimarães
 
@@ -169,7 +367,7 @@ Webpage: <https://espaco-guimaraes.klepierre.pt>
 
 ## [Oct 27, 2020](/content/2020/10/27/README.md)
 
-### Denmark 🇩🇰 / Copenhagen
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Denmark 🇩🇰
 
 #### The Black Diamond
 
@@ -183,59 +381,15 @@ Webpage: <http://www5.kb.dk/en/dia/>
 
 ## [Sep 25, 2020](/content/2020/09/25/README.md)
 
-### Austria 🇦🇹 / Vienna
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Austria 🇦🇹
 
-> List of Awesome Hacking Locations, organised by Country and City, listing if it features power and wifi. Inspired by the [awesome lists (⭐417k)](https://github.com/sindresorhus/awesome) thing.
+> List of Awesome Hacking Locations, organised by Country and City, listing if it features power and wifi. Inspired by the [awesome lists (⭐554k)](https://github.com/sindresorhus/awesome) thing.
 
-This is a community curated list, please submit your PR with the spots you know and love for hacking!
-
-Q: What makes a hacking spot awesome?
-
-> A place where you would go and take your friends to go hacking with, power and wifi are a plus, having coffee and snacks is a bonus. We are excluding for now places that require a subscription or membership of somekind (unless that membership can be done at the of the visit moment and it doesn't require a long term commitment).
-
-Check [CONTRIBUTING.MD](https://github.com/daviddias/awesome-hacking-locations/blob/master/README.md/./CONTRIBUTING.MD) and start contributing.
-
-Hackerspaces are great places to hack, and in fact, they are so great that they have their own list curated for many years now. If you are looking for a hackerspace, please consult:
-
-*   <https://wiki.hackerspaces.org/List_of_Hacker_Spaces>
-
-CoWorking offices are awesome, but typically require a long-term commitment. If you are looking for something more stable for a long-term stay, look at <https://www.coworker.com/map>
-
-## [Mar 17, 2020](/content/2020/03/17/README.md)
-
-### France 🇫🇷 / Lille
-
-#### [K-Space](https://k-space.ee/)
-
-*   Chaostreff weekly on Thursdays @ 18:00
-*   The only hackerspace with a server room (according to [hackerspaces.org](https://wiki.hackerspaces.org/K-space.ee))
-*   Various equipment to print, engrave and cut (everything but yourself)
-*   Bees, honey
-*   Quiet office, if you don't have time for fun
-
-| Net     | Power      | Coffee | Food | Shower | Address                                                             | Open Hours |
-| ------- | ---------- | ------ | ---- | ------ | ------------------------------------------------------------------- | ---------- |
-| 10G+10G | 25kW + UPS | ✔      | ✔    | ✔      | [Akadeemia tee 21/1](https://what3words.com/firm.promises.dolphins) | 24/7       |
-
-Food: Vending Machine + Cafés and Diners + Convenience stores
-
-## [Mar 09, 2020](/content/2020/03/09/README.md)
-
-### Portugal 🇵🇹 / Braga
-
-#### NATA Lisboa
-
-> Small modern place in the  city "centre". Calm, clean, a good variety of tapas to eat. Speciality natas.
-
-Webpage: [natalisboa.com](https://natalisboa.com)
-
-| Wifi | Power | Address                                                                         | Open Hours          |
-| ---- | ----- | ------------------------------------------------------------------------------- | ------------------- |
-| ✔    | ✔     | [Praça Marquês de Pombal 3, 3810-076 Aveiro](https://g.page/nata-lisboa-aveiro) | Tue-Sun 09:00-19:00 |
+Browse and search every spot on the [website](https://hackplaces.com/).
 
 ## [Jul 15, 2019](/content/2019/07/15/README.md)
 
-### Singapore 🇸🇬 / one north
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Singapore 🇸🇬
 
 #### Café Candelabro
 
@@ -247,40 +401,31 @@ Webpage: <https://www.cafecandelabro.com/>
 | ---- | ----- | ---------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
 | ✔    | ✔     | [Rua da Conceição 2, Porto, Portugal](https://goo.gl/maps/fDQuuCgAZPZSgdgt7) | Sat 4:00pm - 2:00am, Sunday 4:00pm - 12:00am, Monday 1:00pm - 2:00am, Tuesday - Friday 10:30am - 2:00am |
 
-No hacking locations reported after the closure of Casinha Boutique Café and Pastelaria Jardim
+> No hacking locations reported after the closure of Casinha Boutique Café and Pastelaria Jardim
 
-No hacking locations after the closure of Bread & Hearth and Just Coffee
-
-## [Jun 17, 2019](/content/2019/06/17/README.md)
-
-### United States 🇺🇸 / Seattle, WA <a id="seattle-wa"></a>
-
-#### Zeitgeist
-
-> Nice coffee shop, great espresso, moderately busy.
-
-Webpage: <http://zeitgeistcoffee.com/>
-
-| Wifi | Power | Coffee | Address                                                                 | Open Hours                                         |
-| ---- | ----- | ------ | ----------------------------------------------------------------------- | -------------------------------------------------- |
-| open | ✔     | ✔      | [171 S Jackson St, Seattle, WA 98104](https://goo.gl/maps/SBzQwwPcdQ62) | Mon-Fri 6:00-19:00, Sat 7:00-19:00, Sun 8:00-20:00 |
+> No hacking locations after the closure of Bread & Hearth and Just Coffee
 
 ## [Jan 29, 2019](/content/2019/01/29/README.md)
 
-### United States 🇺🇸 / California <a id="california"></a>
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / United States 🇺🇸
 
-#### Backyard Brew
+#### Palo Alto, CA
+
+##### Backyard Brew
 
 > Outdoor caffee in backyard with tents to shelter you from sun/rain. Open all-year round.
 > temporarily closed
-> Webpage: <https://aoccoffee.com/>
+
+Webpage: <https://aoccoffee.com/>
 
 | Wifi | Power | Coffee | Address                                                                     | Open Hours                         |
 | ---- | ----- | ------ | --------------------------------------------------------------------------- | ---------------------------------- |
 | ✔    | ✔     | great  | [444 California Ave, Palo Alto, CA 94301](https://goo.gl/maps/8hugtvc2vUM2) | Mon-Sat 8:00-17:00, Sun 8:00-15:00 |
 
 ![](https://www.speedtest.net/result/7995445392.png)
-#### Sightglass Coffee
+#### San Francisco, CA
+
+##### Sightglass Coffee
 
 > Even though no-wifi and no power plugs, still worth visiting because it is very vibrant space, with cool vibe.
 
@@ -290,9 +435,7 @@ Webpage: <https://sightglasscoffee.com/>
 | ---- | ----- | ----------------------------------------------------------------------- | ------------------ |
 | Nope | Nope  | [270 7th St, San Francisco, CA 94103](https://goo.gl/maps/Lr63kJgk43M2) | Mon-Sun 7:00-19:00 |
 
-### United States 🇺🇸 / Illinois
-
-#### Black Hammer Brewing
+##### Black Hammer Brewing
 
 > If you are "over-coffeed" you can try this great brewery with lot of craft beers on tap. Very work-friendly (USB ports, staff will even loan out cables for charging). In the evening it gets quite busy.
 
@@ -302,13 +445,9 @@ Webpage: <https://blackhammerbrewing.com>
 | ---- | ----- | -------------------------------------------------------------------------- | ------------------- |
 | ✔    | ✔     | [544 Bryant St, San Francisco, CA 94107](https://goo.gl/maps/8VoTSniJ5FC2) | Mon-Sun 12:00-23:00 |
 
-No locations recommended after the closure of the Caffe Frascati.
-
-No locations recommended after the closure of the Refinery.
-
 ## [Jan 02, 2019](/content/2019/01/02/README.md)
 
-### Bulgaria 🇧🇬 / Sofia
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Bulgaria 🇧🇬
 
 #### Hackerspace Brussels (HSBXL)
 
@@ -320,7 +459,9 @@ Webpage: <https://hsbxl.be/>
 | ---- | ----- | --------------------------------------------------------------------- | --------------- |
 | ✔    | ✔     | [Rue des Goujons 152, 1070 Brussels](https://goo.gl/maps/7UqJcxPrsar) | Tue 19:00-00:00 |
 
-### Portugal 🇵🇹 / Braga
+> No spots now. Grama closed
+
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Portugal 🇵🇹
 
 #### Nórdico Coffee Shop & Brunch
 
@@ -337,7 +478,7 @@ Webpage: <https://www.facebook.com/Nordicocoffeeshop/>
 
 ## [Oct 30, 2018](/content/2018/10/30/README.md)
 
-### Portugal 🇵🇹 / Lisbon
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Portugal 🇵🇹
 
 #### Amélia
 
@@ -355,9 +496,11 @@ Wifi pw: `ilovenicolau`
 
 ## [Sep 27, 2018](/content/2018/09/27/README.md)
 
-### United States 🇺🇸 / Washington <a id="washington"></a>
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / United States 🇺🇸
 
-#### Ironclad Coffee
+#### Richmond, VA
+
+##### Ironclad Coffee
 
 > Lots of small and large tables, free fast wifi, plenty of power, and some of the best coffee in Richmond.
 
@@ -369,7 +512,7 @@ Webpage: <https://ironcladcoffee.com/>
 
 ## [Sep 26, 2018](/content/2018/09/26/README.md)
 
-### Poland 🇵🇱 / Krakow
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Poland 🇵🇱
 
 #### Café Tektura
 
@@ -383,9 +526,11 @@ Webpage: <https://www.facebook.com/TEKTURAcafe/>
 
 ## [Jul 11, 2018](/content/2018/07/11/README.md)
 
-### United States 🇺🇸 / Texas
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / United States 🇺🇸
 
-#### Yoghut
+#### Columbia, South Carolina
+
+##### Yoghut
 
 > Great coffee, acai bowls and bubble tea. Never crowded or noisy either so its good if you enjoy peace and quiet for hacking.
 
@@ -397,7 +542,7 @@ Webpage: <https://yoghut.com/>
 
 ## [Jun 18, 2018](/content/2018/06/18/README.md)
 
-### Portugal 🇵🇹 / Aveiro
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Portugal 🇵🇹
 
 #### Spółdzielnia Ogniwo
 
@@ -409,13 +554,15 @@ Webpage: <http://ogniwo.org/>
 | ---- | ----- | --------------------------------------------------------------------------- | ------------------- |
 | ✔    | ✔     | [Paulińska 28, first floor, 31-065 Kraków](https://goo.gl/maps/Xhwzcabr9Wp) | Mon-Sun 16:00-22:00 |
 
-No hacking locations reported after the closure of Kafo.
+> No hacking locations reported after the closure of Kafo.
 
 ## [Jun 14, 2018](/content/2018/06/14/README.md)
 
-### United States 🇺🇸 / California <a id="california"></a>
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / United States 🇺🇸
 
-#### Vinaka Cafe
+#### San Diego, CA
+
+##### Vinaka Cafe
 
 > Very Californian and laid back. Common spot for locals with wonderful food
 > and ice cream.
@@ -426,7 +573,7 @@ No hacking locations reported after the closure of Kafo.
 
 ## [May 14, 2018](/content/2018/05/14/README.md)
 
-### Spain 🇪🇸 / Barcelona
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Spain 🇪🇸
 
 #### Federal Café
 
@@ -438,7 +585,7 @@ Webpage: <http://federalcafe.es/barcelona-gotic/>
 | ---- | ----- | --------------------------------------------------------- | ---------- |
 | ✔    | ✔     | [Passatge de la Pau, 11](https://goo.gl/maps/o8dbgysDLbw) |            |
 
-### Sweden 🇸🇪 / Stockholm
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Sweden 🇸🇪
 
 #### Café Fåtöljen
 
@@ -450,9 +597,6 @@ Webpage: <http://cafefatoljen.com>
 | Wifi | Power | Address                               | Open Hours |
 | ---- | ----- | ------------------------------------- | ---------- |
 | ✔    | ✔     | Götgatan 14, 118 46 Stockholm, Sweden | 9–23       |
-
-### Sweden 🇸🇪 / Uppsala
-
 #### Café Pascal
 
 > The shared wifi at the time was 200mbit down, 40mbit up. Excellent food, excellent coffee. Not a good long term working spot, but great to upload an iOS app while eating and drinking brilliant food.
@@ -465,7 +609,7 @@ Webpage: <https://cafepascal.se>
 
 ## [Apr 21, 2018](/content/2018/04/21/README.md)
 
-### Poland 🇵🇱 / Krakow
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Poland 🇵🇱
 
 #### Café Lisboa
 
@@ -488,7 +632,7 @@ Webpage: <http://www.coffeecorner.pl/>
 
 ## [Apr 17, 2018](/content/2018/04/17/README.md)
 
-### United Kingdom 🇬🇧 / England
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / United Kingdom 🇬🇧
 
 #### Boreal Coffee Shop - Talacker
 
@@ -502,16 +646,18 @@ Webpage: <http://www.borealcoffee.ch/>
 
 ![](http://www.speedtest.net/result/7234244439.png)
 
-No hacking location reported after the closure of Istanbul HS.
+> No hacking location reported after the closure of Istanbul HS.
 
-No hacking location reported after the closure of Denizli HS.
-The previous link has been taken over.
+> No hacking location reported after the closure of Denizli HS.
+> The previous link has been taken over.
 
 ## [Apr 02, 2018](/content/2018/04/02/README.md)
 
-### United States 🇺🇸 / Massachusetts <a id="massachusetts"></a>
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / United States 🇺🇸
 
-#### The Bun Shop
+#### Baltimore, MD
+
+##### The Bun Shop
 
 > Loftlike, late-night cafe for filled buns like piroshki & empanadas, plus Vietnamese coffee. BYOB.
 
@@ -521,7 +667,7 @@ The previous link has been taken over.
 
 ## [Apr 01, 2018](/content/2018/04/01/README.md)
 
-### Poland 🇵🇱 / Krakow
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Poland 🇵🇱
 
 #### Blossom
 
@@ -535,9 +681,11 @@ Webpage: <https://www.facebook.com/BlossomCoffeeAndFood/>
 
 ## [Feb 07, 2018](/content/2018/02/07/README.md)
 
-### United States 🇺🇸 / California <a id="california"></a>
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / United States 🇺🇸
 
-#### Edinburgh Hacklab
+#### Edinburgh
+
+##### Edinburgh Hacklab
 
 > Edinburgh Hacklab is part of the worldwide movement of Hackerspaces - shared spaces for people who mess around with technology for fun.
 
@@ -547,55 +695,9 @@ Webpage: <https://edinburghhacklab.com/>
 | ---- | ----- | ------------------------------------------------------------------- | ------------------------ |
 | ✔    | ✔     | [1 Summerhall, Edinburgh, EH9 1PL](https://goo.gl/maps/JNmhHj7JoVn) | Open night every tuesday |
 
-No hacking locations reported after the closure of Shot in the Dark Cafe.
-
-## [Jan 08, 2018](/content/2018/01/08/README.md)
-
-### Portugal 🇵🇹 / Lisbon
-
-#### Padaria Portuguesa - Cais do Sodré
-
-> One of the many Padaria Portuguesa bakeries, delivious sweets and sandwiches.
-
-Webpage: apadariaportuguesa.pt
-
-| Wifi | Power | Climatization | Address                                                                | Open Hours    |
-| ---- | ----- | ------------- | ---------------------------------------------------------------------- | ------------- |
-| ✔    | ✔     | ❄️            | [Av. 24 de Julho 1G, 1200-425 Lisboa](https://goo.gl/maps/6szBk5Tsaaq) | 7am - 10:45pm |
-
-![](http://beta.speedtest.net/result/6946089256.png)
-
-Wifi pw: `portuguesa`
-
-## [Jan 02, 2018](/content/2018/01/02/README.md)
-
-### Germany 🇩🇪 / Hamburg
-
-#### attraktor
-
-> Makerspace with lots of tools. You may need a member to let you in.
-
-Webpage: [blog.attraktor.org](https://blog.attraktor.org/)
-
-| Wifi | Power | Address                                                         | Open Hours                                             |
-| ---- | ----- | --------------------------------------------------------------- | ------------------------------------------------------ |
-| ✔    | ✔     | [Eschelsweg 4, 22767 Hamburg](https://goo.gl/maps/hYt8h5hKfgF2) | [Variable](https://blog.attraktor.org/tuerstatus-faq/) |
-
-### Germany 🇩🇪 / Jena
-
-#### CCC Hamburg
-
-> Hackerspace of the CCC Hamburg. You may need a member to let you in.
-
-Webpage: [hamburg.ccc.de](https://www.hamburg.ccc.de/)
-
-| Wifi | Power | Address                                                      | Open Hours                                       |
-| ---- | ----- | ------------------------------------------------------------ | ------------------------------------------------ |
-| ✔    | ✔     | [Zeiseweg 9, 22765 Hamburg](https://goo.gl/maps/kBtfZNjEfjv) | [Variable](https://wiki.hamburg.ccc.de/Calendar) |
-
 ## [Nov 21, 2017](/content/2017/11/21/README.md)
 
-### Spain 🇪🇸 / Barcelona
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Spain 🇪🇸
 
 #### Jimmy Monkey
 
@@ -607,15 +709,17 @@ Webpage: <http://www.jimmymonkey.com/>
 | ---- | ----- | ------------------------------------------------------------------------------------------------------ | ------------------- |
 | ✔    | ✔     | [9 one-north gateway, #01-51 one-north residences, Singapore 138643](https://goo.gl/maps/oJ85HFm9QKQ2) | Daily 7:00AM–6.00PM |
 
-See [https://github.com/otobrglez/awesome-workplaces-slovenia (⭐111)](https://github.com/otobrglez/awesome-workplaces-slovenia)
+> See [https://github.com/otobrglez/awesome-workplaces-slovenia (⭐111)](https://github.com/otobrglez/awesome-workplaces-slovenia)
 
-No hacking locations reported after the closure of Hollys Coffee
+> No hacking locations reported after the closure of Hollys Coffee
 
 ## [Nov 15, 2017](/content/2017/11/15/README.md)
 
-### United States 🇺🇸 / New York <a id="new-york"></a>
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / United States 🇺🇸
 
-#### Houndstooth Coffee
+#### Austin, TX
+
+##### Houndstooth Coffee
 
 > Unassuming place with pretty outstanding coffee and the space to get things done.  Plus it's in the Frost Bank Building, the most [evil looking building in Austin](https://www.reddit.com/r/evilbuildings/comments/4cdwap/frost_bank_looks_like_a_giant_evil_owl_staring/)!
 
@@ -625,23 +729,13 @@ Webpage: <https://www.houndstoothcoffee.com/>
 | ---- | ----- | ------------- | ------------------------------------------------------------------------------ | --------------------------------------------------- |
 | ✔    | ✔     | ❄️/♨️         | [401 CONGRESS AVE STE 100C AUSTIN, TX 78701](https://goo.gl/maps/irEZayEujm32) | MON – FRI: 6:30 AM – 7 PM SAT & SUN: 8:00 AM – 5 PM |
 
-## [Nov 06, 2017](/content/2017/11/06/README.md)
-
-### Portugal 🇵🇹 / Lisbon
-
-#### Choupana Café
-
-Webpage: <http://4sq.com/XuO7me>
-
-| Wifi | Power | Address                                                                   | Open Hours           |
-| ---- | ----- | ------------------------------------------------------------------------- | -------------------- |
-| ✔    | ?     | [Avenida da República, 25 A – Saldanha](https://goo.gl/maps/WLA3JDrVkY12) | Sun-Sat 7:00 - 20:00 |
-
 ## [Nov 01, 2017](/content/2017/11/01/README.md)
 
-### United States 🇺🇸 / Virginia <a id="virginia"></a>
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / United States 🇺🇸
 
-#### Ground Support Cafe
+#### New York, NY
+
+##### Ground Support Cafe
 
 > Great spot in Soho for getting things done and feeling like you belong with the cool soho crowd
 
@@ -653,7 +747,7 @@ Webpage: <http://www.groundsupportcafe.com/>
 
 ## [Oct 11, 2017](/content/2017/10/11/README.md)
 
-### Portugal 🇵🇹 / Lisbon
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Portugal 🇵🇹
 
 #### Confeitaria Lisboa
 
@@ -665,27 +759,9 @@ Webpage: <http://4sq.com/1JRQG4q>
 | ---- | ----- | ------------- | -------------------------------------------- | ------------------ |
 | ✔    | ✔     | ❄️/♨️         | [Av. Joao XXI Lisboa](https://goo.gl/AadA8A) | Mon-Sat 7:30AM:8PM |
 
-### United States 🇺🇸 / Massachusetts <a id="massachusetts"></a>
-
-#### Diesel Cafe
-
-> Same good food as Bloc 11 and Forge, larger, more industrial, busy but always a space, standing desks at back, lots of resident coders. Acid coffee.
-
-Webpage: <http://www.diesel-cafe.com/>
-
-| Wifi   | Power | Coffee | Address                                                             | Open Hours                               |
-| ------ | ----- | ------ | ------------------------------------------------------------------- | ---------------------------------------- |
-| paying | ✔     | ✔      | [257 Elm St, Somerville, MA 02144](https://goo.gl/maps/a8i57bKwvDz) | Mon-Fri 06:00-23:00, Sat-Sun 07:00-23:00 |
-
-Notes:
-
-*   Contact [@richlitt](https://twitter.com/richlitt) for wifi password if needed.
-*   You get 45m of free wifi per day. More if you know what you're doing ;) (but $14/mo for wifi is worth it if you hack there often)
-*   Using IPFS will get you kicked off their network in \~2hr (FYI).
-
 ## [Sep 16, 2017](/content/2017/09/16/README.md)
 
-### Portugal 🇵🇹 / Porto
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Portugal 🇵🇹
 
 #### Tartine
 
@@ -699,7 +775,7 @@ Webpage: <http://tartine.pt/>
 
 ## [Sep 04, 2017](/content/2017/09/04/README.md)
 
-### Netherlands 🇳🇱 / Amsterdam
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Netherlands 🇳🇱
 
 #### Knygynas DRAUGYSTĖ
 
@@ -711,7 +787,7 @@ Webpage: <https://vaga.lt/knygynas/draugyste-knygynas-gedimino-pr-2-vilnius>
 | ---- | ----- | ----------------------------------------------------------------------------- | ---------- |
 | ✔    | ✔     | [Gedimino pr. 2-4, Vilnius 01103, Lithuania](https://goo.gl/maps/cyxVp2RshEy) | 9–21       |
 
-### Switzerland 🇨🇭 / Zurich
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Switzerland 🇨🇭
 
 #### Cafe Linné
 
@@ -725,7 +801,7 @@ Webpage: <https://www.facebook.com/cafelinne/>
 
 ## [Aug 12, 2017](/content/2017/08/12/README.md)
 
-### Sweden 🇸🇪 / Stockholm
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Sweden 🇸🇪
 
 #### 26Grados
 
@@ -743,13 +819,13 @@ Webpage: <http://www.26grados.com/>
 
 ## [Aug 11, 2017](/content/2017/08/11/README.md)
 
-### Germany 🇩🇪 / Berlin
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Germany 🇩🇪
 
 #### c-base
 
 > A weird old hackspace that masquerades as an alien ship, or vice versa. Good for hacking in dark corners with lots of Club Mate. Non-smoker not friendly. You may need a member to let you in, or to stay for a longer period of time.
 
-Webpage: <https://www.c-base.org/>
+Webpage: <https://www.c-base.org/>\
 Wikipedia: <https://en.wikipedia.org/wiki/C-base>
 
 | Wifi | Power | Address                                                                  | Open Hours |
@@ -758,7 +834,7 @@ Wikipedia: <https://en.wikipedia.org/wiki/C-base>
 
 ## [Jun 14, 2017](/content/2017/06/14/README.md)
 
-### Portugal 🇵🇹 / Lisbon
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Portugal 🇵🇹
 
 #### Fábrica Coffee Roasters
 
@@ -772,7 +848,7 @@ Webpage: <http://4sq.com/1dQaY6h>
 
 ## [Jun 08, 2017](/content/2017/06/08/README.md)
 
-### Poland 🇵🇱 / Krakow
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Poland 🇵🇱
 
 #### Racoon coffee and More
 
@@ -784,9 +860,11 @@ Webpage: <https://www.facebook.com/Racoon-Coffee-More-as-303455009847582/>
 
 ## [Apr 01, 2017](/content/2017/04/01/README.md)
 
-### United States 🇺🇸 / California <a id="california"></a>
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / United States 🇺🇸
 
-#### The Cow's End Cafe
+#### Los Angeles, CA
+
+##### The Cow's End Cafe
 
 > Casually cow-themed cafe and deli, with lots of 1st and 2nd floor seating,
 > literally a block from the Pacific Ocean.
@@ -797,7 +875,7 @@ Webpage: <https://www.facebook.com/Racoon-Coffee-More-as-303455009847582/>
 
 ## [Mar 23, 2017](/content/2017/03/23/README.md)
 
-### Portugal 🇵🇹 / Lisbon
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Portugal 🇵🇹
 
 #### Copenhagen Coffee Lab, Lisboa
 
@@ -813,7 +891,7 @@ Webpage: <http://copenhagencoffeelab.com/cafe-at-rua-nova-da-piedade/>
 
 ## [Mar 22, 2017](/content/2017/03/22/README.md)
 
-### Portugal 🇵🇹 / Lisbon
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Portugal 🇵🇹
 
 #### Ler Devagar
 
@@ -829,7 +907,7 @@ Webpage: <http://www.lerdevagar.com/>
 
 ## [Mar 01, 2017](/content/2017/03/01/README.md)
 
-### Belgium 🇧🇪 / Brussels
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Belgium 🇧🇪
 
 #### MetaLab
 
@@ -844,7 +922,7 @@ Webpage: <https://metalab.at>
 
 ## [Feb 16, 2017](/content/2017/02/16/README.md)
 
-### Portugal 🇵🇹 / Guimarães
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Portugal 🇵🇹
 
 #### Centro Comercial Nova Arcada
 
@@ -858,7 +936,7 @@ Webpage: <http://www.novaarcada.pt/>
 
 ## [Feb 01, 2017](/content/2017/02/01/README.md)
 
-### Japan 🇯🇵 / Tokyo
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Japan 🇯🇵
 
 #### Fuglen
 
@@ -872,7 +950,7 @@ Webpage: <http://www.fuglen.com/japanese/>
 
 ## [Nov 26, 2016](/content/2016/11/26/README.md)
 
-### Denmark 🇩🇰 / Copenhagen
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Denmark 🇩🇰
 
 #### Café Replika
 
@@ -884,7 +962,7 @@ Webpage: <http://cafereplika.com>
 | ---- | ----- | -------------------------------------------------------------------------- | -------------------------------------- |
 | ✔    | ✔     | [252 Rue Rachel E, Montréal, QC H2W 1E5](https://goo.gl/maps/SJfZronENoT2) | Mon-Fri 8:00-18:00, Sat-Sun 9:00-18:00 |
 
-### Germany 🇩🇪 / Dresden
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Germany 🇩🇪
 
 #### St. Oberholz
 
@@ -898,13 +976,13 @@ Webpage: <http://sanktoberholz.de/en/coffee/>
 
 ## [Nov 10, 2016](/content/2016/11/10/README.md)
 
-### Lithuania 🇱🇹 / Vilnius
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Lithuania 🇱🇹
 
 #### Open Source Cafe
 
 > Small hack-cafe with good people and vibes
-
-***NOTE:*** Potentially closed. Needs confirmation.
+>
+> ***NOTE:*** Potentially closed. Needs confirmation.
 
 Webpage: <http://www.osscafe.net/ja/>
 
@@ -912,13 +990,13 @@ Webpage: <http://www.osscafe.net/ja/>
 | ---- | ----- | --------------------------------------------------------------------------------------- | ----------------------------------- |
 | ✔    | ✔     | [〒155-0033 Tokyo, Setagaya, Daita, 6 Chome−11−14, G1](https://goo.gl/maps/ek2VPvXcVjA2) | Daily: 10:00-20:00. Closed Fridays. |
 
-Missing hacking locations after the closure of Mos coffee
+> Missing hacking locations after the closure of Mos coffee
 
 > There are plenty of "Caffeine" branded cafes around that have pretty good wifi and service. English speakers are hit and miss, be prepared for a lot of random pointing and confusion. If you're paying with a credit card, expect people freaking out about what to do with a receipt that requires signing (no POS systems here support PINs).
 
 ## [Nov 07, 2016](/content/2016/11/07/README.md)
 
-### Japan 🇯🇵 / Tokyo
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Japan 🇯🇵
 
 #### Trunk Coffee
 
@@ -926,22 +1004,19 @@ Missing hacking locations after the closure of Mos coffee
 
 Webpage: <http://www.trunkcoffee.com>
 
-| Wifi                         | Power | Address                                                                                      | Open Hours                  |
-| ---------------------------- | ----- | -------------------------------------------------------------------------------------------- | --------------------------- |
-| ✔                            | ✔     | [2 Chome-28 Izumi, Higashi Ward, Nagoya, Aichi Prefecture](https://goo.gl/maps/HbL87xYSzsA2) | 月～木／9:30-21:00　金／9:30-22:00 |
-| 　土／9:00-22:00　日・祝／9:00-19:00 |       |                                                                                              |                             |
+| Wifi | Power | Address                                                                                      | Open Hours                                              |
+| ---- | ----- | -------------------------------------------------------------------------------------------- | ------------------------------------------------------- |
+| ✔    | ✔     | [2 Chome-28 Izumi, Higashi Ward, Nagoya, Aichi Prefecture](https://goo.gl/maps/HbL87xYSzsA2) | 月～木／9:30-21:00　金／9:30-22:00　土／9:00-22:00　日・祝／9:00-19:00 |
 
 ![](http://www.speedtest.net/result/5777729518.png)
 
 ## [Oct 01, 2016](/content/2016/10/01/README.md)
 
-### Portugal 🇵🇹 / Braga
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Portugal 🇵🇹
 
 #### Café São Martinho
 
 > Small, unknown café near the city stadium. Has a pool table, small indoor garden, a small terrace, smoker and non-smoker areas. Not the regular hacker café, but an actual place for hackers that want some quiet place to be during the day, away from the commotion of the city center.
-
-Webpage: N/A
 
 | Wifi | Power | Address                                                                        | Open Hours                                                 |
 | ---- | ----- | ------------------------------------------------------------------------------ | ---------------------------------------------------------- |
@@ -949,51 +1024,9 @@ Webpage: N/A
 
 ![](http://www.speedtest.net/result/5678886940.png)
 
-## [Sep 18, 2016](/content/2016/09/18/README.md)
-
-### Italy 🇮🇹 / Rome
-
-#### Lost Weekend
-
-> Trendy coffee place + bookstore + vegan food; always filled with students during the weekend
-
-Webpage: [lostweekend.de](http://lostweekend.de)
-
-| Wifi | Power | Address                                                           | Open Hours                                           |
-| ---- | ----- | ----------------------------------------------------------------- | ---------------------------------------------------- |
-| ✔    | ✔     | [Schellingstr. 3, 80799 Munich](https://goo.gl/maps/XjseoLrhLS92) | Mon-Fri 8:00-20:00; Sat 10:00-20:00; Sun 12:00-18:00 |
-
-Missing Hacking Locations after the closure of Pink Coffee
-
-Missing Hacking Locations after the closure of  Whiteboard Cafe
-
-### Netherlands 🇳🇱 / Amsterdam
-
-#### Dwaze Zaken
-
-> Near the Amsterdam Central Station; Good food; Live music every Monday starting at 20:00
-
-Webpage: [dwazezaken.nl](http://www.dwazezaken.nl/)
-
-| Wifi | Power | Address                                                                                 | Open Hours                         |
-| ---- | ----- | --------------------------------------------------------------------------------------- | ---------------------------------- |
-| ✔    | ✔     | [Prins Hendrikkade 50, 1012 AC Amsterdam, Netherlands](https://goo.gl/maps/fZ1feyFpyMn) | Mon-Sat 9:00-00:00, Sun 9:00-17:30 |
-
-### Norway 🇳🇴 / Stavanger
-
-#### Kek
-
-> Near the Delft Central Station; Good food; Hipster place; Has a small store (great for last minute gifts)
-
-Webpage: [kekdelft.nl](http://www.kekdelft.nl/)
-
-| Wifi | Power | Address                                                                  | Open Hours                             |
-| ---- | ----- | ------------------------------------------------------------------------ | -------------------------------------- |
-| ✔    | ✔     | [Voldersgracht 27, Delft, Netherlands](https://goo.gl/maps/PUKMd1YMKPD2) | Mon-Fri 8:30-18:00, Sat-Sun 9:00-18:00 |
-
 ## [Sep 16, 2016](/content/2016/09/16/README.md)
 
-### Denmark 🇩🇰 / Copenhagen
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Denmark 🇩🇰
 
 #### Copenhagen Coffee Lab
 
@@ -1007,20 +1040,7 @@ Webpage: <http://copenhagencoffeelab.com/>
 
 ## [Sep 05, 2016](/content/2016/09/05/README.md)
 
-### Germany 🇩🇪 / Hamburg
-
-#### ascii
-
-> Café inside the faculty of Computer Science of the Dresden University of Technology;
-> always filled with friendly and helpful people, no matter the topic
-
-Webpage: [ascii-dresden.de](http://ascii-dresden.de)
-
-| Wifi           | Power | Address                                                              | Open Hours                         |
-| -------------- | ----- | -------------------------------------------------------------------- | ---------------------------------- |
-| (eduroam only) | ✔     | [Nöthnitzerstr. 46, 01187 Dresden](https://goo.gl/maps/74VwX2opdDG2) | Mon-Thu 9:00-17:00; Fri 9:00-15:00 |
-
-### Netherlands 🇳🇱 / Delft
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Netherlands 🇳🇱
 
 #### YsBreeker
 
@@ -1032,41 +1052,9 @@ Webpage: <http://www.deysbreeker.nl/>
 | ---- | ----- | ----------------------------------------------------------------------- | -------------------------------- |
 | ✔    | ✔     | [Weesperzijde 23, 1091 EC Amsterdam, Netherlands](http://goo.gl/qLPEjU) | Sun-Thu 8AM-1AM, Fri-Sat 8AM-2AM |
 
-## [Aug 04, 2016](/content/2016/08/04/README.md)
-
-### United States 🇺🇸 / Massachusetts <a id="massachusetts"></a>
-
-#### Pavement Coffeehouse
-
-> Great coffee, pretty busy. Lots of plugs, good music.
-
-Webpage: <http://www.pavementcoffeehouse.com/content/44-gainsborough>
-
-| Wifi | Power | Coffee | Address                                                                 | Open Hours          |
-| ---- | ----- | ------ | ----------------------------------------------------------------------- | ------------------- |
-| open | ✔     | ✔      | [44 Gainsborough St, Boston, MA 02115](https://goo.gl/maps/wFZENJE3ppm) | Mon-Sun 07:00-20:00 |
-
-![Speedtest](http://www.speedtest.net/result/5528734206.png)
-
-## [Jul 06, 2016](/content/2016/07/06/README.md)
-
-### Portugal 🇵🇹 / Porto
-
-#### Embaixada
-
-> Quiet cafe with nice music, empty upstairs, great salad, and cool dances at night.
-
-Webpage: embaixadaporto.com
-
-| Wifi | Power | Address                                                                         | Open Hours |
-| ---- | ----- | ------------------------------------------------------------------------------- | ---------- |
-| ✔    | ✔     | [Praça de Carlos Alberto 121, Porto, Portugal](https://goo.gl/maps/EkUoagQm5Ym) |            |
-
-![](http://www.speedtest.net/result/5456704202.png)
-
 ## [Jul 05, 2016](/content/2016/07/05/README.md)
 
-### Spain 🇪🇸 / Barcelona
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Spain 🇪🇸
 
 #### Ideal
 
@@ -1082,9 +1070,11 @@ Webpage: <http://4sq.com/14xZ71H>
 
 ## [Jul 04, 2016](/content/2016/07/04/README.md)
 
-### United Kingdom 🇬🇧 / Scotland
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / United Kingdom 🇬🇧
 
-#### London Hackspace
+#### London
+
+##### London Hackspace
 
 > Access to C\&C Mill, Laser cutter, 3d printer(s) & more. Food & drinks available
 > reopened 03-07-2024
@@ -1097,7 +1087,7 @@ Webpage: <https://london.hackspace.org.uk/>
 
 ## [Jun 23, 2016](/content/2016/06/23/README.md)
 
-### Bulgaria 🇧🇬 / Sofia
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Bulgaria 🇧🇬
 
 #### Fabrika Daga
 
@@ -1109,7 +1099,7 @@ Webpage: <https://foursquare.com/v/фабрика-дъга/541969e5498e5713ab53d
 | ---- | ----- | -------------------------------------------------------------------- | --------------------------------------------------- |
 | ✔    | ✔     | [10 Veslets str., Sofia, Bulgaria](https://goo.gl/maps/XWFWmDT3nF62) | Mon-Fri 8:00-22:00,Sat 10:00-22:00, Sun 10:00-20:00 |
 
-### Cameroon 🇨🇲 / Buea
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Cameroon 🇨🇲
 
 #### SoHo
 
@@ -1121,7 +1111,7 @@ Webpage: <http://soho.bg/>
 | ---- | ----- | ---------------------------------------------------------------- | ------------------ |
 | ✔    | ✔     | [4 Iskar str., Sofia, Bulgaria](https://goo.gl/maps/X5X42uPqFJu) | Mon-Fri 9:00-19:00 |
 
-### Canada 🇨🇦 / Hamilton
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Canada 🇨🇦
 
 #### ActivSpaces
 
@@ -1130,9 +1120,6 @@ Webpage: <https://activspaces.com>
 | Wifi | Power | Address                                                       | Open Hours                             |
 | ---- | ----- | ------------------------------------------------------------- | -------------------------------------- |
 | ✔    | ✔     | [ActivSpaces Buea, Fako Ship Plaza](https://activspaces.com/) | Mon-Fri 8:00-21:00, Sat-Sun 9:30-18:00 |
-
-### Canada 🇨🇦 / Montréal <a id="montreal"></a>
-
 #### Mulberry Coffeehouse
 
 > Cafe in the former lobby of an 1880s hotel. Great coffee, beer, sweets & sandwiches.
@@ -1143,7 +1130,7 @@ Webpage: <http://www.mulberrycoffeehouse.com/>
 | ---- | ----- | ------------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
 | ✔    | ✔     | [193 James St N, Hamilton, ON L8R 2L2, Canada](https://goo.gl/maps/zWdNUs9jNMy) | Mon-Tue 7:00-22:00, Wed-Fri 7:00-23:30, Sat 8:00-23:30, Sun 8:00-20:00 |
 
-### Poland 🇵🇱 / Krakow
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Poland 🇵🇱
 
 #### Karma Coffee
 
@@ -1155,7 +1142,7 @@ Webpage: <http://www.karmaroasters.com/>
 | ---- | ----- | -------------------------------------------------------------- | --------------------------------------- |
 | ✔    | ✔     | [Krupnicza 12, 31-123 Kraków](https://goo.gl/maps/Q7GAvneeUiu) | Mon-Fri 8:00-20:00, Sat-Sun 10:00-19:00 |
 
-### Portugal 🇵🇹 / Porto
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Portugal 🇵🇹
 
 #### Mesa 325
 
@@ -1171,7 +1158,7 @@ Webpage: <http://4sq.com/28XN73L>
 
 ## [May 28, 2016](/content/2016/05/28/README.md)
 
-### Germany 🇩🇪 / Berlin
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / France 🇫🇷
 
 #### Bibliothèque Sainte-Geneviève
 
@@ -1185,23 +1172,41 @@ Webpage: <http://www-bsg.univ-paris1.fr>
 
 ## [May 12, 2016](/content/2016/05/12/README.md)
 
-### United States 🇺🇸 / Seattle, WA <a id="seattle-wa"></a>
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / United States 🇺🇸
 
-#### Bellevue Public Library
+#### Bellevue, WA
+
+##### Bellevue Public Library
 
 > Free to all, a lot of space, 3 floors, free parking lot.
 
 | Wifi | Power | Coffee | Address                                                                   | Open Hours                                               |
 | ---- | ----- | ------ | ------------------------------------------------------------------------- | -------------------------------------------------------- |
 | open | ✔     | ✔      | [1111 110th Ave NE, Bellevue, WA 98004](https://goo.gl/maps/MECUJ6BM2JG2) | Mon-Thu 9:00-21:00, Fri-Sat 10:00-18:00, Sun 12:00-20:00 |
-#### Seattle Public Library
+
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Contributing
+
+#### Seattle, WA
+
+##### Seattle Public Library
 
 > Free to all, lots of space, must be quiet though.
 
 | Wifi  | Power | Coffee | Address                                                             | Open Hours                                                |
 | ----- | ----- | ------ | ------------------------------------------------------------------- | --------------------------------------------------------- |
 | 1gbit | ✔     | ✔      | [1000 4th Ave, Seattle, WA 98104](https://goo.gl/maps/St7B69HGUKE2) | Mon-Thu 10:00-20:00, Fri-Sat 10:00-18:00, Sun 12:00-18:00 |
-#### Ada's Technical Books
+
+##### Zeitgeist
+
+> Nice coffee shop, great espresso, moderately busy.
+
+Webpage: <http://zeitgeistcoffee.com/>
+
+| Wifi | Power | Coffee | Address                                                                 | Open Hours                                         |
+| ---- | ----- | ------ | ----------------------------------------------------------------------- | -------------------------------------------------- |
+| open | ✔     | ✔      | [171 S Jackson St, Seattle, WA 98104](https://goo.gl/maps/SBzQwwPcdQ62) | Mon-Fri 6:00-19:00, Sat 7:00-19:00, Sun 8:00-20:00 |
+
+##### Ada's Technical Books
 
 > Tasty coffee and great food, free wifi and places, but also has paid day passes for private space.
 
@@ -1209,11 +1214,30 @@ Webpage: <http://www-bsg.univ-paris1.fr>
 | ---- | ----- | ------ | -------------------------------------------------------------------- | ------------------ |
 | ask  | ✔     | ✔      | [425 15th Ave E, Seattle, WA 98112](https://goo.gl/maps/2RFTNQaXynm) | Mon-Sun 8:00-22:00 |
 
+Hackerspaces are great places to hack, and in fact, they are so great that they have their own list curated for many years now. If you are looking for a hackerspace, please consult:
+
+*   <https://wiki.hackerspaces.org/List_of_Hacker_Spaces>
+
+CoWorking offices are awesome, but typically require a long-term commitment. If you are looking for something more stable for a long-term stay, look at:
+
+*   <https://www.coworker.com/map> — worldwide coverage
+*   <https://coworkingview.com> — Europe and the UAE, listing the operator's published price rather than a quote form
+
+This is a community curated list, please submit your PR with the spots you know and love for hacking!
+
+What makes a hacking spot awesome?
+
+> A place where you would go and take your friends to go hacking with, power and wifi are a plus, having coffee and snacks is a bonus. We are excluding for now places that require a subscription or membership of somekind (unless that membership can be done at the of the visit moment and it doesn't require a long term commitment).
+
+Contributions welcome! Read the [contribution guidelines](https://github.com/daviddias/awesome-hacking-locations/blob/master/README.md/CONTRIBUTING.md) first. Locations live in [`data/catalog.json`](https://github.com/daviddias/awesome-hacking-locations/blob/master/README.md/data/catalog.json), and this README is generated from that file.
+
 ## [May 11, 2016](/content/2016/05/11/README.md)
 
-### United States 🇺🇸 / Massachusetts <a id="massachusetts"></a>
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / United States 🇺🇸
 
-#### Bloc 11
+#### Somerville, MA
+
+##### Bloc 11
 
 > Same good food as Forge and Diesel, back room is nice, moderately busy, outdoor seating. If you have xfinity, good reception for wifi for that. Acid coffee.
 
@@ -1223,9 +1247,23 @@ Webpage: <http://blocsomerville.com/>
 | ------ | ----- | ------ | ----------------------------------------------------------------------- | ------------------- |
 | paying | ✔     | ✔      | [11 bow st. union sq, Somerville, MA](https://goo.gl/maps/eytUQsvC6sB2) | Mon-Sun 07:00-20:00 |
 
-### United States 🇺🇸 / South Carolina <a id="south-carolina-"></a>
+##### Diesel Cafe
 
-#### Forge Baking Company
+> Same good food as Bloc 11 and Forge, larger, more industrial, busy but always a space, standing desks at back, lots of resident coders. Acid coffee.
+
+Webpage: <http://www.diesel-cafe.com/>
+
+| Wifi   | Power | Coffee | Address                                                             | Open Hours                               |
+| ------ | ----- | ------ | ------------------------------------------------------------------- | ---------------------------------------- |
+| paying | ✔     | ✔      | [257 Elm St, Somerville, MA 02144](https://goo.gl/maps/a8i57bKwvDz) | Mon-Fri 06:00-23:00, Sat-Sun 07:00-23:00 |
+
+Notes:
+
+*   Contact [@richlitt](https://twitter.com/richlitt) for wifi password if needed.
+*   You get 45m of free wifi per day. More if you know what you're doing ;) (but $14/mo for wifi is worth it if you hack there often)
+*   Using IPFS will get you kicked off their network in \~2hr (FYI).
+
+##### Forge Baking Company
 
 > Same good food as Bloc 11 and Diesel, busy, bright, not many plugs. Acidic coffee, no vietnamese coffee option.
 
@@ -1235,13 +1273,13 @@ Webpage: <http://www.forgebakingco.com/>
 | ------ | ----- | ------ | ---------------------------------------------------------------------------- | ------------------- |
 | paying | ✔     | ✔      | [626 Somerville Ave, Somerville, MA 02143](https://goo.gl/maps/gKjnLGtTYE62) | Mon-Fri 07:00-19:00 |
 
-No hacking locations recommended after the closure of Peace Coffee
-
 ## [Mar 07, 2016](/content/2016/03/07/README.md)
 
-### United States 🇺🇸 / Massachusetts <a id="massachusetts"></a>
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / United States 🇺🇸
 
-#### Pavement Coffeehouse
+#### Boston, MA
+
+##### Pavement Coffeehouse
 
 > Great coffee, pretty busy
 
@@ -1250,7 +1288,21 @@ Webpage: <http://pavementcoffeehouse.com/content/736-commonwealth>
 | Wifi | Power | Coffee | Address                                                                       | Open Hours                                            |
 | ---- | ----- | ------ | ----------------------------------------------------------------------------- | ----------------------------------------------------- |
 | open | ✔     | ✔      | [736 Commonwealth Avenue, Boston, MA 02215](https://goo.gl/maps/H3xzFxvo4nK2) | Mon-Fri 07:00-21:00, Sat 07:00-20:00, Sun 12:00-21:00 |
-#### Toscanini's
+
+##### Pavement Coffeehouse
+
+> Great coffee, pretty busy. Lots of plugs, good music.
+
+Webpage: <http://www.pavementcoffeehouse.com/content/44-gainsborough>
+
+| Wifi | Power | Coffee | Address                                                                 | Open Hours          |
+| ---- | ----- | ------ | ----------------------------------------------------------------------- | ------------------- |
+| open | ✔     | ✔      | [44 Gainsborough St, Boston, MA 02115](https://goo.gl/maps/wFZENJE3ppm) | Mon-Sun 07:00-20:00 |
+
+![Speedtest](http://www.speedtest.net/result/5528734206.png)
+#### Cambridge, MA
+
+##### Toscanini's
 
 > Amazing coffee, tea, ice cream, moderately busy
 
@@ -1262,9 +1314,11 @@ Webpage: <http://www.tosci.com/>
 
 ## [Jan 17, 2016](/content/2016/01/17/README.md)
 
-### United States 🇺🇸 / California <a id="california"></a>
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / United States 🇺🇸
 
-#### Red Rock Coffee
+#### Mountain View, CA
+
+##### Red Rock Coffee
 
 > Red walls set the mood at a cafe where art & live music are often served with the coffee & snacks
 
@@ -1274,7 +1328,7 @@ Webpage: <http://www.tosci.com/>
 
 ## [Jan 14, 2016](/content/2016/01/14/README.md)
 
-### Denmark 🇩🇰 / Copenhagen
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Denmark 🇩🇰
 
 #### The Coffee Collective (Godthåbsvej)
 
@@ -1288,7 +1342,7 @@ Webpage: <http://coffeecollective.dk/>
 
 ## [Jan 13, 2016](/content/2016/01/13/README.md)
 
-### Denmark 🇩🇰 / Copenhagen
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Denmark 🇩🇰
 
 #### Emmerys (Store Strandstræde)
 
@@ -1316,7 +1370,7 @@ Webpage: <http://www.riccos.dk>
 | ---- | ------- | -------------------------------------------------------------------- | ------------------ |
 | ✔    | At sofa | [Sluseholmen 28, 2450 København SV](https://goo.gl/maps/3w6ZXGg6EUo) | Mon-Sun 8:00-17:45 |
 
-### Estonia 🇪🇪 / Tallinn
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Estonia 🇪🇪
 
 #### Bevar's
 
@@ -1328,7 +1382,7 @@ Webpage: <http://www.bevars.dk>
 | ---- | ----- | --------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------- |
 | ✔    | ✔     | [Ravnsborggade 10B, 2200 København](https://goo.gl/maps/9x8KcbPzN7B2) | Mon 9:30—23:00, Tue-Wed 9:30—24:00, Thu 9:30—2:00, Fri 9:30—3:00, Sat 10:00—3:00, Sun 10:00—21:30 |
 
-### France 🇫🇷 / Paris
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / France 🇫🇷
 
 #### Le Progrès
 
@@ -1338,7 +1392,7 @@ Webpage: <http://www.tripadvisor.com/Restaurant_Review-g187147-d1171207-Reviews-
 | ---- | ----- | ----------------------------------------------------------------------- | ---------- |
 | ✔    | ✘     | [7 Rue des Trois Frères, 75018 Paris](https://goo.gl/maps/EPuXWaLcKa22) |            |
 
-### Japan 🇯🇵 / Nagoya
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / Japan 🇯🇵
 
 #### Cafe Peru
 
@@ -1350,9 +1404,11 @@ Webpage: <http://www.caffeperu.it/>
 | ---- | ----- | --------------------------------------------------------------------- | ------------------------------------------------------ |
 | ✔    | ✔     | [Via di Monserrato, 46, 00186 Roma](https://goo.gl/maps/HXioZUdXoPS2) | Mon-Thu 6:00-14:00, Fri-Sat 6:00-14:30, Sun 9:00-21:00 |
 
-### United States 🇺🇸 / Maryland <a id="maryland"></a>
+### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / United States 🇺🇸
 
-#### The Perfect Cup
+#### Chicago, IL
+
+##### The Perfect Cup
 
 > Coffee, tea, and great snacks. Plus, it's close to the Brown "L" train line.
 
@@ -1361,19 +1417,3 @@ Webpage: <http://www.perfectcupchicago.com/>
 | Wifi | Power | Address                                                                 | Open Hours                             |
 | ---- | ----- | ----------------------------------------------------------------------- | -------------------------------------- |
 | ✔    | ✔     | [4700 N Damen Ave, Chicago, IL 60625](https://goo.gl/maps/CVzWt8xiXyG2) | Mon-Fri 6:30-20:00, Sat-Sun 7:00-20:00 |
-
-## [Jan 11, 2016](/content/2016/01/11/README.md)
-
-### France 🇫🇷 / Paris
-
-#### After Place Louvre
-
-> You pay 5 euros per hour and everything on the menu is free.
-
-Webpage: <http://www.anticafe.eu/louvre>
-
-| Wifi | Power | Address                                                           | Open Hours                              |
-| ---- | ----- | ----------------------------------------------------------------- | --------------------------------------- |
-| ✔    | ✔     | [10 Rue Richelieu, 75001 Paris](https://goo.gl/maps/RAFpjLLeSPJ2) | Mon-Fri 9:00-22:30, Sat-Sun 10:00-21.30 |
-
-![](http://www.speedtest.net/result/4986816433.png)

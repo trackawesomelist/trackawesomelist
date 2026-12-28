@@ -6,6 +6,12 @@ Curated list of fonts and everything
 
 [ [Daily](/content/brabadu/awesome-fonts/README.md) / Weekly / [Overview](/content/brabadu/awesome-fonts/readme/README.md) ]
 
+## [Jan 04 - Jan 10, 2027](/content/2026/53/README.md)
+
+### Free fonts / Fonts
+
+*   [C64 Keyboard (⭐661)](https://github.com/szabadkai/c64-keyboard-font) - Commodore 64 keycap lettering and PETSCII symbols, reconstructed from keyboard photos
+
 ## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
 
 ### Free fonts / Fonts
