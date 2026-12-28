@@ -97,7 +97,7 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
 *   [CrOTP (⭐67)](https://github.com/philnash/crotp) - HOTP and TOTP implementation for two factor authentication
 *   [crystal-linked-list (⭐13)](https://github.com/abvdasker/crystal-linked-list) - Implementation of Linked List
 *   [crystaledge (⭐27)](https://github.com/unn4m3d/crystaledge) - A pure Vector Math library
-*   [crystalg (⭐39)](https://github.com/tobyapi/crystalg) - A Generic Algorithm Library
+*   [crystalg (⭐39)](https://github.com/tobiasgsmollett/crystalg) - A Generic Algorithm Library
 *   [crystalline (⭐130)](https://github.com/jtomschroeder/crystalline) - A collection of containers and algorithms
 *   [csuuid (⭐20)](https://github.com/wyhaines/csuuid.cr) - A Chronologically Sortable UUID
 *   [edits.cr (⭐17)](https://github.com/tcrouch/edits.cr) - Collection of edit distance algorithms
@@ -121,7 +121,6 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
 
 ## Blockchain
 
-*   [Axentro (⭐191)](https://github.com/Axentro/Axentro) - A custom blockchain platform
 *   [Cocol (⭐20)](https://github.com/cocol-project/cocol) - A minimal blockchain testbed
 *   [secp256k1.cr (⭐51)](https://github.com/q9f/secp256k1.cr) - Elliptic curve used in the public-private-key cryptography
 
@@ -250,7 +249,7 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
 
 *   [faker (⭐156)](https://github.com/askn/faker) - A library for generating fake data
 *   [hashids.cr (⭐52)](https://github.com/splattael/hashids.cr) - A library to generate YouTube-like ids from one or many numbers
-*   [prime (⭐3)](https://github.com/wontruefree/prime) - A prime number generator
+*   [prime (⭐3)](https://github.com/jkthorne/prime) - A prime number generator
 
 ## Database Drivers/Clients
 
@@ -281,7 +280,7 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
 
 *   [Athena Dependency Injection (⭐11)](https://github.com/athena-framework/dependency-injection) - Robust dependency injection service container framework
 *   [Crystal-DI (⭐33)](https://github.com/funk-yourself/crystal-di) - Lightweight DI Container
-*   [HardWire (⭐24)](https://github.com/jerometwell/hardwire) - A compile-time non-intrusive dependency injection system
+*   [HardWire (⭐24)](https://github.com/rwnx/hardwire) - A compile-time non-intrusive dependency injection system
 *   [syringe (⭐8)](https://github.com/Bonemind/syringe) - A simple and basic dependency injection shard for crystal
 
 ## Email
@@ -316,8 +315,8 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
 *   [graphql-crystal (⭐211)](https://github.com/ziprandom/graphql-crystal) - [GraphQL](http://graphql.org) implementation
 *   [kemal-identity (⭐7)](https://github.com/urunsiyabend/kemal-identity) - Authentication and identity primitives with first-class Kemal integration
 *   [kemal-session (⭐66)](https://github.com/kemalcr/kemal-session) - Session handler for Kemal
-*   [mochi (⭐26)](https://github.com/awcrotwell/mochi) - Authentication shard inspired by Devise supporting: Authenticable, Confirmable, Invitable & more
-*   [motion.cr (⭐54)](https://github.com/awcrotwell/motion.cr) - Object oriented frontend library for Amber
+*   [mochi (⭐26)](https://github.com/andrewc910/mochi) - Authentication shard inspired by Devise supporting: Authenticable, Confirmable, Invitable & more
+*   [motion.cr (⭐54)](https://github.com/andrewc910/motion.cr) - Object oriented frontend library for Amber
 *   [multi-auth (⭐116)](https://github.com/msa7/multi_auth) - Standardized multi-provider OAuth2 authentication (inspired by omniauth)
 *   [praetorian (⭐61)](https://github.com/ilanusse/praetorian) - Minimalist authorization library inspired by Pundit
 *   [rbacr (⭐3)](https://github.com/systatum/rbacr) - Role-Based Access Control system with a clean, type-safe DSL for roles, privileges, and authorization logic
@@ -345,7 +344,6 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
 
 ## HTML Builders
 
-*   [blueprint (⭐84)](https://github.com/gunbolt/blueprint) - Write reusable and testable HTML templates in plain Crystal
 *   [form\_builder.cr (⭐33)](https://github.com/westonganger/form_builder.cr) - Dead simple HTML form builder for Crystal with built-in support for many popular UI libraries such as Bootstrap
 *   [to\_html (⭐22)](https://github.com/sbsoftware/to_html.cr) - The fastest HTML builder engine for Crystal
 *   [Water (⭐32)](https://github.com/shootingfly/water) - A library for writing HTML in plain Crystal
@@ -606,10 +604,7 @@ Contributions are welcome. Please take a quick look at the [contribution guideli
 *   [awscr-s3 (⭐92)](https://github.com/taylorfinnell/awscr-s3) - AWS S3 interface
 *   [awscr-signer (⭐24)](https://github.com/taylorfinnell/awscr-signer) - Sign HTTP::Request objects and generate presigned post forms
 *   [crystal-consul (⭐19)](https://github.com/rogerwelin/crystal-consul) - Consul API client
-*   [crystal-darksky (⭐8)](https://github.com/sb89/crystal-darksky) - Wrapper for the [Dark Sky](https://darksky.net) API
-*   [crystal-swapi (⭐5)](https://github.com/sb89/crystal-swapi) - Star Wars API (SWAPI) wrapper
 *   [crystal\_slack (⭐19)](https://github.com/manastech/crystal_slack) - A tool that parses Slack slash commands or send incoming web hooks
-*   [GDAX (⭐7)](https://github.com/mccallofthewild/gdax) - GDAX REST and WebSocket API Wrapper with request signing
 *   [gitlab.cr (⭐29)](https://github.com/icyleaf/gitlab.cr) - GitLab API wrapper
 *   [google (⭐29)](https://github.com/PlaceOS/google) - Google API wrapper
 *   [host\_meta (⭐3)](https://github.com/toddsundsted/host_meta) - A Web Host Metadata (<https://tools.ietf.org/html/rfc6415>) client

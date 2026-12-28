@@ -6,6 +6,25 @@
 
 [ Daily / [Weekly](/content/veelenga/awesome-crystal/week/README.md) / [Overview](/content/veelenga/awesome-crystal/readme/README.md) ]
 
+## [Dec 28, 2026](/content/2026/12/28/README.md)
+
+### Algorithms and Data structures
+
+*   [crystalg (⭐39)](https://github.com/tobiasgsmollett/crystalg) - A Generic Algorithm Library
+
+### Data Generators
+
+*   [prime (⭐3)](https://github.com/jkthorne/prime) - A prime number generator
+
+### Dependency Injection
+
+*   [HardWire (⭐24)](https://github.com/rwnx/hardwire) - A compile-time non-intrusive dependency injection system
+
+### Framework Components
+
+*   [mochi (⭐26)](https://github.com/andrewc910/mochi) - Authentication shard inspired by Devise supporting: Authenticable, Confirmable, Invitable & more
+*   [motion.cr (⭐54)](https://github.com/andrewc910/motion.cr) - Object oriented frontend library for Amber
+
 ## [Dec 27, 2026](/content/2026/12/27/README.md)
 
 ### Database Drivers/Clients
@@ -282,12 +301,6 @@
 
 *   [Crystal Shards for Ruby Gems (⭐21k)](https://github.com/crystal-lang/crystal/wiki/Crystal-Shards-for-Ruby-Gems) - A list of Ruby Gems and their Crystal Shards equivalents
 
-## [Apr 18, 2023](/content/2023/04/18/README.md)
-
-### HTML Builders
-
-*   [blueprint (⭐84)](https://github.com/gunbolt/blueprint) - Write reusable and testable HTML templates in plain Crystal
-
 ## [Apr 13, 2023](/content/2023/04/13/README.md)
 
 ### C bindings
@@ -538,22 +551,12 @@
 
 ## [Jun 14, 2021](/content/2021/06/14/README.md)
 
-### Algorithms and Data structures
-
-*   [crystalg (⭐39)](https://github.com/tobyapi/crystalg) - A Generic Algorithm Library
-
 ### CLI Utils
 
 *   [oq (⭐207)](https://github.com/Blacksmoke16/oq) - A performant, and portable jq wrapper to facilitate the consumption and output of formats other than JSON; using [jq (⭐37k)](https://github.com/stedolan/jq) filters to transform the data
 
-### Dependency Injection
-
-*   [HardWire (⭐24)](https://github.com/jerometwell/hardwire) - A compile-time non-intrusive dependency injection system
-
 ### Framework Components
 
-*   [mochi (⭐26)](https://github.com/awcrotwell/mochi) - Authentication shard inspired by Devise supporting: Authenticable, Confirmable, Invitable & more
-*   [motion.cr (⭐54)](https://github.com/awcrotwell/motion.cr) - Object oriented frontend library for Amber
 *   [tourmaline (⭐167)](https://github.com/protoncr/tourmaline) - Telegram bot framework with an API loosely based on [telegraf.js](https://telegraf.js.org/)
 
 ### Misc
@@ -676,10 +679,6 @@
 *   [Crystalizer (⭐39)](https://github.com/j8r/crystalizer) - (De)serialize any Crystal object; supporting JSON, YAML, and Byte formats out of the box
 
 ## [Nov 02, 2020](/content/2020/11/02/README.md)
-
-### Blockchain
-
-*   [Axentro (⭐191)](https://github.com/Axentro/Axentro) - A custom blockchain platform
 
 ### Validation
 
@@ -903,12 +902,6 @@
 
 *   [google (⭐29)](https://github.com/PlaceOS/google) - Google API wrapper
 *   [office365 (⭐11)](https://github.com/PlaceOS/office365) - Microsoft Graph API wrapper
-
-## [Apr 03, 2020](/content/2020/04/03/README.md)
-
-### Data Generators
-
-*   [prime (⭐3)](https://github.com/wontruefree/prime) - A prime number generator
 
 ## [Mar 30, 2020](/content/2020/03/30/README.md)
 
@@ -1660,12 +1653,6 @@
 
 *   [ansible-crystal (⭐9)](https://github.com/CorbanR/ansible-crystal) - Ansible playbook for installing crystal
 
-## [Oct 19, 2017](/content/2017/10/19/README.md)
-
-### Third-party APIs
-
-*   [GDAX (⭐7)](https://github.com/mccallofthewild/gdax) - GDAX REST and WebSocket API Wrapper with request signing
-
 ## [Oct 18, 2017](/content/2017/10/18/README.md)
 
 ### Third-party APIs
@@ -1916,18 +1903,6 @@
 ### Framework Components
 
 *   [kemal-session (⭐66)](https://github.com/kemalcr/kemal-session) - Session handler for Kemal
-
-## [Mar 30, 2017](/content/2017/03/30/README.md)
-
-### Third-party APIs
-
-*   [crystal-darksky (⭐8)](https://github.com/sb89/crystal-darksky) - Wrapper for the [Dark Sky](https://darksky.net) API
-
-## [Mar 29, 2017](/content/2017/03/29/README.md)
-
-### Third-party APIs
-
-*   [crystal-swapi (⭐5)](https://github.com/sb89/crystal-swapi) - Star Wars API (SWAPI) wrapper
 
 ## [Mar 21, 2017](/content/2017/03/21/README.md)
 

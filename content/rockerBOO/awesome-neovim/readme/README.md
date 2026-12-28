@@ -204,7 +204,7 @@ It has some [builtin plugins](https://neovim.io/doc/user/plugins.html#plugins) a
 *   [sontungexpt/mason-scout (⭐3)](https://github.com/sontungexpt/mason-scout) - Discover and get recommendations for Mason packages based on your development workflow.
 *   [Senal-D-A-Gunaratna/swapson.nvim (⭐12)](https://github.com/Senal-D-A-Gunaratna/swapson.nvim) - Monkeypatches `mason.nvim` to route `npm` and `pip` installs through `bun` and `uv`, speeding up LSP and tool installation.
 *   [Crysthamus/nvim-file-operations (⭐25)](https://github.com/Crysthamus/nvim-file-operations) - Add support for workspace file operations using built-in LSPs.
-*   [antosha417/nvim-lsp-file-operations](https://github.com/antosha417/nvim-lsp-file-operations) - File operations using built-in LSP support.
+*   [antosha417/nvim-lsp-file-operations (⭐445)](https://github.com/antosha417/nvim-lsp-file-operations) - File operations using built-in LSP support.
 *   [carldaws/miser.nvim (⭐39)](https://github.com/carldaws/miser.nvim) - Start LSP servers, run formatters on save, and launch tasks straight from the tools declared in a project's `mise.toml`.
 
 ### Diagnostics
@@ -267,12 +267,12 @@ It has some [builtin plugins](https://neovim.io/doc/user/plugins.html#plugins) a
 
 ## AI
 
-*   [dusk1644/agent-buffer.nvim](https://github.com/dusk1644/agent-buffer.nvim) - Run any CLI agent as a native terminal buffer, with built-in agent-to-agent messaging and coordination.
+*   [dusk1644/agent-buffer.nvim (⭐99)](https://github.com/dusk1644/agent-buffer.nvim) - Run any CLI agent as a native terminal buffer, with built-in agent-to-agent messaging and coordination.
 
 <!--lint disable double-link-->
 
 *   [coder/claudecode.nvim (⭐3.2k)](https://github.com/coder/claudecode.nvim) - Claude Code integration using the WebSocket-based MCP protocol, with selection and diagnostics context sharing plus inline diffs.
-    *   [hebercosfer/floating-claude.nvim](https://github.com/hebercosfer/floating-claude.nvim) - Floating terminal for [claudecode.nvim (⭐3.2k)](https://github.com/coder/claudecode.nvim) that hides into a corner message, plus an inline mode.
+    *   [hebercosfer/floating-claude.nvim (⭐4)](https://github.com/hebercosfer/floating-claude.nvim) - Floating terminal for [claudecode.nvim (⭐3.2k)](https://github.com/coder/claudecode.nvim) that hides into a corner message, plus an inline mode.
 
 <!--lint enable double-link-->
 
@@ -327,12 +327,12 @@ It has some [builtin plugins](https://neovim.io/doc/user/plugins.html#plugins) a
 *   [overflow/fs-review.nvim (⭐3)](https://github.com/overflow/fs-review.nvim) - Filesystem and OpenCode review panel with isolated diff tabs, project-scoped activity tracking, and live cross-process refresh.
 *   [taigrr/neocrush.nvim (⭐25)](https://github.com/taigrr/neocrush.nvim) - Integration with Crush AI coding assistant, with edit highlighting, auto-focus, Telescope support, terminal and version management.
 *   [zgs225/pi2.nvim (⭐26)](https://github.com/zgs225/pi2.nvim) - Frontend for the [pi](https://pi.dev) coding agent with in-editor chat, reviewed diffs, session-tree navigation, and extension prompts.
-*   [jaitd/fieldguide.nvim](https://github.com/jaitd/fieldguide.nvim) - Sidebar agent for your own config; will inform you if config still boots when changing it and provides answers from your installed plugins' docs, the versions on disk, and the live session.
-*   [mrwatts88/ghost.nvim](https://github.com/mrwatts88/ghost.nvim) - Write a question using a comment starting with `?` to get a response from your favourite LLM via virtual text.
+*   [jaitd/fieldguide.nvim (⭐6)](https://github.com/jaitd/fieldguide.nvim) - Sidebar agent for your own config; will inform you if config still boots when changing it and provides answers from your installed plugins' docs, the versions on disk, and the live session.
+*   [mrwatts88/ghost.nvim (⭐3)](https://github.com/mrwatts88/ghost.nvim) - Write a question using a comment starting with `?` to get a response from your favourite LLM via virtual text.
 *   [kova1max/float-claude.nvim (⭐3)](https://github.com/kova1max/float-claude.nvim) - Ask Claude Code about the current file or selection from a popup, using the `claude` CLI subscription instead of an API key.
 *   [vshulcz/deja-vu (⭐2k)](https://github.com/vshulcz/deja-vu) - Local session search, line-level blame, and cross-agent handoff via Snacks, Telescope, or `fzf-lua`.
 *   [\~foosoft/boomer.nvim](https://git.sr.ht/~foosoft/boomer.nvim) - Minimalist agent chat buffer for Codex and ACP agents such as Copilot CLI, Gemini CLI, and Claude Agent.
-*   [therestlesscat/agent-review.nvim (⭐0)](https://github.com/therestlesscat/agent-review.nvim) - PR-style code reviews for AI coding agents with side-by-side diffs, inline comments, and interactive review discussions.
+*   [therestlesscat/agent-review.nvim (⭐2)](https://github.com/therestlesscat/agent-review.nvim) - PR-style code reviews for AI coding agents with side-by-side diffs, inline comments, and interactive review discussions.
 *   [MikeClintonAI/zeroshot.nvim (⭐1)](https://github.com/MikeClintonAI/zeroshot.nvim) - Rewrite visual selections in place using 996 tone and style presets (ZeroShot writing lenses) via Telescope, `fzf-lua`, or `vim.ui.select`, with optional local Ollama support.
 *   [mathiasbrito/aineo (⭐2)](https://github.com/mathiasbrito/aineo) - A workspace for Claude in Neovim. Write code, find issues, fix and get code explanations and more in a feature-rich plugin.
 *   [folke/sidekick.nvim (⭐2.8k)](https://github.com/folke/sidekick.nvim) - AI sidekick with Copilot Next Edit Suggestions and an integrated terminal for AI CLI tools.
@@ -352,7 +352,7 @@ It has some [builtin plugins](https://neovim.io/doc/user/plugins.html#plugins) a
 *   [nvim-flutter/flutter-tools.nvim (⭐1.4k)](https://github.com/nvim-flutter/flutter-tools.nvim) - Build Flutter and Dart applications using the native LSP.
 *   [brendalf/mix.nvim (⭐28)](https://github.com/brendalf/mix.nvim) - Mix (from Elixir) wrapper plugin.
 *   [AckslD/swenv.nvim (⭐249)](https://github.com/AckslD/swenv.nvim) - Tiny plugin to quickly switch Python virtual environments without restarting.
-*   [gennaro-tedesco/nvim-jqx](https://github.com/gennaro-tedesco/nvim-jqx) - Interactive interface for JSON files.
+*   [gennaro-tedesco/nvim-jqx (⭐340)](https://github.com/gennaro-tedesco/nvim-jqx) - Interactive interface for JSON files.
 *   [nanotee/sqls.nvim (⭐256)](https://github.com/nanotee/sqls.nvim) - SQL database connection plugin + LSP client.
 *   [dmmulroy/tsc.nvim (⭐551)](https://github.com/dmmulroy/tsc.nvim) - Asynchronous project-wide TypeScript type-checking using the TypeScript compiler (`tsc`) with results loaded into a quickfix list.
 *   [dmmulroy/ts-error-translator.nvim (⭐437)](https://github.com/dmmulroy/ts-error-translator.nvim) - A port of Matt Pocock's `ts-error-translator` for VSCode for turning messy and confusing TypeScript errors into plain English.
@@ -470,9 +470,9 @@ It has some [builtin plugins](https://neovim.io/doc/user/plugins.html#plugins) a
 *   [Prgebish/sigil.nvim (⭐35)](https://github.com/Prgebish/sigil.nvim) - Implementation of Emacs' `prettify-symbols-mode` to visually replace text patterns with Unicode symbols while editing LaTeX and Typst files.
 *   [satozawa/graft.nvim (⭐14)](https://github.com/satozawa/graft.nvim) - Tree-structured editing for Markdown bullet lists with subtree text objects, Alt+hjkl navigation, and structural operations.
 *   [kibi2/tirenvi.nvim (⭐43)](https://github.com/kibi2/tirenvi.nvim) - Edit Markdown and CSV tables with lossless round-trip.
-*   [itsfernn/vimtex-follow](https://github.com/itsfernn/vimtex-follow) - Adds a toggleable "follow mode", synchronizing your PDF viewer with your cursor position.
+*   [itsfernn/vimtex-follow (⭐24)](https://github.com/itsfernn/vimtex-follow) - Adds a toggleable "follow mode", synchronizing your PDF viewer with your cursor position.
 *   [ywsrock/nvim-md-preview (⭐5)](https://github.com/ywsrock/nvim-md-preview) - Markdown preview in your browser with two-way cursor sync, Mermaid and KaTeX support, and PDF/DOCX/HTML/EPUB export.
-*   [Kepler2024/iterm-preview.nvim](https://github.com/Kepler2024/iterm-preview.nvim) - Route `markdown-preview.nvim` live previews into an iTerm2 browser split pane instead of an external browser window, with scroll sync.
+*   [Kepler2024/iterm-preview.nvim (⭐11)](https://github.com/Kepler2024/iterm-preview.nvim) - Route `markdown-preview.nvim` live previews into an iTerm2 browser split pane instead of an external browser window, with scroll sync.
 *   [ice345/markdown-table-wrap.nvim (⭐45)](https://github.com/ice345/markdown-table-wrap.nvim) - Render wide Markdown tables with wrapped cells in full-document, inline, or floating views, without rewriting the source.
 *   [WINSDK/leaf-md.nvim (⭐2)](https://github.com/WINSDK/leaf-md.nvim) - Terminal Markdown reader following the style from `leaf`, with block-letter headings, math formulas, Mermaid diagrams, and images through the kitty graphics protocol.
 
@@ -496,6 +496,7 @@ It has some [builtin plugins](https://neovim.io/doc/user/plugins.html#plugins) a
 *   [noir4y/comment-translate.nvim (⭐20)](https://github.com/noir4y/comment-translate.nvim) - Translate code comments and strings using online as well as local LLMs or external translators.
 *   [Imngzx/jisho.nvim (⭐18)](https://github.com/Imngzx/jisho.nvim) - Japanese dictionary, powered by `jisho.org`.
 *   [refine-sh/refine.nvim (⭐9)](https://github.com/refine-sh/refine.nvim) - Grammar and fluency checks with a local LLM, powered by the `Refine` app for macOS.
+*   [cxwx/cxrefine.nvim (⭐2)](https://github.com/cxwx/cxrefine.nvim) - Grammar and fluency checks with your own OpenAI-compatible endpoint, a free alternative to the `Refine` app.
 
 <!--lint disable double-link -->
 
@@ -650,7 +651,7 @@ It has some [builtin plugins](https://neovim.io/doc/user/plugins.html#plugins) a
 *   [juniorsundar/refer.nvim (⭐59)](https://github.com/juniorsundar/refer.nvim) - A minimalist picker that doesn't get in your way.
 *   [dtormoen/neural-open.nvim (⭐69)](https://github.com/dtormoen/neural-open.nvim) - Intelligent `snacks.nvim` picker that teaches a neural network to rank files by what you're most likely to open next.
 *   [Irdis/swimd (⭐5)](https://github.com/Irdis/swimd) - A fast C-based fuzzy file finder with SIMD acceleration, Git integration, and file watching.
-*   [hebercosfer/telescope-controlk.nvim (⭐0)](https://github.com/hebercosfer/telescope-controlk.nvim) - Qt Creator-style locator: one Telescope picker with prefixes for files, symbols, CMake targets and more.
+*   [hebercosfer/telescope-controlk.nvim (⭐1)](https://github.com/hebercosfer/telescope-controlk.nvim) - Qt Creator-style locator: one Telescope picker with prefixes for files, symbols, CMake targets and more.
 
 <!--lint disable double-link -->
 
@@ -800,7 +801,7 @@ then it is not supported:
 
 <!--lint enable awesome-list-item-->
 
-*   [dusk1644/loong.nvim](https://github.com/dusk1644/loong.nvim) - ***`[TS][LSP][L/D][Lua]`*** Traditional Chinese Han-style colorscheme.
+*   [dusk1644/loong.nvim (⭐21)](https://github.com/dusk1644/loong.nvim) - ***`[TS][LSP][L/D][Lua]`*** Traditional Chinese Han-style colorscheme.
 *   [vishnupeas/patagonia.nvim (⭐7)](https://github.com/vishnupeas/patagonia.nvim) - ***`[TS][LSP][L/D][Lua]`*** Purple colorscheme with gold accents, with a matching lualine theme.
 *   [alibi85/blade-runner.nvim (⭐52)](https://github.com/alibi85/blade-runner.nvim) - ***`[TS][LSP][Lua]`*** Neon-noir dark colorscheme with optional selective bloom shaders.
 *   [ello-lithuania/steadfast.nvim (⭐0)](https://github.com/ello-lithuania/steadfast.nvim) - ***`[TS][LSP][Lua]`*** Four light colorschemes with warm paper backgrounds and one accent colour each, with every text colour at WCAG AA contrast.
@@ -970,7 +971,7 @@ then it is not supported:
 *   [jonestristand/dune.nvim (⭐3)](https://github.com/jonestristand/dune.nvim) - ***`[TS][LSP][Lua]`*** Four (plus one) variants inspired by Frank Herbert's Dune.
 *   [2giosangmitom/nightfall.nvim (⭐51)](https://github.com/2giosangmitom/nightfall.nvim) - ***`[TS][LSP][L/D][Lua]`*** Dracula-inspired colorscheme with four flavors including a light variant.
 *   [oxidescheme/nvim (⭐40)](https://github.com/oxidescheme/nvim) - ***`[TS][LSP][Lua]`*** Minimalist dark colorscheme built on an OKLCH palette with a monochrome-first UI.
-*   [RazikSF/lumina-themes](https://github.com/RazikSF/lumina-themes) - ***`[TS][LSP][L/D][Lua]`*** Fourteen colorschemes drawn from scenes, each in light and dark, plus a high-contrast pair.
+*   [RazikSF/lumina-themes (⭐4)](https://github.com/RazikSF/lumina-themes) - ***`[TS][LSP][L/D][Lua]`*** Fourteen colorschemes drawn from scenes, each in light and dark, plus a high-contrast pair.
 *   [kryptamine/gruber-darker-renaissance (⭐17)](https://github.com/kryptamine/gruber-darker-renaissance) - ***`[TS][LSP][Lua]`*** A dark, minimal colorscheme based on Gruber Darker.
 *   [tiagovla/tokyodark.nvim (⭐619)](https://github.com/tiagovla/tokyodark.nvim) - ***`[TS][LSP][Lua]`*** A clean and customizable dark colorscheme.
 
@@ -997,7 +998,7 @@ then it is not supported:
 *   [nitinbhat972/cwal.nvim (⭐18)](https://github.com/nitinbhat972/cwal.nvim) - Generates dynamic colorschemes from cwal-generated color palettes.
 *   [Malick-Tammal/chroma.nvim (⭐105)](https://github.com/Malick-Tammal/chroma.nvim) - Fast, customizable Lua theming engine for Neovim with 99+ base46-compatible colorschemes.
 *   [j4flmao/themeforge\_nvim (⭐5)](https://github.com/j4flmao/themeforge_nvim) - Visual theme workbench to preview, blend, and tune editor colors without editing config files.
-*   [cosmicbuffalo/tweaker.nvim (⭐1)](https://github.com/cosmicbuffalo/tweaker.nvim) - Tweak highlight groups live from a floating window, then bake your overrides into a standalone colorscheme.
+*   [cosmicbuffalo/tweaker.nvim (⭐3)](https://github.com/cosmicbuffalo/tweaker.nvim) - Tweak highlight groups live from a floating window, then bake your overrides into a standalone colorscheme.
 
 <!--lint disable double-link -->
 
@@ -1105,7 +1106,7 @@ then it is not supported:
 *   [leo-alvarenga/homecoming.nvim (⭐13)](https://github.com/leo-alvarenga/homecoming.nvim) - A dead-simple, customizable and cozy dashboard with sane defaults and zero config required.
 *   [Amansingh-afk/milli.nvim (⭐323)](https://github.com/Amansingh-afk/milli.nvim) - Animated ASCII splash screens with bundled animations and custom image or GIF support.
 *   [zdcthomas/sprout.nvim (⭐2)](https://github.com/zdcthomas/sprout.nvim) - An ASCII art bonsai for your start screen that grows as the day goes forward.
-*   [hawknewton/matrix-splash.nvim](https://github.com/hawknewton/matrix-splash.nvim) - Customizable Matrix-inspired splash screen.
+*   [hawknewton/matrix-splash.nvim (⭐7)](https://github.com/hawknewton/matrix-splash.nvim) - Customizable Matrix-inspired splash screen.
 *   [shellheim/ashaar.nvim (⭐7)](https://github.com/shellheim/ashaar.nvim) - Random Urdu couplets in Roman script for the footer of an `alpha` start screen.
 
 <!--lint disable double-link -->
@@ -1267,12 +1268,12 @@ then it is not supported:
 *   [dpezto/chezmoi-template.nvim (⭐15)](https://github.com/dpezto/chezmoi-template.nvim) - Edit chezmoi source files natively: target-language Tree-sitter injection, template-aware formatting, live preview, diagnostics and completion.
 *   [7KiLL/copybara.nvim (⭐7)](https://github.com/7KiLL/copybara.nvim) - Copy absolute or relative file paths, line and column references, or an LLM-friendly path and selection snippet to your clipboard.
 *   [justinhj/battery.nvim (⭐76)](https://github.com/justinhj/battery.nvim) - Cross-platform battery status detection with a Lua API for statusline integration.
-*   [rifen/timescope](https://github.com/rifen/timescope) - Inspect numeric durations in code and view human-readable equivalents as inline virtual text.
+*   [rifen/timescope (⭐7)](https://github.com/rifen/timescope) - Inspect numeric durations in code and view human-readable equivalents as inline virtual text.
 *   [ChrisGVE/docshelf.nvim (⭐7)](https://github.com/ChrisGVE/docshelf.nvim) - Offline API documentation from `devdocs.io`, `Hackage`, `docs.rs`, `pkg.go.dev`, `Sphinx` / `DocC` sites and `Dash` docsets, converted to text for reading and grepping in a buffer, with per-language filtering and automatic updates.
 *   [alexcloudstar/cheatsheet.nvim (⭐1)](https://github.com/alexcloudstar/cheatsheet.nvim) - Telescope cheatsheet for your keybindings; look up a key by task or keyword and add your own keys.
 *   [leblocks/treetags.nvim (⭐8)](https://github.com/leblocks/treetags.nvim) - Fast, Tree-sitter-based code tags and symbol navigation.
 *   [tariksucu/converter-studio.nvim (⭐1)](https://github.com/tariksucu/converter-studio.nvim) - Convert the current file to another format with your locally installed tools or through the Converter Studio desktop app or cloud.
-*   [UniRate-API/unirate.nvim](https://github.com/UniRate-API/unirate.nvim) - Convert currencies and look up live exchange rates, or replace the number under the cursor with its converted amount, using the [UniRate API](https://unirateapi.com).
+*   [UniRate-API/unirate.nvim (⭐1)](https://github.com/UniRate-API/unirate.nvim) - Convert currencies and look up live exchange rates, or replace the number under the cursor with its converted amount, using the [UniRate API](https://unirateapi.com).
 
 ### CSV Files
 
@@ -1396,7 +1397,7 @@ then it is not supported:
 *   [zkucekovic/tdd.nvim (⭐8)](https://github.com/zkucekovic/tdd.nvim) - Opens or creates the matching PHPUnit test file for a given class, based on PSR-4 namespace mappings.
 *   [nvim-neotest/neotest-jest (⭐153)](https://github.com/nvim-neotest/neotest-jest) - Neotest adapter for running Jest tests.
 *   [MisanthropicBit/neotest-busted (⭐18)](https://github.com/MisanthropicBit/neotest-busted) - Neotest adapter for running busted tests using your editor as a Lua interpreter.
-*   [ajmal-amirzad/neotest-kotlin](https://github.com/ajmal-amirzad/neotest-kotlin) - Neotest adapter for running and debugging Kotlin's Kotest, kotlin.test and JUnit tests in Gradle and Maven projects.
+*   [ajmal-amirzad/neotest-kotlin (⭐2)](https://github.com/ajmal-amirzad/neotest-kotlin) - Neotest adapter for running and debugging Kotlin's Kotest, kotlin.test and JUnit tests in Gradle and Maven projects.
 *   [mr-u0b0dy/crazy-coverage.nvim (⭐22)](https://github.com/mr-u0b0dy/crazy-coverage.nvim) - Display code coverage.
 
 <!--lint disable double-link -->
@@ -1579,7 +1580,7 @@ then it is not supported:
 *   [jceb/jiejie.nvim (⭐95)](https://github.com/jceb/jiejie.nvim) - Frontend for Jujutsu in the style of `fugitive`.
 *   [chojs23/ec (⭐333)](https://github.com/chojs23/ec) - A TUI native Git mergetool with 3 panes.
 *   [harrisoncramer/GitLab.nvim (⭐406)](https://github.com/harrisoncramer/GitLab.nvim) - Review pull requests and manage other GitLab resources.
-*   [mm4cN/nvim-gitlab](https://github.com/mm4cN/nvim-gitlab) - GitLab CI/CD integration for browsing and running pipelines, inspecting jobs and logs, retrying jobs, and downloading artifacts.
+*   [mm4cN/nvim-gitlab (⭐3)](https://github.com/mm4cN/nvim-gitlab) - GitLab CI/CD integration for browsing and running pipelines, inspecting jobs and logs, retrying jobs, and downloading artifacts.
 *   [ryutaro-asada/partial-diff.nvim (⭐8)](https://github.com/ryutaro-asada/partial-diff.nvim) - Compare any two selected regions of code with character-level diff highlighting powered by VSCode's diff algorithm.
 *   [gautambatra/perforated.nvim (⭐2)](https://github.com/gautambatra/perforated.nvim) - Perforce integration that provides most `p4` actions and `P4V`-like features such as diffing and time-lapse views.
 
@@ -2205,7 +2206,7 @@ Have a problem a plugin can solve? Add it to the [nvim-lua wishlist (⭐250)](ht
 *   [mjmjm0101/quickui.nvim (⭐17)](https://github.com/mjmjm0101/quickui.nvim) - Structured, keyboard-driven menus and context menus with nested navigation.
 *   [markosnarinian/ln.nvim (⭐3)](https://github.com/markosnarinian/ln.nvim) - Relative numbers on the active window, absolute everywhere else.
 *   [nvim-mini/mini.nvim#mini.input (⭐9.7k)](https://github.com/nvim-mini/mini.nvim/blob/main/readmes/mini-input.md) - Module of `mini.nvim` for getting user input with fully customizable key and view handling. Can show as floating window, statusline/tabline/winbar, virtual line/text. Provides `vim.ui.input()` implementation.
-*   [simifalaye/minibuffer.nvim](https://github.com/simifalaye/minibuffer.nvim) - Emacs-inspired lightweight, extensible interface for displaying prompts, messages and interactive input on a dedicated area.
+*   [simifalaye/minibuffer.nvim (⭐148)](https://github.com/simifalaye/minibuffer.nvim) - Emacs-inspired lightweight, extensible interface for displaying prompts, messages and interactive input on a dedicated area.
 
 <!--lint disable double-link -->
 

@@ -6,6 +6,12 @@
 
 [ Daily / [Weekly](/content/rtckit/awesome-rtc/week/README.md) / [Overview](/content/rtckit/awesome-rtc/readme/README.md) ]
 
+## [Dec 28, 2026](/content/2026/12/28/README.md)
+
+### Clients / STUN/TURN
+
+*   [Cohavora (⭐2)](https://github.com/a980374208/Cohavora) - Native video conferencing client for LiveKit with direct guest access.
+
 ## [Dec 27, 2026](/content/2026/12/27/README.md)
 
 ### Operations / Web/API Interfaces

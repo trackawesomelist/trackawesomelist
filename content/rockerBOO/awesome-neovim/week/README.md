@@ -6,25 +6,31 @@ Collections of awesome neovim plugins.
 
 [ [Daily](/content/rockerBOO/awesome-neovim/README.md) / Weekly / [Overview](/content/rockerBOO/awesome-neovim/readme/README.md) ]
 
+## [Jan 04 - Jan 10, 2027](/content/2026/53/README.md)
+
+### Language / Markdown and LaTeX
+
+*   [cxwx/cxrefine.nvim (⭐2)](https://github.com/cxwx/cxrefine.nvim) - Grammar and fluency checks with your own OpenAI-compatible endpoint, a free alternative to the `Refine` app.
+
 ## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
 
 ### AI / Diagnostics
 
-*   [dusk1644/agent-buffer.nvim](https://github.com/dusk1644/agent-buffer.nvim) - Run any CLI agent as a native terminal buffer, with built-in agent-to-agent messaging and coordination.
+*   [dusk1644/agent-buffer.nvim (⭐99)](https://github.com/dusk1644/agent-buffer.nvim) - Run any CLI agent as a native terminal buffer, with built-in agent-to-agent messaging and coordination.
 *   [drealform/contrepoint.nvim (⭐1)](https://github.com/drealform/contrepoint.nvim) - Apply AI-generated code from the Contrepoint app one change at a time, so you understand and decide what lands.
 *   [akyTheDev/iz.nvim (⭐3)](https://github.com/akyTheDev/iz.nvim) - Review loop for AI coding agents: stage hunks to approve them, send line comments to the agent, and check its replies in the diff.
 
 ### Programming Languages Support / Diagnostics
 
-*   [eddygarcas/zig-did-you-mean.nvim](https://github.com/eddygarcas/zig-did-you-mean.nvim) - Learn Zig as you write it.
+*   [eddygarcas/zig-did-you-mean.nvim (⭐1)](https://github.com/eddygarcas/zig-did-you-mean.nvim) - Learn Zig as you write it.
 
 ### Programming Languages Support / Markdown and LaTeX
 
-*   [WINSDK/leaf-md.nvim](https://github.com/WINSDK/leaf-md.nvim) - Terminal Markdown reader following the style from `leaf`, with block-letter headings, math formulas, Mermaid diagrams, and images through the kitty graphics protocol.
+*   [WINSDK/leaf-md.nvim (⭐2)](https://github.com/WINSDK/leaf-md.nvim) - Terminal Markdown reader following the style from `leaf`, with block-letter headings, math formulas, Mermaid diagrams, and images through the kitty graphics protocol.
 
 ### Colorscheme / Markdown and LaTeX
 
-*   [dusk1644/loong.nvim](https://github.com/dusk1644/loong.nvim) - ***`[TS][LSP][L/D][Lua]`*** Traditional Chinese Han-style colorscheme.
+*   [dusk1644/loong.nvim (⭐21)](https://github.com/dusk1644/loong.nvim) - ***`[TS][LSP][L/D][Lua]`*** Traditional Chinese Han-style colorscheme.
 *   [vishnupeas/patagonia.nvim (⭐7)](https://github.com/vishnupeas/patagonia.nvim) - ***`[TS][LSP][L/D][Lua]`*** Purple colorscheme with gold accents, with a matching lualine theme.
 *   [karawangdev/Karawang-theme (⭐1)](https://github.com/karawangdev/Karawang-theme) - ***`[TS][LSP][L/D][Lua]`*** Dual-climate colorscheme inspired by Karawang geography.
 
@@ -34,15 +40,15 @@ Collections of awesome neovim plugins.
 
 ### Utility / Cursorline
 
-*   [UniRate-API/unirate.nvim](https://github.com/UniRate-API/unirate.nvim) - Convert currencies and look up live exchange rates, or replace the number under the cursor with its converted amount, using the [UniRate API](https://unirateapi.com).
+*   [UniRate-API/unirate.nvim (⭐1)](https://github.com/UniRate-API/unirate.nvim) - Convert currencies and look up live exchange rates, or replace the number under the cursor with its converted amount, using the [UniRate API](https://unirateapi.com).
 
 ### Test / Quickfix
 
-*   [ajmal-amirzad/neotest-kotlin](https://github.com/ajmal-amirzad/neotest-kotlin) - Neotest adapter for running and debugging Kotlin's Kotest, kotlin.test and JUnit tests in Gradle and Maven projects.
+*   [ajmal-amirzad/neotest-kotlin (⭐2)](https://github.com/ajmal-amirzad/neotest-kotlin) - Neotest adapter for running and debugging Kotlin's Kotest, kotlin.test and JUnit tests in Gradle and Maven projects.
 
 ### Code Runner / Quickfix
 
-*   [MarDSoul/sh-runner.nvim](https://github.com/MarDSoul/sh-runner.nvim) - Run code blocks from `.norg` and `.md` files via custom shell scripts.
+*   [MarDSoul/sh-runner.nvim (⭐1)](https://github.com/MarDSoul/sh-runner.nvim) - Run code blocks from `.norg` and `.md` files via custom shell scripts.
 
 ### Neovim Lua Development / Quickfix
 
@@ -88,7 +94,7 @@ Collections of awesome neovim plugins.
 
 ### AI / Diagnostics
 
-*   [therestlesscat/agent-review.nvim (⭐0)](https://github.com/therestlesscat/agent-review.nvim) - PR-style code reviews for AI coding agents with side-by-side diffs, inline comments, and interactive review discussions.
+*   [therestlesscat/agent-review.nvim (⭐2)](https://github.com/therestlesscat/agent-review.nvim) - PR-style code reviews for AI coding agents with side-by-side diffs, inline comments, and interactive review discussions.
 
 ### Language / Markdown and LaTeX
 
@@ -100,7 +106,7 @@ Collections of awesome neovim plugins.
 
 ### Fuzzy Finder / Markdown and LaTeX
 
-*   [hebercosfer/telescope-controlk.nvim (⭐0)](https://github.com/hebercosfer/telescope-controlk.nvim) - Qt Creator-style locator: one Telescope picker with prefixes for files, symbols, CMake targets and more.
+*   [hebercosfer/telescope-controlk.nvim (⭐1)](https://github.com/hebercosfer/telescope-controlk.nvim) - Qt Creator-style locator: one Telescope picker with prefixes for files, symbols, CMake targets and more.
 
 ### Colorscheme / Markdown and LaTeX
 
@@ -109,7 +115,7 @@ Collections of awesome neovim plugins.
 
 ### Colorscheme / Colorscheme Creation
 
-*   [cosmicbuffalo/tweaker.nvim (⭐1)](https://github.com/cosmicbuffalo/tweaker.nvim) - Tweak highlight groups live from a floating window, then bake your overrides into a standalone colorscheme.
+*   [cosmicbuffalo/tweaker.nvim (⭐3)](https://github.com/cosmicbuffalo/tweaker.nvim) - Tweak highlight groups live from a floating window, then bake your overrides into a standalone colorscheme.
 
 ### Note Taking / Cursorline
 
@@ -159,11 +165,11 @@ Collections of awesome neovim plugins.
 ### Programming Languages Support / Diagnostics
 
 *   [harukikuri/tsconfig-lens.nvim (⭐2)](https://github.com/harukikuri/tsconfig-lens.nvim) - Show which `tsconfig` file applies to the current file, its `extends` chain and final compiler options.
-*   [drumandbytes/dbt-lens.nvim](https://github.com/drumandbytes/dbt-lens.nvim) - Run dbt models, read compiled SQL, and jump to `ref()`, `source()` and macro definitions.
+*   [drumandbytes/dbt-lens.nvim (⭐2)](https://github.com/drumandbytes/dbt-lens.nvim) - Run dbt models, read compiled SQL, and jump to `ref()`, `source()` and macro definitions.
 
 ### Programming Languages Support / Markdown and LaTeX
 
-*   [Kepler2024/iterm-preview.nvim](https://github.com/Kepler2024/iterm-preview.nvim) - Route `markdown-preview.nvim` live previews into an iTerm2 browser split pane instead of an external browser window, with scroll sync.
+*   [Kepler2024/iterm-preview.nvim (⭐11)](https://github.com/Kepler2024/iterm-preview.nvim) - Route `markdown-preview.nvim` live previews into an iTerm2 browser split pane instead of an external browser window, with scroll sync.
 
 ### Fuzzy Finder / Markdown and LaTeX
 
@@ -171,7 +177,7 @@ Collections of awesome neovim plugins.
 
 ### Colorscheme / Markdown and LaTeX
 
-*   [ryanjayleyva/kasumi.nvim](https://github.com/ryanjayleyva/kasumi.nvim) - ***`[TS][LSP][Lua]`*** Muted dark colorscheme of dusty pinks, sages and greys, with matching themes for Ghostty, WezTerm, tmux and Zsh.
+*   [ryanjayleyva/kasumi.nvim (⭐1)](https://github.com/ryanjayleyva/kasumi.nvim) - ***`[TS][LSP][Lua]`*** Muted dark colorscheme of dusty pinks, sages and greys, with matching themes for Ghostty, WezTerm, tmux and Zsh.
 
 ### Colorscheme / Colorscheme Creation
 
@@ -192,7 +198,7 @@ Collections of awesome neovim plugins.
 
 ### Remote Development / Indent
 
-*   [mistgc/sshdev.nvim](https://github.com/mistgc/sshdev.nvim) - Happily develop on a remote machine, similar to VSCode's "Remote-SSH" plugin.
+*   [mistgc/sshdev.nvim (⭐8)](https://github.com/mistgc/sshdev.nvim) - Happily develop on a remote machine, similar to VSCode's "Remote-SSH" plugin.
 
 ### Workflow / Competitive Programming
 
@@ -262,7 +268,7 @@ Collections of awesome neovim plugins.
 
 ### Workflow / Stats Tracking
 
-*   [gisketch/triforce.nvim](https://github.com/gisketch/triforce.nvim) - Gamified stat tracker with XP, levels, achievements, and activity heatmaps for your coding sessions with lualine integration.
+*   [gisketch/triforce.nvim (⭐332)](https://github.com/gisketch/triforce.nvim) - Gamified stat tracker with XP, levels, achievements, and activity heatmaps for your coding sessions with lualine integration.
 
 ## [Nov 09 - Nov 15, 2026](/content/2026/45/README.md)
 
@@ -307,7 +313,7 @@ Collections of awesome neovim plugins.
 
 ### AI / Diagnostics
 
-*   [mrwatts88/ghost.nvim](https://github.com/mrwatts88/ghost.nvim) - Write a question using a comment starting with `?` to get a response from your favourite LLM via virtual text.
+*   [mrwatts88/ghost.nvim (⭐3)](https://github.com/mrwatts88/ghost.nvim) - Write a question using a comment starting with `?` to get a response from your favourite LLM via virtual text.
 
 ### Programming Languages Support / Diagnostics
 
@@ -320,12 +326,12 @@ Collections of awesome neovim plugins.
 ### Colorscheme / Markdown and LaTeX
 
 *   [heritage-themes/heritage-themes.nvim (⭐4)](https://github.com/heritage-themes/heritage-themes.nvim) - ***`[TS][LSP][L/D][Lua]`*** A collection of 65 colorschemes drawn from the colour traditions of different cultures, with support for `lualine.nvim` and `gitsigns.nvim`.
-*   [RazikSF/lumina-themes](https://github.com/RazikSF/lumina-themes) - ***`[TS][LSP][L/D][Lua]`*** Fourteen colorschemes drawn from scenes, each in light and dark, plus a high-contrast pair.
+*   [RazikSF/lumina-themes (⭐4)](https://github.com/RazikSF/lumina-themes) - ***`[TS][LSP][L/D][Lua]`*** Fourteen colorschemes drawn from scenes, each in light and dark, plus a high-contrast pair.
 *   [kryptamine/gruber-darker-renaissance (⭐17)](https://github.com/kryptamine/gruber-darker-renaissance) - ***`[TS][LSP][Lua]`*** A dark, minimal colorscheme based on Gruber Darker.
 
 ### Startup / Cursorline
 
-*   [hawknewton/matrix-splash.nvim](https://github.com/hawknewton/matrix-splash.nvim) - Customizable Matrix-inspired splash screen.
+*   [hawknewton/matrix-splash.nvim (⭐7)](https://github.com/hawknewton/matrix-splash.nvim) - Customizable Matrix-inspired splash screen.
 
 ### Split and Window / Tmux
 
@@ -441,21 +447,21 @@ Collections of awesome neovim plugins.
 
 ### LSP
 
-*   [antosha417/nvim-lsp-file-operations](https://github.com/antosha417/nvim-lsp-file-operations) - File operations using built-in LSP support.
+*   [antosha417/nvim-lsp-file-operations (⭐445)](https://github.com/antosha417/nvim-lsp-file-operations) - File operations using built-in LSP support.
 *   [carldaws/miser.nvim (⭐39)](https://github.com/carldaws/miser.nvim) - Start LSP servers, run formatters on save, and launch tasks straight from the tools declared in a project's `mise.toml`.
 
 ### AI / Diagnostics
 
-*   [jaitd/fieldguide.nvim](https://github.com/jaitd/fieldguide.nvim) - Sidebar agent for your own config; will inform you if config still boots when changing it and provides answers from your installed plugins' docs, the versions on disk, and the live session.
+*   [jaitd/fieldguide.nvim (⭐6)](https://github.com/jaitd/fieldguide.nvim) - Sidebar agent for your own config; will inform you if config still boots when changing it and provides answers from your installed plugins' docs, the versions on disk, and the live session.
 
 ### Programming Languages Support / Diagnostics
 
-*   [ag-libs/lathe.nvim](https://github.com/ag-libs/lathe.nvim) - Java language server for Maven — code intelligence, diagnostics, run/test/debug, no classpath setup.
+*   [ag-libs/lathe.nvim (⭐5)](https://github.com/ag-libs/lathe.nvim) - Java language server for Maven — code intelligence, diagnostics, run/test/debug, no classpath setup.
 
 ### Utility / Cursorline
 
 *   [justinhj/battery.nvim (⭐76)](https://github.com/justinhj/battery.nvim) - Cross-platform battery status detection with a Lua API for statusline integration.
-*   [rifen/timescope](https://github.com/rifen/timescope) - Inspect numeric durations in code and view human-readable equivalents as inline virtual text.
+*   [rifen/timescope (⭐7)](https://github.com/rifen/timescope) - Inspect numeric durations in code and view human-readable equivalents as inline virtual text.
 
 ### Code Runner / Quickfix
 
@@ -463,7 +469,7 @@ Collections of awesome neovim plugins.
 
 ### UI / OS-specific
 
-*   [simifalaye/minibuffer.nvim](https://github.com/simifalaye/minibuffer.nvim) - Emacs-inspired lightweight, extensible interface for displaying prompts, messages and interactive input on a dedicated area.
+*   [simifalaye/minibuffer.nvim (⭐148)](https://github.com/simifalaye/minibuffer.nvim) - Emacs-inspired lightweight, extensible interface for displaying prompts, messages and interactive input on a dedicated area.
 
 ## [Sep 21 - Sep 27, 2026](/content/2026/38/README.md)
 
@@ -496,12 +502,12 @@ Collections of awesome neovim plugins.
 
 ### AI / Diagnostics
 
-*   [coder/claudecode.nvim](https://github.com/coder/claudecode.nvim) - Claude Code integration using the WebSocket-based MCP protocol, with selection and diagnostics context sharing plus inline diffs.
-    *   [hebercosfer/floating-claude.nvim](https://github.com/hebercosfer/floating-claude.nvim) - Floating terminal for [claudecode.nvim](https://github.com/coder/claudecode.nvim) that hides into a corner message, plus an inline mode.
+*   [coder/claudecode.nvim (⭐3.2k)](https://github.com/coder/claudecode.nvim) - Claude Code integration using the WebSocket-based MCP protocol, with selection and diagnostics context sharing plus inline diffs.
+    *   [hebercosfer/floating-claude.nvim (⭐4)](https://github.com/hebercosfer/floating-claude.nvim) - Floating terminal for [claudecode.nvim (⭐3.2k)](https://github.com/coder/claudecode.nvim) that hides into a corner message, plus an inline mode.
 
 ### Colorscheme / Markdown and LaTeX
 
-*   [rezniqov/soviet.nvim](https://github.com/rezniqov/soviet.nvim) - ***`[TS][LSP][L/D][Lua]`*** Warm colorschemes inspired by soviet visual culture.
+*   [rezniqov/soviet.nvim (⭐42)](https://github.com/rezniqov/soviet.nvim) - ***`[TS][LSP][L/D][Lua]`*** Warm colorschemes inspired by soviet visual culture.
 
 ### Bars and Lines / Colorscheme Switchers
 
@@ -519,7 +525,7 @@ Collections of awesome neovim plugins.
 
 ### Git / Quickfix
 
-*   [mm4cN/nvim-gitlab](https://github.com/mm4cN/nvim-gitlab) - GitLab CI/CD integration for browsing and running pipelines, inspecting jobs and logs, retrying jobs, and downloading artifacts.
+*   [mm4cN/nvim-gitlab (⭐3)](https://github.com/mm4cN/nvim-gitlab) - GitLab CI/CD integration for browsing and running pipelines, inspecting jobs and logs, retrying jobs, and downloading artifacts.
 
 ### Editing Support / Scrollbar
 
@@ -595,7 +601,7 @@ Collections of awesome neovim plugins.
 
 ### Programming Languages Support / Markdown and LaTeX
 
-*   [itsfernn/vimtex-follow](https://github.com/itsfernn/vimtex-follow) - Adds a toggleable "follow mode", synchronizing your PDF viewer with your cursor position.
+*   [itsfernn/vimtex-follow (⭐24)](https://github.com/itsfernn/vimtex-follow) - Adds a toggleable "follow mode", synchronizing your PDF viewer with your cursor position.
 
 ### Colorscheme / Markdown and LaTeX
 
@@ -652,7 +658,7 @@ Collections of awesome neovim plugins.
 
 ### Colorscheme / Markdown and LaTeX
 
-*   [Aejkatappaja/sora](https://github.com/Aejkatappaja/sora) - ***`[TS][LSP][Lua]`*** Deep blue-black dark colorscheme with one ethereal cyan accent, with matching ports for many terminal apps and tools.
+*   [Aejkatappaja/sora (⭐82)](https://github.com/Aejkatappaja/sora) - ***`[TS][LSP][Lua]`*** Deep blue-black dark colorscheme with one ethereal cyan accent, with matching ports for many terminal apps and tools.
 *   [brargenzilian/darcula-solid.nvim](https://codeberg.org/brargenzilian/darcula-solid.nvim) - ***`[TS][Lua]`*** A color-scheme that was heavily inspired by the JetBrains IntelliJ IDEA default theme, but was carefully refined to bring a more pleasant, aesthetic, and contrasting experience.
 
 ### Code Runner / Quickfix
@@ -4699,7 +4705,7 @@ Collections of awesome neovim plugins.
 
 *   [brendalf/mix.nvim (⭐28)](https://github.com/brendalf/mix.nvim) - Mix (from Elixir) wrapper plugin.
 *   [AckslD/swenv.nvim (⭐249)](https://github.com/AckslD/swenv.nvim) - Tiny plugin to quickly switch Python virtual environments without restarting.
-*   [gennaro-tedesco/nvim-jqx](https://github.com/gennaro-tedesco/nvim-jqx) - Interactive interface for JSON files.
+*   [gennaro-tedesco/nvim-jqx (⭐340)](https://github.com/gennaro-tedesco/nvim-jqx) - Interactive interface for JSON files.
 
 ### Programming Languages Support / Golang
 
@@ -5161,7 +5167,7 @@ Collections of awesome neovim plugins.
     *   [petertriho/cmp-git (⭐421)](https://github.com/petertriho/cmp-git) - `nvim-cmp` source for `git`.
     *   [lukas-reineke/cmp-under-comparator (⭐191)](https://github.com/lukas-reineke/cmp-under-comparator) - `nvim-cmp` function for better sorting.
     *   [SergioRibera/cmp-dotenv (⭐92)](https://github.com/SergioRibera/cmp-dotenv) - `nvim-cmp` source for environment variables (from system and `.env` files).
-    *   [valenyala/cmp-forge-remappings](https://github.com/valenyala/cmp-forge-remappings) - `nvim-cmp` source for Solidity imports in Foundry projects, with remapping-aware paths and symbol auto-import.
+    *   [valenyala/cmp-forge-remappings (⭐1)](https://github.com/valenyala/cmp-forge-remappings) - `nvim-cmp` source for Solidity imports in Foundry projects, with remapping-aware paths and symbol auto-import.
 
 ### Programming Languages Support / Markdown and LaTeX
 

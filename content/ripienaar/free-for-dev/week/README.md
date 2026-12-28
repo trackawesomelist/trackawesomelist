@@ -6,6 +6,42 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 [ [Daily](/content/ripienaar/free-for-dev/README.md) / Weekly / [Overview](/content/ripienaar/free-for-dev/readme/README.md) ]
 
+## [Jan 04 - Jan 10, 2027](/content/2026/53/README.md)
+
+### APIs, Data, and ML
+
+*   [Aceituno](https://aceituno.io) - European webhook gateway: avoid losing your webhooks. It has a dashboard with all your events, retries, replay, filters and rate limits. Comes with its own API and Terraform provider. The free account includes up to 10,000 events a month and 7 days of retention, no credit card needed.
+*   [MockAPI.com](https://mockapi.com/) - Create and host mock REST and GraphQL APIs with realistic data, stateful CRUD, simulated latency, rate limits, and error scenarios. Supports OpenAPI and Postman imports, and MCP integration for AI agents. Free forever with 3 projects, 25 endpoints per project, and 2,000 requests per month per project.
+
+### CI and CD
+
+*   [Zipline CI/CD](https://zipline.fast) - Ultra cheap ci runners, 5x cheaper then github with great performance. Free plan includes up to 12,000 vCPU-minutes every month (6,000 minutes on a 2 vCPU machine), no card needed.
+
+### Testing
+
+*   [Peekgate](https://peekgate.com/) - Test websites in live, cloud-hosted Chromium and Firefox browsers. Free 5-minute sessions, up to 5 sessions per day per IP. No signup required.
+
+### Security and PKI
+
+*   [RedBit SSL](https://ssl.redbit.net/) - SSL certificate issuance, management, and automation with guides for common services.  One domain certificate and its "www" subdomain are free for as long as you use the service.
+*   [Vetter](https://vetter.sh/) - Hourly IP blocklists of addresses caught attacking web servers, logins and ports, plus an IP lookup and AI Shield. Free for the 10,000 strongest attacker IPs, no signup needed.
+
+### Messaging and Streaming
+
+*   [EzDIS](https://www.ezdis.net/en/free-mqtt-broker) - Hosted Mosquitto MQTT broker (plus OCPP 1.6J/2.0.1 EV charger server and Traccar-compatible GPS server) with per-sensor credentials, 90-day history, and email alerts. Sensors included free forever (plus 1st EV charger, 1st GPS tracker, and 1st ZKTeco clock free, no credit card required).
+
+### Email
+
+*   [ValidBounce](https://validbounce.io/) - Email verification by web app, bulk upload and REST API. It checks syntax, MX and SMTP, includes specialist AOL and Yahoo mailbox validation, and flags disposable, role-based and catch-all addresses. Free tier: 100 free credits after email confirmation, then 100 more renewed automatically each month, no credit card required, plus 5 single checks per 24 hours without an account.
+
+### Tunneling, WebRTC, Web Socket Servers and Other Routers
+
+*   [Prontaro](https://prontaro.com) - Expose local services to public URL. Free HTTPS tunnels, MCP, inspector, OAuth with persistent URL. 2 tunnels / 40k requests/mo for free.
+
+### Issue Tracking and Project Management
+
+*   [Lemongraph](https://www.lemongraph.dev/) - Personal task manager and meeting point for daily priorities and AI agents over MCP. Free plan includes tasks from conversations, daily priorities, 3 integrations and 50 file drops/month.
+
 ## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
 
 ### APIs, Data, and ML
@@ -1141,7 +1177,7 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 ### Generative AI
 
-*   [Future AGI](https://futureagi.com) - Open-source platform to evaluate, observe, and improve LLM and AI agent apps, with tracing, evals, simulations, and guardrails. Free tier includes 50GB storage, 2K eval credits, 100K AI-gateway requests/month, 1M tokens of text agent simulation and 60 min of voice simulation, plus unlimited projects/seats and BYOK LLM-as-judge at $0 platform cost. [#opensource (⭐2.4k)](https://github.com/future-agi/future-agi)
+*   [Future AGI](https://futureagi.com) - Open-source platform to evaluate, observe, and improve LLM and AI agent apps, with tracing, evals, simulations, and guardrails. Free tier includes 50GB storage, 2K eval credits, 100K AI-gateway requests/month, 1M tokens of text agent simulation and 60 min of voice simulation, plus unlimited projects/seats and BYOK LLM-as-judge at $0 platform cost. [#opensource (⭐6.3k)](https://github.com/future-agi/future-agi)
 
 ### Web Hosting
 

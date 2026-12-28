@@ -6,6 +6,25 @@
 
 [ [Daily](/content/veelenga/awesome-crystal/README.md) / Weekly / [Overview](/content/veelenga/awesome-crystal/readme/README.md) ]
 
+## [Jan 04 - Jan 10, 2027](/content/2026/53/README.md)
+
+### Algorithms and Data structures
+
+*   [crystalg (⭐39)](https://github.com/tobiasgsmollett/crystalg) - A Generic Algorithm Library
+
+### Data Generators
+
+*   [prime (⭐3)](https://github.com/jkthorne/prime) - A prime number generator
+
+### Dependency Injection
+
+*   [HardWire (⭐24)](https://github.com/rwnx/hardwire) - A compile-time non-intrusive dependency injection system
+
+### Framework Components
+
+*   [mochi (⭐26)](https://github.com/andrewc910/mochi) - Authentication shard inspired by Devise supporting: Authenticable, Confirmable, Invitable & more
+*   [motion.cr (⭐54)](https://github.com/andrewc910/motion.cr) - Object oriented frontend library for Amber
+
 ## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
 
 ### C bindings
@@ -274,12 +293,6 @@
 
 *   [Crystal Shards for Ruby Gems (⭐21k)](https://github.com/crystal-lang/crystal/wiki/Crystal-Shards-for-Ruby-Gems) - A list of Ruby Gems and their Crystal Shards equivalents
 
-## [Apr 17 - Apr 23, 2023](/content/2023/16/README.md)
-
-### HTML Builders
-
-*   [blueprint (⭐84)](https://github.com/gunbolt/blueprint) - Write reusable and testable HTML templates in plain Crystal
-
 ## [Apr 10 - Apr 16, 2023](/content/2023/15/README.md)
 
 ### C bindings
@@ -522,22 +535,12 @@
 
 ## [Jun 14 - Jun 20, 2021](/content/2021/24/README.md)
 
-### Algorithms and Data structures
-
-*   [crystalg (⭐39)](https://github.com/tobyapi/crystalg) - A Generic Algorithm Library
-
 ### CLI Utils
 
 *   [oq (⭐207)](https://github.com/Blacksmoke16/oq) - A performant, and portable jq wrapper to facilitate the consumption and output of formats other than JSON; using [jq (⭐37k)](https://github.com/stedolan/jq) filters to transform the data
 
-### Dependency Injection
-
-*   [HardWire (⭐24)](https://github.com/jerometwell/hardwire) - A compile-time non-intrusive dependency injection system
-
 ### Framework Components
 
-*   [mochi (⭐26)](https://github.com/awcrotwell/mochi) - Authentication shard inspired by Devise supporting: Authenticable, Confirmable, Invitable & more
-*   [motion.cr (⭐54)](https://github.com/awcrotwell/motion.cr) - Object oriented frontend library for Amber
 *   [tourmaline (⭐167)](https://github.com/protoncr/tourmaline) - Telegram bot framework with an API loosely based on [telegraf.js](https://telegraf.js.org/)
 
 ### Misc
@@ -648,10 +651,6 @@
 *   [celestine (⭐95)](https://github.com/celestinecr/celestine) - Create SVG images using a DSL
 
 ## [Nov 09 - Nov 15, 2020](/content/2020/45/README.md)
-
-### Blockchain
-
-*   [Axentro (⭐191)](https://github.com/Axentro/Axentro) - A custom blockchain platform
 
 ### Data Formats
 
@@ -858,10 +857,6 @@
 ### CLI Builders
 
 *   [Keimeno (⭐17)](https://github.com/robacarp/keimeno) -  A lightweight text user interface library in Crystal
-
-### Data Generators
-
-*   [prime (⭐3)](https://github.com/wontruefree/prime) - A prime number generator
 
 ### Machine Learning
 
@@ -1548,7 +1543,6 @@
 
 ### Third-party APIs
 
-*   [GDAX (⭐7)](https://github.com/mccallofthewild/gdax) - GDAX REST and WebSocket API Wrapper with request signing
 *   [mixpanel-crystal (⭐0)](https://github.com/petoem/mixpanel-crystal) - A library for sending events to Mixpanel
 
 ### DevOps
@@ -1772,11 +1766,6 @@
 ### Framework Components
 
 *   [kemal-session (⭐66)](https://github.com/kemalcr/kemal-session) - Session handler for Kemal
-
-### Third-party APIs
-
-*   [crystal-darksky (⭐8)](https://github.com/sb89/crystal-darksky) - Wrapper for the [Dark Sky](https://darksky.net) API
-*   [crystal-swapi (⭐5)](https://github.com/sb89/crystal-swapi) - Star Wars API (SWAPI) wrapper
 
 ## [Mar 20 - Mar 26, 2017](/content/2017/12/README.md)
 
