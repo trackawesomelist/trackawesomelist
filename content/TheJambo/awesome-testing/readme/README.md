@@ -249,7 +249,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 *   [TestLink (⭐1.6k)](https://github.com/TestLinkOpenSourceTRMS/testlink-code) - Open-source test case management system.
 *   [Testomatio](https://testomat.io/) - Modern TCMS allowing sync of manual and automated tests.
 *   [wardenIQ (⭐25)](https://github.com/adlerqa/wardeniq) - Open-source (MIT), self-hosted test intelligence: generates test cases from requirement documents with an LLM and checks the real code against them for coverage.
-*   [workspace-qa-base (⭐1)](https://github.com/manu6691-creator/workspace-qa-base) - Open-source QA workspace that runs AI locally with Ollama, Qwen and Playwright MCP across the full testing flow, with a Windows setup guide and sample tests.
+*   [workspace-qa-base (⭐2)](https://github.com/manu6691-creator/workspace-qa-base) - Open-source QA workspace that runs AI locally with Ollama, Qwen and Playwright MCP across the full testing flow, with a Windows setup guide and sample tests.
 
 ### Test Data Management
 
@@ -354,7 +354,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 *   [behave (⭐25)](https://github.com/emirmrkaljevic/behave) - Records how a command-line tool behaves (flags, stdin, exit codes, edge cases) as golden tests and replays them against another implementation, e.g. a Rust or Go rewrite.
 *   [VeriSpec (⭐2)](https://github.com/godikemahesh/verispec) - Spec-driven quality engineering framework that turns specifications into traceable test strategies, native test suites, and continuous release evidence.
 *   [Time-Provider (⭐1)](https://github.com/jaenyf/time-provider) - JavaScript/TypeScript clock and timer injection with deterministic runtimes, so time-dependent tests run instantly and identically every time.
-*   [Testence (⭐10)](https://github.com/kiselas/testence) - Browser testing framework that checks UI results against API state and saves the evidence in an HTML report.
+*   [Testence (⭐11)](https://github.com/kiselas/testence) - Browser testing framework that checks UI results against API state and saves the evidence in an HTML report.
 *   [9lives (⭐7)](https://github.com/Quality-Max/9lives-runner) - Runs a single Playwright Test spec across Chromium, Android and iOS Simulator using a shared API. Native drivers are experimental.
 *   [shopify-function-tester (⭐1)](https://github.com/Rabin-p/shopify-function-tester) - Fails tests when a Shopify Function goes over the instruction limit or has an input query Shopify would reject. Includes a CLI check plus Vitest and Jest matchers.
 
@@ -389,6 +389,10 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 *   [stale-skips (⭐0)](https://github.com/stavares843/stale-skips) - Open-source (MIT) Playwright reporter and CLI that find skipped and fixme tests whose Jira, Linear or GitHub issue is already resolved, with static scanning for Jest, Vitest, Mocha and Cypress.
 *   [GitBills (⭐1)](https://github.com/fitzss/gitbills) - Zero-dependency (MIT) CLI, GitHub Action, and Streamable-HTTP MCP server (`https://gitbills.com/mcp`) for PR security X-Ray (14-rule static preflight), `AGENTS.md` policy gating, and zero-network Linux `bwrap` fail-before/pass-after execution proofs.
 *   [Incomplete-Fix Guard Action (⭐0)](https://github.com/Liebreich-Software/incomplete-fix-guard-action) - Zero-dependency (MIT) pure Python 3 stdlib GitHub Action that inspects PR diffs to catch security fixes applied in one place while missing from sibling routes, serializers, checks, or tests — zero external egress.
+
+### Property-Based Testing & Fuzzing
+
+*   [coag (⭐0)](https://github.com/elcoosp/coag) - Property-testing and fuzzing campaign engine for Blood.
 
 ## Books
 

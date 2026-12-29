@@ -22,6 +22,10 @@ A curated list of testing resources
 
 *   [Email Validation test addresses](https://email-validation.org/docs/test-addresses/) - Fixed synthetic email addresses and expected status, reason and action for signup and integration tests, with zero-credit sandbox requests and no mail-server contact; requires a valid API key.
 
+### Software / Property-Based Testing & Fuzzing
+
+*   [coag (⭐0)](https://github.com/elcoosp/coag) - Property-testing and fuzzing campaign engine for Blood.
+
 ## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
 
 ### Software / AI & LLM Testing
@@ -60,7 +64,7 @@ A curated list of testing resources
 
 *   [Incomplete-Fix Guard Action (⭐0)](https://github.com/Liebreich-Software/incomplete-fix-guard-action) - Zero-dependency (MIT) pure Python 3 stdlib GitHub Action that inspects PR diffs to catch security fixes applied in one place while missing from sibling routes, serializers, checks, or tests — zero external egress.
 
-### Training (Includes developer training for automation testers) / Static Analysis
+### Training (Includes developer training for automation testers) / Property-Based Testing & Fuzzing
 
 *   [QuickSummit redirect regression exercise](https://quicksummit.net/migration-desk-demo/#recheck) - Compare two crawls of 500 URLs in a spreadsheet to find a new redirect error even though the failure count stays the same. Free ZIP with instructions, six CSVs and an answer key.
 
@@ -102,7 +106,7 @@ A curated list of testing resources
 
 ### Software / Test Management
 
-*   [workspace-qa-base (⭐1)](https://github.com/manu6691-creator/workspace-qa-base) - Open-source QA workspace that runs AI locally with Ollama, Qwen and Playwright MCP across the full testing flow, with a Windows setup guide and sample tests.
+*   [workspace-qa-base (⭐2)](https://github.com/manu6691-creator/workspace-qa-base) - Open-source QA workspace that runs AI locally with Ollama, Qwen and Playwright MCP across the full testing flow, with a Windows setup guide and sample tests.
 
 ### Software / Browser Extensions & Utilities
 
@@ -117,14 +121,14 @@ A curated list of testing resources
 ### Software / Test Automation Frameworks
 
 *   [MorphProof (⭐0)](https://github.com/nazeeh111/MorphProof) - Compares numerical Python code with its Rust transformation in separate processes and reports mismatches with minimized counterexamples.
-*   [Testence (⭐10)](https://github.com/kiselas/testence) - Browser testing framework that checks UI results against API state and saves the evidence in an HTML report.
+*   [Testence (⭐11)](https://github.com/kiselas/testence) - Browser testing framework that checks UI results against API state and saves the evidence in an HTML report.
 *   [9lives (⭐7)](https://github.com/Quality-Max/9lives-runner) - Runs a single Playwright Test spec across Chromium, Android and iOS Simulator using a shared API. Native drivers are experimental.
 
 ### Software / Documentation Testing
 
 *   [stranger-suite (⭐0)](https://github.com/RakTikoo/stranger-suite) - Tests whether a project's README and API docs work for a newcomer who has never seen the project.
 
-### Training (Includes developer training for automation testers) / Static Analysis
+### Training (Includes developer training for automation testers) / Property-Based Testing & Fuzzing
 
 *   [CodeKru](https://tools.codekru.com/) - Hands-on Selenium (Java, Python), Playwright and REST Assured exercises that run in the browser on real Chrome and are checked instantly, plus free online Selenium and Playwright compilers. The first lessons of each course are free.
 
@@ -199,11 +203,11 @@ A curated list of testing resources
 
 *   [dead-tests (⭐1)](https://github.com/dylanpulver/dead-tests) - Finds tests that never run or can never fail, across Python, Java, Kotlin, C#, PHP, Ruby, Go, Rust and JS/TS.
 
-### Training (Includes developer training for automation testers) / Static Analysis
+### Training (Includes developer training for automation testers) / Property-Based Testing & Fuzzing
 
 *   [QA-ace](https://qa-ace.com/en) - Free glossary covering multiple ISTQB certifications, certification guides, and an interactive exam simulator.
 
-### Blogs / Static Analysis
+### Blogs / Property-Based Testing & Fuzzing
 
 *   [TesterPath](https://testerpath.com/)
 *   [Testland](https://testland.io/blog)
@@ -250,7 +254,7 @@ A curated list of testing resources
 
 *   [Ghostframe Replay (⭐2)](https://github.com/zakariagharzouli/project-ghostframe) - A screenshot that replays its own steps: clicks, timings and notes are encoded in a strip of pixels at the bottom of a JPEG, then replayed in the browser, with no account. MIT.
 
-### Blogs / Static Analysis
+### Blogs / Property-Based Testing & Fuzzing
 
 *   [AI Testing Guide](https://aitestingguide.com/)
 
@@ -441,7 +445,7 @@ A curated list of testing resources
 
 *   [SmartBench (⭐53)](https://github.com/xianyu-sheng/SmartBench) - Open-source CLI for evidence-constrained code audits: deterministic static analysis owns the facts and LLM hypotheses must be validated against the code before they become findings.
 
-### Newsletters / Static Analysis
+### Newsletters / Property-Based Testing & Fuzzing
 
 *   [RoleGig QA & Testing](https://rolegig.com/qa-testing/) - Weekly list of QA, test automation and SDET jobs in India, the US, Canada, Europe, Australia and the Gulf.
 
@@ -583,7 +587,7 @@ A curated list of testing resources
 
 *   [Bruno (⭐49k)](https://github.com/usebruno/bruno) - Open-source API client for exploring and testing APIs.
 
-### Training (Includes developer training for automation testers) / Static Analysis
+### Training (Includes developer training for automation testers) / Property-Based Testing & Fuzzing
 
 *   [FrontRow (⭐9)](https://github.com/majdukovic/frontrow) - Open source React Native mobile app built as a hands on training surface for QA automation. Cross platform testIDs work across Maestro, Appium, Espresso and XCUITest, and a deep QA Debug Menu lets trainees force the failure modes that actually bite in production (4xx, 5xx, timeouts, offline, denied permissions, declined IAP, expired tokens) without flaky backends.
 
@@ -665,7 +669,7 @@ A curated list of testing resources
 *   [RatedWithAI](https://ratedwithai.com) - AI-powered website accessibility scanner that checks for ADA and WCAG 2.2 compliance with instant actionable audits.
 *   [WAVE](https://wave.webaim.org/) - Suite of evaluation tools that helps authors make their web content more accessible to individuals with disabilities.
 
-### Blogs / Static Analysis
+### Blogs / Property-Based Testing & Fuzzing
 
 *   [And others (⭐119)](https://github.com/ChristoWolf/awesome-testing-blogs)
 
@@ -698,7 +702,7 @@ A curated list of testing resources
 *   [flutter-skill (⭐417)](https://github.com/ai-dashboad/flutter-skill) - AI-powered E2E testing via MCP for Flutter, React Native, iOS, Android, Electron, Tauri, KMP, and .NET MAUI. Zero test code.
 *   [TestMu AI (formerly LambdaTest)](https://www.testmuai.com) - Full-Stack Agentic AI Quality Engineering platform that empowers teams to test intelligently and ship faster.
 
-### Newsletters / Static Analysis
+### Newsletters / Property-Based Testing & Fuzzing
 
 *   [Coding Jag](https://www.testmuai.com/newsletter) - Your weekly dose of the latest in AI, Testing, Development, CI/CD, and Automation—keeping you ahead of the curve.
 
@@ -857,7 +861,7 @@ A curated list of testing resources
 
 *   [RestQA (⭐93)](https://github.com/restqa/restqa) - REST API testing framework based on Gherkin.
 
-### Training (Includes developer training for automation testers) / Static Analysis
+### Training (Includes developer training for automation testers) / Property-Based Testing & Fuzzing
 
 *   [BBST Testing Courses](https://bbst.courses/bbst-testingeducation-materials/) - The famous Black Box Software Testing (BBST) courses are university level courses on Software Test Foundations, Bug Reporting and Test Design. These materials have been creative commons licensed for use by anyone. Includes articles, slides and video lectures.
 
@@ -887,13 +891,13 @@ A curated list of testing resources
 
 ## [Nov 22 - Nov 28, 2021](/content/2021/47/README.md)
 
-### Books / Static Analysis
+### Books / Property-Based Testing & Fuzzing
 
 *   [Effective Software Testing](https://www.manning.com/books/effective-software-testing) - A hands-on guide for developers on how to create high quality tests in a systematic and effective way.
 
 ## [Oct 25 - Oct 31, 2021](/content/2021/43/README.md)
 
-### Books / Static Analysis
+### Books / Property-Based Testing & Fuzzing
 
 *   [The Art of Unit Testing, Third Edition](https://www.manning.com/books/the-art-of-unit-testing-third-edition) - A book that guides you step by step from your first simple unit tests to building complete test sets that are maintainable, readable, and trustworthy.
 *   [Testing Web APIs](https://www.manning.com/books/testing-web-apis) - Guarantee the quality and consistency of your web APIs by implementing an automated testing process.
@@ -918,7 +922,7 @@ A curated list of testing resources
 
 ## [Apr 05 - Apr 11, 2021](/content/2021/14/README.md)
 
-### Blogs / Static Analysis
+### Blogs / Property-Based Testing & Fuzzing
 
 *   [Automation Panda](https://automationpanda.com/)
 
@@ -930,25 +934,25 @@ A curated list of testing resources
 
 ## [Dec 07 - Dec 13, 2020](/content/2020/49/README.md)
 
-### Newsletters / Static Analysis
+### Newsletters / Property-Based Testing & Fuzzing
 
 *   [Software Testing Weekly](https://softwaretestingweekly.com/) - A curated round-up of the best software testing news and tools published every Friday.
 
 ## [Oct 19 - Oct 25, 2020](/content/2020/42/README.md)
 
-### Blogs / Static Analysis
+### Blogs / Property-Based Testing & Fuzzing
 
 *   [Softwaretester Blog](https://www.softwaretester.blog/)
 
 ## [May 18 - May 24, 2020](/content/2020/20/README.md)
 
-### Books / Static Analysis
+### Books / Property-Based Testing & Fuzzing
 
 *   [Testing JavaScript Applications](https://www.manning.com/books/testing-javascript-applications) - A book about JavaScript testing tools and techniques for developers.
 
 ## [May 04 - May 10, 2020](/content/2020/18/README.md)
 
-### Books / Static Analysis
+### Books / Property-Based Testing & Fuzzing
 
 *   [Chaos Engineering: Crash test your applications](https://www.manning.com/books/chaos-engineering) - A book on how to design and execute controlled software failure experiments.
 
@@ -974,7 +978,7 @@ A curated list of testing resources
 
 ## [Nov 25 - Dec 01, 2019](/content/2019/47/README.md)
 
-### Blogs / Static Analysis
+### Blogs / Property-Based Testing & Fuzzing
 
 *   [Nikita Sobolev](https://sobolevn.me/)
 
@@ -1024,7 +1028,7 @@ A curated list of testing resources
 
 *   [TestLink (⭐1.6k)](https://github.com/TestLinkOpenSourceTRMS/testlink-code) - Open-source test case management system.
 
-### Books / Static Analysis
+### Books / Property-Based Testing & Fuzzing
 
 *   [The Scrum Field Guide, Agile advice for your first year and beyond](https://amzn.to/2OERKEm) - Why you might want to move your company to Agile and great practical advice on how to do it.
 *   [Agile Testing: A Practical Guide](https://amzn.to/2n1K2aG) - A how to guide for those looking to transition to an Agile as a tester and also how the authors work on their Agile teams.
@@ -1036,7 +1040,7 @@ A curated list of testing resources
 
 ## [Jun 04 - Jun 10, 2018](/content/2018/23/README.md)
 
-### Blogs / Static Analysis
+### Blogs / Property-Based Testing & Fuzzing
 
 *   [Janet Gregory](http://janetgregory.ca/blog/)
 
@@ -1109,7 +1113,7 @@ A curated list of testing resources
 
 *   [Yslow](http://yslow.org/) - Analyze web page performance based on Yahoo!'s rules.
 
-### Training (Includes developer training for automation testers) / Static Analysis
+### Training (Includes developer training for automation testers) / Property-Based Testing & Fuzzing
 
 *   [Coursera](https://www.coursera.org/) - Online courses from top universities.
 *   [Cybrary](https://www.cybrary.it/) - Online free security training.

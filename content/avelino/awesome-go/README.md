@@ -6,6 +6,12 @@ A curated list of awesome Go frameworks, libraries and software
 
 [ Daily / [Weekly](/content/avelino/awesome-go/week/README.md) / [Overview](/content/avelino/awesome-go/readme/README.md) ]
 
+## [Dec 29, 2026](/content/2026/12/29/README.md)
+
+### Other Software / Libraries for creating HTTP middleware
+
+*   [Gotenberg (⭐14k)](https://github.com/gotenberg/gotenberg) - A Docker-based API for converting documents, HTML and web pages to PDF, with merging, signing and archiving.
+
 ## [Dec 28, 2026](/content/2026/12/28/README.md)
 
 ### Parsers/Encoders/Decoders
@@ -162,7 +168,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ### Networking
 
-*   [go-routeros (⭐1)](https://github.com/Cepat-Kilat-Teknologi/go-routeros) - Client for the MikroTik RouterOS REST API and API protocol.
+*   [go-routeros (⭐4)](https://github.com/Cepat-Kilat-Teknologi/go-routeros) - Client for the MikroTik RouterOS REST API and API protocol.
 
 ### Security
 
@@ -1342,7 +1348,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ### Server Applications
 
-*   [whois (⭐67)](https://github.com/KincaidYang/whois) - Self-hosted WHOIS/RDAP query service and MCP server for domains, IPv4/IPv6 addresses, CIDRs and ASNs.
+*   [whois (⭐68)](https://github.com/KincaidYang/whois) - Self-hosted WHOIS/RDAP query service and MCP server for domains, IPv4/IPv6 addresses, CIDRs and ASNs.
 
 ## [Jul 12, 2026](/content/2026/07/12/README.md)
 
@@ -2965,7 +2971,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ### Game Development
 
-*   [Pixel (⭐392)](https://github.com/gopxl/pixel) - Hand-crafted 2D game library in Go.
+*   [Pixel (⭐393)](https://github.com/gopxl/pixel) - Hand-crafted 2D game library in Go.
 
 ### Security
 
@@ -3488,7 +3494,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ### Game Development
 
-*   [ecs (⭐178)](https://github.com/andygeiss/ecs) - Build your own Game-Engine based on the Entity Component System concept in Golang.
+*   [ecs (⭐179)](https://github.com/andygeiss/ecs) - Build your own Game-Engine based on the Entity Component System concept in Golang.
 
 ### Validation
 
@@ -4811,7 +4817,7 @@ A curated list of awesome Go frameworks, libraries and software
 *   [cookiestxt (⭐23)](https://github.com/mengzhuo/cookiestxt) - provides a parser of cookies.txt file format.
 *   [go-guardian (⭐612)](https://github.com/shaj13/go-guardian) - Go-Guardian is a golang library that provides a simple, clean, and idiomatic way to create powerful modern API and web authentication that supports LDAP, Basic, Bearer token, and Certificate based authentication.
 *   [jeff (⭐270)](https://github.com/abraithwaite/jeff) - Simple, flexible, secure, and idiomatic web session management with pluggable backends.
-*   [jwt (⭐687)](https://github.com/cristalhq/jwt) - Safe, simple, and fast JSON Web Tokens for Go.
+*   [jwt (⭐686)](https://github.com/cristalhq/jwt) - Safe, simple, and fast JSON Web Tokens for Go.
 *   [oauth2 (⭐5.9k)](https://github.com/golang/oauth2) - Successor of goauth2. Generic OAuth 2.0 package that comes with JWT, Google APIs, Compute Engine, and App Engine support.
 
 ### Bot Building
@@ -6306,10 +6312,10 @@ A curated list of awesome Go frameworks, libraries and software
 *   [douceur (⭐263)](https://github.com/aymerick/douceur) - CSS inliner for your HTML emails.
 *   [email (⭐2.8k)](https://github.com/jordan-wright/email) - A robust and flexible email library for Go.
 *   [email-verifier (⭐1.7k)](https://github.com/AfterShip/email-verifier) - A Go library for email verification without sending any emails.
-*   [go-dkim (⭐99)](https://github.com/toorop/go-dkim) - DKIM library, to sign & verify email.
+*   [go-dkim (⭐100)](https://github.com/toorop/go-dkim) - DKIM library, to sign & verify email.
 *   [go-imap (⭐2.4k)](https://github.com/emersion/go-imap) - IMAP library for clients and servers.
 *   [go-message (⭐464)](https://github.com/emersion/go-message) - Streaming library for the Internet Message Format and mail messages.
-*   [go-premailer (⭐210)](https://github.com/vanng822/go-premailer) - Inline styling for HTML mail in Go.
+*   [go-premailer (⭐211)](https://github.com/vanng822/go-premailer) - Inline styling for HTML mail in Go.
 *   [go-simple-mail (⭐700)](https://github.com/xhit/go-simple-mail) - Very simple package to send emails with SMTP Keep Alive and two timeouts: Connect and Send.
 *   [Hectane (⭐226)](https://github.com/hectane/hectane) - Lightweight SMTP client providing an HTTP API.
 *   [hermes (⭐3k)](https://github.com/matcornic/hermes) - Golang package that generates clean, responsive HTML e-mails.
@@ -6990,7 +6996,7 @@ A curated list of awesome Go frameworks, libraries and software
 *   [go-glmatrix (⭐11)](https://github.com/technohippy/go-glmatrix) - Go port of [glMatrix](https://glmatrix.net/) library.
 *   [goxjs/gl (⭐174)](https://github.com/goxjs/gl) - Go cross-platform OpenGL bindings (OS X, Linux, Windows, browsers, iOS, Android).
 *   [goxjs/glfw (⭐84)](https://github.com/goxjs/glfw) - Go cross-platform glfw library for creating an OpenGL context and receiving events.
-*   [mathgl (⭐610)](https://github.com/go-gl/mathgl) - Pure Go math package specialized for 3D math, with inspiration from GLM.
+*   [mathgl (⭐609)](https://github.com/go-gl/mathgl) - Pure Go math package specialized for 3D math, with inspiration from GLM.
 
 ### ORM
 
@@ -7603,7 +7609,7 @@ A curated list of awesome Go frameworks, libraries and software
 *   [php-parser (⭐957)](https://github.com/z7zmey/php-parser) - A Parser for PHP written in Go.
 *   [staticcheck (⭐7k)](https://github.com/dominikh/go-tools/tree/master/cmd/staticcheck) - staticcheck is `go vet` on steroids, applying a ton of static analysis checks you might be used to from tools like ReSharper for C#.
 *   [tickgit (⭐324)](https://github.com/augmentable-dev/tickgit) - CLI and go package for surfacing code comment TODOs (in any language) and applying a `git blame`to identify the author.
-*   [todocheck (⭐440)](https://github.com/preslavmihaylov/todocheck) - Static code analyser which links TODO comments in code with issues in your issue tracker.
+*   [todocheck (⭐441)](https://github.com/preslavmihaylov/todocheck) - Static code analyser which links TODO comments in code with issues in your issue tracker.
 *   [unconvert (⭐390)](https://github.com/mdempsky/unconvert) - Remove unnecessary type conversions from Go source.
 *   [validate (⭐62)](https://github.com/mccoyst/validate) - Automatically validates struct fields with tags.
 

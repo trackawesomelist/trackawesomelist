@@ -620,7 +620,7 @@ Inspired by [Awesome lists (⭐554k)](https://github.com/sindresorhus/awesome) a
 *   [Follow](https://follow.is/) <sup>[1478](https://t.me/s/aboutrss/1478), [1489](https://t.me/s/aboutrss/1489)</sup> [![Online][Online icon]](https://app.follow.is/)[![Windows][Windows icon]](https://follow.is/download)[![Mac][Mac icon]](https://follow.is/download)[![Linux][Linux icon]](https://follow.is/download)![AI][AI icon]
 *   [Social Reader (⭐20)](https://github.com/hyphacoop/reader.distributed.press) [![Online][Online icon]](https://reader.distributed.press/) [![Open-Source Software][oss icon]](https://github.com/hyphacoop/reader.distributed.press)![Freeware][freeware icon]
 *   [Proofite](https://proofite.com/) [![Online][Online icon]](https://proofite.com/)[![Android][Android icon]](https://play.google.com/store/apps/details?id=com.proofite.app)![AI][AI icon][![MCP][MCP icon]](https://proofite.com/mcp) : AI daily digest of your feeds, newsletters and web searches, also as a podcast; an [MCP server](https://proofite.com/mcp) lets an AI assistant retune what reaches you.
-*   [IntelCue RSS Reader](https://www.intelcue.ai/tools/rss-reader): free web reader with no signup and no feed limit, keeps subscriptions, read marks and saved items in browser local storage, auto-discovers a feed from a site URL, and supports OPML import/export, full-text search and a keyword watchlist ![Online][Online icon]![Freeware][freeware icon]
+*   [IntelCue RSS Reader](https://www.intelcue.ai/tools/rss-reader): free web reader with no signup, no feed limit and no ads, keeps subscriptions, read marks and saved items in browser local storage, auto-discovers a feed from a site URL, reads RSS, Atom, RDF and JSON Feed, and supports OPML import/export, keyboard shortcuts and a keyword watchlist ![Online][Online icon]![Freeware][freeware icon]
 *   [Feeddi](https://feeddi.com/) ![Online][Online icon][![Android][Android icon]](https://play.google.com/store/apps/details?id=com.feeddi)[![Chrome][Chrome icon]](https://chromewebstore.google.com/detail/feeddide-abone-ol/hdiigdlnndhpjdcjbgddiddnboobphpc)[![Firefox][Firefox icon]](https://addons.mozilla.org/addon/subscribe-in-feeddi/)![Freeware][freeware icon]
 *   [Sublime Feed](https://sublimefeed.com/) : an RSS reader without unread counts, free for five feeds then $4/month or $40/year ![Online][Online icon]
 *   [FeedNest](https://www.feednest.com/) : a hosted RSS reader for sites, blogs, podcasts and YouTube channels, with a free tier of 150 feeds, and an MCP server ![Online][Online icon][![iOS][iPhone icon]](https://apps.apple.com/app/id6770888729)[![Android][Android icon]](https://play.google.com/store/apps/details?id=com.feednest.android.app)[![MCP][MCP icon]](https://www.feednest.com/integrations)
@@ -1491,7 +1491,7 @@ Inspired by [Awesome lists (⭐554k)](https://github.com/sindresorhus/awesome) a
 ### RSS2ARCHIVE
 
 *   [ArchiveBox](https://archivebox.io/) <sup>[560](https://t.me/s/aboutrss/560)</sup> [![Open-Source Software][oss icon]](https://github.com/pirate/ArchiveBox)
-*   [Karakeep (⭐31k)](https://github.com/karakeep-app/karakeep)
+*   [Karakeep (⭐32k)](https://github.com/karakeep-app/karakeep)
 *   [Django link archive (⭐151)](https://github.com/rumca-js/Django-link-archive)
 *   [RSS Librarian](https://www.rsslibrarian.ch/librarian.php) [![Open-Source Software][oss icon]](https://github.com/thefranke/rss-librarian)
 
@@ -1606,6 +1606,7 @@ Inspired by [Awesome lists (⭐554k)](https://github.com/sindresorhus/awesome) a
 *   ~~[RSS of only top-level comments](https://www.reddit.com/r/rss/comments/ekffc2/is_it_possible_to_have_an_rss_of_only_toplevel/)~~ <sup>[341](https://t.me/s/aboutrss/341)</sup>
 *   ~~[reddit.0qz.fun](https://reddit.0qz.fun/)~~ <sup>[555](https://t.me/s/aboutrss/555)</sup>: improved reddit rss feed supports videos, gifs, and images
 *   ~~[Reddit Top RSS](https://reddit-top-rss.herokuapp.com/)~~ <sup>[1206](https://t.me/s/aboutrss/1206)</sup> [![Open-Source Software][oss icon]](https://github.com/johnwarne/reddit-top-rss/)
+*   [reddit-rss (⭐563)](https://github.com/redditapis/reddit-rss) [![Open-Source Software][oss icon]](https://github.com/redditapis/reddit-rss) : self-hosted RSS, Atom and JSON Feed for subreddits, comment threads, search and users, for readers that broke when Reddit turned off its .rss feeds; needs a paid redditapis.com API key
 
 ### Tumblr RSS fix
 

@@ -6,6 +6,39 @@ A collection of ZSH frameworks, plugins, themes and tutorials.
 
 [ Daily / [Weekly](/content/unixorn/awesome-zsh-plugins/week/README.md) / [Overview](/content/unixorn/awesome-zsh-plugins/readme/README.md) ]
 
+## [Dec 29, 2026](/content/2026/12/29/README.md)
+
+### [wayu](https://github.com/dvrd/wayu)
+
+*   Multi-shell -- Automatic Bash/ZSH/Fish detection with shell-specific config files
+*   Native shell -- Run wayu for interactive editing, history, and directory jumps
+*   PATH management -- Keyed entries in `entries.json` with deduplication and validation
+*   Alias & constants -- Add, remove, list with input validation and reserved word checking
+*   Fuzzy matching -- Smart search with acronym support (e.g., faak → `FIREWORKS_AI_API_KEY`)
+*   Completions -- Manage shell completion scripts (ZSH, Bash, Fish)
+*   Plugin management -- Install, enable/disable, and prioritize shell plugins with dependency resolution
+*   Built-in autosuggestions -- opt-in fish-like history suggestions for ZSH (\[autosuggest] enabled = true), without wrapping every `zle` widget like the zsh-autosuggestions plugin
+*   Built-in syntax highlighting colors commands as you type in ZSH and the native Wayu shell. Enable it with \[settings] highlight = true and customize colors with highlight\_styles.
+*   Functions and scripts -- shell functions (wayu function, sourced at startup) and standalone executables in any language (wayu script: swift compiled, python/ruby/node/bun/shells/... linked) on `PATH`; existing scripts can be imported
+*   Backup & restore -- Up to five distinct restore points per backed-up file
+*   Shared shell entries -- Use the same `PATH` entries, aliases and constants in Bash, Zsh, and Fish
+*   Plugin reconstruction -- Restore missing checkouts from synced metadata, preserving recorded revisions and settings
+*   Dry-run mode -- Preview any change before applying it
+*   Scriptable -- BSD sysexits.h exit codes and explicit confirmation for destructive changes
+*   Standalone core -- No interpreter required for the CLI; plugins use `git`, and scripts use their language's interpreter or compiler\*
+
+### Raw ZSH
+
+*   [My Perfect ZSH (⭐5)](https://github.com/GFardad/my-perfect-zsh) - A fast, private, reversible Linux-first ZSH setup with pinned modules, a smart two-stage Tab, 50 ms warm startup, and zero network calls at startup.
+
+### Plugins / [superconsole](https://github.com/alexchmykhalo/superconsole) - Windows-only
+
+*   [podman (⭐0)](https://github.com/gajaguar/omz-podman) - Systematic [podman](https://podman.io/) aliases and completion, with an alias checker.
+
+### ZSH Tools / [superconsole](https://github.com/alexchmykhalo/superconsole) - Windows-only
+
+*   [BitBuddy (⭐4)](https://github.com/Amh-Falizi/BitBuddy) - Zero-dependency browser studio for designing pixel or ASCII terminal pets and exporting them to PowerShell, Bash, or ZSH.
+
 ## [Dec 24, 2026](/content/2026/12/24/README.md)
 
 ### [immunity](https://github.com/wispsy/immunity)
@@ -26,7 +59,6 @@ A collection of ZSH frameworks, plugins, themes and tutorials.
 *   [pesadao (⭐0)](https://github.com/romajs/pesadao-zsh-plugin) - Learns how long your builds, tests, and other terminal commands usually take. If a run is unusually slow, it alerts you while the command is still running. Use the report to see recent timings and compare runs.
 *   [xdg (⭐1)](https://github.com/johnstonskj/zsh-xdg-plugin) - XDG directory environment plugin for ZSH. Adds package path helper functions.
 *   [zshcp (0mykull) (⭐4)](https://github.com/0mykull/zshcp) - A lightweight and intuitive clipboard management plugin for ZSH that enhances your command-line workflow with easy copy-paste operations.
-*   [zshcp (michaelsousajr (⭐4)](https://github.com/michaelsousajr/zshcp) - A lightweight and intuitive clipboard management plugin for Zsh that enhances your command-line workflow with easy copy-paste operations.
 
 ### Completions / [superconsole](https://github.com/alexchmykhalo/superconsole) - Windows-only
 
@@ -102,7 +134,7 @@ A collection of ZSH frameworks, plugins, themes and tutorials.
 
 ### Plugins / [superconsole](https://github.com/alexchmykhalo/superconsole) - Windows-only
 
-*   [omp (⭐1)](https://github.com/sternenfluss/omp-zsh) - command integration and session-aware Starship prompt indicator for [Oh My Pi](https://omp.sh/). Includes [fzf (⭐85k)](https://github.com/junegunn/fzf) pickers, inline tool approvals and a session-aware starship prompt indicator.
+*   [omp (⭐1)](https://github.com/sternenfluss/omp-zsh) - Command integration and session-aware Starship prompt indicator for [Oh My Pi](https://omp.sh/). Includes [fzf (⭐85k)](https://github.com/junegunn/fzf) pickers, inline tool approvals and a session-aware starship prompt indicator.
 
 ### Themes / [superconsole](https://github.com/alexchmykhalo/superconsole) - Windows-only
 
@@ -514,7 +546,7 @@ A collection of ZSH frameworks, plugins, themes and tutorials.
 
 *   [ghq-gh-wiki-clone (⭐1)](https://github.com/shmokmt/ghq-gh-wiki-clone) - A ZSH plugin that, after `ghq get` / `ghq clone` fetches a repository, automatically clones its GitHub Wiki (when the wiki has pages) into a .wiki subdirectory of that repository.
 *   [safe-venv-auto (⭐23)](https://github.com/mavwolverine/zsh-safe-venv-auto) - A security-aware ZSH plugin that automatically activates and deactivates Python virtual environments as you navigate directories, with built-in protection against untrusted environments.
-*   [zaw-src-package-managers (⭐2)](https://github.com/GeneralD/zaw-src-package-managers) - Optional sources of [zaw (⭐585)](https://github.com/zsh-users/zaw) for several package managers: [rubygem](https://rubygems.org/) (ruby), [pypi](https://pypi.python.org/pypi) (python), [clib (⭐5.1k)](https://github.com/clibs/clib) (C), [appstore (⭐12k)](https://github.com/mas-cli/mas) (Mac App Store) and [homebrew](https://brew.sh/) (Mac CUI App)
+*   [zaw-src-package-managers (⭐2)](https://github.com/GeneralD/zaw-src-package-managers) - Optional sources of [zaw (⭐585)](https://github.com/zsh-users/zaw) for several package managers: [rubygem](https://rubygems.org/) (ruby), [pypi](https://pypi.python.org/pypi) (python), [clib (⭐5.2k)](https://github.com/clibs/clib) (C), [appstore (⭐12k)](https://github.com/mas-cli/mas) (Mac App Store) and [homebrew](https://brew.sh/) (Mac CUI App)
 
 ## [Jun 14, 2026](/content/2026/06/14/README.md)
 
@@ -1024,7 +1056,7 @@ A collection of ZSH frameworks, plugins, themes and tutorials.
 ### Plugins / [superconsole](https://github.com/alexchmykhalo/superconsole) - Windows-only
 
 *   [pycalc (alalik) (⭐2)](https://github.com/alalik/pycalc) - Turns the `=` key into a powerful, Python‑backed calculator in your ZSH shell.
-*   [pycalc (peibozhao) (⭐3)](https://github.com/peibozhao/pycalc) - ZSH calculator that uses Python syntax.
+*   [pycalc (peibozhao) (⭐3)](https://github.com/peibozhao/pycalc) - Calculator that uses Python syntax.
 *   [smart-command-not-found (⭐1)](https://github.com/rami-shalhoub/Smart-command-not-found) - Shows all available options when a command is not found.
 *   [ssh-warrior (⭐3)](https://github.com/OfferPi/ssh-warrior) - Automatically changes your terminal background color based on the host you are `ssh`-ing into. Requires a terminal that supports OSC 11 / OSC 111 escape sequences (Kitty, iTerm2, Alacritty, GNOME Terminal, etc. all work great).
 
@@ -1085,7 +1117,7 @@ A collection of ZSH frameworks, plugins, themes and tutorials.
 
 ### Plugins / [superconsole](https://github.com/alexchmykhalo/superconsole) - Windows-only
 
-*   [rura (⭐2)](https://github.com/kiki-ki/rura) - A simple ZSH plugin to save and jump to directories.
+*   [rura (⭐2)](https://github.com/kiki-ki/rura) - A simple plugin to save and jump to directories.
 
 ### Themes / [superconsole](https://github.com/alexchmykhalo/superconsole) - Windows-only
 
@@ -1160,7 +1192,7 @@ A collection of ZSH frameworks, plugins, themes and tutorials.
 
 ### Plugins / [superconsole](https://github.com/alexchmykhalo/superconsole) - Windows-only
 
-*   [rust (juici) (⭐0)](https://github.com/Juici/zsh-rust-completions) - ZSH completion definitions for rust.
+*   [rust (juici) (⭐0)](https://github.com/Juici/zsh-rust-completions) - ZSH completion definitions for `rust`.
 
 ### Completions / [superconsole](https://github.com/alexchmykhalo/superconsole) - Windows-only
 
@@ -1206,7 +1238,7 @@ A collection of ZSH frameworks, plugins, themes and tutorials.
 
 ### Plugins / [superconsole](https://github.com/alexchmykhalo/superconsole) - Windows-only
 
-*   [project-aliases (⭐0)](https://github.com/dvigo/project-aliases) — Zsh plugin to automatically load and unload per-project aliases.
+*   [project-aliases (⭐0)](https://github.com/dvigo/project-aliases) — Automatically load and unload per-project aliases.
 *   [zsh-hookie-projects (⭐2)](https://github.com/aemonge/zsh-hookie-projects) - Language-agnostic project detection with smart hooks, PowerLevel10k integration, and intelligent path shortening. Automatically detects 100+ project types, provides customizable on\_project/off\_project hooks, features a smart `cd` command that goes to project root, and includes a beautiful `hookie_dir` segment that shortens paths like `~/projects/my-app` → `~/p/my-app`. Perfect for polyglot developers who want seamless project-aware shell behavior.
 
 ### ZSH Tools / [superconsole](https://github.com/alexchmykhalo/superconsole) - Windows-only
@@ -1901,7 +1933,7 @@ A collection of ZSH frameworks, plugins, themes and tutorials.
 
 ### Plugins / [superconsole](https://github.com/alexchmykhalo/superconsole) - Windows-only
 
-*   [popman (⭐6)](https://github.com/jdsee/popman) - Ever found yourself in the middle of composing a long command and needing to check a man page? Popman lets you instantly pop open a man page for any command you're typing and jump right back to where you left off, making your command-line experience smoother and more efficient.
+*   [popman (⭐6)](https://github.com/jdsee/popman) - Ever found yourself in the middle of composing a long command and needing to check a `man` page? Popman lets you instantly pop open a `man` page for any command you're typing and jump right back to where you left off, making your command-line experience smoother and more efficient.
 
 ### Completions / [superconsole](https://github.com/alexchmykhalo/superconsole) - Windows-only
 
@@ -5120,7 +5152,7 @@ A collection of ZSH frameworks, plugins, themes and tutorials.
 *   [posh-git-bash (⭐383)](https://github.com/lyze/posh-git-sh) - Adds `git` status in your prompt.
 *   [ppsmon (⭐1)](https://github.com/mzpqnxow/ppsmon) - Reads `/sys/class/net/$interface/` to keep track of packet transmission rates. It stores the current rate to a file in the RAM backed filesystem where it can be easily accessed for display in a shell-prompt. Linux-only due to use of `/sys`.
 *   [pr-cwd (⭐4)](https://github.com/zpm-zsh/pr-cwd) - Creates a global variable with current working directory. Plugin has integration with [jocelynmallon/zshmarks (⭐281)](https://github.com/jocelynmallon/zshmarks).
-*   [pr-eol (⭐0)](https://github.com/zpm-zsh/pr-eol) - Displays an EOL symbol which can be embedded in the prompt.
+*   [pr-eol (⭐0)](https://github.com/zpm-zsh/pr-eol) - Displays an `EOL` symbol which can be embedded in the prompt.
 *   [pr-exec-time (⭐2)](https://github.com/zpm-zsh/pr-exec-time) - Adds a variable you can use to display the execution time of the last command run.
 *   [pr-git (⭐3)](https://github.com/zpm-zsh/pr-git) - Creates a global variable with `git` status information that can be displayed in prompts.
 *   [pr-is-root (⭐0)](https://github.com/zpm-zsh/pr-is-root) - Sets an environment variable you can use in a custom prompt when running as root.

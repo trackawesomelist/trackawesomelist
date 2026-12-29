@@ -6,6 +6,12 @@ A list of RSS related stuff: tools, services, communities and tutorials, etc.
 
 [ Daily / [Weekly](/content/AboutRSS/ALL-about-RSS/week/README.md) / [Overview](/content/AboutRSS/ALL-about-RSS/readme/README.md) ]
 
+## [Dec 29, 2026](/content/2026/12/29/README.md)
+
+### Reddit RSS fix / Webpage Monitor Services with capability of monitoring RSS Feed [1264](https://t.me/s/aboutrss/1264)
+
+*   [reddit-rss (⭐563)](https://github.com/redditapis/reddit-rss) [![Open-Source Software](https://github.com/AboutRSS/ALL-about-RSS/raw/master/media/open-source.png)](https://github.com/redditapis/reddit-rss) : self-hosted RSS, Atom and JSON Feed for subreddits, comment threads, search and users, for readers that broke when Reddit turned off its .rss feeds; needs a paid redditapis.com API key
+
 ## [Dec 28, 2026](/content/2026/12/28/README.md)
 
 ### Hosted Readers / Outline Processor Markup Language
@@ -192,7 +198,7 @@ A list of RSS related stuff: tools, services, communities and tutorials, etc.
 
 ### Hosted Readers / Outline Processor Markup Language
 
-*   [IntelCue RSS Reader](https://www.intelcue.ai/tools/rss-reader): free web reader with no signup and no feed limit, keeps subscriptions, read marks and saved items in browser local storage, auto-discovers a feed from a site URL, and supports OPML import/export, full-text search and a keyword watchlist ![Online](https://github.com/AboutRSS/ALL-about-RSS/raw/master/media/icons8-web-design-16.png)![Freeware](https://github.com/AboutRSS/ALL-about-RSS/raw/master/media/icons8-one-free-16.png)
+*   [IntelCue RSS Reader](https://www.intelcue.ai/tools/rss-reader): free web reader with no signup, no feed limit and no ads, keeps subscriptions, read marks and saved items in browser local storage, auto-discovers a feed from a site URL, reads RSS, Atom, RDF and JSON Feed, and supports OPML import/export, keyboard shortcuts and a keyword watchlist ![Online](https://github.com/AboutRSS/ALL-about-RSS/raw/master/media/icons8-web-design-16.png)![Freeware](https://github.com/AboutRSS/ALL-about-RSS/raw/master/media/icons8-one-free-16.png)
 
 ### Self Hosted Readers / Outline Processor Markup Language
 
@@ -361,7 +367,7 @@ A list of RSS related stuff: tools, services, communities and tutorials, etc.
 
 ### RSS2ARCHIVE / For Android device
 
-*   [Karakeep (⭐31k)](https://github.com/karakeep-app/karakeep)
+*   [Karakeep (⭐32k)](https://github.com/karakeep-app/karakeep)
 *   [Django link archive (⭐151)](https://github.com/rumca-js/Django-link-archive)
 
 ### 🏗️ Tools for parsing / decoding RSS / Webpage Monitor Services with capability of monitoring RSS Feed [1264](https://t.me/s/aboutrss/1264)

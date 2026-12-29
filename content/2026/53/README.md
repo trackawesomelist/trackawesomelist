@@ -1,12 +1,98 @@
 # Awesome List Updates on Jan 04 - Jan 10, 2027
 
-29 awesome lists updated this week.
+34 awesome lists updated this week.
 
 [🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/week/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung)
 
 
 
-## [1. Awesome Mac](/content/abordage/awesome-mac/week/README.md)
+## [1. Awesome Osint](/content/jivoi/awesome-osint/week/README.md)
+
+### Speciality Search Engines
+
+*   [LeakIX](https://leakix.net/) - Search engine for internet-exposed services and misconfigurations.
+
+### Social Media Tools / Telegram
+
+*   [QuSou](https://qusou.app/) - Search 288K+ public Chinese and global Telegram channels/groups and 54.9M+ indexed posts; free, no login; publishes an 18,270-row CC BY 4.0 open dataset.
+
+### Domain and IP Research / GitHub
+
+*   [PeeringDB](https://www.peeringdb.com/) - User-maintained database of networks, showing the internet exchanges and data centers where each one is present.
+*   [RIPEstat](https://stat.ripe.net/) - Look up IP addresses, prefixes and ASNs: routing, registration, abuse contacts and related statistics. By the RIPE NCC.
+*   [tenant.fyi](https://tenant.fyi) - Find the Microsoft 365 / Entra ID tenant behind a domain, search tenants by name, and list every domain in a tenant.
+
+## [2. Awesome Computational Biology](/content/inoue0426/awesome-computational-biology/week/README.md)
+
+### scRNA
+
+*   [scBaseCount (⭐681)](https://github.com/ArcInstitute/arc-virtual-cell-atlas) — AI agent-curated, uniformly processed single-cell RNA-seq repository from Arc Institute, continually expanding from public SRA data (500M+ cells).
+
+### Drug Perturbation
+
+*   [CellGemma](https://doi.org/10.64898/2026.12.02.770332) — Autoregressive language model for transcriptional response prediction across small-molecule, genetic, cytokine, and clinical perturbations, trained on 564M+ single-cell profiles.
+*   [Zo-1](https://arxiv.org/abs/2612.04139) — Retrieval-and-rescaling perturbation response model with no pretraining corpus (0.52M parameters), reporting state-of-the-art unseen-perturbation and cross-context transfer.
+*   [CellxPert](https://arxiv.org/abs/2605.00930) — Multi-omics single-cell foundation model with inference-time MCMC steering for in-silico perturbation prediction.
+*   [CytoWave](https://arxiv.org/abs/2611.02311) — Perturbation-centric two-stage pretraining for single-cell genetic perturbation response prediction on a 24.7M-cell cross-species corpus (NeurIPS 2026).
+
+### Paper & Workflow Agents
+
+*   [PaperDoctor (⭐263)](https://github.com/QinghongLin/paperdoctor) — Evidence-grounded verification agent that checks a manuscript's claims against its code, math, references, and experiments, with actionable revision suggestions.
+
+### Single-cell Foundation Models / Transcriptomics Foundation Models
+
+*   [Stack (⭐179)](https://github.com/ArcInstitute/stack) — Single-cell foundation model pretrained on \~150M cells from scBaseCount with tabular attention, enabling in-context learning and zero-shot perturbation generation without fine-tuning.
+
+## [3. Awesome Mqtt](/content/awesome-mqtt/awesome-mqtt/week/README.md)
+
+### Cloud
+
+*   [EzDIS](https://www.ezdis.net/en/free-mqtt-broker) - Free hosted Mosquitto MQTT broker with per-sensor credentials, 90-day temperature/cold-chain history, email alerts, and Shelly, ESPHome, and Tasmota support.
+
+### Platforms
+
+*   [Pentom](https://pentom.io/) - Hardware-agnostic IoT product development platform with MQTT device communication, a device registry, events, variables, and commands, plus Device SDK, Studio, OTA, Agent, and MCP in one product context.
+
+## [4. Awesome Zsh Plugins](/content/unixorn/awesome-zsh-plugins/week/README.md)
+
+### [wayu](https://github.com/dvrd/wayu)
+
+*   Multi-shell -- Automatic Bash/ZSH/Fish detection with shell-specific config files
+*   Native shell -- Run wayu for interactive editing, history, and directory jumps
+*   PATH management -- Keyed entries in `entries.json` with deduplication and validation
+*   Alias & constants -- Add, remove, list with input validation and reserved word checking
+*   Fuzzy matching -- Smart search with acronym support (e.g., faak → `FIREWORKS_AI_API_KEY`)
+*   Completions -- Manage shell completion scripts (ZSH, Bash, Fish)
+*   Plugin management -- Install, enable/disable, and prioritize shell plugins with dependency resolution
+*   Built-in autosuggestions -- opt-in fish-like history suggestions for ZSH (\[autosuggest] enabled = true), without wrapping every `zle` widget like the zsh-autosuggestions plugin
+*   Built-in syntax highlighting colors commands as you type in ZSH and the native Wayu shell. Enable it with \[settings] highlight = true and customize colors with highlight\_styles.
+*   Functions and scripts -- shell functions (wayu function, sourced at startup) and standalone executables in any language (wayu script: swift compiled, python/ruby/node/bun/shells/... linked) on `PATH`; existing scripts can be imported
+*   Backup & restore -- Up to five distinct restore points per backed-up file
+*   Shared shell entries -- Use the same `PATH` entries, aliases and constants in Bash, Zsh, and Fish
+*   Plugin reconstruction -- Restore missing checkouts from synced metadata, preserving recorded revisions and settings
+*   Dry-run mode -- Preview any change before applying it
+*   Scriptable -- BSD sysexits.h exit codes and explicit confirmation for destructive changes
+*   Standalone core -- No interpreter required for the CLI; plugins use `git`, and scripts use their language's interpreter or compiler\*
+
+### Raw ZSH
+
+*   [My Perfect ZSH (⭐5)](https://github.com/GFardad/my-perfect-zsh) - A fast, private, reversible Linux-first ZSH setup with pinned modules, a smart two-stage Tab, 50 ms warm startup, and zero network calls at startup.
+
+### Plugins / [superconsole](https://github.com/alexchmykhalo/superconsole) - Windows-only
+
+*   [podman (⭐0)](https://github.com/gajaguar/omz-podman) - Systematic [podman](https://podman.io/) aliases and completion, with an alias checker.
+
+### ZSH Tools / [superconsole](https://github.com/alexchmykhalo/superconsole) - Windows-only
+
+*   [BitBuddy (⭐4)](https://github.com/Amh-Falizi/BitBuddy) - Zero-dependency browser studio for designing pixel or ASCII terminal pets and exporting them to PowerShell, Bash, or ZSH.
+
+## [5. Awesome Machine Learning](/content/josephmisiti/awesome-machine-learning/week/README.md)
+
+### Python / Neural Networks
+
+*   [TensorForge (⭐0)](https://github.com/amlakbekaluachule/tensorforge) - Reverse-mode autodiff and neural network framework built from scratch in Python (NumPy only), with second-order derivatives (Hessians and Hessian-vector products) and a Transformer language model. Gradients are verified against finite differences.
+
+## [6. Awesome Mac](/content/abordage/awesome-mac/week/README.md)
 
 ### Developer Tools
 
@@ -32,13 +118,13 @@
 *   Native macOS GUI for the Unison File Synchronizer (Swift + [bcourbage/unison-ui-mac (⭐11)](https://github.com/bcourbage/unison-ui-mac) ☆`12`
 *   Starts virtual machines, switches, and cables from one file [ryanparsa/vz (⭐9)](https://github.com/ryanparsa/vz) ☆`9`
 
-## [2. Awesome Go](/content/abordage/awesome-go/week/README.md)
+## [7. Awesome Go](/content/abordage/awesome-go/week/README.md)
 
 ### Databases
 
 *   A decentralized, trusted, high performance, SQL database with blockchain features [CovenantSQL/CovenantSQL (⭐1.5k)](https://github.com/CovenantSQL/CovenantSQL) ☆`1,531`
 
-## [3. Collective Ai Tools](/content/Hyraze/collective-ai-tools/week/README.md)
+## [8. Collective Ai Tools](/content/Hyraze/collective-ai-tools/week/README.md)
 
 ### App Builder
 
@@ -90,7 +176,7 @@
 
 *   [Warmr](https://warmr.pt-pro.ch/en/) - Plans and publishes posts on Instagram, TikTok, LinkedIn and YouTube Shorts, suggests captions, reviews an Instagram account, and connects to Claude and ChatGPT through its hosted MCP server. `#freemium` `#mcp`
 
-## [4. Awesome Hacking Locations](/content/daviddias/awesome-hacking-locations/week/README.md)
+## [9. Awesome Hacking Locations](/content/daviddias/awesome-hacking-locations/week/README.md)
 
 ### Awesome Hacking Locations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re) / France 🇫🇷
 
@@ -300,7 +386,7 @@ Webpage: <https://embaixadaporto.com>
 
 > No hacking locations recommended after the closure of Peace Coffee
 
-## [5. Awesome Rust](/content/rust-unofficial/awesome-rust/week/README.md)
+## [10. Awesome Rust](/content/rust-unofficial/awesome-rust/week/README.md)
 
 ### Applications
 
@@ -336,13 +422,13 @@ Webpage: <https://embaixadaporto.com>
 
 *   [gblach/passki (⭐4)](https://github.com/gblach/passki) \[[passki](https://crates.io/crates/passki)] - Framework-agnostic WebAuthn/passkey library for registration and authentication [![test](https://github.com/gblach/passki/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/gblach/passki/actions/workflows/test.yml)
 
-## [6. Awesome Python Typing](/content/typeddjango/awesome-python-typing/week/README.md)
+## [11. Awesome Python Typing](/content/typeddjango/awesome-python-typing/week/README.md)
 
 ### Additional types
 
 *   [mypy\_extensions (⭐158)](https://github.com/python/mypy_extensions) - Defines extensions to the Python standard library typing module that are supported by the mypy type checker and the mypyc compiler.
 
-## [7. Awesome Integration](/content/stn1slv/awesome-integration/week/README.md)
+## [12. Awesome Integration](/content/stn1slv/awesome-integration/week/README.md)
 
 ### Projects / AI Gateway
 
@@ -581,7 +667,7 @@ Webpage: <https://embaixadaporto.com>
 
 *   [YAML (⭐518) (⭐518)](https://github.com/yaml/yaml-spec) - A human-friendly and easy-to-read data serialization format that is widely used for configuration files and data exchange. It supports rich data types and is compatible with most programming languages.
 
-## [8. Open Source Mac Os Apps](/content/serhii-londar/open-source-mac-os-apps/week/README.md)
+## [13. Open Source Mac Os Apps](/content/serhii-londar/open-source-mac-os-apps/week/README.md)
 
 ### 🛠️ Utilities (516) / ✏️ Text (19)
 
@@ -696,7 +782,11 @@ Webpage: <https://embaixadaporto.com>
 *   [myPresenter (⭐57)](https://github.com/blackshrub/myPresenter) - Church presentation software that shows song lyrics, Bible verses, slides and video on the room, stage and stream screens, with NDI output and a phone remote for speakers. ([Website](https://mypresenter.app)) — `Rust` `Dart`
 *   [ViralMint (⭐264)](https://github.com/openclaw-easy/ViralMint) - Cuts long videos into captioned shorts on a timeline and turns scripts into narrated videos, with on-device Whisper transcription. — `Python` `JavaScript`
 
-## [9. Awesome Mac](/content/jaywcjlove/awesome-mac/week/README.md)
+## [14. Awesome Mac](/content/jaywcjlove/awesome-mac/week/README.md)
+
+### Reading and Writing Tools / Markdown Tools [![](https://jaywcjlove.github.io/sb/ico/min-awesome.svg "Awesome List")](https://github.com/BubuAnabelas/awesome-markdown#tools)
+
+*   [Constly](https://constly.com) - WYSIWYG Markdown editor that renders as you type and never rewrites Markdown you did not touch.
 
 ### Reading and Writing Tools / Writing
 
@@ -764,17 +854,21 @@ Webpage: <https://embaixadaporto.com>
 
 *   [Rustyard](https://rustyard.store) - Open-source app store and package manager for apps written in Rust, showing which well-known programs each one replaces. ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/rustyardorg/rustyard) ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
-## [10. ALL About RSS](/content/AboutRSS/ALL-about-RSS/week/README.md)
+## [15. ALL About RSS](/content/AboutRSS/ALL-about-RSS/week/README.md)
 
 ### Hosted Readers / Outline Processor Markup Language
 
 *   [Canopy Reader](https://canopyreader.com/) : a reader for RSS/Atom feeds, email newsletters, podcasts and YouTube channels in one timeline; sign-in with a random account code, no email address; publisher media stays off until you load it; OPML import/export; paid, with a free demo ![Online](https://github.com/AboutRSS/ALL-about-RSS/raw/master/media/icons8-web-design-16.png)
 
+### Reddit RSS fix / Webpage Monitor Services with capability of monitoring RSS Feed [1264](https://t.me/s/aboutrss/1264)
+
+*   [reddit-rss (⭐563)](https://github.com/redditapis/reddit-rss) [![Open-Source Software](https://github.com/AboutRSS/ALL-about-RSS/raw/master/media/open-source.png)](https://github.com/redditapis/reddit-rss) : self-hosted RSS, Atom and JSON Feed for subreddits, comment threads, search and users, for readers that broke when Reddit turned off its .rss feeds; needs a paid redditapis.com API key
+
 ### Multi-subject / Crypto or Blockchain relevant
 
 *   [Reference Source feeds](https://referencesource.org/feeds/) : 200+ Atom feeds in [one OPML file](https://referencesource.org/feeds.opml), sorted into 17 folders by subject. Most are one per dataset of checked reference facts (AI model retirement dates, AI-law effective dates, FIPS 140 module status, federal rules taking effect, product recalls and more), and such a feed carries an item only when a value is found to have changed at its source, with what was published before, what the source says now and a link to the quoted passage. The rest cover news by beat, dated events, upcoming changes and [one for everything](https://referencesource.org/changes.xml) ![Online](https://github.com/AboutRSS/ALL-about-RSS/raw/master/media/icons8-web-design-16.png)![Freeware](https://github.com/AboutRSS/ALL-about-RSS/raw/master/media/icons8-one-free-16.png)![AI](https://github.com/AboutRSS/ALL-about-RSS/raw/master/media/icons8-ai-16.png)
 
-## [11. Awesome Amazon Seller](/content/ScaleLeap/awesome-amazon-seller/week/README.md)
+## [16. Awesome Amazon Seller](/content/ScaleLeap/awesome-amazon-seller/week/README.md)
 
 ### Software and Tools
 
@@ -783,7 +877,7 @@ Webpage: <https://embaixadaporto.com>
 *   [MarginMath](https://marginmath.peakheron.com/) - Free calculators for Amazon FBA fees with the 2026 and 2027 rates, ACoS and TACoS, margin and markup, plus Etsy, eBay, Shopify and TikTok Shop fees. Shows the formula behind each result. No sign-up.
 *   [Toolora Kit](https://toolorakit.com/amazon-fba-calculator/) - Free browser-based Amazon FBA calculator and image checker for sellers, with editable fees and no sign-up.
 
-## [12. Discount for Student Dev](/content/AchoArnold/discount-for-student-dev/week/README.md)
+## [17. Discount for Student Dev](/content/AchoArnold/discount-for-student-dev/week/README.md)
 
 ### IDE and Code Editing
 
@@ -793,13 +887,13 @@ Webpage: <https://embaixadaporto.com>
 
 *   [Free With Your Student ID](https://free.akashmuni.com/student/) \[FREE] - Student offers for India, the US, the UK and Canada, each checked on the company's own page. Shows what proof each one needs, and marks the offers that have ended.
 
-## [13. Awesome Fonts](/content/brabadu/awesome-fonts/week/README.md)
+## [18. Awesome Fonts](/content/brabadu/awesome-fonts/week/README.md)
 
 ### Free fonts / Fonts
 
 *   [C64 Keyboard (⭐661)](https://github.com/szabadkai/c64-keyboard-font) - Commodore 64 keycap lettering and PETSCII symbols, reconstructed from keyboard photos
 
-## [14. Awesome Game Remakes](/content/radek-sprta/awesome-game-remakes/week/README.md)
+## [19. Awesome Game Remakes](/content/radek-sprta/awesome-game-remakes/week/README.md)
 
 ### Arcade
 
@@ -821,13 +915,13 @@ Webpage: <https://embaixadaporto.com>
 
 *   [aak2 (⭐5)](https://github.com/rowanseymour/aak2) - Work-in-progress reimplementation of Axis & Allies (2004) and Kohan II: Kings of War in Rust and Bevy, for Windows, Linux and macOS. Requires the original game files.
 
-## [15. Awesome PICO 8](/content/pico-8/awesome-PICO-8/week/README.md)
+## [20. Awesome PICO 8](/content/pico-8/awesome-PICO-8/week/README.md)
 
 ### Contents / Libraries
 
 *   [pico8lib (⭐46)](https://github.com/sparr/pico8lib) - Library of useful functions and snippets for PICO-8, designed to be included in carts with minimal token cost.
 
-## [16. Awesome Open Source Games](/content/michelpereira/awesome-open-source-games/week/README.md)
+## [21. Awesome Open Source Games](/content/michelpereira/awesome-open-source-games/week/README.md)
 
 ### Browser-Based / Arcade
 
@@ -854,7 +948,7 @@ Webpage: <https://embaixadaporto.com>
 *   [FreeOrion (⭐1.1k)](https://github.com/freeorion/freeorion) - Turn-based space empire strategy game.
 *   [KeeperFX (⭐1.1k)](https://github.com/dkfans/keeperfx) - Open source remake and fan expansion of Dungeon Keeper.
 
-## [17. Awesome Preact](/content/preactjs/awesome-preact/week/README.md)
+## [22. Awesome Preact](/content/preactjs/awesome-preact/week/README.md)
 
 ### Contents / Components
 
@@ -865,13 +959,13 @@ Webpage: <https://embaixadaporto.com>
 
 *   [PaperAloud](https://paperaloud.xiaomidi.fun/) - Offline-first academic PDF neural text-to-speech PWA built with Astro 5 and Preact islands, running local Kokoro-82M WebGPU/WASM voices with two-column reordering *([MIT Citation Cleaner (⭐0)](https://github.com/LiuZhiXiong/academic-pdf-citation-stripper))*.
 
-## [18. Awesome Sysadmin](/content/awesome-foss/awesome-sysadmin/week/README.md)
+## [23. Awesome Sysadmin](/content/awesome-foss/awesome-sysadmin/week/README.md)
 
 ### Software / Monitoring & Status Pages
 
 *   [Nightingale](https://n9e.io/) - Alerting platform that evaluates rules against metrics, logs and SQL data sources, processes events and routes notifications. ([Source Code (⭐14k)](https://github.com/ccfos/nightingale)) `Apache-2.0` `Go/Docker/K8S`
 
-## [19. Static Analysis](/content/analysis-tools-dev/static-analysis/week/README.md)
+## [24. Static Analysis](/content/analysis-tools-dev/static-analysis/week/README.md)
 
 ### Programming Languages / [Other](#other-1)
 
@@ -881,19 +975,19 @@ Webpage: <https://embaixadaporto.com>
 
 *   [testbud](https://testbud.dev) — Like ESLint for your Claude Code setup: checks CLAUDE.md, skills, subagents and hooks. Finds subagents asking for tools that don't exist, skills that look the same, hooks that point at missing scripts, and agents that can leak your secrets. Runs in CI with a GitHub Action, without calling a model. It can also test that a hook blocks what it should and that a skill fires.
 
-## [20. Awesome Streaming](/content/manuzhang/awesome-streaming/week/README.md)
+## [25. Awesome Streaming](/content/manuzhang/awesome-streaming/week/README.md)
 
 ### Table of Contents / Engines and Platforms
 
 *   [Apache Iggy (⭐5.4k)](https://github.com/apache/iggy) <sub>![Rust](https://img.shields.io/badge/language-Rust-blue)</sub> - Persistent message streaming platform with topic-based partitioning, consumer groups and low-latency streaming.
 
-## [21. Awesome Rails](/content/gramantin/awesome-rails/week/README.md)
+## [26. Awesome Rails](/content/gramantin/awesome-rails/week/README.md)
 
 ### DevTools / Other external resources
 
 *   [Zipline](https://zipline.fast/) - Linux runners for GitHub Actions that can run a Rails test suite with Postgres and Redis as service containers, billed by the millisecond.
 
-## [22. Awesome Testing](/content/TheJambo/awesome-testing/week/README.md)
+## [27. Awesome Testing](/content/TheJambo/awesome-testing/week/README.md)
 
 ### Software / AI & LLM Testing
 
@@ -909,7 +1003,11 @@ Webpage: <https://embaixadaporto.com>
 
 *   [Email Validation test addresses](https://email-validation.org/docs/test-addresses/) - Fixed synthetic email addresses and expected status, reason and action for signup and integration tests, with zero-credit sandbox requests and no mail-server contact; requires a valid API key.
 
-## [23. Awesome Crystal](/content/veelenga/awesome-crystal/week/README.md)
+### Software / Property-Based Testing & Fuzzing
+
+*   [coag (⭐0)](https://github.com/elcoosp/coag) - Property-testing and fuzzing campaign engine for Blood.
+
+## [28. Awesome Crystal](/content/veelenga/awesome-crystal/week/README.md)
 
 ### Algorithms and Data structures
 
@@ -928,7 +1026,7 @@ Webpage: <https://embaixadaporto.com>
 *   [mochi (⭐26)](https://github.com/andrewc910/mochi) - Authentication shard inspired by Devise supporting: Authenticable, Confirmable, Invitable & more
 *   [motion.cr (⭐54)](https://github.com/andrewc910/motion.cr) - Object oriented frontend library for Amber
 
-## [24. Awesome Go](/content/avelino/awesome-go/week/README.md)
+## [29. Awesome Go](/content/avelino/awesome-go/week/README.md)
 
 ### Parsers/Encoders/Decoders
 
@@ -941,20 +1039,21 @@ Webpage: <https://embaixadaporto.com>
 ### Other Software / Libraries for creating HTTP middleware
 
 *   [clio (⭐1)](https://github.com/linhn0617/clio) - Local full-text search over Claude Code conversation history, as a CLI and an MCP server, backed by SQLite FTS5.
+*   [Gotenberg (⭐14k)](https://github.com/gotenberg/gotenberg) - A Docker-based API for converting documents, HTML and web pages to PDF, with merging, signing and archiving.
 
-## [25. Awesome Rtc](/content/rtckit/awesome-rtc/week/README.md)
+## [30. Awesome Rtc](/content/rtckit/awesome-rtc/week/README.md)
 
 ### Clients / STUN/TURN
 
 *   [Cohavora (⭐2)](https://github.com/a980374208/Cohavora) - Native video conferencing client for LiveKit with direct guest access.
 
-## [26. Awesome Selfhosted](/content/awesome-selfhosted/awesome-selfhosted/week/README.md)
+## [31. Awesome Selfhosted](/content/awesome-selfhosted/awesome-selfhosted/week/README.md)
 
 ### Software / Health and Fitness
 
 *   [Endurain](https://endurain.com) - Fitness tracking service designed to give users full control over their data and hosting environment. ([Source Code (⭐2.5k)](https://github.com/endurain-project/endurain)) `AGPL-3.0` `Docker`
 
-## [27. Free for Dev](/content/ripienaar/free-for-dev/week/README.md)
+## [32. Free for Dev](/content/ripienaar/free-for-dev/week/README.md)
 
 ### APIs, Data, and ML
 
@@ -974,10 +1073,6 @@ Webpage: <https://embaixadaporto.com>
 *   [RedBit SSL](https://ssl.redbit.net/) - SSL certificate issuance, management, and automation with guides for common services.  One domain certificate and its "www" subdomain are free for as long as you use the service.
 *   [Vetter](https://vetter.sh/) - Hourly IP blocklists of addresses caught attacking web servers, logins and ports, plus an IP lookup and AI Shield. Free for the 10,000 strongest attacker IPs, no signup needed.
 
-### Messaging and Streaming
-
-*   [EzDIS](https://www.ezdis.net/en/free-mqtt-broker) - Hosted Mosquitto MQTT broker (plus OCPP 1.6J/2.0.1 EV charger server and Traccar-compatible GPS server) with per-sensor credentials, 90-day history, and email alerts. Sensors included free forever (plus 1st EV charger, 1st GPS tracker, and 1st ZKTeco clock free, no credit card required).
-
 ### Monitoring
 
 *   [amonit.dev](https://www.amonit.dev) - Takes your monitoring alerts and wakes up whoever is on call, escalating to the next person if they don't answer. Free for up to 5 users with no time limit: unlimited alerts, push and email notifications, plus 20 phone calls total.
@@ -994,7 +1089,7 @@ Webpage: <https://embaixadaporto.com>
 
 *   [Lemongraph](https://www.lemongraph.dev/) - Personal task manager and meeting point for daily priorities and AI agents over MCP. Free plan includes tasks from conversations, daily priorities, 3 integrations and 50 file drops/month.
 
-## [28. Awesome Flame](/content/flame-engine/awesome-flame/week/README.md)
+## [33. Awesome Flame](/content/flame-engine/awesome-flame/week/README.md)
 
 ### App Releases / Casual
 
@@ -1004,7 +1099,7 @@ Webpage: <https://embaixadaporto.com>
 
 *   Tiny Keepers: Arcade Quest - [Android](https://play.google.com/store/apps/details?id=com.tinykeepers.tiny_keepers) - Match tiles to defend a garden gate from slimes and play 16 mini-games in the Arcade Hall. By [Oyuncaklı Şeyler](https://oyuncakliseyler.net/tiny-keepers/)
 
-## [29. Awesome Neovim](/content/rockerBOO/awesome-neovim/week/README.md)
+## [34. Awesome Neovim](/content/rockerBOO/awesome-neovim/week/README.md)
 
 ### Language / Markdown and LaTeX
 
