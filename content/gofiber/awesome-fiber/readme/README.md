@@ -35,6 +35,7 @@ A curated list of awesome Fiber middlewares, boilerplates, recipes, articles and
 *   [🚧 Boilerplates](#-boilerplates)
 *   [📁 Recipes](#-recipes)
 *   [🛠️ Tools](#%EF%B8%8F-tools)
+*   [🕰️ Fiber v2](#%EF%B8%8F-fiber-v2)
 *   [📖 Articles](#-articles)
 *   [📺 Videos](#-videos)
 *   [🤖 Benchmarks](#-benchmarks)
@@ -47,48 +48,48 @@ Where to discover Fiber middlewares.
 
 List of middlewares that are included within the Fiber framework.
 
-*   [Adaptor (⭐40k)](https://github.com/gofiber/fiber/tree/main/middleware/adaptor) - Converter for net/http handlers to/from Fiber request handlers.
-*   [BasicAuth (⭐40k)](https://github.com/gofiber/fiber/tree/main/middleware/basicauth) - Basic auth middleware provides an HTTP basic authentication. It calls the next handler for valid credentials and 401 Unauthorized for missing or invalid credentials.
-*   [Cache (⭐40k)](https://github.com/gofiber/fiber/tree/main/middleware/cache) - Intercept and cache responses.
-*   [Compress (⭐40k)](https://github.com/gofiber/fiber/tree/main/middleware/compress) - Compression middleware for Fiber, it supports `deflate`, `gzip` and `brotli` by default.
-*   [CORS (⭐40k)](https://github.com/gofiber/fiber/tree/main/middleware/cors) - Enable cross-origin resource sharing (CORS) with various options.
-*   [CSRF (⭐40k)](https://github.com/gofiber/fiber/tree/main/middleware/csrf) - Protect from CSRF exploits.
-*   [Deprecation (⭐40k)](https://github.com/gofiber/fiber/tree/main/middleware/deprecation) - Marks routes as deprecated or scheduled for removal with the `Deprecation` (RFC 9745) and `Sunset` (RFC 8594) headers.
-*   [Earlydata (⭐40k)](https://github.com/gofiber/fiber/tree/main/middleware/earlydata) - Early data support for Fiber.
-*   [Encrypt Cookie (⭐40k)](https://github.com/gofiber/fiber/tree/main/middleware/encryptcookie) - Encrypt middleware which encrypts cookie values.
-*   [EnvVar (⭐40k)](https://github.com/gofiber/fiber/tree/main/middleware/envvar) - Expose environment variables with providing an optional config.
-*   [ETag (⭐40k)](https://github.com/gofiber/fiber/tree/main/middleware/etag) - Lets caches be more efficient and save bandwidth, as a web server does not need to resend a full response if the content has not changed.
-*   [Expvar (⭐40k)](https://github.com/gofiber/fiber/tree/main/middleware/expvar) - Serves runtime exposed variants in JSON format via its HTTP server.
-*   [Favicon (⭐40k)](https://github.com/gofiber/fiber/tree/main/middleware/favicon) - Ignore favicon from logs or serve from memory if a file path is provided.
-*   [Healthcheck (⭐40k)](https://github.com/gofiber/fiber/tree/main/middleware/healthcheck) - Adds health-check endpoints for readiness and liveness probes.
-*   [Helmet (⭐40k)](https://github.com/gofiber/fiber/tree/main/middleware/helmet) - Helps secure your apps by setting various HTTP headers.
-*   [Host Authorization (⭐40k)](https://github.com/gofiber/fiber/tree/main/middleware/hostauthorization) - Validates the `Host` header against an allowlist to protect against DNS rebinding attacks.
-*   [Idempotency (⭐40k)](https://github.com/gofiber/fiber/tree/main/middleware/idempotency) - Enables fault-tolerant APIs when duplicate requests occur.
-*   [IP Filter (⭐40k)](https://github.com/gofiber/fiber/tree/main/middleware/ipfilter) - Admits or refuses requests by client IP address against lists of IP addresses and CIDR prefixes.
-*   [Keyauth (⭐40k)](https://github.com/gofiber/fiber/tree/main/middleware/keyauth) - Key auth middleware provides a key based authentication.
-*   [Limiter (⭐40k)](https://github.com/gofiber/fiber/tree/main/middleware/limiter) - Rate-limiting middleware. Use to limit repeated requests to public APIs and/or endpoints such as password reset.
-*   [Logger (⭐40k)](https://github.com/gofiber/fiber/tree/main/middleware/logger) - HTTP request/response logger.
-*   [OpenAPI (⭐40k)](https://github.com/gofiber/fiber/tree/main/middleware/openapi) - Generates an OpenAPI 3.0, 3.1 or 3.2 specification from the routes registered in the application.
-*   [Paginate (⭐40k)](https://github.com/gofiber/fiber/tree/main/middleware/paginate) - Parses pagination parameters from the query string, supporting page-based, offset-based and cursor-based strategies.
-*   [Pprof (⭐40k)](https://github.com/gofiber/fiber/tree/main/middleware/pprof) - Serves runtime profiling data in the format expected by the pprof visualization tool.
-*   [Proxy (⭐40k)](https://github.com/gofiber/fiber/tree/main/middleware/proxy) - Allows you to proxy requests to a multiple servers.
-*   [Recover (⭐40k)](https://github.com/gofiber/fiber/tree/main/middleware/recover) - Recovers from panics anywhere in the stack chain and hands control to the centralized ErrorHandler.
-*   [Redirect (⭐40k)](https://github.com/gofiber/fiber/tree/main/middleware/redirect) - Handles HTTP redirects in Fiber.
-*   [RequestID (⭐40k)](https://github.com/gofiber/fiber/tree/main/middleware/requestid) - Adds a requestid to every request.
-*   [Responsetime (⭐40k)](https://github.com/gofiber/fiber/tree/main/middleware/responsetime) - Adds an `X-Response-Time` header to responses.
-*   [Rewrite (⭐40k)](https://github.com/gofiber/fiber/tree/main/middleware/rewrite) - Rewrites the URL path based on provided rules for backward compatibility or cleaner links.
-*   [Session (⭐40k)](https://github.com/gofiber/fiber/tree/main/middleware/session) - Provides session management. NOTE: This middleware uses our Storage package.
-*   [Skip (⭐40k)](https://github.com/gofiber/fiber/tree/main/middleware/skip) - Skips a wrapped handler when a predicate is true.
-*   [SSE (⭐40k)](https://github.com/gofiber/fiber/tree/main/middleware/sse) - Server-Sent Events transport that handles headers, event formatting, flushing, heartbeats and disconnect detection.
-*   [Static (⭐40k)](https://github.com/gofiber/fiber/tree/main/middleware/static) - Serves static files from a local or custom file system.
-*   [Timeout (⭐40k)](https://github.com/gofiber/fiber/tree/main/middleware/timeout) - Adds a max time for a request and forwards to ErrorHandler if it is exceeded.
+*   [Adaptor (⭐41k)](https://github.com/gofiber/fiber/tree/main/middleware/adaptor) - Converter for net/http handlers to/from Fiber request handlers.
+*   [BasicAuth (⭐41k)](https://github.com/gofiber/fiber/tree/main/middleware/basicauth) - Basic auth middleware provides an HTTP basic authentication. It calls the next handler for valid credentials and 401 Unauthorized for missing or invalid credentials.
+*   [Cache (⭐41k)](https://github.com/gofiber/fiber/tree/main/middleware/cache) - Intercept and cache responses.
+*   [Compress (⭐41k)](https://github.com/gofiber/fiber/tree/main/middleware/compress) - Compression middleware for Fiber, it supports `deflate`, `gzip` and `brotli` by default.
+*   [CORS (⭐41k)](https://github.com/gofiber/fiber/tree/main/middleware/cors) - Enable cross-origin resource sharing (CORS) with various options.
+*   [CSRF (⭐41k)](https://github.com/gofiber/fiber/tree/main/middleware/csrf) - Protect from CSRF exploits.
+*   [Deprecation (⭐41k)](https://github.com/gofiber/fiber/tree/main/middleware/deprecation) - Marks routes as deprecated or scheduled for removal with the `Deprecation` (RFC 9745) and `Sunset` (RFC 8594) headers.
+*   [Earlydata (⭐41k)](https://github.com/gofiber/fiber/tree/main/middleware/earlydata) - Early data support for Fiber.
+*   [Encrypt Cookie (⭐41k)](https://github.com/gofiber/fiber/tree/main/middleware/encryptcookie) - Encrypt middleware which encrypts cookie values.
+*   [EnvVar (⭐41k)](https://github.com/gofiber/fiber/tree/main/middleware/envvar) - Expose environment variables with providing an optional config.
+*   [ETag (⭐41k)](https://github.com/gofiber/fiber/tree/main/middleware/etag) - Lets caches be more efficient and save bandwidth, as a web server does not need to resend a full response if the content has not changed.
+*   [Expvar (⭐41k)](https://github.com/gofiber/fiber/tree/main/middleware/expvar) - Serves runtime exposed variants in JSON format via its HTTP server.
+*   [Favicon (⭐41k)](https://github.com/gofiber/fiber/tree/main/middleware/favicon) - Ignore favicon from logs or serve from memory if a file path is provided.
+*   [Healthcheck (⭐41k)](https://github.com/gofiber/fiber/tree/main/middleware/healthcheck) - Adds health-check endpoints for readiness and liveness probes.
+*   [Helmet (⭐41k)](https://github.com/gofiber/fiber/tree/main/middleware/helmet) - Helps secure your apps by setting various HTTP headers.
+*   [Host Authorization (⭐41k)](https://github.com/gofiber/fiber/tree/main/middleware/hostauthorization) - Validates the `Host` header against an allowlist to protect against DNS rebinding attacks.
+*   [Idempotency (⭐41k)](https://github.com/gofiber/fiber/tree/main/middleware/idempotency) - Enables fault-tolerant APIs when duplicate requests occur.
+*   [IP Filter (⭐41k)](https://github.com/gofiber/fiber/tree/main/middleware/ipfilter) - Admits or refuses requests by client IP address against lists of IP addresses and CIDR prefixes.
+*   [Keyauth (⭐41k)](https://github.com/gofiber/fiber/tree/main/middleware/keyauth) - Key auth middleware provides a key based authentication.
+*   [Limiter (⭐41k)](https://github.com/gofiber/fiber/tree/main/middleware/limiter) - Rate-limiting middleware. Use to limit repeated requests to public APIs and/or endpoints such as password reset.
+*   [Logger (⭐41k)](https://github.com/gofiber/fiber/tree/main/middleware/logger) - HTTP request/response logger.
+*   [OpenAPI (⭐41k)](https://github.com/gofiber/fiber/tree/main/middleware/openapi) - Generates an OpenAPI 3.0, 3.1 or 3.2 specification from the routes registered in the application.
+*   [Paginate (⭐41k)](https://github.com/gofiber/fiber/tree/main/middleware/paginate) - Parses pagination parameters from the query string, supporting page-based, offset-based and cursor-based strategies.
+*   [Pprof (⭐41k)](https://github.com/gofiber/fiber/tree/main/middleware/pprof) - Serves runtime profiling data in the format expected by the pprof visualization tool.
+*   [Proxy (⭐41k)](https://github.com/gofiber/fiber/tree/main/middleware/proxy) - Allows you to proxy requests to a multiple servers.
+*   [Recover (⭐41k)](https://github.com/gofiber/fiber/tree/main/middleware/recover) - Recovers from panics anywhere in the stack chain and hands control to the centralized ErrorHandler.
+*   [Redirect (⭐41k)](https://github.com/gofiber/fiber/tree/main/middleware/redirect) - Handles HTTP redirects in Fiber.
+*   [RequestID (⭐41k)](https://github.com/gofiber/fiber/tree/main/middleware/requestid) - Adds a requestid to every request.
+*   [Responsetime (⭐41k)](https://github.com/gofiber/fiber/tree/main/middleware/responsetime) - Adds an `X-Response-Time` header to responses.
+*   [Rewrite (⭐41k)](https://github.com/gofiber/fiber/tree/main/middleware/rewrite) - Rewrites the URL path based on provided rules for backward compatibility or cleaner links.
+*   [Session (⭐41k)](https://github.com/gofiber/fiber/tree/main/middleware/session) - Provides session management. NOTE: This middleware uses our Storage package.
+*   [Skip (⭐41k)](https://github.com/gofiber/fiber/tree/main/middleware/skip) - Skips a wrapped handler when a predicate is true.
+*   [SSE (⭐41k)](https://github.com/gofiber/fiber/tree/main/middleware/sse) - Server-Sent Events transport that handles headers, event formatting, flushing, heartbeats and disconnect detection.
+*   [Static (⭐41k)](https://github.com/gofiber/fiber/tree/main/middleware/static) - Serves static files from a local or custom file system.
+*   [Timeout (⭐41k)](https://github.com/gofiber/fiber/tree/main/middleware/timeout) - Adds a max time for a request and forwards to ErrorHandler if it is exceeded.
 
 ### 🔗 External
 
 List of externally hosted middleware modules and maintained by the [Fiber team](https://github.com/orgs/gofiber/people).
 
 *   [storage (⭐341)](https://github.com/gofiber/storage) - Premade storage drivers that implement the Storage interface, designed to be used with various Fiber middlewares.
-*   [template (⭐314)](https://github.com/gofiber/template) - This package contains 8 template engines that can be used with Fiber v1.10.x Go version 1.13 or higher is required.
+*   [template (⭐314)](https://github.com/gofiber/template) - Ace, Amber, Django, Handlebars, HTML, Jet, Jinja, Mustache, Pug and Slim template engines for Fiber.
 
 ### ‍💻 Contrib
 
@@ -98,6 +99,7 @@ List of third party middlewares and maintained by the Fiber team and community.
 *   [cerbos (⭐310)](https://github.com/gofiber/contrib/tree/main/v3/cerbos) - Authorization middleware for Fiber powered by a Cerbos policy decision point.
 *   [circuitbreaker (⭐310)](https://github.com/gofiber/contrib/tree/main/v3/circuitbreaker) - Circuit breaker middleware for Fiber.
 *   [coraza (⭐310)](https://github.com/gofiber/contrib/tree/main/v3/coraza) - Web application firewall middleware for Fiber powered by Coraza.
+*   [failsafe (⭐310)](https://github.com/gofiber/contrib/tree/main/v3/failsafe) - Overload protection middleware for Fiber powered by failsafe-go.
 *   [fgprof (⭐310)](https://github.com/gofiber/contrib/tree/main/v3/fgprof) - Fiber profiling support via fgprof.
 *   [hcaptcha (⭐310)](https://github.com/gofiber/contrib/tree/main/v3/hcaptcha) - Bot-protection middleware using hCaptcha.
 *   [i18n (⭐310)](https://github.com/gofiber/contrib/tree/main/v3/i18n) - Internationalization middleware built on go-i18n.
@@ -106,10 +108,12 @@ List of third party middlewares and maintained by the Fiber team and community.
 *   [monitor (⭐310)](https://github.com/gofiber/contrib/tree/main/v3/monitor) - Server metrics monitor middleware for Fiber.
 *   [newrelic (⭐310)](https://github.com/gofiber/contrib/tree/main/v3/newrelic) - New Relic instrumentation support for Fiber.
 *   [opa (⭐310)](https://github.com/gofiber/contrib/tree/main/v3/opa) - Open Policy Agent (OPA) middleware support for Fiber.
+*   [openfeature (⭐310)](https://github.com/gofiber/contrib/tree/main/v3/openfeature) - Feature flag middleware for Fiber built on the OpenFeature SDK.
 *   [otel (⭐310)](https://github.com/gofiber/contrib/tree/main/v3/otel) - OpenTelemetry middleware support for Fiber.
 *   [paseto (⭐310)](https://github.com/gofiber/contrib/tree/main/v3/paseto) - Platform-Agnostic Security Tokens (PASETO) auth middleware.
 *   [prometheus (⭐310)](https://github.com/gofiber/contrib/tree/main/v3/prometheus) - Middleware that instruments incoming requests and serves a metrics endpoint for Prometheus.
 *   [pydanticai (⭐310)](https://github.com/gofiber/contrib/tree/main/v3/pydanticai) - Serves pydantic-ai-go agents over AG-UI, the Vercel AI SDK protocol, JSON or as an MCP server.
+*   [resumable (⭐310)](https://github.com/gofiber/contrib/tree/main/v3/resumable) - Middleware for uploads that continue after a dropped connection, built on the tus protocol and powered by tusd.
 *   [sentry (⭐310)](https://github.com/gofiber/contrib/tree/main/v3/sentry) - Error monitoring and reporting integration for Fiber with Sentry.
 *   [socketio (⭐310)](https://github.com/gofiber/contrib/tree/main/v3/socketio) - Socket.IO-inspired WebSocket wrapper middleware for Fiber.
 *   [spnego (⭐310)](https://github.com/gofiber/contrib/tree/main/v3/spnego) - Kerberos authentication middleware for Fiber using the SPNEGO mechanism.
@@ -125,35 +129,10 @@ List of third party middlewares and maintained by the Fiber team and community.
 
 List of middlewares that are created by the Fiber community.
 
-*   [shareed2k/fiber\_tracing (⭐11)](https://github.com/shareed2k/fiber_tracing) - Middleware trace requests on Fiber framework with OpenTracing API.
-*   [shareed2k/fiber\_limiter (⭐14)](https://github.com/shareed2k/fiber_limiter) - Limiter using Redis as store for rate limit with two algorithms for choosing sliding window, gcra leaky bucket.
-*   [ansrivas/fiberprometheus (⭐209)](https://github.com/ansrivas/fiberprometheus) - Prometheus middleware for gofiber.
-*   [sacsand/gofiber-firebaseauth (⭐26)](https://github.com/sacsand/gofiber-firebaseauth) - Fiber Firebase Auth Middleware.
-*   [aschenmaker/fiber-health-check (⭐10)](https://github.com/aschenmaker/fiber-health-check) - Health-check middleware support health-check for Fiber️ framework.
-*   [elastic/apmfiber (⭐427)](https://github.com/elastic/apm-agent-go/tree/master/module/apmfiber) - APM Agent for Go Fiber.
-*   [eozer/fiber\_ldapauth (⭐4)](https://github.com/eozer/fiber_ldapauth) - LDAP Authentication Middleware for Fiber.
-*   [fugue-labs/gollem (⭐38)](https://github.com/fugue-labs/gollem/tree/main/contrib/fiberhandler) - Handler adapter that wraps a gollem AI agent as a Fiber handler with SSE streaming support.
-*   [DavidHoenisch/fiber-coraza (⭐2)](https://github.com/DavidHoenisch/fiber-coraza) - Coraza WAF middleware for Fiber, providing web application firewall protection with ModSecurity-compatible rules.
-*   [darkweak/souin (⭐1k)](https://github.com/darkweak/souin) - HTTP cache, RFC compliant, alternative to Varnish available as a middleware.
-*   [witer33/fiberpow (⭐16)](https://github.com/witer33/fiberpow) - Anti DDoS/Bot Middleware with a customizable Proof Of Work challenge.
-*   [beyer-stefan/gofiber-minifier (⭐2)](https://github.com/beyer-stefan/gofiber-minifier) - Minifying middleware for HTML5, CSS3, and JavaScript.
-*   [joffref/opa-middleware (⭐23)](https://github.com/Joffref/opa-middleware) - Provides an OPA middleware integration for fiber.
-*   [vladfr/fiber-servertiming (⭐2)](https://github.com/vladfr/fiber-servertiming) - A middleware to add Server-Timing headers based on the W3C Server-Timing Spec.
-*   [airbrake/gobrake (⭐105)](https://github.com/airbrake/gobrake/tree/master/examples/fiber) - An Airbrake middleware that reports performance data (route stats).
 *   [samber/slog-fiber (⭐99)](https://github.com/samber/slog-fiber) - A logger middleware that uses Go slog library.
-*   [mikhail-bigun/fiberlogrus (⭐8)](https://github.com/mikhail-bigun/fiberlogrus) - A logger middleware that uses logrus and its structured logging features.
-*   [Idan-Fishman/fiber-bind](https://github.com/Idan-Fishman/fiber-bind) - Request schema validator middleware that validates sources such as the request body, query string parameters, route parameters and even form files.
-*   [rodrigoodhin/fiper](https://gitlab.com/rodrigoodhin/fiper) - FiPer is a library that provides Fiber with Role Based Access Control (RBAC) using JWT and with database persistence using two ORM libraries are supported: Gorm and Bun.
-*   [zeiss/fiber-goth (⭐4)](https://github.com/ZEISS/fiber-goth) - Simple middleware to integrate authentication to your Fiber applications.
-*   [zeiss/fiber-authz (⭐8)](https://github.com/ZEISS/fiber-authz) - A middleware to secure routes in Fiber with a defined RBAC model.
 *   [zeiss/fiber-htmx (⭐6)](https://github.com/ZEISS/fiber-htmx) - A middleware for using HTMX in Fiber.
-*   [jsorb84/ssefiber (⭐2)](https://github.com/jsorb84/ssefiber) - A basic SSE Implementation for Fiber.
-*   [streamerd/fibergun (⭐5)](https://github.com/streamerd/fibergun) - A GunDB middleware for Fiber. Enables easy integration of GunDB, a decentralized database.
 *   [apitally/apitally-go (⭐8)](https://github.com/apitally/apitally-go) - Simple API monitoring tool for Fiber. Tracks API usage, errors, and performance, and includes request logging and alerting features.
-*   [newrelic/go-agent (⭐840)](https://github.com/newrelic/go-agent/tree/master/v3/integrations/nrfiber) - Official New Relic middleware for Fiber that manages instrumentation for New Relic monitoring.
-*   [narmadaweb/limiter (⭐2)](https://github.com/narmadaweb/limiter) - A high-performance Redis-backed rate limiter middleware for Fiber, supporting fixed window, sliding window, and token bucket algorithms.
-*   [narmadaweb/gonify (⭐2)](https://github.com/narmadaweb/gonify) - Fiber Minifying middleware for HTML5, CSS3, JavaScript, Json, XML and SVG.
-*   [oaswrap/fiberopenapi (⭐124)](https://github.com/oaswrap/spec/tree/main/adapter/fiberopenapi) - Fiber adapter for OpenAPI 3.x specification generation with automatic route documentation.
+*   [oaswrap/fiberv3openapi (⭐124)](https://github.com/oaswrap/spec/tree/main/adapter/fiberv3openapi) - Fiber v3 adapter for OpenAPI 3.x specification generation with automatic route documentation.
 *   [Guard-Core/fiber-guard (⭐1)](https://github.com/Guard-Core/fiber-guard) - Security middleware for Fiber with IP filtering, rate limiting with automatic bans, attack pattern detection and security headers.
 
 ## 🚧 Boilerplates
@@ -161,19 +140,7 @@ List of middlewares that are created by the Fiber community.
 Premade boilerplates for Fiber.
 
 *   [gofiber/boilerplate (⭐502)](https://github.com/gofiber/boilerplate) - Official fiber boilerplate.
-*   [fiber-boilerplate (⭐283)](https://github.com/thomasvvugt/fiber-boilerplate) - A boilerplate for the Fiber web framework.
-*   [sujit-baniya/fiber-boilerplate (⭐430)](https://github.com/sujit-baniya/fiber-boilerplate) - Boilerplate on the top of fiber web framework with many middlewares and features.
-*   [goravel/fiber (⭐30)](https://github.com/goravel/fiber) - Laravel similar boilerplate with support for Fiber.
-*   [create-go-app/fiber-go-template (⭐1.1k)](https://github.com/create-go-app/fiber-go-template) - Fiber backend template for Create Go App CLI.
-*   [efectn/fiber-boilerplate (⭐85)](https://github.com/efectn/fiber-boilerplate) - Simple and scalable boilerplate to build powerful and organized REST projects with Fiber.
-*   [embedmode/fiberseed (⭐40)](https://github.com/embedmode/fiberseed) - Fiber boilerplate api with many middlewares.
-*   [GalvinGao/gofiber-template (⭐134)](https://github.com/GalvinGao/gofiber-template) - A production-ready, container-first opinionated gofiber project template. Config by envvars, DI by go.uber.org/fx, Database by uptrace/bun, with out-of-the-box MVC folder structure and CI/CD support.
-*   [mikhail-bigun/go-app-template (⭐20)](https://github.com/mikhail-bigun/go-app-template) - Clean architecture Go application boilerplate with enriched Fiber implementation.
-*   [felipeafonso/go-htmx-starter (⭐6)](https://github.com/FelipeAfonso/go-htmx-starter) - A front-end opinionated boilerplate for Go + HTMX development, using Tailwind and Vite for Bundling and Hot Reloading.
-*   [amrebada/go-modules (⭐15)](https://github.com/amrebada/go-modules) - Nest JS like structure for Go Fiber.
-*   [ingeniousambivert/fiber-bootstrapped (⭐2)](https://github.com/ingeniousambivert/fiber-bootstrapped) - A toolkit for Go projects embracing a service-centric architecture, inspired by the principles of FeathersJS.
-*   [sebajax/go-vertical-slice-architecture (⭐64)](https://github.com/sebajax/go-vertical-slice-architecture) - Vertical Slice Architecture code archetype using Fiber and Uber dig. A maintainable, and scalable code organization.
-*   [go-rat/fiber-skeleton (⭐8)](https://github.com/go-rat/fiber-skeleton) - Fiber skeleton to powers web projects, support wire-based dependency injection.
+*   [libtnb/fiber-skeleton (⭐8)](https://github.com/libtnb/fiber-skeleton) - Modular monolith skeleton for Fiber v3 with compile-time dependency injection.
 *   [rachmanzz/fiber-starter (⭐0)](https://github.com/rachmanzz/fiber-starter) - A Go backend boilerplate using Fiber v3, PostgreSQL (pgx v5), and SQLC.
 
 ## 📁 Recipes
@@ -181,28 +148,28 @@ Premade boilerplates for Fiber.
 Recipes for Fiber.
 
 *   [gofiber/recipes (⭐3.4k)](https://github.com/gofiber/recipes) - Official Fiber cookbook.
-*   [kiyonlin/fiblar-demo (⭐3)](https://github.com/kiyonlin/fiblar-demo) - Fiber v1 + angular demo.
-*   [koddr/tutorial-go-fiber-rest-api (⭐392)](https://github.com/koddr/tutorial-go-fiber-rest-api) - Tutorial for building a restful api with fiber.
-*   [firebase007/go-rest-api-with-fiber (⭐58)](https://github.com/firebase007/go-rest-api-with-fiber) - Demo project with fiber, logging, basicAuth and postgresql.
-*   [chawk/go\_fiber\_quickstart (⭐18)](https://github.com/chawk/go_fiber_quickstart) - Fiber quick start example project.
-*   [EricLau1/go-fiber-auth-api (⭐54)](https://github.com/EricLau1/go-fiber-auth-api) - Golang Authentication API with Fiber MongoDB and JWT.
-*   [alpody/golang-fiber-realworld-example-app (⭐148)](https://github.com/alpody/golang-fiber-realworld-example-app) - Example real world backend API built with Fiber, Gorm, Swagger.
-*   [kubestellar/console (⭐160)](https://github.com/kubestellar/console) - AI-powered multi-cluster Kubernetes dashboard built on Fiber, with real-time observability and CNCF integrations.
-*   [paundraP/golang-starter-template (⭐6)](https://github.com/paundraP/Go-Starter-Template) - Golang REST API with authentication, authorization, and integrated payment gateway support.
 
 ## 🛠️ Tools
 
 Several tools to make Fiber usage easier.
 
-*   [Alibaba/opentelemetry-go-auto-instrumentation (⭐911)](https://github.com/alibaba/opentelemetry-go-auto-instrumentation) - A tool to monitor fiber application without changing any code with OpenTelemetry APIs.
-*   [deepmap/oapi-codegen (⭐8.7k)](https://github.com/deepmap/oapi-codegen) - Generate Go client and server boilerplate from OpenAPI 3 specifications.
-*   [go-dawn/dawn (⭐19)](https://github.com/go-dawn/dawn) - Dawn is an opinionated web framework that provides rapid development capabilities which on top of Fiber.
+*   [alibaba/loongsuite-go (⭐911)](https://github.com/alibaba/loongsuite-go) - Adds OpenTelemetry instrumentation to Fiber applications at compile time, without code changes.
 *   [gofiber/cli (⭐95)](https://github.com/gofiber/cli) - Official Fiber command line interface for project generation, live reloading and version migration.
 *   [gofiber/skills (⭐0)](https://github.com/gofiber/skills) - Official agent skills that help coding agents write Fiber v3 code.
-*   [keploy/keploy (⭐20k)](https://github.com/keploy/keploy) - Records real traffic to a Fiber app and replays it as tests with mocked SQL, Redis, and HTTP calls.
-*   [MUlt1mate/protoc-gen-httpgo (⭐27)](https://github.com/MUlt1mate/protoc-gen-httpgo) - A protoc plugin that generates Fiber HTTP server and client code from proto files.
-*   [ryanbekhen/feserve (⭐8)](https://github.com/ryanbekhen/feserve) - Feserve is a lightweight application or Docker image to serve frontend and load balancer applications.
-*   [tompston/gomakeme (⭐9)](https://github.com/tompston/gomakeme) - Generate boilerplate + endpoints for Fiber or Gin REST APIs.
+*   [goravel/fiber (⭐30)](https://github.com/goravel/fiber) - Fiber HTTP driver for Goravel, a Laravel-style Go framework.
+*   [MUlt1mate/protoc-gen-httpgo (⭐27)](https://github.com/MUlt1mate/protoc-gen-httpgo) - A protoc plugin that generates Fiber v3 HTTP server code from proto files.
+*   [oapi-codegen/oapi-codegen (⭐8.7k)](https://github.com/oapi-codegen/oapi-codegen) - Generate Go client and server boilerplate from OpenAPI 3 specifications.
+
+## 🕰️ Fiber v2
+
+Projects that only support Fiber v2, which is deprecated.
+
+*   [ansrivas/fiberprometheus (⭐209)](https://github.com/ansrivas/fiberprometheus) - Prometheus middleware. For Fiber v3, use the contrib prometheus module.
+*   [elastic/apmfiber (⭐427)](https://github.com/elastic/apm-agent-go/tree/main/module/apmfiber) - Elastic APM agent for Fiber, in maintenance mode.
+*   [FelipeAfonso/go-htmx-starter (⭐6)](https://github.com/FelipeAfonso/go-htmx-starter) - Front-end starter for Go and HTMX, using Tailwind and Vite.
+*   [GalvinGao/gofiber-template (⭐134)](https://github.com/GalvinGao/gofiber-template) - Container-first project template with go.uber.org/fx and uptrace/bun.
+*   [narmadaweb/gonify (⭐2)](https://github.com/narmadaweb/gonify) - Minifies HTML5, CSS3, JavaScript, JSON, XML and SVG responses.
+*   [newrelic/go-agent (⭐840)](https://github.com/newrelic/go-agent/tree/master/v3/integrations/nrfiber) - Official New Relic middleware. For Fiber v3, use the contrib newrelic module.
 
 ## 📖 Articles
 
@@ -216,7 +183,6 @@ Articles about Fiber written by the community.
 *   [Getting started with Fiber](https://dev.to/fenny/getting-started-with-fiber-36b6)
 *   [Building an Express-style API in Go with Fiber](https://blog.logrocket.com/express-style-api-go-fiber/)
 *   [Fiber v1.9.6 How to improve performance by 817% and stay fast, flexible and friendly?](https://dev.to/koddr/fiber-v1-9-5-how-to-improve-performance-by-817-and-stay-fast-flexible-and-friendly-2dp6)
-*   [Create a travel list app with Go, Fiber, Angular, MongoDB and Google Cloud Secret Manager](https://blog.yongweilun.me/create-a-travel-list-app-with-go-fiber-angular-mongodb-and-google-cloud-secret-manager-ck9fgxy0p061pcss1xt1ubu8t)
 *   [Building a Basic REST API in Go using Fiber](https://tutorialedge.net/golang/basic-rest-api-go-fiber/)
 *   [Creating Fast APIs In Go Using Fiber](https://dev.to/jozsefsallai/creating-fast-apis-in-go-using-fiber-59m9)
 *   [Is switching from Express to Fiber worth it?](https://dev.to/koddr/are-sure-what-your-lovely-web-framework-running-so-fast-2jl1)

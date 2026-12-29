@@ -290,7 +290,6 @@ A curated list of awesome things related to Ruby on Rails
 *   [crowdtiltOpen (⭐593)](https://github.com/Crowdtilt/CrowdtiltOpen) - A crowdfunding platform - using Rails 6.1
 *   [cw-ovp (⭐31)](https://github.com/x1wins/CW-OVP) - video packaging to \*.m3u8 for HLS (HTTP Live Streaming) with FFMPEG on website (using Rails 6.0).
 *   [danbooru (⭐3k)](https://github.com/danbooru/danbooru) - A taggable image board app (using Rails 7.0).
-*   [dcaf\_case\_management](https://github.com/DARIAEngineering/dcaf_case_management) - A case management app (using Rails 7.0).
 *   [dgidb (⭐97)](https://github.com/dgidb/dgidb) - A drug gene interaction platform - using Rails 6.0
 *   [diaspora (⭐14k)](https://github.com/diaspora/diaspora) - A social networking app - using Rails 6.1 - [:earth\_africa:](https://diasporafoundation.org)
 *   [discourse (⭐48k)](https://github.com/discourse/discourse) - A platform for community discussion (using Rails 7.0). - [:earth\_africa:](https://try.discourse.org/)
@@ -456,6 +455,7 @@ A curated list of awesome things related to Ruby on Rails
 *   [lockbox (⭐1.6k)](https://github.com/ankane/lockbox) - A gem to deal with encryption. [:red\_circle:](https://rubygems.org/gems/lockbox)
 *   [logbrew-sdk (⭐7)](https://github.com/LogBrewCo/sdk/tree/main/ruby/logbrew-ruby) - A gem to capture Rails errors, request traces, and ActiveJob failures and send them to LogBrew. [:red\_circle:](https://rubygems.org/gems/logbrew-sdk)
 *   [lograge (⭐3.6k)](https://github.com/roidrage/lograge) - A gem to customize logger in Rails apps. [:red\_circle:](https://rubygems.org/gems/lograge)
+*   [lomen-rails (⭐0)](https://github.com/MrBananKaka123/lomen-rails) - A gem to add the cookie-free Lomen Analytics script to a Rails layout with a helper. Needs a Lomen account.
 *   [mailkick (⭐974)](https://github.com/ankane/mailkick) - A tool to handle mail unsubscriptions. [:red\_circle:](https://rubygems.org/gems/mailkick)
 *   [mailtrap (⭐28)](https://github.com/mailtrap/mailtrap-ruby) - A gem to send transactional and bulk email through Mailtrap, with an ActionMailer delivery method. [:red\_circle:](https://rubygems.org/gems/mailtrap)
 *   [marginalia (⭐1.8k)](https://github.com/basecamp/marginalia) - A gem to attach comments to ActiveRecord's SQL queries. [:red\_circle:](https://rubygems.org/gems/marginalia)

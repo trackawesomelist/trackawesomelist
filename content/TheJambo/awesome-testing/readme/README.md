@@ -147,6 +147,8 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 
 *   [ChronoStack (⭐5)](https://github.com/Asmodeus14/ChronoStack) - Open-source CLI that moves time forward across a Docker Compose stack (Postgres, Redis and your services together, no code changes) to test trials, renewals, scheduled jobs and outages in virtual time, with scenarios, seeded simulated users and JUnit reports.
 
+*   [failsweep (⭐1)](https://github.com/OMD-123/failsweep) - Open-source, dependency-free Go CLI that proxies your existing integration tests to a real Postgres database and fails one call at a time (dropped connection, lost commit reply, timeout) to find duplicate writes, lost data, crashes and hangs, without any new tests or mocks.
+
 ### Visual Testing
 
 *   [Fluxguard](https://fluxguard.com) - Screenshot pixel and DOM change comparisons.
@@ -212,6 +214,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 *   [vibe-testing (⭐19)](https://github.com/AishwaryShrivastav/vibe-testing) - Open-source MCP server and CLI that scans web app routes and forms, runs browser checks with Playwright, and produces HTML QA reports.
 *   [VibeView](https://vibeview.io/) - Run & test iOS, Android, Apple TV and Android TV apps right in your browser, with Roku in beta. Build tests by recording a flow or write steps in plain English, flows can be ran cross-platform, and wired into pull requests. When a step fails - AI agent takes over so the rest of the run still completes, and the report tells you what changed based on failed steps and visual diff.
 *   [Waterfall AI Test (⭐9)](https://github.com/jiongfeng/waterfall-ai-test-platform) - Open-source visual workbench for Playwright Test Agents that turns requirements into editable plans and verified Playwright tests with human review, repair workflows, version history, and execution evidence.
+*   [WrightTest](https://wrighttest.com/) - Self-hosted workspace, deployed with Docker Compose, for recording, running and scheduling Playwright browser checks alongside HTTP/API and SQL checks in shared suites.
 *   [agent-qa (⭐842)](https://github.com/vostride/agent-qa) - Self-improving QA agent for natural-language web and mobile tests, with execution memory and regression detection.
 *   [Device Changer](https://deviceschanger.org) - Applies device models, build fingerprints and identifiers to rooted Android test devices to reproduce device-specific bugs.
 *   [ShipShape (⭐0)](https://github.com/Shadysmetools/shipshape) - Open-source (MIT) Claude Code plugin that turns a plain-language goal into Playwright browser tests, runs each scenario twice to flag flaky results, and writes an offline HTML report with recorded video.
@@ -419,6 +422,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 *   [QA-ace](https://qa-ace.com/en) - Free glossary covering multiple ISTQB certifications, certification guides, and an interactive exam simulator.
 *   [CodeKru](https://tools.codekru.com/) - Hands-on Selenium (Java, Python), Playwright and REST Assured exercises that run in the browser on real Chrome and are checked instantly, plus free online Selenium and Playwright compilers. The first lessons of each course are free.
 *   [QuickSummit redirect regression exercise](https://quicksummit.net/migration-desk-demo/#recheck) - Compare two crawls of 500 URLs in a spreadsheet to find a new redirect error even though the failure count stays the same. Free ZIP with instructions, six CSVs and an answer key.
+*   [Document Boundary](https://nobrainer.tech/free/#free-s3) - Free exercise in checking that an instruction hidden in a fictional support ticket is treated as data, using Node.js and no AI model.
 
 ## Blogs
 

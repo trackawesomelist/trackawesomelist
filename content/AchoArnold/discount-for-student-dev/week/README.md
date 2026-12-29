@@ -12,6 +12,10 @@ This is list of discounts on software (SaaS, PaaS, IaaS, etc.) and other offerin
 
 *   [Mint](https://mintstorage.app/students) \[DISCOUNT] - Mac app that gets storage and memory back, including the space Xcode, Claude Code, Codex and Cursor leave behind. Students get 30% off the one-time license for 1 Mac ($27.99 instead of $39.99) with a school email.
 
+### SaaS
+
+*   [Postkey](https://postkey.pro/for/students) \[DISCOUNT] - Official-API social media scheduler (21 networks), Instagram DM automation platform, and hosted OAuth 2.1 MCP server for Claude, ChatGPT, and Cursor. Students, campus clubs, and educators get a permanent Free plan (no card) plus 50% off Essential and Create plans with a verified .edu or institutional email.
+
 ### Lists and trackers
 
 *   [Free With Your Student ID](https://free.akashmuni.com/student/) \[FREE] - Student offers for India, the US, the UK and Canada, each checked on the company's own page. Shows what proof each one needs, and marks the offers that have ended.

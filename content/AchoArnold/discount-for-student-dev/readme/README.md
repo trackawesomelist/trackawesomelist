@@ -199,6 +199,8 @@ If you're not inclined to make PRs you can tweet me at [@acho\_arnold](https://t
 
 *   [Rokvault](https://rokvault.giantrock.org/students/) \[FREE] - Zero-knowledge, post-quantum password manager with passkeys, 2FA codes and developer secrets. Students with a verified .ac.in, .edu or .edu.xx email get 1 year of Premium free; it starts automatically at first sign-in, once per email.
 
+*   [Postkey](https://postkey.pro/for/students) \[DISCOUNT] - Official-API social media scheduler (21 networks), Instagram DM automation platform, and hosted OAuth 2.1 MCP server for Claude, ChatGPT, and Cursor. Students, campus clubs, and educators get a permanent Free plan (no card) plus 50% off Essential and Create plans with a verified .edu or institutional email.
+
 ## PaaS
 
 *   [Amazon Web Services](https://aws.amazon.com/education/awseducate/) \[FREE] - Access cloud content, training, collaboration tools, and AWS technology at no cost by joining AWS Educate today.

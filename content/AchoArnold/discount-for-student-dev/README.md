@@ -6,6 +6,12 @@ This is list of discounts on software (SaaS, PaaS, IaaS, etc.) and other offerin
 
 [ Daily / [Weekly](/content/AchoArnold/discount-for-student-dev/week/README.md) / [Overview](/content/AchoArnold/discount-for-student-dev/readme/README.md) ]
 
+## [Dec 29, 2026](/content/2026/12/29/README.md)
+
+### SaaS
+
+*   [Postkey](https://postkey.pro/for/students) \[DISCOUNT] - Official-API social media scheduler (21 networks), Instagram DM automation platform, and hosted OAuth 2.1 MCP server for Claude, ChatGPT, and Cursor. Students, campus clubs, and educators get a permanent Free plan (no card) plus 50% off Essential and Create plans with a verified .edu or institutional email.
+
 ## [Dec 28, 2026](/content/2026/12/28/README.md)
 
 ### IDE and Code Editing

@@ -8,9 +8,21 @@ A curated list of testing resources
 
 ## [Dec 29, 2026](/content/2026/12/29/README.md)
 
+### Software / Service Virtualization
+
+*   [failsweep (⭐1)](https://github.com/OMD-123/failsweep) - Open-source, dependency-free Go CLI that proxies your existing integration tests to a real Postgres database and fails one call at a time (dropped connection, lost commit reply, timeout) to find duplicate writes, lost data, crashes and hangs, without any new tests or mocks.
+
+### Software / UI & End-to-End Testing
+
+*   [WrightTest](https://wrighttest.com/) - Self-hosted workspace, deployed with Docker Compose, for recording, running and scheduling Playwright browser checks alongside HTTP/API and SQL checks in shared suites.
+
 ### Software / Property-Based Testing & Fuzzing
 
 *   [coag (⭐0)](https://github.com/elcoosp/coag) - Property-testing and fuzzing campaign engine for Blood.
+
+### Training (Includes developer training for automation testers) / Property-Based Testing & Fuzzing
+
+*   [Document Boundary](https://nobrainer.tech/free/#free-s3) - Free exercise in checking that an instruction hidden in a fictional support ticket is treated as data, using Node.js and no AI model.
 
 ## [Dec 28, 2026](/content/2026/12/28/README.md)
 

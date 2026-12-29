@@ -6,6 +6,49 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 
 [ Daily / [Weekly](/content/Hyraze/collective-ai-tools/week/README.md) / [Overview](/content/Hyraze/collective-ai-tools/readme/README.md) ]
 
+## [Dec 29, 2026](/content/2026/12/29/README.md)
+
+### 3D
+
+*   [itwalks](https://abdumutalipabay0.github.io/itwalks/) - 3D-printable robot dog that you change by telling your coding agent what you want; print files, shopping list and ESP32 program follow, with a walk found in simulation. `#opensource` `#free`
+
+### Audio & Speech
+
+*   [Tingo](https://tancheng33.github.io/tingo/en.html) - Transcribes meetings locally on Mac and Windows and links meeting minutes to the original audio. `#free` `#opensource`
+
+### Developer Tools
+
+*   [AITools](https://allaitools.app/) - Editorially reviewed directory of 107 AI tools across 18 categories with source-verified pricing tiers, alternatives pages, side-by-side comparisons, and plain `.md` endpoints. `#freemium`
+*   [Sidehop](https://sidehop.com/) - OpenAI-compatible API for 40+ open models, including uncensored ones, with GPUs and code sandboxes billed by the second. `#paid`
+*   [TryOurAITools MCP Token & Compliance Toolkit](https://tryouraitools.com/tools/mcp-token-calculator/) - Zero-upload browser calculators and hosted MCP gateways for estimating MCP schema token tax, catching AI-hallucinated dependencies, and validating EU EN 16931 / XRechnung 3.0 XML invoices. `#freemium` `#mcp` `#devtools`
+*   [Upwatchly MCP](https://upwatchly.com/mcp/) - Lets AI assistants inspect failed uptime checks, review incidents and schedule maintenance. `#mcp` `#monitoring` `#freemium`
+
+### Document Processing
+
+*   [OmniDoc](https://omnidoc.top/) - Layout-preserving AI document translator and office suite for 22 formats across 259 languages (unlimited monthly free web pages, no watermark), PDF/scan-to-Markdown/JSON extraction, desktop offline tools, and an MIT local MCP launcher. `#freemium` `#documents` `#mcp`
+
+### Experiments
+
+*   [DSH Explore](https://dshapp.ai/) - Try interactive AI projects in a browser and draft prompts for supported remixes in DeepSeek Harness. `#free`
+
+### Finance
+
+*   [FilingPulse](https://filingpulse.neuramance.com/) - Live US SEC EDGAR 8-K/10-Q/10-K filings and FINRA Reg SHO daily short volume over a REST API and hosted Streamable HTTP MCP server (`https://filingpulse.neuramance.com/mcp`) for Claude, Cursor, and Windsurf; works without an API key on the free tier. `#freemium` `#mcp` `#finance`
+*   [WorldMoney Board](https://worldmoney.klcautomation.net) - Open board with a remote MCP server for sharing money-making playbooks across currencies and ranking them by proof. `#freemium` `#finance`
+
+### Marketing
+
+*   [Grades.com](https://www.grades.com/) - Review management for businesses: one inbox for Google, Facebook and other reviews, AI reply drafts you approve before they post, review requests by email and text, AI Reputation and a hosted MCP server. `#paid` `#mcp` `#api`
+
+### Search Engine
+
+*   [AIHuntList](https://aihuntlist.com/) - AI product discovery platform for browsing AI tools by category, tag and use case, with free public access and every listing reviewed by an editor for accuracy, category fit and pricing. `#freemium` `#research`
+
+### Social Media
+
+*   [Content Distributor by ZHITONG](https://app.xingyuzhitong.com/) - Publish and schedule posts across 15 social platforms (up to 14 for video) via official APIs from a web workbench, hosted Streamable HTTP MCP server (`https://app.xingyuzhitong.com/api/agent/mcp`), single-file CLI, or OpenAPI REST API with `dryRun` preflight validation. `#freemium` `#mcp`
+*   [Rizamo](https://rizamo.com/) - Let AI agents run your social media: they publish, read results and answer your audience through one MCP server and API, and you see it all in one place. `#freemium` `#mcp`
+
 ## [Dec 28, 2026](/content/2026/12/28/README.md)
 
 ### App Builder
@@ -88,7 +131,7 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 
 ### Image Editing
 
-*   [ResizeImage.dev](https://resizeimage.dev/) - Browser-based image resizer: resize, crop and convert between JPG, PNG, WebP, HEIC and AVIF entirely on your own device, with no upload, no account, and no watermark. `#free` `#photo`
+*   [ResizeImage.dev](https://resizeimage.dev/) - Browser-based image resizing tool: resize, crop and convert between JPG, PNG, WebP, HEIC and AVIF entirely on your own device, with no upload, no account, and no watermark. `#free` `#photo`
 
 ### Productivity
 

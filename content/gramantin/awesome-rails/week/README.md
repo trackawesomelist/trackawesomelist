@@ -8,6 +8,10 @@ A curated list of awesome things related to Ruby on Rails
 
 ## [Jan 04 - Jan 10, 2027](/content/2026/53/README.md)
 
+### Gems / Other external resources
+
+*   [lomen-rails (⭐0)](https://github.com/MrBananKaka123/lomen-rails) - A gem to add the cookie-free Lomen Analytics script to a Rails layout with a helper. Needs a Lomen account.
+
 ### DevTools / Other external resources
 
 *   [Zipline](https://zipline.fast/) - Linux runners for GitHub Actions that can run a Rails test suite with Postgres and Redis as service containers, billed by the millisecond.
@@ -371,7 +375,6 @@ A curated list of awesome things related to Ruby on Rails
 ### Open Source Rails Apps / Other external resources
 
 *   [blackCandy (⭐4.5k)](https://github.com/blackcandy-org/black_candy) - A music streaming app (using Rails 7.0).
-*   [dcaf\_case\_management](https://github.com/DARIAEngineering/dcaf_case_management) - A case management app (using Rails 7.0).
 *   [eol (⭐62)](https://github.com/EOL/deprecated_eol) - An encyclopedia app - using Rails 3.2
 *   [mastodon (⭐51k)](https://github.com/mastodon/mastodon) - A microblogging app (using Rails 6.1). - [:earth\_africa:](https://mastodon.social/about)
 *   [postal (⭐17k)](https://github.com/postalserver/postal) - A mail delivery platform (using Rails 5.2).

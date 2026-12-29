@@ -194,7 +194,7 @@ wider ecosystem.
 
 *   [AppDaemon Discord](https://discord.gg/sgSr79jW5x) - Help with the Python automation framework that runs alongside the core.
 *   [ESPHome Discord](https://discord.gg/KhAMKrd) - Help with ESP-based DIY devices and the YAML firmware for them.
-*   [Frigate Discussions (⭐38k)](https://github.com/blakeblackshear/frigate/discussions) - GitHub Discussions for the local-NVR / object-detection project.
+*   [Frigate Discussions (⭐39k)](https://github.com/blakeblackshear/frigate/discussions) - GitHub Discussions for the local-NVR / object-detection project.
 *   [HACS Discord](https://discord.gg/apgchf8) - Help with the Home Assistant Community Store.
 *   [Music Assistant Discord](https://discord.gg/kaVm8hGpne) - Chat for the multi-room music server.
 *   [NetDaemon Discord](https://discord.gg/K3xwfcX) - Help with writing automations in C# / .NET.
@@ -221,7 +221,7 @@ wider ecosystem.
 
 *Wondering how more experienced users have set up their thermostat schedules, presence detection, or automations? These are full Home Assistant configurations published on GitHub. Read them like recipe books, copy the bits that look useful, and skip the rest.*
 
-*   [Carlo Costanzo (⭐5.3k)](https://github.com/CCOSTAN/Home-AssistantConfig#logo) - Probably the most documented configuration out there (5,334★).
+*   [Carlo Costanzo (⭐5.4k)](https://github.com/CCOSTAN/Home-AssistantConfig#logo) - Probably the most documented configuration out there (5,334★).
 *   [DubhAd (⭐692)](https://github.com/DubhAd/Home-AssistantConfig) - Also known as Tinkerer, shares his configuration files (691★).
 *   [geekofweek (⭐1.5k)](https://github.com/geekofweek/homeassistant) - Has 300+ automations (1,493★).
 *   [Alok Saboo (⭐2k)](https://github.com/arsaboo/homeassistant-config) - Also known as arsaboo. Regularly updated (1,965★).
@@ -447,7 +447,7 @@ wider ecosystem.
 *Cards that change where and how other cards appear: stack, fold, show conditionally, restyle, or template.*
 
 *   [Auto-Entities Card (⭐1.9k)](https://github.com/thomasloven/lovelace-auto-entities) - Dynamically adds entities: 🔮 Magic (1,844★).
-*   [Card Modder (⭐1.9k)](https://github.com/thomasloven/lovelace-card-mod) - Style your Lovelace cards (1,864★).
+*   [Card Mod (⭐1.9k)](https://github.com/thomasloven/lovelace-card-mod) - Style your Lovelace cards (1,864★).
 *   [Restriction Card (⭐327)](https://github.com/iantrich/restriction-card) - A card to provide restrictions on Lovelace cards defined within (327★).
 *   [Config Template Card (⭐577)](https://github.com/iantrich/config-template-card) - Allow using templates in Lovelace (571★).
 *   [Button card (⭐2.5k)](https://github.com/custom-cards/button-card) - Highly customizable button for your entities (2,532★).
@@ -823,7 +823,7 @@ network where the community is active.*
 *Home Assistant is not the only home-automation platform out there. If you want to compare, or if you have specific needs Home Assistant does not cover, the projects below are the most active alternatives. Some are commercial, some are open source, and a few solve very different problems.*
 
 *   [openHAB](https://github.com/openhab) - Java-based and aims at being a universal integration platform.
-*   [Domoticz (⭐3.8k)](https://github.com/domoticz/domoticz) - A lightweight Home Automation System (3,844★).
+*   [Domoticz (⭐3.9k)](https://github.com/domoticz/domoticz) - A lightweight Home Automation System (3,844★).
 *   [Gladys (⭐3.3k)](https://github.com/GladysAssistant/Gladys) - Open source program which runs on your Raspberry Pi (3,284★).
 *   [SmartThings](https://www.smartthings.com/) - Commercial home automation hub by Samsung.
 *   [Homey](https://homey.app/) - Commercial multi-protocol platform from Athom that puts local control first with Homey Pro, with Homey Cloud as a hosted option.
@@ -841,7 +841,7 @@ network where the community is active.*
 
 *   [awesome-iot (⭐4.6k)](https://github.com/HQarroum/awesome-iot) - Curated list of awesome Internet of Things projects and resources (4,580★).
 *   [awesome-mqtt (⭐2.4k)](https://github.com/awesome-mqtt/awesome-mqtt#readme) - Curated list of MQTT related stuff (2,416★).
-*   [awesome-selfhosted (⭐343k)](https://github.com/awesome-selfhosted/awesome-selfhosted) - Curated list of awesome self hosted software (340,878★).
+*   [awesome-selfhosted (⭐347k)](https://github.com/awesome-selfhosted/awesome-selfhosted) - Curated list of awesome self hosted software (340,878★).
 
 ## Contributing
 

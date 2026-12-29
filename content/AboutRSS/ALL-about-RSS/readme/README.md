@@ -515,6 +515,7 @@ Inspired by [Awesome lists (⭐554k)](https://github.com/sindresorhus/awesome) a
 *   [Newsbin](https://xetabit.com/apps/newsbin/) : a native RSS reader for iPhone, iPad, Mac and Apple Watch with optional on-device AI, free to try [![iPhone][iPhone icon]](https://apps.apple.com/us/app/newsbin/id6737723338)[![Mac][Mac icon]](https://apps.apple.com/us/app/newsbin/id6737723338)
 *   [Feedler](https://feedlerapp.com/) : a smart RSS reader with an in-house full-article parser and cross-source Trending Stories, free for five feeds then €9.99/year [![iPhone][iPhone icon]](https://apps.apple.com/app/id6777101828)
 *   [Feedlight](https://www.feedlight.app) : a private RSS reader for Mac with AI key points and chat on a local model (Ollama) and read aloud with the Mac's built-in voices [![Mac][Mac icon]](https://github.com/Nishanshetty/feedlight/releases/latest)[![Open-Source Software][oss icon]](https://github.com/Nishanshetty/feedlight)![Freeware][freeware icon]![AI][AI icon]
+*   [Yomi Reader](https://reader.yomilab.app/) : a calm, local-only open-source desktop RSS reader with stations, clean reader mode, book-style themes, local Markdown sync, and optional MCP support [![Mac][Mac icon]](https://reader.yomilab.app/download/)[![Windows][Windows icon]](https://reader.yomilab.app/download/)[![Linux][Linux icon]](https://reader.yomilab.app/download/)[![Open-Source Software][oss icon]](https://github.com/yomilab/yomi-rss-reader)![Freeware][freeware icon][![MCP][MCP icon]](https://reader.yomilab.app/assistant/)
 
 ### Wechat Mini Apps
 
@@ -625,6 +626,7 @@ Inspired by [Awesome lists (⭐554k)](https://github.com/sindresorhus/awesome) a
 *   [Sublime Feed](https://sublimefeed.com/) : an RSS reader without unread counts, free for five feeds then $4/month or $40/year ![Online][Online icon]
 *   [FeedNest](https://www.feednest.com/) : a hosted RSS reader for sites, blogs, podcasts and YouTube channels, with a free tier of 150 feeds, and an MCP server ![Online][Online icon][![iOS][iPhone icon]](https://apps.apple.com/app/id6770888729)[![Android][Android icon]](https://play.google.com/store/apps/details?id=com.feednest.android.app)[![MCP][MCP icon]](https://www.feednest.com/integrations)
 *   [Canopy Reader](https://canopyreader.com/) : a reader for RSS/Atom feeds, email newsletters, podcasts and YouTube channels in one timeline; sign-in with a random account code, no email address; publisher media stays off until you load it; OPML import/export; paid, with a free demo ![Online][Online icon]
+*   [Foogle Reader](https://reader.antderosa.com/) : a Google Reader clone with folders, unread counts, keyboard navigation and OPML import; chronological, no algorithm ![Online][Online icon][![Open-Source Software][oss icon]](https://github.com/soupsoup/google-reader-clone)![Freeware][freeware icon]
 
 ### Self Hosted Readers
 
@@ -684,6 +686,7 @@ Inspired by [Awesome lists (⭐554k)](https://github.com/sindresorhus/awesome) a
 *   [Tuvix](https://tuvix.app/) : an open-source RSS aggregator, self-host it or use the free hosted app [![Online][Online icon]](https://feed.tuvix.app/)[![Open-Source Software][oss icon]](https://github.com/TechSquidTV/Tuvix-RSS)
 *   [Simple Feed Reader (⭐18)](https://github.com/larspohlmann/simple-feed-reader) : a self-hosted multi-user reader with full-text extraction, email digests and Bluesky/Mastodon timelines and lists as feeds, Docker Compose deploy [![Open-Source Software][oss icon]](https://github.com/larspohlmann/simple-feed-reader)
 *   [Krss (⭐172)](https://github.com/kue02/Krss) : a self-hosted RSS reader that ships as a single binary with SQLite, with built-in AI summaries and translation, an automation rule engine, multi-view reading and an MCP server [![Open-Source Software][oss icon]](https://github.com/kue02/Krss)![Freeware][freeware icon]![AI][AI icon][![MCP][MCP icon]](https://github.com/kue02/Krss#readme)
+*   [Foogle Reader (⭐4)](https://github.com/soupsoup/google-reader-clone) : a self-hosted Google Reader clone with folders, unread counts, keyboard navigation and OPML import, built with React and Supabase [![Open-Source Software][oss icon]](https://github.com/soupsoup/google-reader-clone)![Freeware][freeware icon]
 
 ### RSS Reader in Email System
 
@@ -797,6 +800,7 @@ Inspired by [Awesome lists (⭐554k)](https://github.com/sindresorhus/awesome) a
 *   [Apple Developer Forum](https://developer.apple.com/news/?id=n33tv3lm) <sup>[1042](https://t.me/s/aboutrss/1042)</sup>
 *   [Odysee](https://odysee.com/@Odysee:8/odysee-rss:4?r=jPVaXdN5LXrmMYrGQvJzQmrztE4sDnxy)
 *   [RSS3 - The Feed of Web3](https://twitter.com/rss3_/status/1539749435835662336) <sup>[1223](https://t.me/s/aboutrss/1223)</sup>
+*   [Moot](https://moot.fyi/api#rss)
 *   ………
 
 ## 🧾Other Lists that Collect RSS Things
@@ -1044,6 +1048,7 @@ Inspired by [Awesome lists (⭐554k)](https://github.com/sindresorhus/awesome) a
 *   [InBrief (⭐60)](https://github.com/frankzch/ai-news-brief) [![Open-Source Software][oss icon]](https://github.com/frankzch/ai-news-brief)![AI][AI icon]
 *   [Trace](https://www.yourtrace.online/): tech and AI news from 100+ sources (RSS/Atom feeds, Hacker News, Reddit, Product Hunt), merged into one story per event with every source linked; a web page, a daily email and public daily briefs, self-hostable with Docker Compose [![Online][Online icon]](https://www.yourtrace.online/)[![Chrome][Chrome icon]](https://chromewebstore.google.com/detail/trace-ai-tech-news-in-eve/cblkklekbejbbpcaihfogdmaoofmikbk)[![Open-Source Software][oss icon]](https://github.com/TarunTomar122/trace)![Freeware][freeware icon]![AI][AI icon][![MCP][MCP icon]](https://www.yourtrace.online/agents)
 *   [KioskNews](https://kiosknews.app/) : headlines from about 250 newspapers in 41 countries, read from the publishers' RSS feeds and linked to the original articles; Stories group one event across countries; interface in 17 languages; publishes its own feeds ([Stories](https://kiosknews.app/feeds/stories.xml), [Daily Briefing](https://kiosknews.app/feeds/briefing.xml)) [![Online][Online icon]](https://kiosknews.app/)![Freeware][freeware icon]
+*   [NeutralWire](https://neutralwire.org/): a free, open-source news reader that groups one story across left, centre and right outlets on one page, with a source count for each side and links to every original article; it reads publisher RSS feeds and publishes the grouped stories as a public JSON feed [![Open-Source Software][oss icon]](https://github.com/rninej/NeutralWire)![Online][Online icon]![Freeware][freeware icon]
 
 ## 🛠 RSS Feed Generation
 
@@ -1376,6 +1381,7 @@ Inspired by [Awesome lists (⭐554k)](https://github.com/sindresorhus/awesome) a
 *   [rssto.email](https://rssto.email/) <sup>[1159](https://t.me/s/aboutrss/1159)</sup> [![Open-Source Software][oss icon]](https://github.com/aksh-at/rsstoemail)![Freeware][freeware icon]
 *   [RSS Alerts](https://rssalert.operand.ai/) <sup>[1248](https://t.me/s/aboutrss/1248)</sup> ![Freeware][freeware icon]
 *   [FeedSubscription](https://feedsubscription.com/) <sup>[1334](https://t.me/s/aboutrss/1334)</sup>
+*   [rssbot (⭐3)](https://github.com/prdai/rssbot): a self-hosted Cloudflare Worker that sends one email per new RSS/Atom/RDF item. [![Open-Source Software][oss icon]](https://github.com/prdai/rssbot)
 
 ### RSS2NEWSLETTER
 
@@ -1607,6 +1613,7 @@ Inspired by [Awesome lists (⭐554k)](https://github.com/sindresorhus/awesome) a
 *   ~~[reddit.0qz.fun](https://reddit.0qz.fun/)~~ <sup>[555](https://t.me/s/aboutrss/555)</sup>: improved reddit rss feed supports videos, gifs, and images
 *   ~~[Reddit Top RSS](https://reddit-top-rss.herokuapp.com/)~~ <sup>[1206](https://t.me/s/aboutrss/1206)</sup> [![Open-Source Software][oss icon]](https://github.com/johnwarne/reddit-top-rss/)
 *   [reddit-rss (⭐563)](https://github.com/redditapis/reddit-rss) [![Open-Source Software][oss icon]](https://github.com/redditapis/reddit-rss) : self-hosted RSS, Atom and JSON Feed for subreddits, comment threads, search and users, for readers that broke when Reddit turned off its .rss feeds; needs a paid redditapis.com API key
+*   [Redlib (⭐196)](https://github.com/Nachtalb/redlib) (Nachtalb's fork): a Reddit front end you run yourself that makes its own feeds for subreddits and users, once `REDLIB_ENABLE_RSS` is on [![Open-Source Software][oss icon]](https://github.com/Nachtalb/redlib)
 
 ### Tumblr RSS fix
 

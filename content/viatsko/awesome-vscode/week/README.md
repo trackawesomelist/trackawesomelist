@@ -6,6 +6,12 @@
 
 [ [Daily](/content/viatsko/awesome-vscode/README.md) / Weekly / [Overview](/content/viatsko/awesome-vscode/readme/README.md) ]
 
+## [Jan 04 - Jan 10, 2027](/content/2026/53/README.md)
+
+### C#, ASP .NET and .NET Core / More
+
+*   [C# Dev Tools](https://marketplace.visualstudio.com/items?itemName=JakubKozera.csharp-dev-tools) - C# and .NET tools for solution browsing, NuGet packages, testing, and language features.
+
 ## [Jun 22 - Jun 28, 2026](/content/2026/25/README.md)
 
 ### [CSS Peek](https://marketplace.visualstudio.com/items?itemName=pranaygp.vscode-css-peek) / More
@@ -368,7 +374,7 @@
 
 ### Tools / [Gradle Tasks](https://marketplace.visualstudio.com/items?itemName=vscjava.vscode-gradle)
 
-*   [Open in Code (⭐911)](https://github.com/sozercan/OpenInCode) - macOS Finder toolbar app to open current folder in Visual Studio Code
+*   [Open in Code (⭐920)](https://github.com/sozercan/OpenInCode) - macOS Finder toolbar app to open current folder in Visual Studio Code
 
 ## [Feb 08 - Feb 14, 2016](/content/2016/6/README.md)
 

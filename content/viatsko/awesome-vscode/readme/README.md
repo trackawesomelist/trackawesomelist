@@ -148,6 +148,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>. <br/> <br/> <
     *   [Trunk](#trunk)
     *   [Peacock](#peacock)
     *   [GitHub Copilot](#github-copilot)
+    *   [twinny](#twinny)
 *   [Formatting & Beautification](#formatting--beautification)
     *   [Better Align](#better-align)
     *   [Auto Rename Tag](#auto-rename-tag)
@@ -165,6 +166,8 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>. <br/> <br/> <
         *   [Seti Icons](#seti-icons)
         *   [Material Icon Theme](#material-icon-theme)
 *   [Uncategorized](#uncategorized)
+    *   [AudioLens](#audiolens)
+    *   [Claude Code Manager](#claude-code-manager)
     *   [CodeRoad](#coderoad)
     *   [Code Runner](#code-runner)
     *   [Code Time](#code-time)
@@ -177,6 +180,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>. <br/> <br/> <
     *   [Highlight JSX/HTML tags](#highlight-jsxhtml-tags)
     *   [Indent Rainbow](#indent-rainbow)
     *   [iTerm2 Theme Sync](#iterm2-theme-sync)
+    *   [Mysti](#mysti)
     *   [Password Generator](#password-generator)
     *   [PlatformIO IDE](#platformio-ide)
     *   [Polacode](#polacode)
@@ -212,6 +216,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>. <br/> <br/> <
         *   [Material Theme by Mattia Astorino](#material-theme-by-mattia-astorino)
         *   [Mno by u29dc](#mno-by-u29dc)
         *   [Omni by Rocketseat](#omni-by-rocketseat)
+        *   [One Dark Pro by Binaryify](#one-dark-pro-by-binaryify)
         *   [One Monokai by azemoh](#one-monokai-by-azemoh)
         *   [Monokai Pro by monokai (commercial)](#monokai-pro-by-monokai-commercial)
         *   [Night Owl by Sarah Drasner](#night-owl-by-sarah-drasner)
@@ -235,10 +240,10 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>. <br/> <br/> <
 # Official
 
 *   [Official website](https://code.visualstudio.com/)
-*   [Source code (⭐186k)](https://github.com/microsoft/vscode) on GitHub
+*   [Source code (⭐195k)](https://github.com/microsoft/vscode) on GitHub
 *   [Releases (stable channel)](https://code.visualstudio.com/download)
 *   [Releases (insiders channel)](https://code.visualstudio.com/insiders)
-*   [Monthly iteration plans (⭐186k)](https://github.com/Microsoft/vscode/issues?utf8=%E2%9C%93\&q=label%3Aiteration-plan+)
+*   [Monthly iteration plans (⭐195k)](https://github.com/Microsoft/vscode/issues?utf8=%E2%9C%93\&q=label%3Aiteration-plan+)
 
 # Syntax
 
@@ -271,6 +276,7 @@ Language packages extend the editor with syntax highlighting and/or snippets for
 *   [openHAB](https://marketplace.visualstudio.com/items?itemName=openhab.openhab)
 *   [Parser 3](https://marketplace.visualstudio.com/items?itemName=viatsko.parser3)
 *   [Pascal](https://marketplace.visualstudio.com/items?itemName=alefragnani.pascal), or [OmniPascal](https://marketplace.visualstudio.com/items?itemName=Wosi.omnipascal) (only for Windows)
+*   [Perl (perl-lsp)](https://marketplace.visualstudio.com/items?itemName=tree-sitter-perl.vscode-perl-lsp)
 *   [POV-Ray](https://marketplace.visualstudio.com/items?itemName=jmaxwilson.vscode-povray)
 *   [Protobuf](https://marketplace.visualstudio.com/items?itemName=peterj.proto)
 *   [Ruby](https://marketplace.visualstudio.com/items?itemName=Shopify.ruby-lsp)
@@ -318,7 +324,7 @@ The VSCode team provides keymaps from popular editors, making the transition to 
 
 Microsoft created a collection of recipes for using VS Code with particular technologies (mostly Web).
 
-Make sure to visit it at [Microsoft/vscode-recipes (⭐6k)](https://github.com/Microsoft/vscode-recipes)
+Make sure to visit it at [Microsoft/vscode-recipes (⭐5.9k)](https://github.com/Microsoft/vscode-recipes)
 
 # Lint and IntelliSense
 
@@ -369,6 +375,7 @@ Unlike some other editors, VS Code supports IntelliSense, linting, outline out-o
 ## C#, ASP .NET and .NET Core
 
 *   [C#](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp) - C# extension by [Microsoft](https://www.microsoft.com), read [official documentation](https://code.visualstudio.com/docs/languages/csharp) for the details
+*   [C# Dev Tools](https://marketplace.visualstudio.com/items?itemName=JakubKozera.csharp-dev-tools) - C# and .NET tools for solution browsing, NuGet packages, testing, and language features.
 *   [C# Extensions](https://marketplace.visualstudio.com/items?itemName=jchannon.csharpextensions) - Provides extensions to the IDE that will speed up your development workflow.
 *   [MSBuild Project Tools](https://marketplace.visualstudio.com/items?itemName=tintoy.msbuild-project-tools)
 *   [VSCode Solution Explorer](https://marketplace.visualstudio.com/items?itemName=fernandoescolar.vscode-solution-explorer)
@@ -506,7 +513,7 @@ With MATLAB installed:
 
 ### [markdownlint](https://marketplace.visualstudio.com/items?itemName=DavidAnson.vscode-markdownlint)
 
-> Linter for [markdownlint (⭐6.1k)](https://github.com/DavidAnson/markdownlint).
+> Linter for [markdownlint (⭐6.5k)](https://github.com/DavidAnson/markdownlint).
 
 ### [Markdown All in One](https://marketplace.visualstudio.com/items?itemName=yzhang.markdown-all-in-one)
 
@@ -869,7 +876,7 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 
 > Easily switch between projects.
 
-![Switch between projects screenshot](https://raw.githubusercontent.com/alefragnani/vscode-project-manager/master/images/vscode-project-manager-side-bar.png)
+![Switch between projects screenshot](https://github.com/viatsko/awesome-vscode/raw/master/./screenshots/project-manager.png)
 
 ## [Project Dashboard](https://marketplace.visualstudio.com/items?itemName=kruemelkatze.vscode-dashboard)
 
@@ -957,6 +964,12 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 
 > AI pair programmer that suggests whole lines and functions as you type, with an in-editor chat.
 
+## [twinny](https://marketplace.visualstudio.com/items?itemName=rjmacarthy.twinny)
+
+> Local-first AI code completion, chat, inline edit and code review using models you run yourself (Ollama, LM Studio, llama.cpp or any OpenAI-compatible server) or hosted APIs. Free, MIT-licensed, no account and no telemetry.
+
+![twinny](https://github.com/viatsko/awesome-vscode/raw/master/./screenshots/twinny.gif)
+
 # Formatting & Beautification
 
 ## [Better Align](https://marketplace.visualstudio.com/items?itemName=wwm.better-align)
@@ -1007,7 +1020,7 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 
 > Allows you to toggle your formatter on and off with a simple click
 
-## [shell-format (⭐550)](https://github.com/foxundermoon/vs-shell-format)
+## [shell-format (⭐556)](https://github.com/foxundermoon/vs-shell-format)
 
 > shell script & Dockerfile & dotenv format
 
@@ -1038,6 +1051,18 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 ![Material Icon Theme](https://raw.githubusercontent.com/PKief/vscode-material-icon-theme/master/images/fileIcons.png)
 
 # Uncategorized
+
+## [AudioLens](https://marketplace.visualstudio.com/items?itemName=simzhou.audiolens)
+
+> Inspect audio beside code and dataset manifests with waveforms, spectrograms, per-channel playback, and selection analysis. Supports raw PCM, Kaldi WAV Ark entries, and Remote SSH workspaces.
+
+![AudioLens](https://github.com/viatsko/awesome-vscode/raw/master/./screenshots/audiolens.gif)
+
+## [Claude Code Manager](https://marketplace.visualstudio.com/items?itemName=vishalguptax.claude-manager)
+
+> Manage Claude Code sessions, MCP servers, skills, slash commands, hooks, agents and accounts from a sidebar. Full-text session search with git-branch-aware resume. 100% local, zero telemetry.
+
+![Claude Code Manager demo](https://github.com/viatsko/awesome-vscode/raw/master/./screenshots/claude-code-manager.gif)
 
 ## [CodeRoad](https://marketplace.visualstudio.com/items?itemName=CodeRoad.coderoad)
 
@@ -1106,6 +1131,12 @@ Example of toggling `typescript.inlayHints.functionLikeReturnTypes.enabled` by s
 > Syncs selected VSCode theme with iTerm2 color profile
 
 ![iTerm2 Theme Sync](https://raw.githubusercontent.com/tusaeff/vscode-iterm2-theme-sync/master/screencast.gif)
+
+## [Mysti](https://marketplace.visualstudio.com/items?itemName=DeepMyst.mysti)
+
+> Multi-agent AI coding assistant for working with several coding agents in one VS Code conversation.
+
+![Mysti](https://github.com/viatsko/awesome-vscode/raw/master/./screenshots/mysti.gif)
 
 ## [Password Generator](https://marketplace.visualstudio.com/items?itemName=ftonato.password-generator)
 
@@ -1342,12 +1373,20 @@ A dark theme with vibrant colors by Rocketseat.
   <img src="https://storage.googleapis.com/golden-wind/github/omni/omni.png" width="600" />
 </a>
 
+### [One Dark Pro by Binaryify](https://vscodethemes.com/e/zhuangtongfa.Material-theme/one-dark-pro)
+
+Atom's iconic One Dark theme for Visual Studio Code.
+
+<a href="https://vscodethemes.com/e/zhuangtongfa.Material-theme/one-dark-pro">
+  <img src="https://github.com/viatsko/awesome-vscode/raw/master/./themes/screenshots/zhuangtongfa.Material-theme.png" width="600" />
+</a>
+
 ### [One Monokai by azemoh](https://vscodethemes.com/e/azemoh.one-monokai)
 
 A popular free Monokai theme for Visual Studio Code, blending Monokai with Atom's One Dark.
 
 <a href="https://marketplace.visualstudio.com/items?itemName=azemoh.one-monokai">
-  <img src="https://raw.githubusercontent.com/azemoh/vscode-one-monokai/master/screenshot-v0.2.0.png" width="600" />
+  <img src="https://github.com/viatsko/awesome-vscode/raw/master/./themes/screenshots/azemoh.one-monokai.png" width="600" />
 </a>
 
 ### [Monokai Pro by monokai (commercial)](https://vscodethemes.com/e/monokai.theme-monokai-pro-vscode)
@@ -1458,7 +1497,7 @@ A list of Twitter accounts for various people in the VS Code Community
 *   [Live Share](https://marketplace.visualstudio.com/items?itemName=MS-vsliveshare.vsliveshare) - Visual Studio Live Share enables you to collaboratively edit and debug with others in real time, regardless what programming languages you're using or app types you're building.
 *   [Online TextMate Themes Editor](https://el-angel.github.io/theme-editor/) - since VS Code supports TextMate themes, you can create them in this online editor and then create a new VS Code package using [Yo Code](https://code.visualstudio.com/docs/extensions/yocode) tool
 *   [Yo Code - Extension Generator](https://code.visualstudio.com/docs/extensions/yocode)
-*   [Open in Code (⭐911)](https://github.com/sozercan/OpenInCode) - macOS Finder toolbar app to open current folder in Visual Studio Code
+*   [Open in Code (⭐920)](https://github.com/sozercan/OpenInCode) - macOS Finder toolbar app to open current folder in Visual Studio Code
 
 ![macOS Finder toolbar app to open current folder in Visual Studio Code animation](https://camo.githubusercontent.com/edbae5fe27d6c7af23218e60cb07e3a5061bbbab/687474703a2f2f692e696d6775722e636f6d2f4c6d56484978572e676966)
 

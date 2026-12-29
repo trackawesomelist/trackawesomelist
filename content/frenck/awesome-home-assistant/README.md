@@ -6,6 +6,12 @@ A curated list of amazingly awesome Home Assistant resources.
 
 [ Daily / [Weekly](/content/frenck/awesome-home-assistant/week/README.md) / [Overview](/content/frenck/awesome-home-assistant/readme/README.md) ]
 
+## [Dec 29, 2026](/content/2026/12/29/README.md)
+
+### 📐 Layout helpers
+
+*   [Card Mod (⭐1.9k)](https://github.com/thomasloven/lovelace-card-mod) - Style your Lovelace cards (1,864★).
+
 ## [Dec 17, 2026](/content/2026/12/17/README.md)
 
 ### 🖥️ Kiosk & wallpanel
@@ -189,7 +195,7 @@ A curated list of amazingly awesome Home Assistant resources.
 ### 🧩 Around community projects
 
 *   [AppDaemon Discord](https://discord.gg/sgSr79jW5x) - Help with the Python automation framework that runs alongside the core.
-*   [Frigate Discussions (⭐38k)](https://github.com/blakeblackshear/frigate/discussions) - GitHub Discussions for the local-NVR / object-detection project.
+*   [Frigate Discussions (⭐39k)](https://github.com/blakeblackshear/frigate/discussions) - GitHub Discussions for the local-NVR / object-detection project.
 *   [HACS Discord](https://discord.gg/apgchf8) - Help with the Home Assistant Community Store.
 *   [Music Assistant Discord](https://discord.gg/kaVm8hGpne) - Chat for the multi-room music server.
 *   [NetDaemon Discord](https://discord.gg/K3xwfcX) - Help with writing automations in C# / .NET.
@@ -563,10 +569,6 @@ A curated list of amazingly awesome Home Assistant resources.
 
 *   [Xiaomi Cloud Map Extractor (⭐1.4k)](https://github.com/PiotrMachowski/Home-Assistant-custom-components-Xiaomi-Cloud-Map-Extractor) - Presents a live view of a map for Xiaomi (Roborock/Viomi/Roidmi/Dreame) vacuums without a need for rooting (1,440★).
 
-### 📐 Layout helpers
-
-*   [Card Modder (⭐1.9k)](https://github.com/thomasloven/lovelace-card-mod) - Style your Lovelace cards (1,864★).
-
 ### 📅 Calendar & feed
 
 *   [Atomic Calendar Revive (⭐696)](https://github.com/totaldebug/atomic-calendar-revive) - Calendar card with advanced settings (687★).
@@ -582,7 +584,7 @@ A curated list of amazingly awesome Home Assistant resources.
 
 ### Other Awesome Lists / 🌍 In other languages
 
-*   [awesome-selfhosted (⭐343k)](https://github.com/awesome-selfhosted/awesome-selfhosted) - Curated list of awesome self hosted software (340,878★).
+*   [awesome-selfhosted (⭐347k)](https://github.com/awesome-selfhosted/awesome-selfhosted) - Curated list of awesome self hosted software (340,878★).
 
 ## [Jun 12, 2022](/content/2022/06/12/README.md)
 
@@ -689,7 +691,7 @@ A curated list of amazingly awesome Home Assistant resources.
 
 ### Public Configurations
 
-*   [Carlo Costanzo (⭐5.3k)](https://github.com/CCOSTAN/Home-AssistantConfig#logo) - Probably the most documented configuration out there (5,334★).
+*   [Carlo Costanzo (⭐5.4k)](https://github.com/CCOSTAN/Home-AssistantConfig#logo) - Probably the most documented configuration out there (5,334★).
 *   [DubhAd (⭐692)](https://github.com/DubhAd/Home-AssistantConfig) - Also known as Tinkerer, shares his configuration files (691★).
 *   [geekofweek (⭐1.5k)](https://github.com/geekofweek/homeassistant) - Has 300+ automations (1,493★).
 *   [Alok Saboo (⭐2k)](https://github.com/arsaboo/homeassistant-config) - Also known as arsaboo. Regularly updated (1,965★).
@@ -801,7 +803,7 @@ A curated list of amazingly awesome Home Assistant resources.
 ### Alternative Home Automation Software / 🌍 In other languages
 
 *   [openHAB](https://github.com/openhab) - Java-based and aims at being a universal integration platform.
-*   [Domoticz (⭐3.8k)](https://github.com/domoticz/domoticz) - A lightweight Home Automation System (3,844★).
+*   [Domoticz (⭐3.9k)](https://github.com/domoticz/domoticz) - A lightweight Home Automation System (3,844★).
 *   [SmartThings](https://www.smartthings.com/) - Commercial home automation hub by Samsung.
 
 ### Other Awesome Lists / 🌍 In other languages

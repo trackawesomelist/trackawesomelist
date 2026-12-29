@@ -2,7 +2,7 @@
 
 🔍 A helpful checklist/collection of Search Engine Optimization (SEO) tips and techniques.
 
-[🏠 Home](/README.md) · [🔥 Feed](https://www.trackawesomelist.com/marcobiedermann/search-engine-optimization/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 marcobiedermann/search-engine-optimization](https://github.com/marcobiedermann/search-engine-optimization) · ⭐ 2.5K · 🏷️ Theory
+[🏠 Home](/README.md) · [🔥 Feed](https://www.trackawesomelist.com/marcobiedermann/search-engine-optimization/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 marcobiedermann/search-engine-optimization](https://github.com/marcobiedermann/search-engine-optimization) · ⭐ 2.8K · 🏷️ Theory
 
 [ [Daily](/content/marcobiedermann/search-engine-optimization/README.md) / [Weekly](/content/marcobiedermann/search-engine-optimization/week/README.md) / Overview ]
 
@@ -32,6 +32,7 @@ A helpful checklist / collection of Search Engine Optimization (SEO) tips and te
     *   [Keywords](#keywords-1)
     *   [Links](#links-1)
     *   [Structured Data](#structured-data)
+    *   [Command Line Tools](#command-line-tools)
     *   [Bookmarklets](#bookmarklets)
     *   [Browser Extensions](#browser-extensions)
     *   [Jekyll Plugins](#jekyll-plugins)
@@ -49,11 +50,13 @@ A helpful checklist / collection of Search Engine Optimization (SEO) tips and te
 *   [Localisation](https://support.google.com/webmasters/answer/62399) - Choose a country-specific domain, for better local search results.
 *   [Subdomain or subfolder](https://www.youtube.com/watch?v=_MswMYk05tk) - Subdomains are seen as separate domains.
 *   [URL builder](https://support.google.com/analytics/answer/1033867) - Use this tool to add custom campaign parameters to your URLs.
+*   [URL slug generator](https://rillow.ai/tools/slug-generator) - Free tool that turns a page title into a short, lowercase, hyphenated URL slug.
 
 ## Accessibility
 
 *   403: Provide a 403 - Access denied page.
 *   404: Provide a 404 - Page not found page.
+*   410: Provide a 410 - Gone page for content that has been permanently removed and will not be replaced. This helps search engines remove the URL from their index faster than a 404
 *   [Custom Search](https://developers.google.com/structured-data/slsb-overview) - With Google Sitelink search box, people can reach your content more quickly.
 *   File not found: Avoid `404 FILE_NOT_FOUND` errors.
 *   Layout: Use `divs` instead of `tables` for layout. Using `tables` is not semantically correct.
@@ -162,23 +165,66 @@ A helpful checklist / collection of Search Engine Optimization (SEO) tips and te
 *   [Google Analytics](https://www.google.com/analytics/) - Generate detailed statistics about a website's traffic.
 *   [Open Site Explorer](https://moz.com/researchtools/ose/) - Use Open Site Explorer to identify link building opportunities. Research backlinks, identify top pages, view social activity, and analyze anchor text.
 *   [Matomo](https://matomo.org/) - An open analytics platform.
+*   [Meirra](https://meirra.com/) – AI-powered SEO platform for agencies and businesses with automated audits, reporting, and keyword tracking.
 *   [SEMrush](https://www.semrush.com/) - SEMrush is a powerful and versatile competitive intelligence suite for online marketing, from SEO and PPC to social media and video advertising research.
 *   [Seomator](https://seomator.com/) - SEO Audit Tool and website crawler for SEO performance improving with How-to-Fix tips.
 *   [SEOstats (⭐1.5k)](https://github.com/eyecatchup/SEOstats) - SEOstats is a powerful open source PHP library to request a bunch of SEO relevant metrics.
 *   [SimilarWeb](https://www.similarweb.com/) - Compare website traffic with SimilarWeb.com's advanced traffic estimator tool. See any website's traffic sources & uncover their online marketing strategies.
+*   [SiteData](https://sitedata.dev/) - Analyze website traffic, uncover connected sites via reverse AdSense lookup, and research Google Ads advertisers and keywords.
 *   [SpyFu](https://www.spyfu.com/) - Unlimited searches of any competitor's keywords for SEO or Google Ads. Research keywords, and find any domain's strongest content and their most dominant ad copy.
 *   [Twitter Analytics](https://analytics.twitter.com/) - Measure and boost your impact on Twitter.
 *   [Plausible](https://plausible.io/) - Simple and privacy-friendly alternative to Google Analytics.
+*   [GEO/AEO Tracker (⭐362)](https://github.com/danishashko/geo-aeo-tracker) - Open-source, local-first AI visibility dashboard. Track brand mentions across ChatGPT, Perplexity, Gemini, Copilot, Google AI Overview, and Grok.
+*   [MessGEO](https://messgeo.com/) - Tracks how brands appear in ChatGPT, Gemini, Copilot, Google AI Mode and AI Overviews, with daily prompt tracking, share of voice and competitor comparison.
+*   [Vaneform](https://vaneform.com/) - Website traffic estimator, traffic sources, top countries, search visibility, and Bulk Traffic API with 100 free monthly credits.
 
 ### Optimization
 
 *   [Web.dev](https://web.dev/) - Get the web's modern capabilities on your own sites and apps with useful guidance and analysis from Web.dev. Whether you already have a website or you're just getting started, learn to build for the modern web at Web.dev.
+
 *   [PageSpeed Insights](https://developers.google.com/speed/pagespeed/insights/) - Page Speed Insights measures the performance of a page for mobile devices and desktop devices.
+
 *   [Varvy Seo tool](https://varvy.com/) - Displays: domain strength, links, image seo, social counts & mentions, page/technical seo, pagespeed and more.
+
 *   [Webpagetest.org](https://www.webpagetest.org/) - Web Page Test gives you an overall performance waterfall as well as rendering timeline for sites. It also provides critical insight into time to first byte and what could be holding back web page performance.
+
 *   [WooRank](https://www.woorank.com/) - WooRank will help you to address issues on your site & identify opportunities to push you ahead of the competition.
+
+*   [WebsiteReady](https://websiteready.org/?utm_source=github\&utm_medium=referral\&utm_campaign=wr_backlink\&utm_content=marcobiedermann_seo) - Free pre-launch website audit for indie makers; checks SEO, performance, accessibility, launch blockers, and AI search readiness before publishing.
+
 *   [Awesometechstack.com](https://awesometechstack.com/) - AwesomeTechStack provides insights into the security, modernity, and performance of any website's technology stack and guidance to improve web vitals and the technology stack.
+
 *   [OptimalUX](https://optimalux.com/seo-patching) - Optimize your site with seamless SEO patching and an A/B testing tool built on top of Cloudflare for easy integration.
+
+*   [PageGuard](https://pageguard.org) - Free website health scanner with SEO analysis, performance testing, accessibility audit, and AI-generated action plans.
+
+*   [Core web vitals history checker](https://punits.dev/core-web-vitals-historical/) - Know if the core web vitals for a url or an origin have improved, degraded or remained stable for the last six months.
+
+*   [SEO for AI](https://getseoforai.com/) - Free AI-visibility checker for small businesses. Tells owners whether ChatGPT, Gemini, Perplexity, and Google AI Overviews recommend them, or which competitor is cited instead.
+
+*   [SEO Textools](https://seo.textools.site) - Free SEO audit tool with 20+ checks covering technical SEO, content analysis, mobile-friendliness, performance, security, and structured data validation — no sign-up required.
+
+*   [Lighthouse-MD](https://lighthouse-md.com/) - Turn a PageSpeed Insights audit into a structured CLAUDE.md fix brief for Claude Code, with failing audits, offenders, prescriptive fixes, and a do-not-regress list.
+
+*   [Website Speed Comparison](https://landing-five-dusky-44.vercel.app/comparar-velocidad) - Free tool to compare your website's PageSpeed score vs. a competitor's using real Google PageSpeed Insights data. No signup required.
+
+*   [SEO Snapshot](https://seosnapshot.dev) - Free SEO report with 100+ on-page checks and copy-paste fix code for every issue. No signup.
+
+*   [Screpy](https://screpy.com/) - Monitors Core Web Vitals and identifies technical SEO issues to help improve website performance.
+
+*   [seo-geo-skill (⭐7)](https://github.com/asale-ai/seo-geo-skill) - Open-source agent skills that run a technical, content and schema audit from inside a coding agent, and also check whether AI answer engines can reach and cite the page. Single Rust binary, no Python.
+
+*   [AutoSEO (⭐34)](https://github.com/codextde/autoseo) - Open-source, self-hosted SEO platform with AI visibility tracking (ChatGPT, Perplexity, Gemini, Google AI Overviews), keyword research, rank tracking and site audits.
+
+*   [Chckr](https://chckr.co) - Paste a URL once and run it through 27 free website testing tools for speed, SEO, accessibility and security, with a plain-language guide for each result.
+
+*   [SEOCheck-AI](https://seocheck-ai.com/free-seo-check) - Fast online SEO analyzer inspecting Core Web Vitals, security HTTP headers, AI crawler accessibility in robots.txt, and structured data schemas with zero signup required.
+
+*   [SEOAudit](https://seoaudit.com.ua/) - Comprehensive technical SEO audit platform for in-depth website crawling, internal link equity analysis, and search indexation diagnostics.
+
+*   [llms.txt Generator](https://clicktoolsuite.com/llms-txt-generator) - Generate an llms.txt file from your sitemap so AI crawlers can read your site structure
+
+*   [GEO Boost](https://geo-boost.makesall.cn) - AI Visibility & Agent Optimization Platform. Check if AI search engines (ChatGPT, Gemini, Perplexity) can find your brand with GEO/AEO scoring and actionable recommendations.
 
 ### Keywords
 
@@ -188,25 +234,41 @@ A helpful checklist / collection of Search Engine Optimization (SEO) tips and te
 *   [Moz Keyword Explorer](https://moz.com/explorer) - Paid Keyword Tool that provides precise search volume, keyword difficulty, SERP Features and organic click through rate data.
 *   [Keyword Clarity](https://keywordclarity.io) - Free keyword analytics tool that allows you to visualize and group keyword metrics with tree diagrams. The tool works with data from the Google Search Console API and CSVs.
 *   [SEOwl](https://www.seowl.co) - Track your keyword rankings overtime and monitor your backlinks
+*   [Kwrds.ai](https://www.kwrds.ai/) - Get unlimited keyword ideas and discover People also ask questions with AI
+*   [SerpScale](https://www.serpscale.com) - All-in-one SEO platform that combines keyword rank tracking, keyword research, site audits and backlink monitoring with Google Search Console and Analytics data in a single dashboard.
+*   [Rillow Keyword Clustering](https://rillow.ai/tools/keyword-clustering) - Free tool that sorts up to 20 keywords into topic clusters by meaning and search intent.
 
 ### Links
 
 *   [OpenLinkProfiler](http://www.openlinkprofiler.org/) - Get an in-depth analysis of the freshest live backlinks.
+*   [Redirect Checker](https://redirect-checker.autocompany.workers.dev) - Analyze HTTP redirect chains (301/302/307/308), detect redirect loops, measure performance impact with multiple User-Agents including Googlebot.
 *   [Search Engine Spider Simulator](http://tools.seochat.com/tools/search-spider-simulator) - This tool simulates a search engine by displaying the contents of a web page in exactly the way the search engine bot would see it when it crawls the page: See most prominent or inaccessible page elements.
 *   [Screaming Frog SEO Spider Tool & Crawler Software](https://www.screamingfrog.co.uk/seo-spider/) - The Screaming Frog SEO Spider is a small desktop program (PC or Mac) which crawls websites links, images, CSS, script and apps from an SEO perspective.
 *   [Linkbuilding Spider (⭐8)](https://github.com/fulldecent/linkbuilding-spider) - A PHP project to check if websites are linking to your website.
 *   [linkok.com](https://linkok.com) - An online broken link checker app.
+*   [Wizardstool](https://wizardstool.com/) - Online tool to check broken links.
 
 ### Structured Data
 
 *   [Facebook Debugger](https://developers.facebook.com/tools/debug) - Enter the URL you want to scrape to see how the page's markup appears to Facebook.
+*   [Open Graph Preview & Debugger](https://imagedimensions.com/tools/og-image-preview) - Enter a URL to preview its Facebook, X, LinkedIn, and Slack share cards and validate Open Graph and Twitter Card tags.
 *   [Pinterest](https://developers.pinterest.com/rich_pins/validator/) - Validate your Rich Pins and apply to get them on Pinterest.
 *   [Structured Data Testing Tool](https://developers.google.com/structured-data/testing-tool/) - Paste in your rich snippets or url to test it.
 *   [Twitter card validator](https://cards-dev.twitter.com/validator) - Enter the URL of the page with the meta tags to validate.
+*   [Schema Markup Generator](https://toolcascade.com/tools/schema-markup-generator) - Generate JSON-LD structured data for common schema types; runs entirely in the browser, no signup.
+
+### Command Line Tools
+
+*   [ai-crawler-bots (⭐2)](https://github.com/TryGeoSuite/ai-crawler-bots) - Curated AI bot user-agent list with a CLI that reports robots.txt verdicts, edge vs origin block attribution, and Cloudflare Managed Content detection. Zero-dependency Node 20+.
+*   [llms-txt-generator (⭐2)](https://github.com/TryGeoSuite/llms-txt-generator) - Generate an `llms.txt` file from a `sitemap.xml`, per the proposed standard at llmstxt.org.
+*   [schema-templates (⭐2)](https://github.com/TryGeoSuite/schema-templates) - 23 copy-paste schema.org JSON-LD templates with an offline structural validator.
+*   [sitemap-builder (⭐2)](https://github.com/TryGeoSuite/sitemap-builder) - Crawl a website and emit a valid `sitemap.xml` for sites that ship without one.
+*   [CiteReady](https://cite.shipbastion.com/) - Free no-signup AI search readiness (GEO) & Schema.org JSON-LD entity graph auditor checking 10 AI crawlers, `robots.txt`, and live `/llms.txt` generation.
+*   [Schema Generator for Local Business](https://landing-five-dusky-44.vercel.app/schema-generator) - Free JSON-LD Schema markup generator for local businesses (LocalBusiness, Restaurant, MedicalBusiness, HairSalon, and more). No signup required.
 
 ### Bookmarklets
 
-*   [OuiSEO (⭐51)](https://github.com/carlsednaoui/seo-bookmarklet) - An open-source bookmarklet that shows you on-page SEO and social meta data information.
+*   [OuiSEO (⭐48)](https://github.com/carlsednaoui/seo-bookmarklet) - An open-source bookmarklet that shows you on-page SEO and social meta data information.
 *   [SEO Bookmarklet](https://twkm.ca/projects/seo-bookmarklet) - A One-Stop SEO Bookmarklet to Quickly Review On-Site SEO.
 
 ### Browser Extensions

@@ -8,9 +8,34 @@ A list of RSS related stuff: tools, services, communities and tutorials, etc.
 
 ## [Dec 29, 2026](/content/2026/12/29/README.md)
 
+### Apps / Outline Processor Markup Language
+
+*   [Yomi Reader](https://reader.yomilab.app/) : a calm, local-only open-source desktop RSS reader with stations, clean reader mode, book-style themes, local Markdown sync, and optional MCP support [![Mac](https://github.com/AboutRSS/ALL-about-RSS/raw/master/media/icons8-mac-client-16.png)](https://reader.yomilab.app/download/)[![Windows](https://github.com/AboutRSS/ALL-about-RSS/raw/master/media/icons8-windows-10-16.png)](https://reader.yomilab.app/download/)[![Linux](https://github.com/AboutRSS/ALL-about-RSS/raw/master/media/Linux.png)](https://reader.yomilab.app/download/)[![Open-Source Software](https://github.com/AboutRSS/ALL-about-RSS/raw/master/media/open-source.png)](https://github.com/yomilab/yomi-rss-reader)![Freeware](https://github.com/AboutRSS/ALL-about-RSS/raw/master/media/icons8-one-free-16.png)[![MCP](https://github.com/AboutRSS/ALL-about-RSS/raw/master/media/icons8-model-context-protocol-16.png)](https://reader.yomilab.app/assistant/)
+
+### Hosted Readers / Outline Processor Markup Language
+
+*   [Foogle Reader](https://reader.antderosa.com/) : a Google Reader clone with folders, unread counts, keyboard navigation and OPML import; chronological, no algorithm ![Online](https://github.com/AboutRSS/ALL-about-RSS/raw/master/media/icons8-web-design-16.png)[![Open-Source Software](https://github.com/AboutRSS/ALL-about-RSS/raw/master/media/open-source.png)](https://github.com/soupsoup/google-reader-clone)![Freeware](https://github.com/AboutRSS/ALL-about-RSS/raw/master/media/icons8-one-free-16.png)
+
+### Self Hosted Readers / Outline Processor Markup Language
+
+*   [Foogle Reader (⭐4)](https://github.com/soupsoup/google-reader-clone) : a self-hosted Google Reader clone with folders, unread counts, keyboard navigation and OPML import, built with React and Supabase [![Open-Source Software](https://github.com/AboutRSS/ALL-about-RSS/raw/master/media/open-source.png)](https://github.com/soupsoup/google-reader-clone)![Freeware](https://github.com/AboutRSS/ALL-about-RSS/raw/master/media/icons8-one-free-16.png)
+
+### 😎 Services that support RSS / Outline Processor Markup Language
+
+*   [Moot](https://moot.fyi/api#rss)
+
+### ✳ Information Aggregators / 酷Q Plugin
+
+*   [NeutralWire](https://neutralwire.org/): a free, open-source news reader that groups one story across left, centre and right outlets on one page, with a source count for each side and links to every original article; it reads publisher RSS feeds and publishes the grouped stories as a public JSON feed [![Open-Source Software](https://github.com/AboutRSS/ALL-about-RSS/raw/master/media/open-source.png)](https://github.com/rninej/NeutralWire)![Online](https://github.com/AboutRSS/ALL-about-RSS/raw/master/media/icons8-web-design-16.png)![Freeware](https://github.com/AboutRSS/ALL-about-RSS/raw/master/media/icons8-one-free-16.png)
+
+### RSS2MAIL / Bluesky
+
+*   [rssbot (⭐3)](https://github.com/prdai/rssbot): a self-hosted Cloudflare Worker that sends one email per new RSS/Atom/RDF item. [![Open-Source Software](https://github.com/AboutRSS/ALL-about-RSS/raw/master/media/open-source.png)](https://github.com/prdai/rssbot)
+
 ### Reddit RSS fix / Webpage Monitor Services with capability of monitoring RSS Feed [1264](https://t.me/s/aboutrss/1264)
 
 *   [reddit-rss (⭐563)](https://github.com/redditapis/reddit-rss) [![Open-Source Software](https://github.com/AboutRSS/ALL-about-RSS/raw/master/media/open-source.png)](https://github.com/redditapis/reddit-rss) : self-hosted RSS, Atom and JSON Feed for subreddits, comment threads, search and users, for readers that broke when Reddit turned off its .rss feeds; needs a paid redditapis.com API key
+*   [Redlib (⭐196)](https://github.com/Nachtalb/redlib) (Nachtalb's fork): a Reddit front end you run yourself that makes its own feeds for subreddits and users, once `REDLIB_ENABLE_RSS` is on [![Open-Source Software](https://github.com/AboutRSS/ALL-about-RSS/raw/master/media/open-source.png)](https://github.com/Nachtalb/redlib)
 
 ## [Dec 28, 2026](/content/2026/12/28/README.md)
 

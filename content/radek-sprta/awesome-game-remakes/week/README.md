@@ -28,6 +28,10 @@ Actively maintained open-source game remakes.
 
 *   [aak2 (⭐5)](https://github.com/rowanseymour/aak2) - Work-in-progress reimplementation of Axis & Allies (2004) and Kohan II: Kings of War in Rust and Bevy, for Windows, Linux and macOS. Requires the original game files.
 
+### Visual Novel
+
+*   [true-love-port (⭐1)](https://github.com/sr00t3d/true-love-port) - Unofficial C++17 engine reimplementation of the adult visual novel True Love (1995) for Linux, Windows, PS3 and PS4, with a Brazilian Portuguese translation. Requires the original game files; no game data included.
+
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
 ### FPS
