@@ -201,6 +201,8 @@ If you're not inclined to make PRs you can tweet me at [@acho\_arnold](https://t
 
 *   [Postkey](https://postkey.pro/for/students) \[DISCOUNT] - Official-API social media scheduler (21 networks), Instagram DM automation platform, and hosted OAuth 2.1 MCP server for Claude, ChatGPT, and Cursor. Students, campus clubs, and educators get a permanent Free plan (no card) plus 50% off Essential and Create plans with a verified .edu or institutional email.
 
+*   [Geekflare API](https://geekflare.com/students/) \[FREE] - Web scraping, search and screenshot APIs. Students get 20,000 bonus API credits, valid for one year, on top of the free plan's 500 credits a month. Apply with a university email or a GitHub Student Developer Pack account.
+
 ## PaaS
 
 *   [Amazon Web Services](https://aws.amazon.com/education/awseducate/) \[FREE] - Access cloud content, training, collaboration tools, and AWS technology at no cost by joining AWS Educate today.
@@ -428,6 +430,8 @@ If you're not inclined to make PRs you can tweet me at [@acho\_arnold](https://t
 *   [Student Offers (⭐22)](https://github.com/ATSDopi/TheStudentRepo) \[FREE] - An international list of student discounts, credits, freebies and free tools, sorted by category and country (65+ countries). Each offer states its verification method (SheerID, UNiDAYS, Student Beans, GitHub Education, ISIC) and each category splits student-gated offers from a free-for-everyone tier. A weekly link-check keeps it maintained.
 
 *   [Free With Your Student ID](https://free.akashmuni.com/student/) \[FREE] - Student offers for India, the US, the UK and Canada, each checked on the company's own page. Shows what proof each one needs, and marks the offers that have ended.
+
+*   [Student Perks Anywhere (⭐0)](https://github.com/mamun-abdu/student-perks-anywhere) \[FREE] - Free tools, discounts, courses and fellowships for students in any country, with who qualifies, the proof needed and whether a card is required for each one.
 
 # License
 

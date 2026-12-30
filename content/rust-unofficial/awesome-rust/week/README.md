@@ -20,6 +20,11 @@ A curated list of Rust code and resources.
 *   [candygoogy/featherplay (⭐51)](https://github.com/candygoogy/featherplay) - Light native player for YouTube Music on Windows and Linux (experimental), with synced lyrics, Last.fm scrobbling and Discord status [![build badge](https://github.com/candygoogy/featherplay/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/candygoogy/featherplay/actions/workflows/ci.yml)
 *   [tonieninja/zenith-player (⭐55)](https://github.com/tonieninja/zenith-player) - Desktop player for YouTube Music, local files and Jellyfin, Plex or Subsonic servers, with a native Slint window, gapless playback and synced lyrics [![build badge](https://github.com/tonieninja/zenith-player/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/tonieninja/zenith-player/actions/workflows/build.yml)
 
+### Applications / Emulators
+
+*   macOS
+    *   [microlift/rosemary (⭐474)](https://github.com/microlift/rosemary) - Compatibility layer and high level emulator for running macOS applications across operating systems and architectures.
+
 ### Applications / File manager
 
 *   [iamzubin/holdem (⭐201)](https://github.com/iamzubin/holdem) - A floating drag-and-drop file shelf for Windows. Drop files on it, switch to another folder, email or chat, then drag them out. [![ci](https://github.com/iamzubin/holdem/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/iamzubin/holdem/actions/workflows/ci.yml)
@@ -46,6 +51,10 @@ A curated list of Rust code and resources.
 ### Applications / Text editors
 
 *   [DamienDrash/ferris-idea (⭐8)](https://github.com/DamienDrash/ferris-idea) - An IDE for code and databases built on GPUI, with a built-in SQL client, debugger, Git and refactorings; AI agents use the same operations over MCP under rights the user grants. macOS and Linux, a Windows 11 preview. [![CI](https://github.com/DamienDrash/ferris-idea/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/DamienDrash/ferris-idea/actions/workflows/ci.yml)
+
+### Applications / Text processing
+
+*   [mpryor/nless (⭐307)](https://github.com/mpryor/nless) \[[nless](https://crates.io/crates/nless)] - A TUI pager that turns logs, CSV, JSON, and command output into a table you can sort, filter, and group, live as data streams in. [![build badge](https://github.com/mpryor/nless/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mpryor/nless/actions/workflows/ci.yml)
 
 ### Development tools / Workflow Automation
 
@@ -1322,6 +1331,7 @@ A curated list of Rust code and resources.
 *   WhatsApp
     *   [imtaqin/waxum (⭐158)](https://github.com/imtaqin/waxum) - Self-hosted WhatsApp gateway exposing a REST API, webhooks, multi-session support and voice calls from a single static binary. [![CI](https://github.com/imtaqin/waxum/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/imtaqin/waxum/actions/workflows/ci.yml)
     *   [karem505/whatRust (⭐519)](https://github.com/karem505/whatRust) - Lightweight unofficial WhatsApp Web desktop client for Linux, Windows and macOS, built with Tauri v2, with multi-account support and system tray
+    *   [Ruchin-Audichya/velo (⭐88)](https://github.com/Ruchin-Audichya/velo) - Unofficial native WhatsApp desktop client for Windows, Linux and macOS, built with GPUI [![CI](https://github.com/Ruchin-Audichya/velo/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Ruchin-Audichya/velo/actions/workflows/ci.yml)
 
 ### Applications / System tools
 

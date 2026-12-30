@@ -22,6 +22,14 @@
 *   [RIPEstat](https://stat.ripe.net/) - Look up IP addresses, prefixes and ASNs: routing, registration, abuse contacts and related statistics. By the RIPE NCC.
 *   [tenant.fyi](https://tenant.fyi) - Find the Microsoft 365 / Entra ID tenant behind a domain, search tenants by name, and list every domain in a tenant.
 
+### Geospatial Research and Mapping Tools / GitHub
+
+*   [Save North Korea](https://savenorthkorea.org/map) - Map of North Korean prison camps, missile bases and markets, with sources and dated satellite images.
+
+### Other Tools / GitHub
+
+*   [Lattice (⭐11)](https://github.com/condusing/Lattice) - Self-hosted OSINT workbench for username, email, phone, IP/domain, crypto, text and image lookups, with a correlation engine that shows the evidence behind each link.
+
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
 ### Speciality Search Engines
@@ -355,7 +363,6 @@
 ### Domain and IP Research / GitHub
 
 *   [openSquat (⭐995)](https://github.com/atenreiro/opensquat) - Open source tool that searches newly registered domain feeds to find typosquatting, IDN homograph, doppelganger and bitsquatting domains impersonating a given brand or keyword.
-*   [osint-recon](https://github.com/JMarchiori13/osint-recon) - Passive OSINT reconnaissance framework in Rust: subdomains, DNS, ASN, certificate transparency history, GitHub dorking, tech fingerprinting, emails and document metadata for authorized red team engagements.
 
 ### Image Analysis / GitHub
 

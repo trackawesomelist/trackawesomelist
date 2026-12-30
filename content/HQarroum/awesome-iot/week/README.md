@@ -6,6 +6,12 @@
 
 [ [Daily](/content/HQarroum/awesome-iot/README.md) / Weekly / [Overview](/content/HQarroum/awesome-iot/readme/README.md) ]
 
+## [Jan 04 - Jan 10, 2027](/content/2026/53/README.md)
+
+### Articles / [JavaScript on Things: Hardware for Web Developers](https://www.manning.com/books/javascript-on-things) (2018 - est.) *by [Lyza Danger Gardner](https://www.amazon.com/s/ref=dp_byline_sr_book_1?ie=UTF8&text=Lyza+Danger+Gardner&search-alias=books&field-author=Lyza+Danger+Gardner&sort=relevancerank)* [early access book]
+
+*   [EU Cyber Resilience Act for IoT Compliance](https://cyberresilienceactdirectory.com/guides/cyber-resilience-act-iot-compliance) - A guide to the EU Cyber Resilience Act for connected hardware and firmware, covering product scope and classification under Regulation (EU) 2024/2847.
+
 ## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
 
 ### Hardware
@@ -148,7 +154,7 @@
 
 ### Software / Libraries and Tools
 
-*   [ReductStore (⭐473)](https://github.com/reductstore/reductstore) - high-performance blob and time-series storage for industrial IoT, with edge deployment, selective replication, and efficient querying of multimodal data.
+*   [ReductStore (⭐593)](https://github.com/reductstore/reductstore) - high-performance blob and time-series storage for industrial IoT, with edge deployment, selective replication, and efficient querying of multimodal data.
 
 ## [Jun 22 - Jun 28, 2026](/content/2026/25/README.md)
 
@@ -295,7 +301,7 @@
 
 ### Software / Libraries and Tools
 
-*   [Chaos Genius (⭐776)](https://github.com/chaos-genius/chaos_genius) - an open source ML powered analytics engine for outlier/anomaly detection and root cause analysis. Connect with sensor data, monitor and get alerted on abnormal behavior.
+*   [Chaos Genius (⭐777)](https://github.com/chaos-genius/chaos_genius) - an open source ML powered analytics engine for outlier/anomaly detection and root cause analysis. Connect with sensor data, monitor and get alerted on abnormal behavior.
 
 ## [Nov 01 - Nov 07, 2021](/content/2021/44/README.md)
 

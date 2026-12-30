@@ -8,6 +8,10 @@ A curated list of awesome Go frameworks, libraries and software
 
 ## [Jan 04 - Jan 10, 2027](/content/2026/53/README.md)
 
+### Database Schema Migration
+
+*   [migrator (⭐26)](https://github.com/lukaszbudnik/migrator) - Database migration tool and Go library for single-schema and multi-tenant (schema-per-tenant) PostgreSQL, MySQL, SQL Server, and MongoDB.
+
 ### Parsers/Encoders/Decoders
 
 *   [go-ua-parser (⭐7)](https://github.com/motiv8-team/go-ua-parser) - HTTP User-Agent parser that detects browsers, operating systems, devices, and bots, with Client Hints support.

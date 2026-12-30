@@ -6,6 +6,12 @@
 
 [ Daily / [Weekly](/content/veelenga/awesome-crystal/week/README.md) / [Overview](/content/veelenga/awesome-crystal/readme/README.md) ]
 
+## [Dec 30, 2026](/content/2026/12/30/README.md)
+
+### HTML Builders
+
+*   [blueprint](https://codeberg.org/gunbolt/blueprint) - Write reusable and testable view templates (HTML, SVG, Forms) in plain Crystal.
+
 ## [Dec 28, 2026](/content/2026/12/28/README.md)
 
 ### Algorithms and Data structures

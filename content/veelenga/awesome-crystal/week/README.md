@@ -25,6 +25,10 @@
 *   [mochi (⭐26)](https://github.com/andrewc910/mochi) - Authentication shard inspired by Devise supporting: Authenticable, Confirmable, Invitable & more
 *   [motion.cr (⭐54)](https://github.com/andrewc910/motion.cr) - Object oriented frontend library for Amber
 
+### HTML Builders
+
+*   [blueprint](https://codeberg.org/gunbolt/blueprint) - Write reusable and testable view templates (HTML, SVG, Forms) in plain Crystal.
+
 ## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
 
 ### C bindings

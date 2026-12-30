@@ -6,6 +6,17 @@ A curated list of Rust code and resources.
 
 [ Daily / [Weekly](/content/rust-unofficial/awesome-rust/week/README.md) / [Overview](/content/rust-unofficial/awesome-rust/readme/README.md) ]
 
+## [Dec 30, 2026](/content/2026/12/30/README.md)
+
+### Applications / Emulators
+
+*   macOS
+    *   [microlift/rosemary (⭐474)](https://github.com/microlift/rosemary) - Compatibility layer and high level emulator for running macOS applications across operating systems and architectures.
+
+### Applications / Text processing
+
+*   [mpryor/nless (⭐307)](https://github.com/mpryor/nless) \[[nless](https://crates.io/crates/nless)] - A TUI pager that turns logs, CSV, JSON, and command output into a table you can sort, filter, and group, live as data streams in. [![build badge](https://github.com/mpryor/nless/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mpryor/nless/actions/workflows/ci.yml)
+
 ## [Dec 29, 2026](/content/2026/12/29/README.md)
 
 ### Applications / Audio and Music
@@ -1794,6 +1805,7 @@ A curated list of Rust code and resources.
 *   WhatsApp
     *   [imtaqin/waxum (⭐158)](https://github.com/imtaqin/waxum) - Self-hosted WhatsApp gateway exposing a REST API, webhooks, multi-session support and voice calls from a single static binary. [![CI](https://github.com/imtaqin/waxum/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/imtaqin/waxum/actions/workflows/ci.yml)
     *   [karem505/whatRust (⭐519)](https://github.com/karem505/whatRust) - Lightweight unofficial WhatsApp Web desktop client for Linux, Windows and macOS, built with Tauri v2, with multi-account support and system tray
+    *   [Ruchin-Audichya/velo (⭐88)](https://github.com/Ruchin-Audichya/velo) - Unofficial native WhatsApp desktop client for Windows, Linux and macOS, built with GPUI [![CI](https://github.com/Ruchin-Audichya/velo/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Ruchin-Audichya/velo/actions/workflows/ci.yml)
 
 ### Applications / System tools
 

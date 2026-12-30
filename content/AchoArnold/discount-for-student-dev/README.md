@@ -6,6 +6,16 @@ This is list of discounts on software (SaaS, PaaS, IaaS, etc.) and other offerin
 
 [ Daily / [Weekly](/content/AchoArnold/discount-for-student-dev/week/README.md) / [Overview](/content/AchoArnold/discount-for-student-dev/readme/README.md) ]
 
+## [Dec 30, 2026](/content/2026/12/30/README.md)
+
+### SaaS
+
+*   [Geekflare API](https://geekflare.com/students/) \[FREE] - Web scraping, search and screenshot APIs. Students get 20,000 bonus API credits, valid for one year, on top of the free plan's 500 credits a month. Apply with a university email or a GitHub Student Developer Pack account.
+
+### Lists and trackers
+
+*   [Student Perks Anywhere (⭐0)](https://github.com/mamun-abdu/student-perks-anywhere) \[FREE] - Free tools, discounts, courses and fellowships for students in any country, with who qualifies, the proof needed and whether a card is required for each one.
+
 ## [Dec 29, 2026](/content/2026/12/29/README.md)
 
 ### SaaS

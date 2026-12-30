@@ -749,6 +749,7 @@ A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny
 *   [Partio (⭐502)](https://github.com/wdas/partio) - Library for wrangling particle data, with support for most common file formats. \[Modified BSD]
 *   [Skia (⭐11k)](https://github.com/google/skia) - A complete 2D graphic library for drawing Text, Geometries, and Images. \[BSD] [website](https://skia.org/)
 *   [Slang (⭐5.9k)](https://github.com/shader-slang/slang) - Shader compiler and language for cross-platform GPU programming. \[Apache2] [website](https://shader-slang.com/)
+*   [sokol (⭐11k)](https://github.com/floooh/sokol) - Minimal cross-platform standalone C headers for 3D graphics, audio and application code. \[zlib/libpng]
 *   [ThorVG (⭐2k)](https://github.com/thorvg/thorvg) - a platform-independent portable library that allows for drawing vector-based scenes and animations, including SVG and Lottie. \[MIT] [website](https://www.thorvg.org/)
 *   [TinySpline (⭐1.4k)](https://github.com/msteinbeck/tinyspline) - A small, yet powerful ANSI C library for interpolating, transforming, and querying arbitrary NURBS, B-Splines, and Bézier curves. \[MIT]
 *   [urho3d (⭐4.8k)](https://github.com/urho3d/Urho3D) - Cross-platform rendering and game engine. \[Many different, mostly MIT]
@@ -916,7 +917,7 @@ A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny
 *   [m2cgen (⭐3k)](https://github.com/BayesWitnesses/m2cgen) - A CLI tool to transpile trained classic ML models into a native C code with zero dependencies. \[MIT]
 *   [MeTA (⭐721)](https://github.com/meta-toolkit/meta) - A modern C++ data sciences toolkit. \[MIT]
 *   [Minerva (⭐710)](https://github.com/dmlc/minerva) - A fast and flexible system for deep learning. \[Apache2]
-*   [mlpack (⭐5.7k)](https://github.com/mlpack/mlpack) - A scalable c++ machine learning library. \[LGPLv3] [website](https://www.mlpack.org/)
+*   [mlpack (⭐5.8k)](https://github.com/mlpack/mlpack) - A scalable c++ machine learning library. \[LGPLv3] [website](https://www.mlpack.org/)
 *   [ncnn (⭐24k)](https://github.com/Tencent/ncnn) - A high-performance neural network inference computing framework optimized for mobile platforms. \[BSD]
 *   [OpenCV (⭐92k)](https://github.com/Itseez/opencv) :zap: - Open Source Computer Vision Library. \[BSD] [website](https://opencv.org/)
 *   [oneDAL (⭐655)](https://github.com/oneapi-src/oneDAL) - A powerful machine learning library that helps speed up big data analysis. \[Apache]
@@ -1583,7 +1584,7 @@ A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny
 *   [Buck (⭐8.5k)](https://github.com/facebook/buck) - A fast build system that encourages the creation of small, reusable modules over a variety of platforms and languages including C++ developed and used at Facebook. Written in Java. \[Apache]
 *   [build2](https://build2.org/) - cross-platform build, packaging and dependency management toolchain for developing and packaging C/C++ projects. \[MIT]
 *   [Ccache](https://ccache.dev/) - A fast C/C++ compiler cache. \[GPLv3]
-*   [clib (⭐5.1k)](https://github.com/clibs/clib) - Package manager for the C programming language. \[MIT]
+*   [clib (⭐5.2k)](https://github.com/clibs/clib) - Package manager for the C programming language. \[MIT]
 *   [CMake](https://cmake.org/) - Cross-platform free and open-source software for managing the build process of software using a compiler-independent method. \[BSD]
 *   [Cget (⭐465)](https://github.com/pfultz2/cget) - Cmake package retrieval. \[Boost] [website](https://cget.readthedocs.io)
 *   [Conan](https://conan.io/) - C/C++ Package Manager, open sourced. \[MIT]

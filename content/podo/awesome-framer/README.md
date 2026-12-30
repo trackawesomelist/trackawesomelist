@@ -2,9 +2,20 @@
 
 A curated list of awesome things related to Framer prototyping tool
 
-[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/podo/awesome-framer/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 podo/awesome-framer](https://github.com/podo/awesome-framer) · ⭐ 623 · 🏷️ Miscellaneous
+[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/podo/awesome-framer/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 podo/awesome-framer](https://github.com/podo/awesome-framer) · ⭐ 622 · 🏷️ Miscellaneous
 
 [ Daily / [Weekly](/content/podo/awesome-framer/week/README.md) / [Overview](/content/podo/awesome-framer/readme/README.md) ]
+
+## [Dec 30, 2026](/content/2026/12/30/README.md)
+
+### Plugins
+
+*   [Checkout Page](https://www.framer.com/marketplace/plugins/checkout-page/) - Native plugin for selling digital products, subscriptions, and event tickets on your Framer site through your own Stripe account.
+
+### Other
+
+*   [Kavelynt Intake](https://www.framer.com/marketplace/templates/kavelynt-intake/) - Paid studio website template with a built-in project-brief form and a matching enquiry tracker.
+*   [Markdown to Framer CSV](https://deban.app/tools/markdown-to-framer-csv/) - Free browser tool that turns Markdown files into a CSV for Framer CMS, or checks a CSV and lists the rows to fix before you import it.
 
 ## [Dec 14, 2026](/content/2026/12/14/README.md)
 
@@ -37,7 +48,6 @@ A curated list of awesome things related to Framer prototyping tool
 *   [ios-keyboard-for-framer (⭐31)](https://github.com/supsupmo/framer-ios-keyboard) - iOS Keyboard module for Framer.
 *   [framer.module.ajax (⭐21)](https://github.com/karlerikjonatan/framer-module-ajax) - Ajax module for Framer.
 *   [framer.module.fill (⭐6)](https://github.com/karlerikjonatan/framer-module-fill) - Fill module for Framer.
-*   [3D Touch Module](https://web.archive.org/web/20160119142233/http://jrdn.io/dO4r) - Module for iOS 3D Touch support by [Jordan Dobson](https://twitter.com/jordandobson).
 *   [Framer Path (⭐142)](https://github.com/slitrobo/framer-path) - Create custom SVG shapes and animate each point individually.
 *   [spotifyApiFramer (⭐9)](https://github.com/mamezito-zz/spotifyApiFramer) - Framer module that allows to get JSON objects when querying with Spotify API.
 *   [RemoteLayer (⭐30)](https://github.com/gohypergiant/RemoteLayer) - The RemoteLayer module allows you to instantly generate an interactive Apple TV remote for your tvOS app prototypes.
@@ -66,12 +76,6 @@ A curated list of awesome things related to Framer prototyping tool
 
 *   [framer-seed (⭐32)](https://github.com/alexchantastic/framer-seed) - Use Framer Library in your preferred editor and environment.
 *   [Deframer](https://deframer.co) - Converts a published Framer site into a Next.js, Astro, React Router, TanStack Start, Vite, Nuxt or static HTML project, with a free side-by-side preview before download.
-
-## [Oct 06, 2026](/content/2026/10/06/README.md)
-
-### Plugins
-
-*   [Checkout Page](https://checkoutpage.com/platforms/framer) - Native plugin for selling digital products, subscriptions, and event tickets on your Framer site through your own Stripe account.
 
 ## [Mar 22, 2026](/content/2026/03/22/README.md)
 
@@ -112,7 +116,7 @@ A curated list of awesome things related to Framer prototyping tool
 
 ### Modules
 
-*   [lottie-framer (⭐162)](https://github.com/72/lottie-framer) - Framer module that uses AirBnb's Lottie-Web to render animations exported from After Effects (JSON files).
+*   [lottie-framer (⭐161)](https://github.com/72/lottie-framer) - Framer module that uses AirBnb's Lottie-Web to render animations exported from After Effects (JSON files).
 
 ## [Feb 15, 2018](/content/2018/02/15/README.md)
 
@@ -135,13 +139,13 @@ A curated list of awesome things related to Framer prototyping tool
 
 ### Other
 
-*   [framer-modules (⭐331)](https://github.com/kysely/framer-modules) - Discover, install and save your favorite modules at one place.
+*   [framer-modules (⭐329)](https://github.com/kysely/framer-modules) - Discover, install and save your favorite modules at one place.
 
 ## [Oct 30, 2017](/content/2017/10/30/README.md)
 
 ### Modules
 
-*   [Framer Slider (⭐41)](https://github.com/benjamindenboer/FramerSlider) - Module that allows you to design sliders and then bring them to life, without losing customizability. Appearance and logic—separated.
+*   [Framer Slider (⭐40)](https://github.com/benjamindenboer/FramerSlider) - Module that allows you to design sliders and then bring them to life, without losing customizability. Appearance and logic—separated.
 
 ## [Oct 24, 2017](/content/2017/10/24/README.md)
 
@@ -299,6 +303,6 @@ A curated list of awesome things related to Framer prototyping tool
 *   [framer.placehold (⭐11)](https://github.com/cupofjoakim/framer.placehold) - This is a module for framer that provides a library of different image placeholder services.
 *   [FramerNavigationComponent (⭐30)](https://github.com/jchavarri/FramerNavigationComponent) - Reusable and customizable navigation component for Framer, based on iOS.
 *   [Kinetics (⭐30)](https://github.com/joshmtucker/Kinetics) - Test spring animations on any layer in your Framer Studio project without having to reload.
-*   [Input-Framer (⭐338)](https://github.com/ajimix/Input-Framer) - Framer module to easily turn your designs inputs into real inputs.
+*   [Input-Framer (⭐337)](https://github.com/ajimix/Input-Framer) - Framer module to easily turn your designs inputs into real inputs.
 *   [framer-equally-rotate-images (⭐37)](https://github.com/aboutjax/framer-equally-rotate-images) - Give this module an array of images, and it will rotate them equally around in a circular path.
 *   [SpeechSynth (⭐13)](https://github.com/joshmtucker/SpeechSynth) - Framer module for Web SpeechSynthesis.

@@ -6,6 +6,16 @@ A list of RSS related stuff: tools, services, communities and tutorials, etc.
 
 [ Daily / [Weekly](/content/AboutRSS/ALL-about-RSS/week/README.md) / [Overview](/content/AboutRSS/ALL-about-RSS/readme/README.md) ]
 
+## [Dec 30, 2026](/content/2026/12/30/README.md)
+
+### Hosted Readers / Outline Processor Markup Language
+
+*   [RSS Aggregator](https://rssaggregator.com/) : a free browser-based RSS/Atom reader with curated source discovery, folders, saved articles, OPML import/export and related-story clusters; no account required ![Online](https://github.com/AboutRSS/ALL-about-RSS/raw/master/media/icons8-web-design-16.png)![Freeware](https://github.com/AboutRSS/ALL-about-RSS/raw/master/media/icons8-one-free-16.png)
+
+### RSS Feed Finding/Detection / Webpage Monitor Services with capability of monitoring RSS Feed [1264](https://t.me/s/aboutrss/1264)
+
+*   [RSS Aggregator Feed Finder](https://rssaggregator.com/rss-feed-finder/): find and copy the feed URLs of a website or YouTube channel, with a feed preview, no signup ![Online](https://github.com/AboutRSS/ALL-about-RSS/raw/master/media/icons8-web-design-16.png)![Freeware](https://github.com/AboutRSS/ALL-about-RSS/raw/master/media/icons8-one-free-16.png)
+
 ## [Dec 29, 2026](/content/2026/12/29/README.md)
 
 ### Apps / Outline Processor Markup Language

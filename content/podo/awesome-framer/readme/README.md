@@ -2,7 +2,7 @@
 
 A curated list of awesome things related to Framer prototyping tool
 
-[🏠 Home](/README.md) · [🔥 Feed](https://www.trackawesomelist.com/podo/awesome-framer/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 podo/awesome-framer](https://github.com/podo/awesome-framer) · ⭐ 623 · 🏷️ Miscellaneous
+[🏠 Home](/README.md) · [🔥 Feed](https://www.trackawesomelist.com/podo/awesome-framer/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 podo/awesome-framer](https://github.com/podo/awesome-framer) · ⭐ 622 · 🏷️ Miscellaneous
 
 [ [Daily](/content/podo/awesome-framer/README.md) / [Weekly](/content/podo/awesome-framer/week/README.md) / Overview ]
 
@@ -107,7 +107,7 @@ A curated list of awesome things related to Framer prototyping tool
 *   [textLayer-for-Framer (⭐255)](https://github.com/awt2542/textLayer-for-Framer) - Framer module that simplifies the process of adding text to your prototypes.
 *   [Kinetics (⭐30)](https://github.com/joshmtucker/Kinetics) - Test spring animations on any layer in your Framer Studio project without having to reload.
 *   [framer-flip-card-module (⭐97)](https://github.com/aboutjax/framer-flip-card-module) - Framer module to quickly create a flip card effect with two image layers.
-*   [Input-Framer (⭐338)](https://github.com/ajimix/Input-Framer) - Framer module to easily turn your designs inputs into real inputs.
+*   [Input-Framer (⭐337)](https://github.com/ajimix/Input-Framer) - Framer module to easily turn your designs inputs into real inputs.
 *   [StickyHeaders-for-Framer (⭐107)](https://github.com/72/StickyHeaders-for-Framer) - Module to create scroll components with sticky stamps in Framer.
 *   [OrientationEvents (⭐101)](https://github.com/joshmtucker/OrientationEvents) - Module for Framer to handle device orientation events.
 *   [ScaleFrame (⭐7)](https://github.com/joshmtucker/ScaleFrame) - Module for Framer to calculate properties of a scaled layer using its new dimensions.
@@ -125,7 +125,6 @@ A curated list of awesome things related to Framer prototyping tool
 *   [Framer-Highlightr (⭐27)](https://github.com/jonahvsweb/Framer-Highlightr) - Custom Framer module that shows hotspots over clickable layers in your prototype.
 *   [SVGLayer (⭐174)](https://github.com/joshpuckett/FramerModules/tree/master/SVGLayer) - Module and corresponding Sketch plugin that make it trivial to work with SVG Paths in Framer.
 *   [VRComponent (⭐179)](https://github.com/jonastreub/VRComponent) - Virtual reality component for Framer.
-*   [3D Touch Module](https://web.archive.org/web/20160119142233/http://jrdn.io/dO4r) - Module for iOS 3D Touch support by [Jordan Dobson](https://twitter.com/jordandobson).
 *   [Simple Android Ripple (⭐28)](https://github.com/imaaronjames/Simple-Android-Ripple) - Framer module for adding touch ripple animations to any layer.
 *   [Simple Android Keyboards (⭐8)](https://github.com/imaaronjames/Simple-Android-Keyboards) - Easily add a static Android Keyboard to your Framer Studio project with just one line of code.
 *   [Simple Android Toast (⭐3)](https://github.com/imaaronjames/Simple-Android-Toast) - Use this module to easily add Android toasts to your Framer Studio projects.
@@ -146,14 +145,14 @@ A curated list of awesome things related to Framer prototyping tool
 *   [framer-QueryInterface (⭐27)](https://github.com/marckrenn/framer-QueryInterface) - Module that allows Framer prototypes to read variables from and write variables to the last part of their URL (the query).
 *   [Framer StatusBarLayer (⭐51)](https://github.com/gohypergiant/StatusBarLayer) - Module for generating accurate, customizable status bars for iOS app prototypes.
 *   [Loading Placeholder (⭐16)](https://github.com/zehfernandes/framer-loadingplaceholder) - Module which instantly creates loading placeholder based on your layer style.
-*   [lottie-framer (⭐162)](https://github.com/72/lottie-framer) - Framer module that uses AirBnb's Lottie-Web to render animations exported from After Effects (JSON files).
+*   [lottie-framer (⭐161)](https://github.com/72/lottie-framer) - Framer module that uses AirBnb's Lottie-Web to render animations exported from After Effects (JSON files).
 *   [ControlPanelLayer (⭐33)](https://github.com/gohypergiant/ControlPanelLayer) - Framer module for creating a developer panel to control aspects of the prototype from within the prototype.
 *   [GradientHelper (⭐21)](https://github.com/gohypergiant/GradientHelper) - Module that simplifies the process of applying gradients to Framer layers and even enables animated gradients.
 *   [FocusEngine (⭐23)](https://github.com/gohypergiant/FocusEngine) - Module for simulating the grid focus behavior found on Apple TV and Roku.
 *   [MapboxLayer (⭐20)](https://github.com/gohypergiant/MapboxLayer) - Module for creating powerful Mapbox maps in your prototypes.
 *   [Framer Sheet (⭐17)](https://github.com/andrewliebchen/framer-sheet) - Import information from Google Sheets into Framer.
 *   [FramerAudio (⭐47)](https://github.com/benjamindenboer/FramerAudio) - Module that allows you to design audio interfaces in Framer.
-*   [Framer Slider (⭐41)](https://github.com/benjamindenboer/FramerSlider) - Module that allows you to design sliders and then bring them to life, without losing customizability. Appearance and logic—separated.
+*   [Framer Slider (⭐40)](https://github.com/benjamindenboer/FramerSlider) - Module that allows you to design sliders and then bring them to life, without losing customizability. Appearance and logic—separated.
 *   [iOS-11-Framer (⭐43)](https://github.com/brentcas/iOS-11-Framer) - iOS 11 Design System GUI for Framer.
 *   [framer-Symbols (⭐116)](https://github.com/der-lukas/framer-Symbols) - Module to create symbols in Framer.
 *   [framer-moreutils (⭐31)](https://github.com/steveruizok/framer-moreutils) - Expand Utils with some handy helper functions.
@@ -179,7 +178,7 @@ A curated list of awesome things related to Framer prototyping tool
 
 ## Plugins
 
-*   [Checkout Page](https://checkoutpage.com/platforms/framer) - Native plugin for selling digital products, subscriptions, and event tickets on your Framer site through your own Stripe account.
+*   [Checkout Page](https://www.framer.com/marketplace/plugins/checkout-page/) - Native plugin for selling digital products, subscriptions, and event tickets on your Framer site through your own Stripe account.
 *   [Blog Import](https://www.framer.com/marketplace/plugins/blog-import-squarespace-wordpress/) - Plugin that moves a Squarespace, WordPress, Blogger, Medium or Ghost blog into Framer CMS, with its images and redirects from old post URLs.
 *   [CSV to CMS](https://www.framer.com/marketplace/plugins/csv-to-cms/) - Free Framer plugin that imports a CSV file into a CMS collection, with column mapping, type checks and a preview before anything is written.
 *   [Template QA](https://qa.shashankthigale.com/) - Free plugin and web checker that opens a published Framer site at eight screen widths and lists layout, accessibility and SEO problems with the fix for each.
@@ -191,12 +190,14 @@ A curated list of awesome things related to Framer prototyping tool
 
 ## Other
 
-*   [framer-modules (⭐331)](https://github.com/kysely/framer-modules) - Discover, install and save your favorite modules at one place.
+*   [framer-modules (⭐329)](https://github.com/kysely/framer-modules) - Discover, install and save your favorite modules at one place.
 *   [Framer Snippets (⭐471)](https://github.com/robotdestroy/Framer-Snippets-Library) - Library of Framer snippets to help speed up workflow.
 *   [Stitch (⭐142)](https://github.com/mattsjohnston/stitch) - Lightweight framework for adding interaction to your Framer prototypes directly from your Sketch designs.
 *   [framer-seed (⭐32)](https://github.com/alexchantastic/framer-seed) - Use Framer Library in your preferred editor and environment.
 *   [AllFramer](https://allframer.club/) - Discover the curated list of Framer templates, components, blocks, plugins, and more with a blazing-fast search & filter experience!
 *   [Deframer](https://deframer.co) - Converts a published Framer site into a Next.js, Astro, React Router, TanStack Start, Vite, Nuxt or static HTML project, with a free side-by-side preview before download.
+*   [Kavelynt Intake](https://www.framer.com/marketplace/templates/kavelynt-intake/) - Paid studio website template with a built-in project-brief form and a matching enquiry tracker.
+*   [Markdown to Framer CSV](https://deban.app/tools/markdown-to-framer-csv/) - Free browser tool that turns Markdown files into a CSV for Framer CMS, or checks a CSV and lists the rows to fix before you import it.
 
 ***
 

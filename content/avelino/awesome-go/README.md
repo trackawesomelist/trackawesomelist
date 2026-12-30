@@ -6,6 +6,12 @@ A curated list of awesome Go frameworks, libraries and software
 
 [ Daily / [Weekly](/content/avelino/awesome-go/week/README.md) / [Overview](/content/avelino/awesome-go/readme/README.md) ]
 
+## [Dec 30, 2026](/content/2026/12/30/README.md)
+
+### Database Schema Migration
+
+*   [migrator (⭐26)](https://github.com/lukaszbudnik/migrator) - Database migration tool and Go library for single-schema and multi-tenant (schema-per-tenant) PostgreSQL, MySQL, SQL Server, and MongoDB.
+
 ## [Dec 29, 2026](/content/2026/12/29/README.md)
 
 ### Other Software / Libraries for creating HTTP middleware

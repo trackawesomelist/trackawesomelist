@@ -443,6 +443,8 @@ See also [crates matching keyword 'emulator'](https://crates.io/keywords/emulato
     *   [touchHLE (⭐4.1k)](https://github.com/touchHLE/touchHLE) - High-level emulator for iPhone OS apps
 *   iPod
     *   [clicky (⭐276)](https://github.com/daniel5151/clicky) - A clickwheel iPod emulator (WIP)
+*   macOS
+    *   [microlift/rosemary (⭐474)](https://github.com/microlift/rosemary) - Compatibility layer and high level emulator for running macOS applications across operating systems and architectures.
 *   NES
     *   [koute/pinky (⭐809)](https://github.com/koute/pinky) - A NES emulator
     *   [pcwalton/sprocketnes (⭐755)](https://github.com/pcwalton/sprocketnes) - A NES emulator
@@ -802,6 +804,7 @@ See also [A comparison of operating systems written in Rust (⭐874)](https://gi
 *   WhatsApp
     *   [imtaqin/waxum (⭐158)](https://github.com/imtaqin/waxum) - Self-hosted WhatsApp gateway exposing a REST API, webhooks, multi-session support and voice calls from a single static binary. [![CI](https://github.com/imtaqin/waxum/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/imtaqin/waxum/actions/workflows/ci.yml)
     *   [karem505/whatRust (⭐519)](https://github.com/karem505/whatRust) - Lightweight unofficial WhatsApp Web desktop client for Linux, Windows and macOS, built with Tauri v2, with multi-account support and system tray
+    *   [Ruchin-Audichya/velo (⭐88)](https://github.com/Ruchin-Audichya/velo) - Unofficial native WhatsApp desktop client for Windows, Linux and macOS, built with GPUI [![CI](https://github.com/Ruchin-Audichya/velo/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Ruchin-Audichya/velo/actions/workflows/ci.yml)
 *   XMPP
     *   [lonewolf-im/lonewolf (⭐132)](https://github.com/lonewolf-im/lonewolf) - A standalone XMPP server [![CI](https://github.com/lonewolf-im/lonewolf/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/lonewolf-im/lonewolf/actions/workflows/ci.yml)
 
@@ -976,6 +979,7 @@ See also [A comparison of operating systems written in Rust (⭐874)](https://gi
 *   [loki\_text (⭐9)](https://github.com/roquess/loki_text) \[[loki\_text](https://crates.io/crates/loki_text)] - String manipulation library with pattern searching, text transformation, and multiple string search algorithms (KMP, Boyer-Moore, Aho-Corasick, etc.)
 *   [Melody (⭐4.7k)](https://github.com/yoav-lavi/melody) - A language that compiles to regular expressions and aims to be more easily readable and maintainable [![build badge](https://github.com/yoav-lavi/melody/actions/workflows/rust.yml/badge.svg)](https://github.com/yoav-lavi/melody/actions/workflows/rust.yml) [![crates.io](https://img.shields.io/crates/v/melody_compiler?label=compiler)](https://crates.io/crates/melody_compiler)
 *   [micahkepe/jsongrep (⭐678)](https://github.com/micahkepe/jsongrep) \[[jsongrep](https://crates.io/crates/jsongrep)] - A fast search tool for JSON, YAML, TOML, and other serialization formats with an intuitive path query syntax.
+*   [mpryor/nless (⭐307)](https://github.com/mpryor/nless) \[[nless](https://crates.io/crates/nless)] - A TUI pager that turns logs, CSV, JSON, and command output into a table you can sort, filter, and group, live as data streams in. [![build badge](https://github.com/mpryor/nless/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mpryor/nless/actions/workflows/ci.yml)
 *   [nullbadger/complate (⭐49)](https://github.com/nullbadger/complate) - An in-terminal text templating tool designed for standardizing messages (like for GIT commits). [![crates.io](https://img.shields.io/crates/v/complate.svg)](https://crates.io/crates/complate) [![crates.io](https://img.shields.io/crates/d/complate?label=crates.io%20downloads)](https://crates.io/crates/complate) [![build badge](https://github.com/nullbadger/complate/actions/workflows/release.yml/badge.svg)](https://github.com/nullbadger/complate/actions)
 *   [phiresky/ripgrep-all (⭐10k)](https://github.com/phiresky/ripgrep-all) - ripgrep, but also search in PDFs, E-Books, Office documents, zip, tar.gz, etc.
 *   [polylint/uncomment (⭐157)](https://github.com/polylint/uncomment) \[[uncomment](https://crates.io/crates/uncomment)] - Blazingly fast CLI to remove comments from code using tree-sitter grammars.
