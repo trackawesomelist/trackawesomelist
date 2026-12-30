@@ -12,6 +12,7 @@ A curated list of tools and resources for Amazon sellers.
 
 *   [1688 Supplier Red Flag Checker](https://miracletools.studio/free/1688-supplier-red-flag-checker/) - Scores a 1688 supplier on 17 warning signs, such as business scope, repeat-buyer rate and payment to a personal account, and gives a 0-100 risk score with the checks to do first. Free, runs in the browser.
 *   [BaseAcross Amazon FBA Fee Calculator](https://baseacross.com/tools/amazon-fba-fee-calculator) - Finds the 2026 US size tier and FBA fulfillment fee from the size and weight of a product, at peak or non-peak rates, with the referral fee and profit per unit. Shows the rate card under the calculator. Free.
+*   [Lukas Labs ListingGuard](https://lukaslabs.top/playground?tab=listing) - Checks Amazon titles, bullets and descriptions for words that can get a listing suppressed (EPA pesticide, FDA, FTC Made in USA, Prop 65) and for the 249-byte limit of backend search terms. Suggests safe rewrites. Free in the browser. [Apify Actor](https://apify.com/lukaslabs/ecommerce-listing-compliance-auditor) [GitHub MCP (⭐0)](https://github.com/oneguo-boop/lukaslabs-ecommerce-mcp)
 *   [MarginMath](https://marginmath.peakheron.com/) - Free calculators for Amazon FBA fees with the 2026 and 2027 rates, ACoS and TACoS, margin and markup, plus Etsy, eBay, Shopify and TikTok Shop fees. Shows the formula behind each result. No sign-up.
 *   [Toolora Kit](https://toolorakit.com/amazon-fba-calculator/) - Free browser-based Amazon FBA calculator and image checker for sellers, with editable fees and no sign-up.
 

@@ -31,6 +31,10 @@ A curated list of awesome streaming video tools, frameworks, libraries, and lear
 *   [LiveGen AI Webcam Filters](https://livegen.ai/tools/ai-webcam-filter) - Browser tool that applies live AI effects to a webcam feed, including character, outfit and style changes. Its output window can be captured in OBS Studio and shared through OBS Virtual Camera. Background blur and replacement are free; AI effects run in the cloud and use paid credits.
 *   [Moltum](https://moltum.io) - AI video editor that turns long recordings such as streams, podcasts and vlogs into an edited YouTube video and captioned Shorts. Paid plans include a REST API and webhooks. A free trial is available.
 
+### Batch Processing & Automation / Subtitles & Captions
+
+*   [TabRetake (⭐154)](https://github.com/gnawbit/tabretake) - Record a web app walkthrough as editable JSON and replay it after UI changes to regenerate GIFs and landscape or portrait videos locally.
+
 ### Conversion & Format Tools / Subtitles & Captions
 
 *   [Offline GIF Editor](https://offlinegifeditor.com) - Free browser-based editor for GIF, WebP and APNG. It crops, trims, resizes, captions and compresses animations, converts video to GIF and exports MP4. Files are processed on the device, and an offline HTML copy can be saved.
@@ -620,7 +624,7 @@ A curated list of awesome streaming video tools, frameworks, libraries, and lear
 *   [Dynamic Runtime Commands and Timeline Editing in FFmpeg (sendcmd & zmq)](https://ffmpeglab.com/articles/ffmpeg-dynamic-runtime-commands.html) - Practitioner tutorial on driving filter parameters at runtime with sendcmd command files and live zmq control of a running FFmpeg process.
 *   [EZ FFmpeg (⭐375)](https://github.com/yeautyye/ez-ffmpeg) - Safe, ergonomic Rust interface for FFmpeg that mirrors FFmpeg's own parameter structure.
 *   [ffbuilder (⭐15)](https://github.com/peterchave/ffbuilder) - Interactive FFmpeg command builder that emits runnable shell/batch scripts.
-*   [FFmpeg Sidecar (⭐549)](https://github.com/nathanbabcock/ffmpeg-sidecar) - Rust crate wrapping the standalone FFmpeg binary with an Iterator interface, parsing stderr for progress/frame/bitrate events.
+*   [FFmpeg Sidecar (⭐551)](https://github.com/nathanbabcock/ffmpeg-sidecar) - Rust crate wrapping the standalone FFmpeg binary with an Iterator interface, parsing stderr for progress/frame/bitrate events.
 *   [ffmpeg-cli-wrapper (Kotlin) (⭐1)](https://github.com/eygraber/ffmpeg-cli-wrapper) - Actively maintained Kotlin rewrite/successor of bramp's Java FFmpeg CLI wrapper.
 *   [ffmpeg-commander (⭐1.1k)](https://github.com/alfg/ffmpeg-commander) - Web GUI that generates FFmpeg command lines (HandBrake-inspired), with an optional ffmpegd websocket runner.
 *   [ffmpeg-kt (⭐67)](https://github.com/zt64/ffmpeg-kt) - Kotlin Multiplatform wrapper for FFmpeg.
@@ -1219,7 +1223,7 @@ A curated list of awesome streaming video tools, frameworks, libraries, and lear
 *   [Perkeep](https://en.wikipedia.org/wiki/Perkeep) - Content-addressable storage system (Go, Apache 2.0) usable as a durable backing store for media/video content with a GPG-signed claims model.
 *   [Policy-Based S3-to-Tape Archiving with Ceph and PoINT Archival Gateway](https://www.point.de/en/products/point-archival-gateway/tiering-to-tape-for-on-prem-object-storage) - Walkthrough of using S3 lifecycle transitions to move objects from Ceph to LTO tape with read-through restore, illustrated with a broadcaster footage archive use case.
 *   [Quantum StorNext 7 Tiering Features Explained](https://elements.tv/blog/quantum-stornext-7-exploring-the-new-tiering-feature) - Technical walkthrough of StorNext File System Pooling versus Storage Manager tiering for media workflows, including the sntier CLI, from a post-production storage integrator.
-*   [RustFS (⭐37k)](https://github.com/rustfs/rustfs) - Rust S3-compatible object storage claiming 2.3x MinIO performance on small-payload workloads, drop-in migration from MinIO/Ceph, good fit for video segment storage.
+*   [RustFS (⭐38k)](https://github.com/rustfs/rustfs) - Rust S3-compatible object storage claiming 2.3x MinIO performance on small-payload workloads, drop-in migration from MinIO/Ceph, good fit for video segment storage.
 *   [SeaweedFS (⭐37k)](https://github.com/seaweedfs/seaweedfs) - Distributed object storage (S3 API), O(1) disk access, chunked large-file handling ideal for video segments, erasure coding.
 *   [Streaming Media from Backblaze B2](https://www.backblaze.com/blog/roll-camera-streaming-media-from-backblaze-b2) - Practical guide to serving video from B2 object storage, including the byte-range gotcha where the Native API breaks Safari while the S3-compatible endpoint always returns 206.
 *   [To Chunk or Not to Chunk (NOSSDAV)](https://dl.acm.org/doi/10.1145/2229087.2229093) - ACM NOSSDAV workshop paper analyzing chunked vs unchunked video storage tradeoffs for streaming systems.
@@ -1809,7 +1813,7 @@ A curated list of awesome streaming video tools, frameworks, libraries, and lear
 *   [MPEG TS Inspector (⭐21)](https://github.com/brendanlong/mpeg-ts-inspector) - Python command-line debugging tool that parses MPEG-TS files and prints TS packets, PES packets, and PAT and PMT sections. Output can be filtered by PID.
 *   [OpenAssetIO (⭐355)](https://github.com/OpenAssetIO/OpenAssetIO) - Interoperability standard/abstraction layer between DCC tools (Maya, Nuke) and asset managers (ShotGrid, ftrack), studio-backed.
 *   [OpenTimelineIO Documentation](https://opentimelineio.readthedocs.io/en/latest) - Docs for the OTIO editorial timeline interchange API and adapters, including per-object metadata handling for post-production workflows.
-*   [Symphonia — pure Rust media demuxing and audio decoding (⭐3.5k)](https://github.com/pdeljanov/Symphonia) - Pure-Rust multimedia library with ISO-BMFF, MKV, OGG and RIFF demuxers, tag reading and a pluggable FormatReader/Decoder trait system.
+*   [Symphonia — pure Rust media demuxing and audio decoding (⭐3.6k)](https://github.com/pdeljanov/Symphonia) - Pure-Rust multimedia library with ISO-BMFF, MKV, OGG and RIFF demuxers, tag reading and a pluggable FormatReader/Decoder trait system.
 *   [Telemeta](https://parisson.github.io/Telemeta) - Collaborative media asset management platform for musicology archives, transcoding/annotating video and audio with rich metadata.
 *   [TMK+PDQF — Meta Video Fingerprinting Algorithms (⭐1.4k)](https://github.com/meta/ThreatExchange/tree/main/tmk) - Meta's video hashing implementation producing fixed-length 256 KB TMK hashes with two-phase cosine matching, plus vPDQ for clip and subsequence matching.
 *   [Video Metadata Extractor (⭐7)](https://github.com/opensubtitles/video-metadata-extractor-js) - Browser-based, FFmpeg-WASM powered video metadata extractor with chunked processing for large files.
@@ -2743,7 +2747,7 @@ A curated list of awesome streaming video tools, frameworks, libraries, and lear
 *   [SMPTE ST 2084:2014 - High Dynamic Range Electro-Optical Transfer Function](https://pub.smpte.org/doc/st2084) - The Society of Motion Picture and Television Engineers (SMPTE) standard ST 2084:2014 defines the Electro-Optical Transfer Function (EOTF) for High Dynamic Range (HDR) content. This standard is crucial for ensuring consistent HDR video reproduction across different display devices.
 *   [SMPTE ST 2110 — Professional Media over Managed IP Networks](https://www.smpte.org/standards/st2110) - Official SMPTE standard page for ST 2110, the professional media-over-IP suite (2025 Emmy-winning standard with EBU and VSF).
 *   [SMPTE Standards Quarterly Report, March 2025](https://www.smpte.org/hubfs/SMPTE%20Standards%20Quarterly%20Report%20March%202025.pdf?hsLang=en) - Official SMPTE quarterly report detailing status of in-progress standards including ST 2125/2126.
-*   [W3C web-platform-tests (⭐6.3k)](https://github.com/web-platform-tests/wpt) - Cross-browser test suite with tests for web media APIs and related W3C specifications, useful for validating browser video playback behavior.
+*   [W3C web-platform-tests (⭐6.4k)](https://github.com/web-platform-tests/wpt) - Cross-browser test suite with tests for web media APIs and related W3C specifications, useful for validating browser video playback behavior.
 *   [WebRTC Encoded Transform (Insertable Streams)](https://www.w3.org/TR/webrtc-encoded-transform) - W3C specification for accessing and transforming encoded audio and video frames on RTCPeerConnection, the basis of WebRTC insertable streams and frame-level E2EE.
 
 ### Vendors & HDR / Official Specs

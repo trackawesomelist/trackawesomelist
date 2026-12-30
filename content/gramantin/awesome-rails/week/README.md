@@ -10,6 +10,7 @@ A curated list of awesome things related to Ruby on Rails
 
 ### Gems / Other external resources
 
+*   [fast\_rspec (⭐6)](https://github.com/developerz-ai/fast_rspec) - A gem to run RSpec and Minitest suites on multiple cores, replacing both. [:red\_circle:](https://rubygems.org/gems/fast_rspec)
 *   [lomen-rails (⭐0)](https://github.com/MrBananKaka123/lomen-rails) - A gem to add the cookie-free Lomen Analytics script to a Rails layout with a helper. Needs a Lomen account.
 
 ### DevTools / Other external resources
@@ -441,7 +442,7 @@ A curated list of awesome things related to Ruby on Rails
 *   [bike\_index (⭐308)](https://github.com/bikeindex/bike_index) - A bike registry tracking app (using Rails 6.0). - [:earth\_africa:](https://bikeindex.org)
 *   [calagator (⭐446)](https://github.com/calagator/calagator) - A community calendaring app (using Rails 5.2).
 *   [campo (⭐436)](https://github.com/chloerei/campo) - A forum app (using Rails 4.1).
-*   [chatwoot (⭐41k)](https://github.com/chatwoot/chatwoot) - A simple and elegant live chat software (using Rails 6.1).
+*   [chatwoot (⭐42k)](https://github.com/chatwoot/chatwoot) - A simple and elegant live chat software (using Rails 6.1).
 *   [codetriage (⭐1.5k)](https://github.com/codetriage/codetriage) - An open source project finder app (using Rails 7.0). - [:earth\_africa:](https://www.codetriage.com/)
 *   [coursemology2 (⭐158)](https://github.com/Coursemology/coursemology2) - Learning platform app (using Rails 6.0).
 *   [crabgrass-core](https://0xacab.org/liberate/crabgrass) - A collaboration platform for activist groups (using Rails 5.2).

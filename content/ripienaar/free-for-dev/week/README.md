@@ -46,6 +46,10 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 *   [Lemongraph](https://www.lemongraph.dev/) - Personal task manager and meeting point for daily priorities and AI agents over MCP. Free plan includes tasks from conversations, daily priorities, 3 integrations and 50 file drops/month.
 
+### Data Visualization on Maps
+
+*   [routeforge.eu](https://routeforge.eu/) - Routing API for Europe with truck routes, tolls, route optimisation (VRP), matrix, isochrones and geocoding. 10,000 Basic and 500 Pro requests free every month, no card needed.
+
 ## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
 
 ### APIs, Data, and ML
@@ -2471,7 +2475,6 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 *   [Canopy](https://www.canopyapi.co/) - GraphQL API for Amazon.com product, search, and category data. The free plan includes 100 calls per month.
 *   [CometML](https://www.comet.com/site/) - The MLOps platform for experiment tracking, model production management, model registry, and complete data lineage, covering your workflow from training to production. Free for individuals and academics.
 *   [Commerce Layer](https://commercelayer.io) - Composable commerce API that can build, place, and manage orders from any front end. The developer plan allows 100 orders per month and up to 1,000 SKUs for free.
-*   [Mockfly](https://www.mockfly.dev/) - Mockfly is a trusted development tool for API mocking and feature flag management. Quickly generate and control mock APIs with an intuitive interface. The free tier offers 500 requests per day.
 *   [Simplescraper](https://simplescraper.io) - Trigger your webhook after each operation. The free plan includes 100 cloud scrape credits.
 
 ### CMS

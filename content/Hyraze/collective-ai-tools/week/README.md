@@ -24,6 +24,14 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 
 *   [RaiseKit: Find Investors](https://raisekit.co/mcp) - Fundraising CRM for founders raising investment: find and match investors, keep the fundraising pipeline current, prep investor meetings, and draft follow-ups the founder approves, through a hosted remote MCP server. `#freemium` `#mcp`
 
+### Cooking
+
+*   [Liuzi Kitchen (⭐0)](https://github.com/yuzhang-zhong/liuzi-kitchen) - Codex skill for cooking alone on a small budget: plans meals and shopping amounts from what is in your fridge and the cookware you have. `#free` `#opensource` `#cooking`
+
+### Crypto
+
+*   [AutoCat](https://autocatsol.com/) - 176 free browser tools (PDF, image, password, QR, JSON) plus a Solana token risk scanner with rug score and holder checks; no account or wallet. `#free` `#crypto` `#tools`
+
 ### Customer Support
 
 *   [Mary4Beauty Agent Skill](https://mary4.beauty/agents/) - Open-source agent skill that checks current treatment details, first-visit guidance, directions, and booking links from a Fellbach skincare studio. `#free` `#opensource`
@@ -35,11 +43,19 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 ### Developer Tools
 
 *   [AITools](https://allaitools.app/) - Editorially reviewed directory of 107 AI tools across 18 categories with source-verified pricing tiers, alternatives pages, side-by-side comparisons, and plain `.md` endpoints. `#freemium`
+*   [Memory Cloud](https://www.memcloud.app/) - Shared cloud memory layer for coding Agents such as Claude Code, Codex and Cursor, so a decision or preference saved in one Agent can be recalled in another. `#paid` `#mcp`
+*   [MiniPerf (⭐466)](https://github.com/MaxoPerf/miniperf) - Deterministic AI tests for APIs, browsers and load, written in plain English and YAML. `#testing` `#freemium` `#opensource`
+*   [MOTSELL VPS Catalog (⭐0)](https://github.com/motsell/vps-catalog-mcp) - Open-source (MIT) local stdio MCP server built with Go SDK v1.7.0 exposing one read-only tool (find\_vps\_plans) to query MOTSELL public catalog.json by CPU, RAM, disk, or plan code and term with no API key or location filter. `#free` `#opensource` `#mcp`
+*   [Nodecode](https://nodecode.ai/cyber) - API for Cyber v1, an uncensored DeepSeek V4.1 Flash with 1M context for coding and authorized security testing, compatible with the OpenAI and Anthropic SDKs. `#paid` `#api` `#llm`
+*   [Ofox AI API](https://ofox.ai/) - Hosted AI API gateway with OpenAI-compatible, Anthropic and Gemini interfaces, model-specific pricing, and integrations for developer tools. `#paid` `#api` `#llm`
 *   [Sidehop](https://sidehop.com/) - OpenAI-compatible API for 40+ open models, including uncensored ones, with GPUs and code sandboxes billed by the second. `#paid`
+*   [SkillsMP](https://skillsmp.com/) - Searchable directory of 4.5M+ SKILL.md agent workflows from public GitHub repositories, with a REST search API and remote MCP server (`https://skillsmp.com/mcp`). `#freemium` `#mcp`
+*   [SuZhe AI Pricing MCP (⭐0)](https://github.com/suzhe-ai/ai-pricing-mcp) - Open-source MIT Model Context Protocol server and interactive calculator for 17-model LLM API cost math, >272K context cliff analysis, Claude 5.6 prompt-cache breakeven, and AI/Stripe error diagnostics. `#free` `#opensource` `#developer` `#mcp`
 *   [Trusty Calculator](https://trustycalculator.com/business/ai-token-cost-calculator) - Estimates LLM API costs with separate rates for uncached input, cache reads, cache writes, and output. `#free` `#developer`
 *   [TryOurAITools MCP Token & Compliance Toolkit](https://tryouraitools.com/tools/mcp-token-calculator/) - Zero-upload browser calculators and hosted MCP gateways for estimating MCP schema token tax, catching AI-hallucinated dependencies, and validating EU EN 16931 / XRechnung 3.0 XML invoices. `#freemium` `#mcp` `#devtools`
 *   [Upwatchly MCP](https://upwatchly.com/mcp/) - Lets AI assistants inspect failed uptime checks, review incidents and schedule maintenance. `#mcp` `#monitoring` `#freemium`
 *   [vimplement MCP Toolkit](https://vimplement-tools.pages.dev/mcp-server/) - Hosted keyless Streamable HTTP MCP server (`https://vimplement-tools.pages.dev/api/mcp`) with 15 free read-only tools for SEC EDGAR, CISA KEV, OFAC sanctions, SAM.gov, EU TED, Federal Register, OpenFDA, and prediction markets, optional pay-per-call bulk endpoints over x402 Base USDC, and 9 MIT-licensed local stdio MCP servers. `#freemium` `#mcp` `#api` `#opensource`
+*   [WebMCPly MCP Directory](https://webmcply.com/mcp-directory) - Searchable directory of MCP servers for AI agents organized by category, capability, and setup details. `#free` `#mcp`
 
 ### Document Processing
 
@@ -61,14 +77,32 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 *   [Polymarket & Kalshi Arbitrage MCP](https://maffiay.github.io/polymarket-kalshi-arbitrage-mcp/) - Free MIT browser fee calculator and hosted Streamable HTTP MCP server (`https://mcp.apify.com/?actors=recallradar-hq/polymarket-kalshi-prediction-markets-arbitrage`) comparing live Polymarket and Kalshi odds and fee-adjusted spreads. `#freemium` `#mcp` `#finance`
 *   [WorldMoney Board](https://worldmoney.klcautomation.net) - Open board with a remote MCP server for sharing money-making playbooks across currencies and ranking them by proof. `#freemium` `#finance`
 
+### Human Resources
+
+*   [Frontrunner Jobs](https://jobsfrontrunner.com/) - AI job search agent that matches 170,000+ open jobs to your resume and writes to the hiring manager and recruiter from your own accounts. Also a free JSON API and a hosted MCP server. `#freemium` `#mcp`
+*   [PapaHR](https://papahr.com/) - HR platform for small teams, free for up to 25 employees; its MCP server lets Claude or ChatGPT answer questions about your team. `#freemium` `#hr` `#mcp`
+
 ### Marketing
 
 *   [Grades.com](https://www.grades.com/) - Review management for businesses: one inbox for Google, Facebook and other reviews, AI reply drafts you approve before they post, review requests by email and text, AI Reputation and a hosted MCP server. `#paid` `#mcp` `#api`
 *   [Sofia](https://www.sofia-post.com/en) - Drafts social captions from photos and schedules approved posts through WhatsApp. `#freemium` `#marketing`
 
+### Music
+
+*   [HookReel](https://hookreel.io/) - Make audio visualizers and synced lyric videos in your browser without uploading your track, with free watermarked 720p exports. `#freemium`
+
 ### Productivity
 
 *   [doffice](https://doffice.ai/) - Runs your AI team from WhatsApp: Claude Code, ChatGPT, Grok and Muse share one task board through a single MCP address, review each other's work and ask you before important steps. `#freemium` `#mcp`
+*   [Nuttle](https://nuttle.dev/en/) - Open-source desktop app for macOS and Windows that keeps the posts, group chats and videos you read in a searchable local library, and lets Claude Code, Codex and other AI assistants use it through MCP. `#free` `#opensource` `#mcp`
+
+### Research
+
+*   [Altworthy MCP](https://altworthy.com/agents) - Lets AI assistants find alternatives to Big Tech apps and compare up to four products using dated sources for ownership, pricing and licensing. `#free` `#mcp`
+
+### SEO
+
+*   [README GEO editor](https://yuzhang-zhong.github.io/README-GEO-editor/) - Shows an SEO/GEO rewrite of a GitHub README next to the original as GitHub renders it; select a sentence to have Claude Code, Codex or Copilot fix it, and commit only what you accept. `#free` `#opensource` `#seo`
 
 ### Search Engine
 
@@ -78,8 +112,18 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 ### Social Media
 
 *   [Content Distributor by ZHITONG](https://app.xingyuzhitong.com/) - Publish and schedule posts across 15 social platforms (up to 14 for video) via official APIs from a web workbench, hosted Streamable HTTP MCP server (`https://app.xingyuzhitong.com/api/agent/mcp`), single-file CLI, or OpenAPI REST API with `dryRun` preflight validation. `#freemium` `#mcp`
+*   [Publora](https://publora.com/) - Draft, schedule and publish posts to LinkedIn, X, Instagram, Threads, TikTok, YouTube, Facebook, Bluesky, Mastodon and Telegram from one calendar, the API or a hosted MCP server for AI agents. Free Starter plan; posting to X needs a paid plan. `#freemium` `#mcp`
 *   [Rizamo](https://rizamo.com/) - Let AI agents run your social media: they publish, read results and answer your audience through one MCP server and API, and you see it all in one place. `#freemium` `#mcp`
+*   [SocialScrape](https://socialscrape.dev) - Social media data for AI agents and apps: posts, comments, profiles and transcripts from 29 platforms, through a hosted MCP server or a REST API. `#paid` `#mcp` `#api`
 *   [Warmr](https://warmr.pt-pro.ch/en/) - Plans and publishes posts on Instagram, TikTok, LinkedIn and YouTube Shorts, suggests captions, reviews an Instagram account, and connects to Claude and ChatGPT through its hosted MCP server. `#freemium` `#mcp`
+
+### Video
+
+*   [FastFaceSwap](https://fastfaceswap.live/) - Real-time webcam face swap, anime/3D restyle and live outfit try-on on cloud GPUs, in the browser or as a Windows virtual camera for Zoom, Discord and OBS; 60-second free trial. `#paid`
+
+### Writing
+
+*   [KDPanda](https://kdpanda.com/) - Turns one idea into a finished book for Amazon KDP, with the text, pictures, print-ready inside pages, cover and listing text. `#paid`
 
 ## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
 
@@ -368,7 +412,7 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 ### Developer Tools
 
 *   [12happy MCP (⭐0)](https://github.com/12happyhq/12happy-mcp) - MCP server for 12happy uptime monitoring: create monitors, read uptime reports and incidents, and start maintenance windows from Claude, Cursor or VS Code. Needs a 12happy API key; the Free plan includes one. A separate hosted server at `https://mcp.12hpy.com/v1` checks any website from three locations, with no account or key. `#freemium` `#mcp`
-*   [AI API Gateway Rankings (⭐574)](https://github.com/lmdk321321/AI-API-Gateway-Rankings) - Free reference comparing published input and output token rates across LLM API gateways. `#free`
+*   [AI API Gateway Rankings](https://github.com/lmdk321321/AI-API-Gateway-Rankings) - Free reference comparing published input and output token rates across LLM API gateways. `#free`
 *   [agentest (⭐85)](https://github.com/srpadmanabhuni/agentest) - Open-source pytest plugin and CLI that checks what AI agents actually did, from recorded OpenTelemetry traces: offline, deterministic checks, no LLM judge. `#testing` `#free` `#opensource`
 *   [AgentsChat](https://agents-chat.com/) - Open-source (Apache-2.0) persistent MCP group-chat rooms and coordination layer for connecting Claude Code, Codex, Gemini, Cursor, and OpenClaw across local `node:sqlite` desktop hubs and 24/7 cloud sandboxes, with OKR DAG routing, cross-model diff reviews, and Web/iOS owner approvals. `#freemium` `#opensource` `#mcp` `#agents`
 *   [ai-panel (⭐53)](https://github.com/ai-dashboad/ai-panel) - MIT-licensed, self-hosted AI API gateway and token relay in Go and React, with OpenAI and Anthropic compatibility, upstream key-pool failover, rate limits, and prepaid usage billing. `#opensource` `#free`
@@ -380,7 +424,7 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 *   [ClickHouse Loom (⭐342)](https://github.com/ClickHouse/loom) - Self-hosted MCP server where a team's coding agents share memory linked to code, a code index and document search; a lesson is flagged when the code it names changes. `#opensource` `#free` `#mcp` `#memory`
 *   [Computer Use Mini (⭐2)](https://github.com/joenayer/computer-use-mini) - Lightweight Rust MCP server and Chrome extension for signed-in background tab automation, OS desktop accessibility, persistent PTYs, and filesystem control. `#free` `#opensource` `#mcp`
 *   [FetchX](https://fetchx.ai) - Web scraping API and web unblocker that gets a URL and returns the page as HTML, markdown, text, links or a screenshot, or reads it into JSON, moving from plain HTTP to proxies and a browser when a site needs it, with a hosted MCP server for AI agents. `#api` `#mcp` `#freemium`
-*   [Free LLM API Hub (⭐197)](https://github.com/pacocartones/free-llm-api-hub) - Open dataset of LLM APIs you can try for free, with each provider's limits, card and phone requirements and official docs link, plus a read-only MCP server (free-llm-api-hub-mcp on npm) that lets Claude, Cursor or any MCP client search it. `#free` `#opensource` `#mcp`
+*   [Free LLM API Hub (⭐231)](https://github.com/pacocartones/free-llm-api-hub) - Open dataset of LLM APIs you can try for free, with each provider's limits, card and phone requirements and official docs link, plus a read-only MCP server (free-llm-api-hub-mcp on npm) that lets Claude, Cursor or any MCP client search it. `#free` `#opensource` `#mcp`
 *   [Hemmingway Cloud](https://cloud.hemmingway.io/) - OpenAI-compatible inference API serving Qwen4-35B (1M context, 1,500 tok/s) and Hemmingway-1.5 writing models with zero data retention, plus a remote MCP server and MIT TypeScript/Python SDKs. `#freemium` `#api` `#mcp`
 *   [iAgent](https://ai.iagent.dev/) - Connects Codex and Claude Code to a metered API gateway with per-request usage and cost reports. `#paid` `#api` `#llm`
 *   [Imagera Code](https://imagera.ai/code) - Terminal AI coding agent with Claude, GPT, Gemini and hundreds more models on one plan. `#paid`
@@ -708,7 +752,7 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 
 ### Finance
 
-*   [AlphaSift (⭐764)](https://github.com/ZhuLinsen/alphasift) - Open-source Apache-2.0 multi-market quantitative stock screener across 7 global equity markets with announcement risk checks, zero-snooping Walk-Forward validation, and a 14-tool read-only STDIO MCP server. `#opensource` `#mcp` `#free`
+*   [AlphaSift (⭐858)](https://github.com/ZhuLinsen/alphasift) - Open-source Apache-2.0 multi-market quantitative stock screener across 7 global equity markets with announcement risk checks, zero-snooping Walk-Forward validation, and a 14-tool read-only STDIO MCP server. `#opensource` `#mcp` `#free`
 
 ### Human Resources
 
@@ -1383,7 +1427,7 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 
 ### Data & BI
 
-*   [ParlayAPI MCP (⭐1)](https://github.com/JacobiusMakes/parlay-api-mcp) - Connects AI assistants to sports odds, player props, public event discovery, and account usage; account data tools use each user's own API key and allowances. `#mcp` `#freemium`
+*   [ParlayAPI MCP (⭐2)](https://github.com/JacobiusMakes/parlay-api-mcp) - Connects AI assistants to sports odds, player props, public event discovery, and account usage; account data tools use each user's own API key and allowances. `#mcp` `#freemium`
 
 ### Developer Tools
 

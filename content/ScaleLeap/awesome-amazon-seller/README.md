@@ -6,6 +6,12 @@ A curated list of tools and resources for Amazon sellers.
 
 [ Daily / [Weekly](/content/ScaleLeap/awesome-amazon-seller/week/README.md) / [Overview](/content/ScaleLeap/awesome-amazon-seller/readme/README.md) ]
 
+## [Dec 30, 2026](/content/2026/12/30/README.md)
+
+### Software and Tools
+
+*   [Lukas Labs ListingGuard](https://lukaslabs.top/playground?tab=listing) - Checks Amazon titles, bullets and descriptions for words that can get a listing suppressed (EPA pesticide, FDA, FTC Made in USA, Prop 65) and for the 249-byte limit of backend search terms. Suggests safe rewrites. Free in the browser. [Apify Actor](https://apify.com/lukaslabs/ecommerce-listing-compliance-auditor) [GitHub MCP (⭐0)](https://github.com/oneguo-boop/lukaslabs-ecommerce-mcp)
+
 ## [Dec 28, 2026](/content/2026/12/28/README.md)
 
 ### Software and Tools

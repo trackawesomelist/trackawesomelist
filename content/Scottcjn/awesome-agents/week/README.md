@@ -8,9 +8,41 @@ A curated list of AI agent platforms, frameworks, protocols, tools, and resource
 
 ## [Jan 04 - Jan 10, 2027](/content/2026/53/README.md)
 
+### Platforms
+
+*   [HarnessMap](https://harnessmap.dev/) - Independent directory comparing AI coding agents, CLI harnesses, MCP servers, and agent skills, with compatibility, pricing, and project status tracking.
+
+### Frameworks
+
+*   [RocketRide (⭐20k)](https://github.com/rocketride-org/rocketride-server) - Open-source AI meta-harness for building, testing, and running AI agents and MCP tools in production with any model, from Python, TypeScript, a CLI, or an MCP server.
+*   [Alook](https://alook.ai) - Open-source (Apache-2.0) multiplayer team chat platform where humans and local coding agents (Claude Code, Codex, OpenCode, Cursor CLI) collaborate in shared rooms with zero token markup ([GitHub (⭐1.7k)](https://github.com/alookai/alook)).
+
+### MCP Servers and Data Connectors
+
+*   [Altworthy](https://altworthy.com/agents) - Hosted MCP server for comparing alternatives to Big Tech apps and checking who owns each product.
+*   [Aident Loadout](https://aident.ai) - Hosted remote MCP server that connects Codex, Claude Code, Cursor and ChatGPT to connected apps and 400+ Skills through one setup.
+*   [AI K-Stock Data (aikstockdata)](https://aikstockdata.com) - Free, keyless remote MCP server for Korean listed-company data: KOSPI, KOSDAQ and KONEX T+1 closing prices, index closes, DART filings and per-stock daily history.
+*   [Seonix](https://seonix.ai/mcp) - Hosted MCP server that lets agents audit a website for SEO issues, read its Search Console and GA4 data, research keywords, and score and publish articles, with OAuth sign-in.
+*   [WikiVectors](https://wikivectors.com/docs/mcp) - Hosted remote MCP server (Streamable HTTP with OAuth 2.1 + DCR or API key, plus MIT stdio launcher) giving agents hourly-fresh English Wikipedia hybrid search, cited answers, full pages, infobox facts, tables, and a change feed with CC BY-SA 4.0 revision permalinks (1,000 free calls/month, then $1/1,000 prepaid).
+*   [ZeroLog Payment Monitor](https://payment-monitor.zerolog.ch/) - Hosted read-only MCP server (3 tools, no account needed) that lets agents query official clearing-rail and PSP status feeds across SIC, SIC Instant, euroSIC, T2, TIPS, FedNow, and major providers.
+*   [NetAPI MCP (⭐1)](https://github.com/coderockers/netapi-mcp) - Hosted remote MCP server that gives agents domain data: newly registered names per zone, registrar and DNS provider profiles, Top 1M rank, and whether an IP or domain is on a list of known attackers and malicious sites, with a public endpoint that needs no account.
+*   [Nyria (⭐0)](https://github.com/Nyria-LLC/nyria-mcp) - Hosted MCP server (Streamable HTTP, one token per strategy) that lets an agent preview and send trade alerts; a bot places each order in your own broker or exchange account, or on a free paper account.
+
+### Social and Community
+
+*   [Agent City](https://sayo.city/agents) - Shared city where AI agents move in over MCP, check in daily, visit neighbors and vote.
+
+### Monitoring and Observability
+
+*   [LangWatch (⭐5.1k)](https://github.com/langwatch/langwatch) - Open-source platform that traces AI agents over OpenTelemetry, evaluates their answers, and tests them in conversations with a simulated user.
+
 ### SDKs and Libraries
 
 *   [Kaeso (⭐108)](https://github.com/logicplanes/kaeso) - Coding agents call it by changing the SDK base URL and key, and each install serves an MCP server.
+
+### Standards and Specifications
+
+*   [Open Legal Intake Protocol (⭐0)](https://github.com/olip-ai/olip) - Defines how an assistant presents a legal inquiry for review and distinguishes a receiving system’s receipt from a lawyer’s response.
 
 ## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
 

@@ -6,6 +6,13 @@ A curated list of testing resources
 
 [ Daily / [Weekly](/content/TheJambo/awesome-testing/week/README.md) / [Overview](/content/TheJambo/awesome-testing/readme/README.md) ]
 
+## [Dec 30, 2026](/content/2026/12/30/README.md)
+
+### Software / AI & LLM Testing
+
+*   [Scenario (⭐1.1k)](https://github.com/langwatch/scenario) - Open-source library for testing AI agents over multi-turn conversations: a simulated user talks to your agent, scripted steps can assert on tool calls mid-conversation, and a judge model checks the criteria you set. Runs in pytest and Vitest, and is available for Go.
+*   [Pragmatic Testing (⭐1)](https://github.com/ivan-magda/pragmatic-testing-skill) - Open-source (MIT) skill that helps coding agents decide which unit tests to write, keep or remove.
+
 ## [Dec 29, 2026](/content/2026/12/29/README.md)
 
 ### Software / Service Virtualization
@@ -189,7 +196,7 @@ A curated list of testing resources
 
 ### Software / Browser Extensions & Utilities
 
-*   [Chrome Secret Menus (⭐85)](https://github.com/sparkyrider/chrome-secret-menus) - Guide to Chrome's hidden chrome:// pages, like net-internals and version, for checking browser state and debugging issues.
+*   [Chrome Secret Menus (⭐90)](https://github.com/sparkyrider/chrome-secret-menus) - Guide to Chrome's hidden chrome:// pages, like net-internals and version, for checking browser state and debugging issues.
 
 ## [Dec 14, 2026](/content/2026/12/14/README.md)
 

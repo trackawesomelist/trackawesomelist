@@ -2,7 +2,7 @@
 
 🔬 A repository of resources related to citizen, community-based and/or non-institutional science
 
-[🏠 Home](/README.md) · [🔥 Feed](https://www.trackawesomelist.com/dylanrees/citizen-science/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 dylanrees/citizen-science](https://github.com/dylanrees/citizen-science) · ⭐ 308 · 🏷️ Miscellaneous
+[🏠 Home](/README.md) · [🔥 Feed](https://www.trackawesomelist.com/dylanrees/citizen-science/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 dylanrees/citizen-science](https://github.com/dylanrees/citizen-science) · ⭐ 340 · 🏷️ Miscellaneous
 
 [ [Daily](/content/dylanrees/citizen-science/README.md) / [Weekly](/content/dylanrees/citizen-science/week/README.md) / Overview ]
 
@@ -10,7 +10,7 @@
 
 # Digital Tools for Citizen Science
 
-Below is a curated list of awesome software and other resources to enable those who want to use scientific tools to empower communities and/or practice various forms of non-institutional science.  It is largely inspired by [this repository (⭐1k)](https://github.com/drewrwilson/toolsforactivism) listing digital tools for activists.  Feel free to share suggestions. If you add software to the list, free and open-source software is strongly encouraged over proprietary software.
+Below is a curated list of awesome software and other resources to enable those who want to use scientific tools to empower communities and/or practice various forms of non-institutional science.  It is largely inspired by [this repository (⭐1.1k)](https://github.com/drewrwilson/toolsforactivism) listing digital tools for activists.  Feel free to share suggestions. If you add software to the list, free and open-source software is strongly encouraged over proprietary software.
 
 [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
 
@@ -51,20 +51,20 @@ Below is a curated list of awesome software and other resources to enable those 
 *   [vegan](http://vegan.r-forge.r-project.org/) - R package for statistical work in community ecology.
 *   [BOINC](https://boinc.berkeley.edu/) - Open-source cross-platform volunteer computing network connecting computers of volunteers/citizen scientists to scientific research projects. Used by CERN and universities around the world.
 *   [YData Profiling](https://docs.profiling.ydata.ai/latest/) - A general-purpose open-source data profiler for high-level analysis of a dataset.
-*   [Desbordante (⭐476)](https://github.com/desbordante/desbordante-core) - An open-source data profiler specifically focused on discovery and validation of complex patterns in data.
+*   [Desbordante (⭐533)](https://github.com/desbordante/desbordante-core) - An open-source data profiler specifically focused on discovery and validation of complex patterns in data.
 
 ### Publishing , Collaboration and Organization
 
 *   [Zotero](https://www.zotero.org/) - Open-source citation management software.
 *   [TiddlyWiki](http://tiddlywiki.com/) - Easily create your own wikis to organize information.
 *   [Evergreen ILS](http://evergreen-ils.org/) - Software for managing a library of books (and the loaning process).
-*   [ISLE (⭐216)](https://github.com/nasa/isle) - Open-source laboratory equipment inventory management system developed by NASA.
+*   [ISLE (⭐212)](https://github.com/nasa/isle) - Open-source laboratory equipment inventory management system developed by NASA.
 *   [GanttProject](http://www.ganttproject.biz/) - Productivity tool for scheduling tasks and making Gantt charts.
 *   [Open Science Framework](https://osf.io/) - Open-source collaborative project manager for scientific research.
 *   [Calibre](http://calibre-ebook.com/) - eBook management software.
 *   [LibraryThing](https://www.librarything.com/) - an online platform for organizing your library.
 *   [PECE](http://www.worldpece.org/) - The Platform for Experimental and Collaborative Ethnography.  This project provides an online platform for academic collaboration that helps keep track of complex attribution of credit.  It is geared toward anthropologists but is expanding to become more broad.
-*   [RapidPro (⭐900)](https://github.com/rapidpro/rapidpro) - An open-source platform for building scalable applications that users can interact with via SMS.
+*   [RapidPro (⭐915)](https://github.com/rapidpro/rapidpro) - An open-source platform for building scalable applications that users can interact with via SMS.
 *   [eu-citizen.science](https://eu-citizen.science/) - links to 200 projects
 *   [Zooniverse](https://github.com/zooniverse) - website for zoo & universe projects
 *   [Yourself to Science](https://yourselftoscience.org/) - An open-source catalog of opportunities for citizens to contribute data, biological samples, or their bodies to research.
@@ -78,6 +78,7 @@ Below is a curated list of awesome software and other resources to enable those 
 *   [Light and Matter](http://lightandmatter.com/) - Benjamin Crowell's free-to-download, cheap-to-buy open source physics textbooks.
 *   [OpenStax](https://openstax.org/) - Repository of open-licensed and collaboratively-edited textbooks on many basic subjects. You can download them as ebooks or order print copies.
 *   [PhET Simulations](https://phet.colorado.edu/en/simulations/category/chemistry) - CU Boulder interactive physics and chemistry simulations.
+*   [Bridge Stress Test](https://antgames.ai/play/bridge-stress-test/) - Free, no-sign-up browser-based structural engineering and physics bridge simulation showing live tension/compression stress colours and slow-motion failure replays.
 *   [United Diversity Co-op Library](http://library.uniteddiversity.coop/) - A vast library of interesting textbooks and other resources in PDF form on such topics as permaculture, agriculture, economics, crafts and activism.
 *   [Microbe Wiki](https://microbewiki.kenyon.edu/index.php/MicrobeWiki) - A large student-edited multi-institutional wiki for microbiology.
 *   [OpenCulture Textbooks](http://www.openculture.com/free_textbooks) - The textbook section of a website dedicated to the open sharing of information.
@@ -92,6 +93,13 @@ Below is a curated list of awesome software and other resources to enable those 
 *   [Bento Box](https://www.bento.bio/) - A low-cost PCR workstation from Bento Lab.
 *   [OpenTrons](http://opentrons.com/) - An open-source liquid-handling robot.
 *   [OpenPCR](http://openpcr.org/) - An open-source PCR thermocycler.
+
+<!---->
+
+*   [Peptide Lab Calculators (⭐0)](https://github.com/gaogao145/peptide-lab-calculators) - Open-source (MIT) browser calculators for peptide molecular weight from sequence, molarity, and dilution. No sign-up. (Disclosure: maintained by OmicPeptide, a research peptide supplier.)
+
+<!---->
+
 *   [SGD](http://www.yeastgenome.org) - Stanford University's Saccharomyces Genome Database.
 *   [BLAST](http://blast.ncbi.nlm.nih.gov/Blast.cgi) - Search tool for local alignment.
 *   [IORodeo](http://iorodeo.com/) - Sells a cheap open-source potentiostat, a colorimeter, and some other equipment.
@@ -145,6 +153,13 @@ Below is a curated list of awesome software and other resources to enable those 
 *   [Public Library of Science (PLOS)](https://plos.org/) - Nonprofit organization that publishes open-access journals and also advocates for openness and tranparency in science.
 *   [arXiv](http://arxiv.org/) - A Cornell-supported site for sharing and discussing early drafts of scientific papers (mostly physics and math).
 *   [Directory of Open Access Journals](https://doaj.org/) - Over 9000 journals listed.
+
+<!---->
+
+*   [JournalCompass](https://journalcompass.com) - Free bilingual search across 43,499 journals with CAS quartiles, impact factors, review times, APCs, and an AI journal matcher.
+
+<!---->
+
 *   [Investigative Dashboard](https://investigativedashboard.org/) - A tool for researchers, especially journalists, to share documents and findings.
 *   [Taskade](https://www.taskade.com) - Collaborative outliner, notes, and task manager.
 
@@ -256,7 +271,7 @@ Below is a curated list of awesome software and other resources to enable those 
 
 Have an idea of a tool that should be on this list? Here's how you can add it:
 
-*   **Familiar with GitHub?** Send a pull request with your suggestions. Please also see the [contribution guidelines (⭐308)](https://github.com/dylanrees/toolsforcitizenscience/blob/master/contributing.md).
+*   **Familiar with GitHub?** Send a pull request with your suggestions. Please also see the [contribution guidelines (⭐340)](https://github.com/dylanrees/toolsforcitizenscience/blob/master/contributing.md).
 *   **Not familiar with GitHub?** You can leave a comment on this page by clicking on the `Issues` tab on the right and adding a New Issue (that's just like a comment). You'll need to create a GitHub account first.
 
 ## License

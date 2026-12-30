@@ -2,9 +2,24 @@
 
 A curated list of food related projects on Github
 
-[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/jzarca01/awesome-food/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 jzarca01/awesome-food](https://github.com/jzarca01/awesome-food) · ⭐ 256 · 🏷️ Miscellaneous
+[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/jzarca01/awesome-food/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 jzarca01/awesome-food](https://github.com/jzarca01/awesome-food) · ⭐ 257 · 🏷️ Miscellaneous
 
 [ Daily / [Weekly](/content/jzarca01/awesome-food/week/README.md) / [Overview](/content/jzarca01/awesome-food/readme/README.md) ]
+
+## [Dec 30, 2026](/content/2026/12/30/README.md)
+
+### Food-related projects
+
+*   [LoadedMath](https://www.loadedmath.com/) - Estimate the caffeine in a loaded tea from its ingredients and serving sizes.
+
+### API for Food services
+
+*   [MealPrepFinder True Cost API](https://mealprepfinder.com/mcp/) - Free CC BY 4.0 JSON/CSV dataset and remote MCP server covering 655 US meal delivery services, local kitchens, and meal planning apps, plus verified all-in per-meal pricing (shipping and mandatory fees included) across 54 brands. No API key needed.
+*   [Prefectures Tea API](https://www.prefecturestea.com/tea-and-caffeine-connector) - Free, no-key REST JSON API (OpenAPI 3.1), CC-BY-4.0 datasets, and remote MCP server for Japanese tea brewing ratios, caffeine half-life sleep cutoffs, verified café chain caffeine menus, and 100-year MAFF Japanese tea production data.
+
+### Sport nutrition / Only available for French market
+
+*   [Supplement label dataset (⭐0)](https://github.com/EvyatarHaim1/supplement-labels) - Label facts of about 600 supplements and 99 protein bar flavors as printed, with source and read date per row (CC BY 4.0; bar rows ODbL).
 
 ## [Dec 14, 2026](/content/2026/12/14/README.md)
 
@@ -51,11 +66,11 @@ A curated list of food related projects on Github
 ### Food-related projects
 
 *   [Tandoor Recipes (⭐8.8k)](https://github.com/TandoorRecipes/recipes) - Self-hosted recipe manager with meal planning, shopping lists, and cookbook organization.
-*   [grocy (⭐9.7k)](https://github.com/grocy/grocy) - Web-based self-hosted groceries and household management solution with recipe and meal planning features.
-*   [Nextcloud Cookbook (⭐656)](https://github.com/nextcloud/cookbook) - Recipe management app for the Nextcloud platform.
-*   [Recipya (⭐414)](https://github.com/reaper47/recipya) - A clean, simple and powerful self-hosted recipe manager.
+*   [grocy (⭐9.8k)](https://github.com/grocy/grocy) - Web-based self-hosted groceries and household management solution with recipe and meal planning features.
+*   [Nextcloud Cookbook (⭐657)](https://github.com/nextcloud/cookbook) - Recipe management app for the Nextcloud platform.
+*   [Recipya (⭐416)](https://github.com/reaper47/recipya) - A clean, simple and powerful self-hosted recipe manager.
 *   [Open Food Facts (⭐1.2k)](https://github.com/openfoodfacts/openfoodfacts-server) - A collaborative, free and open database of food products from around the world.
-*   [Veganify (⭐69)](https://github.com/frontendnetwork/veganify) - A web app to scan EAN barcodes and check if a product is vegan-friendly, with a database of over 3 million products.
+*   [Veganify (⭐68)](https://github.com/frontendnetwork/veganify) - A web app to scan EAN barcodes and check if a product is vegan-friendly, with a database of over 3 million products.
 
 ### Cookbooks
 
@@ -67,7 +82,7 @@ A curated list of food related projects on Github
 *   [vegan\_recipes (⭐48)](https://github.com/rochacbruno/vegan_recipes) - A collection of 100% vegan recipes.
 *   [recipes (⭐48)](https://github.com/hrs/recipes) - Actual food recipes in Markdown. All vegetarian, mostly vegan.
 *   [recipes (⭐34)](https://github.com/mathias/recipes) - A collection of mostly vegan recipes. Creative Commons licensed.
-*   [awesome-veganism (⭐90)](https://github.com/sdassow/awesome-veganism) - A curated list of resources, pointers, and tips related to veganism.
+*   [awesome-veganism (⭐91)](https://github.com/sdassow/awesome-veganism) - A curated list of resources, pointers, and tips related to veganism.
 
 ### Things to read / Forums and chat groups
 
@@ -212,12 +227,12 @@ A curated list of food related projects on Github
 *   [fetch-my-cookie (⭐2)](https://github.com/jzarca01/fetch-my-cookie) - Node app to claim your free cookie at Subway.
 *   [whoffer (⭐0)](https://github.com/jzarca01/whoffer) - React Native OCR app to claim free cookie at Subway.
 *   [Food-Recipe-CNN (⭐588)](https://github.com/Murgio/Food-Recipe-CNN) - DeepChef : Classification of Cooking Dishes with Machine Learning.
-*   [TooManyChefs (⭐53)](https://github.com/navignaw/TooManyChefs) - A text-based cooperative cooking game.
+*   [TooManyChefs (⭐52)](https://github.com/navignaw/TooManyChefs) - A text-based cooperative cooking game.
 
 ### Cookbooks
 
 *   [the-bread-code (⭐4.2k)](https://github.com/hendricius/the-bread-code) - Learn how to master the art of baking the programmer way.
-*   [1337-Noms-The-Hacker-Cookbook (⭐251)](https://github.com/DEAD10C5/1337-Noms-The-Hacker-Cookbook) - The goal of this repo is to collect recipes for an eclectic mix of dishes from around the hacker community.
+*   [1337-Noms-The-Hacker-Cookbook (⭐252)](https://github.com/DEAD10C5/1337-Noms-The-Hacker-Cookbook) - The goal of this repo is to collect recipes for an eclectic mix of dishes from around the hacker community.
 *   [Vegan-chocolate-seduction-cookbook (⭐0)](https://github.com/the-domains/vegan-chocolate-seduction-cookbook) - Several great vegan chocolate recipes.
 
 ## [Oct 12, 2018](/content/2018/10/12/README.md)
@@ -238,8 +253,8 @@ A curated list of food related projects on Github
 ### Food-related projects
 
 *   [is-vegan (⭐491)](https://github.com/hmontazeri/is-vegan) - Is-Vegan helps you to find out which food ingredients are vegan / non-vegan.
-*   [FoodTrucks (⭐439)](https://github.com/prakhar1989/FoodTrucks) - San Francisco's finger-licking street food now at your fingertips.
-*   [Growstuff (⭐477)](https://github.com/Growstuff/growstuff) - Open data project for small-scale food growers.
+*   [FoodTrucks (⭐441)](https://github.com/prakhar1989/FoodTrucks) - San Francisco's finger-licking street food now at your fingertips.
+*   [Growstuff (⭐478)](https://github.com/Growstuff/growstuff) - Open data project for small-scale food growers.
 *   [myfood-app](https://github.com/MickaelGandecki/myfood-app) - Smart Greenhouse Management.
 
 ### API for Food services

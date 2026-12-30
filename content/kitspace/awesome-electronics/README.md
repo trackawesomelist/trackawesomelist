@@ -6,6 +6,12 @@ A curated list of awesome resources for Electronic Engineers and hobbyists
 
 [ Daily / [Weekly](/content/kitspace/awesome-electronics/week/README.md) / [Overview](/content/kitspace/awesome-electronics/readme/README.md) ]
 
+## [Dec 30, 2026](/content/2026/12/30/README.md)
+
+### Free EDA Packages / Installable
+
+*   [IIC-OSIC-TOOLS (⭐1.3k)](https://github.com/iic-jku/IIC-OSIC-TOOLS) - Open source, all-in-one Docker/Podman container for analog, RF and digital chip design, bundling tools such as Xschem, ngspice, KLayout, Magic and OpenROAD with open PDKs.
+
 ## [Dec 22, 2026](/content/2026/12/22/README.md)
 
 ### Learning / Technical Tutorials

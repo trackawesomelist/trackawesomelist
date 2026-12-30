@@ -2,7 +2,7 @@
 
 A curated list of food related projects on Github
 
-[🏠 Home](/README.md) · [🔥 Feed](https://www.trackawesomelist.com/jzarca01/awesome-food/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 jzarca01/awesome-food](https://github.com/jzarca01/awesome-food) · ⭐ 256 · 🏷️ Miscellaneous
+[🏠 Home](/README.md) · [🔥 Feed](https://www.trackawesomelist.com/jzarca01/awesome-food/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 jzarca01/awesome-food](https://github.com/jzarca01/awesome-food) · ⭐ 257 · 🏷️ Miscellaneous
 
 [ [Daily](/content/jzarca01/awesome-food/README.md) / [Weekly](/content/jzarca01/awesome-food/week/README.md) / Overview ]
 
@@ -34,8 +34,8 @@ A curated list of food related projects on Github
 ## Food-related projects
 
 *   [is-vegan (⭐491)](https://github.com/hmontazeri/is-vegan) - Is-Vegan helps you to find out which food ingredients are vegan / non-vegan.
-*   [FoodTrucks (⭐439)](https://github.com/prakhar1989/FoodTrucks) - San Francisco's finger-licking street food now at your fingertips.
-*   [Growstuff (⭐477)](https://github.com/Growstuff/growstuff) - Open data project for small-scale food growers.
+*   [FoodTrucks (⭐441)](https://github.com/prakhar1989/FoodTrucks) - San Francisco's finger-licking street food now at your fingertips.
+*   [Growstuff (⭐478)](https://github.com/Growstuff/growstuff) - Open data project for small-scale food growers.
 *   [myfood-app](https://github.com/MickaelGandecki/myfood-app) - Smart Greenhouse Management.
 *   [dominosjp (⭐15)](https://github.com/inket/dominosjp) - Domino's Pizza Japan CLI.
 *   [pizzadash (⭐187)](https://github.com/bhberson/pizzadash) - This is a Node.js application that "hacks" your Amazon Dash Button to order you a Domino's pizza.
@@ -43,7 +43,7 @@ A curated list of food related projects on Github
 *   [fetch-my-cookie (⭐2)](https://github.com/jzarca01/fetch-my-cookie) - Node app to claim your free cookie at Subway.
 *   [whoffer (⭐0)](https://github.com/jzarca01/whoffer) - React Native OCR app to claim free cookie at Subway.
 *   [Food-Recipe-CNN (⭐588)](https://github.com/Murgio/Food-Recipe-CNN) - DeepChef : Classification of Cooking Dishes with Machine Learning.
-*   [TooManyChefs (⭐53)](https://github.com/navignaw/TooManyChefs) - A text-based cooperative cooking game.
+*   [TooManyChefs (⭐52)](https://github.com/navignaw/TooManyChefs) - A text-based cooperative cooking game.
 *   [Auto-Soylent (⭐23)](https://github.com/nick/auto-soylent) - Automatic Soylent recipe generator.
 *   [Genetic-Soylent (⭐19)](https://github.com/nick/genetic-soylent) - This project generates soylent recipes based on genetic algorithms.
 *   [hasgluten (⭐65)](https://github.com/hasgluten/hasgluten) - Quick and Accurate Gluten-Free Foods List.
@@ -51,27 +51,28 @@ A curated list of food related projects on Github
 *   [starter-check (⭐0)](https://github.com/janibert1/starter-check) - Free sourdough starter mold/hooch diagnostic quiz, sourced from King Arthur Baking. No signup.
 *   [Mealie (⭐14k)](https://github.com/hay-kot/mealie) - Mealie is a self hosted recipe manager and meal planner.
 *   [Tandoor Recipes (⭐8.8k)](https://github.com/TandoorRecipes/recipes) - Self-hosted recipe manager with meal planning, shopping lists, and cookbook organization.
-*   [grocy (⭐9.7k)](https://github.com/grocy/grocy) - Web-based self-hosted groceries and household management solution with recipe and meal planning features.
+*   [grocy (⭐9.8k)](https://github.com/grocy/grocy) - Web-based self-hosted groceries and household management solution with recipe and meal planning features.
 *   [Usuals (⭐4)](https://github.com/vitofico/usuals) - Offline Android shopping list that remembers quantities from past trips and supports shared lists through an optional self-hosted server.
-*   [Nextcloud Cookbook (⭐656)](https://github.com/nextcloud/cookbook) - Recipe management app for the Nextcloud platform.
-*   [Recipya (⭐414)](https://github.com/reaper47/recipya) - A clean, simple and powerful self-hosted recipe manager.
+*   [Nextcloud Cookbook (⭐657)](https://github.com/nextcloud/cookbook) - Recipe management app for the Nextcloud platform.
+*   [Recipya (⭐416)](https://github.com/reaper47/recipya) - A clean, simple and powerful self-hosted recipe manager.
 *   [Open Food Facts (⭐1.2k)](https://github.com/openfoodfacts/openfoodfacts-server) - A collaborative, free and open database of food products from around the world.
 *   [ShrinkWatch EU (⭐1)](https://github.com/emirmrkaljevic/shrinkwatch-eu) - Firefox extension that shows the price per kg or litre on EU grocery shops and warns when a pack shrinks for the same price.
 *   [Cheese Database](https://cheese-database.com) - Cheese reference encyclopedia by name, milk type, style, and country.
 *   [Pasta Database](https://pastadatabase.com) - Pasta shapes with dimensions, cook times, sauce pairings, and substitutes.
-*   [Veganify (⭐69)](https://github.com/frontendnetwork/veganify) - A web app to scan EAN barcodes and check if a product is vegan-friendly, with a database of over 3 million products.
+*   [Veganify (⭐68)](https://github.com/frontendnetwork/veganify) - A web app to scan EAN barcodes and check if a product is vegan-friendly, with a database of over 3 million products.
 *   [RasPiBrew (⭐191)](https://github.com/steve71/RasPiBrew) - Raspberry Pi Temperature Controller for homebrewing and sous vide cooking.
 *   [Cooklang](https://cooklang.org) - Cooklang is a simple text format for recipes that both cooks and computers understand. Get shopping lists, scaling and timers — from plain files you own forever.
 *   [Recall Kitchen](https://recallkitchen.com/) - Free web app to search government recall notices (CPSC, FDA, USDA FSIS, NHTSA, Health Canada) by keyword, UPC, product name, make and model, or photo (beta), and save what you own to see new matches.
 *   [DoughPlan (⭐0)](https://github.com/SaschaHeyer/doughplan) - Bake-day planning engine for sourdough & micro bakeries: scales baker's-percentage formulas, builds a time-reversed bake schedule, and aggregates a shopping list. Zero-dependency Node library + CLI.
 *   [Gram](https://gram-lang.org/) - An open-source plain-text recipe language for developers who cook. Get baker's percentages, reusable base recipes, scaling, and backward-scheduled cooking plans. All compiled offline.
 *   [delivery-app-photo-specs (⭐0)](https://github.com/codeaustral-oss/delivery-app-photo-specs) - Open CC-BY-4.0 JSON & CSV dataset of menu photo dimensions, aspect ratios, file limits, and AI-image policies across 24 global food delivery platforms.
+*   [LoadedMath](https://www.loadedmath.com/) - Estimate the caffeine in a loaded tea from its ingredients and serving sizes.
 
 ## Cookbooks
 
 *   [tasty-cooking (⭐9)](https://github.com/douvy/tasty-cooking) - A collection of high-quality and easy-to-follow recipes with best-in-class minimalist responsive design, focused on speed, accessibility, and visual appeal.
 *   [the-bread-code (⭐4.2k)](https://github.com/hendricius/the-bread-code) - Learn how to master the art of baking the programmer way.
-*   [1337-Noms-The-Hacker-Cookbook (⭐251)](https://github.com/DEAD10C5/1337-Noms-The-Hacker-Cookbook) - The goal of this repo is to collect recipes for an eclectic mix of dishes from around the hacker community.
+*   [1337-Noms-The-Hacker-Cookbook (⭐252)](https://github.com/DEAD10C5/1337-Noms-The-Hacker-Cookbook) - The goal of this repo is to collect recipes for an eclectic mix of dishes from around the hacker community.
 *   [Vegan-chocolate-seduction-cookbook (⭐0)](https://github.com/the-domains/vegan-chocolate-seduction-cookbook) - Several great vegan chocolate recipes.
 *   [food-recipes (⭐59)](https://github.com/obfuscurity/food-recipes) - Honest-to-goodness "real food" recipes.
 *   [recipes (⭐11)](https://github.com/bzimmerman/recipes) - This repository contains tasty open-source recipes.
@@ -94,7 +95,7 @@ A curated list of food related projects on Github
 *   [vegan\_recipes (⭐48)](https://github.com/rochacbruno/vegan_recipes) - A collection of 100% vegan recipes.
 *   [recipes (⭐48)](https://github.com/hrs/recipes) - Actual food recipes in Markdown. All vegetarian, mostly vegan.
 *   [recipes (⭐34)](https://github.com/mathias/recipes) - A collection of mostly vegan recipes. Creative Commons licensed.
-*   [awesome-veganism (⭐90)](https://github.com/sdassow/awesome-veganism) - A curated list of resources, pointers, and tips related to veganism.
+*   [awesome-veganism (⭐91)](https://github.com/sdassow/awesome-veganism) - A curated list of resources, pointers, and tips related to veganism.
 
 ## Addresses
 
@@ -115,6 +116,8 @@ A curated list of food related projects on Github
 *   [Noms](https://noms.sh) - Nutrition data API for 3.7M foods and 298K brands across 230 countries, with barcode lookup and up to 177 nutrients per food.
 *   [TableJourney](https://tablejourney.com/agents/) - Free REST API and remote MCP server with verified restaurants, markets and street food in 206 cities, each with provenance (source URL, date checked, open status) and opening hours, plus food festival dates. No key needed.
 *   [RestoSignals](https://restosignals.com/docs) - REST API and remote MCP server for US restaurants and bars 1-6 months before they open, built from public liquor-license, food-permit and business filings and scored 0-100, plus a liquor-license lookup. Free tier.
+*   [MealPrepFinder True Cost API](https://mealprepfinder.com/mcp/) - Free CC BY 4.0 JSON/CSV dataset and remote MCP server covering 655 US meal delivery services, local kitchens, and meal planning apps, plus verified all-in per-meal pricing (shipping and mandatory fees included) across 54 brands. No API key needed.
+*   [Prefectures Tea API](https://www.prefecturestea.com/tea-and-caffeine-connector) - Free, no-key REST JSON API (OpenAPI 3.1), CC-BY-4.0 datasets, and remote MCP server for Japanese tea brewing ratios, caffeine half-life sleep cutoffs, verified café chain caffeine menus, and 100-year MAFF Japanese tea production data.
 
 ### Only available for French market
 
@@ -130,6 +133,7 @@ A curated list of food related projects on Github
 
 *   [fitness (⭐14)](https://github.com/jamesflorentino/fitness) - Some of @jamesflorentino mumbo jumbo about training and nutrition. Take them with a grain of salt.
 *   [affordable-whey (⭐0)](https://github.com/prkeshri/affordable-whey) - Can be used to calculate out of a few available Whey proteins. which one is most affordable in terms of Cost per Serving. Also gives. total servings.
+*   [Supplement label dataset (⭐0)](https://github.com/EvyatarHaim1/supplement-labels) - Label facts of about 600 supplements and 99 protein bar flavors as printed, with source and read date per row (CC BY 4.0; bar rows ODbL).
 
 ## Things to read
 

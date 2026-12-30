@@ -210,6 +210,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 *   [Metacube (⭐1)](https://github.com/metacube-games/metacube.games) - Free-to-play multiplayer 3D voxel browser MMO with 16,777,216 shared blocks, multi-phase bosses, and C++/WASM voxel engine. Licensed under MIT.
 *   [Robot Rooms (⭐2)](https://github.com/architsch/youngjin) - Multiplayer 3D sandbox of voxel rooms where people in browsers and AI agents build, chat and explore together.
 *   [Sandboxels (⭐505)](https://github.com/R74nCom/sandboxels) - Falling-sand experimentation game with over 500 materials to play with.
+*   [Shan Hai Bianjing 3D (⭐2)](https://github.com/tbpfs/shan-hai-scroll-3d) - Live WebGL2 Song-Dynasty splash-ink scroll world (380m × 400m) with 7 animated mythic creatures and an interactive X-Ray wireframe mode. Pure native GLSL ES 3.00 and Web Audio API with zero external dependencies.
 *   [The Human Box (⭐205)](https://github.com/1homsi/thehumanbox) - Browser civilization sandbox where tribes invent their own languages, cultures and beliefs.
 
 ### Puzzle
@@ -223,7 +224,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 *   [BlicblockJavaScript (⭐19)](https://github.com/cheshire137/blicblock-js) - JavaScript game based on Blicblock in The Sims 4. Match tetrominoes to clear the board.
 *   [Blockrain.js (⭐994)](https://github.com/Aerolab/blockrain.js) - Embed & play the classic game on your site. Simple as that.
 *   [Branching Out (⭐70)](https://github.com/thehen/game-off-2012) - Minimalist game about leaving home.
-*   [Clone Man](https://github.com/adhicl/game-off-2012) - Puzzle, memory, retro game with simple graphics.
+*   [Clone Man (⭐23)](https://github.com/adhicl/game-off-2012) - Puzzle, memory, retro game with simple graphics.
 *   [Couch 2048 (⭐37)](https://github.com/mvasilkov/glitch2016) - Physics-based puzzle, loosely related to the original 2048 game.
 *   [cube-composer (⭐2.1k)](https://github.com/sharkdp/cube-composer) - Puzzle game inspired by functional programming.
 *   [Drunken Viking (⭐63)](https://github.com/cxong/DrunkenViking) - Retrace your drunken rampage in reverse time.
@@ -280,7 +281,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 *   [Project: Starfighter (⭐56)](https://github.com/pr-starfighter/starfighter) - Space shoot 'em up game.
 *   [Psiral (⭐71)](https://github.com/kenamick/psiral) - JavaScript/HTML5 game, GitHub Game Off 2 winner.
 *   [Squirts (⭐40)](https://github.com/KrofDrakula/squirts) - Well-known indie game implemented in JavaScript.
-*   [The Killer](https://github.com/JordanMagnuson/The-Killer) - Flash/ActionScript3-based "nongame".
+*   [The Killer (⭐17)](https://github.com/JordanMagnuson/The-Killer) - Flash/ActionScript3-based "nongame".
 *   [Turkey Cooking Simulator (⭐26)](https://github.com/fernjager/game-off-2013) - You have been invited to craft the centerpiece of the American thanksgiving dinner, the turkey. Woo your girlfriend / boyfriend and be judged by your future in-laws! Apply your culinary expertise to impress your family.
 *   [Double Damnation (⭐23)](https://github.com/TheYellowArchitect/doubledamnation) - Exclusively Co-Op Metroidvania with Smash Bros Melee Movement.
 
@@ -294,12 +295,13 @@ A selection of major game studios, publishers, etc. using GitHub:
 
 ### Arcade
 
+*   [Bub n Bros (⭐14)](https://github.com/alexmyczko/bubbros) - Multiplayer clone of the famous Bubble Bobble game.
 *   [C-Dogs SDL (⭐1.1k)](https://github.com/cxong/cdogs-sdl) - Overhead shoot-em-up port of the classic DOS game.
 *   [Chaos Projectile (⭐69)](https://github.com/WinterLicht/Chaos-Projectile) - 2D run'n'gun action game with RPG elements.
-*   [Clonepoint](https://github.com/rohit-n/Clonepoint) - Libre clone of Gunpoint, a game in which you hack and punch your way to victory.
+*   [Clonepoint (⭐72)](https://github.com/rohit-n/Clonepoint) - Libre clone of Gunpoint, a game in which you hack and punch your way to victory.
 *   [DynaDungeons (⭐247)](https://github.com/akien-mga/dynadungeons) - Bomberman clone using the awesome open source Godot game engine.
 *   [Duckmarines (⭐122)](https://github.com/SimonLarsen/duckmarines) - ChuChu Rocket remake for PC.
-*   [Falling Time](https://github.com/cxong/FallingTime) - Arcade game inspired by Fall Down.
+*   [Falling Time (⭐28)](https://github.com/cxong/FallingTime) - Arcade game inspired by Fall Down.
 *   [Kroniax (⭐20)](https://github.com/AlexAUT/Kroniax) - Sidescrolling skill-based game.
 *   [Missile Command (⭐22)](https://github.com/chadpaulson/missile-command) - Clone in Lua with LÖVE.
 *   [Mystic Mine (⭐85)](https://github.com/dewitters/MysticMine) - Single and multiplayer action game with mining carts.
@@ -334,7 +336,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 *   [Unvanquished (⭐1.1k)](https://github.com/Unvanquished/Unvanquished) - Fast-paced, futuristic FPS with RTS elements.
 *   [Urban Terror (⭐78)](https://github.com/FrozenSand/UrbanTerror4) - Free multiplayer first person shooter that will run on any Quake III Arena compatible engine.
 *   [Warsow (⭐81)](https://github.com/Warsow/qfusion) - Fast-paced FPS in a futuristic cartoonish world.
-*   [Xonotic](https://github.com/xonotic/xonotic) - Addictive arena-style first person shooter with crisp movement and a wide array of weapons.
+*   [Xonotic (⭐560)](https://github.com/xonotic/xonotic) - Addictive arena-style first person shooter with crisp movement and a wide array of weapons.
 
 ### MMORPG
 
@@ -350,12 +352,13 @@ A selection of major game studios, publishers, etc. using GitHub:
 *   [Arx Fatalis (⭐1.1k)](https://github.com/arx/ArxLibertatis) - Cross-platform port of Arx Fatalis, a first-person role-playing game.
 *   [Cataclysm: Dark Days Ahead (⭐14k)](https://github.com/CleverRaven/Cataclysm-DDA) - Roguelike set in a post-apocalyptic world.
 *   [Cendric (⭐313)](https://github.com/tizian/Cendric2) - Platformer-RPG in a fantasy setting with puzzle elements.
+*   [DevilutionX (⭐10k)](https://github.com/diasurgical/DevilutionX) - Open-source port of Diablo and Hellfire for modern operating systems, fixing bugs and adding quality-of-life improvements.
 *   [Dungeon Crawl Stone Soup (⭐3.1k)](https://github.com/crawl/crawl) - Single-player roguelike dungeon exploration game with a larger focus on combat compared to other popular roguelikes.
 *   [Dungeon Monkey Eternal (⭐62)](https://github.com/jwvhewitt/dmeternal) - Party-based fantasy roguelike role-playing game.
 *   [Egoboo (⭐133)](https://github.com/egoboo/egoboo) - Cool 3D dungeon crawling game in the spirit of NetHack.
 *   [Flare RPG (⭐93)](https://github.com/clintbellanger/flare-game) - Fantasy action RPG game with its own engine.
 *   [Freeablo (⭐2.2k)](https://github.com/wheybags/freeablo) - Open-source implementation of the Diablo I engine.
-*   [NetHack](https://github.com/NetHack/NetHack) - Single-player roguelike dungeon exploration game and one of the most popular games in its genre.
+*   [NetHack (⭐4.1k)](https://github.com/NetHack/NetHack) - Single-player roguelike dungeon exploration game and one of the most popular games in its genre.
 *   [OpenMW (⭐6.8k)](https://github.com/OpenMW/openmw) - Reimplementation of the Morrowind game engine.
 *   [Shattered Pixel Dungeon (⭐7k)](https://github.com/00-Evan/shattered-pixel-dungeon) - Open source game based on the source code of Pixel Dungeon by Watabou.
 *   [The Legend of Zelda: Mystery of Solarus DX (⭐197)](https://github.com/solarus-games/zsdx) - Sequel to The Legend of Zelda: A Link to the Past released on the SNES.
@@ -374,13 +377,14 @@ A selection of major game studios, publishers, etc. using GitHub:
 *   [Gish (⭐360)](https://github.com/blinry/gish) - Award-winning physics platformer.
 *   [Journey to the Center of Hawkthorne (⭐1.2k)](https://github.com/hawkthorne/hawkthorne-journey) - This 2d platformer is based on Community's Digital Estate Planning episodebuilt using the LÖVE game engine.
 *   [Mario-Level-1 (⭐2.2k)](https://github.com/justinmeister/Mario-Level-1) - First level of Super Mario Bros made with Python and Pygame.
-*   [HFT Mario Party](https://github.com/amiruqdah/mario-party) - Remixed local multiplayer reimagining of the original Mario      Bros.
+*   [HFT Mario Party (⭐75)](https://github.com/amiruqdah/mario-party) - Remixed local multiplayer reimagining of the original Mario      Bros.
 *   [Sky Engine (⭐17)](https://github.com/ilenburg/game-engine) - Custom engine 2D platform game made with OpenGL.
 *   [The Legend of Edgar (⭐145)](https://github.com/riksweeney/edgar) - 2D platform game with a persistent world.
 *   [The Secret Chronicles of Dr. M. (⭐225)](https://github.com/Secretchronicles/TSC) - 2D platform game in classic style.
 *   [ReTux (⭐41)](https://github.com/retux-game/retux/) - Platformer game inspired by SuperTux.
 *   [Super Bombinhas (⭐312)](https://github.com/victords/super-bombinhas) - Retro platformer game.
 *   [SuperTux (⭐3.3k)](https://github.com/SuperTux/supertux) - Classic 2D jump'n'run sidescroller with Tux.
+*   [xrick (⭐40)](https://github.com/zpqrtbnk/xrick) - Rick Dangerous 1 + 2.
 
 ### Puzzle/card/board
 
@@ -390,6 +394,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 *   [Dominion (⭐71)](https://github.com/paulbatum/Dominion) - C# implementation of Dominion, a board/card game.
 *   [EbbeFlut (⭐5)](https://github.com/karussell/ebbeflut) - Really nice board game implemented in a bad way a VERY long time ago.
 *   [IRMINGARD (⭐7)](https://github.com/gamebytes/irmingard-backbone) - Patience card game written in Ruby.
+*   [Lix (⭐168)](https://github.com/SimonN/LixD) - Lemmings-like game with puzzles, editor, multiplayer.
 *   [Minilens (⭐142)](https://github.com/KOBUGE-Games/minilens) - Cute puzzle platformer starring a cleaning robot on post-apocalyptic Earth.
 *   [Nudoku (⭐376)](https://github.com/jubalh/nudoku) - Ncurses based CLI sudoku game.
 *   [PuzzleDash (⭐11)](https://github.com/wozniakty/PuzzleDash) - Match-3 puzzle game.
@@ -403,6 +408,8 @@ A selection of major game studios, publishers, etc. using GitHub:
 *   [SuperTuxKart (⭐5.6k)](https://github.com/supertuxkart/stk-code) - Free 3D kart racing game featuring open source mascots.
 *   [Spirited Drive (⭐86)](https://github.com/BytesNRust/spirited-drive) - Reimplementation of The Need for Speed SE (1996), played with the data of your own CD, as shipped or with weather and night racing.
 *   [DRIG (⭐63)](https://github.com/PipeKnight/drig-race-driver) - Rust reimplementation of Race Driver: GRID (2008) with circuit racing and drift events. Requires the original PC game files.
+*   [wipEout (⭐3k)](https://github.com/phoboslab/wipeout-rewrite) - Re-implementation of the 1995 PSX game wipEout.
+*   [Wipeout2097 (⭐88)](https://github.com/Yash-Singh1/wipeout-xl-rewrite) - Multiplatform modern rewrite of Wipeout XL / 2097.
 
 ### Programming
 
@@ -412,14 +419,14 @@ A selection of major game studios, publishers, etc. using GitHub:
 
 *   [Blackvoxel (⭐111)](https://github.com/Blackvoxel/Blackvoxel) - Sandbox game based on a molecular voxel interaction engine.
 *   [Blocks Beyond the Stars (⭐49)](https://github.com/marceld23/BlocksBeyondTheStars) - Block-based 3D space crafting sandbox with procedurally generated planets, block-by-block ship & base building and self-hostable multiplayer (Unity client, .NET server).
-*   [Craft](https://github.com/fogleman/Craft) - Simple Minecraft clone written in C using modern OpenGL.
+*   [Craft (⭐11k)](https://github.com/fogleman/Craft) - Simple Minecraft clone written in C using modern OpenGL.
 *   [Endless Sky (⭐7.8k)](https://github.com/endless-sky/endless-sky) - Space trading and combat game similar to the classic Escape Velocity series.
 *   [Freeminer (⭐478)](https://github.com/freeminer/freeminer) - Sandbox game inspired by Minecraft.
 *   [Minecraft (⭐5.5k)](https://github.com/fogleman/Minecraft) - Simple Minecraft-inspired demo written in [Python](https://www.python.org/) and [Pyglet](http://www.pyglet.org/).
-*   [Manic Digger](https://github.com/manicdigger/manicdigger) - Multiplayer block-building voxel game, Minecraft clone.
+*   [Manic Digger (⭐404)](https://github.com/manicdigger/manicdigger) - Multiplayer block-building voxel game, Minecraft clone.
 *   [Luanti (⭐14k)](https://github.com/luanti-org/luanti) - Open-source voxel game engine and platform. Formerly called Minetest.
 *   [Pycraft (⭐207)](https://github.com/itsapi/pycraft) - Minecraft-inspired game for the terminal.
-*   [Rigs of Rods](https://github.com/RigsOfRods/rigs-of-rods) - Soft-Body physics simulator for vehicles and more.
+*   [Rigs of Rods (⭐1.3k)](https://github.com/RigsOfRods/rigs-of-rods) - Soft-Body physics simulator for vehicles and more.
 *   [Space Engineers (⭐3k)](https://github.com/KeenSoftwareHouse/SpaceEngineers) - Voxel-based sandbox game set in an asteroid field in space.
 *   [Starbound (⭐145)](https://github.com/rwf93/Starbound) - 2D sandbox adventure game where players explore a vast procedurally generated universe.
 *   [Terasology (⭐3.9k)](https://github.com/MovingBlocks/Terasology) - Voxel world game engine inspired by Minecraft and others with fancy graphic effects and a heavy focus on extensibility.
@@ -435,7 +442,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 
 ### Strategy
 
-*   [0 A.D.](https://github.com/0ad/0ad) - 3D RTS similar to Age of Empires II.
+*   [0 A.D. (⭐2.8k)](https://github.com/0ad/0ad) - 3D RTS similar to Age of Empires II.
 *   [Beyond all Reason (BAR) (⭐4.4k)](https://github.com/beyond-all-reason/Beyond-All-Reason) - RTS born from mods of the Total Annihilation on the SpringRTS game engine.
 *   [Caesaria (⭐300)](https://github.com/dalerank/caesaria-game) - Remake of the popular citybuilder and economic sim Caesar III.
 *   [Colobot (⭐1.3k)](https://github.com/colobot/colobot) - Real-time strategy game with programmable bots.
@@ -478,6 +485,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 *   [Voxeliq (⭐170)](https://github.com/bonesoul/voxeliq) - Block-based game engine implementation developed with C#.
 *   [Wargus (⭐459)](https://github.com/Wargus/wargus) - Warcraft2 Mod that allows you to play Warcraft2 with the Stratagus engine.
 *   [Warzone 2100 (⭐4.1k)](https://github.com/Warzone2100/warzone2100) - Postnuclear realtime strategy.
+*   [Widelands (⭐3.2k)](https://github.com/widelands/widelands) - Free, open source real-time strategy game with singleplayer campaigns and a multiplayer mode, inspired by Settlers II.
 *   [Wyrmsun (⭐339)](https://github.com/andrettin/wyrmsun) - Strategy game based on history, mythology and fiction.
 *   [Zero-K (⭐893)](https://github.com/ZeroK-RTS/Zero-K) - Open source RTS game with physical projectiles and smart units.
 *   [Stone Kingdoms](https://gitlab.com/stone-kingdoms/stone-kingdoms) - Real-time strategy based on the original Stronghold series.
@@ -518,6 +526,7 @@ A selection of major game studios, publishers, etc. using GitHub:
 ## Chat bots
 
 *   [c4bot (⭐26)](https://github.com/kenrick95/c4bot) - Chat bot that plays Connect Four with you, works in web chat, Facebook Messenger, Skype, and Telegram.
+*   [Crownicles (⭐265)](https://github.com/Crownicles/Crownicles) - Medieval text RPG played on Discord, and soon on mobile, where your character travels on their own and you choose how to react to what happens on the road.
 
 ## Just The Source
 

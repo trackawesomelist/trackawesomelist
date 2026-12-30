@@ -6,6 +6,12 @@ A curated list of awesome MySQL software, libraries, tools and resources
 
 [ [Daily](/content/shlomi-noach/awesome-mysql/README.md) / Weekly / [Overview](/content/shlomi-noach/awesome-mysql/readme/README.md) ]
 
+## [Jan 04 - Jan 10, 2027](/content/2026/53/README.md)
+
+### Development
+
+*   [Atlas (⭐8.9k)](https://github.com/ariga/atlas) - Schema-as-code tool for MySQL and MariaDB, with declarative and versioned migrations
+
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
 ### Deployment
@@ -16,19 +22,19 @@ A curated list of awesome MySQL software, libraries, tools and resources
 
 ### Incubating
 
-*   [InnoDump (⭐27)](https://github.com/PrzemekMalkowski/innodump) - Offline dump utility for InnoDB, MyISAM and MyRocks.
+*   [InnoDump (⭐31)](https://github.com/PrzemekMalkowski/innodump) - Offline dump utility for InnoDB, MyISAM and MyRocks.
 
 ## [Nov 30 - Dec 06, 2026](/content/2026/48/README.md)
 
 ### Binlog-Replication
 
-*   [OLake (⭐2.6k)](https://github.com/datazip-inc/olake-go) - Binlog-based CDC and full-load replication from MySQL to Apache Iceberg or Parquet, without Kafka or Spark
+*   [OLake (⭐3k)](https://github.com/datazip-inc/olake-go) - Binlog-based CDC and full-load replication from MySQL to Apache Iceberg or Parquet, without Kafka or Spark
 
 ## [Oct 26 - Nov 01, 2026](/content/2026/43/README.md)
 
 ### Binlog-Replication
 
-*   [dbtrail (⭐81)](https://github.com/dbtrail/dbtrail) - Analytical replica of MySQL: keeps tables as Parquet files fed from the binlog, queried with DuckDB
+*   [dbtrail (⭐83)](https://github.com/dbtrail/dbtrail) - Analytical replica of MySQL: keeps tables as Parquet files fed from the binlog, queried with DuckDB
 
 ## [Oct 12 - Oct 18, 2026](/content/2026/41/README.md)
 
@@ -44,13 +50,13 @@ A curated list of awesome MySQL software, libraries, tools and resources
 
 ### HA
 
-*   [Orchestrator (⭐65)](https://github.com/ProxySQL/orchestrator) - MySQL replication topology management and High Availability solution.
+*   [Orchestrator (⭐69)](https://github.com/ProxySQL/orchestrator) - MySQL replication topology management and High Availability solution.
 
 ## [Aug 24 - Aug 30, 2026](/content/2026/34/README.md)
 
 ### GUI
 
-*   [StackRender (⭐561)](https://github.com/stackrender/stackrender) - Free and open-source database schema design and SQL migration generator for MySQL.
+*   [StackRender (⭐565)](https://github.com/stackrender/stackrender) - Free and open-source database schema design and SQL migration generator for MySQL.
 *   [LibreDB Studio (⭐1.4k)](https://github.com/libredb/libredb-studio) - Browser-based SQL IDE for MySQL and nine other engines, deployed as a container or Helm chart next to the database.
 
 ### Toolkits
@@ -67,7 +73,7 @@ A curated list of awesome MySQL software, libraries, tools and resources
 
 ### GUI
 
-*   [TablePro (⭐6.6k)](https://github.com/TableProApp/TablePro) - Native macOS client for MySQL and many other databases with inline editing, SSH tunneling, and AI assistant. Free and open-source.
+*   [TablePro (⭐6.7k)](https://github.com/TableProApp/TablePro) - Native macOS client for MySQL and many other databases with inline editing, SSH tunneling, and AI assistant. Free and open-source.
 
 ## [Apr 20 - Apr 26, 2026](/content/2026/16/README.md)
 
@@ -77,7 +83,7 @@ A curated list of awesome MySQL software, libraries, tools and resources
 
 ### GUI
 
-*   [squix (⭐276)](https://github.com/eduardofuncao/squix) - SQL command-line client with query management and interactive results.
+*   [squix (⭐294)](https://github.com/eduardofuncao/squix) - SQL command-line client with query management and interactive results.
 
 ## [Mar 02 - Mar 08, 2026](/content/2026/9/README.md)
 
@@ -101,21 +107,21 @@ A curated list of awesome MySQL software, libraries, tools and resources
 
 ### Security
 
-*   [myanon (⭐139)](https://github.com/ppomes/myanon) - Streaming anonymizer for MySQL dump files, reading mysqldump output from stdin and writing anonymized data to stdout. Supports deterministic hashing, fixed values, JSON field anonymization, and Python extensions.
+*   [myanon (⭐143)](https://github.com/ppomes/myanon) - Streaming anonymizer for MySQL dump files, reading mysqldump output from stdin and writing anonymized data to stdout. Supports deterministic hashing, fixed values, JSON field anonymization, and Python extensions.
 
 ### Toolkits
 
-*   [sql-splitter (⭐19)](https://github.com/HelgeSverre/sql-splitter) - High-performance CLI for splitting, merging, converting, validating, and sampling mysqldump files.
+*   [sql-splitter (⭐22)](https://github.com/HelgeSverre/sql-splitter) - High-performance CLI for splitting, merging, converting, validating, and sampling mysqldump files.
 
 ### Incubating
 
-*   [VillageSQL (⭐201)](https://github.com/villagesql/villagesql-server) - A drop-in replacement for MySQL with extensions for the agentic AI era.
+*   [VillageSQL (⭐205)](https://github.com/villagesql/villagesql-server) - A drop-in replacement for MySQL with extensions for the agentic AI era.
 
 ## [Feb 09 - Feb 15, 2026](/content/2026/6/README.md)
 
 ### Benchmarking
 
-*   [HammerDB (⭐804)](https://github.com/TPC-Council/HammerDB) - An open-source database benchmark for MySQL/MariaDB and other open source and commercial databases.
+*   [HammerDB (⭐806)](https://github.com/TPC-Council/HammerDB) - An open-source database benchmark for MySQL/MariaDB and other open source and commercial databases.
 
 ### Server
 
@@ -125,13 +131,13 @@ A curated list of awesome MySQL software, libraries, tools and resources
 
 ### Backup
 
-*   [Databasus (⭐9.4k)](https://github.com/databasus/databasus) - tool for scheduled MySQL backups via web UI with external storages (local, S3, FTP, Google Drive, etc.), notifications (webhook, Discord, Slack, etc.) and team management.
+*   [Databasus (⭐9.6k)](https://github.com/databasus/databasus) - tool for scheduled MySQL backups via web UI with external storages (local, S3, FTP, Google Drive, etc.), notifications (webhook, Discord, Slack, etc.) and team management.
 
 ## [Dec 15 - Dec 21, 2025](/content/2025/50/README.md)
 
 ### MCP
 
-*   [MySQL MCP Server (⭐47)](https://github.com/askdba/mysql-mcp-server) - Advanced MCP server exposing MySQL via the Model Context Protocol
+*   [MySQL MCP Server (⭐48)](https://github.com/askdba/mysql-mcp-server) - Advanced MCP server exposing MySQL via the Model Context Protocol
 *   [TiDB MCP Server](https://pingcap.github.io/ai/integrations/tidb-mcp-server/) - MCP Server for TiDB.
 
 ### Toolkits
@@ -142,7 +148,7 @@ A curated list of awesome MySQL software, libraries, tools and resources
 
 ### MCP
 
-*   [MCP MariaDB Server (⭐217)](https://github.com/MariaDB/mcp) - the official MariaDB MCP server.
+*   [MCP MariaDB Server (⭐218)](https://github.com/MariaDB/mcp) - the official MariaDB MCP server.
 
 ## [Mar 24 - Mar 30, 2025](/content/2025/12/README.md)
 
@@ -154,7 +160,7 @@ A curated list of awesome MySQL software, libraries, tools and resources
 
 ### Connectors
 
-*   [wtx (⭐409)](https://github.com/c410-f3r/wtx) - Client for MySQL/MariaDB/Percona written in Rust
+*   [wtx (⭐410)](https://github.com/c410-f3r/wtx) - Client for MySQL/MariaDB/Percona written in Rust
 
 ## [Dec 09 - Dec 15, 2024](/content/2024/50/README.md)
 
@@ -172,11 +178,11 @@ A curated list of awesome MySQL software, libraries, tools and resources
 
 ### Connectors
 
-*   [MyZql (⭐83)](https://github.com/speed2exe/myzql) - MySQL and MariaDB driver in native Zig.
+*   [MyZql (⭐84)](https://github.com/speed2exe/myzql) - MySQL and MariaDB driver in native Zig.
 
 ### Deployment
 
-*   [MariaDB4j (⭐900)](https://github.com/MariaDB4j/MariaDB4j) - A Java launcher to run MariaDB without installation or external dependencies.
+*   [MariaDB4j (⭐904)](https://github.com/MariaDB4j/MariaDB4j) - A Java launcher to run MariaDB without installation or external dependencies.
 
 ## [Jun 03 - Jun 09, 2024](/content/2024/23/README.md)
 
@@ -188,13 +194,13 @@ A curated list of awesome MySQL software, libraries, tools and resources
 
 *   [DBD::MariaDB (⭐41)](https://github.com/perl5-dbi/DBD-MariaDB) - MariaDB and MySQL driver for the Perl5 Database Interface.
 *   [DBD::mysql (⭐68)](https://github.com/perl5-dbi/DBD-mysql) - MySQL driver for the Perl5 Database Interface.
-*   [MariaDB Connector/J (⭐367)](https://github.com/mariadb-corporation/mariadb-connector-j) - LGPL-licensed MariaDB Client Library for Java Applications.
+*   [MariaDB Connector/J (⭐368)](https://github.com/mariadb-corporation/mariadb-connector-j) - LGPL-licensed MariaDB Client Library for Java Applications.
 *   [MySQL C API](https://dev.mysql.com/downloads/c-api/) - Official C driver for MySQL.
 *   [MySQL Connector/C++ (⭐710)](https://github.com/mysql/mysql-connector-cpp) - Official C/C++ driver for MySQL.
 *   [MySQL Connector/J (⭐1k)](https://github.com/mysql/mysql-connector-j) - a standardized database driver for the Java platforms and development.
 *   [MySQL Connector/NET (⭐335)](https://github.com/mysql/mysql-connector-net) - a standardized database driver for .Net platforms and development.
 *   [MySQL Connector/Node.js (⭐160)](https://github.com/mysql/mysql-connector-nodejs) - Official Node.js driver for MySQL.
-*   [MySQL Connector/Python (⭐946)](https://github.com/mysql/mysql-connector-python) - a standardized database driver for Python platforms and development.
+*   [MySQL Connector/Python (⭐947)](https://github.com/mysql/mysql-connector-python) - a standardized database driver for Python platforms and development.
 *   [PHP mysqlnd](https://www.php.net/manual/en/book.mysqlnd.php) - MySQL native driver for PHP.
 
 ### Development
@@ -217,8 +223,8 @@ A curated list of awesome MySQL software, libraries, tools and resources
 
 ### HA
 
-*   [Galera Cluster (⭐498)](https://github.com/codership/galera) - a true Multimaster Cluster based on synchronous replication.
-*   [mha4mysql-node (⭐409)](https://github.com/yoshinorim/mha4mysql-node) and [mha4mysql-manager (⭐1.5k)](https://github.com/yoshinorim/mha4mysql-manager) (both unmaintained) - Master High Availability Manager and tools for MySQL.
+*   [Galera Cluster (⭐499)](https://github.com/codership/galera) - a true Multimaster Cluster based on synchronous replication.
+*   [mha4mysql-node (⭐407)](https://github.com/yoshinorim/mha4mysql-node) and [mha4mysql-manager (⭐1.5k)](https://github.com/yoshinorim/mha4mysql-manager) (both unmaintained) - Master High Availability Manager and tools for MySQL.
 
 ### Server
 
@@ -253,7 +259,7 @@ A curated list of awesome MySQL software, libraries, tools and resources
 
 ### Binlog-Replication
 
-*   [DM (⭐465)](https://github.com/pingcap/tiflow) - A High-Availability data migration platform which supports migrating data from MySQL/MariaDB to TiDB and merging shard tables
+*   [DM (⭐467)](https://github.com/pingcap/tiflow) - A High-Availability data migration platform which supports migrating data from MySQL/MariaDB to TiDB and merging shard tables
 
 ### Connectors
 
@@ -307,7 +313,7 @@ A curated list of awesome MySQL software, libraries, tools and resources
 
 ### Benchmarking
 
-*   [go-tpc (⭐215)](https://github.com/pingcap/go-tpc) - A golang port of [TPCC](http://www.tpc.org/tpcc/) and [TPCH](http://www.tpc.org/tpch/) benchmark for MySQL.
+*   [go-tpc (⭐216)](https://github.com/pingcap/go-tpc) - A golang port of [TPCC](http://www.tpc.org/tpcc/) and [TPCH](http://www.tpc.org/tpch/) benchmark for MySQL.
 
 ## [Jun 03 - Jun 09, 2019](/content/2019/22/README.md)
 
@@ -366,12 +372,12 @@ A curated list of awesome MySQL software, libraries, tools and resources
 ### GUI
 
 *   [mycli (⭐12k)](https://github.com/dbcli/mycli) - A Terminal Client for MySQL with AutoCompletion and Syntax Highlighting.
-*   [Ocelot GUI (⭐64)](https://github.com/ocelot-inc/ocelotgui) - GUI client for MySQL or MariaDB, including debugger.
+*   [Ocelot GUI (⭐63)](https://github.com/ocelot-inc/ocelotgui) - GUI client for MySQL or MariaDB, including debugger.
 *   [pspg (⭐2.7k)](https://github.com/okbob/pspg) - provides a pager with enhanced visualization and navigation for tabular data. Originally implemented for PostgreSQL, but also supports MySQL.
 
 ### HA
 
-*   [replication-manager (⭐746)](https://github.com/signal18/replication-manager) - a high availability solution to manage MariaDB 10.x and MySQL & Percona Server 5.7 GTID replication topologies.
+*   [replication-manager (⭐747)](https://github.com/signal18/replication-manager) - a high availability solution to manage MariaDB 10.x and MySQL & Percona Server 5.7 GTID replication topologies.
 
 ### Proxy
 
@@ -388,7 +394,7 @@ A curated list of awesome MySQL software, libraries, tools and resources
 
 ### Server
 
-*   [MariaDB (⭐8.8k)](https://github.com/MariaDB/server) - Community developed fork of MySQL server.
+*   [MariaDB (⭐8.9k)](https://github.com/MariaDB/server) - Community developed fork of MySQL server.
 *   [MySQL Server & MySQL Cluster (⭐13k)](https://github.com/mysql/mysql-server) - Official Oracle's MySQL server & MySQL Cluster distribution.
 *   [TiDB (⭐41k)](https://github.com/pingcap/tidb) - A distributed HTAP database compatible with the MySQL protocol.
 

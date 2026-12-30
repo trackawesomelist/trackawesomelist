@@ -1177,7 +1177,7 @@ PLEASE DO NOT UPDATE THIS FILE, UPDATE CONTENTS.JSON INSTEAD. THANK YOU :-)
 *   [Eel (⭐108)](https://github.com/Comcast/eel) - A simple proxy service to forward JSON events and transform or filter them along the way.
 *   [EZ FFmpeg (⭐375)](https://github.com/yeautyye/ez-ffmpeg) - Safe, ergonomic Rust interface for FFmpeg that mirrors FFmpeg's own parameter structure.
 *   [ffbuilder (⭐15)](https://github.com/peterchave/ffbuilder) - Interactive FFmpeg command builder that emits runnable shell/batch scripts.
-*   [FFmpeg Sidecar (⭐549)](https://github.com/nathanbabcock/ffmpeg-sidecar) - Rust crate wrapping the standalone FFmpeg binary with an Iterator interface, parsing stderr for progress/frame/bitrate events.
+*   [FFmpeg Sidecar (⭐551)](https://github.com/nathanbabcock/ffmpeg-sidecar) - Rust crate wrapping the standalone FFmpeg binary with an Iterator interface, parsing stderr for progress/frame/bitrate events.
 *   [ffmpeg-cli-wrapper (Kotlin) (⭐1)](https://github.com/eygraber/ffmpeg-cli-wrapper) - Actively maintained Kotlin rewrite/successor of bramp's Java FFmpeg CLI wrapper.
 *   [ffmpeg-commander (⭐1.1k)](https://github.com/alfg/ffmpeg-commander) - Web GUI that generates FFmpeg command lines (HandBrake-inspired), with an optional ffmpegd websocket runner.
 *   [ffmpeg-kt (⭐67)](https://github.com/zt64/ffmpeg-kt) - Kotlin Multiplatform wrapper for FFmpeg.
@@ -2062,7 +2062,7 @@ PLEASE DO NOT UPDATE THIS FILE, UPDATE CONTENTS.JSON INSTEAD. THANK YOU :-)
 *   [Policy-Based S3-to-Tape Archiving with Ceph and PoINT Archival Gateway](https://www.point.de/en/products/point-archival-gateway/tiering-to-tape-for-on-prem-object-storage) - Walkthrough of using S3 lifecycle transitions to move objects from Ceph to LTO tape with read-through restore, illustrated with a broadcaster footage archive use case.
 *   [Quantum StorNext 7 Tiering Features Explained](https://elements.tv/blog/quantum-stornext-7-exploring-the-new-tiering-feature) - Technical walkthrough of StorNext File System Pooling versus Storage Manager tiering for media workflows, including the sntier CLI, from a post-production storage integrator.
 *   [Rclone (⭐62k)](https://github.com/rclone/rclone) - rsync for cloud storage - Google Drive, Amazon Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Cloudfiles, Google Cloud Storage, Yandex Files.
-*   [RustFS (⭐37k)](https://github.com/rustfs/rustfs) - Rust S3-compatible object storage claiming 2.3x MinIO performance on small-payload workloads, drop-in migration from MinIO/Ceph, good fit for video segment storage.
+*   [RustFS (⭐38k)](https://github.com/rustfs/rustfs) - Rust S3-compatible object storage claiming 2.3x MinIO performance on small-payload workloads, drop-in migration from MinIO/Ceph, good fit for video segment storage.
 *   [SeaweedFS (⭐37k)](https://github.com/seaweedfs/seaweedfs) - Distributed object storage (S3 API), O(1) disk access, chunked large-file handling ideal for video segments, erasure coding.
 *   [Streaming Media from Backblaze B2](https://www.backblaze.com/blog/roll-camera-streaming-media-from-backblaze-b2) - Practical guide to serving video from B2 object storage, including the byte-range gotcha where the Native API breaks Safari while the S3-compatible endpoint always returns 206.
 *   [Swift (⭐2.8k)](https://github.com/openstack/swift) - OpenStack object storage system commonly used for storing and serving large video files at scale.
@@ -2866,6 +2866,7 @@ PLEASE DO NOT UPDATE THIS FILE, UPDATE CONTENTS.JSON INSTEAD. THANK YOU :-)
 *   [SMPL RAWcooked Workflow (srw) (⭐0)](https://github.com/Stanford-Media-Preservation-Lab/srw) - Stanford Media Preservation Lab batch workflow that transcodes DPX sequences to FFV1 in MKV with verification and logging.
 *   [Snacks (⭐204)](https://github.com/derekshreds/Snacks) - Automated transcoding workflow for video and music libraries, supporting unattended media-library conversion.
 *   [SubPlz (⭐276)](https://github.com/kanjieater/SubPlz) - Subtitle workflow automation tool for generating, synchronizing, and managing subtitle files across a media collection.
+*   [TabRetake (⭐154)](https://github.com/gnawbit/tabretake) - Record a web app walkthrough as editable JSON and replay it after UI changes to regenerate GIFs and landscape or portrait videos locally.
 *   [Tdarr — Distributed Transcode Automation (⭐4.5k)](https://github.com/HaveAGitGat/Tdarr) - Server/node architecture for distributed library transcoding over FFmpeg and HandBrake with folder watching, health checks, plugin pipelines and CPU/GPU worker classes.
 *   [Tidal (⭐22)](https://github.com/rustyguts/tidal) - Multi-node video transcoding engine intended to distribute processing jobs across machines, providing queue-based scale-out for batch video workflows.
 *   [Transcodarr (⭐33)](https://github.com/reedylab/transcodarr) - Watch-folder FFmpeg transcode orchestrator for the \*arr/Jellyfin stack, with web UI, task queue, and automatic library refresh post-process.
@@ -3067,7 +3068,7 @@ PLEASE DO NOT UPDATE THIS FILE, UPDATE CONTENTS.JSON INSTEAD. THANK YOU :-)
 *   [scte35-go (Comcast) (⭐47)](https://github.com/Comcast/scte35-go) - Go library for encoding and decoding SCTE-35 ad markers, spec-complete to ANSI/SCTE 35 2022b.
 *   [sprite-vtt-generator — seekbar sprite + WebVTT (⭐15)](https://github.com/binoy638/sprite-vtt-generator) - Node.js tool generating thumbnail sprite sheets and WebVTT files with automatic interval selection for HLS/DASH seekbar previews.
 *   [SRT Metadata Extractor (⭐2)](https://github.com/Eyevinn/srt-metadata-extractor) - Tool that automatically extracts metadata from subtitle files. It requires nltk and pysrt, plus a Stanford NER classifier in an NER folder, and runs as python metadata\_extractor.py example.srt.
-*   [Symphonia — pure Rust media demuxing and audio decoding (⭐3.5k)](https://github.com/pdeljanov/Symphonia) - Pure-Rust multimedia library with ISO-BMFF, MKV, OGG and RIFF demuxers, tag reading and a pluggable FormatReader/Decoder trait system.
+*   [Symphonia — pure Rust media demuxing and audio decoding (⭐3.6k)](https://github.com/pdeljanov/Symphonia) - Pure-Rust multimedia library with ISO-BMFF, MKV, OGG and RIFF demuxers, tag reading and a pluggable FormatReader/Decoder trait system.
 *   [Telemeta](https://parisson.github.io/Telemeta) - Collaborative media asset management platform for musicology archives, transcoding/annotating video and audio with rich metadata.
 *   [TMK+PDQF — Meta Video Fingerprinting Algorithms (⭐1.4k)](https://github.com/meta/ThreatExchange/tree/main/tmk) - Meta's video hashing implementation producing fixed-length 256 KB TMK hashes with two-phase cosine matching, plus vPDQ for clip and subsequence matching.
 *   [Tube Archivist](https://www.tubearchivist.com) - A self-hosted YouTube archival and library management application. It lets you subscribe to channels, automatically download videos, and index them with search and tags for offline access.
@@ -4673,7 +4674,7 @@ PLEASE DO NOT UPDATE THIS FILE, UPDATE CONTENTS.JSON INSTEAD. THANK YOU :-)
 *   [SMPTE ST 2084:2014 - High Dynamic Range Electro-Optical Transfer Function](https://pub.smpte.org/doc/st2084) - The Society of Motion Picture and Television Engineers (SMPTE) standard ST 2084:2014 defines the Electro-Optical Transfer Function (EOTF) for High Dynamic Range (HDR) content. This standard is crucial for ensuring consistent HDR video reproduction across different display devices.
 *   [SMPTE ST 2110 — Professional Media over Managed IP Networks](https://www.smpte.org/standards/st2110) - Official SMPTE standard page for ST 2110, the professional media-over-IP suite (2025 Emmy-winning standard with EBU and VSF).
 *   [SMPTE Standards Quarterly Report, March 2025](https://www.smpte.org/hubfs/SMPTE%20Standards%20Quarterly%20Report%20March%202025.pdf?hsLang=en) - Official SMPTE quarterly report detailing status of in-progress standards including ST 2125/2126.
-*   [W3C web-platform-tests (⭐6.3k)](https://github.com/web-platform-tests/wpt) - Cross-browser test suite with tests for web media APIs and related W3C specifications, useful for validating browser video playback behavior.
+*   [W3C web-platform-tests (⭐6.4k)](https://github.com/web-platform-tests/wpt) - Cross-browser test suite with tests for web media APIs and related W3C specifications, useful for validating browser video playback behavior.
 *   [WebRTC Encoded Transform (Insertable Streams)](https://www.w3.org/TR/webrtc-encoded-transform) - W3C specification for accessing and transforming encoded audio and video frames on RTCPeerConnection, the basis of WebRTC insertable streams and frame-level E2EE.
 
 ### Vendors & HDR
