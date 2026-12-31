@@ -6,6 +6,16 @@
 
 [ Daily / [Weekly](/content/jivoi/awesome-osint/week/README.md) / [Overview](/content/jivoi/awesome-osint/readme/README.md) ]
 
+## [Dec 31, 2026](/content/2026/12/31/README.md)
+
+### Geospatial Research and Mapping Tools / GitHub
+
+*   [Astrid Deck (⭐10)](https://github.com/ankurCES/astrid-os) - See in 3D how the survey unfolded instead of reading rows in a spreadsheet - WiGLE CSV files.
+
+### Agentic and LLM OSINT Tools / GitHub
+
+*   [Actual Armor](https://actualarmor.com/solutions/) - AI agents that check domains, look-alike domains, companies, claims and posts against public sources and link the source of every finding. Web UI and MCP server. Account required: welcome credit, then pay per run.
+
 ## [Dec 30, 2026](/content/2026/12/30/README.md)
 
 ### Geospatial Research and Mapping Tools / GitHub
@@ -92,10 +102,6 @@
 ### Fact Checking / GitHub
 
 *   [SlopTotal](https://sloptotal.com) - Checks whether text, a web page or a document was likely written by AI, showing the score from each of 23 open-source detectors. Self-hostable.
-
-### Agentic and LLM OSINT Tools / GitHub
-
-*   List your Agentic and LLM OSINT tools here
 
 ### Other Tools / GitHub
 

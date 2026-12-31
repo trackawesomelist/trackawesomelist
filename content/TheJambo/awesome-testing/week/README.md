@@ -25,6 +25,10 @@ A curated list of testing resources
 *   [Manina AI](https://manina.ai/llm) - Phone-use model, API, and CLI that let an AI agent or a test run operate a real iPhone or Android phone.
 *   [WrightTest](https://wrighttest.com/) - Self-hosted workspace, deployed with Docker Compose, for recording, running and scheduling Playwright browser checks alongside HTTP/API and SQL checks in shared suites.
 
+### Software / Test Execution Infrastructure
+
+*   [BloodVessel (⭐1)](https://github.com/z99wE/BloodVessel) - Native container engine written in Blood: verifies OCI image artifacts by SHA-256 digest + size, content-addressed store, verified rootfs assembly. 0.8 MB static binary, no daemon (MIT).
+
 ### Software / Test Data Management
 
 *   [Email Validation test addresses](https://email-validation.org/docs/test-addresses/) - Fixed synthetic email addresses and expected status, reason and action for signup and integration tests, with zero-credit sandbox requests and no mail-server contact; requires a valid API key.
@@ -87,7 +91,7 @@ A curated list of testing resources
 
 ### Software / Security Testing
 
-*   [PermissionProof (⭐2)](https://github.com/uniqueopensource/permissionproof) - Compares authorization rules with test evidence from the UI, API, and database.
+*   [PermissionProof (⭐1)](https://github.com/uniqueopensource/permissionproof) - Compares authorization rules with test evidence from the UI, API, and database.
 *   [BotRange (⭐3)](https://github.com/WebDecoy/botrange) - Open-source CLI that requests your pages as five automated visitors, from curl to automated Chrome, and reports which ones your bot defenses allowed or blocked, with an exit code for CI.
 
 ### Software / AI & LLM Testing
@@ -291,7 +295,7 @@ A curated list of testing resources
 ### Software / AI & LLM Testing
 
 *   [judge-check (⭐0)](https://github.com/dylanpulver/judge-check) - Checks whether an LLM judge can tell good output from bad by mixing planted decoys and known-good answers into its real inputs, then reporting how often the decoys pass. Zero dependencies, with an offline demo.
-*   [agentest (⭐85)](https://github.com/srpadmanabhuni/agentest) - Open-source CLI that runs 130 deterministic checks on recorded OpenTelemetry GenAI traces, A2A agent cards and MCP tool lists, offline and without an LLM judge, and exports JUnit or SARIF for CI.
+*   [agentest (⭐138)](https://github.com/srpadmanabhuni/agentest) - Open-source CLI that runs 130 deterministic checks on recorded OpenTelemetry GenAI traces, A2A agent cards and MCP tool lists, offline and without an LLM judge, and exports JUnit or SARIF for CI.
 
 ### Software / Service Virtualization
 
@@ -545,7 +549,7 @@ A curated list of testing resources
 ### Software / AI & LLM Testing
 
 *   [QASkills.sh](https://qaskills.sh) - Open registry of 400+ QA and testing skills (Playwright, API, LLM evaluation, accessibility, performance) that AI coding agents install and follow via the qaskills CLI. Works with Claude Code, Cursor, and 30+ other agents.
-*   [nika (⭐103)](https://github.com/supernovae-st/nika) - Workflow engine for AI with testing built in: `nika test` pins a workflow's offline behavior as a golden snapshot (deterministic mock provider, zero keys) and replays it in CI; every run also leaves a hash-chained trace for post-hoc verification.
+*   [nika (⭐106)](https://github.com/supernovae-st/nika) - Workflow engine for AI with testing built in: `nika test` pins a workflow's offline behavior as a golden snapshot (deterministic mock provider, zero keys) and replays it in CI; every run also leaves a hash-chained trace for post-hoc verification.
 
 ### Software / Test Data Management
 
@@ -590,7 +594,7 @@ A curated list of testing resources
 
 ### Software / Test Automation Frameworks
 
-*   [Jumpstarter (⭐239)](https://github.com/jumpstarter-dev/jumpstarter) - Open source hardware-in-the-loop testing framework for automated testing on real and virtual hardware with CI/CD integration.
+*   [Jumpstarter (⭐241)](https://github.com/jumpstarter-dev/jumpstarter) - Open source hardware-in-the-loop testing framework for automated testing on real and virtual hardware with CI/CD integration.
 
 ## [May 18 - May 24, 2026](/content/2026/20/README.md)
 

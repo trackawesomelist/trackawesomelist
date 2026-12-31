@@ -6,6 +6,22 @@ A curated list of awesome Common Lisp frameworks, libraries and other shiny stuf
 
 [ Daily / [Weekly](/content/CodyReichert/awesome-cl/week/README.md) / [Overview](/content/CodyReichert/awesome-cl/readme/README.md) ]
 
+## [Dec 31, 2026](/content/2026/12/31/README.md)
+
+### Interfaces to other package managers
+
+*   [Common Lisp with Pixi](https://prefix.dev/blog/common-lisp-with-pixi) - simplifying Common Lisp packaging on prefix.dev using pixi and rattler-build. (2026)
+
+### Other scripting utilities / Third-party APIs
+
+*   [consutils (shellutils) (⭐8)](https://github.com/amno1/consutils) - A GNU coreutils port in Common Lisp that doesn't cons. (Well, mostly.) GPL3.0. *Built with LLMs*. *SBCL only*.
+    *   "In general performance is OK, in some places even better than GNU coreutils, notably wc, cat and basenc if you have simd."
+    *   `cat cut date env head stat tail tee wordcount whoami…`
+
+### Notebooks / Third-party APIs
+
+*   🔥 [live JupyterLite playground](https://wiki3-ai.github.io/jscl-kernel/) (Wasm powered Jupyter running in the browser). Project source: [jscl-kernel (⭐5)](https://github.com/wiki3-ai/jscl-kernel).
+
 ## [Dec 30, 2026](/content/2026/12/30/README.md)
 
 ### Targetting WASM
@@ -295,7 +311,10 @@ A curated list of awesome Common Lisp frameworks, libraries and other shiny stuf
     *   [original repository (⭐127)](https://github.com/hanshuebner/bknr-datastore)
     *   see also this [good introductory blog post](https://ashok-khanna.medium.com/persistent-in-memory-data-storage-in-common-lisp-b-k-n-r-37f8ae76042f)
     *   an example web application using bknr.datastore: [screenshotbot-oss (⭐304)](https://github.com/screenshotbot/screenshotbot-oss).
-    *   See also [bknr.cluster (⭐32)](https://github.com/tdrhq/bknr.cluster), if you want a highly-available replicated version of bknr.datastore. [blog post](https://screenshotbot.io/blog/building-a-highly-available-web-service-without-a-database).
+    *   See also:
+        *   [bknr.cluster (⭐32)](https://github.com/tdrhq/bknr.cluster), if you want a highly-available replicated version of bknr.datastore. [blog post](https://screenshotbot.io/blog/building-a-highly-available-web-service-without-a-database).
+        *   [bknr.hashkv (⭐1)](https://github.com/denzuko/bknr.hashkv) - Extends bknr.datastore to provide a content-addressable key-value store and a disk-persisted job queue within a single Lisp image.
+        *   [bknr.ttl (⭐1)](https://github.com/denzuko/bknr.ttl) - A declarative TTL mixin class for bknr.datastore instances that automates stale record eviction and session expiry.
 
 ## [May 30, 2026](/content/2026/05/30/README.md)
 
@@ -3299,6 +3318,7 @@ A curated list of awesome Common Lisp frameworks, libraries and other shiny stuf
 ### C, C++
 
 *   [cl-sqlite (⭐84)](https://github.com/dmitryvk/cl-sqlite) - Bindings for SQLite. Public domain.
+    *   see also: [inquisito (⭐9)](https://github.com/quasi/inquisitio) - a fork that supports the [sqlite-vec (⭐8.3k)](https://github.com/asg017/sqlite-vec) extension.
 
 ### Key-value databases
 

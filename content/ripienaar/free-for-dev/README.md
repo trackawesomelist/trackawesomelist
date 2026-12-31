@@ -6,6 +6,13 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 [ Daily / [Weekly](/content/ripienaar/free-for-dev/week/README.md) / [Overview](/content/ripienaar/free-for-dev/readme/README.md) ]
 
+## [Dec 31, 2026](/content/2026/12/31/README.md)
+
+### APIs, Data, and ML
+
+*   [Gainflow](https://gainflow.ai/) - Web scraping, search, brand data API. Free 1k credits per month
+*   [Jobven](https://jobven.com) - JSON API for jobs read directly from employers' own careers sites and applicant tracking systems. Covers over 50 Major ATS platforms such as Workday, Greenhouse, Lever, Ashby, SmartRecruiters and more. Get jobs via a Search API and webhooks, plus a MCP server.  Free plan: 300 jobs a month, plus 2,500 in the first 7 days.
+
 ## [Dec 30, 2026](/content/2026/12/30/README.md)
 
 ### Data Visualization on Maps
@@ -143,7 +150,7 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 ### Generative AI
 
-*   [Claix](https://www.claix.dev/) - SQL firewall and scoped database access layer for AI agents over MCP and REST, supporting PostgreSQL, MySQL, MariaDB, SQL Server, and SQLite. Enforce multi-tenant row-scoped reads (Retrieve) and rule-based write checks and approvals (Guards). Free plan includes 50 retrieve calls/month, 1.000 guard checks/month, 1 database connection, and 1 workspace, no credit card required. [#opensource (⭐3)](https://github.com/claix-dev/claix-core)
+*   [Claix](https://www.claix.dev/) - SQL firewall and scoped database access layer for AI agents over MCP and REST, supporting PostgreSQL, MySQL, MariaDB, SQL Server, and SQLite. Enforce multi-tenant row-scoped reads (Retrieve) and rule-based write checks and approvals (Guards). Free plan includes 50 retrieve calls/month, 1.000 guard checks/month, 1 database connection, and 1 workspace, no credit card required. [#opensource (⭐9)](https://github.com/claix-dev/claix-core)
 *   [Weflayr](https://weflayr.com/) - Tracks AI cost and margin per customer for LLM apps. The SDK records the calls you make to OpenAI, Anthropic, Google and other providers, and this cost observability is always free. The OpenAI-compatible gateway is also free when you use your own provider API keys.
 
 ### Web Hosting

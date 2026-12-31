@@ -6,6 +6,19 @@ A curated list of AI agent platforms, frameworks, protocols, tools, and resource
 
 [ Daily / [Weekly](/content/Scottcjn/awesome-agents/week/README.md) / [Overview](/content/Scottcjn/awesome-agents/readme/README.md) ]
 
+## [Dec 31, 2026](/content/2026/12/31/README.md)
+
+### Platforms
+
+*   [ReMynd](https://remyndai.com) - macOS and Windows desktop app that turns what was on your screen and in your calls into a searchable timeline, stored on your computer by default, and opens it to agents through an MCP server and CLI.
+
+### MCP Servers and Data Connectors
+
+*   [Memos MCP](https://memos.day/docs/integrations/mcp/) - Streamable HTTP MCP server exposing 36 tools for AI assistants to search, read, create, and tag personal thoughts, photos, and voice memos.
+*   [Chroma Audio MCP (⭐0)](https://github.com/haidood/chroma-audio-mcp) - Open-source (MIT) MCP server with 8 read-only tools for browsing a catalog of Windows and macOS audio plugins, five of them free, and getting mixing chain recommendations.
+*   [Agents Can Buy](https://agentscanbuy.com/developers/) - Hosted MCP server that checks whether AI agents can shop on an online store and returns steps to fix what is missing.
+*   [Google Jobs Scraper (Apify)](https://apify.com/johnvc/google-jobs-scraper) - Hosted MCP tool that lets agents search Google Jobs by keyword and location and get listings as JSON; unofficial, paid per results page, needs an Apify account.
+
 ## [Dec 30, 2026](/content/2026/12/30/README.md)
 
 ### Platforms
@@ -105,7 +118,7 @@ A curated list of AI agent platforms, frameworks, protocols, tools, and resource
 
 ### Monitoring and Observability
 
-*   [agentest (⭐85)](https://github.com/srpadmanabhuni/agentest) - Offline, deterministic checks of recorded AI agent traces, with no LLM judge; runs from the command line, in pytest and in CI.
+*   [agentest (⭐138)](https://github.com/srpadmanabhuni/agentest) - Offline, deterministic checks of recorded AI agent traces, with no LLM judge; runs from the command line, in pytest and in CI.
 *   [traceroot (⭐1.7k)](https://github.com/traceroot-ai/traceroot) - Open-source platform that traces agent runs, checks production traces with LLM-judge detectors, groups repeated failures into signals, and verifies fixes with offline evals.
 *   [Agnost AI](https://agnost.ai/) - Evals platform for AI agents in production that judges whole conversations from OpenTelemetry traces, turns failures into eval datasets, and runs them as a CI check on pull requests.
 
@@ -156,7 +169,7 @@ A curated list of AI agent platforms, frameworks, protocols, tools, and resource
 *   [Jev Social (⭐248)](https://github.com/socai-io/jev-social) - Local-first social research agent using typed Jev routing and the socai CLI to search Instagram, TikTok, and LinkedIn in a signed-in browser, stream source-linked posts and media, and produce reviewable reports.
 *   [Superagent (⭐41)](https://github.com/pungme/superagent-desktop) - Open-source macOS desktop app giving Claude Code and Codex a real browser to drive, an iOS Simulator to install and screenshot apps in, and a phone companion app for remote monitoring.
 *   [Mobile SSH](https://mobile-ssh.github.io) - Android and iOS SSH client that runs terminal coding agents (Claude Code, Codex) on remote machines, with a multi-server tmux session manager and phone alerts when an agent is waiting on input.
-*   [Orbi (⭐270)](https://github.com/orbi-build/orbi) - Self-hosted coding agent runner that takes a labelled GitHub Issue to a pull request, gates the merge on a separate review session, and publishes the tagged release.
+*   [Orbi (⭐276)](https://github.com/orbi-build/orbi) - Self-hosted coding agent runner that takes a labelled GitHub Issue to a pull request, gates the merge on a separate review session, and publishes the tagged release.
 *   [aiFetchly](https://www.aifetchly.com) - Open-source desktop AI agent for business automation: lead generation, knowledge library RAG, outreach, and scheduled workflows.
 *   [Wolfpack (⭐53)](https://github.com/almogdepaz/wolfpack) - Self-hosted browser control surface for persistent coding-agent terminal sessions on your own macOS/Linux machines, with Tailscale network access.
 *   [Cloudbrowser](https://cloudbrowser.tv) - Persistent remote Chrome browser for AI agent workflows, with isolated profiles, scoped CDP access, full desktop Live View, pause/resume, and paused-source forking.
@@ -240,7 +253,7 @@ A curated list of AI agent platforms, frameworks, protocols, tools, and resource
 
 ### Monitoring and Observability
 
-*   [Bifrost (⭐10k)](https://github.com/maximhq/bifrost) - AI gateway for routing requests across model providers with automatic failover, load balancing, observability, and MCP support.
+*   [Bifrost (⭐11k)](https://github.com/maximhq/bifrost) - AI gateway for routing requests across model providers with automatic failover, load balancing, observability, and MCP support.
 
 ### Research and Papers
 
@@ -407,7 +420,7 @@ A curated list of AI agent platforms, frameworks, protocols, tools, and resource
 *   [BabyAGI (⭐22k)](https://github.com/yoheinakajima/babyagi) - Task management system using OpenAI and vector databases to create and prioritize tasks autonomously.
 *   [SuperAGI (⭐18k)](https://github.com/TransformerOptimus/SuperAGI) - Dev-first open-source autonomous AI agent framework with tools, logs, and agent provisioning.
 *   [MetaGPT (⭐72k)](https://github.com/geekan/MetaGPT) - Multi-agent framework assigning different GPT roles to form collaborative software entities.
-*   [OpenHands (⭐96k)](https://github.com/All-Hands-AI/OpenHands) - Open-source platform for autonomous software engineering agents (formerly OpenDevin).
+*   [OpenHands (⭐97k)](https://github.com/All-Hands-AI/OpenHands) - Open-source platform for autonomous software engineering agents (formerly OpenDevin).
 *   [Devin](https://devin.ai/) - AI software engineer capable of planning, coding, testing, and deploying autonomously.
 *   [Replit Agent](https://replit.com/agent) - AI agent that builds entire applications from natural language descriptions inside the Replit IDE.
 *   [Cursor](https://cursor.sh/) - AI-first code editor with built-in agent capabilities for multi-file editing and codebase reasoning.

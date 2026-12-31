@@ -6,6 +6,49 @@ A curated list of awesome data visualization libraries and resources.
 
 [ [Daily](/content/javierluraschi/awesome-dataviz/README.md) / Weekly / [Overview](/content/javierluraschi/awesome-dataviz/readme/README.md) ]
 
+## [Jan 04 - Jan 10, 2027](/content/2026/53/README.md)
+
+### JavaScript tools / Charting libraries
+
+*   [LovelyChart (⭐70)](https://github.com/Ajaxy/lovely-chart) - Telegram-style canvas charts with a minimap range selector, drill-down zoom and day and night themes.
+
+### JavaScript tools / Financial charts
+
+*   [Kandle (⭐80)](https://github.com/Kernel-Hunter/kandle) - Open source charting app for crypto, stocks and forex with indicators, drawing tools, scripts and backtests, plus an MCP server so AI agents can draw on the chart.
+
+### JavaScript tools / d3
+
+*   [d3-3d (⭐419)](https://github.com/Niekes/d3-3d) - 3D charts and shapes for D3.js, projected to plain SVG or canvas with no WebGL needed.
+
+### JavaScript tools / React
+
+*   [Bklit UI (⭐2.4k)](https://github.com/bklit/bklit-ui) - Animated React chart components built with D3 and Motion, styled with Tailwind CSS and installed through the shadcn CLI.
+
+### Android tools / Misc
+
+*   [Timeline Visualizer (⭐3.1k)](https://github.com/mahlernim/google-timeline-visualizer) - Turns your Google Location History into an animated travel map video, as an Android app and a web app.
+
+### Dashboards and BI / Misc
+
+*   [dbt Charts (⭐623)](https://github.com/dbt-labs/dbt-charts) - A language-first BI layer, a clear YAML syntax for dashboards that's easy for agents to write and humans to audit.
+*   [nao (⭐2.1k)](https://github.com/getnao/nao) - Open source agentic BI tool that builds dashboards, data apps and reports from a context layer your data team controls.
+
+### iOS tools / Misc
+
+*   [Liveline Swift (⭐33)](https://github.com/ParthJadhav/liveline-swift) - SwiftUI charts for streaming data, with candlesticks, scrubbing and VoiceOver support.
+
+### Python tools / Matplotlib extensions
+
+*   [Tavotto (⭐863)](https://github.com/Tavotto/Tavotto) - Visual editor for matplotlib figures and multi-panel pages that leaves the plotting script unchanged.
+
+### Rust tools / Text visualization
+
+*   [dataviz (⭐39)](https://github.com/dataviz-rs/dataviz) - Plotting library for Rust, also usable from Python, JavaScript and C/C++, with 120+ chart types, interactive windows, 3D and maps.
+
+### Other tools / Text visualization
+
+*   [Data Animation Skills (⭐39)](https://github.com/iart-ai/data-animation-skills) - Agent skills that turn a CSV into an animated chart video, such as bar chart races, count-up tickers and animated infographics.
+
 ## [Nov 16 - Nov 22, 2026](/content/2026/46/README.md)
 
 ### JavaScript tools / Charting libraries
@@ -14,26 +57,26 @@ A curated list of awesome data visualization libraries and resources.
 
 ### JavaScript tools / Financial charts
 
-*   [Lightweight Charts React Components (⭐140)](https://github.com/ukorvl/lightweight-charts-react-components) - Declarative React components for financial charts built on TradingView Lightweight Charts.
+*   [Lightweight Charts React Components (⭐141)](https://github.com/ukorvl/lightweight-charts-react-components) - Declarative React components for financial charts built on TradingView Lightweight Charts.
 
 ### JavaScript tools / Misc
 
-*   [AVA (⭐1.6k)](https://github.com/antvis/AVA) - TypeScript visual analytics framework for AI agents, with file and database queries, reusable business definitions and interactive charts.
+*   [AVA (⭐1.8k)](https://github.com/antvis/AVA) - TypeScript visual analytics framework for AI agents, with file and database queries, reusable business definitions and interactive charts.
 
 ### Other tools / Text visualization
 
-*   [evident-charts (⭐62)](https://github.com/rhiever/evident-charts) - Agent skill that makes explanatory charts and checks them for misleading axes, overlapping labels, and color problems.
-*   [RustGIS (⭐2.6k)](https://github.com/opengeos/RustGIS) - Fast, free and open-source GIS for mapping, analyzing and sharing geospatial data, native and in the browser.
+*   [evident-charts (⭐70)](https://github.com/rhiever/evident-charts) - Agent skill that makes explanatory charts and checks them for misleading axes, overlapping labels, and color problems.
+*   [RustGIS (⭐3.8k)](https://github.com/opengeos/RustGIS) - Fast, free and open-source GIS for mapping, analyzing and sharing geospatial data, native and in the browser.
 
 ## [Nov 02 - Nov 08, 2026](/content/2026/44/README.md)
 
 ### Machine Learning tools / Misc
 
-*   [LightlyStudio (⭐909)](https://github.com/lightly-ai/lightly-studio) - Interactive embedding plot and sample grid to explore image and video datasets, with annotation overlays.
+*   [LightlyStudio (⭐919)](https://github.com/lightly-ai/lightly-studio) - Interactive embedding plot and sample grid to explore image and video datasets, with annotation overlays.
 
 ### Markup-based tools / Text visualization
 
-*   [Pele (⭐4.5k)](https://github.com/obsidianmd/pele) - Small, dependency-free renderer that turns Mermaid diagrams into SVG, from Obsidian.
+*   [Pele (⭐5.2k)](https://github.com/obsidianmd/pele) - Small, dependency-free renderer that turns Mermaid diagrams into SVG, from Obsidian.
 
 ### Other tools / Text visualization
 
@@ -43,7 +86,7 @@ A curated list of awesome data visualization libraries and resources.
 
 ### R tools / Text visualization
 
-*   [r2d3 (⭐529)](https://github.com/rstudio/r2d3) - Renders custom D3.js visualizations from R, in RStudio, R Markdown and Shiny.
+*   [r2d3 (⭐528)](https://github.com/rstudio/r2d3) - Renders custom D3.js visualizations from R, in RStudio, R Markdown and Shiny.
 
 ### Websites / Text visualization
 
@@ -77,33 +120,33 @@ A curated list of awesome data visualization libraries and resources.
 
 ### JavaScript tools / Charting libraries for graphs
 
-*   [3d-force-graph (⭐6.6k)](https://github.com/vasturiano/3d-force-graph) - 3D force-directed graph component using Three.js/WebGL.
+*   [3d-force-graph (⭐6.7k)](https://github.com/vasturiano/3d-force-graph) - 3D force-directed graph component using Three.js/WebGL.
 *   [cosmos.gl (⭐1.3k)](https://github.com/cosmosgl/graph) - GPU-accelerated force graph layout and rendering engine that runs entirely in WebGL shaders.
 *   [dagre (⭐5.9k)](https://github.com/dagrejs/dagre) - Directed graph layout library for JavaScript.
-*   [elkjs (⭐2.9k)](https://github.com/kieler/elkjs) - Eclipse Layout Kernel (ELK) graph layout algorithms for JavaScript.
+*   [elkjs (⭐3k)](https://github.com/kieler/elkjs) - Eclipse Layout Kernel (ELK) graph layout algorithms for JavaScript.
 *   [force-graph (⭐2.2k)](https://github.com/vasturiano/force-graph) - Force-directed graph component rendered on HTML5 canvas.
 *   [JointJS (⭐5.4k)](https://github.com/clientIO/joint) - SVG-based JavaScript diagramming library for interactive diagrams and graph editors.
 *   [Viz.js (⭐4.4k)](https://github.com/mdaines/viz-js) - Graphviz compiled to WebAssembly for rendering DOT graphs in the browser and Node.js.
 *   [Vue Flow (⭐6.9k)](https://github.com/bcakmakoglu/vue-flow) - Flowchart and node-based graph component for Vue 3.
 *   [X6 (⭐6.8k)](https://github.com/antvis/X6) - Diagramming library for DAGs, ER diagrams, flowcharts and other graph editors, maintained by Alibaba.
-*   [xyflow (⭐39k)](https://github.com/xyflow/xyflow) - React Flow and Svelte Flow: libraries for building node-based editors, flow charts and interactive diagrams.
+*   [xyflow (⭐40k)](https://github.com/xyflow/xyflow) - React Flow and Svelte Flow: libraries for building node-based editors, flow charts and interactive diagrams.
 
 ### JavaScript tools / Financial charts
 
-*   [chartjs-chart-financial (⭐811)](https://github.com/chartjs/chartjs-chart-financial) - Chart.js module that adds candlestick and OHLC chart types.
+*   [chartjs-chart-financial (⭐813)](https://github.com/chartjs/chartjs-chart-financial) - Chart.js module that adds candlestick and OHLC chart types.
 *   [HQChart (⭐3.4k)](https://github.com/jones2000/HQChart) - K-line and stock charts with a technical indicator scripting engine, for web pages and WeChat mini programs.
-*   [KLineChart (⭐4.3k)](https://github.com/klinecharts/KLineChart) - Lightweight, highly customizable candlestick (k-line) chart with zero dependencies and mobile support.
-*   [Lightweight Charts (⭐18k)](https://github.com/tradingview/lightweight-charts) - Performant HTML5 canvas financial charts, from TradingView.
+*   [KLineChart (⭐4.5k)](https://github.com/klinecharts/KLineChart) - Lightweight, highly customizable candlestick (k-line) chart with zero dependencies and mobile support.
+*   [Lightweight Charts (⭐19k)](https://github.com/tradingview/lightweight-charts) - Performant HTML5 canvas financial charts, from TradingView.
 *   [React Financial Charts (⭐1.4k)](https://github.com/react-financial/react-financial-charts) - React components for financial charts: candlesticks, technical indicators, overlays and drawing tools.
-*   [TradeCanvas (⭐52)](https://github.com/bonguynvan/tradecanvas) - Financial charts with indicators, drawing tools and live feeds, drawn with Canvas 2D or WebGL.
-*   [Vela (⭐1.3k)](https://github.com/LuxAlgo/Vela) - Financial charting library with a headless core, native WebGL2 renderer and plugin SDK, from LuxAlgo.
+*   [TradeCanvas (⭐188)](https://github.com/bonguynvan/tradecanvas) - Financial charts with indicators, drawing tools and live feeds, drawn with Canvas 2D or WebGL.
+*   [Vela (⭐1.8k)](https://github.com/LuxAlgo/Vela) - Financial charting library with a headless core, native WebGL2 renderer and plugin SDK, from LuxAlgo.
 
 ### JavaScript tools / Maps
 
 *   [Cesium (⭐16k)](https://github.com/CesiumGS/cesium) - WebGL 3D globes and maps.
-*   [COBE (⭐6.1k)](https://github.com/shuding/cobe) - Lightweight WebGL globe library of about 5 kB, with configurable markers.
-*   [globe.gl (⭐3.2k)](https://github.com/vasturiano/globe.gl) - UI component for globe data visualization using Three.js/WebGL.
-*   [mapcn (⭐12k)](https://github.com/AnmolSaini16/mapcn) - Map components for React built on MapLibre GL, styled with Tailwind and compatible with shadcn/ui.
+*   [COBE (⭐6.2k)](https://github.com/shuding/cobe) - Lightweight WebGL globe library of about 5 kB, with configurable markers.
+*   [globe.gl (⭐3.3k)](https://github.com/vasturiano/globe.gl) - UI component for globe data visualization using Three.js/WebGL.
+*   [mapcn (⭐13k)](https://github.com/AnmolSaini16/mapcn) - Map components for React built on MapLibre GL, styled with Tailwind and compatible with shadcn/ui.
 *   [MapLibre GL JS (⭐12k)](https://github.com/maplibre/maplibre-gl-js) - WebGL-based interactive vector tile maps in the browser; community fork of Mapbox GL JS.
 *   [maptalks.js (⭐4.5k)](https://github.com/maptalks/maptalks.js) - Pluggable JavaScript library for integrated 2D/3D maps.
 *   [OpenLayers (⭐13k)](https://github.com/openlayers/openlayers) - Library for interactive web maps with support for many data sources, formats and projections.
@@ -118,7 +161,7 @@ A curated list of awesome data visualization libraries and resources.
 
 ### JavaScript tools / React
 
-*   [Ant Design Charts (⭐2.2k)](https://github.com/ant-design/ant-design-charts) - React chart library based on AntV, with statistical charts, graphs and maps.
+*   [Ant Design Charts (⭐2.3k)](https://github.com/ant-design/ant-design-charts) - React chart library based on AntV, with statistical charts, graphs and maps.
 *   [echarts-for-react (⭐5k)](https://github.com/hustcc/echarts-for-react) - React wrapper for Apache ECharts.
 *   [MUI X Charts (⭐5.9k)](https://github.com/mui/mui-x/tree/master/packages/x-charts) - React chart components from MUI; the community package is MIT-licensed.
 *   [react-chartjs-2 (⭐6.9k)](https://github.com/reactchartjs/react-chartjs-2) - React components for Chart.js.
@@ -141,55 +184,55 @@ A curated list of awesome data visualization libraries and resources.
 
 *   [asciichart (⭐2.1k)](https://github.com/kroitor/asciichart) - ASCII line charts for the console in Node.js and browsers, with ports to other languages.
 *   [blessed-contrib (⭐16k)](https://github.com/yaronn/blessed-contrib) - Terminal dashboards with charts, maps, gauges and tables, built with Node.js and ASCII/ANSI art.
-*   [Flint (⭐4.6k)](https://github.com/microsoft/flint-chart) - Chart specification language from Microsoft that compiles to Vega-Lite, ECharts, Chart.js or Plotly.
+*   [Flint (⭐4.7k)](https://github.com/microsoft/flint-chart) - Chart specification language from Microsoft that compiles to Vega-Lite, ECharts, Chart.js or Plotly.
 *   [Layer Cake (⭐1.8k)](https://github.com/mhkeller/layercake) - Graphics framework for building reusable charts with Svelte.
 *   [LayerChart (⭐1.4k)](https://github.com/techniq/layerchart) - Composable Svelte chart components for cartesian, radial, hierarchical, graph and geo charts.
 *   [Mosaic (⭐1.4k)](https://github.com/uwdata/mosaic) - Framework for linking databases such as DuckDB with interactive views to visualize large datasets.
 *   [ng2-charts (⭐2.4k)](https://github.com/valor-software/ng2-charts) - Angular directives for Chart.js charts.
 *   [ngx-charts (⭐4.4k)](https://github.com/swimlane/ngx-charts) - Declarative charting framework for Angular, using D3 for math and Angular for rendering.
-*   [Perspective (⭐11k)](https://github.com/perspective-dev/perspective) - Interactive analytics and visualization component for large and streaming datasets, built on WebAssembly.
+*   [Perspective (⭐12k)](https://github.com/perspective-dev/perspective) - Interactive analytics and visualization component for large and streaming datasets, built on WebAssembly.
 *   [vis-timeline (⭐2.6k)](https://github.com/visjs/vis-timeline) - Interactive timelines and 2D graphs with items and ranges, from the vis.js project.
-*   [vtk.js (⭐1.5k)](https://github.com/Kitware/vtk-js) - JavaScript implementation of the Visualization Toolkit (VTK) for scientific visualization on the web.
+*   [vtk.js (⭐1.6k)](https://github.com/Kitware/vtk-js) - JavaScript implementation of the Visualization Toolkit (VTK) for scientific visualization on the web.
 *   [Vue Data UI (⭐2.5k)](https://github.com/graphieros/vue-data-ui) - Vue 3 component library of charts, gauges, tables and other data visualizations.
 *   [vue-chartjs (⭐5.7k)](https://github.com/apertureless/vue-chartjs) - Vue.js wrapper for Chart.js.
 *   [vue-echarts (⭐11k)](https://github.com/ecomfe/vue-echarts) - Vue.js component for Apache ECharts.
 
 ### Android tools / Misc
 
-*   [HelloCharts (⭐7.6k)](https://github.com/lecho/hellocharts-android) - Android chart library with line, column, pie, bubble and combo charts, plus zoom and scroll.
+*   [HelloCharts (⭐7.5k)](https://github.com/lecho/hellocharts-android) - Android chart library with line, column, pie, bubble and combo charts, plus zoom and scroll.
 *   [Vico (⭐3.2k)](https://github.com/patrykandpatrick/vico) - Extensible chart library for Jetpack Compose and Compose Multiplatform.
 
 ### C++ tools / Misc
 
-*   [F3D (⭐5k)](https://github.com/f3d-app/f3d) - Cross-platform, fast, and minimalist 3D viewer with scientific visualization tools.
+*   [F3D (⭐5.2k)](https://github.com/f3d-app/f3d) - Cross-platform, fast, and minimalist 3D viewer with scientific visualization tools.
 *   [ImPlot (⭐6.3k)](https://github.com/epezent/implot) - Immediate-mode plotting library for Dear ImGui.
 *   [ImPlot3D (⭐1.3k)](https://github.com/brenocq/implot3d) - Immediate-mode 3D plotting extension for Dear ImGui, inspired by ImPlot.
-*   [MapLibre Native (⭐2.3k)](https://github.com/maplibre/maplibre-native) - Interactive vector tile map rendering for iOS, Android and other native platforms.
+*   [MapLibre Native (⭐2.4k)](https://github.com/maplibre/maplibre-native) - Interactive vector tile map rendering for iOS, Android and other native platforms.
 *   [Mapnik (⭐4k)](https://github.com/mapnik/mapnik) - Toolkit for rendering maps, widely used to render OpenStreetMap tiles.
-*   [Matplot++ (⭐4.9k)](https://github.com/alandefreitas/matplotplusplus) - C++ graphics library for data visualization with a MATLAB-like API.
-*   [OpenSpace (⭐1.3k)](https://github.com/OpenSpace/OpenSpace) - Interactive software for visualizing the known universe, from astronomy catalogs to space missions.
+*   [Matplot++ (⭐5k)](https://github.com/alandefreitas/matplotplusplus) - C++ graphics library for data visualization with a MATLAB-like API.
+*   [OpenSpace (⭐1.4k)](https://github.com/OpenSpace/OpenSpace) - Interactive software for visualizing the known universe, from astronomy catalogs to space missions.
 *   [ParaView (⭐1.7k)](https://github.com/Kitware/ParaView) - Multi-platform data analysis and visualization application based on VTK.
-*   [PlotJuggler (⭐6.3k)](https://github.com/PlotJuggler/PlotJuggler) - open-source Qt5 application to plot charts (based on Qwt).
+*   [PlotJuggler (⭐6.4k)](https://github.com/PlotJuggler/PlotJuggler) - open-source Qt5 application to plot charts (based on Qwt).
 *   [Polyscope (⭐2.2k)](https://github.com/nmwsharp/polyscope) - Viewer and user interface for 3D geometry processing.
 *   [QCustomPlot](https://www.qcustomplot.com/) - Qt C++ widget for plotting and data visualization.
-*   [ROOT (⭐3.3k)](https://github.com/root-project/root) - CERN framework for analyzing, storing and visualizing large scientific datasets.
-*   [Serial Studio (⭐7.3k)](https://github.com/Serial-Studio/Serial-Studio) - Real-time telemetry dashboard for data from serial ports, Bluetooth LE, network sockets and other sources.
-*   [TTK (⭐482)](https://github.com/topology-tool-kit/ttk) - Topological data analysis and visualization.
-*   [VisIt (⭐540)](https://github.com/visit-dav/visit) - Visualization and analysis tool for large mesh-based scientific data, developed at LLNL.
+*   [ROOT (⭐3.4k)](https://github.com/root-project/root) - CERN framework for analyzing, storing and visualizing large scientific datasets.
+*   [Serial Studio (⭐7.4k)](https://github.com/Serial-Studio/Serial-Studio) - Real-time telemetry dashboard for data from serial ports, Bluetooth LE, network sockets and other sources.
+*   [TTK (⭐483)](https://github.com/topology-tool-kit/ttk) - Topological data analysis and visualization.
+*   [VisIt (⭐542)](https://github.com/visit-dav/visit) - Visualization and analysis tool for large mesh-based scientific data, developed at LLNL.
 
 ### Dashboards and BI / Misc
 
-*   [Apache Superset (⭐75k)](https://github.com/apache/superset) - Data exploration and visualization platform with a no-code chart builder, SQL IDE and dashboards.
+*   [Apache Superset (⭐76k)](https://github.com/apache/superset) - Data exploration and visualization platform with a no-code chart builder, SQL IDE and dashboards.
 *   [DataLens (⭐1.7k)](https://github.com/datalens-tech/datalens) - Business intelligence and data visualization system, originally developed at Yandex.
 *   [datart (⭐2.3k)](https://github.com/running-elephant/datart) - Data visualization platform for building reports, dashboards and data stories.
-*   [Evidence (⭐7.1k)](https://github.com/evidence-dev/evidence) - Business intelligence as code: build reports and dashboards with SQL and Markdown.
-*   [Grafana (⭐78k)](https://github.com/grafana/grafana) - Observability and data visualization platform for metrics, logs and traces from many data sources.
+*   [Evidence (⭐7.2k)](https://github.com/evidence-dev/evidence) - Business intelligence as code: build reports and dashboards with SQL and Markdown.
+*   [Grafana (⭐79k)](https://github.com/grafana/grafana) - Observability and data visualization platform for metrics, logs and traces from many data sources.
 *   [Kibana (⭐21k)](https://github.com/elastic/kibana) - Visualization and dashboard UI for data stored in Elasticsearch.
-*   [Lightdash (⭐6.2k)](https://github.com/lightdash/lightdash) - BI tool that turns dbt projects into metrics, charts and dashboards.
-*   [Metabase (⭐50k)](https://github.com/metabase/metabase) - Business intelligence tool for querying data and building dashboards, with embedded analytics.
+*   [Lightdash (⭐6.3k)](https://github.com/lightdash/lightdash) - BI tool that turns dbt projects into metrics, charts and dashboards.
+*   [Metabase (⭐51k)](https://github.com/metabase/metabase) - Business intelligence tool for querying data and building dashboards, with embedded analytics.
 *   [Observable Framework (⭐3.7k)](https://github.com/observablehq/framework) - Static site generator for data apps, dashboards and reports using JavaScript, SQL and Markdown.
-*   [OpenSearch Dashboards (⭐2.1k)](https://github.com/opensearch-project/OpenSearch-Dashboards) - Visualization and dashboard UI for OpenSearch; Apache-2.0 fork of Kibana 7.10.
-*   [Perses (⭐2.5k)](https://github.com/perses/perses) - CNCF dashboard tool and open dashboard specification for observability data such as Prometheus metrics.
+*   [OpenSearch Dashboards (⭐2.2k)](https://github.com/opensearch-project/OpenSearch-Dashboards) - Visualization and dashboard UI for OpenSearch; Apache-2.0 fork of Kibana 7.10.
+*   [Perses (⭐2.6k)](https://github.com/perses/perses) - CNCF dashboard tool and open dashboard specification for observability data such as Prometheus metrics.
 *   [Redash (⭐29k)](https://github.com/getredash/redash) - Query data sources with SQL, then visualize the results and build dashboards.
 *   [Rill (⭐3k)](https://github.com/rilldata/rill) - BI tool for fast, metrics-first dashboards powered by OLAP engines such as DuckDB and ClickHouse.
 
@@ -216,7 +259,7 @@ A curated list of awesome data visualization libraries and resources.
 
 ### Julia tools / Misc
 
-*   [AlgebraOfGraphics.jl (⭐520)](https://github.com/MakieOrg/AlgebraOfGraphics.jl) - Algebraic grammar-of-graphics visualization for Julia, built on Makie.
+*   [AlgebraOfGraphics.jl (⭐519)](https://github.com/MakieOrg/AlgebraOfGraphics.jl) - Algebraic grammar-of-graphics visualization for Julia, built on Makie.
 *   [Gadfly.jl (⭐1.9k)](https://github.com/GiovineItalia/Gadfly.jl) - Statistical graphics for Julia based on the grammar of graphics.
 *   [Makie (⭐2.8k)](https://github.com/MakieOrg/Makie.jl) - Interactive, high-performance plotting ecosystem for Julia with OpenGL, WebGL and Cairo backends.
 *   [Plots.jl (⭐2k)](https://github.com/JuliaPlots/Plots.jl) - Plotting meta-package for Julia with a single API over multiple backends.
@@ -226,7 +269,7 @@ A curated list of awesome data visualization libraries and resources.
 
 *   [JFreeChart (⭐1.4k)](https://github.com/jfree/jfreechart) - 2D chart library for Java applications using Swing, JavaFX or server-side rendering.
 *   [Kandy (⭐746)](https://github.com/Kotlin/kandy) - Kotlin plotting library with a typed DSL, developed by JetBrains.
-*   [Lets-Plot for Kotlin (⭐484)](https://github.com/JetBrains/lets-plot-kotlin) - Grammar of graphics plotting API for Kotlin, built on Lets-Plot.
+*   [Lets-Plot for Kotlin (⭐486)](https://github.com/JetBrains/lets-plot-kotlin) - Grammar of graphics plotting API for Kotlin, built on Lets-Plot.
 *   [XChart (⭐1.6k)](https://github.com/knowm/XChart) - Lightweight Java library for plotting data.
 
 ### Machine Learning tools / Misc
@@ -234,14 +277,14 @@ A curated list of awesome data visualization libraries and resources.
 *   [Aim (⭐6.3k)](https://github.com/aimhubio/aim) - Experiment tracker with a UI to explore and compare ML runs and metrics.
 *   [BertViz (⭐8.2k)](https://github.com/jessevig/bertviz) - Visualize attention in Transformer language models such as BERT and GPT-2.
 *   [dtreeviz (⭐3.2k)](https://github.com/parrt/dtreeviz) - Decision tree visualization and model interpretation library for Python.
-*   [Embedding Atlas (⭐5k)](https://github.com/apple/embedding-atlas) - Interactive visualization of large embeddings with search, filtering and density views, by Apple.
+*   [Embedding Atlas (⭐5.1k)](https://github.com/apple/embedding-atlas) - Interactive visualization of large embeddings with search, filtering and density views, by Apple.
 *   [FiftyOne (⭐11k)](https://github.com/voxel51/fiftyone) - Tool for visualizing, curating and evaluating computer vision datasets and models.
 *   [LIT (⭐3.7k)](https://github.com/PAIR-code/lit) - Learning Interpretability Tool: interactive visual analysis of ML model behavior, by Google PAIR.
 *   [Model Explorer (⭐1.6k)](https://github.com/google-ai-edge/model-explorer) - Hierarchical graph visualizer and debugger for ML models, from Google.
 *   [Netron (⭐34k)](https://github.com/lutzroeder/netron) - Viewer for neural network, deep learning and machine learning models.
 *   [NN-SVG (⭐5.7k)](https://github.com/alexlenail/NN-SVG) - Web tool for drawing publication-ready neural network architecture diagrams and exporting them to SVG.
 *   [PlotNeuralNet (⭐25k)](https://github.com/HarisIqbal88/PlotNeuralNet) - LaTeX code for drawing neural network architecture diagrams.
-*   [TensorBoard (⭐7.2k)](https://github.com/tensorflow/tensorboard) - TensorFlow's visualization toolkit for metrics, model graphs, embeddings and more.
+*   [TensorBoard (⭐7.3k)](https://github.com/tensorflow/tensorboard) - TensorFlow's visualization toolkit for metrics, model graphs, embeddings and more.
 *   [Visdom (⭐10k)](https://github.com/fossasia/visdom) - Tool for real-time visualization and monitoring of live data such as ML experiments.
 *   [VisualDL (⭐4.9k)](https://github.com/PaddlePaddle/VisualDL) - Deep learning visualization toolkit for metrics, graphs, embeddings and more, from PaddlePaddle.
 *   [Yellowbrick (⭐4.4k)](https://github.com/DistrictDataLabs/yellowbrick) - Visual analysis and diagnostic tools for machine learning model selection with scikit-learn.
@@ -253,7 +296,7 @@ A curated list of awesome data visualization libraries and resources.
 *   [Microcharts (⭐2.1k)](https://github.com/microcharts-dotnet/Microcharts) - Simple cross-platform charts for .NET, drawn with SkiaSharp.
 *   [MSAGL (⭐1.5k)](https://github.com/microsoft/automatic-graph-layout) - Microsoft Automatic Graph Layout: tools for graph layout and viewing in .NET.
 *   [OxyPlot (⭐3.5k)](https://github.com/oxyplot/oxyplot) - Cross-platform plotting library for .NET.
-*   [Plotly.NET (⭐865)](https://github.com/plotly/Plotly.NET) - Interactive charts for F# and C#, based on Plotly.js.
+*   [Plotly.NET (⭐869)](https://github.com/plotly/Plotly.NET) - Interactive charts for F# and C#, based on Plotly.js.
 *   [ScottPlot (⭐6.8k)](https://github.com/ScottPlot/ScottPlot) - Interactive plotting library for .NET with WinForms, WPF, Avalonia, Blazor and other controls.
 *   [XCharts (⭐3.8k)](https://github.com/XCharts-Team/XCharts) - Charting and data visualization library for Unity, built on UGUI.
 
@@ -264,7 +307,7 @@ A curated list of awesome data visualization libraries and resources.
 ### Python tools / Matplotlib extensions
 
 *   [mpld3 (⭐2.4k)](https://github.com/mpld3/mpld3) - Renders matplotlib figures as interactive D3.js graphics in the browser.
-*   [SciencePlots (⭐9.4k)](https://github.com/garrettj403/SciencePlots) - Matplotlib styles for scientific figures and journal publications.
+*   [SciencePlots (⭐9.6k)](https://github.com/garrettj403/SciencePlots) - Matplotlib styles for scientific figures and journal publications.
 
 ### Python tools / Interactive web charts
 
@@ -273,17 +316,17 @@ A curated list of awesome data visualization libraries and resources.
 
 ### Python tools / Dashboards and data apps
 
-*   [Dash (⭐24k)](https://github.com/plotly/dash) - Framework for building data apps and dashboards in Python, built on Plotly.js and React.
-*   [Panel (⭐5.8k)](https://github.com/holoviz/panel) - Data exploration and web app framework for Python that works with many plotting libraries.
+*   [Dash (⭐25k)](https://github.com/plotly/dash) - Framework for building data apps and dashboards in Python, built on Plotly.js and React.
+*   [Panel (⭐5.9k)](https://github.com/holoviz/panel) - Data exploration and web app framework for Python that works with many plotting libraries.
 *   [Shiny for Python (⭐1.8k)](https://github.com/posit-dev/py-shiny) - Python version of the Shiny reactive framework for interactive data apps.
-*   [Streamlit (⭐46k)](https://github.com/streamlit/streamlit) - Framework for turning Python scripts into interactive data apps.
+*   [Streamlit (⭐47k)](https://github.com/streamlit/streamlit) - Framework for turning Python scripts into interactive data apps.
 *   [Taipy (⭐19k)](https://github.com/Avaiga/taipy) - Python framework for building data and AI web applications with interactive charts and dashboards.
 *   [Vizro (⭐3.8k)](https://github.com/mckinsey/vizro) - Low-code toolkit from McKinsey for building data visualization apps and dashboards, built on Dash.
 *   [Voilà (⭐6k)](https://github.com/voila-dashboards/voila) - Turns Jupyter notebooks into standalone interactive web applications.
 
 ### Python tools / Exploratory data analysis and profiling
 
-*   [D-Tale (⭐5.2k)](https://github.com/man-group/dtale) - Web-based visual explorer for pandas DataFrames with charts, summaries and correlations.
+*   [D-Tale (⭐5.3k)](https://github.com/man-group/dtale) - Web-based visual explorer for pandas DataFrames with charts, summaries and correlations.
 *   [LIDA (⭐3.3k)](https://github.com/microsoft/lida) - Generates visualizations and infographics from data with large language models, from Microsoft.
 *   [PyGWalker (⭐16k)](https://github.com/Kanaries/pygwalker) - Turns dataframes into a drag-and-drop visual analysis UI in Jupyter, based on Graphic Walker.
 *   [Sweetviz (⭐3.1k)](https://github.com/fbdesignpro/sweetviz) - Generates self-contained HTML reports that visualize and compare datasets for exploratory analysis.
@@ -295,9 +338,9 @@ A curated list of awesome data visualization libraries and resources.
 *   [folium (⭐7.4k)](https://github.com/python-visualization/folium) - Builds interactive Leaflet.js maps from Python data.
 *   [ipyleaflet (⭐1.5k)](https://github.com/jupyter-widgets/ipyleaflet) - Interactive Leaflet maps in Jupyter notebooks, built on ipywidgets.
 *   [leafmap (⭐3.8k)](https://github.com/opengeos/leafmap) - Interactive mapping and geospatial analysis in Jupyter with multiple mapping backends.
-*   [Lonboard (⭐977)](https://github.com/developmentseed/lonboard) - Fast, interactive geospatial data visualization in Jupyter, built on deck.gl and GeoArrow.
+*   [Lonboard (⭐988)](https://github.com/developmentseed/lonboard) - Fast, interactive geospatial data visualization in Jupyter, built on deck.gl and GeoArrow.
 *   [prettymaps (⭐14k)](https://github.com/marceloprates/prettymaps) - Draws stylized maps from OpenStreetMap data, using osmnx and matplotlib.
-*   [PyGMT (⭐882)](https://github.com/GenericMappingTools/pygmt) - Python interface to the Generic Mapping Tools (GMT) for maps and figures in the geosciences.
+*   [PyGMT (⭐887)](https://github.com/GenericMappingTools/pygmt) - Python interface to the Generic Mapping Tools (GMT) for maps and figures in the geosciences.
 
 ### Python tools / 3D and scientific visualization
 
@@ -333,21 +376,21 @@ A curated list of awesome data visualization libraries and resources.
 
 *   [circlize (⭐1k)](https://github.com/jokergoo/circlize) - Circular visualization in R, such as chord diagrams and Circos-style genomic plots.
 *   [ComplexHeatmap (⭐1.6k)](https://github.com/jokergoo/ComplexHeatmap) - Highly customizable heatmaps for genomic and other matrix data (Bioconductor).
-*   [DiagrammeR (⭐1.7k)](https://github.com/rich-iannone/DiagrammeR) - Graph and network diagrams in R, rendered with Graphviz and mermaid.
+*   [DiagrammeR (⭐1.8k)](https://github.com/rich-iannone/DiagrammeR) - Graph and network diagrams in R, rendered with Graphviz and mermaid.
 *   [esquisse (⭐1.9k)](https://github.com/dreamRs/esquisse) - Drag-and-drop interface for building ggplot2 charts in RStudio or Shiny.
 *   [gganimate (⭐2k)](https://github.com/thomasp85/gganimate) - Grammar of animated graphics that extends ggplot2.
-*   [ggiraph (⭐882)](https://github.com/davidgohel/ggiraph) - Makes ggplot2 graphics interactive, with tooltips, hover effects and selections.
+*   [ggiraph (⭐880)](https://github.com/davidgohel/ggiraph) - Makes ggplot2 graphics interactive, with tooltips, hover effects and selections.
 *   [ggpubr (⭐1.3k)](https://github.com/kassambara/ggpubr) - ggplot2-based functions for publication-ready plots with statistical annotations.
 *   [ggraph (⭐1.1k)](https://github.com/thomasp85/ggraph) - Grammar of graphics for graphs and networks, extending ggplot2.
 *   [ggrepel (⭐1.3k)](https://github.com/slowkow/ggrepel) - Repels overlapping text labels away from each other in ggplot2 plots.
 *   [ggstatsplot (⭐2.2k)](https://github.com/IndrajeetPatil/ggstatsplot) - ggplot2-based plots with statistical test details included in the graphic.
 *   [gt (⭐2.2k)](https://github.com/rstudio/gt) - Builds publication-quality display tables in R.
 *   [htmlwidgets (⭐800)](https://github.com/ramnathv/htmlwidgets) - Framework for binding JavaScript visualization libraries to R, for use in R Markdown and Shiny.
-*   [Leaflet for R (⭐842)](https://github.com/rstudio/leaflet) - R interface to the Leaflet JavaScript library for interactive maps.
+*   [Leaflet for R (⭐845)](https://github.com/rstudio/leaflet) - R interface to the Leaflet JavaScript library for interactive maps.
 *   [patchwork (⭐2.6k)](https://github.com/thomasp85/patchwork) - Composes multiple ggplot2 plots into a single figure.
 *   [plotly (⭐2.7k)](https://github.com/plotly/plotly.R) - Interactive charts (including adding interactivity to ggplot2 output), cartograms and simple network diagrams
 *   [rayshader (⭐2.2k)](https://github.com/tylermorganwall/rayshader) - 2D and 3D mapping and data visualization in R, including 3D renders of ggplot2 plots.
-*   [tmap (⭐907)](https://github.com/r-tmap/tmap) - Thematic maps in R, with a ggplot2-like layered syntax and static or interactive output.
+*   [tmap (⭐908)](https://github.com/r-tmap/tmap) - Thematic maps in R, with a ggplot2-like layered syntax and static or interactive output.
 
 ### Ruby tools / Text visualization
 
@@ -359,7 +402,7 @@ A curated list of awesome data visualization libraries and resources.
 
 *   [Charming (⭐2.6k)](https://github.com/yuankunzhang/charming) - Chart rendering library for Rust powered by Apache ECharts.
 *   [Plotly.rs (⭐1.5k)](https://github.com/plotly/plotly.rs) - Plotly.js-based interactive plotting library for Rust.
-*   [Plotters (⭐4.6k)](https://github.com/plotters-rs/plotters) - Drawing library for data plotting in Rust, with bitmap, SVG, WebAssembly and GUI backends.
+*   [Plotters (⭐4.7k)](https://github.com/plotters-rs/plotters) - Drawing library for data plotting in Rust, with bitmap, SVG, WebAssembly and GUI backends.
 
 ### Markup-based tools / Text visualization
 
@@ -370,29 +413,29 @@ A curated list of awesome data visualization libraries and resources.
 *   [Flowchart Fun (⭐3.4k)](https://github.com/tone-row/flowchart-fun) - Web app that generates flowcharts and diagrams from indented text.
 *   [flowchart.js (⭐8.7k)](https://github.com/adrai/flowchart.js) - Draws SVG flowcharts from a textual description.
 *   [Kroki (⭐4.4k)](https://github.com/yuzutech/kroki) - Unified API that renders diagrams from many text formats, including PlantUML, Mermaid, Graphviz and D2.
-*   [LikeC4 (⭐6.1k)](https://github.com/likec4/likec4) - Architecture-as-code language and tools that generate live, interactive diagrams.
+*   [LikeC4 (⭐6.7k)](https://github.com/likec4/likec4) - Architecture-as-code language and tools that generate live, interactive diagrams.
 *   [Markmap (⭐13k)](https://github.com/markmap/markmap) - Builds interactive mind maps from Markdown.
-*   [Mermaid (⭐91k)](https://github.com/mermaid-js/mermaid) - Generate diagrams and flowcharts from markdown-like text definitions, with a [live editor](https://mermaid.live).
+*   [Mermaid (⭐92k)](https://github.com/mermaid-js/mermaid) - Generate diagrams and flowcharts from markdown-like text definitions, with a [live editor](https://mermaid.live).
 *   [nomnoml (⭐2.8k)](https://github.com/skanaar/nomnoml) - Draws UML diagrams from a simple text syntax.
 *   [Penrose (⭐8k)](https://github.com/penrose/penrose) - Creates diagrams from mathematical notation in plain text, from Carnegie Mellon University.
 *   [PGF/TikZ (⭐1.4k)](https://github.com/pgf-tikz/pgf) - TeX packages for programmatically drawing vector graphics and diagrams in LaTeX.
 *   [PGFPlots (⭐261)](https://github.com/pgf-tikz/pgfplots) - TeX package for drawing 2D and 3D plots directly in LaTeX documents.
-*   [PlantUML (⭐13k)](https://github.com/plantuml/plantuml) - Generates UML, Gantt, mind map and other diagrams from plain text.
+*   [PlantUML (⭐14k)](https://github.com/plantuml/plantuml) - Generates UML, Gantt, mind map and other diagrams from plain text.
 *   [Svgbob (⭐4.2k)](https://github.com/ivanceras/svgbob) - Converts ASCII art diagrams into SVG.
 *   [WaveDrom](https://wavedrom.com/) - Draws timing diagrams and waveforms from simple textual descriptions.
 
 ### Other tools / Text visualization
 
-*   [Cytoscape (⭐740)](https://github.com/cytoscape/cytoscape) - Desktop platform for network analysis and visualization, widely used in bioinformatics.
+*   [Cytoscape (⭐753)](https://github.com/cytoscape/cytoscape) - Desktop platform for network analysis and visualization, widely used in bioinformatics.
 *   [Data Formulator (⭐18k)](https://github.com/microsoft/data-formulator) - AI-assisted tool for transforming data and creating visualizations, from Microsoft Research.
 *   [FlameGraph (⭐20k)](https://github.com/brendangregg/FlameGraph) - Stack trace visualizer that generates interactive SVG flame graphs from profiling data.
-*   [GeoLibre (⭐8.6k)](https://github.com/opengeos/GeoLibre) - Cloud-native GIS app for visualizing and analyzing geospatial data on the web, desktop and mobile.
-*   [GMT (⭐994)](https://github.com/GenericMappingTools/gmt) - Command-line tools for processing geographic data and making publication-quality maps and plots.
+*   [GeoLibre (⭐9.5k)](https://github.com/opengeos/GeoLibre) - Cloud-native GIS app for visualizing and analyzing geospatial data on the web, desktop and mobile.
+*   [GMT (⭐1k)](https://github.com/GenericMappingTools/gmt) - Command-line tools for processing geographic data and making publication-quality maps and plots.
 *   [gnuplot](http://www.gnuplot.info/) - Command-line driven program for 2D and 3D plots, with many output formats.
 *   [Gource (⭐13k)](https://github.com/acaudwell/Gource) - Animated visualization of software version control history.
 *   [JSON Crack (⭐45k)](https://github.com/AykutSarac/jsoncrack.com) - Visualizes JSON, YAML, XML and CSV data as interactive graphs.
-*   [LabPlot (⭐491)](https://github.com/KDE/labplot) - KDE application for interactive scientific plotting, data analysis and visualization.
-*   [mcp-server-chart (⭐4.4k)](https://github.com/antvis/mcp-server-chart) - MCP server from AntV that lets AI agents generate more than 25 chart types.
+*   [LabPlot (⭐508)](https://github.com/KDE/labplot) - KDE application for interactive scientific plotting, data analysis and visualization.
+*   [mcp-server-chart (⭐4.5k)](https://github.com/antvis/mcp-server-chart) - MCP server from AntV that lets AI agents generate more than 25 chart types.
 *   [Orange (⭐5.8k)](https://github.com/biolab/orange3) - Visual programming tool for data mining, machine learning and interactive data visualization.
 *   [QGIS (⭐15k)](https://github.com/qgis/QGIS) - Desktop geographic information system for viewing, editing, analyzing and mapping geospatial data.
 *   [Sampler (⭐15k)](https://github.com/sqshq/sampler) - Terminal dashboard that runs shell commands and visualizes their output, configured with YAML.
@@ -401,34 +444,34 @@ A curated list of awesome data visualization libraries and resources.
 *   [SankeyMATIC (⭐1.4k)](https://github.com/nowthis/sankeymatic) - Web tool for building Sankey diagrams from a plain-text description of flows.
 *   [sqliteviz (⭐2.4k)](https://github.com/lana-k/sqliteviz) - Browser app that loads CSV, JSON or SQLite files, runs SQL and charts the results offline.
 *   [ttyplot (⭐1.4k)](https://github.com/tenox7/ttyplot) - Real-time terminal plotting utility that reads data from standard input.
-*   [uMap (⭐1.6k)](https://github.com/umap-project/umap) - Web app for creating maps with OpenStreetMap layers and embedding them in websites.
-*   [VisiData (⭐9.5k)](https://github.com/saulpw/visidata) - Terminal spreadsheet multitool for exploring and arranging tabular data, with basic plotting.
+*   [uMap (⭐1.7k)](https://github.com/umap-project/umap) - Web app for creating maps with OpenStreetMap layers and embedding them in websites.
+*   [VisiData (⭐9.6k)](https://github.com/saulpw/visidata) - Terminal spreadsheet multitool for exploring and arranging tabular data, with basic plotting.
 
 ## [Oct 05 - Oct 11, 2026](/content/2026/40/README.md)
 
 ### JavaScript tools / Charting libraries
 
 *   [Glyph (⭐4)](https://github.com/seanhanca/glyph) - Deterministic chart library that renders the same JSON spec to identical SVG on every platform, with DuckDB inside and an MCP server for AI agents.
-*   [Observable Plot (⭐5.4k)](https://github.com/observablehq/plot) - A JavaScript library for exploratory data visualization.
+*   [Observable Plot (⭐5.5k)](https://github.com/observablehq/plot) - A JavaScript library for exploratory data visualization.
 
 ### JavaScript tools / Charting libraries for graphs
 
-*   [Vizdom (⭐193)](https://github.com/vizdom-dev/vizdom) - A declarative graph layout and rendering engine for Javascript/Typescript powered by Rust/WebAssembly.
+*   [Vizdom (⭐192)](https://github.com/vizdom-dev/vizdom) - A declarative graph layout and rendering engine for Javascript/Typescript powered by Rust/WebAssembly.
 
 ### JavaScript tools / Financial charts
 
-*   [dxcharts-lite (⭐103)](https://github.com/devexperts/dxcharts-lite) - Flexible financial charting library based on HTML5 canvas.
+*   [dxcharts-lite (⭐106)](https://github.com/devexperts/dxcharts-lite) - Flexible financial charting library based on HTML5 canvas.
 
 ### JavaScript tools / Maps
 
 *   [CanvasGlobe (⭐0)](https://github.com/Shree-hari/canvas-globe) - Interactive Canvas 2D globes and flat world maps for JavaScript and React.
-*   [Globedots (⭐2)](https://github.com/swamoth/globedots) - Dot-matrix WebGL2 globe in 17 kB with markers, arcs, labels, heat maps, and a day-night line.
-*   [Pharos AI](https://conflicts.app) - Open-source OSINT conflict-tracking dashboard with geospatial visualization using Deck.gl, MapLibre, and React. ([Source Code (⭐187)](https://github.com/Juliusolsson05/pharos-ai))
+*   [Globedots (⭐3)](https://github.com/swamoth/globedots) - Dot-matrix WebGL2 globe in 17 kB with markers, arcs, labels, heat maps, and a day-night line.
+*   [Pharos AI](https://conflicts.app) - Open-source OSINT conflict-tracking dashboard with geospatial visualization using Deck.gl, MapLibre, and React. ([Source Code (⭐191)](https://github.com/Juliusolsson05/pharos-ai))
 *   [VectorAtlas](https://vectoratlas.menelabs.com/) - Free, 80KB SVG world map with one path per country, id-keyed by ISO 3166-1 alpha-2 code, ready for choropleths.
 
 ### JavaScript tools / React
 
-*   [Graphic Walker (⭐3.3k)](https://github.com/Kanaries/graphic-walker) - An embeddable React component that functions as an open source alternative to Tableau, which allows data scientists to analyze data and visualize patterns with simple drag-and-drop operations.
+*   [Graphic Walker (⭐3.5k)](https://github.com/Kanaries/graphic-walker) - An embeddable React component that functions as an open source alternative to Tableau, which allows data scientists to analyze data and visualize patterns with simple drag-and-drop operations.
 
 ### JavaScript tools / Misc
 
@@ -441,14 +484,14 @@ A curated list of awesome data visualization libraries and resources.
 
 ### Machine Learning tools / Misc
 
-*   [Comet (⭐175)](https://github.com/comet-ml/comet-examples) - An MLOps platform for tracking, visualizing, and debugging your machine learning workflows from training straight through to production.
-*   [Opik (⭐23k)](https://github.com/comet-ml/opik) - Formerly CometLLM. Debug, evaluate, and monitor LLM applications with tracing and dashboards.
-*   [Phoenix (⭐12k)](https://github.com/Arize-ai/phoenix) - ML observability in a notebook with UMAP visualizations
+*   [Comet (⭐177)](https://github.com/comet-ml/comet-examples) - An MLOps platform for tracking, visualizing, and debugging your machine learning workflows from training straight through to production.
+*   [Opik (⭐24k)](https://github.com/comet-ml/opik) - Formerly CometLLM. Debug, evaluate, and monitor LLM applications with tracing and dashboards.
+*   [Phoenix (⭐13k)](https://github.com/Arize-ai/phoenix) - ML observability in a notebook with UMAP visualizations
 
 ### Python tools / Matplotlib extensions
 
 *   [Quibbler (⭐334)](https://github.com/Technion-Kishony-lab/quibbler) - Your data and anything you plot is effortlessly live and interactive.
-*   [syd (⭐30)](https://github.com/landoskape/syd) - A package for making GUIs around matplotlib figures easy, fast, and streamlined.
+*   [syd (⭐31)](https://github.com/landoskape/syd) - A package for making GUIs around matplotlib figures easy, fast, and streamlined.
 
 ### Python tools / Interactive web charts
 
@@ -465,17 +508,17 @@ A curated list of awesome data visualization libraries and resources.
 
 ### Python tools / Terminal plotting
 
-*   [uniplot (⭐461)](https://github.com/olavolav/uniplot) - Lightweight plotting to the terminal. 4x resolution via Unicode.
+*   [uniplot (⭐462)](https://github.com/olavolav/uniplot) - Lightweight plotting to the terminal. 4x resolution via Unicode.
 
 ### Rust tools / Text visualization
 
-*   [malevich (⭐101)](https://github.com/shergin/malevich) - Terminal plotting: line, scatter, bar, histogram, heatmap, box plot, violin and more, with automatic axes.
+*   [malevich (⭐209)](https://github.com/shergin/malevich) - Terminal plotting: line, scatter, bar, histogram, heatmap, box plot, violin and more, with automatic axes.
 
 ### Other tools / Text visualization
 
 *   [csvtodashboard](https://csvtodashboard.com) - Turn a CSV or Excel file into an auto-built dashboard in the browser - client-side, no upload.
-*   [DAC (⭐801)](https://github.com/bruin-data/dac) - Dashboard-as-code tool that builds interactive dashboards from YAML and TSX definitions
-*   [ink-uplot (⭐1)](https://github.com/planadecu/ink-uplot) - Render uPlot charts in the terminal (React Ink) with truecolor Unicode and kitty/sixel/iTerm2 graphics.
+*   [DAC (⭐812)](https://github.com/bruin-data/dac) - Dashboard-as-code tool that builds interactive dashboards from YAML and TSX definitions
+*   [ink-uplot (⭐2)](https://github.com/planadecu/ink-uplot) - Render uPlot charts in the terminal (React Ink) with truecolor Unicode and kitty/sixel/iTerm2 graphics.
 *   [Plotivy](https://plotivy.app/) - Scientific data visualization tool, with AI-generated reproducible Python code, and research-oriented design best practices built in.
 *   [RATH (⭐4.7k)](https://github.com/Kanaries/Rath) - Automatic Exploratory Data Analysis & Data Visualization tool which is powered by an AI-assisted Augmented Analytics engine.
 *   [Resseract Lite (⭐7)](https://github.com/abistarun/resseract-lite) - A Data Analytics and Visualization Tool with flexible architecture to visualize and analyse data
@@ -492,7 +535,7 @@ A curated list of awesome data visualization libraries and resources.
 *   [Plottie](https://plottie.art) - Open-access library of scientific plots for inspiration and AI visualization tool.
 *   [The Planet Thinks](https://theplanetthinks.com/) - Real-time visualization of Wikipedia edits on a 3D globe
 *   [VivaMap](https://vivamap.ch) - Interactive quality-of-life map of Swiss and Dutch municipalities, scored on an H3 hexagon grid.
-*   [Marble Taxonomy Explorer](https://ashutoshsinghpr7.github.io/marble-taxonomy-explorer/) - Interactive knowledge graph visualization of 1,590 learning topics using Cytoscape.js with force-directed, concentric, and BFS layouts. [Source (⭐11)](https://github.com/ashutoshsinghpr7/marble-taxonomy-explorer)
+*   [Marble Taxonomy Explorer](https://ashutoshsinghpr7.github.io/marble-taxonomy-explorer/) - Interactive knowledge graph visualization of 1,590 learning topics using Cytoscape.js with force-directed, concentric, and BFS layouts. [Source (⭐13)](https://github.com/ashutoshsinghpr7/marble-taxonomy-explorer)
 *   [Hal9](https://hal9.com) is the corporate sponsor.
 
 ## [Feb 14 - Feb 20, 2022](/content/2022/7/README.md)
@@ -505,7 +548,7 @@ A curated list of awesome data visualization libraries and resources.
 
 ### Python tools / 3D and scientific visualization
 
-*   [pptk (⭐636)](https://github.com/heremaps/pptk) - Visualize and work with 2D/3D pointclouds
+*   [pptk (⭐637)](https://github.com/heremaps/pptk) - Visualize and work with 2D/3D pointclouds
 
 ## [Dec 13 - Dec 19, 2021](/content/2021/50/README.md)
 
@@ -521,7 +564,7 @@ A curated list of awesome data visualization libraries and resources.
 
 *   [Dipper (⭐29)](https://github.com/antvis/dipper) - Map application development framework powered by L7, maintained by Alibaba.
 *   [L7 (⭐4.1k)](https://github.com/antvis/L7) - Large-scale WebGL-powered Geospatial Data Visualization analysis framework, maintained by Alibaba
-*   [L7 Plot (⭐92)](https://github.com/antvis/L7Plot) - Geospatial Visualization Chart Library, maintained by Alibaba
+*   [L7 Plot (⭐94)](https://github.com/antvis/L7Plot) - Geospatial Visualization Chart Library, maintained by Alibaba
 
 ### JavaScript tools / React
 
@@ -641,7 +684,7 @@ A curated list of awesome data visualization libraries and resources.
 
 ### JavaScript tools / Charting libraries
 
-*   [Vizzu (⭐2k)](https://github.com/vizzuhq/vizzu-lib) - Library for animated data visualizations and data stories.
+*   [Vizzu (⭐2.1k)](https://github.com/vizzuhq/vizzu-lib) - Library for animated data visualizations and data stories.
 
 ## [Oct 05 - Oct 11, 2020](/content/2020/40/README.md)
 
@@ -746,7 +789,7 @@ A curated list of awesome data visualization libraries and resources.
 
 ### JavaScript tools / React
 
-*   [React Svg Textures (⭐32)](https://github.com/finnfiddle/react-svg-textures) - Textures.js ported to React. Fully isomorphic.
+*   [React Svg Textures (⭐31)](https://github.com/finnfiddle/react-svg-textures) - Textures.js ported to React. Fully isomorphic.
 
 ## [Dec 04 - Dec 10, 2017](/content/2017/49/README.md)
 

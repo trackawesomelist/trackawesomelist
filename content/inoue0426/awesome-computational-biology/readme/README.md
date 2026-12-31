@@ -79,30 +79,38 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
         *   [Clinical Trial](#clinical-trial)
     *   [Benchmarks & Datasets](#benchmarks--datasets)
     *   [API](#api)
-    *   [Preprocessing Tools](#preprocessing-tools)
+    *   [Toolkits & Analysis Methods](#toolkits--analysis-methods)
+        *   [Core Libraries & Workflow Tools](#core-libraries--workflow-tools)
+        *   [Quantification & Alignment](#quantification--alignment)
+        *   [Single-Cell Analysis](#single-cell-analysis)
+        *   [Spatial Omics Analysis](#spatial-omics-analysis)
+        *   [Perturbation Analysis & Benchmarking](#perturbation-analysis--benchmarking)
+        *   [Multi-Omics Analysis](#multi-omics-analysis)
+        *   [Molecular Simulation](#molecular-simulation)
     *   [Machine Learning Tasks and Models](#machine-learning-tasks-and-models)
-        *   [Drug Discovery](#drug-discovery)
+        *   [Perturbation & Treatment Response](#perturbation--treatment-response)
+            *   [Chemical Perturbation Prediction](#chemical-perturbation-prediction)
+            *   [Genetic Perturbation Prediction](#genetic-perturbation-prediction)
+            *   [General & Combinatorial Perturbation Prediction](#general--combinatorial-perturbation-prediction)
+            *   [Perturbation Foundation Models](#perturbation-foundation-models)
             *   [Drug Response Prediction](#drug-response-prediction)
-            *   [Drug Perturbation](#drug-perturbation)
             *   [Drug Repurposing](#drug-repurposing)
-            *   [Drug Target Interaction](#drug-target-interaction)
-            *   [Compound-Protein Interaction](#compound-protein-interaction)
-            *   [Molecular Generation](#molecular-generation)
-        *   [Protein Property Prediction](#protein-property-prediction)
-        *   [LLM for Biology](#llm-for-biology)
+        *   [Drug Discovery](#drug-discovery)
+            *   [Compound-Protein Interaction & Target Prediction](#compound-protein-interaction--target-prediction)
+            *   [Molecular Generation & Design](#molecular-generation--design)
+            *   [Docking & Structure-Based Design](#docking--structure-based-design)
+        *   [Protein Models](#protein-models)
+            *   [Protein Representation & Property Prediction](#protein-representation--property-prediction)
+            *   [Protein Structure Prediction & Design](#protein-structure-prediction--design)
         *   [Foundation Models](#foundation-models)
-            *   [Single-cell Foundation Models](#single-cell-foundation-models)
-                *   [Transcriptomics Foundation Models](#transcriptomics-foundation-models)
-                *   [Spatial Foundation Models](#spatial-foundation-models)
-                *   [Multi-Omics Foundation Models](#multi-omics-foundation-models)
-                *   [Domain Alignment](#domain-alignment)
+            *   [Transcriptomics Foundation Models](#transcriptomics-foundation-models)
+            *   [Spatial & Histopathology Foundation Models](#spatial--histopathology-foundation-models)
+            *   [Multi-Omics & Proteomics Representation Models](#multi-omics--proteomics-representation-models)
+            *   [Epigenomics & Chromatin Foundation Models](#epigenomics--chromatin-foundation-models)
+            *   [Genomics, RNA & Cancer Genome Foundation Models](#genomics-rna--cancer-genome-foundation-models)
             *   [Compound Foundation Models](#compound-foundation-models)
-                *   [Compound Embedding](#compound-embedding)
-            *   [Protein Foundation Models](#protein-foundation-models)
-                *   [Pre-trained Embedding](#pre-trained-embedding)
-                *   [Protein Structure Prediction and Design](#protein-structure-prediction-and-design)
-            *   [Multi-Modal Foundation Models](#multi-modal-foundation-models)
-            *   [Genomics Foundation Models](#genomics-foundation-models)
+            *   [Biomedical Language & Multimodal Models](#biomedical-language--multimodal-models)
+        *   [Agentic AI for Biology](#agentic-ai-for-biology)
 
 ***
 
@@ -155,6 +163,7 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
 *   [PROTEIN DATA BANK (PDB)](https://www.rcsb.org/) — 3D structures of proteins, nucleic acids, complexes.
 *   [UniProt](https://www.uniprot.org/) — Functional information on proteins.
 *   [AlphaFold Protein Structure Database](https://alphafold.ebi.ac.uk/api-docs) — 3D protein structure predictions.
+*   [ESM Atlas](https://esmatlas.com) — Predicted protein structures and sparse-autoencoder features for billions of protein sequences, including metagenomic proteins.
 *   [RCSB Protein Data Bank](https://www.rcsb.org/) — Repository for structural data of biological molecules.
 *   [Critical Assessment of Structure Prediction (CASP)](https://predictioncenter.org/) — Assessing methods for protein structure prediction.
 *   [Uniclust](https://uniclust.mmseqs.com/) — Clustered protein sequence databases.
@@ -207,6 +216,7 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
 #### Drug (Cell Line) Response
 
 *   [NCI60](https://dtp.cancer.gov/discovery_development/nci-60/) — Focuses on 60 cancer cell lines and many drugs.
+*   [Hagai et al. 2018 Cross-Species Innate Immune Stimulation](https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-6754) — Single-cell RNA-seq of mononuclear phagocytes from mouse, rat, rabbit, and pig under LPS stimulation, with related fibroblast immune-stimulation data.
 *   [Genomics of Drug Sensitivity in Cancer (GDSC)](https://www.cancerrxgene.org/) — Drug sensitivity for \~1000 human cancer cell lines and hundreds of compounds.
 *   [Cancer Cell Line Encyclopedia](https://sites.broadinstitute.org/ccle/) — Database of \~1000 cancer cell lines.
 *   [CellMiner Cross Database (CellMinerCDB)](https://discover.nci.nih.gov/cellminercdb/) — Integrates multiple cancer cell line databases.
@@ -264,13 +274,23 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
 
 *   [Cancer Therapeutics Response Portal (CTRP)](https://portals.broadinstitute.org/ctrp/) — Drug sensitivity profiles across \~900 cancer cell lines for >400 compounds.
 
+*   [Cell Painting Gallery (⭐144)](https://github.com/broadinstitute/cellpainting-gallery) — Open collection of Cell Painting image-based profiling datasets with images, extracted features, and harmonized metadata (CC0).
+
 *   [Chem-PerturBridge (⭐7)](https://github.com/theislab/Chem-PerturBridge) — Harmonized compendium and processing pipelines for small-molecule perturbation transcriptomics across heterogeneous assays and gene panels.
+
+*   [Dong et al. 2023 PBMC Cytokine Stimulation](https://datadryad.org/dataset/doi:10.5061/dryad.4xgxd25g1) — Single-cell RNA-seq of human PBMCs from multiple donors under acute and chronic single and combinatorial cytokine stimulations.
+
+*   [EmeraldBay](https://huggingface.co/datasets/tahoebio/EmeraldBay) — Single-cell cancer drug perturbation dataset with more than 1.8 million profiles across 52 cell lines and 91 treatments, paired with five-day growth-rate measurements.
 
 *   [GSE191127 Breast Cancer Pre/Post Chemotherapy](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE191127) — Bulk RNA-seq and genomics from matched pre- and post-neoadjuvant chemotherapy breast tumors with treatment outcomes.
 
 *   [Genomics of Drug Sensitivity in Cancer (GDSC)](https://www.cancerrxgene.org/) — Drug sensitivity for \~1000 human cancer cell lines and hundreds of compounds.
 
+*   [Genentech Cell Line Screening Initiative (gCSI)](https://zenodo.org/records/4742696) — Genentech drug sensitivity screen across 788 cancer cell lines and 44 drugs with RNA-seq, mutation, and copy-number profiles; harmonized PharmacoSet distributed via ORCESTRA/Zenodo under CC BY 4.0.
+
 *   [JUMP Cell Painting Datasets (⭐195)](https://github.com/jump-cellpainting/datasets) — Consortium-scale cell imaging perturbation datasets (chemical and genetic) for phenotypic profiling and drug discovery research.
+
+*   [Kang et al. 2018 IFN-β PBMC Stimulation](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE96583) — Multiplexed single-cell RNA-seq of PBMCs from eight donors with and without six-hour interferon-β stimulation.
 
 *   [LINCS L1000](https://lincsproject.org/LINCS/tools/workflows/find-the-best-place-to-obtain-the-lincs-l1000-data) — Gene expression profiles (978 landmark genes) for >20,000 chemical and genetic perturbations across cell lines.
 
@@ -284,29 +304,49 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
 
 *   [Novartis Perturbation Dataset (⭐7)](https://github.com/theislab/Chem-PerturBridge) — Large chemical perturbation transcriptomic screen used in Chem-PerturBridge; the Bison benchmark view contains 46,748 profiles and 3,770 molecules.
 
-*   [OP3 (⭐7)](https://github.com/theislab/Chem-PerturBridge) — Chemical perturbation dataset used by Chem-PerturBridge and the Bison unseen-compound benchmark; the Bison benchmark view contains 1,813 profiles, 138 molecules, and 4 cellular contexts.
+*   [Novartis PDX Encyclopedia (PDXE)](https://doi.org/10.1038/nm.3954) — \~1,000 patient-derived xenograft models screened in vivo against 62 treatments across six indications using a 1x1x1 design; response and molecular data available through the Gao et al. 2015 supplementary data and the Xeva Bioconductor package, while the models themselves are not distributed.
+
+*   [OP3](https://openproblems.bio/benchmarks/perturbation_prediction/) — Single-cell chemical perturbation benchmark profiling 146 compounds in PBMCs from three donors across T, B, NK, and myeloid cell populations.
+
+*   [Parse 10M PBMC Cytokine Screen](https://www.parsebiosciences.com/datasets/10-million-human-pbmcs-in-a-single-experiment/) — Single-cell RNA-seq of 9,697,974 PBMCs from 12 human donors treated with 90 cytokines or PBS control for 24 hours.
 
 *   [PDX-Atlas](https://muralportal.pdxatlas.org/) — Portal integrating clinical, genomic, transcriptomic, and drug-response data from patient-derived xenograft models.
+
+*   [PERISCOPE](https://broadinstitute.github.io/cellpainting-gallery/complete_datasets.html) — Genome-wide pooled CRISPR knockout Cell Painting atlas profiling more than 20,000 single-gene knockouts in over 30 million A549 and HeLa cells.
+
+*   [PerturBase](http://www.perturbase.cn/) — Database of 122 single-cell perturbation datasets from 46 studies, spanning about 5 million cells and genetic, chemical, and multimodal perturbations.
+
+*   [PharmacoDB](https://pharmacodb.ca/) — Integrative database harmonizing major cancer pharmacogenomic datasets (including GDSC, CTRP, CCLE, PRISM, gCSI, and NCI-60) for cross-study comparison of drug dose-response data.
 
 *   [PharmGKB](https://www.pharmgkb.org/) — Curated pharmacogenomics dataset linking genetic variants to drug response phenotypes across thousands of drugs.
 
 *   [PRISM](https://depmap.org/portal/prism/) — Cancer drug sensitivity profiling of >4,500 drugs across >900 cancer cell lines using pooled-cell-line barcoding.
 
-*   [sci-Plex](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE139944) — Single-cell chemical perturbation screen of \~650,000 transcriptomes across three cancer cell lines, 188 compounds, and four doses.
+*   [RxRx Datasets (⭐29)](https://github.com/recursionpharma/rxrx-datasets) — Recursion public Cell Painting datasets (RxRx1, RxRx2, RxRx3, and others) spanning siRNA, CRISPR knockout, and compound perturbations.
+
+*   [sci-Plex](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE139944) — sciPlex3 large single-cell chemical perturbation screen of about 650,000 transcriptomes across A549, MCF7, and K562 cells exposed to 188 compounds at four doses.
+
+*   [sci-Plex 4 HDACi Phenocopy Rescue](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM4150379) — Combinatorial chemical perturbation screen testing whether HDAC inhibitor combinations phenocopy or rescue one another.
 
 *   [scPerturb (⭐196)](https://github.com/sanderlab/scPerturb) — Curated and continuously updated single-cell perturbation data resource spanning CRISPR and drug perturbation studies.
 
 *   [Tahoe-100M](https://huggingface.co/datasets/tahoebio/Tahoe-100M) — Giga-scale single-cell perturbation atlas with >100 million profiles from 50 cancer cell lines exposed to \~1,100 small molecules.
 
+*   [TISCH2](https://tisch.comp-genomics.org/) — Tumor immune single-cell hub with 190 human and mouse tumor scRNA-seq datasets, about 6 million cells, and treatment-annotated clinical cohorts.
+
 *   [VCPI-0001 (⭐7)](https://github.com/theislab/Chem-PerturBridge) — Bulk chemical perturbation dataset used in Chem-PerturBridge; the Bison benchmark view contains 27,517 profiles and 2,272 molecules in one cellular context.
 
 *   [VCPI-0002 (⭐7)](https://github.com/theislab/Chem-PerturBridge) — Bulk chemical perturbation dataset used in Chem-PerturBridge; the Bison benchmark view contains 18,139 profiles and 1,488 molecules in one cellular context.
+
+*   [Weinreb et al. 2020 LARRY Cytokine Perturbation](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE140802) — Lineage-barcoded single-cell RNA-seq of mouse hematopoietic differentiation under cytokine perturbations across time.
 
 ### Genetic Perturbation & Perturb-seq
 
 *   [scPerturbBench (TianGzlab / PerturbArena) (⭐12)](https://github.com/TianGzlab/scPerturbBench) — Benchmark of single-cell genetic perturbation prediction covering unseen perturbations, combinations, cell-state transfer, and 24 evaluation metrics.
 
 *   [scPerturBench (BM2 Lab) (⭐113)](https://github.com/bm2-lab/scPerturBench) — Benchmark comparing 27 single-cell perturbation-response prediction methods across 29 genetic and chemical perturbation datasets.
+
+*   [Perturbation Catalogue](https://www.ebi.ac.uk/perturbation-catalogue) — EMBL-EBI/Open Targets harmonized catalogue of human genetic perturbation data spanning CRISPR screens, variant-effect assays, and Perturb-seq.
 
 *   [Dixit et al. 2016 Perturb-seq](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE90063) — Pooled CRISPR knockout with single-cell RNA-seq across K562 and dendritic-cell screens, including stimulated conditions and combinatorial perturbations.
 
@@ -326,12 +366,39 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
 
 *   [Frangieh et al. 2021 Perturb-CITE-seq](https://singlecell.broadinstitute.org/single_cell/study/SCP1064/multi-modal-pooled-perturb-cite-seq-screens-in-patient-models-define-novel-mechanisms-of-cancer-immune-evasion) — Multimodal CRISPR knockout screen with RNA and surface-protein readouts in patient-derived melanoma models under immune-related conditions.
 
+*   [Papalexi et al. 2021 ECCITE-seq](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE153056) — Multimodal pooled CRISPR screen in stimulated THP-1 cells measuring transcriptomes, surface proteins, guide identity, and cell hashing in the same cells.
+
+*   [Tian et al. 2021 CRISPRi/a iPSC-Derived Neurons](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE152988) — Genome-wide CRISPRi and CRISPRa screens in human iPSC-derived neurons, with focused CROP-seq transcriptomic profiling of hit genes.
+
+*   [Nadig et al. 2025 HepG2/Jurkat Essential Perturb-seq](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE264667) — CRISPRi Perturb-seq targeting 2,393 common essential genes in each of the HepG2 and Jurkat cell lines.
+
+*   [Jiang et al. 2025 Signaling Perturb-seq](https://doi.org/10.5281/zenodo.14518762) — CRISPRi Perturb-seq of signaling regulators with more than 1,500 perturbations across six cell lines and five signaling contexts.
+
+*   [Joung et al. 2023 Transcription Factor Atlas](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE217460) — Pooled ORF overexpression atlas of more than 3,500 human transcription-factor isoforms in embryonic stem cells with single-cell transcriptomic readout.
+
+*   [KOLF2.1J Perturbation Cell Atlas](https://y-doctor.github.io/KOLF2.1J_Perturbation_Cell_Atlas/) — Genome-scale CRISPRi Perturb-seq atlas in KOLF2.1J human iPSCs, mapping 11,692 perturbed genes across more than 2.5 million cells.
+
+*   [X-Atlas/Orion](https://huggingface.co/datasets/Xaira-Therapeutics/X-Atlas-Orion) — Genome-wide CRISPRi Perturb-seq atlas of about 8 million HCT116 and HEK293T cells targeting 18,903 human protein-coding genes.
+
+*   [X-Atlas/Pisces](https://huggingface.co/datasets/Xaira-Therapeutics/X-Atlas-Pisces) — CRISPRi Perturb-seq atlas reporting 25.6 million perturbed single-cell transcriptomes across 16 cellular contexts, with a public subset release.
+
+*   [Zhu et al. 2026 Primary Human CD4+ T Cell Perturb-seq](https://virtualcellmodels.cziscience.com/dataset/genome-scale-tcell-perturb-seq) — Genome-scale CRISPRi Perturb-seq across about 22 million primary human CD4+ T cells from four donors at rest and after 8- and 48-hour stimulation.
+
+*   [ZSCAPE](https://cole-trapnell-lab.github.io/zscape/) — Zebrafish embryo single-cell atlas spanning 19 developmental timepoints and 23 genetic perturbations, with reference, genetic-perturbation, and temperature-perturbation collections totaling about 3.2 million cells.
+
+*   [Virtual Cell Challenge Datasets](https://virtualcellchallenge.org/datasets) — Arc Institute perturbation benchmarks, including the 2025 H1 hESC dataset and the 2026 zero-shot challenge across six anonymized cellular contexts.
+
 ### Single-Cell & Spatial
 
+*   [Arc Virtual Cell Atlas](https://arcinstitute.org/tools/virtualcellatlas) — Umbrella collection of observational and perturbational single-cell resources, including scBaseCount, Tahoe-100M, and Virtual Cell Challenge data, spanning more than 600 million cells.
+*   [CZ CELLxGENE Census](https://chanzuckerberg.github.io/cellxgene-census/cellxgene_census_docsite_data_release_info.html) — Versioned, programmatic single-cell corpus; the 2025-11-08 LTS release contains 1,845 datasets and about 125 million unique cells across five species.
+*   [HEST-1k (⭐463)](https://github.com/mahmoodlab/hest) — Paired spatial transcriptomics and H\&E whole-slide image collection spanning more than 1,200 samples, 26 organs, and human and mouse tissues, with a gene-expression-from-histology benchmark.
 *   [HEST Xenium virtual spatial transcriptomics](https://huggingface.co/datasets/ratschlab/HEST_Xenium_virtual_spatial_transcriptomics) — DeepSpot-M predicted transcriptome-wide ST for 59 HEST-1k 10x Xenium samples (\~13.3M cells) (gated). Paper: [DeepSpot-M](https://www.medrxiv.org/content/10.64898/2026.06.19.26356060v1).
 *   [scIB (Single-cell Integration Benchmarks) (⭐438)](https://github.com/theislab/scib) — Comprehensive benchmarking framework for single-cell data integration methods.
 *   [Tabula Muris](https://tabula-muris.ds.czbiohub.org/) — Comprehensive single-cell atlas of 20 mouse organs and tissues, enabling cross-tissue and cross-species comparisons.
 *   [Tabula Sapiens](https://tabula-sapiens-portal.ds.czbiohub.org/) — Comprehensive human single-cell atlas of \~500K cells from 24 organs and tissues across multiple donors.
+*   [Zebrahub](https://zebrahub.sf.czbiohub.org/transcriptomics) — Multimodal zebrafish developmental atlas combining single-embryo scRNA-seq from 40 embryos and about 120,000 cells across ten stages with light-sheet lineage imaging.
+*   [Zebrahub-Multiome](https://zebrahub.sf.czbiohub.org/epigenomics) — Time-resolved zebrafish embryogenesis atlas with paired single-cell RNA and chromatin-accessibility profiles from 94,562 cells across six stages from 10 to 24 hours post-fertilization.
 *   [TCGA virtual spatial transcriptomics atlas](https://huggingface.co/datasets/ratschlab/TCGA_virtual_spatial_transcriptomics_atlas) — DeepSpot-M predicted transcriptome-wide ST for TCGA H\&E (FF + FFPE; 28,664 slides / 32 cancer types; gated). Paper: [DeepSpot-M](https://www.medrxiv.org/content/10.64898/2026.06.19.26356060v1).
 
 ### Molecular, Protein & Drug Discovery
@@ -384,85 +451,117 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
 
 ***
 
-## Preprocessing Tools
+## Toolkits & Analysis Methods
+
+### Core Libraries & Workflow Tools
 
 *   [SpatialData](https://spatialdata.scverse.org/) — Interoperable data structures and tooling for spatial omics, microscopy images, coordinates, segmentation shapes, and annotations.
-
 *   [Chemistry Development Kit (⭐617)](https://github.com/cdk/cdk) — Cheminformatics software & machine learning tools.
-
 *   [Biopython](https://biopython.org/) — Collection of Python tools for biological computation including sequence analysis, structure parsing, and database access.
-
-*   [FlashDeconv (⭐26)](https://github.com/cafferychen777/flashdeconv) — High-performance spatial transcriptomics deconvolution (\~1M spots in \~3 min).
-
 *   [RDKit (⭐3.8k)](https://github.com/rdkit/rdkit) — Cheminformatics software & machine learning toolkit.
-
+*   [ParetoMol](https://paretomol.com) — Browser-based tool for multi-objective molecular property analysis and Pareto ranking, with optional ADMET predictions.
 *   [DeepChem (⭐7.2k)](https://github.com/deepchem/deepchem) — Deep learning library for drug discovery, quantum chemistry, and materials science.
-
-*   [ChatSpatial (⭐51)](https://github.com/cafferychen777/ChatSpatial) — MCP server for spatial transcriptomics analysis via natural language.
-
 *   [Scanpy](https://scanpy.readthedocs.io/en/stable/) — Python library for scRNA-seq analysis.
-
 *   [Seurat](https://satijalab.org/seurat/) — R library for scRNA-seq analysis.
-
 *   [scvi-tools](https://scvi-tools.org/) — Probabilistic models for single-cell omics data analysis.
-
-*   [CellTypist (⭐517)](https://github.com/Teichlab/celltypist) — Automated cell type annotation for scRNA-seq.
-
 *   [Squidpy](https://squidpy.readthedocs.io/) — Python library for spatial single-cell analysis.
+*   [AutoZyme (⭐83)](https://github.com/ElliotXie/autozyme) — Autonomous agentic framework that speeds up bioinformatics software (e.g. Scanpy, Seurat) on CPUs while preserving the original results.
+*   [SeqBench](https://seqbench.com/) — Web-based molecular biology sequence workbench for primer design, cloning simulation (Gibson, Golden Gate, restriction digest), CRISPR guide RNA design, and sequence analysis, with a public REST API, OpenAPI 3.1 spec, and MCP server.
 
-*   [GROMACS](https://www.gromacs.org/) — Molecular dynamics simulation package for biochemical molecules.
-
-*   [MDAnalysis](https://www.mdanalysis.org/) — Python library for analyzing and altering molecular dynamics simulation trajectories.
-
-*   [OpenMM](https://openmm.org/) — High-performance toolkit for molecular simulation and GPU-accelerated MD.
-
-*   [scVelo (⭐520)](https://github.com/theislab/scvelo) — RNA velocity estimation for single-cell transcriptomics, inferring the direction and speed of cell differentiation.
+### Quantification & Alignment
 
 *   [STAR (⭐2.3k)](https://github.com/alexdobin/STAR) — Ultrafast universal RNA-seq aligner with support for spliced alignment and single-cell quantification via STARsolo.
-
 *   [kallisto](https://pachterlab.github.io/kallisto/) — Near-optimal RNA-seq quantification using pseudoalignment for fast transcript abundance estimation.
 
+### Single-Cell Analysis
+
+*   [CellTypist (⭐517)](https://github.com/Teichlab/celltypist) — Automated cell type annotation for scRNA-seq.
+*   [scVelo (⭐520)](https://github.com/theislab/scvelo) — RNA velocity estimation for single-cell transcriptomics, inferring the direction and speed of cell differentiation.
+*   [dynamo (⭐516)](https://github.com/aristoteleo/dynamo-release) — Analytical framework that infers absolute RNA velocity from conventional or metabolic-labeling scRNA-seq and reconstructs continuous transcriptomic vector fields for cell-fate prediction, differential geometry analysis, and in silico perturbation.
+*   [cellDancer (⭐74)](https://github.com/GuangyuWangLab2021/cellDancer) — Deep neural network relay velocity model that infers cell-specific transcription, splicing, and degradation rates for single-cell-resolution RNA velocity.
+*   [scTour (⭐87)](https://github.com/LiQian-XC/sctour) — Deep learning architecture that jointly infers developmental pseudotime, transcriptomic vector field, and latent space from single-cell genomics without spliced/unspliced discrimination.
+*   [MultiVelo (⭐128)](https://github.com/welch-lab/MultiVelo) — Multi-omic velocity model that extends RNA velocity with chromatin accessibility to estimate epigenome–transcriptome switch times, rate parameters, and time lags.
+*   [VeloVAE (⭐42)](https://github.com/welch-lab/VeloVAE) — Bayesian deep generative model (variational mixture of ODEs) that jointly infers latent cell time, cell state, and kinetic rate parameters for RNA velocity from scRNA-seq count data.
 *   [Harmony (⭐676)](https://github.com/immunogenomics/harmony) — Fast and scalable integration of single-cell data across datasets, conditions, technologies, and species.
-
 *   [Monocle3](https://cole-trapnell-lab.github.io/monocle3/) — Single-cell trajectory analysis tool for learning developmental trajectories and ordering cells in pseudotime.
-
 *   [CellChat (⭐785)](https://github.com/sqjin/CellChat) — Inference and analysis of cell-cell communication ligand-receptor networks from single-cell transcriptomics data.
-
 *   [SCENIC (⭐504)](https://github.com/aertslab/SCENIC) — Single-cell regulatory network inference and clustering linking transcription factors to co-expressed gene modules.
-
 *   [DoubletFinder (⭐579)](https://github.com/chris-mcginnis-ucsf/DoubletFinder) — Machine learning approach for detecting multiplet (doublet) artifacts in single-cell RNA-seq data.
-
 *   [Numbat (⭐234)](https://github.com/kharchenkolab/numbat) — Haplotype-aware copy number variation inference from single-cell RNA-seq using hidden Markov models.
-
 *   [CaSpER (⭐92)](https://github.com/akdess/CaSpER) — CNV identification and visualization by integrative analysis of single-cell or bulk RNA-seq data.
+*   [TIGON (⭐61)](https://github.com/yutongo/TIGON) — Neural optimal transport method for reconstructing growth and dynamic trajectories from single-cell transcriptomics.
+*   [LINGER (⭐145)](https://github.com/Durenlab/LINGER) — Neural network for gene regulatory network inference from single-cell multiome (RNA+ATAC-seq) data with bulk data pretraining.
+*   [sciPENN (⭐19)](https://github.com/jlakkis/sciPENN) — RNN-based method for simultaneous protein expression prediction, uncertainty estimation, and cell-type label transfer from CITE-seq and scRNA-seq data.
 
+### Spatial Omics Analysis
+
+*   [FlashDeconv (⭐26)](https://github.com/cafferychen777/flashdeconv) — High-performance spatial transcriptomics deconvolution (\~1M spots in \~3 min).
+*   [ChatSpatial (⭐51)](https://github.com/cafferychen777/ChatSpatial) — MCP server for spatial transcriptomics analysis via natural language.
 *   [CellCharter (⭐208)](https://github.com/CSOgroup/cellcharter) — Identification and characterization of spatial cell niches from spatial transcriptomics using VAEs and Gaussian mixture models.
-
 *   [STAGATE (⭐55)](https://github.com/RucDongLab/STAGATE) — Adaptive graph attention auto-encoder for spatial domain identification in spatial transcriptomics.
-
 *   [NCEM (⭐121)](https://github.com/theislab/ncem) — GNN-based model for learning intercellular communication from spatial graphs of cells.
-
 *   [DeepTalk (⭐32)](https://github.com/JiangBioLab/DeepTalk) — Graph attention network for deciphering cell-cell communication from spatial transcriptomics.
-
 *   [COMMOT (⭐155)](https://github.com/zcang/COMMOT) — Optimal transport-based framework for screening cell-cell communication in spatial transcriptomics.
 
-*   [TIGON (⭐61)](https://github.com/yutongo/TIGON) — Neural optimal transport method for reconstructing growth and dynamic trajectories from single-cell transcriptomics.
+### Perturbation Analysis & Benchmarking
 
-*   [LINGER (⭐145)](https://github.com/Durenlab/LINGER) — Neural network for gene regulatory network inference from single-cell multiome (RNA+ATAC-seq) data with bulk data pretraining.
+*   [pertpy (⭐365)](https://github.com/scverse/pertpy) — Python toolkit for single-cell perturbation data integration, annotation, and analysis of perturbation effects.
+*   [scArchon (⭐38)](https://github.com/hdsu-bioquant/scArchon) — Reproducible benchmarking toolkit for training and evaluating single-cell perturbation prediction models across biological contexts.
 
-*   [sciPENN (⭐19)](https://github.com/jlakkis/sciPENN) — RNN-based method for simultaneous protein expression prediction, uncertainty estimation, and cell-type label transfer from CITE-seq and scRNA-seq data.
+### Multi-Omics Analysis
 
 *   [MOGONET (⭐191)](https://github.com/txWang/MOGONET) — Multi-omics graph convolutional network framework for patient classification and biomarker identification.
 
-*   [AutoZyme (⭐83)](https://github.com/ElliotXie/autozyme) — Autonomous agentic framework that speeds up bioinformatics software (e.g. Scanpy, Seurat) on CPUs while preserving the original results.
+### Molecular Simulation
 
-*   [SeqBench](https://seqbench.com/) — Web-based molecular biology sequence workbench for primer design, cloning simulation (Gibson, Golden Gate, restriction digest), CRISPR guide RNA design, and sequence analysis, with a public REST API, OpenAPI 3.1 spec, and MCP server.
+*   [GROMACS](https://www.gromacs.org/) — Molecular dynamics simulation package for biochemical molecules.
+*   [MDAnalysis](https://www.mdanalysis.org/) — Python library for analyzing and altering molecular dynamics simulation trajectories.
+*   [OpenMM](https://openmm.org/) — High-performance toolkit for molecular simulation and GPU-accelerated MD.
 
 ***
 
 ## Machine Learning Tasks and Models
 
-### Drug Discovery
+### Perturbation & Treatment Response
+
+#### Chemical Perturbation Prediction
+
+*   [CMonge (⭐26)](https://github.com/AI4SCR/conditional-monge-gap) — Conditional optimal transport model for generalizable single-cell perturbation response prediction across drugs and doses.
+*   [chemCPA (⭐166)](https://github.com/theislab/chemCPA) — Compositional perturbation autoencoder for predicting single-cell transcriptional responses to unseen drug perturbations and dose combinations.
+*   [cycleCDR (⭐5)](https://github.com/hliulab/cycleCDR) — Interpretable cycle-consistency framework for modeling cellular responses to drug perturbations.
+*   [PRNet (⭐96)](https://github.com/Perturbation-Response-Prediction/PRnet) — Deep generative model for predicting transcriptional responses to novel chemical perturbations for drug discovery.
+*   [Bison](https://arxiv.org/abs/2609.32467) — Cross-dataset model for globally unseen-compound response prediction using a shared gene representation, discrete diffusion models, and matched drug-contrast supervision.
+*   [PrePR-CT (⭐9)](https://github.com/reem12345/Cell-Type-Specific-Graphs) — Graph-based model using cell-type-specific co-expression networks as inductive priors for small-data chemical perturbation response prediction.
+*   [XPert (⭐33)](https://github.com/GSanShui/XPert) — Knowledge-informed dual-branch Transformer for drug-induced transcriptional perturbation prediction across dose, time, and cellular context.
+
+#### Genetic Perturbation Prediction
+
+*   [GEARS (⭐437)](https://github.com/snap-stanford/GEARS) — Graph-based model for predicting transcriptional responses to single and combinatorial genetic perturbations using biological priors.
+*   [scGenePT (⭐34)](https://github.com/czi-ai/scGenePT) — scGPT-based model incorporating gene-level language embeddings for genetic perturbation response prediction.
+*   [scLAMBDA (⭐31)](https://github.com/gefeiwang/scLAMBDA) — Generative framework for single-cell transcriptional response prediction under single- and multi-gene perturbations.
+*   [CytoWave](https://arxiv.org/abs/2611.02311) — Perturbation-centric two-stage pretraining for single-cell genetic perturbation response prediction on a 24.7M-cell cross-species corpus (NeurIPS 2026).
+
+#### General & Combinatorial Perturbation Prediction
+
+*   [scGen (⭐365)](https://github.com/theislab/scgen) — Variational autoencoder that transfers learned perturbation shifts across cellular contexts.
+*   [CPA (⭐162)](https://github.com/theislab/cpa) — Compositional perturbation autoencoder for predicting cellular responses across perturbation combinations, doses, and biological contexts.
+*   [scDisInFact (⭐18)](https://github.com/ZhangLabGT/scDisInFact) — Disentangled single-cell model for multi-batch integration and condition-specific expression prediction.
+*   [CREST](https://arxiv.org/abs/2612.38195) — Contrastive learning framework that aligns context-conditioned perturbation queries and transcriptional responses for prediction and retrieval.
+*   [CellOT (⭐183)](https://github.com/bunnech/cellot) — Neural optimal transport framework for predicting single-cell responses to drug and genetic perturbations.
+*   [biolord (⭐102)](https://github.com/nitzanlab/biolord) — Deep generative model that disentangles known and unknown attributes for conditional generation of single-cell states.
+*   [PerturbNet (⭐69)](https://github.com/welch-lab/PerturbNet) — Conditional generative model for predicting distributions of single-cell states under unseen chemical and genetic perturbations.
+*   [PopPert (⭐4)](https://github.com/whd1125/PopPert) — Population-level joint-distribution model for single-cell perturbation prediction without cell-level correspondence.
+*   [CellFlow (⭐177)](https://github.com/theislab/CellFlow) — Conditional flow-matching framework for modeling and predicting cellular phenotypes under chemical, genetic, and other perturbations.
+*   [Prophet (⭐42)](https://github.com/theislab/prophet) — Transformer model for predicting cellular phenotypes under unseen chemical or genetic perturbations across heterogeneous assays and contexts.
+*   [TxPert (⭐56)](https://github.com/valence-labs/TxPert) — Knowledge-graph-informed latent-transfer model for transcriptomic perturbation prediction across unseen single perturbations, combinations, and cross-context settings.
+*   [Zo-1](https://arxiv.org/abs/2612.04139) — Retrieval-and-rescaling perturbation response model with no pretraining corpus (0.52M parameters), reporting state-of-the-art unseen-perturbation and cross-context transfer.
+
+#### Perturbation Foundation Models
+
+*   [State (⭐767)](https://github.com/ArcInstitute/state) — Transition model for predicting cellular perturbation responses across diverse contexts and sets of cells.
+*   [LPM (⭐55)](https://github.com/perturblib/perturblib) — Large perturbation model that jointly learns heterogeneous perturbation experiments by disentangling perturbation, readout, and context representations.
+*   [CellGemma](https://doi.org/10.64898/2026.12.02.770332) — Autoregressive language model for transcriptional response prediction across small-molecule, genetic, cytokine, and clinical perturbations, trained on 564M+ single-cell profiles.
+*   [CellxPert](https://arxiv.org/abs/2605.00930) — Multi-omics single-cell foundation model with inference-time MCMC steering for in-silico perturbation prediction.
 
 #### Drug Response Prediction
 
@@ -480,35 +579,18 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
 *   [THERAPI (⭐2)](https://github.com/Sunginyoung/THERAPI) — Cell-line-to-patient transfer framework that aligns tumor transcriptomes with cancer cell lines and integrates perturbation and gene-level representations for patient drug response prediction.
 *   [EXPRESSO](https://doi.org/10.1158/0008-5472.CAN-25-5220) — Supervised treatment-response framework using pretreatment tumor transcriptomics, drug targets, and context-specific biomarkers across multiple cancer types and therapies.
 *   [PerturbRx](https://arxiv.org/abs/2608.21349) — Treatment-conditioned representation learning framework that transfers drug-induced latent transitions learned from single-cell perturbation data to patient-level cancer treatment-response prediction.
-
-#### Drug Perturbation
-
-*   [CellOT (⭐183)](https://github.com/bunnech/cellot) — Neural optimal transport framework for predicting single-cell responses to drug and genetic perturbations.
-*   [CMonge (⭐26)](https://github.com/AI4SCR/conditional-monge-gap) — Conditional optimal transport model for generalizable single-cell perturbation response prediction across drugs and doses.
-*   [chemCPA (⭐166)](https://github.com/theislab/chemCPA) — Compositional perturbation autoencoder for predicting single-cell transcriptional responses to unseen drug perturbations and dose combinations.
-*   [cycleCDR (⭐5)](https://github.com/hliulab/cycleCDR) — Interpretable cycle-consistency framework for modeling cellular responses to drug perturbations.
-*   [PRNet (⭐96)](https://github.com/Perturbation-Response-Prediction/PRnet) — Deep generative model for predicting transcriptional responses to novel chemical perturbations for drug discovery.
-*   [Bison](https://arxiv.org/abs/2609.32467) — Cross-dataset model for globally unseen-compound response prediction using a shared gene representation, discrete diffusion models, and matched drug-contrast supervision.
-*   [biolord (⭐102)](https://github.com/nitzanlab/biolord) — Deep generative model that disentangles known and unknown attributes for conditional generation of single-cell states.
-*   [PerturbNet (⭐69)](https://github.com/welch-lab/PerturbNet) — Conditional generative model for predicting distributions of single-cell states under unseen chemical and genetic perturbations.
-*   [CellFlow (⭐177)](https://github.com/theislab/CellFlow) — Conditional flow-matching framework for modeling and predicting cellular phenotypes under chemical, genetic, and other perturbations.
-*   [Prophet (⭐42)](https://github.com/theislab/prophet) — Transformer model for predicting cellular phenotypes under unseen chemical or genetic perturbations across heterogeneous assays and contexts.
-*   [PrePR-CT (⭐9)](https://github.com/reem12345/Cell-Type-Specific-Graphs) — Graph-based model using cell-type-specific co-expression networks as inductive priors for small-data chemical perturbation response prediction.
-*   [XPert (⭐33)](https://github.com/GSanShui/XPert) — Knowledge-informed dual-branch Transformer for drug-induced transcriptional perturbation prediction across dose, time, and cellular context.
-*   [State (⭐767)](https://github.com/ArcInstitute/state) — Transition model for predicting cellular perturbation responses across diverse contexts and sets of cells.
-*   [TxPert (⭐56)](https://github.com/valence-labs/TxPert) — Knowledge-graph-informed latent-transfer model for transcriptomic perturbation prediction across unseen single perturbations, combinations, and cross-context settings.
-*   [LPM (⭐55)](https://github.com/perturblib/perturblib) — Large perturbation model that jointly learns heterogeneous perturbation experiments by disentangling perturbation, readout, and context representations.
-*   [CellGemma](https://doi.org/10.64898/2026.12.02.770332) — Autoregressive language model for transcriptional response prediction across small-molecule, genetic, cytokine, and clinical perturbations, trained on 564M+ single-cell profiles.
-*   [Zo-1](https://arxiv.org/abs/2612.04139) — Retrieval-and-rescaling perturbation response model with no pretraining corpus (0.52M parameters), reporting state-of-the-art unseen-perturbation and cross-context transfer.
-*   [CellxPert](https://arxiv.org/abs/2605.00930) — Multi-omics single-cell foundation model with inference-time MCMC steering for in-silico perturbation prediction.
-*   [CytoWave](https://arxiv.org/abs/2611.02311) — Perturbation-centric two-stage pretraining for single-cell genetic perturbation response prediction on a 24.7M-cell cross-species corpus (NeurIPS 2026).
+*   [PREDIKTOR](https://arxiv.org/abs/2607.04557) — Patient drug-response framework aligning personalized gene-regulatory-network views with LINCS-pretrained transcriptomic perturbation representations.
+*   [Dr.VAE (⭐35)](https://github.com/rampasek/DrVAE) — Variational autoencoder jointly modeling drug viability response and transcriptomic perturbation effects.
+*   [GANDALF (⭐4)](https://github.com/ajayago/GANDALF) — Generative attention-based data augmentation framework that synthesizes labeled patient-like samples from cell-line data for drug-response prediction.
 
 #### Drug Repurposing
 
 *   [DeepPurpose (⭐1.2k)](https://github.com/kexinhuang12345/DeepPurpose) — Deep learning library for drug repurposing.
 *   [TranSiGen (⭐40)](https://github.com/myzhengSIMM/TranSiGen) — Dual-VAE architecture for ligand-based virtual screening, drug response prediction, and drug repurposing using chemical-induced transcriptional profiles.
 
-#### Drug Target Interaction
+### Drug Discovery
+
+#### Compound-Protein Interaction & Target Prediction
 
 *   [NeoDTI (⭐80)](https://github.com/FangpingWan/NeoDTI) — Library for drug-target interaction prediction.
 *   [DTINet (⭐193)](https://github.com/luoyunan/DTINet) — Network-based framework integrating heterogeneous biological data for DTI prediction.
@@ -516,39 +598,182 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
 *   [GraphDTA (⭐314)](https://github.com/thinng/GraphDTA) — Graph neural network–based DTI prediction using molecular graphs.
 *   [MolTrans (⭐256)](https://github.com/kexinhuang12345/MolTrans) — Transformer-based DTI model leveraging molecular substructures.
 *   [DrugBAN (⭐157)](https://github.com/peizhenbai/DrugBAN) — Bilinear attention network for interpretable DTI prediction.
-
-#### Compound-Protein Interaction
-
 *   [MCPINN (⭐4)](https://github.com/mhlee0903/multi_channels_PINN) — Drug discovery via compound-protein interaction and machine learning.
 *   [TransformerCPI (⭐159)](https://github.com/lifanchen-simm/transformerCPI) — CPI prediction using Transformer.
 
-#### Molecular Generation
+#### Molecular Generation & Design
 
 *   [REINVENT (⭐382)](https://github.com/MolecularAI/Reinvent) — Reinforcement learning for de novo drug design.
 *   [MolGPT (⭐179)](https://github.com/devalab/molgpt) — Transformer-based model for molecular generation.
 *   [Molecular Transformer (⭐433)](https://github.com/pschwllr/MolecularTransformer) — Sequence-to-sequence model for retrosynthesis prediction.
-*   [Matcha (⭐41)](https://github.com/LigandPro/Matcha) — Multi-stage Riemannian flow matching model for physically valid molecular docking with scoring, pose filtering, and benchmarks.
-*   [TargetDiff (⭐356)](https://github.com/guanjq/targetdiff) — 3D equivariant diffusion model for structure-based drug design.
-*   [DiffDock (⭐1.6k)](https://github.com/gcorso/DiffDock) — Diffusion generative model for molecular docking, predicting the binding pose of small molecules to protein targets.
 *   [JTVAE (⭐566)](https://github.com/wengong-jin/icml18-jtnn) — Junction tree variational autoencoder for molecular graph generation that guarantees chemical validity via a hierarchical tree decomposition.
-*   [DiffSBDD (⭐545)](https://github.com/arneschneuing/DiffSBDD) — Equivariant diffusion model for structure-based drug design that generates molecules and binding conformations for protein targets.
 *   [ReLeaSE (⭐376)](https://github.com/isayev/ReLeaSE) — Deep reinforcement learning framework for de novo drug design combining a generative and predictive model.
 *   [PaccMannRL (⭐11)](https://github.com/PaccMann/paccmann_generator) — Reinforcement learning-based generative model for de novo hit-like anticancer molecule design from transcriptomic data.
 
-### Protein Property Prediction
+#### Docking & Structure-Based Design
 
+*   [Matcha (⭐41)](https://github.com/LigandPro/Matcha) — Multi-stage Riemannian flow matching model for physically valid molecular docking with scoring, pose filtering, and benchmarks.
+*   [TargetDiff (⭐356)](https://github.com/guanjq/targetdiff) — 3D equivariant diffusion model for structure-based drug design.
+*   [DiffDock (⭐1.6k)](https://github.com/gcorso/DiffDock) — Diffusion generative model for molecular docking, predicting the binding pose of small molecules to protein targets.
+*   [DiffSBDD (⭐545)](https://github.com/arneschneuing/DiffSBDD) — Equivariant diffusion model for structure-based drug design that generates molecules and binding conformations for protein targets.
+
+### Protein Models
+
+#### Protein Representation & Property Prediction
+
+*   [Evolutionary Scale Modeling (ESM) (⭐4.2k)](https://github.com/facebookresearch/esm) — Protein embeddings.
+*   [ProtTrans (⭐1.3k)](https://github.com/agemagician/ProtTrans) — Suite of protein language models (ProtBERT, ProtT5, ProtXLNet) trained on billions of protein sequences from UniRef and BFD.
+*   [ProGen2 (⭐708)](https://github.com/salesforce/progen) — Protein language model trained on diverse protein families for sequence generation and fitness prediction.
+*   [Ankh (⭐251)](https://github.com/agemagician/Ankh) — Efficient protein language model optimized for downstream prediction tasks including secondary structure, localization, and function annotation.
+*   [ESM Cambrian (ESM C) (⭐3.1k)](https://github.com/Biohub/esm) — Protein representation foundation-model family designed as an efficient next-generation successor to ESM2, spanning 300M to multi-billion-parameter models.
+*   [SaProt](https://github.com/westlake-reup/SaProt) — Structure-aware protein language model using structure-aware tokens that encode both sequence and backbone geometry for improved function prediction.
 *   [NbBayesLM (⭐5)](https://github.com/FairuzShadmaniShishir/NbBayesLM) — Bayesian neural network integrating protein language model embeddings and physicochemical features to predict nanobody thermostability with uncertainty estimates. [Paper](https://www.frontiersin.org/journals/bioinformatics/articles/10.3389/fbinf.2026.1832968/full)
 
-### LLM for Biology
+#### Protein Structure Prediction & Design
+
+*   [AlphaFold3 (⭐8.9k)](https://github.com/google-deepmind/alphafold3) — Predicts structures of proteins, nucleic acids, small molecules, and their complexes.
+*   [Boltz-1 (⭐4.4k)](https://github.com/jwohlwend/boltz) — Open-source all-atom biomolecular structure prediction model for proteins, nucleic acids, small molecules, and their complexes achieving AlphaFold3-level accuracy.
+*   [Boltz-2 (⭐4.4k)](https://github.com/jwohlwend/boltz) — Biomolecular foundation model jointly predicting complex structures and binding affinities for protein–ligand interaction modeling and virtual screening.
+*   [Protenix (⭐2.1k)](https://github.com/bytedance/Protenix) — Trainable biomolecular structure-prediction framework for proteins, nucleic acids, ligands, and complexes with open training and inference pipelines.
+*   [Chai-1 (⭐2k)](https://github.com/chaidiscovery/chai-lab) — Unified molecular structure prediction model covering proteins, nucleic acids, small molecules, and complexes.
+*   [ESM3 (⭐3.1k)](https://github.com/evolutionaryscale/esm) — Multimodal protein language model that jointly reasons over sequence, structure, and function for generative protein design and engineering.
+*   [ESMFold (⭐4.2k)](https://github.com/facebookresearch/esm) — Fast protein structure prediction using language model embeddings.
+*   [RFdiffusion (⭐3.2k)](https://github.com/RosettaCommons/RFdiffusion) — Generative model for protein backbone design using diffusion.
+*   [ProteinMPNN (⭐1.9k)](https://github.com/dauparas/ProteinMPNN) — Deep learning model for protein sequence design given backbone structure.
+*   [OmegaFold (⭐628)](https://github.com/HeliXonProtein/OmegaFold) — High-resolution de novo protein structure prediction from sequence.
+*   [RoseTTAFold (⭐2.3k)](https://github.com/RosettaCommons/RoseTTAFold) — Three-track neural network for protein structure prediction.
+*   [OpenFold (⭐3.5k)](https://github.com/aqlaboratory/openfold) — Trainable, memory-efficient open-source reproduction of AlphaFold2 enabling custom protein structure prediction workflows.
+*   [EvoDiff (⭐690)](https://github.com/microsoft/evodiff) — Discrete diffusion framework for protein sequence generation trained on evolutionary-scale data, supporting unconditional generation, disordered region design, and functional motif scaffolding. \[ [paper-2023](https://www.biorxiv.org/content/10.1101/2023.09.11.556673v1) ]
+
+### Foundation Models
+
+#### Transcriptomics Foundation Models
+
+*   [Cell2Sentence / C2S-Scale (⭐907)](https://github.com/vandijklab/cell2sentence) — Single-cell language-model family representing gene-expression profiles as cell sentences for cellular interpretation, generation, and question answering.
+*   [scFoundation (⭐437)](https://github.com/biomap-research/scFoundation) — Large-scale foundation model for single-cell gene expression, enabling multiple downstream tasks.
+*   [scGPT (⭐1.7k)](https://github.com/bowang-lab/scGPT) — Transformer-based foundation model pretrained on millions of single-cell profiles.
+*   [Geneformer](https://huggingface.co/ctheodoris/Geneformer) — Context-aware, attention-based deep learning model pretrained on a large corpus of single-cell transcriptomes.
+*   [BulkFormer (⭐90)](https://github.com/KangBoming/BulkFormer) — Foundation model for bulk RNA-seq data; learns general transcriptomic representations.
+*   [scBERT (⭐362)](https://github.com/TencentAILabHealthcare/scBERT) — BERT-based foundation model pretrained on large-scale scRNA-seq data for cell type annotation.
+*   [CellPLM (⭐109)](https://github.com/OmicsML/CellPLM) — Cell pre-trained language model with inter-cell transformer architecture for diverse single-cell analysis tasks.
+*   [UCE (⭐362)](https://github.com/snap-stanford/UCE) — Universal Cell Embeddings: zero-shot single-cell embedding model trained on 36M cells across species, tissues, and assays without fine-tuning.
+*   [SATURN (⭐176)](https://github.com/snap-stanford/SATURN) — Transformer-based model integrating gene expression and protein sequences via a protein language model to learn unified multi-species cell embeddings.
+*   [CancerFoundation (⭐32)](https://github.com/BoevaLab/CancerFoundation) — Single-cell RNA-seq foundation model trained exclusively on a curated dataset of malignant cells to learn cancer-specific embeddings.
+*   [CellFM (⭐117)](https://github.com/biomed-AI/CellFM) — 800M-parameter single-cell foundation model pretrained on transcriptomics from 100 million human cells for annotation, integration, gene-function, and perturbation tasks.
+*   [scPRINT-2 (⭐42)](https://github.com/cantinilab/scPRINT-2) — Next-generation single-cell foundation model pretrained on 350M+ cells across 22K+ datasets and 16 species for embeddings, denoising, annotation, gene-network inference, and cross-species transfer.
+*   [Stack (⭐179)](https://github.com/ArcInstitute/stack) — Single-cell foundation model pretrained on \~150M cells from scBaseCount with tabular attention, enabling in-context learning and zero-shot perturbation generation without fine-tuning.
+*   [GenePT (⭐330)](https://github.com/yiqunchen/GenePT) — Foundation LLM for single-cell data.
+*   [scPRINT (⭐165)](https://github.com/cantinilab/scPRINT) — Pretrained on 50M cells for scRNA-seq denoising & zero imputation.
+
+#### Spatial & Histopathology Foundation Models
+
+*   [GigaPath (⭐650)](https://github.com/prov-gigapath/prov-gigapath) — Slide-level digital pathology foundation model pretrained on 1.3 billion pathology image tokens from whole-slide images.
+*   [UNI (⭐804)](https://github.com/mahmoodlab/UNI) — General-purpose self-supervised pathology foundation model trained on 100K+ whole-slide images for diverse computational pathology tasks.
+*   [CONCH (⭐548)](https://github.com/mahmoodlab/CONCH) — Vision-language foundation model for computational pathology trained with contrastive captioning on pathology image–text pairs.
+*   [Phikon](https://huggingface.co/owkin/phikon) — ViT-based pathology foundation model pretrained with iBOT self-supervision on TCGA whole-slide images.
+*   [Nicheformer (⭐181)](https://github.com/theislab/nicheformer) — Foundation model for single-cell and spatial omics using a transformer architecture with positional embeddings to encode spatial cell information.
+*   [scGPT-spatial (⭐147)](https://github.com/bowang-lab/scGPT-spatial) — Extension of scGPT for spatial transcriptomics with continual pretraining and a mixture-of-experts decoder for spatial gene expression analysis.
+*   [DeepSpot (⭐110)](https://github.com/ratschlab/DeepSpot) — Deep learning model predicting spatial transcriptomics from H\&E images at spot and single-cell resolution.
+*   [DeepSpot2Cell (⭐23)](https://github.com/ratschlab/DeepSpot2Cell) — Predicts virtual single-cell spatial transcriptomics from H\&E using spot-level supervision (NeurIPS 2025 Imageomics).
+*   [DeepSpot-M (⭐74)](https://github.com/ratschlab/DeepSpotM) — Multimodal foundation model for transcriptome-wide virtual spatial transcriptomics from histology.
+*   [AESTETIK (⭐29)](https://github.com/ratschlab/aestetik) — Autoencoder for spatial transcriptomics representation learning using topology and histology image knowledge.
+*   [TITAN (⭐385)](https://github.com/mahmoodlab/TITAN) — Multimodal whole-slide pathology foundation model that combines image and language supervision for slide-level representation and zero-shot analysis.
+*   [Virchow2](https://huggingface.co/paige-ai/Virchow2) — 632M-parameter pathology vision transformer pretrained on 3.1M whole-slide images with mixed-magnification self-supervision.
+*   [H-Optimus-0](https://huggingface.co/bioptimus/H-optimus-0) — 1.1B-parameter histopathology foundation model trained with self-supervised learning on a large multi-center slide corpus.
+*   [H-Optimus-1](https://huggingface.co/bioptimus/H-optimus-1) — 1.1B-parameter pathology foundation model trained on billions of histology images from more than one million slides and 800K+ patients.
+*   [UNI2-h](https://huggingface.co/MahmoodLab/UNI2-h) — Billion-parameter histopathology vision foundation model for tile-level feature extraction and downstream computational pathology tasks.
+*   [Phikon-v2](https://huggingface.co/owkin/phikon-v2) — Updated pathology foundation model for general-purpose histology feature extraction and transfer learning.
+*   [GenBio-PathFM (⭐45)](https://github.com/genbio-ai/genbio-pathfm) — 1.1B-parameter histopathology foundation model trained on public data using morphology-aware curation and dual-stage JEPA+DINO learning.
+*   [CHIEF (⭐725)](https://github.com/hms-dbmi/CHIEF) — Clinical Histopathology Imaging Evaluation Foundation model integrating histology images and clinical context for pan-cancer analysis.
+*   [PORPOISE (⭐252)](https://github.com/mahmoodlab/PORPOISE) — Pan-cancer integrative histology-genomic analysis framework using multimodal deep learning for patient stratification.
+*   [PathomicFusion (⭐332)](https://github.com/mahmoodlab/PathomicFusion) — Integrated framework fusing histopathology and genomic features via CNN, GNN, and attention gating for cancer diagnosis and prognosis.
+*   [Virchow](https://huggingface.co/paige-ai/Virchow) — Million-slide digital pathology foundation model using a vision transformer and self-supervised distillation for tile-level pathology image representation.
+*   [TOAD (⭐186)](https://github.com/mahmoodlab/TOAD) — Tumor Origin Assessment via Deep-learning; weakly-supervised multi-task model predicting cancer primary origin from H\&E whole-slide images.
+*   [PLIP (⭐384)](https://github.com/PathologyFoundation/plip) — Vision-language foundation model for pathology trained with contrastive learning on pathology image–text pairs for image classification and text-to-image retrieval.
+*   [MUSK (⭐252)](https://github.com/lilab-stanford/MUSK) — Vision-language foundation model for precision oncology analyzing multimodal paired text and pathology image data for biomarker prediction and retrieval.
+
+#### Multi-Omics & Proteomics Representation Models
+
+*   [scMulan (⭐64)](https://github.com/SuperBianC/scMulan) — Single-cell multi-omic language model pretrained on \~10M cells spanning transcriptomics, epigenomics, and proteomics for cross-omics transfer tasks.
+*   [totalVI (⭐1.7k)](https://github.com/scverse/scvi-tools) — Probabilistic framework for joint analysis of paired scRNA-seq and protein (CITE-seq) data enabling multi-modal cell state representation across single-cell datasets.
+*   [MultiVI (⭐1.7k)](https://github.com/scverse/scvi-tools) — Multi-modal variational autoencoder for integrating paired and unpaired single-cell RNA-seq and ATAC-seq measurements into a unified latent space.
+*   [MIRA (⭐70)](https://github.com/cistrome/MIRA) — Probabilistic multimodal topic model jointly modeling single-cell transcriptomics and chromatin accessibility for regulatory network inference.
+*   [GLUE (⭐488)](https://github.com/gao-lab/GLUE) — Graph-Linked Unified Embedding framework for unpaired single-cell multi-omics data integration across RNA, ATAC, methylation, and protein modalities.
+*   [BABEL (⭐52)](https://github.com/wukevin/babel) — Cross-modality translation model enabling prediction between scRNA-seq and scATAC-seq profiles without requiring paired single-cell measurements.
+*   [Multigrate (⭐36)](https://github.com/theislab/multigrate) — Asymmetric multi-omics variational autoencoder for integrating single-cell data across RNA, ATAC, and protein modalities with missing-modality support.
+*   [MOFA+ (⭐436)](https://github.com/bioFAM/MOFA2) — Multi-Omics Factor Analysis framework identifying shared axes of variation across bulk and single-cell datasets including RNA, ATAC, proteomics, methylation, and copy number.
+*   [GeneCompass (⭐125)](https://github.com/xCompass-AI/GeneCompass) — Large-scale foundation model integrating DNA regulatory sequences and single-cell transcriptomics from 120M+ cells across multiple species for gene regulation prediction.
+*   [UnitedNet (⭐53)](https://github.com/LiuLab-Bioelectronics-Harvard/UnitedNet) — Interpretable multi-task deep neural network for single-cell multi-omics integration spanning transcriptomics, chromatin accessibility, and proteomics.
+*   [SpatialGlue](https://github.com/zhanglabtools/SpatialGlue) — Graph attention network for spatial multi-omics integration jointly embedding spatial transcriptomics with chromatin accessibility or proteomics.
+*   [MIDAS (⭐76)](https://github.com/labomics/midas) — Mosaic integration and differential accessibility model for single-cell multi-omics that handles arbitrary missing-modality combinations across transcriptomics, chromatin accessibility, and proteomics.
+*   [Concerto (⭐41)](https://github.com/melobio/Concerto-reproducibility) — Contrastive self-supervised learning framework for single-cell multimodal data integration, batch correction, and reference-query mapping.
+*   [scButterfly (⭐31)](https://github.com/BioX-NKU/scButterfly) — Dual-aligned variational autoencoder for single-cell cross-modality translation between paired and unpaired multiomics data.
+*   [JAMIE (⭐17)](https://github.com/Oafish1/JAMIE) — Joint variational autoencoder for multimodal single-cell data imputation and embedding.
+*   [scPair (⭐13)](https://github.com/quon-titative-biology/scPair) — Bidirectional feedforward network for single-cell multimodal analysis with cross-modality prediction leveraging single-cell atlases.
+*   [scArches (⭐416)](https://github.com/theislab/scarches) — Transfer learning framework for mapping new single-cell datasets onto pre-trained reference atlases across batches, conditions, and modalities.
+*   [TOSICA](https://github.com/JackieHanlaopo/TOSICA) — Transformer-based framework for one-stop interpretable cell-type annotation supporting cross-dataset and cross-species transfer.
+*   [SCARF](https://doi.org/10.1101/2025.04.07.647689) — Single-cell RNA+ATAC foundation model pretrained on >2.7M cells for multimodal representation, matching, cross-omics translation, and few-shot annotation.
+*   [CLM-X](https://doi.org/10.64898/2026.02.17.704943) — Multi-way Transformer foundation model jointly handling RNA-only, ATAC-only, and paired RNA–ATAC single-cell inputs for integration, translation, annotation, and perturbation prediction.
+*   [CAPTAIN](https://doi.org/10.1038/s41467-026-72882-y) — Multimodal foundation model pretrained on co-assayed single-cell RNA and protein for joint representation learning and cross-modal downstream tasks.
+*   [OmicsFM (⭐8)](https://github.com/CompOmics/OmicsFM) — Modality-agnostic molecular-expression foundation model with matched proteomics, bulk-transcriptomics, and single-cell-transcriptomics checkpoints.
+*   [VirTues (⭐177)](https://github.com/bunnelab/virtues) — Spatial-proteomics foundation model learning marker-aware representations across proteins, cells, niches, and tissues from multiplexed imaging.
+*   [Casanovo Foundation (⭐2)](https://github.com/Noble-Lab/casanovo-tl) — Tandem mass-spectrometry proteomics foundation model that reuses a pretrained Casanovo spectrum encoder for spectrum quality, chimericity, and post-translational-modification prediction.
+
+#### Epigenomics & Chromatin Foundation Models
+
+*   [EpiAgent (⭐74)](https://github.com/xy-chen16/EpiAgent) — scATAC-seq foundation model pretrained on \~5M cells and >35B tokens for representation learning, annotation, imputation, perturbation prediction, and in-silico cCRE knockout.
+*   [scDNAm-GPT (⭐21)](https://github.com/ChaoqiLiang/scDNAm-GPM) — Foundation model for single-cell whole-genome bisulfite sequencing with whole-genome context modeling at single-CpG resolution.
+*   [EpiFoundation](https://doi.org/10.1101/2025.02.05.636688) — Foundation model for scATAC-seq using peak-to-gene aligned pretraining for cell representation, annotation, batch correction, and gene-expression prediction.
+*   [ChromFound (⭐7)](https://github.com/SAIS-LifeScience/ChromFound) — Genome-aware scATAC-seq foundation model pretrained on 1.97M cells across tissues and disease contexts for zero-shot cell representations, annotation, and cross-omics prediction.
+*   [Atacformer](https://doi.org/10.1101/2025.11.03.685753) — Transformer foundation model for scATAC-seq that learns embeddings of cis-regulatory elements for clustering, annotation, and reference mapping.
+*   [HiCFoundation](https://doi.org/10.1038/s41592-026-03097-8) — Hi-C foundation model pretrained on large-scale chromatin-contact maps for 3D-genome analysis, epigenomic prediction, and single-cell Hi-C adaptation.
+*   [MethylGPT (⭐69)](https://github.com/albert-ying/MethylGPT) — Transformer foundation model for DNA methylation pretrained on >150K human methylomes across thousands of datasets, with 3M/7M/15M parameter variants.
+*   [CpGPT (⭐84)](https://github.com/lucascamillomd/CpGPT) — DNA methylation foundation model pretrained on >150K samples for zero-shot imputation, array conversion, reference mapping, and downstream phenotype prediction.
+
+#### Genomics, RNA & Cancer Genome Foundation Models
+
+*   [Nucleotide Transformer (⭐956)](https://github.com/instadeepai/nucleotide-transformer) — Foundation model for genomic sequences across multiple species.
+*   [DNABERT (⭐784)](https://github.com/jerryji1993/DNABERT) — Pre-trained bidirectional encoder for DNA sequence analysis.
+*   [DNABERT-2 (⭐525)](https://github.com/Zhihan1996/DNABERT_2) — Improved genome foundation model with efficient tokenization.
+*   [Enformer (⭐15k)](https://github.com/deepmind/deepmind-research/tree/master/enformer) — Transformer model predicting gene expression from DNA sequence.
+*   [Basenji (⭐481)](https://github.com/calico/basenji) — Sequential regulatory activity prediction from DNA sequences.
+*   [Caduceus (⭐257)](https://github.com/kuleshov-group/caduceus) — Bidirectional equivariant long-range DNA sequence model based on Mamba.
+*   [Evo (⭐1.6k)](https://github.com/evo-design/evo) — Long-context genomic foundation model (up to 1M tokens).
+*   [Evo 2 (⭐4.4k)](https://github.com/arcinstitute/evo2) — Genome foundation model trained on 9 trillion DNA base pairs across all domains of life with a 1M-token context window and single-nucleotide resolution.
+*   [AlphaGenome (⭐2.3k)](https://github.com/google-deepmind/alphagenome) — Long-context DNA model predicting multimodal regulatory outputs including expression, splicing, chromatin features, and contact maps at near base-pair resolution.
+*   [modernGENA (⭐235)](https://github.com/AIRI-Institute/GENA_LM) — ModernBERT-style DNA foundation-model family pretrained on hundreds of vertebrate genome assemblies for efficient long-sequence regulatory modeling.
+*   [HyenaDNA (⭐813)](https://github.com/HazyResearch/hyena-dna) — Long-range genomic foundation model handling sequences up to 1M tokens with sub-quadratic attention.
+*   [Borzoi (⭐271)](https://github.com/calico/borzoi) — Extended successor to Enformer for predicting RNA-seq coverage from long genomic sequence windows (524 kb) with improved resolution.
+*   [DeepSEA](http://deepsea.princeton.edu/) — Deep learning framework for predicting chromatin effects of sequence alterations with single-nucleotide sensitivity across thousands of chromatin features.
+*   [Sei (⭐118)](https://github.com/FunctionLab/sei-framework) — Sequence-to-function framework learning a genome-wide regulatory activity code from DNA sequences for variant effect prediction.
+*   [GPN (Genomic Pre-trained Network) (⭐390)](https://github.com/songlab-cal/gpn) — Masked language model for DNA sequences enabling zero-shot variant effect prediction without requiring functional annotations.
+*   [RNA-FM (⭐401)](https://github.com/ml4bio/RNA-FM) — General-purpose RNA foundation model pretrained on large-scale RNA sequences for structural and functional representation learning.
+*   [RiNALMo (⭐184)](https://github.com/lbcb-sci/RiNALMo) — RNA language-model family pretrained on tens of millions of RNA sequences for secondary-structure and functional prediction tasks.
+*   [TESSERA (⭐6)](https://github.com/JW-Sidhom-Lab/tessera) — Cancer-genome foundation model jointly pretrained on somatic SNVs and copy-number alterations from TCGA using masked reconstruction and cross-modal contrastive learning.
+*   [MutationProjector](https://doi.org/10.1101/2025.09.08.674723) — Pan-cancer genotype foundation model trained on mutations and copy-number alterations from >30K tumors for clinical representation learning.
+
+#### Compound Foundation Models
+
+*   [ChemBERTa-2 (⭐504)](https://github.com/seyonechithrananda/bert-loves-chemistry) — RoBERTa-based molecular language model pretrained on SMILES for small-molecule representation learning.
+*   [GROVER (⭐395)](https://github.com/tencent-ailab/grover) — Self-supervised graph transformer for large-scale molecular representation learning from unlabeled compounds.
+*   [Mol2Vec (⭐294)](https://github.com/samoturk/mol2vec) — Unsupervised molecular embedding method inspired by Word2Vec for learning vector representations of chemical substructures.
+*   [MolFormer (⭐425)](https://github.com/IBM/molformer) — Linear attention transformer pretrained on millions of SMILES strings for efficient molecular embeddings.
+*   [Uni-Mol (⭐1.2k)](https://github.com/deepmodeling/Uni-Mol) — 3D molecular pretraining framework for universal representation learning on molecules and protein pockets.
+*   [Uni-Mol2 (⭐1.2k)](https://github.com/deepmodeling/Uni-Mol/tree/main/unimol2) — Scaled molecular pretraining model using atomic, graph, and 3D geometry features, with models up to 1.1B parameters pretrained on 800M conformations.
+*   [ChemFM (⭐90)](https://github.com/TheLuoFengLab/ChemFM) — 1B/3B-parameter chemical language model pretrained on 178M molecules for molecular representation, property prediction, generation, and synthesis tasks.
+*   [PRIMOL](https://doi.org/10.64898/2026.12.23.776306) — Prior-informed molecular representation learning that embeds medicinal-chemistry rules or offline LLM annotations via substructure-guided contrastive learning.
+
+#### Biomedical Language & Multimodal Models
 
 *   [AI4Chem/ChemLLM-7B-Chat](https://huggingface.co/AI4Chem/ChemLLM-7B-Chat) — LLM for chemical & molecular science.
 *   [BioGPT (⭐4.5k)](https://github.com/microsoft/BioGPT) — LLM for biomedical text generation.
 *   [GeneGPT (⭐431)](https://github.com/ncbi/GeneGPT) — LLM for biomedical information, integrated with various APIs.
-*   [GenePT (⭐330)](https://github.com/yiqunchen/GenePT) — Foundation LLM for single-cell data.
-*   [scPRINT (⭐165)](https://github.com/cantinilab/scPRINT) — Pretrained on 50M cells for scRNA-seq denoising & zero imputation.
 *   [BioMedLM](https://huggingface.co/stanford-crfm/BioMedLM) — 2.7B parameter GPT-2-style language model trained exclusively on biomedical literature from PubMed for biomedical question answering and text generation.
 *   [MolT5 (⭐195)](https://github.com/blender-nlp/MolT5) — Language model for molecular tasks bridging text and SMILES, enabling molecule captioning and text-driven molecule generation.
 *   [ChatDrug (⭐163)](https://github.com/chao1224/ChatDrug) — LLM-based conversational pipeline for drug discovery, using natural language prompts for iterative drug editing and optimization.
+*   [TxGemma](https://deepmind.google/models/gemma/txgemma/) — Open Gemma-based therapeutic-development model family (2B, 9B, and 27B) for property prediction and interactive scientific reasoning.
+*   [NVIDIA Nemotron for Science](https://nvidianews.nvidia.com/news/nvidia-introduces-nemotron-for-science-to-accelerate-discoveries-with-agents) — Scientific-agent development stack based on Nemotron 3.5 Super VL, with post-training recipes and chemistry reasoning benchmark LitmusBench v0.2.
+*   [BiomedCLIP](https://huggingface.co/microsoft/BiomedCLIP-PubMedBERT_256-vit_g_14) — CLIP-based vision-language foundation model for biomedical images and text trained on PubMed figure–caption pairs.
 
 ### Agentic AI for Biology
 
@@ -570,19 +795,12 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
 #### Bioinformatics & Omics Agents
 
 *   [CellVoyager (⭐287)](https://github.com/zou-group/CellVoyager) — Jupyter-based scientific agent that plans, executes, and evaluates single-cell transcriptomics analyses, accompanied by CellBench.
-
 *   [CASSIA (⭐114)](https://github.com/ElliotXie/CASSIA) — Multi-agent LLM framework for reference-free and interpretable single-cell cell-type annotation with dedicated annotation, validation, scoring, and reporting agents.
-
 *   [STELLA (⭐162)](https://github.com/zaixizhang/STELLA) — Self-evolving biomedical research agent that expands its tool repertoire and supports literature reasoning, computational analysis, and laboratory-oriented scientific workflows.
-
 *   [AutoBA (⭐240)](https://github.com/JoshuaChou2018/AutoBA) — Automated multi-omics analysis agent that plans, executes, and repairs bioinformatics workflows from natural-language objectives.
-
 *   [GenoMAS (⭐129)](https://github.com/Liu-Hy/GenoMAS) — Multi-agent framework for code-driven gene-expression analysis with planning, execution, debugging, backtracking, and GEO/TCGA-based scientific discovery.
-
 *   [BIA (⭐46)](https://github.com/biagent-dev/bia) — Bioinformatics agent for GEO search, sample metadata extraction, count-matrix processing, and pipeline extraction from papers.
-
 *   [BioAgents (⭐47)](https://github.com/microsoft/bioinformagus) — Multi-agent bioinformatics assistant using specialized language models and retrieval for genomics workflow development and troubleshooting.
-
 *   [Genomi (⭐495)](https://github.com/exon-research/genomi) — Local-first genomics agent runtime that indexes personal variants, queries evidence, and generates evidence-grounded reports while keeping raw genome data on-device.
 
 #### Multi-Agent Scientific Labs
@@ -594,196 +812,6 @@ The explorer also includes the eight perturbation datasets used in the Bison uns
 
 *   [Paper2Agent (⭐4.2k)](https://github.com/jmiao24/Paper2Agent) — Multi-agent system that transforms research papers and associated code into interactive, testable scientific agents and MCP tools.
 *   [PaperDoctor (⭐263)](https://github.com/QinghongLin/paperdoctor) — Evidence-grounded verification agent that checks a manuscript's claims against its code, math, references, and experiments, with actionable revision suggestions.
-
-### Foundation Models
-
-#### Single-cell Foundation Models
-
-##### Transcriptomics Foundation Models
-
-*   [Cell2Sentence / C2S-Scale (⭐907)](https://github.com/vandijklab/cell2sentence) — Single-cell language-model family representing gene-expression profiles as cell sentences for cellular interpretation, generation, and question answering.
-
-*   [scFoundation (⭐437)](https://github.com/biomap-research/scFoundation) — Large-scale foundation model for single-cell gene expression, enabling multiple downstream tasks.
-
-*   [scGPT (⭐1.7k)](https://github.com/bowang-lab/scGPT) — Transformer-based foundation model pretrained on millions of single-cell profiles.
-
-*   [Geneformer](https://huggingface.co/ctheodoris/Geneformer) — Context-aware, attention-based deep learning model pretrained on a large corpus of single-cell transcriptomes.
-
-*   [BulkFormer (⭐90)](https://github.com/KangBoming/BulkFormer) — Foundation model for bulk RNA-seq data; learns general transcriptomic representations.
-
-*   [scBERT (⭐362)](https://github.com/TencentAILabHealthcare/scBERT) — BERT-based foundation model pretrained on large-scale scRNA-seq data for cell type annotation.
-
-*   [CellPLM (⭐109)](https://github.com/OmicsML/CellPLM) — Cell pre-trained language model with inter-cell transformer architecture for diverse single-cell analysis tasks.
-
-*   [UCE (⭐362)](https://github.com/snap-stanford/UCE) — Universal Cell Embeddings: zero-shot single-cell embedding model trained on 36M cells across species, tissues, and assays without fine-tuning.
-
-*   [GEARS (⭐437)](https://github.com/snap-stanford/GEARS) — Graph-based model for predicting transcriptional responses to single and combinatorial genetic perturbations using biological priors.
-
-*   [SATURN (⭐176)](https://github.com/snap-stanford/SATURN) — Transformer-based model integrating gene expression and protein sequences via a protein language model to learn unified multi-species cell embeddings.
-
-*   [CancerFoundation (⭐32)](https://github.com/BoevaLab/CancerFoundation) — Single-cell RNA-seq foundation model trained exclusively on a curated dataset of malignant cells to learn cancer-specific embeddings.
-
-*   [CellFM (⭐117)](https://github.com/biomed-AI/CellFM) — 800M-parameter single-cell foundation model pretrained on transcriptomics from 100 million human cells for annotation, integration, gene-function, and perturbation tasks.
-
-*   [scPRINT-2 (⭐42)](https://github.com/cantinilab/scPRINT-2) — Next-generation single-cell foundation model pretrained on 350M+ cells across 22K+ datasets and 16 species for embeddings, denoising, annotation, gene-network inference, and cross-species transfer.
-
-*   [Stack (⭐179)](https://github.com/ArcInstitute/stack) — Single-cell foundation model pretrained on \~150M cells from scBaseCount with tabular attention, enabling in-context learning and zero-shot perturbation generation without fine-tuning.
-
-##### Spatial Foundation Models
-
-*   [GigaPath (⭐650)](https://github.com/prov-gigapath/prov-gigapath) — Slide-level digital pathology foundation model pretrained on 1.3 billion pathology image tokens from whole-slide images.
-*   [UNI (⭐804)](https://github.com/mahmoodlab/UNI) — General-purpose self-supervised pathology foundation model trained on 100K+ whole-slide images for diverse computational pathology tasks.
-*   [CONCH (⭐548)](https://github.com/mahmoodlab/CONCH) — Vision-language foundation model for computational pathology trained with contrastive captioning on pathology image–text pairs.
-*   [Phikon](https://huggingface.co/owkin/phikon) — ViT-based pathology foundation model pretrained with iBOT self-supervision on TCGA whole-slide images.
-*   [Nicheformer (⭐181)](https://github.com/theislab/nicheformer) — Foundation model for single-cell and spatial omics using a transformer architecture with positional embeddings to encode spatial cell information.
-*   [scGPT-spatial (⭐147)](https://github.com/bowang-lab/scGPT-spatial) — Extension of scGPT for spatial transcriptomics with continual pretraining and a mixture-of-experts decoder for spatial gene expression analysis.
-*   [DeepSpot (⭐110)](https://github.com/ratschlab/DeepSpot) — Deep learning model predicting spatial transcriptomics from H\&E images at spot and single-cell resolution.
-*   [DeepSpot2Cell (⭐23)](https://github.com/ratschlab/DeepSpot2Cell) — Predicts virtual single-cell spatial transcriptomics from H\&E using spot-level supervision (NeurIPS 2025 Imageomics).
-*   [DeepSpot-M (⭐74)](https://github.com/ratschlab/DeepSpotM) — Multimodal foundation model for transcriptome-wide virtual spatial transcriptomics from histology.
-*   [AESTETIK (⭐29)](https://github.com/ratschlab/aestetik) — Autoencoder for spatial transcriptomics representation learning using topology and histology image knowledge.
-
-##### Pathology Foundation Models
-
-*   [TITAN (⭐385)](https://github.com/mahmoodlab/TITAN) — Multimodal whole-slide pathology foundation model that combines image and language supervision for slide-level representation and zero-shot analysis.
-*   [Virchow2](https://huggingface.co/paige-ai/Virchow2) — 632M-parameter pathology vision transformer pretrained on 3.1M whole-slide images with mixed-magnification self-supervision.
-*   [H-Optimus-0](https://huggingface.co/bioptimus/H-optimus-0) — 1.1B-parameter histopathology foundation model trained with self-supervised learning on a large multi-center slide corpus.
-*   [H-Optimus-1](https://huggingface.co/bioptimus/H-optimus-1) — 1.1B-parameter pathology foundation model trained on billions of histology images from more than one million slides and 800K+ patients.
-*   [UNI2-h](https://huggingface.co/MahmoodLab/UNI2-h) — Billion-parameter histopathology vision foundation model for tile-level feature extraction and downstream computational pathology tasks.
-*   [Phikon-v2](https://huggingface.co/owkin/phikon-v2) — Updated pathology foundation model for general-purpose histology feature extraction and transfer learning.
-*   [GenBio-PathFM (⭐45)](https://github.com/genbio-ai/genbio-pathfm) — 1.1B-parameter histopathology foundation model trained on public data using morphology-aware curation and dual-stage JEPA+DINO learning.
-
-##### Multi-Omics Foundation Models
-
-*   [scMulan (⭐64)](https://github.com/SuperBianC/scMulan) — Single-cell multi-omic language model pretrained on \~10M cells spanning transcriptomics, epigenomics, and proteomics for cross-omics transfer tasks.
-*   [totalVI (⭐1.7k)](https://github.com/scverse/scvi-tools) — Probabilistic framework for joint analysis of paired scRNA-seq and protein (CITE-seq) data enabling multi-modal cell state representation across single-cell datasets.
-*   [MultiVI (⭐1.7k)](https://github.com/scverse/scvi-tools) — Multi-modal variational autoencoder for integrating paired and unpaired single-cell RNA-seq and ATAC-seq measurements into a unified latent space.
-*   [MIRA (⭐70)](https://github.com/cistrome/MIRA) — Probabilistic multimodal topic model jointly modeling single-cell transcriptomics and chromatin accessibility for regulatory network inference.
-*   [GLUE (⭐488)](https://github.com/gao-lab/GLUE) — Graph-Linked Unified Embedding framework for unpaired single-cell multi-omics data integration across RNA, ATAC, methylation, and protein modalities.
-*   [BABEL (⭐52)](https://github.com/wukevin/babel) — Cross-modality translation model enabling prediction between scRNA-seq and scATAC-seq profiles without requiring paired single-cell measurements.
-*   [Multigrate (⭐36)](https://github.com/theislab/multigrate) — Asymmetric multi-omics variational autoencoder for integrating single-cell data across RNA, ATAC, and protein modalities with missing-modality support.
-*   [MOFA+ (⭐436)](https://github.com/bioFAM/MOFA2) — Multi-Omics Factor Analysis framework identifying shared axes of variation across bulk and single-cell datasets including RNA, ATAC, proteomics, methylation, and copy number.
-*   [GeneCompass (⭐125)](https://github.com/xCompass-AI/GeneCompass) — Large-scale foundation model integrating DNA regulatory sequences and single-cell transcriptomics from 120M+ cells across multiple species for gene regulation prediction.
-*   [UnitedNet (⭐53)](https://github.com/LiuLab-Bioelectronics-Harvard/UnitedNet) — Interpretable multi-task deep neural network for single-cell multi-omics integration spanning transcriptomics, chromatin accessibility, and proteomics.
-*   [SpatialGlue](https://github.com/zhanglabtools/SpatialGlue) — Graph attention network for spatial multi-omics integration jointly embedding spatial transcriptomics with chromatin accessibility or proteomics.
-*   [MIDAS (⭐76)](https://github.com/labomics/midas) — Mosaic integration and differential accessibility model for single-cell multi-omics that handles arbitrary missing-modality combinations across transcriptomics, chromatin accessibility, and proteomics.
-*   [Concerto (⭐41)](https://github.com/melobio/Concerto-reproducibility) — Contrastive self-supervised learning framework for single-cell multimodal data integration, batch correction, and reference-query mapping.
-*   [scButterfly (⭐31)](https://github.com/BioX-NKU/scButterfly) — Dual-aligned variational autoencoder for single-cell cross-modality translation between paired and unpaired multiomics data.
-*   [JAMIE (⭐17)](https://github.com/Oafish1/JAMIE) — Joint variational autoencoder for multimodal single-cell data imputation and embedding.
-*   [scPair (⭐13)](https://github.com/quon-titative-biology/scPair) — Bidirectional feedforward network for single-cell multimodal analysis with cross-modality prediction leveraging single-cell atlases.
-
-##### Domain Alignment
-
-*   [scArches (⭐416)](https://github.com/theislab/scarches) — Transfer learning framework for mapping new single-cell datasets onto pre-trained reference atlases across batches, conditions, and modalities.
-*   [TOSICA](https://github.com/JackieHanlaopo/TOSICA) — Transformer-based framework for one-stop interpretable cell-type annotation supporting cross-dataset and cross-species transfer.
-
-#### Compound Foundation Models
-
-##### Compound Embedding
-
-*   [ChemBERTa-2 (⭐504)](https://github.com/seyonechithrananda/bert-loves-chemistry) — RoBERTa-based molecular language model pretrained on SMILES for small-molecule representation learning.
-*   [GROVER (⭐395)](https://github.com/tencent-ailab/grover) — Self-supervised graph transformer for large-scale molecular representation learning from unlabeled compounds.
-*   [Mol2Vec (⭐294)](https://github.com/samoturk/mol2vec) — Unsupervised molecular embedding method inspired by Word2Vec for learning vector representations of chemical substructures.
-*   [MolFormer (⭐425)](https://github.com/IBM/molformer) — Linear attention transformer pretrained on millions of SMILES strings for efficient molecular embeddings.
-*   [Uni-Mol (⭐1.2k)](https://github.com/deepmodeling/Uni-Mol) — 3D molecular pretraining framework for universal representation learning on molecules and protein pockets.
-*   [Uni-Mol2 (⭐1.2k)](https://github.com/deepmodeling/Uni-Mol/tree/main/unimol2) — Scaled molecular pretraining model using atomic, graph, and 3D geometry features, with models up to 1.1B parameters pretrained on 800M conformations.
-*   [ChemFM (⭐90)](https://github.com/TheLuoFengLab/ChemFM) — 1B/3B-parameter chemical language model pretrained on 178M molecules for molecular representation, property prediction, generation, and synthesis tasks.
-
-#### Protein Foundation Models
-
-##### Pre-trained Embedding
-
-*   [Evolutionary Scale Modeling (ESM) (⭐4.2k)](https://github.com/facebookresearch/esm) — Protein embeddings.
-*   [ProtTrans (⭐1.3k)](https://github.com/agemagician/ProtTrans) — Suite of protein language models (ProtBERT, ProtT5, ProtXLNet) trained on billions of protein sequences from UniRef and BFD.
-*   [ProGen2 (⭐708)](https://github.com/salesforce/progen) — Protein language model trained on diverse protein families for sequence generation and fitness prediction.
-*   [Ankh (⭐251)](https://github.com/agemagician/Ankh) — Efficient protein language model optimized for downstream prediction tasks including secondary structure, localization, and function annotation.
-*   [ESM Cambrian (ESM C) (⭐3.1k)](https://github.com/Biohub/esm) — Protein representation foundation-model family designed as an efficient next-generation successor to ESM2, spanning 300M to multi-billion-parameter models.
-
-##### Protein Structure Prediction and Design
-
-*   [AlphaFold3 (⭐8.9k)](https://github.com/google-deepmind/alphafold3) — Predicts structures of proteins, nucleic acids, small molecules, and their complexes.
-*   [Boltz-1 (⭐4.4k)](https://github.com/jwohlwend/boltz) — Open-source all-atom biomolecular structure prediction model for proteins, nucleic acids, small molecules, and their complexes achieving AlphaFold3-level accuracy.
-*   [Boltz-2 (⭐4.4k)](https://github.com/jwohlwend/boltz) — Biomolecular foundation model jointly predicting complex structures and binding affinities for protein–ligand interaction modeling and virtual screening.
-*   [Protenix (⭐2.1k)](https://github.com/bytedance/Protenix) — Trainable biomolecular structure-prediction framework for proteins, nucleic acids, ligands, and complexes with open training and inference pipelines.
-*   [Chai-1 (⭐2k)](https://github.com/chaidiscovery/chai-lab) — Unified molecular structure prediction model covering proteins, nucleic acids, small molecules, and complexes.
-*   [ESM3 (⭐3.1k)](https://github.com/evolutionaryscale/esm) — Multimodal protein language model that jointly reasons over sequence, structure, and function for generative protein design and engineering.
-*   [ESMFold (⭐4.2k)](https://github.com/facebookresearch/esm) — Fast protein structure prediction using language model embeddings.
-*   [RFdiffusion (⭐3.2k)](https://github.com/RosettaCommons/RFdiffusion) — Generative model for protein backbone design using diffusion.
-*   [ProteinMPNN (⭐1.9k)](https://github.com/dauparas/ProteinMPNN) — Deep learning model for protein sequence design given backbone structure.
-*   [OmegaFold (⭐628)](https://github.com/HeliXonProtein/OmegaFold) — High-resolution de novo protein structure prediction from sequence.
-*   [RoseTTAFold (⭐2.3k)](https://github.com/RosettaCommons/RoseTTAFold) — Three-track neural network for protein structure prediction.
-*   [OpenFold (⭐3.5k)](https://github.com/aqlaboratory/openfold) — Trainable, memory-efficient open-source reproduction of AlphaFold2 enabling custom protein structure prediction workflows.
-*   [SaProt](https://github.com/westlake-reup/SaProt) — Structure-aware protein language model using structure-aware tokens that encode both sequence and backbone geometry for improved function prediction.
-*   [EvoDiff (⭐690)](https://github.com/microsoft/evodiff) — Discrete diffusion framework for protein sequence generation trained on evolutionary-scale data, supporting unconditional generation, disordered region design, and functional motif scaffolding. \[ [paper-2023](https://www.biorxiv.org/content/10.1101/2023.09.11.556673v1) ]
-
-#### Multi-Modal Foundation Models
-
-*   [TxGemma](https://deepmind.google/models/gemma/txgemma/) — Open Gemma-based therapeutic-development model family (2B, 9B, and 27B) for property prediction and interactive scientific reasoning.
-
-*   [NVIDIA Nemotron for Science](https://nvidianews.nvidia.com/news/nvidia-introduces-nemotron-for-science-to-accelerate-discoveries-with-agents) — Scientific-agent development stack based on Nemotron 3.5 Super VL, with post-training recipes and chemistry reasoning benchmark LitmusBench v0.2.
-
-*   [CHIEF (⭐725)](https://github.com/hms-dbmi/CHIEF) — Clinical Histopathology Imaging Evaluation Foundation model integrating histology images and clinical context for pan-cancer analysis.
-
-*   [BiomedCLIP](https://huggingface.co/microsoft/BiomedCLIP-PubMedBERT_256-vit_g_14) — CLIP-based vision-language foundation model for biomedical images and text trained on PubMed figure–caption pairs.
-
-*   [PORPOISE (⭐252)](https://github.com/mahmoodlab/PORPOISE) — Pan-cancer integrative histology-genomic analysis framework using multimodal deep learning for patient stratification.
-
-*   [PathomicFusion (⭐332)](https://github.com/mahmoodlab/PathomicFusion) — Integrated framework fusing histopathology and genomic features via CNN, GNN, and attention gating for cancer diagnosis and prognosis.
-
-*   [Virchow](https://huggingface.co/paige-ai/Virchow) — Million-slide digital pathology foundation model using a vision transformer and self-supervised distillation for tile-level pathology image representation.
-
-*   [TOAD (⭐186)](https://github.com/mahmoodlab/TOAD) — Tumor Origin Assessment via Deep-learning; weakly-supervised multi-task model predicting cancer primary origin from H\&E whole-slide images.
-
-*   [PLIP (⭐384)](https://github.com/PathologyFoundation/plip) — Vision-language foundation model for pathology trained with contrastive learning on pathology image–text pairs for image classification and text-to-image retrieval.
-
-*   [MUSK (⭐252)](https://github.com/lilab-stanford/MUSK) — Vision-language foundation model for precision oncology analyzing multimodal paired text and pathology image data for biomarker prediction and retrieval.
-
-#### Cancer Genome Foundation Models
-
-*   [TESSERA (⭐6)](https://github.com/JW-Sidhom-Lab/tessera) — Cancer-genome foundation model jointly pretrained on somatic SNVs and copy-number alterations from TCGA using masked reconstruction and cross-modal contrastive learning.
-*   [MutationProjector](https://doi.org/10.1101/2025.09.08.674723) — Pan-cancer genotype foundation model trained on mutations and copy-number alterations from >30K tumors for clinical representation learning.
-
-#### Single-Cell Epigenomics Foundation Models
-
-*   [EpiAgent (⭐74)](https://github.com/xy-chen16/EpiAgent) — scATAC-seq foundation model pretrained on \~5M cells and >35B tokens for representation learning, annotation, imputation, perturbation prediction, and in-silico cCRE knockout.
-*   [SCARF](https://doi.org/10.1101/2025.04.07.647689) — Single-cell RNA+ATAC foundation model pretrained on >2.7M cells for multimodal representation, matching, cross-omics translation, and few-shot annotation.
-*   [scDNAm-GPT (⭐21)](https://github.com/ChaoqiLiang/scDNAm-GPM) — Foundation model for single-cell whole-genome bisulfite sequencing with whole-genome context modeling at single-CpG resolution.
-*   [EpiFoundation](https://doi.org/10.1101/2025.02.05.636688) — Foundation model for scATAC-seq using peak-to-gene aligned pretraining for cell representation, annotation, batch correction, and gene-expression prediction.
-*   [ChromFound (⭐7)](https://github.com/SAIS-LifeScience/ChromFound) — Genome-aware scATAC-seq foundation model pretrained on 1.97M cells across tissues and disease contexts for zero-shot cell representations, annotation, and cross-omics prediction.
-*   [Atacformer](https://doi.org/10.1101/2025.11.03.685753) — Transformer foundation model for scATAC-seq that learns embeddings of cis-regulatory elements for clustering, annotation, and reference mapping.
-*   [CLM-X](https://doi.org/10.64898/2026.02.17.704943) — Multi-way Transformer foundation model jointly handling RNA-only, ATAC-only, and paired RNA–ATAC single-cell inputs for integration, translation, annotation, and perturbation prediction.
-
-#### Other Omics Foundation Models
-
-*   [CAPTAIN](https://doi.org/10.1038/s41467-026-72882-y) — Multimodal foundation model pretrained on co-assayed single-cell RNA and protein for joint representation learning and cross-modal downstream tasks.
-*   [HiCFoundation](https://doi.org/10.1038/s41592-026-03097-8) — Hi-C foundation model pretrained on large-scale chromatin-contact maps for 3D-genome analysis, epigenomic prediction, and single-cell Hi-C adaptation.
-*   [OmicsFM (⭐8)](https://github.com/CompOmics/OmicsFM) — Modality-agnostic molecular-expression foundation model with matched proteomics, bulk-transcriptomics, and single-cell-transcriptomics checkpoints.
-*   [VirTues (⭐177)](https://github.com/bunnelab/virtues) — Spatial-proteomics foundation model learning marker-aware representations across proteins, cells, niches, and tissues from multiplexed imaging.
-*   [MethylGPT (⭐69)](https://github.com/albert-ying/MethylGPT) — Transformer foundation model for DNA methylation pretrained on >150K human methylomes across thousands of datasets, with 3M/7M/15M parameter variants.
-*   [CpGPT (⭐84)](https://github.com/lucascamillomd/CpGPT) — DNA methylation foundation model pretrained on >150K samples for zero-shot imputation, array conversion, reference mapping, and downstream phenotype prediction.
-*   [Casanovo Foundation (⭐2)](https://github.com/Noble-Lab/casanovo-tl) — Tandem mass-spectrometry proteomics foundation model that reuses a pretrained Casanovo spectrum encoder for spectrum quality, chimericity, and post-translational-modification prediction.
-
-#### RNA Foundation Models
-
-*   [RNA-FM (⭐401)](https://github.com/ml4bio/RNA-FM) — General-purpose RNA foundation model pretrained on large-scale RNA sequences for structural and functional representation learning.
-*   [RiNALMo (⭐184)](https://github.com/lbcb-sci/RiNALMo) — RNA language-model family pretrained on tens of millions of RNA sequences for secondary-structure and functional prediction tasks.
-
-#### Genomics Foundation Models
-
-*   [Nucleotide Transformer (⭐956)](https://github.com/instadeepai/nucleotide-transformer) — Foundation model for genomic sequences across multiple species.
-*   [DNABERT (⭐784)](https://github.com/jerryji1993/DNABERT) — Pre-trained bidirectional encoder for DNA sequence analysis.
-*   [DNABERT-2 (⭐525)](https://github.com/Zhihan1996/DNABERT_2) — Improved genome foundation model with efficient tokenization.
-*   [Enformer (⭐15k)](https://github.com/deepmind/deepmind-research/tree/master/enformer) — Transformer model predicting gene expression from DNA sequence.
-*   [Basenji (⭐481)](https://github.com/calico/basenji) — Sequential regulatory activity prediction from DNA sequences.
-*   [Caduceus (⭐257)](https://github.com/kuleshov-group/caduceus) — Bidirectional equivariant long-range DNA sequence model based on Mamba.
-*   [Evo (⭐1.6k)](https://github.com/evo-design/evo) — Long-context genomic foundation model (up to 1M tokens).
-*   [Evo 2 (⭐4.4k)](https://github.com/arcinstitute/evo2) — Genome foundation model trained on 9 trillion DNA base pairs across all domains of life with a 1M-token context window and single-nucleotide resolution.
-*   [AlphaGenome (⭐2.3k)](https://github.com/google-deepmind/alphagenome) — Long-context DNA model predicting multimodal regulatory outputs including expression, splicing, chromatin features, and contact maps at near base-pair resolution.
-*   [modernGENA (⭐235)](https://github.com/AIRI-Institute/GENA_LM) — ModernBERT-style DNA foundation-model family pretrained on hundreds of vertebrate genome assemblies for efficient long-sequence regulatory modeling.
-*   [HyenaDNA (⭐813)](https://github.com/HazyResearch/hyena-dna) — Long-range genomic foundation model handling sequences up to 1M tokens with sub-quadratic attention.
-*   [Borzoi (⭐271)](https://github.com/calico/borzoi) — Extended successor to Enformer for predicting RNA-seq coverage from long genomic sequence windows (524 kb) with improved resolution.
-*   [DeepSEA](http://deepsea.princeton.edu/) — Deep learning framework for predicting chromatin effects of sequence alterations with single-nucleotide sensitivity across thousands of chromatin features.
-*   [Sei (⭐118)](https://github.com/FunctionLab/sei-framework) — Sequence-to-function framework learning a genome-wide regulatory activity code from DNA sequences for variant effect prediction.
-*   [GPN (Genomic Pre-trained Network) (⭐390)](https://github.com/songlab-cal/gpn) — Masked language model for DNA sequences enabling zero-shot variant effect prediction without requiring functional annotations.
 
 ***
 

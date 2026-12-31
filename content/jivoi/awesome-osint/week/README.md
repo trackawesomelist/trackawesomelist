@@ -24,7 +24,12 @@
 
 ### Geospatial Research and Mapping Tools / GitHub
 
+*   [Astrid Deck (⭐10)](https://github.com/ankurCES/astrid-os) - See in 3D how the survey unfolded instead of reading rows in a spreadsheet - WiGLE CSV files.
 *   [Save North Korea](https://savenorthkorea.org/map) - Map of North Korean prison camps, missile bases and markets, with sources and dated satellite images.
+
+### Agentic and LLM OSINT Tools / GitHub
+
+*   [Actual Armor](https://actualarmor.com/solutions/) - AI agents that check domains, look-alike domains, companies, claims and posts against public sources and link the source of every finding. Web UI and MCP server. Account required: welcome credit, then pay per run.
 
 ### Other Tools / GitHub
 
@@ -83,10 +88,6 @@
 ### Fact Checking / GitHub
 
 *   [SlopTotal](https://sloptotal.com) - Checks whether text, a web page or a document was likely written by AI, showing the score from each of 23 open-source detectors. Self-hostable.
-
-### Agentic and LLM OSINT Tools / GitHub
-
-*   List your Agentic and LLM OSINT tools here
 
 ### Other Tools / GitHub
 

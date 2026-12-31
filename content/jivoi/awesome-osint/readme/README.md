@@ -1180,6 +1180,7 @@ Thanks to our main contributors
 *   [Aleph (⭐1.1k)](https://github.com/Belluxx/Aleph) - Download satellite imagery, Street View photos, 3D models, buildings and elevation for any area or point on Earth. No API keys required.
 *   [Apify's Google Maps Scraper](https://apify.com/compass/crawler-google-places)
 *   [ArcGIS](https://livingatlas.arcgis.com/en/browse/)
+*   [Astrid Deck (⭐10)](https://github.com/ankurCES/astrid-os) - See in 3D how the survey unfolded instead of reading rows in a spreadsheet - WiGLE CSV files.
 *   [Atlas](https://atlas.co)
 *   [Baidu Maps](https://map.baidu.com/)
 *   [Batchgeo](https://batchgeo.com)
@@ -1616,7 +1617,7 @@ Thanks to our main contributors
 
 ## [↑](#-table-of-contents) Agentic and LLM OSINT Tools
 
-*   List your Agentic and LLM OSINT tools here
+*   [Actual Armor](https://actualarmor.com/solutions/) - AI agents that check domains, look-alike domains, companies, claims and posts against public sources and link the source of every finding. Web UI and MCP server. Account required: welcome credit, then pay per run.
 
 ## [↑](#-table-of-contents) Maritime
 

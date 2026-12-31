@@ -6,6 +6,34 @@ A curated list of awesome qubes os links
 
 [ [Daily](/content/xn0px90/Awesome-Qubes-OS/README.md) / Weekly / [Overview](/content/xn0px90/Awesome-Qubes-OS/readme/README.md) ]
 
+## [Jan 04 - Jan 10, 2027](/content/2026/53/README.md)
+
+### How-to guides
+
+*   [How to create backups in Qubes OS](https://www.youtube.com/watch?v=1YG3U1L3jL8) - Learn how to create a secure, encrypted backup in Qubes OS using an external USB hard drive.
+*   [How to restore backups in Qubes OS](https://www.youtube.com/watch?v=R6fIzKUXxcE) - Learn how to restore an encrypted backup in Qubes OS from an external USB hard drive.
+*   [How to remove qubes os (Step by Step)](https://www.youtube.com/watch?v=zW-RL3G2gPY) - Remove Qubes-OS installation.
+
+### VM-Hardening
+
+*   \[Reasonably secure online data transport or storage with headless luks container locked with a yubikey and symmetric and asymmetric encryption (Debian)] (<https://forum.qubes-os.org/t/reasonably-secure-online-data-transport-or-storage-with-headless-luks-container-locked-with-a-yubikey-and-symmetric-and-asymmetric-encryption-debian/44725>) - This guide is not sufficient for journalists, dissidents, activists, or anyone evading a nation-state or well-resourced intelligence/law-enforcement adversary who can be forced under pressure.
+
+### Customization
+
+*   [Connections GUI for Qubes OS](https://gitlab.com/Ferdinand-Heinrich/connections-gui-for-qubes-os) - The Connections GUI is an attempt at combining the functionality of various individual GUI solutions of
+    stock Qubes OS into one app and improving the user's experience while doing that. Built with Qt Quick and
+    Python.
+*   [Xentui](https://forum.qubes-os.org/t/xentui-a-tui-partial-replacement-for-xentop-nice-horizontal-bar-for-used-system-ram-percentage/44735) - TUI partial replacement for xentop - nice horizontal bar for used system RAM percentage
+
+### Clearnet & Anonymous Networking / Anonymity
+
+*   [Qubes OS live mode (⭐7)](https://github.com/nullnullseven/qubes-antiforensic-modes) - dom0 in RAM. Non-persistent Boot. RAM-Wipe. Protection against forensics. Tails mode. Hardening dom0. Root read‑only. Paranoid Security. Ephemeral Encryption
+*   [sys-i2p](https://forum.qubes-os.org/t/easy-sys-i2p/41997) - Create an i2p-gateway.
+
+### Qubes OS Server / Unikernel-like
+
+*   [How Ghidra, Qubes OS and Suricata Actually Work](https://www.youtube.com/watch?v=SNRZvgNIPhQ) - A suspicious file lands in your inbox. What does it do, where is it safe to open, and how would you spot it on your network?
+
 ## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
 
 ### Clearnet & Anonymous Networking / Anonymity
@@ -105,6 +133,7 @@ A curated list of awesome qubes os links
 *   [Kicksecure for DISP-sys\*](https://forum.qubes-os.org/t/guide-kicksecure-for-disp-sys/13324) - How to create disposable sys-usb, sys-net, sys-firewall off a debian-11 minimal template with Kicksecure and other hardening features for DISP-sys\*.
 *   [Easily NAT qubes port to external network](https://dataswamp.org/~solene/2024-03-06-qubes-os-nat.html) - A script to ease the work of doing a NAT to expose a qube port to the physical network interface.
 *   [Install Qubes OS with boot partition and a detached LUKS header on USB](https://forum.qubes-os.org/t/install-qubes-os-with-boot-partition-and-a-detached-luks-header-on-usb/26366) - The encrypted disk will look like an unused/empty unpartitioned disk.
+    -[Encrypted Pool for Secret Hidden LUKS Encrypted AppVMs / Templates / HVMs](https://forum.qubes-os.org/t/encrypted-pool-for-secret-hidden-luks-encrypted-appvms-templates-hvms/42518) - In this guide, we will create an encrypted storage pool for sensitive VMs - such as a vault - that is protected by its own separate LUKS passphrase.
 *   [Custom preferences for Brave browser in disposable qube](https://forum.qubes-os.org/t/set-custom-preferences-for-brave-browser-in-disposable-qube/27351) - The initial\_preferences json file can be used to configure the preferences that will be used by default in newly created profiles.
 *   [Hardening sys-net](https://forum.qubes-os.org/t/hardening-sys-net/24345) - This guide works no matter whether or not you chose disposable sys-net or not. no nonsense guide, Lets get in!
 *   [Nix in a Qubes OS AppVM](https://dataswamp.org/~solene/2023-05-15-qubes-os-install-nix.html) - How to install Nix in an AppVm.
@@ -327,6 +356,7 @@ A curated list of awesome qubes os links
 
 *   [Mullvad VPN (Fedora38 + WG)](https://mullvad.net/en/help/wireguard-on-qubes-os/) - Privacy-first VPN provider's guide for Qubes OS. This guide bears an optimal method for setting up a WG ProxyVM (i.e `sys-vpn`); you may substitute out Mullvad's WG configuration files in place of your own.
 *   [Wireguard setup](https://forum.qubes-os.org/t/wireguard-vpn-setup/19141) - This guide assumes you are using a VPN service that has wireguard support.
+    -[Wireguard VPN setup (4.2 and 4.3)](https://forum.qubes-os.org/t/wireguard-vpn-setup-4-2-and-4-3/19141) - NetworkManager supports Wireguard out of the box!
 
 ### Clearnet & Anonymous Networking / OpenVPN
 
@@ -557,7 +587,7 @@ A curated list of awesome qubes os links
 ### Training and Materials / Extra Info
 
 *   [Training-materials (⭐6)](https://github.com/QubesOS/training-materials/) - A Collection of training materials for Qubes OS.
-    -[Qubes for Journalists](https://github.com/kennethrrosen/qubes-for-journalists/) - Existing guides and infrastructure for journalists insufficiently prepares them for digitally interacting with sources, working on sensitive stories while protecting sensitive materials offline and online, and traveling cross borders with personal and professional data.
+    -[Qubes for Journalists (⭐22)](https://github.com/kennethrrosen/qubes-for-journalists/) - Existing guides and infrastructure for journalists insufficiently prepares them for digitally interacting with sources, working on sensitive stories while protecting sensitive materials offline and online, and traveling cross borders with personal and professional data.
 *   [Qubes-diagrams (⭐21)](https://github.com/rootkovska/qubes-diagrams) - Qubes OS architecture diagrams.
 *   [Qubes-artwork (⭐16)](https://github.com/QubesOS/qubes-artwork) - This repository contains various artworks for Qubes OS.
 *   [pwn.college](https://pwn.college/) - pwn.college is an education platform for students (and other interested parties) to learn about, and practice, core cybersecurity concepts in a hands-on fashion.

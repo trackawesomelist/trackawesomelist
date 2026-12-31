@@ -407,6 +407,7 @@ See also [legochain (⭐59)](https://github.com/defunkydrummer/legochain), a sim
 *   [sxql (⭐425)](https://github.com/fukamachi/sxql) - A DSL for generating SQL. [3-clause BSD][15].
     *   NEW as of Oct, 2025: a [composable query builder (⭐425)](https://github.com/fukamachi/sxql/blob/master/COMPOSER.md). Queries become first-class values that can be derived, combined, and reused without side effects.
 *   [cl-sqlite (⭐84)](https://github.com/dmitryvk/cl-sqlite) - Bindings for SQLite. Public domain.
+    *   see also: [inquisito (⭐9)](https://github.com/quasi/inquisitio) - a fork that supports the [sqlite-vec (⭐8.3k)](https://github.com/asg017/sqlite-vec) extension.
 *   [cl-yesql (⭐73)](https://github.com/ruricolist/cl-yesql) - SQL statements live in their own files, in SQL syntax, and are imported into Lisp as functions. You are not limited to the features a DSL supports. Based on Clojure's Yesql. [MIT][200].
 
 See also:
@@ -431,7 +432,10 @@ See also:
     *   [original repository (⭐127)](https://github.com/hanshuebner/bknr-datastore)
     *   see also this [good introductory blog post](https://ashok-khanna.medium.com/persistent-in-memory-data-storage-in-common-lisp-b-k-n-r-37f8ae76042f)
     *   an example web application using bknr.datastore: [screenshotbot-oss (⭐304)](https://github.com/screenshotbot/screenshotbot-oss).
-    *   See also [bknr.cluster (⭐32)](https://github.com/tdrhq/bknr.cluster), if you want a highly-available replicated version of bknr.datastore. [blog post](https://screenshotbot.io/blog/building-a-highly-available-web-service-without-a-database).
+    *   See also:
+        *   [bknr.cluster (⭐32)](https://github.com/tdrhq/bknr.cluster), if you want a highly-available replicated version of bknr.datastore. [blog post](https://screenshotbot.io/blog/building-a-highly-available-web-service-without-a-database).
+        *   [bknr.hashkv (⭐1)](https://github.com/denzuko/bknr.hashkv) - Extends bknr.datastore to provide a content-addressable key-value store and a disk-persisted job queue within a single Lisp image.
+        *   [bknr.ttl (⭐1)](https://github.com/denzuko/bknr.ttl) - A declarative TTL mixin class for bknr.datastore instances that automates stale record eviction and session expiry.
 *   [ubiquitous](https://codeberg.org/shinmera/ubiquitous) - A library providing easy-to-use persistent configuration storage. [zlib][33].
 *   [cl-prevalence](https://common-lisp.net/project/cl-prevalence/) - in-memory database system. Implementation of Object Prevalence, in which business objects are kept live in memory and transactions are journaled for system recovery. [github fork (⭐34)](https://github.com/40ants/cl-prevalence). [LLGPL][8].
     *   See also [cl-prevalence-multimaster (⭐5)](https://github.com/40ants/cl-prevalence-multimaster), to syncronize multiple cl-prevalence systems state.
@@ -1342,6 +1346,7 @@ might help:
 
 ## Interfaces to other package managers
 
+*   [Common Lisp with Pixi](https://prefix.dev/blog/common-lisp-with-pixi) - simplifying Common Lisp packaging on prefix.dev using pixi and rattler-build. (2026)
 *   [linux-packaging](https://gitlab.com/ralt/linux-packaging) - build .deb, .rpm or .pkg packages for your application with a single ASDF declaration. Uses fpm under the hood. [MIT][200].
 *   [qldeb (⭐5)](https://github.com/ralt/qldeb) -  Quicklisp systems to debian packages, along with [deb-packager (⭐4)](https://github.com/ralt/deb-packager) (simply create a debian package by defining an s-expression). Both [MIT][200].
 *   [ql-to-deb (⭐24)](https://github.com/dimitri/ql-to-deb) -  Update cl-\* debian packages from Quicklisp releases. WTFPL.
@@ -1992,6 +1997,9 @@ Configuration tools not unlike Ansible, Chef or Puppet.
 
 *   [clawk (⭐59)](https://github.com/sharplispers/clawk) - an AWK implementation embedded into Common Lisp, to search files for lines and perform specified actions on its fields. BSD-style.
 *   [lqn (⭐55)](https://github.com/inconvergent/lqn) -  query language and terminal utility for querying and transforming Lisp, JSON and other text files. written in Common Lisp. [MIT][200].
+*   [consutils (shellutils) (⭐8)](https://github.com/amno1/consutils) - A GNU coreutils port in Common Lisp that doesn't cons. (Well, mostly.) GPL3.0. *Built with LLMs*. *SBCL only*.
+    *   "In general performance is OK, in some places even better than GNU coreutils, notably wc, cat and basenc if you have simd."
+    *   `cat cut date env head stat tail tee wordcount whoami…`
 
 And also, stalled projects:
 
@@ -2137,6 +2145,7 @@ updated). You can track progress
 
 ## Notebooks
 
+*   🔥 [live JupyterLite playground](https://wiki3-ai.github.io/jscl-kernel/) (Wasm powered Jupyter running in the browser). Project source: [jscl-kernel (⭐5)](https://github.com/wiki3-ai/jscl-kernel).
 *   [common-lisp-jupyter (⭐242)](https://github.com/yitzchak/common-lisp-jupyter) - A Common Lisp kernel for Jupyter along with a library for building Jupyter kernels, based on Maxima-Jupyter by Robert Dodier which was based on cl-jupyter by Frederic Peschanski. [MIT][200].
     *   [Cytoscape widget (⭐3)](https://github.com/yitzchak/cytoscape-clj) -  Cytoscape.js widget for common-lisp-jupyter.
     *   [Kekule widget (⭐2)](https://github.com/yitzchak/kekule-clj) -  Kekule.js widget for common-lisp-jupyter.
@@ -2449,9 +2458,9 @@ See also:
 
 ## Linting, code formatting
 
-*   [sblint (⭐133)](https://github.com/fukamachi/sblint) - a linter for Common Lisp source code using SBCL, suited for Reviewdog ([slides](http://www.slideshare.net/fukamachi/sblint)). [BSD\_2Clause][17].
 *   [mallet (⭐97)](https://github.com/fukamachi/mallet) -  A sensible Common Lisp linter that catches real mistakes, not style. MIT.
 *   [ocicl (⭐324)](https://github.com/ocicl/ocicl/)'s built-in linter and auto-fix feature.
+*   [sblint (⭐133)](https://github.com/fukamachi/sblint) - a linter for Common Lisp source code using SBCL, suited for Reviewdog ([slides](http://www.slideshare.net/fukamachi/sblint)). [BSD\_2Clause][17].
 *   [trivial-formatter (⭐46)](https://github.com/hyotang666/trivial-formatter) - code formatter for Common Lisp. [MIT][200].
 
 and also:

@@ -126,6 +126,9 @@ Contributions *very welcome* but first see [Contributing](#contributing).
 *   [How to migrate qubes to a new computer ](https://forum.qubes-os.org/t/how-to-efficiently-migrate-qubes-to-a-new-computer-with-a-direct-network-connection/23203/2) - How to efficiently migrate qubes to a new computer with a direct network connection
 *   [USB MFP printer/scanner](https://forum.qubes-os.org/t/how-to-get-a-usb-mfp-printer-scanner-working-in-r4-2/24520) - How to get a USB MFP printer/scanner working in R4.2
 *   [Fix slow Libreoffice](https://forum.qubes-os.org/t/fix-slow-libreoffice/38035) - Help libre office work faster.
+*   [How to create backups in Qubes OS](https://www.youtube.com/watch?v=1YG3U1L3jL8) - Learn how to create a secure, encrypted backup in Qubes OS using an external USB hard drive.
+*   [How to restore backups in Qubes OS](https://www.youtube.com/watch?v=R6fIzKUXxcE) - Learn how to restore an encrypted backup in Qubes OS from an external USB hard drive.
+*   [How to remove qubes os (Step by Step)](https://www.youtube.com/watch?v=zW-RL3G2gPY) - Remove Qubes-OS installation.
 
 ## Templates
 
@@ -178,6 +181,7 @@ Contributions *very welcome* but first see [Contributing](#contributing).
 *   [Dom0 secure updates](https://www.qubes-os.org/doc/dom0-secure-updates/) - Updating dom0
 *   [Easily NAT qubes port to external network](https://dataswamp.org/~solene/2024-03-06-qubes-os-nat.html) - A script to ease the work of doing a NAT to expose a qube port to the physical network interface.
 *   [Install Qubes OS with boot partition and a detached LUKS header on USB](https://forum.qubes-os.org/t/install-qubes-os-with-boot-partition-and-a-detached-luks-header-on-usb/26366) - The encrypted disk will look like an unused/empty unpartitioned disk.
+    -[Encrypted Pool for Secret Hidden LUKS Encrypted AppVMs / Templates / HVMs](https://forum.qubes-os.org/t/encrypted-pool-for-secret-hidden-luks-encrypted-appvms-templates-hvms/42518) - In this guide, we will create an encrypted storage pool for sensitive VMs - such as a vault - that is protected by its own separate LUKS passphrase.
 *   [Firewall](https://www.qubes-os.org/doc/firewall/) - Every Qube in Qubes is connected to the network via a FirewallVM, which is used to enforce network-level policies.
 *   [nft Firewall](https://forum.qubes-os.org/t/qubes-os-4-2-nftables-nft-firewall-guide/20933) - This is an example for a TCP redirection, for UDP you would have to replace tcp by udp.
 *   [Passwordless root access in Qubes](https://www.qubes-os.org/doc/vm-sudo/) - In Qubes VMs there is no point in isolating the root account from the user account.
@@ -189,6 +193,7 @@ Contributions *very welcome* but first see [Contributing](#contributing).
 *   [Split GPG](https://www.qubes-os.org/doc/split-gpg/) - Split GPG implements a concept similar to having a smart card with your private GPG keys, except that the role of the “smart card” is played by another Qubes app Qube.
 *   [Split SSH](https://deniszanin.com/using-split-ssh-gpg-in-qubes-os) - Split SSH implements a concept similar to having a smart card with your private SSH keys, except that the role of the “smart card” is played by another Qubes AppVM.
 *   [Split dm-crypt (⭐32)](https://github.com/rustybird/qubes-split-dm-crypt) - Instead of directly attaching an encrypted LUKS1 partition from a source VM such as sys-usb to a destination VM and decrypting it there.
+*   \[Reasonably secure online data transport or storage with headless luks container locked with a yubikey and symmetric and asymmetric encryption (Debian)] (<https://forum.qubes-os.org/t/reasonably-secure-online-data-transport-or-storage-with-headless-luks-container-locked-with-a-yubikey-and-symmetric-and-asymmetric-encryption-debian/44725>) - This guide is not sufficient for journalists, dissidents, activists, or anyone evading a nation-state or well-resourced intelligence/law-enforcement adversary who can be forced under pressure.
 *   [U2F proxy](https://www.qubes-os.org/doc/u2f-proxy/) - The Qubes U2F Proxy is a secure proxy intended to make use of U2F two-factor authentication devices with web browsers without exposing the browser to the full USB stack, not unlike the USB keyboard and mouse proxies implemented in Qubes.
 *   [Using Multi-Factor Authentication with Qubes (⭐261)](https://github.com/Qubes-Community/Contents/blob/master/docs/security/multifactor-authentication.md) - This page concerns multi-factor authentication for logging into external services, not for logging into Qubes itself.
 *   [Using OnlyKey with Qubes OS](https://docs.crp.to/qubes.html) - The following setup instructions walk through the process of configuring dom0 and a USB qube so that OnlyKey will function as a keyboard and be able to communicate with the OnlyKey app (required for TOTP).
@@ -211,6 +216,9 @@ Contributions *very welcome* but first see [Contributing](#contributing).
 *   [Brightness-Ajustment](https://forum.qubes-os.org/t/easy-brightness-adjustment/15902/2) - Easy brightness adjustment
 *   [Bash completion](https://forum.qubes-os.org/docs?topic=13304) - How to install bash completion for Qubes OS commands.
 *   [Custom icons](https://forum.qubes-os.org/t/where-is-the-most-optimal-place-to-put-custom-folder-icons/15740/3) - Place the custom folder icons \~/.local/share/icons is a persistent place to place the custom folder icons and so is /usr/share/icons.
+*   [Connections GUI for Qubes OS](https://gitlab.com/Ferdinand-Heinrich/connections-gui-for-qubes-os) - The Connections GUI is an attempt at combining the functionality of various individual GUI solutions of
+    stock Qubes OS into one app and improving the user's experience while doing that. Built with Qt Quick and
+    Python.
 *   [DPI scaling](https://forum.qubes-os.org/t/dpi-scaling/19064) - Qubes OS passes on dom0’s screen resolution to VMs (this can be seen in the output of xrandr) but doesn’t pass on dom0’s dpi value.
 *   [i3 (window manager)](https://www.qubes-os.org/doc/i3/) - i3 is part of the stable repository (as of Qubes R3.1) and can be installed by using the dom0 update mechanism.
 *   [KDE (desktop environment)](https://www.qubes-os.org/doc/kde/) -  KDE was the default desktop environment in Qubes
@@ -233,6 +241,7 @@ Contributions *very welcome* but first see [Contributing](#contributing).
 *   [Custom App entries for the Q Menu](https://www.qubes-os.org/doc/app-menu-shortcut-troubleshooting/) - App menu shortcut troubleshooting.
 *   [xfce dark mode ](https://forum.qubes-os.org/t/guide-xfce-global-dark-mode-in-qubes-4-0-4-1/10757) - Xfce global dark mode in Qubes
 *   [Quick Quality-of-Life Improvements](https://forum.qubes-os.org/t/quick-quality-of-life-improvements/23380) - Custom scripts for everyday things.
+*   [Xentui](https://forum.qubes-os.org/t/xentui-a-tui-partial-replacement-for-xentop-nice-horizontal-bar-for-used-system-ram-percentage/44735) - TUI partial replacement for xentop - nice horizontal bar for used system RAM percentage
 
 ## GPU
 
@@ -272,6 +281,7 @@ Contributions *very welcome* but first see [Contributing](#contributing).
 
 *   [Mullvad VPN (Fedora38 + WG)](https://mullvad.net/en/help/wireguard-on-qubes-os/) - Privacy-first VPN provider's guide for Qubes OS. This guide bears an optimal method for setting up a WG ProxyVM (i.e `sys-vpn`); you may substitute out Mullvad's WG configuration files in place of your own.
 *   [Wireguard setup](https://forum.qubes-os.org/t/wireguard-vpn-setup/19141) - This guide assumes you are using a VPN service that has wireguard support.
+    -[Wireguard VPN setup (4.2 and 4.3)](https://forum.qubes-os.org/t/wireguard-vpn-setup-4-2-and-4-3/19141) - NetworkManager supports Wireguard out of the box!
 
 ### OpenVPN
 
@@ -298,7 +308,9 @@ Contributions *very welcome* but first see [Contributing](#contributing).
 
 ### Anonymity
 
+*   [Qubes OS live mode (⭐7)](https://github.com/nullnullseven/qubes-antiforensic-modes) - dom0 in RAM. Non-persistent Boot. RAM-Wipe. Protection against forensics. Tails mode. Hardening dom0. Root read‑only. Paranoid Security. Ephemeral Encryption
 *   [i2p-Whonix](https://forum.qubes-os.org/t/temporary-way-to-run-i2p-on-qubes-whonix/15861) - Temporary way to run i2p on Qubes-Whonix.
+*   [sys-i2p](https://forum.qubes-os.org/t/easy-sys-i2p/41997) - Create an i2p-gateway.
 *   [ipfs (⭐23k)](https://github.com/ipfs/ipfs) - A peer-to-peer hypermedia protocol to make the web faster, safer, and more open.
 *   [LocalSend](https://forum.qubes-os.org/t/localsend-file-sharing-locally-with-wifi/29939) -Free, open-source app that allows you to securely share files and messages with nearby devices over your local network without needing an internet connection. Basically, a platform neutral “airdrop”.
 *   [Lokinet](https://privsec.dev/posts/qubes/using-lokinet-on-qubes-os) - Lokinet is the reference implementation of LLARP (low latency anonymous routing protocol), a layer 3 onion routing protocol.
@@ -376,6 +388,7 @@ Contributions *very welcome* but first see [Contributing](#contributing).
 *   [VNC (⭐12)](https://github.com/QubesOS-contrib/qubes-remote-desktop) - SystemD services for creating VNC server session in dom0 or any qube.
 *   [Software RAID (mdadm) Qubes Installation Procedure](https://forum.qubes-os.org/t/software-raid-mdadm-qubes-installation-procedure-wip/27886) - CLI & Software Raid installation procedure.
 *   [borg-offsite-backup (⭐4)](https://github.com/Rudd-O/borg-offsite-backup) - help back up Qubes VMs and ZFS file systems.
+*   [How Ghidra, Qubes OS and Suricata Actually Work](https://www.youtube.com/watch?v=SNRZvgNIPhQ) - A suspicious file lands in your inbox. What does it do, where is it safe to open, and how would you spot it on your network?
 
 ## Exploitation Tools
 
@@ -460,7 +473,7 @@ Contributions *very welcome* but first see [Contributing](#contributing).
 ## Training and Materials
 
 *   [Training-materials (⭐6)](https://github.com/QubesOS/training-materials/) - A Collection of training materials for Qubes OS.
-    -[Qubes for Journalists](https://github.com/kennethrrosen/qubes-for-journalists/) - Existing guides and infrastructure for journalists insufficiently prepares them for digitally interacting with sources, working on sensitive stories while protecting sensitive materials offline and online, and traveling cross borders with personal and professional data.
+    -[Qubes for Journalists (⭐22)](https://github.com/kennethrrosen/qubes-for-journalists/) - Existing guides and infrastructure for journalists insufficiently prepares them for digitally interacting with sources, working on sensitive stories while protecting sensitive materials offline and online, and traveling cross borders with personal and professional data.
 *   [Qubes-diagrams (⭐21)](https://github.com/rootkovska/qubes-diagrams) - Qubes OS architecture diagrams.
 *   [Qubes-artwork (⭐16)](https://github.com/QubesOS/qubes-artwork) - This repository contains various artworks for Qubes OS.
 *   [pwn.college](https://pwn.college/) - pwn.college is an education platform for students (and other interested parties) to learn about, and practice, core cybersecurity concepts in a hands-on fashion.
@@ -534,7 +547,7 @@ The Qubes OS Project has a presence on the following social media platforms:
 
 ## Contributing
 
-Contribution guidelines can be found [here](https://github.com/xn0px90/Awesome-Qubes-OS/blob/master/CONTRIBUTING.md).
+Contribution guidelines can be found [here (⭐150)](https://github.com/xn0px90/Awesome-Qubes-OS/blob/master/CONTRIBUTING.md).
 
 ## License
 
