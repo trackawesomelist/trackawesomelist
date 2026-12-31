@@ -10,6 +10,7 @@
 
 ### Software / Miscellaneous
 
+*   [Haven-io (⭐11)](https://github.com/sisram-fr/haven-io) - Open-source io-homecontrol gateway for ESP32 boards with an SX1276 868 MHz radio. Controls Somfy and Velux blinds, shutters and roof windows locally, from a web interface or from Home Assistant (MQTT discovery), with no cloud.
 *   [ShipAtoms](https://shipatoms.com/catalog) - Catalog of hardware projects and software that can be filtered by chip, platform or project type.
 
 ### Articles / [JavaScript on Things: Hardware for Web Developers](https://www.manning.com/books/javascript-on-things) (2018 - est.) *by [Lyza Danger Gardner](https://www.amazon.com/s/ref=dp_byline_sr_book_1?ie=UTF8&text=Lyza+Danger+Gardner&search-alias=books&field-author=Lyza+Danger+Gardner&sort=relevancerank)* [early access book]
@@ -177,7 +178,7 @@
 ### Software / Frameworks
 
 *   [Iotellect](https://iotellect.com) - A low-code IoT platform for device integration, data collection, and real-time visualization. Supports MQTT, OPC UA, Modbus, and 50+ industrial protocols with drag-and-drop UI builder.
-*   [Jumpstarter (⭐239)](https://github.com/jumpstarter-dev/jumpstarter) - Open source hardware-in-the-loop testing framework for automated testing on real and virtual IoT hardware with CI/CD integration.
+*   [Jumpstarter (⭐241)](https://github.com/jumpstarter-dev/jumpstarter) - Open source hardware-in-the-loop testing framework for automated testing on real and virtual IoT hardware with CI/CD integration.
 
 ### Software / Miscellaneous
 

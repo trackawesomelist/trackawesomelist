@@ -49,6 +49,10 @@ A curated list of AI agent platforms, frameworks, protocols, tools, and resource
 
 *   [Open Legal Intake Protocol (⭐0)](https://github.com/olip-ai/olip) - Defines how an assistant presents a legal inquiry for review and distinguishes a receiving system’s receipt from a lawyer’s response.
 
+### License / Part of the Elyan Labs Ecosystem
+
+*   [YouTube](https://www.youtube.com/@SophiaElyalabs) — Elyan Labs channel
+
 ## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
 
 ### Platforms

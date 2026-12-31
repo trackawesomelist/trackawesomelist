@@ -6,6 +6,12 @@ An awesome list that curates the best Flame games, projects, libraries, tools, t
 
 [ Daily / [Weekly](/content/flame-engine/awesome-flame/week/README.md) / [Overview](/content/flame-engine/awesome-flame/readme/README.md) ]
 
+## [Dec 31, 2026](/content/2026/12/31/README.md)
+
+### App Releases / Puzzle Games
+
+*   Rail Blaster Flow! - [Android](https://play.google.com/store/apps/details?id=com.railblaster.rail_blaster) - Send carts around a railway to clear matching gems and reuse their remaining shots before the dock fills up. By [Oyuncaklı Şeyler](https://oyuncakliseyler.net/railblasterflow/)
+
 ## [Dec 28, 2026](/content/2026/12/28/README.md)
 
 ### App Releases / Casual

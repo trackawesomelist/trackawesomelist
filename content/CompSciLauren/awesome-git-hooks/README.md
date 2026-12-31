@@ -6,6 +6,12 @@
 
 [ Daily / [Weekly](/content/CompSciLauren/awesome-git-hooks/week/README.md) / [Overview](/content/CompSciLauren/awesome-git-hooks/readme/README.md) ]
 
+## [Dec 31, 2026](/content/2026/12/31/README.md)
+
+### Tools / update
+
+*   [Vestige (⭐666)](https://github.com/samvallad33/vestige) - Native Rust pre-commit and pre-push hook binary that scans for secrets and concealed Unicode smuggling, verifies offline in-toto DSSE test proofs, and records signed commit receipts locally.
+
 ## [Dec 26, 2026](/content/2026/12/26/README.md)
 
 ### Git Hook Scripts / pre-commit

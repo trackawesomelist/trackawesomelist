@@ -2,7 +2,7 @@
 
 A collection of Awesome low-code development platform (LCDP).
 
-[🏠 Home](/README.md) · [🔥 Feed](https://www.trackawesomelist.com/antdimot/awesome-lowcode/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 antdimot/awesome-lowcode](https://github.com/antdimot/awesome-lowcode) · ⭐ 593 · 🏷️ Miscellaneous
+[🏠 Home](/README.md) · [🔥 Feed](https://www.trackawesomelist.com/antdimot/awesome-lowcode/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 antdimot/awesome-lowcode](https://github.com/antdimot/awesome-lowcode) · ⭐ 594 · 🏷️ Miscellaneous
 
 [ [Daily](/content/antdimot/awesome-lowcode/README.md) / [Weekly](/content/antdimot/awesome-lowcode/week/README.md) / Overview ]
 
@@ -54,10 +54,11 @@ Everyone is welcome to submit their new Awesome low-code item.
 *   [Gravity-AI](https://www.gravity-ai.com/) - The fastest & most secure way to solve business problems with A.I.
 *   [Greta](https://greta.sh/) - AI app builder: describe a web app in chat and Greta generates the UI, backend and database, deploys it, and applies later changes by conversation.
 *   [h2o](https://www.h2o.ai/) - Get free, hands-on experience with the H2O AI Hybrid Cloud.
-*   [Heym (⭐2.1k)](https://github.com/heymrun/heym) - Self-hosted low-code platform for building and observing AI workflows with agents, RAG, MCP, and human approval steps.
+*   [Heym (⭐1.5k)](https://github.com/heymrun/heym) - Self-hosted low-code platform for building and observing AI workflows with agents, RAG, MCP, and human approval steps.
 *   [IdeaMade](https://ideamade.ai) - Build and publish web apps from natural language, with editable product blueprints, reviewable change plans, live previews, and version history.
 *   [Jasper](https://www.jasper.ai/) - Artificial intelligence makes it fast & easy to create content for your blog, social media, website, and more!
 *   [kdpbook.io](https://kdpbook.io/?utm_source=awesome-lowcode\&utm_medium=github) - No-code AI book studio: describe a book in a chat and get it written, illustrated and typeset, with the Amazon KDP print PDF, full-wrap cover, Kindle eBook and listing sheet.
+*   [Kavela](https://kavela.ai/mcp) - Build and host live web apps from your AI: auth, database, agents, schedules, payments, WhatsApp.
 *   [Kliv](https://kliv.dev/) - AI app builder that builds and hosts web apps from a chat, with database, sign-in, payments and email built in. Free plan available.
 *   [Knime](https://www.knime.com/knime-analytics-platform) - Creating Data Science.
 *   [Krut AI](https://krut.ai) - Turn a plain-English description into a full-stack Next.js app with Google sign-in and PostgreSQL, hosted on your own domain.
@@ -66,15 +67,17 @@ Everyone is welcome to submit their new Awesome low-code item.
 *   [LLMGraph](https://llmgraph.ai) - Low/no-code visual builder for LLM workflows: build RAG chatbots and AI agents on a drag-and-drop canvas, then deploy in one click to a REST API and chat widget.
 *   [Midjourney](https://www.midjourney.com) - It is an independent research lab exploring new mediums of thought and expanding the imaginative powers of the human species.
 *   [Momentum AI (AI Managed Agents)](https://agents.needmomentum.com/ai-managed-agents/) - Managed AI agents for businesses, IT teams, and MSPs covering phones, inbox, meeting follow-through, weekly reporting, and site watch with human sign-off.
+*   [NoCoder](https://nocoder.codes) - AI app builder that turns a written description into a full-stack web app with a database, tests it in a real browser and lets you download the code. Free plan available.
 *   [Noogata](https://noogata.com/) - AI platform gives companies the impact of data science without the burden of development or the limitations of out-of-the-box solutions.
 *   [Oinone (⭐2.3k)](https://github.com/oinone/oinone-pamirs) - AI-native, 100% metadata/model-driven low-code framework where AI and developers share one metadata model. Built for complex enterprise scenarios, self-hostable. Open source (Java+TS, AGPL-3.0).
+*   [OmniBuild Better](https://omnibuildbetter.com/) - Build a React web app from a written description, preview changes in chat, and download the editable source.
 *   [OpenCreator](https://opencreator.ai/) - All-in-one AI workspace for creating product visuals (images and videos) with node-based workflow automation and batch generation.
 *   [PeerMake](https://peermake.app) - Builds, tests in a real browser and hosts web apps from a plain description or a coding agent connected over MCP, with a private SQL database per app.
 *   [Pinegen AI](https://www.pinegen.ai/) - Generate, fix, and backtest compiler-validated Pine Script v6 strategies for TradingView using AI. Free to start, no coding needed.
 *   [Pineify](https://pineify.app) - AI-assisted visual editor for building TradingView indicators, strategies, and screeners and exporting Pine Script v6 without manual coding.
 *   [Playcode](https://playcode.io/ai-website-builder) - AI website and app builder that creates and hosts web apps from text prompts.
 *   [PolyDraft](https://polydraft.ai) - AI website builder that researches, writes and builds a complete site from a business brief.
-*   [PraisonAI (⭐10k)](https://github.com/MervinPraison/PraisonAI) - Low-code Multi-AI Agents framework with YAML configuration, 100+ LLM support, MCP integration, and agentic workflows.
+*   [PraisonAI (⭐11k)](https://github.com/MervinPraison/PraisonAI) - Low-code Multi-AI Agents framework with YAML configuration, 100+ LLM support, MCP integration, and agentic workflows.
 *   [RapidMiner](https://rapidminer.com/products/studio/) - Comprehensive data science platform with visual workflow design and full automation.
 *   [Rebyte](https://rebyte.ai/) - Low-code AI employee platform for configuring agents with prompts, MCP tools, permissions, APIs, and shareable Sites/Blocks.
 *   [Rosebud AI](https://rosebud.ai) - Vibe coding platform for creating 3D games and interactive web apps with AI.
@@ -262,7 +265,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 
 *   [Algolia](https://www.algolia.com/) - Flexible Search & Discovery Hosted APIs.
 *   [Autocode](https://autocode.com) - New user notifications. Purchase alerts. Scheduled jobs. SQL queries.
-*   [BESSER (⭐221)](https://github.com/BESSER-PEARL/BESSER) - Open-source Python low-code platform: draw a UML model in a web editor and generate FastAPI, React, Django and SQLAlchemy code.
+*   [BESSER (⭐224)](https://github.com/BESSER-PEARL/BESSER) - Open-source Python low-code platform: draw a UML model in a web editor and generate FastAPI, React, Django and SQLAlchemy code.
 *   [BESSER Agentic Framework (⭐71)](https://github.com/BESSER-PEARL/BESSER-Agentic-Framework) - Design and implement agents and chatbots in Python.
 *   [CapMonster Cloud](https://capmonster.cloud) - Cloud captcha solving service for reCAPTCHA, Cloudflare Turnstile and other captcha types, useful for automation, scraping and no-code workflows.
 *   [Craftar](https://www.craftar.io) - Build APIs with NoCode at Lightning Speed.
@@ -273,7 +276,7 @@ Everyone is welcome to submit their new Awesome low-code item.
 *   [Itura](https://itura-ai.com) - Build your own AI conversational, database-backed apps.
 *   [Linx](https://linx.software) - General-purpose low-code platform for building custom backends APIs, automations and integrations
 *   [Makerpad](https://www.makerpad.co/) - Build tools & automate at work without code.
-*   [Mateu (⭐60)](https://github.com/miguelperezcolom/mateu) - Open-source model-driven UI framework: business screens declared in Java, C#, Python or YAML are rendered as web, mobile and desktop apps.
+*   [Mateu (⭐61)](https://github.com/miguelperezcolom/mateu) - Open-source model-driven UI framework: business screens declared in Java, C#, Python or YAML are rendered as web, mobile and desktop apps.
 *   [MyVibe](https://myvibe.so/) - Instantly publish AI-generated web apps to permanent URLs in 60 seconds.
 *   [NoCodeAPI](https://nocodeapi.com/) - The easiest way to connect with APIs.
 *   [placeid](https://placid.app/) - Generate your social share images automatically.

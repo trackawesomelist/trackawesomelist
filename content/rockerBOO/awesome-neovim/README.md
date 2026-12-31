@@ -6,6 +6,24 @@ Collections of awesome neovim plugins.
 
 [ Daily / [Weekly](/content/rockerBOO/awesome-neovim/week/README.md) / [Overview](/content/rockerBOO/awesome-neovim/readme/README.md) ]
 
+## [Dec 31, 2026](/content/2026/12/31/README.md)
+
+### LSP
+
+*   [nerd-cat/swapson.nvim (⭐12)](https://github.com/nerd-cat/swapson.nvim) - Monkeypatches `mason.nvim` to route `npm` and `pip` installs through `bun` and `uv`, speeding up LSP and tool installation.
+
+### Colorscheme / Colorscheme Creation
+
+*   [nerd-cat/matugen.nvim (⭐34)](https://github.com/nerd-cat/matugen.nvim) - Material You colorscheme generator using an external template system. Supports Tree-sitter, LSP, and Lua.
+
+### Terminal Integration / CSV Files
+
+*   [nerd-cat/hyprfade.nvim (⭐8)](https://github.com/nerd-cat/hyprfade.nvim) - When using Hyprland, fade the terminal window via `hyprctl`.
+
+### Git / Quickfix
+
+*   [mudiadamz/git-monitor.nvim (⭐1)](https://github.com/mudiadamz/git-monitor.nvim) - Floating panel to watch and sync a Git repository and the ones nested in it.
+
 ## [Dec 30, 2026](/content/2026/12/30/README.md)
 
 ### AI / Diagnostics
@@ -840,10 +858,6 @@ Collections of awesome neovim plugins.
 
 *   [tan-wei/zimablue.nvim (⭐2)](https://github.com/tan-wei/zimablue.nvim) - ***`[TS][LSP][Lua]`*** A dark Neovim colorscheme inspired by the iconic color from the *Love, Death and Robots* episode *Zima Blue*.
 
-### Terminal Integration / CSV Files
-
-*   [Senal-D-A-Gunaratna/hyprfade.nvim (⭐8)](https://github.com/Senal-D-A-Gunaratna/hyprfade.nvim) - When using Hyprland, fade the terminal window via `hyprctl`.
-
 ## [Jul 30, 2026](/content/2026/07/30/README.md)
 
 ### Editing Support / Scrollbar
@@ -861,10 +875,6 @@ Collections of awesome neovim plugins.
 *   [TheLazyCat00/termfile-nvim (⭐5)](https://github.com/TheLazyCat00/termfile-nvim) - Turn files into persistent terminal sessions that flawlessly allow for background work.
 
 ## [Jul 26, 2026](/content/2026/07/26/README.md)
-
-### LSP
-
-*   [Senal-D-A-Gunaratna/swapson.nvim (⭐12)](https://github.com/Senal-D-A-Gunaratna/swapson.nvim) - Monkeypatches `mason.nvim` to route `npm` and `pip` installs through `bun` and `uv`, speeding up LSP and tool installation.
 
 ### Git / GitHub
 
@@ -929,12 +939,6 @@ Collections of awesome neovim plugins.
 ### Code Runner / Quickfix
 
 *   [wsdjeg/tasks.nvim (⭐33)](https://github.com/wsdjeg/tasks.nvim) - A tasks manager that integrates with external tools, inspired by VSCode's tasks-manager.
-
-## [Jul 16, 2026](/content/2026/07/16/README.md)
-
-### Colorscheme / Colorscheme Creation
-
-*   [Senal-D-A-Gunaratna/matugen.nvim (⭐34)](https://github.com/Senal-D-A-Gunaratna/matugen.nvim) - Material You colorscheme generator using an external template system. Supports Tree-sitter, LSP, and Lua.
 
 ## [Jul 15, 2026](/content/2026/07/15/README.md)
 

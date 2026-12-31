@@ -176,7 +176,7 @@ A collaborative list of awesome Zig libraries and resources.
 *   [NilsIrl/dockerc (⭐4.9k)](https://github.com/NilsIrl/dockerc) - Container image to single executable compiler.
 *   [shepherdjerred/macos-cross-compiler](https://github.com/shepherdjerred/macos-cross-compiler) - Cross-compilation toolchain for Zig users to compile binaries for macOS on Linux.
 *   [rockorager/zzdoc (⭐37)](https://github.com/rockorager/zzdoc) - A scdoc-compatible manpage compiler for use in build.zig.
-*   [ghostty (⭐65k)](https://github.com/ghostty-org/ghostty) - Modern terminal emulator written in Zig.
+*   [ghostty (⭐66k)](https://github.com/ghostty-org/ghostty) - Modern terminal emulator written in Zig.
 *   [midasdf/zt (⭐92)](https://github.com/midasdf/zt) - Ultra-fast, minimal terminal emulator written in Zig with fbdev, X11, Wayland, and macOS backends.
 *   [zlist (⭐80)](https://github.com/here-Leslie-Lau/zlist) - A simple, colorful alternative to ls built with Zig.
 *   [zdu (⭐4)](https://github.com/mjgil-zig/zdu) - A fast, low-memory TUI disk usage analyzer written in Zig.
@@ -458,6 +458,7 @@ A collaborative list of awesome Zig libraries and resources.
 *   [emekoi/c8 (⭐2)](https://github.com/emekoi/c8) - Chip 8 emulator in Zig.
 *   [ringtailsoftware/zig-minirv32 (⭐43)](https://github.com/ringtailsoftware/zig-minirv32) - Zig RISC-V emulator with Linux and baremetal examples.
 *   [omdxp/chip8 (⭐0)](https://github.com/omdxp/chip8) - Chip8 Emulator in Zig.
+*   [Alireza-Sobhdoost/Tishtrya (⭐14)](https://github.com/Alireza-Sobhdoost/Tishtrya) - Virtual FPGA board that runs synthesized VHDL with a screen, buttons and switches, accelerated with Vulkan or CUDA. [tishtrya.org](https://tishtrya.org). AI-assisted.
 
 ### Kernel and Containers
 
@@ -539,7 +540,7 @@ A collaborative list of awesome Zig libraries and resources.
 *   [brmassa/liquidz](https://gitlab.com/brmassa/liquidz) - A [Liquid template language](https://shopify.github.io/liquid/) implementation in Zig.
 *   [h0rv/zchema (⭐4)](https://github.com/h0rv/zchema) - Typed JSON APIs with validation and OpenAPI 3.1 generation, built on std.http.Server. AI-assisted.
 *   [deatil/zig-vin (⭐1)](https://github.com/deatil/zig-vin) - A template render library like jinja2 for zig. AI-assisted.
-*   [zoda (⭐0)](https://github.com/kamalogudah/zoda) - A small Zig web toolkit inspired by Roda. AI-assisted.
+*   [zoda (⭐1)](https://github.com/kamalogudah/zoda) - A small Zig web toolkit inspired by Roda. AI-assisted.
 
 ### Web3 Framework
 
@@ -594,7 +595,7 @@ A collaborative list of awesome Zig libraries and resources.
 *   [kristoff-it/zig-okredis (⭐295)](https://github.com/kristoff-it/zig-okredis) - Zero-allocation Client for Redis 6+.
 *   [vrischmann/zig-cassandra (⭐16)](https://github.com/vrischmann/zig-cassandra) - Client for Cassandra 2.1+.
 *   [speed2exe/myzql (⭐84)](https://github.com/speed2exe/myzql) - MySQL and MariaDB driver in native Zig.
-*   [karlseguin/pg.zig (⭐610)](https://github.com/karlseguin/pg.zig) - Native PostgreSQL driver / client for Zig.
+*   [karlseguin/pg.zig (⭐612)](https://github.com/karlseguin/pg.zig) - Native PostgreSQL driver / client for Zig.
 *   [karlseguin/zuckdb.zig (⭐192)](https://github.com/karlseguin/zuckdb.zig) - A DuckDB driver for Zig.
 *   [thanos/couchbase-zig-client (⭐2)](https://github.com/thanos/couchbase-zig-client) - A wrapper around Couchbase's c library libcoucbase.
 *   [mailmug/zentropy (⭐53)](https://github.com/mailmug/zentropy) - High-performance, lightweight key-value store (Redis alternative).
@@ -714,7 +715,7 @@ A collaborative list of awesome Zig libraries and resources.
 *   [ashpil/moonshine (⭐146)](https://github.com/ashpil/moonshine) - A general purpose ray traced renderer built with Zig + Vulkan.
 *   [fabioarnold/nanovg-zig (⭐243)](https://github.com/fabioarnold/nanovg-zig) - [NanoVG (⭐5.8k)](https://github.com/memononen/nanovg) - Zig Version. A small anti-aliased hardware-accelerated vector graphics library. [fabioarnold.github.io/nanovg-zig/](https://fabioarnold.github.io/nanovg-zig/).
 *   [fubark/cosmic (⭐361)](https://github.com/fubark/cosmic) - A platform for computing and creating applications. [cosmic.ooo](https://www.cosmic.ooo/).
-*   [renerocksai/slides (⭐59)](https://github.com/renerocksai/slides) - This project is both a case study and also marks my first steps in the programming language Zig, towards creating a simple but powerful [imgui (⭐77k)](https://github.com/ocornut/imgui/wiki#about-the-imgui-paradigm) based, OpenGL-rendered slideshow app in Zig.
+*   [renerocksai/slides (⭐59)](https://github.com/renerocksai/slides) - This project is both a case study and also marks my first steps in the programming language Zig, towards creating a simple but powerful [imgui (⭐78k)](https://github.com/ocornut/imgui/wiki#about-the-imgui-paradigm) based, OpenGL-rendered slideshow app in Zig.
 *   [TinyVG/sdk (⭐305)](https://github.com/TinyVG/sdk) - TinyVG software development kit. [tinyvg.tech/](https://tinyvg.tech/).
 *   [andrewrk/zig-vulkan-triangle (⭐165)](https://github.com/andrewrk/zig-vulkan-triangle) - Simple triangle displayed using Vulkan, glfw, and Zig.
 *   [cshenton/learnopengl (⭐144)](https://github.com/cshenton/learnopengl) - Zig Learn OpenGL.

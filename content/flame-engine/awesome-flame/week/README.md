@@ -15,6 +15,7 @@ An awesome list that curates the best Flame games, projects, libraries, tools, t
 ### App Releases / Puzzle Games
 
 *   Tiny Keepers: Arcade Quest - [Android](https://play.google.com/store/apps/details?id=com.tinykeepers.tiny_keepers) - Match tiles to defend a garden gate from slimes and play 16 mini-games in the Arcade Hall. By [Oyuncaklı Şeyler](https://oyuncakliseyler.net/tiny-keepers/)
+*   Rail Blaster Flow! - [Android](https://play.google.com/store/apps/details?id=com.railblaster.rail_blaster) - Send carts around a railway to clear matching gems and reuse their remaining shots before the dock fills up. By [Oyuncaklı Şeyler](https://oyuncakliseyler.net/railblasterflow/)
 
 ## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
 

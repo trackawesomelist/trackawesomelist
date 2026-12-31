@@ -16,6 +16,10 @@
 
 *   [C# Dev Tools](https://marketplace.visualstudio.com/items?itemName=JakubKozera.csharp-dev-tools) - C# and .NET tools for solution browsing, NuGet packages, testing, and language features.
 
+### GraphQL / More
+
+*   [GraphQL: Language Feature Support](https://marketplace.visualstudio.com/items?itemName=GraphQL.vscode-graphql) - GraphQL syntax highlighting, validation, autocomplete and go-to-definition (GraphQL Foundation).
+
 ### Java / More
 
 *   [Spring Boot Tools](https://marketplace.visualstudio.com/items?itemName=vmware.vscode-spring-boot) - Spring Boot application development support (VMware).
@@ -36,6 +40,10 @@
 
 *   [Kubernetes](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.vscode-kubernetes-tools) - Develop, deploy and debug Kubernetes applications, and browse clusters (Microsoft).
 
+### OCaml / ReasonML / More
+
+*   [OCaml Platform](https://marketplace.visualstudio.com/items?itemName=ocamllabs.ocaml-platform) - Official OCaml and ReasonML language support.
+
 ### Other extensions / [Smarty Template Support](https://marketplace.visualstudio.com/items?itemName=aswinkumar863.smarty-template-support)
 
 *   [PHP Sniffer & Beautifier](https://marketplace.visualstudio.com/items?itemName=ValeryanM.vscode-phpsab) - PHP\_CodeSniffer and PHP CS Beautifier integration, with workspace ruleset detection.
@@ -46,6 +54,7 @@
 
 ### Python / [Smarty Template Support](https://marketplace.visualstudio.com/items?itemName=aswinkumar863.smarty-template-support)
 
+*   [Data Wrangler](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.datawrangler) - Explore, clean and transform data frames with a visual interface (Microsoft).
 *   [Jupyter](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.jupyter) - Jupyter notebook support, interactive programming and computing (Microsoft).
 *   [Pylance](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance) - Microsoft's fast, feature-rich language server for Python (type checking, IntelliSense, auto-imports).
 *   [Ruff](https://marketplace.visualstudio.com/items?itemName=charliermarsh.ruff) - An extremely fast Python linter and formatter by Astral.
@@ -53,6 +62,14 @@
 ### R / [Smarty Template Support](https://marketplace.visualstudio.com/items?itemName=aswinkumar863.smarty-template-support)
 
 *   [R](https://marketplace.visualstudio.com/items?itemName=REditorSupport.r) - R language support with IntelliSense, debugging, R terminal, plot viewer and more.
+
+### Shell / [Smarty Template Support](https://marketplace.visualstudio.com/items?itemName=aswinkumar863.smarty-template-support)
+
+*   [ShellCheck](https://marketplace.visualstudio.com/items?itemName=timonwong.shellcheck) - Integrates ShellCheck to lint shell scripts.
+
+### Zig / [Smarty Template Support](https://marketplace.visualstudio.com/items?itemName=aswinkumar863.smarty-template-support)
+
+*   [Zig Language](https://marketplace.visualstudio.com/items?itemName=ziglang.vscode-zig) - Official Zig language support.
 
 ## [Jun 22 - Jun 28, 2026](/content/2026/25/README.md)
 
@@ -240,14 +257,6 @@
 
 ## [Oct 08 - Oct 14, 2018](/content/2018/41/README.md)
 
-### TensorFlow / [Smarty Template Support](https://marketplace.visualstudio.com/items?itemName=aswinkumar863.smarty-template-support)
-
-*   [TensorFlow Snippets](https://marketplace.visualstudio.com/items?itemName=vahidk.tensorflow-snippets) - This extension includes a set of useful code snippets for developing TensorFlow models in Visual Studio Code.
-
-### Shell / [Smarty Template Support](https://marketplace.visualstudio.com/items?itemName=aswinkumar863.smarty-template-support)
-
-*   [autocomplate-shell](https://marketplace.visualstudio.com/items?itemName=truman.autocomplate-shell)
-
 ### [Vira Theme by Vira](https://vscodethemes.com/e/vira.vsc-vira-theme) / [Smarty Template Support](https://marketplace.visualstudio.com/items?itemName=aswinkumar863.smarty-template-support)
 
 *   [@code](https://twitter.com/code) - The official VS Code Twitter
@@ -263,12 +272,6 @@
 *   [@MrAhmadAwais](https://twitter.com/MrAhmadAwais) - JS/WordPress Core Dev. Creator of VSCode.pro course & Shades of Purple theme
 *   [@ramyanexus](https://twitter.com/ramyanexus) - VS Code Dev. Maintainer of Go extension
 *   [@Tyriar](https://twitter.com/Tyriar) - VS Code Dev. Creator of xterm.js
-
-## [Oct 01 - Oct 07, 2018](/content/2018/40/README.md)
-
-### ReasonML / [Smarty Template Support](https://marketplace.visualstudio.com/items?itemName=aswinkumar863.smarty-template-support)
-
-*   [ReasonML](https://marketplace.visualstudio.com/items?itemName=jaredly.reason-vscode) - Intellisense, code formatting, refactoring, code lens and more
 
 ## [Aug 27 - Sep 02, 2018](/content/2018/35/README.md)
 

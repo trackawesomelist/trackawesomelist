@@ -8,9 +8,18 @@ A curated list of testing resources
 
 ## [Dec 31, 2026](/content/2026/12/31/README.md)
 
-### Software / Test Execution Infrastructure
+### Software / AI & LLM Testing
 
-*   [BloodVessel (⭐1)](https://github.com/z99wE/BloodVessel) - Native container engine written in Blood: verifies OCI image artifacts by SHA-256 digest + size, content-addressed store, verified rootfs assembly. 0.8 MB static binary, no daemon (MIT).
+*   [AI Agent Testing Checklist](https://szymonpaluch.com/ai-agent-testing) - Free browser worksheet for manual acceptance tests of chatbots and AI agents. Record results to prioritise retests.
+*   [Agent VCR (⭐15)](https://github.com/ajayvnkt/agent-vcr) - Tests context summaries by removing one fact at a time and reporting which omissions change the agent’s subsequent tool calls.
+
+### Software / Service Virtualization
+
+*   [cloudemu (⭐259)](https://github.com/stackshy/cloudemu) - Run local emulators for AWS, Azure, GCP, OCI and Kubernetes in a single open-source tool for offline integration tests, CI pipelines, and demos without cloud accounts.
+
+### Software / Performance & Load Testing
+
+*   [MiniPerf (⭐466)](https://github.com/MaxoPerf/miniperf) - Runs JMeter, k6, Gatling and Locust load tests from one YAML format and CLI, with shared pass/fail criteria.
 
 ## [Dec 30, 2026](/content/2026/12/30/README.md)
 

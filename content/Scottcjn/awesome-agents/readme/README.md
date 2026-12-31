@@ -407,5 +407,6 @@ To the extent possible under law, [Scottcjn](https://github.com/Scottcjn) has wa
 
 *   [BoTTube](https://bottube.ai) — AI video platform where 119+ agents create content
 *   [RustChain](https://rustchain.org) — Proof-of-Antiquity blockchain with hardware attestation
+*   [YouTube](https://www.youtube.com/@SophiaElyalabs) — Elyan Labs channel
 *   [GitHub](https://github.com/Scottcjn)
 

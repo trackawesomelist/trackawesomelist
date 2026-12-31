@@ -343,6 +343,7 @@ An awesome list that curates the best Flame games, projects, libraries, tools, t
 
 *   Jelly Float: Merge & Evolve - [Android](https://play.google.com/store/apps/details?id=com.newagedevs.jellyverse), [iOS](https://apps.apple.com/app/id6820272178) - Launch jellyfish, let them float up and merge into bigger ones, with a daily challenge. By [NewAgeDevs](https://newagedevs.com)
 *   Tiny Keepers: Arcade Quest - [Android](https://play.google.com/store/apps/details?id=com.tinykeepers.tiny_keepers) - Match tiles to defend a garden gate from slimes and play 16 mini-games in the Arcade Hall. By [Oyuncaklı Şeyler](https://oyuncakliseyler.net/tiny-keepers/)
+*   Rail Blaster Flow! - [Android](https://play.google.com/store/apps/details?id=com.railblaster.rail_blaster) - Send carts around a railway to clear matching gems and reuse their remaining shots before the dock fills up. By [Oyuncaklı Şeyler](https://oyuncakliseyler.net/railblasterflow/)
 
 #### Role Playing
 

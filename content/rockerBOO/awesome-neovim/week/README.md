@@ -8,6 +8,10 @@ Collections of awesome neovim plugins.
 
 ## [Jan 04 - Jan 10, 2027](/content/2026/53/README.md)
 
+### LSP
+
+*   [nerd-cat/swapson.nvim (⭐12)](https://github.com/nerd-cat/swapson.nvim) - Monkeypatches `mason.nvim` to route `npm` and `pip` installs through `bun` and `uv`, speeding up LSP and tool installation.
+
 ### AI / Diagnostics
 
 *   [schleg/agent-send.nvim (⭐1)](https://github.com/schleg/agent-send.nvim) - Send code, file paths and LSP diagnostics to an AI agent CLI in a tmux pane or Rex block.
@@ -20,14 +24,26 @@ Collections of awesome neovim plugins.
 
 *   [vague-theme/vague.nvim (⭐1.2k)](https://github.com/vague-theme/vague.nvim) - ***`[TS][LSP][Lua]`*** Dark, pastel (yet vivid), low-contrast colorscheme.
 
+### Colorscheme / Colorscheme Creation
+
+*   [nerd-cat/matugen.nvim (⭐34)](https://github.com/nerd-cat/matugen.nvim) - Material You colorscheme generator using an external template system. Supports Tree-sitter, LSP, and Lua.
+
 ### Bars and Lines / Statusline
 
 *   [lesnik2u/herald.nvim (⭐12)](https://github.com/lesnik2u/herald.nvim) - Floating label with the file name, icon, Git branch and diagnostics in the corner of every window.
+
+### Terminal Integration / CSV Files
+
+*   [nerd-cat/hyprfade.nvim (⭐8)](https://github.com/nerd-cat/hyprfade.nvim) - When using Hyprland, fade the terminal window via `hyprctl`.
 
 ### Code Runner / Quickfix
 
 *   [cxwx/cxbuild.nvim (⭐0)](https://github.com/cxwx/cxbuild.nvim) - Detect the build system of a project and route your build keys to it through a single free-form dispatch, with per-project pinning.
 *   [aekn/shout (⭐2)](https://github.com/aekn/shout) - An asynchronous shell command runner.
+
+### Git / Quickfix
+
+*   [mudiadamz/git-monitor.nvim (⭐1)](https://github.com/mudiadamz/git-monitor.nvim) - Floating panel to watch and sync a Git repository and the ones nested in it.
 
 ### Remote Development / Indent
 
@@ -661,17 +677,12 @@ Collections of awesome neovim plugins.
 ### Terminal Integration / CSV Files
 
 *   [TheLazyCat00/termfile-nvim (⭐5)](https://github.com/TheLazyCat00/termfile-nvim) - Turn files into persistent terminal sessions that flawlessly allow for background work.
-*   [Senal-D-A-Gunaratna/hyprfade.nvim (⭐8)](https://github.com/Senal-D-A-Gunaratna/hyprfade.nvim) - When using Hyprland, fade the terminal window via `hyprctl`.
 
 ### Editing Support / Scrollbar
 
 *   [Chiarandini/smart-enter.nvim (⭐4)](https://github.com/Chiarandini/smart-enter.nvim) - Context-aware newline that continues LaTeX environments, Markdown lists, and more.
 
 ## [Jul 27 - Aug 02, 2026](/content/2026/30/README.md)
-
-### LSP
-
-*   [Senal-D-A-Gunaratna/swapson.nvim (⭐12)](https://github.com/Senal-D-A-Gunaratna/swapson.nvim) - Monkeypatches `mason.nvim` to route `npm` and `pip` installs through `bun` and `uv`, speeding up LSP and tool installation.
 
 ### Programming Languages Support / Diagnostics
 
@@ -724,10 +735,6 @@ Collections of awesome neovim plugins.
 
 *   [ntk148v/lauds (⭐11)](https://github.com/ntk148v/lauds) - ***`[TS][Lua]`*** Paper-light color theme for prose and code — warm off-white paper, terracotta orange, deep mint.
 *   [alsi-lawr/neotheme.nvim (⭐7)](https://github.com/alsi-lawr/neotheme.nvim) - ***`[TS][LSP][L/D][Lua]`*** A semantic, palette-driven theme engine, with live theme switching and multiple built-in families.
-
-### Colorscheme / Colorscheme Creation
-
-*   [Senal-D-A-Gunaratna/matugen.nvim (⭐34)](https://github.com/Senal-D-A-Gunaratna/matugen.nvim) - Material You colorscheme generator using an external template system. Supports Tree-sitter, LSP, and Lua.
 
 ### Code Runner / Quickfix
 

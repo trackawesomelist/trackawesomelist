@@ -6,6 +6,12 @@
 
 [ Daily / [Weekly](/content/HQarroum/awesome-iot/week/README.md) / [Overview](/content/HQarroum/awesome-iot/readme/README.md) ]
 
+## [Dec 31, 2026](/content/2026/12/31/README.md)
+
+### Software / Miscellaneous
+
+*   [Haven-io (⭐11)](https://github.com/sisram-fr/haven-io) - Open-source io-homecontrol gateway for ESP32 boards with an SX1276 868 MHz radio. Controls Somfy and Velux blinds, shutters and roof windows locally, from a web interface or from Home Assistant (MQTT discovery), with no cloud.
+
 ## [Dec 30, 2026](/content/2026/12/30/README.md)
 
 ### Software / Miscellaneous
@@ -214,7 +220,7 @@
 
 ### Software / Frameworks
 
-*   [Jumpstarter (⭐239)](https://github.com/jumpstarter-dev/jumpstarter) - Open source hardware-in-the-loop testing framework for automated testing on real and virtual IoT hardware with CI/CD integration.
+*   [Jumpstarter (⭐241)](https://github.com/jumpstarter-dev/jumpstarter) - Open source hardware-in-the-loop testing framework for automated testing on real and virtual IoT hardware with CI/CD integration.
 
 ## [May 25, 2026](/content/2026/05/25/README.md)
 

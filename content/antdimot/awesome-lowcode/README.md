@@ -2,9 +2,17 @@
 
 A collection of Awesome low-code development platform (LCDP).
 
-[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/antdimot/awesome-lowcode/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 antdimot/awesome-lowcode](https://github.com/antdimot/awesome-lowcode) · ⭐ 593 · 🏷️ Miscellaneous
+[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/antdimot/awesome-lowcode/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 antdimot/awesome-lowcode](https://github.com/antdimot/awesome-lowcode) · ⭐ 594 · 🏷️ Miscellaneous
 
 [ Daily / [Weekly](/content/antdimot/awesome-lowcode/week/README.md) / [Overview](/content/antdimot/awesome-lowcode/readme/README.md) ]
+
+## [Dec 31, 2026](/content/2026/12/31/README.md)
+
+### AI
+
+*   [Kavela](https://kavela.ai/mcp) - Build and host live web apps from your AI: auth, database, agents, schedules, payments, WhatsApp.
+*   [NoCoder](https://nocoder.codes) - AI app builder that turns a written description into a full-stack web app with a database, tests it in a real browser and lets you download the code. Free plan available.
+*   [OmniBuild Better](https://omnibuildbetter.com/) - Build a React web app from a written description, preview changes in chat, and download the editable source.
 
 ## [Dec 23, 2026](/content/2026/12/23/README.md)
 
@@ -102,7 +110,7 @@ A collection of Awesome low-code development platform (LCDP).
 
 ### Misc
 
-*   [Mateu (⭐60)](https://github.com/miguelperezcolom/mateu) - Open-source model-driven UI framework: business screens declared in Java, C#, Python or YAML are rendered as web, mobile and desktop apps.
+*   [Mateu (⭐61)](https://github.com/miguelperezcolom/mateu) - Open-source model-driven UI framework: business screens declared in Java, C#, Python or YAML are rendered as web, mobile and desktop apps.
 
 ## [Nov 06, 2026](/content/2026/11/06/README.md)
 
@@ -148,7 +156,7 @@ A collection of Awesome low-code development platform (LCDP).
 
 ### Misc
 
-*   [BESSER (⭐221)](https://github.com/BESSER-PEARL/BESSER) - Open-source Python low-code platform: draw a UML model in a web editor and generate FastAPI, React, Django and SQLAlchemy code.
+*   [BESSER (⭐224)](https://github.com/BESSER-PEARL/BESSER) - Open-source Python low-code platform: draw a UML model in a web editor and generate FastAPI, React, Django and SQLAlchemy code.
 *   [BESSER Agentic Framework (⭐71)](https://github.com/BESSER-PEARL/BESSER-Agentic-Framework) - Design and implement agents and chatbots in Python.
 
 ## [Oct 26, 2026](/content/2026/10/26/README.md)
@@ -207,7 +215,7 @@ A collection of Awesome low-code development platform (LCDP).
 
 ### AI
 
-*   [Heym (⭐2.1k)](https://github.com/heymrun/heym) - Self-hosted low-code platform for building and observing AI workflows with agents, RAG, MCP, and human approval steps.
+*   [Heym (⭐1.5k)](https://github.com/heymrun/heym) - Self-hosted low-code platform for building and observing AI workflows with agents, RAG, MCP, and human approval steps.
 
 ### Automation
 
@@ -334,7 +342,7 @@ A collection of Awesome low-code development platform (LCDP).
 
 ### AI
 
-*   [PraisonAI (⭐10k)](https://github.com/MervinPraison/PraisonAI) - Low-code Multi-AI Agents framework with YAML configuration, 100+ LLM support, MCP integration, and agentic workflows.
+*   [PraisonAI (⭐11k)](https://github.com/MervinPraison/PraisonAI) - Low-code Multi-AI Agents framework with YAML configuration, 100+ LLM support, MCP integration, and agentic workflows.
 
 ### Automation
 

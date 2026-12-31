@@ -49,7 +49,7 @@
 *   [FreeSWITCH (⭐5.4k)](https://github.com/signalwire/freeswitch) - Open source communications server for voice, video, messaging and conferencing.
 *   [NethVoice (⭐9)](https://github.com/nethesis/ns8-nethvoice) - Asterisk-based PBX for NethServer 8 with web administration and call routing.
 *   [Asterisk](https://www.asterisk.org/) - PBX framework supporting multiple protocols and platforms.
-*   [RustPBX (⭐877)](https://github.com/restsend/rustpbx) - SIP and WebRTC PBX with call routing, queues, IVR and recording.
+*   [RustPBX (⭐883)](https://github.com/restsend/rustpbx) - SIP and WebRTC PBX with call routing, queues, IVR and recording.
 
 ### SIP Servers
 
@@ -99,6 +99,7 @@
 *   [Jami](https://docs.jami.net/en_US/user/sip-account.html) - Cross-platform calling and messaging client with configurable SIP accounts.
 *   [baresip (⭐2.3k)](https://github.com/baresip/baresip) - Modular SIP user agent with command-line controls, audio/video calls and pluggable media modules.
 *   [Cohavora (⭐2)](https://github.com/a980374208/Cohavora) - Native video conferencing client for LiveKit with direct guest access.
+*   [MicDrop (⭐12)](https://github.com/maskarauder/MicDrop) - Android and iOS clients for two-way audio with a desktop host using WebRTC and Opus.
 
 ## Operations
 
@@ -161,6 +162,7 @@
 *   [MDN WebRTC Perfect Negotiation](https://developer.mozilla.org/en-US/docs/Web/API/WebRTC_API/Perfect_negotiation) - WebRTC guide and example for handling simultaneous offers with the perfect negotiation pattern.
 *   [WebRTC Samples](https://webrtc.github.io/samples) - Collection of samples demonstrating various parts of the WebRTC APIs.
 *   [WebRTC for the Curious](https://webrtcforthecurious.com/) - Open book explaining WebRTC protocols, architecture and practical debugging.
+*   [WebRTC Audio & Opus Packet-Loss Lab](https://arcmira.com/speech-glossary/signals/webrtc-audio) - Interactive Web Audio lab simulating Opus FEC, jitter buffers and packet-loss concealment with runnable CLI recipes.
 *   [WebRTC feedback across a MediaMTX adapter (⭐1)](https://github.com/rstreamlabs/rstream-examples/blob/c10c237b989a3614505c287a213c4f0ab6e0248a/webrtc-video/distributor/docs/002-lifecycle.md) - Follow a keyframe request back to the source and see how the adapter handles retransmissions and congestion feedback on each connection.
 
 ### JavaScript Libraries

@@ -6,6 +6,12 @@ A collaborative list of awesome Zig libraries and resources.
 
 [ Daily / [Weekly](/content/zigcc/awesome-zig/week/README.md) / [Overview](/content/zigcc/awesome-zig/readme/README.md) ]
 
+## [Dec 31, 2026](/content/2026/12/31/README.md)
+
+### Systems Programming / Emulators
+
+*   [Alireza-Sobhdoost/Tishtrya (⭐14)](https://github.com/Alireza-Sobhdoost/Tishtrya) - Virtual FPGA board that runs synthesized VHDL with a screen, buttons and switches, accelerated with Vulkan or CUDA. [tishtrya.org](https://tishtrya.org). AI-assisted.
+
 ## [Dec 25, 2026](/content/2026/12/25/README.md)
 
 ### Systems Programming / Kernel and Containers
@@ -48,7 +54,7 @@ A collaborative list of awesome Zig libraries and resources.
 
 ### Network & Web / Web Framework
 
-*   [zoda (⭐0)](https://github.com/kamalogudah/zoda) - A small Zig web toolkit inspired by Roda. AI-assisted.
+*   [zoda (⭐1)](https://github.com/kamalogudah/zoda) - A small Zig web toolkit inspired by Roda. AI-assisted.
 
 ## [Dec 14, 2026](/content/2026/12/14/README.md)
 
@@ -1259,7 +1265,7 @@ A collaborative list of awesome Zig libraries and resources.
 
 ### Fundamentals / Utility
 
-*   [ghostty (⭐65k)](https://github.com/ghostty-org/ghostty) - Modern terminal emulator written in Zig.
+*   [ghostty (⭐66k)](https://github.com/ghostty-org/ghostty) - Modern terminal emulator written in Zig.
 
 ## [Mar 02, 2025](/content/2025/03/02/README.md)
 
@@ -1617,7 +1623,7 @@ A collaborative list of awesome Zig libraries and resources.
 
 *   [vrischmann/zig-cassandra (⭐16)](https://github.com/vrischmann/zig-cassandra) - Client for Cassandra 2.1+.
 *   [speed2exe/myzql (⭐84)](https://github.com/speed2exe/myzql) - MySQL and MariaDB driver in native Zig.
-*   [karlseguin/pg.zig (⭐610)](https://github.com/karlseguin/pg.zig) - Native PostgreSQL driver / client for Zig.
+*   [karlseguin/pg.zig (⭐612)](https://github.com/karlseguin/pg.zig) - Native PostgreSQL driver / client for Zig.
 *   [karlseguin/zuckdb.zig (⭐192)](https://github.com/karlseguin/zuckdb.zig) - A DuckDB driver for Zig.
 
 ## [Mar 08, 2024](/content/2024/03/08/README.md)
@@ -2042,7 +2048,7 @@ A collaborative list of awesome Zig libraries and resources.
 *   [ashpil/moonshine (⭐146)](https://github.com/ashpil/moonshine) - A general purpose ray traced renderer built with Zig + Vulkan.
 *   [fabioarnold/nanovg-zig (⭐243)](https://github.com/fabioarnold/nanovg-zig) - [NanoVG (⭐5.8k)](https://github.com/memononen/nanovg) - Zig Version. A small anti-aliased hardware-accelerated vector graphics library. [fabioarnold.github.io/nanovg-zig/](https://fabioarnold.github.io/nanovg-zig/).
 *   [fubark/cosmic (⭐361)](https://github.com/fubark/cosmic) - A platform for computing and creating applications. [cosmic.ooo](https://www.cosmic.ooo/).
-*   [renerocksai/slides (⭐59)](https://github.com/renerocksai/slides) - This project is both a case study and also marks my first steps in the programming language Zig, towards creating a simple but powerful [imgui (⭐77k)](https://github.com/ocornut/imgui/wiki#about-the-imgui-paradigm) based, OpenGL-rendered slideshow app in Zig.
+*   [renerocksai/slides (⭐59)](https://github.com/renerocksai/slides) - This project is both a case study and also marks my first steps in the programming language Zig, towards creating a simple but powerful [imgui (⭐78k)](https://github.com/ocornut/imgui/wiki#about-the-imgui-paradigm) based, OpenGL-rendered slideshow app in Zig.
 *   [TinyVG/sdk (⭐305)](https://github.com/TinyVG/sdk) - TinyVG software development kit. [tinyvg.tech/](https://tinyvg.tech/).
 *   [andrewrk/zig-vulkan-triangle (⭐165)](https://github.com/andrewrk/zig-vulkan-triangle) - Simple triangle displayed using Vulkan, glfw, and Zig.
 *   [cshenton/learnopengl (⭐144)](https://github.com/cshenton/learnopengl) - Zig Learn OpenGL.

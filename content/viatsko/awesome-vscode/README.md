@@ -6,6 +6,28 @@
 
 [ Daily / [Weekly](/content/viatsko/awesome-vscode/week/README.md) / [Overview](/content/viatsko/awesome-vscode/readme/README.md) ]
 
+## [Dec 31, 2026](/content/2026/12/31/README.md)
+
+### GraphQL / More
+
+*   [GraphQL: Language Feature Support](https://marketplace.visualstudio.com/items?itemName=GraphQL.vscode-graphql) - GraphQL syntax highlighting, validation, autocomplete and go-to-definition (GraphQL Foundation).
+
+### OCaml / ReasonML / More
+
+*   [OCaml Platform](https://marketplace.visualstudio.com/items?itemName=ocamllabs.ocaml-platform) - Official OCaml and ReasonML language support.
+
+### Python / [Smarty Template Support](https://marketplace.visualstudio.com/items?itemName=aswinkumar863.smarty-template-support)
+
+*   [Data Wrangler](https://marketplace.visualstudio.com/items?itemName=ms-toolsai.datawrangler) - Explore, clean and transform data frames with a visual interface (Microsoft).
+
+### Shell / [Smarty Template Support](https://marketplace.visualstudio.com/items?itemName=aswinkumar863.smarty-template-support)
+
+*   [ShellCheck](https://marketplace.visualstudio.com/items?itemName=timonwong.shellcheck) - Integrates ShellCheck to lint shell scripts.
+
+### Zig / [Smarty Template Support](https://marketplace.visualstudio.com/items?itemName=aswinkumar863.smarty-template-support)
+
+*   [Zig Language](https://marketplace.visualstudio.com/items?itemName=ziglang.vscode-zig) - Official Zig language support.
+
 ## [Dec 30, 2026](/content/2026/12/30/README.md)
 
 ### C++
@@ -244,12 +266,6 @@
 
 *   [Schema.org Snippets](https://marketplace.visualstudio.com/items?itemName=austinleegordon.vscode-schema-dot-org) - Snippets for [Schema.org](https://schema.org/).
 
-## [Oct 14, 2018](/content/2018/10/14/README.md)
-
-### TensorFlow / [Smarty Template Support](https://marketplace.visualstudio.com/items?itemName=aswinkumar863.smarty-template-support)
-
-*   [TensorFlow Snippets](https://marketplace.visualstudio.com/items?itemName=vahidk.tensorflow-snippets) - This extension includes a set of useful code snippets for developing TensorFlow models in Visual Studio Code.
-
 ## [Oct 10, 2018](/content/2018/10/10/README.md)
 
 ### [Vira Theme by Vira](https://vscodethemes.com/e/vira.vsc-vira-theme) / [Smarty Template Support](https://marketplace.visualstudio.com/items?itemName=aswinkumar863.smarty-template-support)
@@ -272,18 +288,6 @@
 *   [@maeschli](https://twitter.com/maeschli) - VS Code Dev
 *   [@ramyanexus](https://twitter.com/ramyanexus) - VS Code Dev. Maintainer of Go extension
 *   [@Tyriar](https://twitter.com/Tyriar) - VS Code Dev. Creator of xterm.js
-
-## [Oct 08, 2018](/content/2018/10/08/README.md)
-
-### Shell / [Smarty Template Support](https://marketplace.visualstudio.com/items?itemName=aswinkumar863.smarty-template-support)
-
-*   [autocomplate-shell](https://marketplace.visualstudio.com/items?itemName=truman.autocomplate-shell)
-
-## [Oct 06, 2018](/content/2018/10/06/README.md)
-
-### ReasonML / [Smarty Template Support](https://marketplace.visualstudio.com/items?itemName=aswinkumar863.smarty-template-support)
-
-*   [ReasonML](https://marketplace.visualstudio.com/items?itemName=jaredly.reason-vscode) - Intellisense, code formatting, refactoring, code lens and more
 
 ## [Aug 30, 2018](/content/2018/08/30/README.md)
 

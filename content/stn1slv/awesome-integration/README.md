@@ -6,19 +6,108 @@ A curated list of awesome system integration software and resources.
 
 [ Daily / [Weekly](/content/stn1slv/awesome-integration/week/README.md) / [Overview](/content/stn1slv/awesome-integration/readme/README.md) ]
 
+## [Dec 31, 2026](/content/2026/12/31/README.md)
+
+### Projects / AI Gateway
+
+*   [agentgateway (⭐7.1k) (⭐7.1k)](https://github.com/agentgateway/agentgateway) - An open-source data plane for agentic AI connectivity, providing security, observability, and governance for agent-to-tool (MCP) and agent-to-agent (A2A) communication.
+*   [IBM ContextForge (⭐5.1k) (⭐5.1k)](https://github.com/IBM/mcp-context-forge) - An AI gateway, registry, and proxy that federates MCP, A2A, and REST services behind a single endpoint with governance and observability.
+
+### Projects / B2B Integration
+
+*   [OpenAS2 (⭐247) (⭐247)](https://github.com/OpenAS2/OpenAs2App) - Java-based open-source implementation of the AS2 protocol for secure, signed, and encrypted document exchange over HTTP.
+*   [phase4 (⭐248) (⭐247)](https://github.com/phax/phase4) - Embeddable, lightweight Java library implementing the AS4 messaging protocol, including the Peppol and CEF/eDelivery profiles.
+
+### Projects / Data Integration
+
+*   [Conduit (⭐620) (⭐619)](https://github.com/ConduitIO/conduit) - Lightweight data integration tool written in Go that streams data between systems using built-in or standalone connectors, with Kafka Connect compatibility.
+
+### Projects / Enterprise Service Bus
+
+*   [WSO2 Integrator: MI (⭐293) (⭐294)](https://github.com/wso2/product-integrator-mi) - The configuration-driven integration runtime of the WSO2 Integrator platform, supporting enterprise integration patterns in centralised and containerised deployments.
+
+### Projects / Integration Frameworks
+
+*   [Dapr (⭐26k) (⭐26k)](https://github.com/dapr/dapr) - CNCF runtime for microservices that provides APIs for publish-subscribe messaging, service invocation, state management, and workflows, and works with any programming language.
+*   [Watermill (⭐10k) (⭐10k)](https://github.com/ThreeDotsLabs/watermill) - Go library for building event-driven applications, with a common Pub/Sub interface over Kafka, RabbitMQ, NATS, and other brokers.
+
+### Projects / Integration Platform as a Service
+
+*   [Camel K (⭐941) (⭐940)](https://github.com/apache/camel-k) - Lightweight Kubernetes-native integration platform built on Apache Camel that runs integration routes directly on Kubernetes and OpenShift as cloud-native serverless services.
+
+### Projects / Master Data Management
+
+*   [AtroCore (⭐257) (⭐254)](https://github.com/atrocore/atrocore) - Open-source data platform for master data and product data management with a configurable data model, REST API, and import and export feeds.
+
+### Projects / Self-Service Integration
+
+*   [n8n (⭐216k) (⭐216k)](https://github.com/n8n-io/n8n) - Open-source workflow automation tool with 400+ connectors, giving you full control over your data and integrations.
+
+### Projects / Stream Processing
+
+*   [ksqlDB (⭐323) (⭐322)](https://github.com/confluentinc/ksql) - Database purpose-built for stream processing applications on Kafka, queried with SQL.
+
+### Projects / Workflow Engine
+
+*   [Argo Events (⭐2.7k) (⭐2.7k)](https://github.com/argoproj/argo-events) - Event-driven automation framework for Kubernetes that starts workflows and other actions in response to events, with support for CloudEvents.
+*   [Hatchet (⭐8.6k) (⭐8.5k)](https://github.com/hatchet-dev/hatchet) - Orchestration engine for background tasks and durable workflows built on PostgreSQL, with DAGs, concurrency control, and SDKs for Python, TypeScript, Go, and Ruby.
+*   [jBPM](https://kie.apache.org/jbpm/) - BPMN 2.0 workflow engine in Java from the Apache KIE project, embedded in Quarkus or Spring Boot services through Kogito.
+*   [LittleHorse (⭐405) (⭐404)](https://github.com/littlehorse-enterprises/littlehorse) - High-throughput, low-latency microservice orchestration engine built on Kafka Streams, with SDKs in multiple languages.
+*   [Operaton (⭐563) (⭐560)](https://github.com/operaton/operaton) - Community-maintained fork of Camunda 7 that provides an open-source BPMN 2.0 and DMN engine embeddable in Java applications.
+*   [Restate (⭐4.9k) (⭐4.9k)](https://github.com/restatedev/restate) - Durable execution engine for building resilient workflows, event-driven services, and stateful handlers as plain code.
+
+### Resources / API Specification
+
+*   [WSDL](https://www.w3.org/TR/wsdl20) - A powerful XML-based interface description language for SOAP-based services that enables software engineers to describe the functionality of a web service and automate the creation of client code.
+
+### Resources / Articles
+
+*   [Enterprise Integration Using REST](https://martinfowler.com/articles/enterpriseREST.html) - Discusses the constraints and flexibility that you have with nonpublic APIs, and lessons learned from doing large scale RESTful integration across multiple teams.
+*   [Richardson Maturity Model](https://martinfowler.com/articles/richardsonMaturityModel.html) - Explained by Martin Fowler, originally presented by Leonard Richardson.
+
+### Resources / Market Analysis
+
+*   API Management
+    *   [Gartner Critical Capabilities for API Management (2026)](https://www.gartner.com/en/documents/8436513)
+    *   [Gartner Magic Quadrant for API Management (2026)](https://www.gartner.com/en/documents/8428713)
+    *   [The Forrester Wave: API Management Software, Q3 2026](https://www.forrester.com/report/the-forrester-wave-api-management-software-q3-2026/RES198007)
+*   BPM
+    *   [Gartner Critical Capabilities for Business Orchestration and Automation Technologies (2026)](https://www.gartner.com/en/documents/8384781)
+    *   [Gartner Magic Quadrant for Business Orchestration and Automation Technologies (2026)](https://www.gartner.com/en/documents/8381781)
+*   ETL
+    *   [Gartner Critical Capabilities for Data Integration Tools (2026)](https://www.gartner.com/en/documents/8589937)
+    *   [Gartner Magic Quadrant for Data Integration Tools (2026)](https://www.gartner.com/en/documents/8583473)
+*   iPaaS
+    *   [Gartner Critical Capabilities for Integration Platform as a Service (2026)](https://www.gartner.com/en/documents/7597565)
+    *   [Gartner Magic Quadrant for Integration Platform as a Service (2026)](https://www.gartner.com/en/documents/7591233)
+    *   [The Forrester Wave: Integration Platform as a Service, Q3 2025](https://www.forrester.com/report/the-forrester-wave-tm-integration-platform-as-a-service-q3-2025/RES184850)
+*   RPA
+    *   [Gartner Critical Capabilities for Robotic Process Automation (2026)](https://www.gartner.com/en/documents/8055133)
+    *   [Gartner Magic Quadrant for Robotic Process Automation (2026)](https://www.gartner.com/en/documents/8049333)
+    *   [The Forrester Wave: Robotic Process Automation, Q1 2023](https://www.forrester.com/report/the-forrester-wave-tm-robotic-process-automation-q1-2023/RES178434)
+
+### Resources / Protocols
+
+*   [AG-UI (⭐24k) (⭐24k)](https://github.com/ag-ui-protocol/ag-ui) - Agent-User Interaction Protocol, which connects AI agents to frontend applications.
+*   [AMQP 1.0](https://docs.oasis-open.org/amqp/core/v1.0/os/amqp-core-overview-v1.0-os.html) - A widely accepted message queuing protocol that provides reliable, interoperable, and efficient messaging between systems. AMQP 1.0 supports a broad range of messaging scenarios and is ideal for complex enterprise-level applications.
+*   [gRPC (⭐45k) (⭐46k)](https://github.com/grpc/grpc) - A high-performance, open-source RPC framework that uses HTTP/2 and Protocol Buffers, with support for streaming, pluggable load balancing, and authentication.
+
+### Resources / Structure and Validation
+
+*   [Open Data Contract Standard (⭐1.2k) (⭐1.3k)](https://github.com/bitol-io/open-data-contract-standard) - A YAML-based standard for data contracts that covers schema, data quality rules, and service levels. Maintained by the Bitol project at LF AI & Data.
+
 ## [Dec 28, 2026](/content/2026/12/28/README.md)
 
 ### Projects / AI Gateway
 
 *   [Agent Router (⭐2.5k) (⭐2.6k)](https://github.com/theagentrouter/agent-router) - An open-source control plane for AI and agent traffic powered by Envoy, formerly known as Envoy AI Gateway, with unified API access to GenAI services and usage limits.
-*   [agentgateway (⭐7k) (⭐7.1k)](https://github.com/agentgateway/agentgateway) - An open-source data plane for agentic AI connectivity, providing security, observability, and governance for agent-to-tool (MCP) and agent-to-agent (A2A) communication.
 *   [Archestra (⭐4.5k) (⭐4.5k)](https://github.com/archestra-ai/archestra) - An enterprise AI platform that combines an MCP registry, gateway, and orchestrator with guardrails for agent access to tools.
 *   [Cloudflare AI Gateway](https://developers.cloudflare.com/ai-gateway/) - A managed gateway for AI traffic with dynamic routing, fallbacks, spend limits, and unified billing across model providers.
 *   [LiteLLM (⭐66k) (⭐66k)](https://github.com/BerriAI/litellm) - An LLM gateway that exposes 100+ model providers through a unified OpenAI-compatible API, with spend tracking, fallbacks, and rate limiting.
 *   [New API (⭐54k) (⭐54k)](https://github.com/QuantumNous/new-api) - A self-hosted AI gateway that exposes OpenAI-, Claude-, and Gemini-compatible APIs with model routing, access control, and usage and cost accounting.
 *   [Obot (⭐1.3k) (⭐1.3k)](https://github.com/obot-platform/obot) - An open-source MCP platform that combines server hosting, a registry, a gateway, and a chat client with access control and audit logging.
 *   [OpenRouter](https://openrouter.ai/) - A hosted LLM gateway that gives access to more than 400 models from many providers through one API with routing and consolidated billing.
-*   [Plano (⭐7.1k) (⭐7.1k)](https://github.com/katanemo/plano) - An AI-native proxy server and data plane for agentic applications that handles model routing and request filtering outside application code.
+*   [Plano (⭐7.1k) (⭐7.2k)](https://github.com/katanemo/plano) - An AI-native proxy server and data plane for agentic applications that handles model routing and request filtering outside application code.
 *   [ToolHive (⭐2.4k) (⭐2.4k)](https://github.com/stacklok/toolhive) - A platform for running and managing MCP servers that aggregates their tools into virtual MCP servers with single sign-on, access policies, and auditing.
 
 ### Projects / API Design
@@ -35,7 +124,7 @@ A curated list of awesome system integration software and resources.
 *   [Fern](https://buildwithfern.com/) - Commercial platform that generates SDKs and interactive API documentation from OpenAPI or its own API definition format.
 *   [GraphiQL (⭐16k) (⭐17k)](https://github.com/graphql/graphiql) - An in-browser IDE for exploring GraphQL schemas and running queries interactively.
 *   [Mintlify](https://mintlify.com/) - Hosted documentation platform that builds API references with an interactive playground from OpenAPI and AsyncAPI definitions.
-*   [OpenAPI Explorer (⭐351) (⭐351)](https://github.com/Authress-Engineering/openapi-explorer) - Creates intuitive, interactive user interfaces from OpenAPI specs, simplifying API exploration and testing.
+*   [OpenAPI Explorer (⭐351) (⭐351)](https://github.com/Authress-Engineering/openapi-explorer) - Web component that builds an interactive page from an OpenAPI document, where users can read about the API and test it.
 *   [Swagger Studio](https://swagger.io/product/) - An integrated API design and documentation hub (formerly SwaggerHub) that enhances team collaboration, version control, and automated testing.
 *   [Zudoku (⭐643) (⭐643)](https://github.com/zuplo/zudoku) - A customizable framework built on OpenAPI, focused on delivering exceptional developer experiences through quality documentation.
 
@@ -50,11 +139,11 @@ A curated list of awesome system integration software and resources.
 
 ### Projects / API Management
 
-*   [Akana API Management Platform](https://www.perforce.com/products/akana/api-platform) - Provides comprehensive lifecycle management, enabling rapid digital transformation and robust compliance across multi-cloud environments.
+*   [Akana API Management Platform](https://www.perforce.com/products/akana/api-platform) - Manages the full API lifecycle, including security policies and compliance, and can be deployed across multiple clouds.
 *   [API Umbrella (⭐2.2k) (⭐2.2k)](https://github.com/NatLabRockies/api-umbrella) - An open-source API management platform that acts as a layer above existing web service APIs and exposes them to consumers.
 *   [APIPark (⭐1.8k) (⭐1.8k)](https://github.com/APIParkLab/APIPark) - An open-source, all-in-one AI gateway and API developer portal for managing, integrating, and deploying AI services.
 *   [Fusio (⭐2.1k) (⭐2.1k)](https://github.com/apioo/fusio) - A self-hosted, open-source API management platform for building, publishing, and managing APIs.
-*   [Gravitee.io API Management (⭐483) (⭐483)](https://github.com/gravitee-io/gravitee-api-management) - A lightweight, open-source platform offering flexible API governance, robust security, and straightforward configuration.
+*   [Gravitee.io API Management (⭐483) (⭐483)](https://github.com/gravitee-io/gravitee-api-management) - An open-source platform for API governance and security.
 *   [SAP API Management](https://www.sap.com/products/technology-platform/integration-suite/api-management.html) - API lifecycle management within SAP Integration Suite, with a developer hub, policy enforcement, and analytics.
 *   [Torry Harris API Manager](https://torryharris.com/ae-en/products/api-manager) - Transforms APIs into strategic business tools through end-to-end lifecycle management and enhanced operational insights.
 
@@ -62,40 +151,39 @@ A curated list of awesome system integration software and resources.
 
 *   API clients
     *   [Altair GraphQL Client (⭐5.4k) (⭐5.4k)](https://github.com/altair-graphql/altair) - A feature-rich, cross-platform client for exploring and testing GraphQL APIs.
-    *   [Bruno (⭐49k) (⭐49k)](https://github.com/usebruno/bruno) - A fast, offline API client designed for git-friendly workflows and seamless testing.
+    *   [Bruno (⭐49k) (⭐49k)](https://github.com/usebruno/bruno) - An open-source offline API client designed to keep requests in Git.
     *   [curl (⭐43k) (⭐44k)](https://github.com/curl/curl) - A versatile command-line tool for data transfer across multiple protocols, essential for quick API testing.
-    *   [curlie (⭐3.7k) (⭐3.7k)](https://github.com/rs/curlie) - A modern, user-friendly frontend to curl that combines simplicity with powerful performance.
+    *   [curlie (⭐3.7k) (⭐3.7k)](https://github.com/rs/curlie) - A frontend to curl with the ease of use of HTTPie.
     *   [gRPC UI (⭐5.9k) (⭐5.9k)](https://github.com/fullstorydev/grpcui) - An interactive web-based tool for gRPC APIs, providing a browser-based interface for testing and exploring gRPC services with dynamic form generation.
     *   [grpcurl (⭐12k) (⭐13k)](https://github.com/fullstorydev/grpcurl) - A command-line tool for interacting with gRPC servers, enabling inspection and invocation of RPC methods with support for server reflection and protocol buffer files.
-    *   [Hoppscotch (⭐81k) (⭐81k)](https://github.com/hoppscotch/hoppscotch) - A lightweight, web-based API development tool offering real-time testing with an intuitive interface.
-    *   [HTTPie (⭐38k) (⭐39k)](https://github.com/httpie/cli) - An intuitive CLI HTTP client that simplifies crafting API requests and inspecting responses.
+    *   [Hoppscotch (⭐81k) (⭐81k)](https://github.com/hoppscotch/hoppscotch) - An open-source API client for real-time testing, available on the web, on the desktop, and as a CLI.
+    *   [HTTPie (⭐38k) (⭐39k)](https://github.com/httpie/cli) - A command-line HTTP client with JSON support, sessions, downloads, and plugins.
     *   [HttpMaster](https://www.httpmaster.net/) - Free and lightweight desktop tool for HTTP testing and debugging.
-    *   [Insomnia (⭐40k) (⭐40k)](https://github.com/Kong/insomnia) - A cross-platform client that streamlines API debugging and testing for both REST and GraphQL services.
-    *   [posting (⭐12k) (⭐13k)](https://github.com/darrenburns/posting) - A modern, terminal-based API client designed for efficient and seamless API interactions.
-    *   [Postman](https://www.postman.com/product/api-client/) - The industry-standard tool for API development and testing, featuring automation, mock servers, and collaborative documentation.
+    *   [Insomnia (⭐40k) (⭐40k)](https://github.com/Kong/insomnia) - A cross-platform API client for REST, GraphQL, WebSockets, SSE, and gRPC, with cloud, local, or Git storage.
+    *   [posting (⭐12k) (⭐13k)](https://github.com/darrenburns/posting) - An API client that runs in the terminal.
+    *   [Postman](https://www.postman.com/product/api-client/) - An API client for development and testing, with automation, mock servers, and shared documentation.
     *   [Requestly](https://requestly.com/) - Proprietary, Git-friendly desktop API client that stores collections as local files.
-    *   [SoapUI (⭐1.7k) (⭐1.7k)](https://github.com/SmartBear/soapui) - A comprehensive open-source solution for testing both SOAP and REST web services with extensive automation features.
-    *   [Wombat (⭐1.4k) (⭐1.4k)](https://github.com/rogchap/wombat) - A cross-platform desktop gRPC client with automatic proto parsing, TLS support, and intuitive UI for testing unary, streaming, and bidirectional gRPC requests.
+    *   [SoapUI (⭐1.7k) (⭐1.7k)](https://github.com/SmartBear/soapui) - A cross-platform, open-source tool for automated functional testing of SOAP and REST services.
+    *   [Wombat (⭐1.4k) (⭐1.4k)](https://github.com/rogchap/wombat) - A cross-platform desktop gRPC client with automatic proto parsing and TLS support, for unary, streaming, and bidirectional requests.
     *   [xh (⭐8.3k) (⭐8.3k)](https://github.com/ducaale/xh) - A fast, friendly CLI HTTP client that reimplements HTTPie's design with improved performance, HTTP/2 support, and built-in curl translation.
     *   [Yaade (⭐1.9k) (⭐2k)](https://github.com/EsperoTech/yaade) - A self-hosted, collaborative API development environment designed for team sharing with multi-user support, persistent storage, and support for REST, WebSockets, and Markdown documentation.
     *   [Yaak (⭐19k) (⭐20k)](https://github.com/mountain-loop/yaak) - A fast, privacy-first desktop API client for REST, GraphQL, WebSocket, Server-Sent Events, and gRPC with offline-first design, built with Tauri and React.
 *   MQ clients
     *   [AKHQ (⭐3.8k) (⭐3.9k)](https://github.com/tchiotludo/akhq) - A web GUI for Apache Kafka to browse topics and data and manage consumer groups, Schema Registry, and Kafka Connect.
-    *   [JMSToolBox (⭐235) (⭐235)](https://github.com/jmstoolbox/jmstoolbox) - A universal JMS client offering broad compatibility and streamlined messaging testing across various brokers.
+    *   [JMSToolBox (⭐235) (⭐235)](https://github.com/jmstoolbox/jmstoolbox) - A free JMS client that works with a range of message brokers.
     *   [Kafbat UI (⭐2.9k) (⭐2.9k)](https://github.com/kafbat/kafka-ui) - An open-source web UI for managing and monitoring Apache Kafka clusters.
     *   [Kafdrop (⭐6.1k) (⭐6.2k)](https://github.com/obsidiandynamics/kafdrop) - A lightweight web UI for viewing Apache Kafka topics and browsing consumer groups.
     *   [kcat (⭐5.7k) (⭐5.8k)](https://github.com/edenhill/kcat) - A lightweight command-line tool for Apache Kafka (formerly named kafkacat), providing efficient message production and consumption.
-    *   [MQTT Explorer (⭐4.1k) (⭐4.1k)](https://github.com/thomasnordquist/MQTT-Explorer) - A detailed MQTT client delivering structured topic visualization and intuitive debugging.
+    *   [MQTT Explorer (⭐4.1k) (⭐4.1k)](https://github.com/thomasnordquist/MQTT-Explorer) - An MQTT client that shows topics in a structured overview and helps with debugging.
     *   [MQTTX (⭐5.1k) (⭐5.1k)](https://github.com/emqx/MQTTX) - An MQTT 5.0 client toolbox with desktop, command-line, and web versions, including scripting and benchmarking.
-    *   [Offset Explorer](https://www.kafkatool.com) - A comprehensive GUI for managing Apache Kafka clusters (formerly named Kafka Tool) with user-friendly monitoring and administration tools.
-    *   [Service Bus Explorer (⭐2.2k) (⭐2.2k)](https://github.com/paolosalvatori/ServiceBusExplorer) - An advanced GUI for Azure Service Bus that enables in-depth testing and seamless management of topics, queues, and subscriptions.
+    *   [Offset Explorer](https://www.kafkatool.com) - A GUI for monitoring and administering Apache Kafka clusters (formerly named Kafka Tool).
+    *   [Service Bus Explorer (⭐2.2k) (⭐2.2k)](https://github.com/paolosalvatori/ServiceBusExplorer) - A GUI for administering and testing Azure Service Bus topics, queues, and subscriptions, with import and export of entities.
 
 ### Projects / B2B Integration
 
 *   [Axway B2B Integration](https://www.axway.com/en/products/b2b-integration/b2bi) - EDI and API-based B2B integration platform for partner onboarding, document mapping, and exchange over AS2, AS4, and OFTP.
 *   [IBM Sterling B2B Integrator](https://www.ibm.com/products/b2b-integrator) - Enterprise B2B gateway for exchanging EDI and other business documents with trading partners over protocols including AS2 and AS4.
 *   [omniparser (⭐1k) (⭐1.1k)](https://github.com/jf-tech/omniparser) - Go library for streaming parsing and transformation of EDI (X12 and EDIFACT), CSV, XML, JSON, and other formats using declarative schemas.
-*   [phase4 (⭐247) (⭐247)](https://github.com/phax/phase4) - Embeddable, lightweight Java library implementing the AS4 messaging protocol, including the Peppol and CEF/eDelivery profiles.
 *   [SEEBURGER BIS](https://www.seeburger.com/platform) - Business integration suite that combines EDI and B2B integration, managed file transfer, API, and ERP connectivity in one platform.
 
 ### Projects / Business Process Management
@@ -126,7 +214,6 @@ A curated list of awesome system integration software and resources.
 *   [AWS Glue](https://aws.amazon.com/glue/) - Serverless data integration service for discovering, transforming, and loading data with batch and streaming ETL jobs and a central data catalog.
 *   [Azure Data Factory](https://azure.microsoft.com/products/data-factory) - Managed cloud service for building ETL, ELT, and hybrid data integration pipelines, with support for running SSIS packages.
 *   [CData Sync](https://www.cdata.com/sync/) - Data replication platform that runs ETL, ELT, reverse ETL, and CDC pipelines on-premises or in the cloud.
-*   [Conduit (⭐618) (⭐619)](https://github.com/ConduitIO/conduit) - Lightweight data integration tool written in Go that streams data between systems using built-in or standalone connectors, with Kafka Connect compatibility.
 *   [ingestr (⭐4k) (⭐4.1k)](https://github.com/bruin-data/ingestr) - Source-available command-line tool that copies data between databases and SaaS sources with a single command, including incremental loading.
 *   [Matillion](https://www.matillion.com/) - Cloud data integration platform for building and orchestrating ELT pipelines on Snowflake, Databricks, BigQuery, and Redshift.
 *   [Sling (⭐938) (⭐938)](https://github.com/slingdata-io/sling-cli) - Fast ELT command-line tool and Go library for moving data between databases, files, and cloud storage across a wide set of connectors.
@@ -134,7 +221,7 @@ A curated list of awesome system integration software and resources.
 
 ### Projects / Data Mapping Solution
 
-*   [JSLT (⭐704) (⭐704)](https://github.com/schibsted/jslt) - Powerful JSON query and transformation language inspired by jq and XPath, designed for rapid and flexible data manipulation.
+*   [JSLT (⭐704) (⭐704)](https://github.com/schibsted/jslt) - JSON query and transformation language inspired by jq and XPath.
 *   [MapStruct (⭐7.7k) (⭐7.7k)](https://github.com/mapstruct/mapstruct) - Java annotation processor that generates type-safe mappers between object models at compile time.
 
 ### Projects / Enterprise Service Bus
@@ -146,7 +233,6 @@ A curated list of awesome system integration software and resources.
 
 *   [CAP (⭐7.1k) (⭐7.1k)](https://github.com/dotnetcore/CAP) - .NET library combining an event bus with the outbox pattern for reliable messaging and distributed transactions across microservices.
 *   [FastStream (⭐5.4k) (⭐5.4k)](https://github.com/ag2ai/faststream) - Asynchronous Python framework for event-driven services on Kafka, RabbitMQ, NATS, Redis, and MQTT, with automatic AsyncAPI documentation.
-*   [Watermill (⭐9.9k) (⭐10k)](https://github.com/ThreeDotsLabs/watermill) - Go library for building event-driven applications, with a common Pub/Sub interface over Kafka, RabbitMQ, NATS, and other brokers.
 
 ### Projects / Integration Platform as a Service
 
@@ -158,7 +244,6 @@ A curated list of awesome system integration software and resources.
 ### Projects / Master Data Management
 
 *   [Ataccama ONE](https://www.ataccama.com/platform/master-data-management) - Data management platform that combines multi-domain MDM with data quality, stewardship, and API access to golden records.
-*   [AtroCore (⭐254) (⭐254)](https://github.com/atrocore/atrocore) - Open-source data platform for master data and product data management with a configurable data model, REST API, and import and export feeds.
 *   [CluedIn](https://www.cluedin.com/) - Cloud MDM platform for integrating, cleaning, and governing master data across domains.
 *   [IBM Master Data Management](https://www.ibm.com/products/master-data-management) - Cloud-native platform with AI-driven record matching that unifies and governs master data as SaaS, on premises, or in hybrid environments.
 *   [Profisee](https://profisee.com/profisee-master-data-management-platform/) - Multi-domain MDM platform with a native Microsoft Fabric workload for modeling, matching, data quality, and stewardship.
@@ -168,8 +253,8 @@ A curated list of awesome system integration software and resources.
 ### Projects / Message Broker
 
 *   [Apache Artemis (⭐1k) (⭐1.1k)](https://github.com/apache/artemis) - A multi-protocol message broker, formerly known as Apache ActiveMQ Artemis, supporting various industry standard protocols such as AMQP 1.0, MQTT 3.1.1, MQTT 5, and STOMP.
-*   [Apache Qpid (⭐72) (⭐72)](https://github.com/apache/qpid-broker-j) - AMQP-compliant messaging tool with multi-language support for enterprise-grade message delivery.
-*   [NanoMQ (⭐2.6k) (⭐2.7k)](https://github.com/nanomq/nanomq) - Ultra-lightweight, multi-threaded MQTT broker for edge and vehicle deployments, with bridging to protocols such as DDS and ZeroMQ.
+*   [Apache Qpid (⭐72) (⭐72)](https://github.com/apache/qpid-broker-j) - Message broker that implements the AMQP protocol, from the Apache Qpid project.
+*   [NanoMQ (⭐2.6k) (⭐2.7k)](https://github.com/nanomq/nanomq) - Multi-threaded MQTT broker for edge and vehicle deployments, with bridging to protocols such as DDS and ZeroMQ.
 *   [Nisshi (⭐1.9k) (⭐2k)](https://github.com/nisshi-io/solace-nisshi) - Stateless, Kafka-compatible broker (formerly Tansu) with pluggable storage on S3, PostgreSQL, or SQLite.
 *   [PGMQ (⭐5.4k) (⭐5.5k)](https://github.com/pgmq/pgmq) - Lightweight message queue that runs as a PostgreSQL extension, offering an SQS-like API without a separate broker.
 *   [Redpanda](https://www.redpanda.com/) - Commercial Kafka-compatible streaming platform that runs without ZooKeeper, with a free community edition for small clusters.
@@ -177,17 +262,17 @@ A curated list of awesome system integration software and resources.
 ### Projects / Messaging as a Service
 
 *   [Aiven for Apache Kafka](https://aiven.io/kafka) - Managed Apache Kafka service available across major clouds, with diskless topics and integrated open-source data tooling.
+*   [Alibaba Cloud ApsaraMQ for Kafka](https://www.alibabacloud.com/product/kafka) - Managed Kafka service for real-time data processing, integrated with other Alibaba Cloud services.
+*   [Alibaba Cloud ApsaraMQ for RabbitMQ](https://www.alibabacloud.com/product/rabbitmq) - Scalable RabbitMQ solution offering low latency and high throughput for distributed messaging.
+*   [Alibaba Cloud ApsaraMQ for RocketMQ](https://www.alibabacloud.com/product/mq) - Managed RocketMQ service for asynchronous communication between applications.
+*   [Alibaba Cloud Simple Message Queue](https://www.alibabacloud.com/product/message-service) - Distributed messaging service that ensures reliable data transfer between decoupled systems.
 *   [Amazon EventBridge](https://aws.amazon.com/eventbridge/) - Serverless event bus that routes events between AWS services, SaaS applications, and custom applications using rules.
 *   [Amazon Kinesis Data Streams](https://aws.amazon.com/kinesis/data-streams/) - Serverless streaming data service that ingests and stores high-volume event streams for real-time consumers.
-*   [Alibaba Cloud ApsaraMQ for Kafka](https://www.alibabacloud.com/product/kafka) - High-throughput Kafka service with seamless Alibaba Cloud integration for real-time data processing.
-*   [Alibaba Cloud ApsaraMQ for RabbitMQ](https://www.alibabacloud.com/product/rabbitmq) - Scalable RabbitMQ solution offering low latency and high throughput for distributed messaging.
-*   [Alibaba Cloud ApsaraMQ for RocketMQ](https://www.alibabacloud.com/product/mq) - Robust message queue service supporting asynchronous communication with high availability and durability.
-*   [Alibaba Cloud Simple Message Queue](https://www.alibabacloud.com/product/message-service) - Distributed messaging service that ensures reliable data transfer between decoupled systems.
 *   [Azure Event Grid](https://azure.microsoft.com/en-us/products/event-grid/) - Fully managed publish-subscribe service that distributes events over HTTP and MQTT with push and pull delivery.
 *   [IBM MQ SaaS](https://www.ibm.com/products/mq/saas) - Enterprise messaging service that offers secure, reliable data transfer across applications in a cloud environment.
 *   [Solace Cloud](https://solace.com/products/platform/cloud/) - Integrated event streaming platform providing full visibility and control over your data pipelines.
-*   [Yandex Message Queue](https://yandex.cloud/en/services/message-queue) - Cloud messaging service compatible with Amazon SQS API for easy integration with existing systems.
 *   [Yandex Managed Service for Apache Kafka](https://yandex.cloud/en/services/managed-kafka) - Fully managed Kafka service with automated scaling, monitoring, and maintenance for hassle-free streaming.
+*   [Yandex Message Queue](https://yandex.cloud/en/services/message-queue) - Cloud messaging service compatible with Amazon SQS API for easy integration with existing systems.
 
 ### Projects / Robotic Process Automation
 
@@ -203,14 +288,12 @@ A curated list of awesome system integration software and resources.
 ### Projects / Self-Service Integration
 
 *   [ByteChef (⭐1k) (⭐1.1k)](https://github.com/bytechefhq/bytechef) - Open-source, self-hostable workflow automation platform with a drag-and-drop editor, 250+ connectors, and code steps in JavaScript, Python, and Ruby.
-*   [n8n (⭐215k) (⭐216k)](https://github.com/n8n-io/n8n) - Open-source workflow automation tool with 400+ connectors, giving you full control over your data and integrations.
 
 ### Projects / Stream Processing
 
 *   [Apache Storm (⭐6.7k) (⭐6.7k)](https://github.com/apache/storm) - Distributed real-time computation system that processes unbounded streams through topologies of spouts and bolts.
 *   [Google Cloud Dataflow](https://cloud.google.com/dataflow) - Fully managed service for running Apache Beam streaming and batch pipelines with automatic scaling.
 *   [Hazelcast (⭐6.6k) (⭐6.6k)](https://github.com/hazelcast/hazelcast) - Real-time data platform that combines a stateful stream processing engine with a distributed in-memory data store.
-*   [ksqlDB (⭐324) (⭐322)](https://github.com/confluentinc/ksql) - Database purpose-built for stream processing applications on Kafka, queried with SQL.
 *   [Materialize (⭐6.4k) (⭐6.4k)](https://github.com/MaterializeInc/materialize) - Source-available streaming database that keeps SQL views incrementally up to date over live operational data.
 *   [Pathway (⭐61k) (⭐62k)](https://github.com/pathwaycom/pathway) - Source-available Python ETL framework for stream processing, real-time analytics, and LLM pipelines, with connectors for sources such as Kafka.
 *   [Quix Streams (⭐1.5k) (⭐1.6k)](https://github.com/quixio/quix-streams) - Python library for stateful stream processing on Kafka with a DataFrame-style API.
@@ -226,9 +309,6 @@ A curated list of awesome system integration software and resources.
 *   [Apache DolphinScheduler (⭐14k) (⭐15k)](https://github.com/apache/dolphinscheduler) - Distributed data orchestration platform for building, scheduling, and monitoring workflows with a low-code approach.
 *   [Cadence (⭐9.6k) (⭐9.6k)](https://github.com/cadence-workflow/cadence) - Fault-tolerant, stateful platform that reliably orchestrates long-running workflows and complex applications.
 *   [DBOS Transact (⭐1.7k) (⭐1.8k)](https://github.com/dbos-inc/dbos-transact-py) - Lightweight durable execution library that checkpoints workflows, queues, and schedules in PostgreSQL without a separate orchestration server.
-*   [Hatchet (⭐8.5k) (⭐8.5k)](https://github.com/hatchet-dev/hatchet) - Orchestration engine for background tasks and durable workflows built on PostgreSQL, with DAGs, concurrency control, and SDKs for Python, TypeScript, Go, and Ruby.
-*   [LittleHorse (⭐404) (⭐404)](https://github.com/littlehorse-enterprises/littlehorse) - High-throughput, low-latency microservice orchestration engine built on Kafka Streams, with SDKs in multiple languages.
-*   [Operaton (⭐560) (⭐560)](https://github.com/operaton/operaton) - Community-maintained fork of Camunda 7 that provides an open-source BPMN 2.0 and DMN engine embeddable in Java applications.
 *   [Trigger.dev (⭐17k) (⭐17k)](https://github.com/triggerdotdev/trigger.dev) - Open-source platform for building and deploying durable background workflows in TypeScript.
 *   [Workflow Core (⭐5.9k) (⭐5.9k)](https://github.com/danielgerlag/workflow-core) - Lightweight, embeddable .NET workflow engine for long-running, stateful processes.
 
@@ -247,17 +327,9 @@ A curated list of awesome system integration software and resources.
 
 ## [Dec 21, 2026](/content/2026/12/21/README.md)
 
-### Projects / AI Gateway
-
-*   [IBM ContextForge (⭐5k) (⭐5.1k)](https://github.com/IBM/mcp-context-forge) - An AI gateway, registry, and proxy that federates MCP, A2A, and REST services behind a single endpoint with governance and observability.
-
 ### Projects / API Gateway
 
-*   [Higress (⭐10k) (⭐10k)](https://github.com/higress-group/higress) - A next-generation cloud-native gateway based on Envoy and Istio, offering high performance, easy-to-use, and rich plugin extensibility.
-
-### Projects / B2B Integration
-
-*   [OpenAS2 (⭐245) (⭐247)](https://github.com/OpenAS2/OpenAs2App) - Java-based open-source implementation of the AS2 protocol for secure, signed, and encrypted document exchange over HTTP.
+*   [Higress (⭐10k) (⭐10k)](https://github.com/higress-group/higress) - A cloud-native API and AI gateway based on Envoy and Istio that can be extended with plugins.
 
 ### Projects / Business Rules Engine
 
@@ -300,23 +372,15 @@ A curated list of awesome system integration software and resources.
 ### Projects / API Gateway
 
 *   [Envoy Gateway (⭐3.2k) (⭐3.2k)](https://github.com/envoyproxy/gateway) - CNCF Envoy-based gateway with Gateway API, mTLS, JWT, and other built-ins.
-*   [Traefik API Gateway (⭐66k) (⭐66k)](https://github.com/traefik/traefik) - Combines Traefik Proxy, a fully declarative application proxy with enterprise-grade access control, distributed security, and premium integrations.
+*   [Traefik API Gateway (⭐66k) (⭐66k)](https://github.com/traefik/traefik) - Combines the Traefik Proxy application proxy, which is configured declaratively, with access control and distributed security.
 
 ### Projects / Data Integration
 
 *   [dlt (⭐6.2k) (⭐6.2k)](https://github.com/dlt-hub/dlt) - Open-source Python library for building data pipelines as code, with schema evolution and incremental loading out of the box.
 
-### Projects / Enterprise Service Bus
-
-*   [WSO2 Integrator: MI (⭐294) (⭐294)](https://github.com/wso2/product-integrator-mi) - The configuration-driven integration runtime of the WSO2 Integrator platform, supporting enterprise integration patterns in centralised and containerised deployments.
-
-### Projects / Integration Platform as a Service
-
-*   [Camel K (⭐940) (⭐940)](https://github.com/apache/camel-k) - Lightweight Kubernetes-native integration platform built on Apache Camel that runs integration routes directly on Kubernetes and OpenShift as cloud-native serverless services.
-
 ### Projects / Message Broker
 
-*   [Apache Iggy (⭐5.4k) (⭐5.4k)](https://github.com/apache/iggy) - Persistent message streaming platform written in Rust, supporting QUIC, TCP, and HTTP transports with high throughput and low latency.
+*   [Apache Iggy (⭐5.4k) (⭐5.5k)](https://github.com/apache/iggy) - Persistent message streaming platform written in Rust, supporting QUIC, TCP, and HTTP transports with high throughput and low latency.
 *   [EMQX (⭐17k) (⭐17k)](https://github.com/emqx/emqx) - High-performance MQTT broker built for IoT and industrial applications, ensuring scalable message delivery.
 *   [RabbitMQ (⭐14k) (⭐14k)](https://github.com/rabbitmq/rabbitmq-server) - Popular open-source broker implementing AMQP, known for reliability, clustering, and ease-of-use.
 
@@ -328,7 +392,6 @@ A curated list of awesome system integration software and resources.
 
 *   [Flowable (⭐9.7k) (⭐9.7k)](https://github.com/flowable/flowable-engine) - Compact, efficient set of open-source engines for automating and scaling enterprise workflows.
 *   [Inngest (⭐6.1k) (⭐6.2k)](https://github.com/inngest/inngest) - Event-driven durable execution platform that runs reliable step functions inside your existing services.
-*   [Restate (⭐4.8k) (⭐4.9k)](https://github.com/restatedev/restate) - Durable execution engine for building resilient workflows, event-driven services, and stateful handlers as plain code.
 *   [Temporal (⭐25k) (⭐25k)](https://github.com/temporalio/temporal) - Open-source workflow-as-code platform designed for building reliable, scalable, and fault-tolerant applications.
 *   [Windmill (⭐19k) (⭐19k)](https://github.com/windmill-labs/windmill) - Open-source developer platform that turns scripts in Python, TypeScript, Go, and more into workflows, internal UIs, and scheduled jobs.
 
@@ -336,7 +399,7 @@ A curated list of awesome system integration software and resources.
 
 ### Projects / AI Gateway
 
-*   [Bifrost (⭐10k) (⭐10k)](https://github.com/maximhq/bifrost) - A high-performance AI gateway written in Go that unifies more than 20 model providers behind a single OpenAI-compatible API, with failover, load balancing, semantic caching, and governance.
+*   [Bifrost (⭐10k) (⭐11k)](https://github.com/maximhq/bifrost) - A high-performance AI gateway written in Go that unifies more than 20 model providers behind a single OpenAI-compatible API, with failover, load balancing, semantic caching, and governance.
 
 ### Projects / B2B Integration
 
@@ -383,8 +446,8 @@ A curated list of awesome system integration software and resources.
 
 ### Projects / API Documentation
 
-*   [Redoc (⭐26k) (⭐26k)](https://github.com/Redocly/redoc) - Delivers clean, modern documentation with advanced theming, multi-language support, and seamless integration.
-*   [Slate (⭐35k) (⭐36k)](https://github.com/slatedocs/slate) - Converts markdown into stylish, static API documentation with intuitive navigation and clear code examples.
+*   [Redoc (⭐26k) (⭐26k)](https://github.com/Redocly/redoc) - Generates API reference documentation from OpenAPI, with support for themes and several languages.
+*   [Slate (⭐35k) (⭐36k)](https://github.com/slatedocs/slate) - Converts Markdown into static API documentation with code examples.
 
 ### Projects / API Testing
 
@@ -392,23 +455,23 @@ A curated list of awesome system integration software and resources.
     *   [Apache JMeter (⭐9.6k) (⭐9.6k)](https://github.com/apache/jmeter) - A feature-rich tool for load testing and performance analysis across diverse web applications and services.
     *   [Artillery (⭐9.1k) (⭐9.1k)](https://github.com/artilleryio/artillery) - A complete load testing platform supporting HTTP, WebSocket, Socket.io, gRPC, and more, with cloud-native serverless scaling on AWS Lambda and Fargate.
     *   [Citrus (⭐489) (⭐489)](https://github.com/citrusframework/citrus) - A framework for automated integration tests of message-based applications over HTTP, SOAP, Kafka, JMS, and other transports.
-    *   [Gatling (⭐6.9k) (⭐7k)](https://github.com/gatling/gatling) - A powerful load testing framework with a developer-friendly DSL that delivers detailed performance metrics.
-    *   [Hurl (⭐19k) (⭐19k)](https://github.com/Orange-OpenSource/hurl) - A command-line tool for running HTTP requests with plain text syntax, excellent for both API testing and CI/CD integration with support for chaining, capturing values, and comprehensive assertions.
-    *   [Keploy (⭐20k) (⭐20k)](https://github.com/keploy/keploy) - A developer-centric API and integration testing tool that auto-generates tests and data-mocks from real traffic using eBPF, supporting any language without code changes.
+    *   [Gatling (⭐6.9k) (⭐7k)](https://github.com/gatling/gatling) - A load testing framework with tests written as code and performance metrics for each run.
     *   [ghz (⭐3.3k) (⭐3.4k)](https://github.com/bojand/ghz) - A simple gRPC benchmarking and load testing tool with support for various load schedules, concurrency control, and detailed performance metrics.
     *   [Grafana k6 (⭐32k) (⭐33k)](https://github.com/grafana/k6) - Open-source, JS-scriptable load-testing tool for CI/CD.
+    *   [Hurl (⭐19k) (⭐19k)](https://github.com/Orange-OpenSource/hurl) - A command-line tool that runs and tests HTTP requests written in plain text. It can chain requests, capture values, and run in CI/CD pipelines.
     *   [Karate (⭐9k) (⭐9k)](https://github.com/karatelabs/karate) - A unified testing framework that merges API automation, mocking, and performance testing with simple, expressive syntax.
+    *   [Keploy (⭐20k) (⭐20k)](https://github.com/keploy/keploy) - A developer-centric API and integration testing tool that auto-generates tests and data-mocks from real traffic using eBPF, supporting any language without code changes.
     *   [Locust (⭐28k) (⭐28k)](https://github.com/locustio/locust) - A scalable load testing tool that defines user behaviour in plain Python code.
     *   [ReadyAPI](https://smartbear.com/product/ready-api/) - A commercial API testing platform from SmartBear for automated functional and performance testing.
-    *   [REST Assured (⭐7.1k) (⭐7.2k)](https://github.com/rest-assured/rest-assured) - A Java DSL that simplifies REST API testing with intuitive syntax and seamless integration into CI pipelines.
+    *   [REST Assured (⭐7.1k) (⭐7.2k)](https://github.com/rest-assured/rest-assured) - A Java DSL for testing REST services, including in CI pipelines.
     *   [RESTler (⭐2.9k) (⭐3k)](https://github.com/microsoft/restler-fuzzer) - A stateful REST API fuzzing tool that automatically discovers security and reliability bugs by intelligently inferring producer-consumer dependencies from OpenAPI specifications.
-    *   [Schemathesis (⭐3.9k) (⭐3.9k)](https://github.com/schemathesis/schemathesis) - A Python library for property-based testing of API schemas, ensuring reliability through robust edge-case detection.
-    *   [Taurus (⭐2.1k) (⭐2.1k)](https://github.com/Blazemeter/taurus) - An open-source automation framework that simplifies continuous testing with intuitive configuration and integration support.
+    *   [Schemathesis (⭐3.9k) (⭐3.9k)](https://github.com/schemathesis/schemathesis) - A Python library that generates property-based tests from API schemas to find edge cases.
+    *   [Taurus (⭐2.1k) (⭐2.1k)](https://github.com/Blazemeter/taurus) - An open-source automation framework for continuous testing.
     *   [Tavern (⭐1.1k) (⭐1.2k)](https://github.com/taverntesting/tavern) - A pytest plugin and command-line tool for testing REST, MQTT, and gRPC APIs with YAML-based syntax.
 
 ### Projects / Data Integration
 
-*   [Apache NiFi (⭐6.3k) (⭐6.4k)](https://github.com/apache/nifi) - Automated data integration tool with a visual interface that seamlessly extracts, transforms, and delivers data across systems.
+*   [Apache NiFi (⭐6.3k) (⭐6.4k)](https://github.com/apache/nifi) - Data integration tool with a visual interface for extracting, transforming, and delivering data across systems.
 
 ### Projects / Integration Frameworks
 
@@ -444,8 +507,8 @@ A curated list of awesome system integration software and resources.
 
 ### Projects / API Gateway
 
-*   [Apache ShenYu (⭐8.9k) (⭐9k)](https://github.com/apache/shenyu) - A Java-native gateway excelling in protocol conversion, service proxying, and comprehensive API governance.
-*   [KrakenD API Gateway (⭐2.7k) (⭐2.7k)](https://github.com/krakend/krakend-ce) - An ultra-high performance gateway with efficient middleware configuration, robust security, and seamless scaling.
+*   [Apache ShenYu (⭐8.9k) (⭐9k)](https://github.com/apache/shenyu) - A Java-native gateway for service proxying, protocol conversion, and API governance.
+*   [KrakenD API Gateway (⭐2.7k) (⭐2.7k)](https://github.com/krakend/krakend-ce) - A stateless gateway written in Go, with declarative configuration and middleware.
 
 ### Projects / Integration Frameworks
 
@@ -453,7 +516,7 @@ A curated list of awesome system integration software and resources.
 
 ### Projects / Robotic Process Automation
 
-*   [OpenRPA (⭐3.1k) (⭐3.1k)](https://github.com/open-rpa/openrpa) - Enterprise-grade, open-source robotic process automation suite.
+*   [OpenRPA (⭐3.1k) (⭐3.1k)](https://github.com/open-rpa/openrpa) - Open-source robotic process automation suite, released under the MPL 2.0 license.
 
 ### Projects / Stream Processing
 
@@ -493,7 +556,7 @@ A curated list of awesome system integration software and resources.
 
 ### Projects / Workflow Engine
 
-*   [Elsa Core (⭐7.9k) (⭐8k)](https://github.com/elsa-workflows/elsa-core) - .NET Core library that integrates seamlessly into any application to execute and manage workflows.
+*   [Elsa Core (⭐7.9k) (⭐8k)](https://github.com/elsa-workflows/elsa-core) - .NET library for running and managing workflows inside an application.
 *   [Prefect (⭐24k) (⭐24k)](https://github.com/PrefectHQ/prefect) - Modern, developer-friendly orchestration tool optimized for data pipelines and complex workflows.
 
 ## [Oct 01, 2026](/content/2026/10/01/README.md)
@@ -504,7 +567,7 @@ A curated list of awesome system integration software and resources.
 
 ### Projects / Data Integration
 
-*   [Pentaho Data Integration (⭐8.4k) (⭐8.4k)](https://github.com/pentaho/pentaho-kettle) - Intuitive, visual ETL tool that simplifies data ingestion, blending, and cleansing across multiple sources without heavy coding.
+*   [Pentaho Data Integration (⭐8.4k) (⭐8.4k)](https://github.com/pentaho/pentaho-kettle) - Visual ETL tool, also known as Kettle, for ingesting, blending, and cleansing data from multiple sources.
 
 ### Projects / Self-Service Integration
 
@@ -601,8 +664,8 @@ A curated list of awesome system integration software and resources.
 
 ### Projects / API Gateway
 
-*   [Apache APISIX (⭐17k) (⭐17k)](https://github.com/apache/apisix) - A high-performance, dynamic gateway featuring real-time traffic management and powerful plugin integrations.
-*   [Kong API Gateway (⭐44k) (⭐45k)](https://github.com/Kong/kong) - A scalable, cloud-native gateway that simplifies API management through extensive plugin support and seamless microservices integration.
+*   [Apache APISIX (⭐17k) (⭐17k)](https://github.com/apache/apisix) - A cloud-native API and AI gateway with dynamic traffic management and plugins.
+*   [Kong API Gateway (⭐44k) (⭐45k)](https://github.com/Kong/kong) - A cloud-native gateway for APIs, microservices, and AI traffic, extended through plugins.
 
 ### Projects / Workflow Engine
 
@@ -616,7 +679,7 @@ A curated list of awesome system integration software and resources.
 
 ### Projects / API Gateway
 
-*   [Spring Cloud Gateway (⭐4.9k) (⭐4.9k)](https://github.com/spring-cloud/spring-cloud-gateway) - Leverages the Spring ecosystem to deliver robust routing, filtering, and security for microservices.
+*   [Spring Cloud Gateway (⭐4.9k) (⭐4.9k)](https://github.com/spring-cloud/spring-cloud-gateway) - A gateway built on Spring Framework and Spring Boot that handles routing, filtering, and security for microservices.
 
 ### Projects / Change Data Capture
 
@@ -634,12 +697,12 @@ A curated list of awesome system integration software and resources.
 
 ### Projects / Integration Platform as a Service
 
-*   [Boomi Enterprise Platform](https://boomi.com/platform) - Cloud-native, intelligent platform that connects systems effortlessly while automating integration processes.
+*   [Boomi Enterprise Platform](https://boomi.com/platform) - Cloud-native platform that connects systems and automates integration processes.
 *   [Tray.ai](https://tray.ai/) - Integration and automation platform for building workflows and AI agents, with native MCP support.
 
 ### Projects / Message Broker
 
-*   [Eclipse Mosquitto (⭐11k) (⭐12k)](https://github.com/eclipse-mosquitto/mosquitto) - Lightweight MQTT broker optimized for low-power devices with robust encryption and authentication.
+*   [Eclipse Mosquitto (⭐11k) (⭐12k)](https://github.com/eclipse-mosquitto/mosquitto) - Open-source MQTT broker with encryption and authentication, suitable for low-power devices.
 
 ### Projects / Stream Processing
 
@@ -655,11 +718,11 @@ A curated list of awesome system integration software and resources.
 
 ### Projects / API Design
 
-*   [vacuum (⭐1.1k) (⭐1.2k)](https://github.com/daveshanley/vacuum) - An ultra-fast OpenAPI linter and quality analysis tool, compatible with Spectral rulesets.
+*   [vacuum (⭐1.1k) (⭐1.2k)](https://github.com/daveshanley/vacuum) - A linter for OpenAPI, AsyncAPI, and JSON Schema that works with Spectral rulesets.
 
 ### Projects / API Management
 
-*   [WSO2 API Manager (⭐1k) (⭐1.1k)](https://github.com/wso2/product-apim) - A fully open-source API platform offering robust governance, flexible deployment, and community-driven innovation.
+*   [WSO2 API Manager (⭐1k) (⭐1.1k)](https://github.com/wso2/product-apim) - An open-source API management platform with API governance and several deployment options.
 
 ### Projects / Message Broker
 
@@ -668,7 +731,7 @@ A curated list of awesome system integration software and resources.
 ### Projects / Workflow Engine
 
 *   [Conductor (⭐32k) (⭐33k)](https://github.com/conductor-oss/conductor) - Durable workflow orchestration engine originally built at Netflix, now maintained by the community after the original repository was archived.
-*   [StackStorm (⭐6.5k) (⭐6.6k)](https://github.com/StackStorm/st2) - Robust automation engine that combines sensors, triggers, and workflows to orchestrate complex IT processes.
+*   [StackStorm (⭐6.5k) (⭐6.6k)](https://github.com/StackStorm/st2) - Event-driven automation platform for DevOps and SRE teams that connects sensors, rules, and workflows through integration packs.
 
 ## [Jul 01, 2026](/content/2026/07/01/README.md)
 
@@ -678,13 +741,13 @@ A curated list of awesome system integration software and resources.
     *   [Hoverfly (⭐2.5k) (⭐2.5k)](https://github.com/SpectoLabs/hoverfly) - A lightweight API simulation tool that enables rapid HTTP(S) service virtualization for efficient testing.
     *   [Imposter (⭐414) (⭐414)](https://github.com/imposter-project/imposter) - A flexible mock server supporting REST, OpenAPI, SOAP, and more to simulate diverse API behaviors.
     *   [Microcks (⭐2.1k) (⭐2.1k)](https://github.com/microcks/microcks) - A Kubernetes-native tool for API mocking and testing that supports AsyncAPI, OpenAPI, and Postman Collections.
-    *   [Mock Service Worker (MSW) (⭐18k) (⭐18k)](https://github.com/mswjs/msw) - A seamless API mocking library for browser and Node.js that intercepts requests at the network level.
+    *   [Mock Service Worker (MSW) (⭐18k) (⭐18k)](https://github.com/mswjs/msw) - An API mocking library for browsers and Node.js that intercepts requests at the network level.
     *   [Mockoon (⭐8.5k) (⭐8.5k)](https://github.com/mockoon/mockoon) - A user-friendly tool for designing and running mock REST APIs with real-time simulation and easy setup.
-    *   [MockServer (⭐5k) (⭐5k)](https://github.com/mock-server/mockserver-monorepo) - A powerful solution for mocking any HTTP/HTTPS-based service, streamlining integration testing.
+    *   [MockServer (⭐5k) (⭐5k)](https://github.com/mock-server/mockserver-monorepo) - An HTTP(S) mock server and proxy that can also inspect and modify live traffic and inject failures.
     *   [Mocky (⭐2k) (⭐2.1k)](https://github.com/MockyAbstract/Mocky) - A free online service that generates custom HTTP responses for testing API endpoints.
     *   [mountebank (⭐2.1k) (⭐2.1k)](https://github.com/mountebank-testing/mountebank) - A service virtualization tool that provides test doubles over the wire for HTTP, HTTPS, TCP, SMTP, and other protocols.
-    *   [Prism (⭐5k) (⭐5.1k)](https://github.com/stoplightio/prism) - An open-source HTTP mock server that replicates API behavior for early testing and validation.
-    *   [WireMock (⭐7.4k) (⭐7.5k)](https://github.com/wiremock/wiremock) - A robust and flexible API mocking tool delivering reliable, real-time simulation for comprehensive testing.
+    *   [Prism (⭐5.1k) (⭐5.1k)](https://github.com/stoplightio/prism) - An open-source HTTP mock server that replicates API behavior for early testing and validation.
+    *   [WireMock (⭐7.4k) (⭐7.5k)](https://github.com/wiremock/wiremock) - A tool for mocking HTTP services in tests.
 
 ### Projects / Message Broker
 
@@ -723,7 +786,7 @@ A curated list of awesome system integration software and resources.
 
 ### Projects / Enterprise Service Bus
 
-*   [CData Arc](https://www.cdata.com/arc/) - Integration platform (formerly ArcESB) that synchronizes data across applications, streamlines partner connectivity, and automates EDI and MFT workflows.
+*   [CData Arc](https://www.cdata.com/arc/) - Integration platform (formerly ArcESB) for data synchronization, partner connectivity, and automated EDI and MFT workflows.
 *   [Red Hat build of Apache Camel](https://developers.redhat.com/products/redhat-build-of-apache-camel/overview) - Red Hat's supported distribution of Apache Camel (successor to Red Hat Fuse) for building cloud-native integrations.
 
 ### Projects / Integration Frameworks
@@ -736,7 +799,7 @@ A curated list of awesome system integration software and resources.
 
 ### Projects / Managed File Transfer
 
-*   [CData Arc MFT](https://www.cdata.com/arc/mft/) - Enterprise-grade MFT solution (formerly ArcESB) with an intuitive interface and powerful automation for streamlined file exchanges.
+*   [CData Arc MFT](https://www.cdata.com/arc/mft/) - MFT solution (formerly ArcESB) for automated file exchange.
 
 ### Projects / Message Broker
 
@@ -802,7 +865,6 @@ A curated list of awesome system integration software and resources.
 
 *   [AS2](https://datatracker.ietf.org/doc/html/rfc4130) - A protocol for secure and reliable transport of EDI and other business documents over HTTP/S, using S/MIME for signing and encryption.
 *   [AS4](https://docs.oasis-open.org/ebxml-msg/ebms/v3.0/profiles/AS4-profile/v1.0/AS4-profile-v1.0.html) - An OASIS profile of ebMS 3.0 for secure, web-services-based B2B document exchange, widely mandated in e-government networks such as Peppol.
-*   [gRPC](https://grpc.io/) - A high-performance, open-source RPC framework that uses HTTP/2 and Protocol Buffers, with support for streaming, pluggable load balancing, and authentication.
 *   [Server-Sent Events](https://html.spec.whatwg.org/multipage/server-sent-events.html) - A WHATWG standard for pushing text-based event streams from servers to clients over plain HTTP.
 *   [WebSocket](https://datatracker.ietf.org/doc/html/rfc6455) - A protocol providing full-duplex, bidirectional communication channels over a single TCP connection, ideal for real-time applications.
 
@@ -838,7 +900,7 @@ A curated list of awesome system integration software and resources.
 
 ### Projects / API Gateway
 
-*   [Ocelot (⭐8.7k) (⭐8.7k)](https://github.com/ThreeMammals/Ocelot) - A .NET-based gateway offering intuitive routing and easy integration for lightweight API management.
+*   [Ocelot (⭐8.7k) (⭐8.7k)](https://github.com/ThreeMammals/Ocelot) - A lightweight API gateway for .NET applications.
 
 ### Resources / API Specification
 
@@ -848,13 +910,13 @@ A curated list of awesome system integration software and resources.
 
 ### Projects / API Documentation
 
-*   [Stoplight Elements (⭐2.4k) (⭐2.5k)](https://github.com/stoplightio/elements) - Provides modular, attractive UI components for building comprehensive API reference and tutorial documentation.
+*   [Stoplight Elements (⭐2.4k) (⭐2.5k)](https://github.com/stoplightio/elements) - React and Web Components for API reference pages and tutorials, built from OpenAPI and Markdown.
 
 ## [Apr 01, 2026](/content/2026/04/01/README.md)
 
 ### Projects / API Design
 
-*   [OpenAPI Generator (⭐26k) (⭐27k)](https://github.com/OpenAPITools/openapi-generator) - Automate the creation of API client libraries, server stubs, documentation and config files with this powerful OpenAPI Spec tool.
+*   [OpenAPI Generator (⭐26k) (⭐27k)](https://github.com/OpenAPITools/openapi-generator) - Generates API client libraries, server stubs, documentation, and configuration files from an OpenAPI document.
 
 ## [Feb 15, 2026](/content/2026/02/15/README.md)
 
@@ -870,7 +932,7 @@ A curated list of awesome system integration software and resources.
 
 ### Projects / Integration Frameworks
 
-*   [Ballerina (⭐3.8k) (⭐3.9k)](https://github.com/ballerina-platform/ballerina-lang) - Innovative programming language designed for effortless creation and integration of network services and APIs.
+*   [Ballerina (⭐3.8k) (⭐3.9k)](https://github.com/ballerina-platform/ballerina-lang) - Open-source programming language for creating and integrating network services and APIs.
 
 ## [Dec 11, 2025](/content/2025/12/11/README.md)
 
@@ -886,7 +948,7 @@ A curated list of awesome system integration software and resources.
 
 ### Projects / API Gateway
 
-*   [Apinto (⭐1.6k) (⭐1.7k)](https://github.com/eolinker/apinto) - A Golang-based gateway that offers dynamic routing, multi-tenancy, and robust API access control for modern architectures.
+*   [Apinto (⭐1.6k) (⭐1.7k)](https://github.com/eolinker/apinto) - A gateway written in Go and extended through plugins, with dynamic routing, multi-tenancy, and API access control.
 
 ### Projects / Change Data Capture
 
@@ -898,12 +960,8 @@ A curated list of awesome system integration software and resources.
 
 ### Projects / Message Broker
 
-*   [Apache ActiveMQ (⭐2.4k) (⭐2.5k)](https://github.com/apache/activemq) - Open-source broker that implements JMS, enabling seamless conversion between synchronous and asynchronous messaging.
+*   [Apache ActiveMQ (⭐2.4k) (⭐2.5k)](https://github.com/apache/activemq) - Open-source message broker that implements JMS.
 *   [Apache RocketMQ (⭐22k) (⭐23k)](https://github.com/apache/rocketmq) - High-performance distributed messaging platform engineered for low latency and high throughput.
-
-### Projects / Workflow Engine
-
-*   [jBPM (⭐1.7k) (⭐1.7k)](https://github.com/kiegroup/jbpm) - Comprehensive toolkit for automating business processes and decisions with robust workflow management capabilities.
 
 ### Resources / Articles
 
@@ -921,7 +979,7 @@ A curated list of awesome system integration software and resources.
 
 ### Projects / Change Data Capture
 
-*   [Oracle GoldenGate](https://www.oracle.com/integration/goldengate/) - Enterprise-grade real-time data integration and replication solution that provides comprehensive CDC capabilities for heterogeneous databases and cloud platforms.
+*   [Oracle GoldenGate](https://www.oracle.com/integration/goldengate/) - Real-time data replication and CDC for heterogeneous databases and cloud platforms.
 *   [Qlik Replicate](https://www.qlik.com/us/products/qlik-replicate) - Universal data replication software that provides real-time CDC capabilities for modern data architecture and analytics.
 
 ### Projects / Data Integration
@@ -930,7 +988,7 @@ A curated list of awesome system integration software and resources.
 
 ### Projects / Integration Platform as a Service
 
-*   [TIBCO Cloud Integration](https://docs.tibco.com/products/tibco-cloud-integration-ipaas) - Flexible, API-led and event-driven platform that empowers you to integrate virtually any system quickly.
+*   [TIBCO Cloud Integration](https://docs.tibco.com/products/tibco-cloud-integration-ipaas) - iPaaS from TIBCO for API-led and event-driven integration.
 
 ### Projects / Managed File Transfer
 
@@ -938,7 +996,7 @@ A curated list of awesome system integration software and resources.
 
 ### Projects / Master Data Management
 
-*   [TIBCO EBX](https://www.tibco.com/products/ebx) - Comprehensive platform for governing and managing shared data assets, ensuring consistency and enabling smarter decisions.
+*   [TIBCO EBX](https://www.tibco.com/products/ebx) - Platform from TIBCO for governing and managing shared data assets.
 
 ### Projects / Message Broker
 
@@ -975,19 +1033,19 @@ A curated list of awesome system integration software and resources.
 
 ### Projects / Data Mapping Solution
 
-*   [JOLT (⭐1.6k) (⭐1.7k)](https://github.com/bazaarvoice/jolt) - Java-based JSON transformation library that uses a specification-driven approach for effortless JSON-to-JSON conversions.
+*   [JOLT (⭐1.6k) (⭐1.7k)](https://github.com/bazaarvoice/jolt) - Java library that converts one JSON structure into another based on a specification.
 
 ## [Apr 02, 2025](/content/2025/04/02/README.md)
 
 ### Projects / API Gateway
 
-*   [Tyk API Gateway (⭐10k) (⭐11k)](https://github.com/TykTechnologies/tyk) - An enterprise-grade, open-source gateway supporting REST, GraphQL, TCP, and gRPC with advanced rate limiting and analytics.
+*   [Tyk API Gateway (⭐10k) (⭐11k)](https://github.com/TykTechnologies/tyk) - An open-source gateway for REST, GraphQL, TCP, and gRPC, with rate limiting and analytics.
 
 ## [Mar 06, 2025](/content/2025/03/06/README.md)
 
 ### Projects / Data Integration
 
-*   [CloverDX](https://www.cloverdx.com/) - Enterprise ETL suite (formerly named CloverETL) offering robust data transformation and workflow orchestration for scalable integration.
+*   [CloverDX](https://www.cloverdx.com/) - Commercial ETL suite (formerly named CloverETL) for data transformation and workflow orchestration.
 
 ### Projects / Master Data Management
 
@@ -1005,27 +1063,27 @@ A curated list of awesome system integration software and resources.
 
 ### Projects / API Management
 
-*   [IBM webMethods API Management](https://www.ibm.com/products/webmethods-api-management) - Offers a comprehensive suite for API lifecycle management that seamlessly integrates on-premises and cloud systems.
+*   [IBM webMethods API Management](https://www.ibm.com/products/webmethods-api-management) - A suite for API lifecycle management across on-premises and cloud systems.
 
 ### Projects / Business Rules Engine
 
-*   [FICO Blaze Advisor](https://www.fico.com/en/products/fico-blaze-advisor) - Enterprise-grade decision engine that empowers both business and technical users with an intuitive interface for fast rule creation and management.
-*   [IBM ODM](https://www.ibm.com/products/operational-decision-manager) - Scalable decision management system that streamlines rule authoring, testing, and updates while ensuring compliance and agility.
+*   [FICO Blaze Advisor](https://www.fico.com/en/products/fico-blaze-advisor) - Decision engine in which business and technical users create and manage rules.
+*   [IBM ODM](https://www.ibm.com/products/operational-decision-manager) - Decision management system for authoring, testing, and governing business rules, on premises or in the cloud.
 *   [Progress Corticon](https://www.progress.com/corticon) - Model-driven BRMS enabling rapid, no-code rule creation that delivers high-performance automated decisions with guaranteed integrity.
 
 ### Projects / Enterprise Service Bus
 
-*   [IBM webMethods Integration](https://www.ibm.com/products/webmethods-integration) - Comprehensive platform that accelerates application integration and simplifies connectivity across heterogeneous systems.
+*   [IBM webMethods Integration](https://www.ibm.com/products/webmethods-integration) - IBM software that connects applications, APIs, events, and data across hybrid environments.
 
 ### Projects / Integration Platform as a Service
 
-*   [Celigo Integration Platform](https://www.celigo.com/platform/) - User-friendly iPaaS with prebuilt templates for rapid SaaS-to-SaaS integrations and intuitive drag-and-drop design.
+*   [Celigo Integration Platform](https://www.celigo.com/platform/) - iPaaS with prebuilt templates for SaaS-to-SaaS integrations and a drag-and-drop designer.
 *   [SAP Integration Suite](https://www.sap.com/products/technology-platform/integration-suite.html) - Cloud-native solution offering prebuilt adapters, API management, and event brokering for end-to-end connectivity.
 
 ### Projects / Managed File Transfer
 
 *   [GlobalSCAPE EFT](https://www.globalscape.com/eft) - Hardened file transfer server that ensures end-to-end encryption, automation, and compliance for mission-critical data.
-*   [GoAnywhere MFT](https://www.goanywhere.com/products/goanywhere-mft) - Comprehensive solution delivering centralized, secure file transfers with automation and complete audit logging.
+*   [GoAnywhere MFT](https://www.goanywhere.com/products/goanywhere-mft) - MFT software with central administration, automation, and audit logging.
 *   [IBM webMethods MFT](https://www.ibm.com/products/webmethods-mft) - Integrated managed file transfer solution that supports flexible deployment across hybrid environments.
 *   [Progress MOVEit](https://www.progress.com/moveit) - Secure, automated file transfer solution with guaranteed delivery, encryption, and compliance tools for regulated industries.
 
@@ -1059,7 +1117,7 @@ A curated list of awesome system integration software and resources.
 
 ### Projects / API Management
 
-*   [Zuplo API Management](https://zuplo.com) - A developer-centric, lightweight platform featuring GitOps integration, rapid edge deployment, extensive OpenAPI support, and seamless monetization.
+*   [Zuplo API Management](https://zuplo.com) - A gateway deployed at the edge, with a GitOps workflow, OpenAPI support, and API monetization.
 
 ### Resources / Certifications
 
@@ -1071,7 +1129,7 @@ A curated list of awesome system integration software and resources.
 
 ### Projects / API Design
 
-*   [OpenAPI-GUI (⭐1.4k) (⭐1.5k)](https://github.com/Mermade/openapi-gui) - Create and validate OpenAPI specs with ease using this intuitive graphical user interface.
+*   [OpenAPI-GUI (⭐1.4k) (⭐1.5k)](https://github.com/Mermade/openapi-gui) - Visual editor for creating and validating OpenAPI definitions.
 
 ## [Jul 24, 2024](/content/2024/07/24/README.md)
 
@@ -1151,8 +1209,6 @@ A curated list of awesome system integration software and resources.
 *   [MuleSoft Certified Integration Architect - Level 1](https://training.mulesoft.com/certification/architect-integration-level1) - Validate your knowledge and skills to translate functional and non-functional requirements into integration interfaces and implementations.
 *   [MuleSoft Certified Platform Architect - Level 1](https://training.mulesoft.com/certification/architect-platform-level1) - Validate your knowledge and skills to direct the emergence of an effective application network out of individual integration solutions following API-led connectivity across an organization using Anypoint Platform.
 *   [Red Hat Certified Specialist in Business Rules](https://www.redhat.com/en/services/certification/rhcs-business-rules) - Checks the knowledge, skills, and abilities needed to perform tasks involving the implementation and management of business logic using the Red Hat JBoss BRMS.
-*   [Red Hat Certified Specialist in Cloud-native Integration](https://www.redhat.com/en/services/certification/rhcs-cloud-native-integration) - Validates the ability to create and maintain enterprise integration services based on Red Hat Fuse, Camel, and APIs.
-*   [Red Hat Certified Specialist in Event-Driven Development with Kafka](https://www.redhat.com/en/services/certification/red-hat-certified-specialist-event-driven-development-kafka) - Validates the ability to develop applications using Apache Kafka and Apache Kafka Streams.
 *   [SnapLogic Administrator Certification](https://learn.snaplogic.com/snaplogic-administrator-certification) - Assesses your ability to handle administrative tasks for SnapLogic instances.
 *   [SnapLogic Developer Certification](https://learn.snaplogic.com/snaplogic-developer-certification) - Testing your expertise in using the SnapLogic SDK, implementing different parts of Snap functionality, and building custom Snaps.
 *   [SnapLogic Integrator Certification](https://learn.snaplogic.com/snaplogic-integrator-certification-1) - Focuses on topics such as beginner training, ultra tasks, pipeline migration, and user assistance videos covering various integration endpoints.
@@ -1367,13 +1423,12 @@ A curated list of awesome system integration software and resources.
 *   [Event-native API Management Foundations](https://gravitee.getlearnworlds.com/course/gravitee-event-native-api-management-foundations) - Basics of Event-native API Management.
 *   [Kong Gateway Certified Associate](https://konghq.com/academy/exam-preparation) - Validate your entry-level knowledge and skills on Kong Gateway for developers, DevOps, and architects.
 *   [MuleSoft Certified Developer - Level 1](https://training.mulesoft.com/certification/developer-mule4-level1) - Validate your knowledge and skills to design, build, test and debug, deploy, and manage basic APIs and integrations using MuleSoft.
-*   [Red Hat Certified Specialist in API Management](https://www.redhat.com/en/services/certification/red-hat-certified-specialist-api-management) - Validates the ability to create and maintain enterprise APIs using the Red Hat 3scale API Management platform.
 
 ## [Apr 11, 2023](/content/2023/04/11/README.md)
 
 ### Projects / Self-Service Integration
 
-*   [Microsoft Power Automate](https://powerautomate.microsoft.com) - Cloud-based service with an intuitive interface for creating automated workflows that seamlessly integrate diverse apps.
+*   [Microsoft Power Automate](https://powerautomate.microsoft.com) - Cloud service from Microsoft for creating automated workflows between applications.
 
 ## [Apr 10, 2023](/content/2023/04/10/README.md)
 
@@ -1385,7 +1440,7 @@ A curated list of awesome system integration software and resources.
 
 ### Projects / Managed File Transfer
 
-*   [TIBCO Managed File Transfer](https://www.tibco.com/products/tibco-managed-file-transfer) - Centralized MFT platform with robust automation and security features designed to support diverse file transfer scenarios.
+*   [TIBCO Managed File Transfer](https://www.tibco.com/products/tibco-managed-file-transfer) - MFT platform from TIBCO with central management, automation, and security controls.
 
 ## [Aug 05, 2022](/content/2022/08/05/README.md)
 
@@ -1416,22 +1471,13 @@ A curated list of awesome system integration software and resources.
 
 ### Projects / Message Broker
 
-*   [TIBCO Enterprise Message Service](https://www.tibco.com/products/tibco-enterprise-message-service) - Standards-based JMS implementation that enables efficient and robust exchange of messages between applications.
+*   [TIBCO Enterprise Message Service](https://www.tibco.com/products/tibco-enterprise-message-service) - Message broker from TIBCO based on the JMS standard.
 
 ## [Nov 09, 2021](/content/2021/11/09/README.md)
 
 ### Projects / API Management
 
-*   [Anypoint Platform](https://www.mulesoft.com/platform/api/manager) - Combines API design, integration, and management into one unified platform, streamlining connectivity and development.
-
-## [Oct 12, 2021](/content/2021/10/12/README.md)
-
-### Resources / Market Analysis
-
-*   iPaaS
-    *   [Gartner Critical Capabilities for Enterprise Integration Platform as a Service](https://www.gartner.com/doc/code/434187)
-    *   [Gartner Magic Quadrant for Enterprise Integration Platform as a Service](https://www.gartner.com/doc/code/397953)
-    *   [The Forrester Wave: Enterprise iPaaS](https://www.forrester.com/report/the-forrester-wave-tm-enterprise-ipaas-q4-2021/RES176201)
+*   [Anypoint Platform](https://www.mulesoft.com/platform/api/manager) - MuleSoft platform that combines API design, integration, and API management.
 
 ## [Aug 26, 2021](/content/2021/08/26/README.md)
 
@@ -1439,24 +1485,13 @@ A curated list of awesome system integration software and resources.
 
 *   [Amazon MQ](https://aws.amazon.com/amazon-mq) - Fully managed message broker supporting Apache ActiveMQ and RabbitMQ, ensuring reliable and secure messaging.
 *   [Amazon MSK](https://aws.amazon.com/msk) - Managed Apache Kafka service that simplifies cluster setup, scaling, and real-time data streaming.
-*   [Amazon SQS](https://aws.amazon.com/sqs) - Reliable, fully managed queuing service to decouple microservices and scale distributed applications seamlessly.
 *   [Amazon SNS](https://aws.amazon.com/sns) - Managed pub/sub messaging service that flexibly notifies subscribers and supports various delivery protocols.
+*   [Amazon SQS](https://aws.amazon.com/sqs) - Managed AWS queue service for decoupling microservices and distributed applications.
 *   [Anypoint MQ](https://www.mulesoft.com/platform/anypoint-mq-message-queue) - Enterprise-class messaging service integrated with Anypoint Platform for flexible and reliable message orchestration.
-*   [Azure Service Bus](https://azure.microsoft.com/en-us/services/service-bus/) - Cloud messaging solution that supports multiple patterns and protocols for robust enterprise integration.
-*   [CloudAMQP](https://www.cloudamqp.com/) - Managed RabbitMQ service featuring an intuitive web console, advanced analytics, and seamless scalability.
+*   [Azure Service Bus](https://azure.microsoft.com/en-us/services/service-bus/) - Managed message broker with queues and topics, sessions, transactions, and dead-lettering, based on AMQP 1.0.
+*   [CloudAMQP](https://www.cloudamqp.com/) - Managed RabbitMQ and LavinMQ on shared or dedicated instances, with a web console and alarms.
 *   [Google Cloud Pub/Sub](https://cloud.google.com/pubsub) - High-throughput messaging service that supports event-driven architectures with flexible delivery models.
 *   [IronMQ](https://www.iron.io/mq) - Elastic, cloud-native message queue designed for scalable and reliable processing of high-volume messages.
-
-### Resources / Market Analysis
-
-*   API Management
-    *   [Gartner Critical Capabilities for Full Life Cycle API Management](https://www.gartner.com/doc/code/468184)
-    *   [Gartner Magic Quadrant for Full Life Cycle API Management](https://www.gartner.com/doc/code/464116)
-    *   [The Forrester Wave: API Management Solutions](https://www.forrester.com/go?objectid=RES159081)
-*   RPA
-    *   [Gartner Critical Capabilities for Robotic Process Automation](https://www.gartner.com/doc/code/465756)
-    *   [Gartner Magic Quadrant for Robotic Process Automation](https://www.gartner.com/doc/code/441474)
-    *   [The Forrester Wave: Robotic Process Automation](https://www.forrester.com/go?objectid=RES161538)
 
 ## [Aug 09, 2021](/content/2021/08/09/README.md)
 
@@ -1476,11 +1511,11 @@ A curated list of awesome system integration software and resources.
 
 ### Projects / Integration Platform as a Service
 
-*   [Anypoint Platform](https://www.mulesoft.com/platform/saas/cloudhub-ipaas-cloud-based-integration) - Combines API management and integration into one platform, enabling seamless connectivity across diverse applications.
+*   [Anypoint Platform](https://www.mulesoft.com/platform/saas/cloudhub-ipaas-cloud-based-integration) - Cloud-based MuleSoft platform for application integration and API management.
 
 ### Projects / Message Broker
 
-*   [KubeMQ](https://kubemq.io/) - Kubernetes-native message broker and queue system designed for scalability, high availability, and seamless cloud integration.
+*   [KubeMQ](https://kubemq.io/) - Kubernetes-native message broker and queue system.
 *   [Oracle AQ](https://www.oracle.com/database/technologies/advanced-queuing.html) - Integrated messaging solution within Oracle databases, offering reliable and efficient message delivery.
 
 ### Integration Patterns / Enterprise Integration Patterns
@@ -1488,10 +1523,6 @@ A curated list of awesome system integration software and resources.
 *   [Durable Subscriber](https://www.enterpriseintegrationpatterns.com/patterns/messaging/DurableSubscription.html) - How can a subscriber avoid missing messages while it is not listening for them?
 *   [Format Indicator](https://www.enterpriseintegrationpatterns.com/patterns/messaging/FormatIndicator.html) - How can a message\`s data format be designed to allow for possible future changes?
 *   [Message Expiration](https://www.enterpriseintegrationpatterns.com/patterns/messaging/MessageExpiration.html) - How can a sender indicate when a message should be considered stale and thus shouldn\`t be processed?
-
-### Resources / API Specification
-
-*   [WSDL](http://www.w3.org/TR/wsdl20) - A powerful XML-based interface description language for SOAP-based services that enables software engineers to describe the functionality of a web service and automate the creation of client code.
 
 ### Resources / Connectors
 
@@ -1516,66 +1547,51 @@ A curated list of awesome system integration software and resources.
 ### Projects / Business Process Management
 
 *   [IBM Business Automation Workflow](https://www.ibm.com/products/business-automation-workflow) - Integrated platform combining workflow automation and BPM to optimize operational processes and decision-making.
-*   [Oracle BPM Suite](https://www.oracle.com/middleware/technologies/bpm.html) - Comprehensive solution offering robust process modeling, workflow automation, and real-time analytics to drive operational excellence.
-*   [Pega Platform](https://www.pega.com/products/platform) - Advanced BPM and RPA platform featuring intelligent process automation and workforce analytics to streamline operations.
+*   [Oracle BPM Suite](https://www.oracle.com/middleware/technologies/bpm.html) - Oracle suite for process modeling, workflow automation, and real-time process analytics.
+*   [Pega Platform](https://www.pega.com/products/platform) - BPM and RPA platform with process automation and workforce analytics.
 *   [TIBCO BPM Enterprise](https://www.tibco.com/products/business-process-management) - Enterprise BPM solution delivering process automation, documentation, and predictive analytics to enhance performance and decision-making.
 
 ### Projects / Data Integration
 
-*   [IBM DataStage](https://www.ibm.com/products/datastage) - Robust platform that cleanses, transforms, and delivers reliable data, empowering businesses with trusted insights.
-*   [Informatica PowerCenter](https://www.informatica.com/products/data-integration/powercenter.html) - Enterprise-class solution that streamlines big data and cloud analytics through comprehensive data integration management.
-*   [Oracle Data Integrator](https://www.oracle.com/middleware/technologies/data-integrator.html) - Comprehensive platform that addresses batch loads, real-time processes, and SOA-enabled services for end-to-end data management.
-*   [SAS Data Management](https://www.sas.com/en_us/software/data-management.html) - Robust solution that transforms, integrates, and secures data to enhance quality and reliability across the enterprise.
-*   [Stitch](https://www.stitchdata.com/) - Developer-friendly SaaS ETL service that effortlessly extracts data from numerous sources into data warehouses for streamlined analytics.
+*   [IBM DataStage](https://www.ibm.com/products/datastage) - Data integration tool with a visual interface for building ETL and ELT pipelines.
+*   [Informatica PowerCenter](https://www.informatica.com/products/data-integration/powercenter.html) - ETL platform in which mappings are designed visually and their metadata is stored in a central repository.
+*   [Oracle Data Integrator](https://www.oracle.com/middleware/technologies/data-integrator.html) - Data integration platform for batch loads, real-time processes, and SOA-enabled data services.
+*   [SAS Data Management](https://www.sas.com/en_us/software/data-management.html) - SAS software for transforming, integrating, and securing data and for improving its quality.
+*   [Stitch](https://www.stitchdata.com/) - SaaS ETL service that loads data from many sources into data warehouses.
 
 ### Projects / Enterprise Service Bus
 
-*   [Oracle Service Bus](https://www.oracle.com/middleware/technologies/service-bus.html) - Powerful ESB solution that virtualizes and manages service interactions to reduce integration complexity.
-*   [Oracle SOA Suite](https://www.oracle.com/middleware/technologies/soasuite.html) - Comprehensive SOA platform that orchestrates services into composite applications, driving efficient business process integration.
-*   [TIBCO BusinessWorks](https://www.tibco.com/products/tibco-businessworks) - Enterprise-grade integration platform implementing proven hybrid integration patterns for reliable data exchange.
+*   [Oracle Service Bus](https://www.oracle.com/middleware/technologies/service-bus.html) - Oracle ESB that virtualizes services and manages the interactions between them.
+*   [Oracle SOA Suite](https://www.oracle.com/middleware/technologies/soasuite.html) - SOA platform from Oracle that orchestrates services into composite applications.
+*   [TIBCO BusinessWorks](https://www.tibco.com/products/tibco-businessworks) - Integration platform from TIBCO that implements hybrid integration patterns.
 
 ### Projects / Integration Platform as a Service
 
-*   [Jitterbit Harmony](https://www.jitterbit.com/platform/ipaas) - Comprehensive integration solution offering prebuilt workflows and automation templates to accelerate business processes.
-*   [Oracle Integration Cloud Service](https://www.oracle.com/integration/application-integration/) - Robust platform with prebuilt connectivity for both SaaS and on-premises apps, streamlining integration processes.
+*   [Jitterbit Harmony](https://www.jitterbit.com/platform/ipaas) - Low-code integration platform with prebuilt workflows and automation templates.
+*   [Oracle Integration Cloud Service](https://www.oracle.com/integration/application-integration/) - Integration platform with prebuilt connectivity for SaaS and on-premises applications.
 *   [SnapLogic Intelligent Integration Platform](https://www.snaplogic.com/products/intelligent-integration-platform) - AI-driven platform that connects applications and data rapidly, ensuring efficient and scalable integrations.
 *   [Workato](https://www.workato.com/) - Unified integration and workflow automation solution that simplifies complex processes and enhances operational efficiency.
 
 ### Projects / Managed File Transfer
 
-*   [Axway Managed File Transfer](https://www.axway.com/en/products/managed-file-transfer) - Robust platform offering advanced security and efficient, reliable data transfer across enterprise systems.
+*   [Axway Managed File Transfer](https://www.axway.com/en/products/managed-file-transfer) - Axway platform for secure file transfer across enterprise systems.
 *   [IBM Sterling Secure File Transfer](https://www.ibm.com/products/secure-file-transfer) - Scalable and high-performance MFT platform designed for secure, fast, and reliable file exchange.
-*   [Oracle Managed File Transfer](https://www.oracle.com/middleware/technologies/mft/managed-file-transfer.html) - Comprehensive platform that simplifies secure file exchange and management for enterprise operations.
+*   [Oracle Managed File Transfer](https://www.oracle.com/middleware/technologies/mft/managed-file-transfer.html) - Oracle platform for managing secure file transfers.
 
 ### Projects / Master Data Management
 
 *   [Informatica Multidomain MDM](https://www.informatica.com/products/master-data-management/multidomain-mdm.html) - Integrated solution for managing and governing master data across all domains, enhancing overall data quality.
-*   [Oracle Enterprise Data Management](https://www.oracle.com/performance-management/enterprise-data-management/) - Robust tool that centralizes master data to support faster, more effective decision-making and operational agility.
+*   [Oracle Enterprise Data Management](https://www.oracle.com/performance-management/enterprise-data-management/) - Oracle tool for managing master data in one central place.
 *   [SAP Master Data Governance](https://www.sap.com/products/master-data-governance.html) - Centralized solution that consolidates and governs master data to ensure consistency and high quality.
 *   [Teradata MDM](https://www.teradata.co.uk/Products/Applications/Master-Data-Management) - Establishes a consistent analytical foundation by maintaining accurate reference data for enhanced ROI.
 
 ### Projects / Robotic Process Automation
 
-*   [UiPath](https://www.uipath.com/product) - Comprehensive RPA platform that automates routine tasks, enabling scalable digital transformation across enterprises.
-
-### Resources / Articles
-
-*   [Enterprise Integration Using REST](http://martinfowler.com/articles/enterpriseREST.html) - Discusses the constraints and flexibility that you have with nonpublic APIs, and lessons learned from doing large scale RESTful integration across multiple teams.
-*   [Richardson Maturity Model](http://martinfowler.com/articles/richardsonMaturityModel.html) - Explained by Martin Fowler, originally presented by Leonard Richardson.
-
-### Resources / Market Analysis
-
-*   BPM
-    *   [Gartner Critical Capabilities for Intelligent Business Process Management Suites](https://www.gartner.com/doc/code/292486)
-    *   [Gartner Magic Quadrant for Intelligent Business Process Management Suites](https://www.gartner.com/doc/code/345694)
-*   ETL
-    *   [Gartner Critical Capabilities for Data Integration Tools](https://www.gartner.com/doc/code/464068)
-    *   [Gartner Magic Quadrant for Data Integration Tools](https://www.gartner.com/doc/code/450251)
+*   [UiPath](https://www.uipath.com/product) - RPA platform for automating routine tasks across an enterprise.
 
 ### Resources / Protocols
 
 *   [AMQP 0-9-1](https://www.rabbitmq.com/resources/specs/amqp0-9-1.pdf) - A message queuing protocol that enables the exchange of messages between applications or systems. AMQP 0-9-1 provides reliability, security, and flexibility to handle complex messaging scenarios.
-*   [AMQP 1.0](http://docs.oasis-open.org/amqp/core/v1.0/os/amqp-core-overview-v1.0-os.html) - A widely accepted message queuing protocol that provides reliable, interoperable, and efficient messaging between systems. AMQP 1.0 supports a broad range of messaging scenarios and is ideal for complex enterprise-level applications.
 *   [STOMP](https://stomp.github.io/) - A messaging protocol that offers simple, text-oriented communication between systems. STOMP is ideal for low-latency, high-performance messaging scenarios.
 
 ### Resources / Standard APIs
@@ -1592,25 +1608,25 @@ A curated list of awesome system integration software and resources.
 ### Projects / API Management
 
 *   [Amazon API Management](https://aws.amazon.com/api-gateway/api-management/) - Leverages AWS scalability and security to efficiently create, monitor, and manage APIs.
-*   [Apigee](https://cloud.google.com/apigee) - Delivers powerful analytics, security, and scalability for enterprise-grade API management from Google.
+*   [Apigee](https://cloud.google.com/apigee) - API management from Google Cloud, with analytics, security policies, and monetization. Apigee hybrid runs the gateway on your own Kubernetes cluster.
 *   [Layer7 API Management](https://www.broadcom.com/products/software/api-management) - Ensures secure and efficient API development with continuous lifecycle management and advanced integration features.
-*   [Sensedia API Management](https://www.sensedia.com/api-management-platform) - Provides a full-lifecycle API solution with advanced security, performance monitoring, and streamlined integration.
+*   [Sensedia API Management](https://www.sensedia.com/api-management-platform) - Covers the full API lifecycle, including security, performance monitoring, and integration.
 
 ### Projects / Enterprise Service Bus
 
-*   [Anypoint Platform](https://www.mulesoft.com/platform/enterprise-integration) - Comprehensive integration solution that leverages robust ESB capabilities to connect and orchestrate disparate systems.
-*   [IBM App Connect](https://www.ibm.com/cloud/app-connect) - Robust integration solution that connects diverse applications and protocols, ensuring seamless data flow across the enterprise.
+*   [Anypoint Platform](https://www.mulesoft.com/platform/enterprise-integration) - MuleSoft integration platform with ESB capabilities for connecting and orchestrating systems.
+*   [IBM App Connect](https://www.ibm.com/cloud/app-connect) - IBM software that connects applications, APIs, and data across hybrid environments.
 
 ### Projects / Robotic Process Automation
 
-*   [Automation Anywhere](https://www.automationanywhere.com/) - Intelligent automation ecosystem that streamlines business processes and reduces errors through advanced RPA capabilities.
-*   [Blue Prism](https://www.blueprism.com/products/intelligent-rpa-automation/) - No-code platform delivering robust, scalable automation to minimize manual tasks and boost productivity.
-*   [WorkFusion](https://www.workfusion.com/platform/) - Enterprise automation solution that combines RPA with intelligent automation to streamline complex workflows.
+*   [Automation Anywhere](https://www.automationanywhere.com/) - Automation platform that uses RPA to run business processes.
+*   [Blue Prism](https://www.blueprism.com/products/intelligent-rpa-automation/) - No-code RPA platform for automating manual tasks.
+*   [WorkFusion](https://www.workfusion.com/platform/) - Automation platform, now part of UiPath, that combines RPA, document processing, and AI agents, mainly for financial crime compliance.
 
 ### Projects / Self-Service Integration
 
-*   [IFTTT](https://ifttt.com/) - Easy-to-use platform that connects web services with simple conditional statements, empowering custom workflow creation.
-*   [Zapier](https://zapier.com/) - Intuitive platform that connects hundreds of web services to create efficient, code-free automations.
+*   [IFTTT](https://ifttt.com/) - Connects web services through simple conditional statements, which users can combine into their own workflows.
+*   [Zapier](https://zapier.com/) - Connects web services through code-free automations.
 
 ### Resources / Integration Styles
 
@@ -1628,20 +1644,20 @@ A curated list of awesome system integration software and resources.
 
 ### Projects / API Management
 
-*   [Amplify API Management Platform](https://www.axway.com/en/products/amplify-api-management-platform) - Offers an open, agile approach to API management with robust integration and flexible deployment options.
-*   [Azure API Management](https://azure.microsoft.com/en-us/services/api-management/) - A hybrid, multicloud solution that simplifies API lifecycle management with comprehensive security and analytics.
-*   [IBM API Connect](https://www.ibm.com/cloud/api-connect) - Provides a scalable, secure, and intuitive environment for creating, managing, and monetizing APIs across clouds.
-*   [Kong Enterprise](https://konghq.com/products/kong-enterprise) - A cloud-native, enterprise-grade solution that enhances API connectivity, microservices orchestration, and security via a rich plugin architecture.
-*   [Red Hat 3scale API Management](https://www.redhat.com/en/technologies/jboss-middleware/3scale) - Simplifies API monetization and governance with a cloud-native approach and powerful scaling capabilities.
-*   [Tyk API Management](https://tyk.io/api-lifecycle-management/) - Delivers high-performance, open-source API management focused on flexibility, robust security, and scalability.
+*   [Amplify API Management Platform](https://www.axway.com/en/products/amplify-api-management-platform) - An open API management platform from Axway with several deployment options.
+*   [Azure API Management](https://azure.microsoft.com/en-us/services/api-management/) - Managed Azure service with an API gateway, a management plane, and a developer portal. A containerized gateway can run on premises or in other clouds.
+*   [IBM API Connect](https://www.ibm.com/cloud/api-connect) - IBM software for creating, securing, sharing, and monetizing APIs in hybrid and multicloud environments.
+*   [Kong Enterprise](https://konghq.com/products/kong-enterprise) - Commercial API platform from Kong for connecting and securing APIs and microservices, with a plugin architecture.
+*   [Red Hat 3scale API Management](https://www.redhat.com/en/technologies/jboss-middleware/3scale) - Red Hat platform for API governance and monetization.
+*   [Tyk API Management](https://tyk.io/api-lifecycle-management/) - API management platform from Tyk, built around an open-source gateway, for REST, GraphQL, gRPC, and event streams.
 
 ### Projects / Business Process Management
 
-*   [Appian BPM Suite](https://appian.com/platform/complete-automation/business-process-management-bpm.html) - Low-code BPM platform that empowers both IT and citizen developers to quickly build process- and case-centric applications.
+*   [Appian BPM Suite](https://appian.com/platform/complete-automation/business-process-management-bpm.html) - Low-code BPM platform for building process- and case-centric applications, for both IT and citizen developers.
 
 ### Projects / Message Broker
 
-*   [IBM MQ](https://www.ibm.com/products/mq) - Enterprise-grade messaging solution providing robust features, high availability, and multi-protocol support.
+*   [IBM MQ](https://www.ibm.com/products/mq) - Messaging middleware with exactly-once delivery, high availability, and multi-protocol support.
 *   [Red Hat AMQ](https://www.redhat.com/en/technologies/jboss-middleware/amq) - Enterprise messaging platform based on open-source technologies, offering scalable and reliable message delivery.
 
 ### Integration Patterns / Enterprise Integration Patterns

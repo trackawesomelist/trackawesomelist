@@ -6,6 +6,16 @@ A curated list of Rust code and resources.
 
 [ Daily / [Weekly](/content/rust-unofficial/awesome-rust/week/README.md) / [Overview](/content/rust-unofficial/awesome-rust/readme/README.md) ]
 
+## [Dec 31, 2026](/content/2026/12/31/README.md)
+
+### Applications
+
+*   [1iFabi/vitral (⭐74)](https://github.com/1iFabi/vitral) - Desktop shell for Windows 11 that opens your wallpapers in a fan across the screen and colours its bar, dock and panels to match the one you pick
+
+### Applications / System tools
+
+*   [otaripper (⭐130)](https://github.com/syedinsaf/otaripper) \[[otaripper](https://crates.io/crates/otaripper)] - Fast, safe, and reliable Android OTA partition extractor. Extracts partitions from payload.bin, full OTA ZIPs, and factory image ZIPs with remote HTTP streaming, parallel extraction, and SIMD-accelerated SHA-256 verification. Analyzes Qualcomm bootloader Anti-Rollback (ARB) metadata across multiple signed partitions. [![CI](https://github.com/syedinsaf/otaripper/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/syedinsaf/otaripper/actions/workflows/ci.yml)
+
 ## [Dec 30, 2026](/content/2026/12/30/README.md)
 
 ### Applications
@@ -193,7 +203,7 @@ A curated list of Rust code and resources.
 
 ### Applications / File manager
 
-*   [WizenPainter/shuffle (⭐240)](https://github.com/WizenPainter/shuffle) - A file manager for macOS with tabs, split panes and a fuzzy command palette, GPU-rendered with GPUI
+*   [WizenPainter/shuffle (⭐290)](https://github.com/WizenPainter/shuffle) - A file manager for macOS with tabs, split panes and a fuzzy command palette, GPU-rendered with GPUI
 
 ### Applications / Productivity
 
@@ -736,7 +746,7 @@ A curated list of Rust code and resources.
 
 ### Applications / System tools
 
-*   [AlexSergey/fresher (⭐512)](https://github.com/AlexSergey/fresher) - Disk cleaner for macOS (Tauri) that explains each category in plain English with a danger level, moves removals to the Trash and makes no network requests [![CI](https://github.com/AlexSergey/fresher/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/AlexSergey/fresher/actions/workflows/ci.yml)
+*   [AlexSergey/fresher (⭐573)](https://github.com/AlexSergey/fresher) - Disk cleaner for macOS (Tauri) that explains each category in plain English with a danger level, moves removals to the Trash and makes no network requests [![CI](https://github.com/AlexSergey/fresher/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/AlexSergey/fresher/actions/workflows/ci.yml)
 
 ### Applications / Utilities
 
@@ -7008,7 +7018,7 @@ A curated list of Rust code and resources.
 
 *   SQL \[[sql](https://crates.io/keywords/sql)]
     *   Generic
-        *   [reylosql/reylo (⭐2k)](https://github.com/reylosql/reylo) \[[reylo](https://crates.io/crates/reylo)] - Infers Rust types from SQL at compile time and runs queries with sqlx for Postgres, MySQL, and SQLite [![build status](https://github.com/reylosql/reylo/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/reylosql/reylo/actions/workflows/test.yml)
+        *   [reylosql/reylo (⭐2.1k)](https://github.com/reylosql/reylo) \[[reylo](https://crates.io/crates/reylo)] - Infers Rust types from SQL at compile time and runs queries with sqlx for Postgres, MySQL, and SQLite [![build status](https://github.com/reylosql/reylo/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/reylosql/reylo/actions/workflows/test.yml)
         *   [SeaQL/sea-query (⭐1.8k)](https://github.com/SeaQL/sea-query) - 🔱 A dynamic SQL query builder for MySQL, Postgres and SQLite [![crate](https://img.shields.io/crates/v/sea-query.svg)](https://crates.io/crates/sea-query) [![docs](https://img.shields.io/docsrs/sea-query/latest)](https://docs.rs/sea-query) [![build status](https://github.com/SeaQL/sea-query/actions/workflows/rust.yml/badge.svg)](https://github.com/SeaQL/sea-query/actions/workflows/rust.yml)
         *   [SeaQL/sea-schema (⭐234)](https://github.com/SeaQL/sea-schema) - 🌿 SQL schema definition and discovery [![crate](https://img.shields.io/crates/v/sea-schema.svg)](https://crates.io/crates/sea-schema) [![docs](https://img.shields.io/docsrs/sea-schema/latest)](https://docs.rs/sea-schema) [![build status](https://github.com/SeaQL/sea-schema/actions/workflows/rust.yml/badge.svg)](https://github.com/SeaQL/sea-schema/actions/workflows/rust.yml)
         *   [transact-rs/sqlx (⭐18k)](https://github.com/transact-rs/sqlx) - async PostgreSQL/MySQL/SQLite connection pool with strong typing support [![build badge](https://img.shields.io/github/workflow/status/launchbadge/sqlx/Rust/master?style=flat-square)](https://github.com/transact-rs/sqlx)

@@ -6,6 +6,16 @@
 
 [ Daily / [Weekly](/content/rtckit/awesome-rtc/week/README.md) / [Overview](/content/rtckit/awesome-rtc/readme/README.md) ]
 
+## [Dec 31, 2026](/content/2026/12/31/README.md)
+
+### Clients / STUN/TURN
+
+*   [MicDrop (⭐12)](https://github.com/maskarauder/MicDrop) - Android and iOS clients for two-way audio with a desktop host using WebRTC and Opus.
+
+### Developer Resources / Tutorials
+
+*   [WebRTC Audio & Opus Packet-Loss Lab](https://arcmira.com/speech-glossary/signals/webrtc-audio) - Interactive Web Audio lab simulating Opus FEC, jitter buffers and packet-loss concealment with runnable CLI recipes.
+
 ## [Dec 28, 2026](/content/2026/12/28/README.md)
 
 ### Clients / STUN/TURN
@@ -58,7 +68,7 @@
 
 *   [MikoPBX (⭐604)](https://github.com/mikopbx/Core) - Asterisk-based PBX distribution with web administration and ISO and container images.
 *   [NethVoice (⭐9)](https://github.com/nethesis/ns8-nethvoice) - Asterisk-based PBX for NethServer 8 with web administration and call routing.
-*   [RustPBX (⭐877)](https://github.com/restsend/rustpbx) - SIP and WebRTC PBX with call routing, queues, IVR and recording.
+*   [RustPBX (⭐883)](https://github.com/restsend/rustpbx) - SIP and WebRTC PBX with call routing, queues, IVR and recording.
 
 ### Server Software / SIP Servers
 
