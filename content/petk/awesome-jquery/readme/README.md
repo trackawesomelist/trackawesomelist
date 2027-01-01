@@ -167,6 +167,7 @@ A curated list of awesome [jQuery](http://jquery.com/) plugins, resources and ot
 
 *   [Bootstrap Multiselect (⭐3.7k)](https://github.com/davidstutz/bootstrap-multiselect) - Multiselect for Bootstrap.
 *   [File Upload (⭐31k)](https://github.com/blueimp/jQuery-File-Upload) - File Upload widget with multiple file selection, drag\&drop support, progress bar, validation and preview images, audio and video.
+*   [FormSaver (⭐1)](https://github.com/utilmind/form-saver/tree/master/jquery) - Automatically save and restore HTML forms using localStorage, sessionStorage or the URL hash.
 *   [Ideal Forms (⭐715)](https://github.com/elclanrs/jq-idealforms) - Framework for building and validating responsive HTML5 forms.
 *   [jQuery Form Plugin (⭐5.1k)](https://github.com/jquery-form/form) - Easy and unobtrusive HTML forms upgrade to use AJAX.
 *   [jquery-minicolors (⭐950)](https://github.com/claviska/jquery-minicolors) - A tiny color picker plugin.
@@ -232,7 +233,7 @@ A curated list of awesome [jQuery](http://jquery.com/) plugins, resources and ot
 *   [iziModal (⭐2.1k)](https://github.com/marcelodolza/iziModal) - Elegant, responsive, flexible and lightweight modal plugin with jQuery.
 *   [jBox (⭐1.4k)](https://github.com/StephanWagner/jBox) - Powerful and flexible plugin which takes care of all modal windows, tooltips and notices.
 *   [jQuery Modal (⭐2.6k)](https://github.com/kylefox/jquery-modal) - Simple and lightweight method of displaying modal windows.
-*   [jQuery Popup Overlay (⭐498)](https://github.com/vast-engineering/jquery-popup-overlay) - Responsive and accessible modal windows and tooltips.
+*   [jQuery Popup Overlay (⭐497)](https://github.com/vast-engineering/jquery-popup-overlay) - Responsive and accessible modal windows and tooltips.
 *   [Lightbox (⭐6.4k)](https://github.com/lokesh/lightbox2/) - JavaScript library used to overlay images on top of the current page.
 *   [Magnific Popup (⭐11k)](https://github.com/dimsemenov/Magnific-Popup) - Fast, light and responsive lightbox plugin.
 *   [SweetAlert (⭐22k)](https://github.com/t4t5/sweetalert) - A beautiful replacement for JavaScript's alert.
@@ -390,7 +391,7 @@ A curated list of awesome [jQuery](http://jquery.com/) plugins, resources and ot
 ## Looking for more lists like this?
 
 *   Awesome lists:
-    *   [awesome (⭐554k)](https://github.com/sindresorhus/awesome) - Awesome lists
+    *   [awesome (⭐562k)](https://github.com/sindresorhus/awesome) - Awesome lists
     *   [awesome-all (⭐240)](https://github.com/bradoyler/awesome-all) - Awesome lists
     *   [emijrp/awesome-awesome (⭐3.3k)](https://github.com/emijrp/awesome-awesome) - Awesome lists
     *   [erichs/awesome-awesome (⭐299)](https://github.com/erichs/awesome-awesome) - Awesome lists

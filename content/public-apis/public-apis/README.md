@@ -6,6 +6,390 @@ A collective list of free APIs
 
 [ Daily / [Weekly](/content/public-apis/public-apis/week/README.md) / [Overview](/content/public-apis/public-apis/readme/README.md) ]
 
+## [Jan 01, 2027](/content/2027/01/01/README.md)
+
+### APILayer APIs
+
+- Name: [Dogoda](https://dogoda.app/en/api#mcp)
+
+  Description: Current weather, hourly and 10-day forecasts and place search for 2M+ places worldwide, read-only
+
+  Auth: No
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/app.dogoda/weather) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=app.dogoda/weather)
+
+
+- Name: [Folio](https://folio.ordalie.com/agents)
+
+  Description: Company lookup in public registers: SIREN, directors, filings, accounts, ownership, sanctions
+
+  Auth: No
+
+  Transport: `HTTP`
+
+  Install: [Anthropic](https://claude.ai/directory/connectors/ordalie-folio) · [Glama](https://glama.ai/mcp/connectors/com.ordalie.folio/folio) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.ordalie.folio)
+
+
+- Name: [Index One](https://indexone.io/docs/mcp)
+
+  Description: Build, backtest and run rules-based indices, and read index values, holdings and weights
+
+  Auth: `OAuth`
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/io.indexone/mcp) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=io.indexone/mcp)
+
+
+- Name: [Post-Upload](https://docs.post-upload.com/guides/mcp-server)
+
+  Description: Publish, schedule and retry posts and read analytics on 22 social networks
+
+  Auth: `OAuth`
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/com.post-upload/post-upload) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.post-upload)
+
+
+- Name: [Realie](https://www.realie.ai/mcp)
+
+  Description: US property data for 164M+ parcels: owners, taxes, sales, mortgages, boundaries, AVM and comps
+
+  Auth: `OAuth`
+
+  Transport: `HTTP`
+
+  Install: [Anthropic](https://claude.ai/directory/connectors/app-realie-ai)
+
+
+- Name: [The Local Swell (⭐0)](https://github.com/Velerian-Inc/the-local-swell-mcp)
+
+  Description: Verified local events across 42 US & Gulf metros with weekend guides and nearby search
+
+  Auth: No
+
+  Transport: `HTTP`
+
+  Install: [Glama](https://glama.ai/mcp/connectors/com.thelocalswell/events) · [MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.thelocalswell)
+
+
+
+### Art & Design
+
+- API: [Horrd](https://horrd.com/developers/)
+
+  Description: Search 3D models and PBR textures by provider and retrieve previews, licenses and file URLs
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Books
+
+- API: [Akıl Kuran (⭐1)](https://github.com/alitura1/akilkuran-api)
+
+  Description: Quran text, Turkish translations, word analysis, Arabic roots and classical dictionaries
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+
+### Cryptocurrency
+
+- API: [LASIIMOV Rug Check](https://lasiimov.com/developers)
+
+  Description: Rug-pull warning signs of any memecoin, badge image and daily crash data
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Development
+
+- API: [QRHold](https://qrhold.com/qr-code-api)
+
+  Description: Free QR code images as PNG or SVG from a GET request, with custom size, colors, margin and ECC
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [Querit](https://www.querit.ai/en/docs/reference/post)
+
+  Description: Search the web with site, language and date filters and extract page contents
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
+
+- API: [SolidPing](https://docs.solidping.io/api)
+
+  Description: Create and run uptime checks, read results and incidents, manage status pages, with a free tier
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Unknown
+
+
+
+### Entertainment
+
+- API: [Blablagues](https://www.blablagues.net/api.html)
+
+  Description: Random jokes, funny pictures, videos and odd news in French
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Environment
+
+- API: [Landfill Near Me](https://landfill-near-me.com/data/api/)
+
+  Description: US landfills, transfer stations and drop-off sites by coordinates or ZIP
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Events
+
+- API: [The Local Swell](https://thelocalswell.com/about)
+
+  Description: Live verified local events across 42 US & Gulf metros via JSON, OpenAPI 3.1, RSS and MCP
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Finance
+
+- API: [Feel](https://feel.cash/agents)
+
+  Description: Buy and sell quotes for tokenized US stocks, compared across issuers and chains
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+  : 
+
+
+- API: [Index One](https://indexone.io/docs/start/quickstart)
+
+  Description: Build, backtest and run rules-based stock and ETF indices, with values, holdings and weights
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [LoanGlass](https://www.loanglass.com/developers/api/)
+
+  Description: Today's US mortgage offers from 1,000+ lenders, lender track records and a daily rate index
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+- API: [Tariff Changes](https://tariffchanges.com/api/)
+
+  Description: US import duty rates and landed cost estimates by product code and origin country
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+  : 
+
+
+
+### Health
+
+- API: [MedTourism](https://medtourism.guide/api/)
+
+  Description: Prices that clinics abroad publish, each with its source URL and check date
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### News
+
+- API: [CLSTR](https://clstr.news/developers)
+
+  Description: News coverage grouped into events and ongoing stories, with outlet counts and dated timelines
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Open Data
+
+- API: [Proxmint Blocked Sites](https://proxmint.com/free-proxies/blocked-sites)
+
+  Description: Which of the top 1,000 sites refuse datacenter IPs but open for residential ones, as JSON or CSV
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [Robotics Rankings](https://roboticsrankings.com/methodology/#data)
+
+  Description: Robot specs and robotics companies as static JSON/CSV, every value with its source URL, CC BY 4.0
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Security
+
+- API: [HARD Agent Check](https://api.hard.fyi/openapi.json)
+
+  Description: Check a company's agent card for lookalike domains and other risks
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+
+### Sports & Fitness
+
+- API: [OddsSocket](https://oddssocket.com/docs/)
+
+  Description: Sports odds from 760+ bookmakers in 54 countries over REST and WebSocket, with a free plan
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [Tabularium](https://tabularium.markets/docs)
+
+  Description: UFC odds since 2007, Kalshi and Polymarket trades, and official results since 1993
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: No
+
+
+
+### Text Analysis
+
+- API: [Tafqeet](https://ahmed-abdelhamed.com/en/tools/tafqeet-api/)
+
+  Description: Numbers and money amounts to Arabic and English words for invoices and cheques, 20 currencies
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
+### Transportation
+
+- API: [FlightByte](https://flightbyte.dev/docs)
+
+  Description: Flight status by number and date, with signed webhooks for delays, gates and cancellations
+
+  Auth: `apiKey`
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [MileArc](https://flightmilecalculator.com/api/)
+
+  Description: WGS-84 airport flight distance, duration, CO2 proxy, EU261 band and 4,080 airports
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+- API: [Whentofly](https://whentofly.io/free-flight-api)
+
+  Description: Cheapest flight fares by month, weekend or trip length, with booking links
+
+  Auth: No
+
+  HTTPS: Yes
+
+  CORS: Yes
+
+
+
 ## [Dec 27, 2026](/content/2026/12/27/README.md)
 
 ### APILayer APIs
@@ -7144,7 +7528,7 @@ A collective list of free APIs
   Install: [Glama](https://glama.ai/mcp/connectors/com.cartviral/cartviral) · [MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=com.cartviral/cartviral)
 
 
-- Name: [EU Nordic Open Data (⭐1)](https://github.com/itulo/eu-nordic-open-data-mcp)
+- Name: [EU Nordic Open Data (⭐2)](https://github.com/itulo/eu-nordic-open-data-mcp)
 
   Description: EU tenders, sanctions, VIES VAT, ECB FX, ENISA EUVD, GLEIF LEI and Finnish/Norwegian registries
 
@@ -11883,20 +12267,6 @@ A collective list of free APIs
   HTTPS: Yes
 
   CORS: Yes
-
-
-
-### Development
-
-- API: [SolidPing](https://docs.solidping.io/docs/api)
-
-  Description: Create and run uptime checks, read results and incidents, manage status pages, with a free tier
-
-  Auth: `apiKey`
-
-  HTTPS: Yes
-
-  CORS: Unknown
 
 
 

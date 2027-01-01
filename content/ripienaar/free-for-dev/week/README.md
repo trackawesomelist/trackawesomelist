@@ -12,6 +12,7 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 *   [Aceituno](https://aceituno.io) - European webhook gateway: avoid losing your webhooks. It has a dashboard with all your events, retries, replay, filters and rate limits. Comes with its own API and Terraform provider. The free account includes up to 10,000 events a month and 7 days of retention, no credit card needed.
 *   [Gainflow](https://gainflow.ai/) - Web scraping, search, brand data API. Free 1k credits per month
+*   [InternetData](https://internetdata.io) - Trusted IP data and domain intelligence. Free 50k requests per month, offering geolocation, anonymity, ownership, network, services and domain data.
 *   [Jobven](https://jobven.com) - JSON API for jobs read directly from employers' own careers sites and applicant tracking systems. Covers over 50 Major ATS platforms such as Workday, Greenhouse, Lever, Ashby, SmartRecruiters and more. Get jobs via a Search API and webhooks, plus a MCP server.  Free plan: 300 jobs a month, plus 2,500 in the first 7 days.
 *   [MockAPI.com](https://mockapi.com/) - Create and host mock REST and GraphQL APIs with realistic data, stateful CRUD, simulated latency, rate limits, and error scenarios. Supports OpenAPI and Postman imports, and MCP integration for AI agents. Free forever with 3 projects, 25 endpoints per project, and 2,000 requests per month per project.
 
@@ -39,6 +40,7 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 ### Email
 
+*   [Mailvetted](https://mailvetted.com) - 100 free email verifications per month
 *   [ValidBounce](https://validbounce.io/) - Email verification by web app, bulk upload and REST API. It checks syntax, MX and SMTP, includes specialist AOL and Yahoo mailbox validation, and flags disposable, role-based and catch-all addresses. Free tier: 100 free credits after email confirmation, then 100 more renewed automatically each month, no credit card required, plus 5 single checks per 24 hours without an account.
 
 ### Tunneling, WebRTC, Web Socket Servers and Other Routers
@@ -52,6 +54,10 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 ### Data Visualization on Maps
 
 *   [routeforge.eu](https://routeforge.eu/) - Routing API for Europe with truck routes, tolls, route optimisation (VRP), matrix, isochrones and geocoding. 10,000 Basic and 500 Pro requests free every month, no card needed.
+
+### Screenshot APIs
+
+*   [ScreenshotRun.com](https://screenshotrun.com) - An API for taking screenshots that lets you convert any web page into images in several formats. You can also take screenshots for AI agents using access via the MCP server. The service provides 200 free screenshots each month.
 
 ## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
 

@@ -6,6 +6,20 @@
 
 [ Daily / [Weekly](/content/viatsko/awesome-vscode/week/README.md) / [Overview](/content/viatsko/awesome-vscode/readme/README.md) ]
 
+## [Jan 01, 2027](/content/2027/01/01/README.md)
+
+### Bicep
+
+*   [Bicep](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-bicep) - Azure Bicep infrastructure-as-code language support (Microsoft).
+
+### JavaScript / More
+
+*   [Deno](https://marketplace.visualstudio.com/items?itemName=denoland.vscode-deno) - Official Deno language server support for the Deno runtime.
+
+### Lua / More
+
+*   [Lua](https://marketplace.visualstudio.com/items?itemName=sumneko.lua) - Lua language server with IntelliSense, diagnostics, formatting and more (LuaLS).
+
 ## [Dec 31, 2026](/content/2026/12/31/README.md)
 
 ### GraphQL / More

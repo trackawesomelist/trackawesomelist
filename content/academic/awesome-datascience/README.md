@@ -6,6 +6,12 @@
 
 [ Daily / [Weekly](/content/academic/awesome-datascience/week/README.md) / [Overview](/content/academic/awesome-datascience/readme/README.md) ]
 
+## [Jan 01, 2027](/content/2027/01/01/README.md)
+
+### Datasets / Book Deals (Affiliated)
+
+*   [ModelShelf](https://modelshelf.cv/) - Bilingual (English and Arabic) curated directory of 20 open ML datasets and 10 developer APIs for students, recording primary-source licenses, sign-up needs, hardware fit, and runnable starter code ([GitHub (⭐1)](https://github.com/sama-moataz/ModelShelf)). No login, MIT.
+
 ## [Dec 31, 2026](/content/2026/12/31/README.md)
 
 ### Datasets / Book Deals (Affiliated)
@@ -373,7 +379,7 @@
 
 ### General Machine Learning Packages / Deep Learning architectures
 
-*   [PhilanthroPy (⭐15)](https://github.com/PhilanthroPy-Project/PhilanthroPy) - Scikit-learn native toolkit for nonprofit fundraising analytics: leakage-safe donor propensity, lapse, planned-giving, wealth-screening and revenue-forecasting estimators.
+*   [PhilanthroPy (⭐16)](https://github.com/PhilanthroPy-Project/PhilanthroPy) - Scikit-learn native toolkit for nonprofit fundraising analytics: leakage-safe donor propensity, lapse, planned-giving, wealth-screening and revenue-forecasting estimators.
 
 ## [Sep 05, 2026](/content/2026/09/05/README.md)
 
@@ -923,7 +929,7 @@
 
 ### Comparison / Three kinds of Machine Learning Systems
 
-*   [datacompy (⭐674)](https://github.com/capitalone/datacompy) - DataComPy is a package to compare two Pandas DataFrames.
+*   [datacompy (⭐680)](https://github.com/capitalone/datacompy) - DataComPy is a package to compare two Pandas DataFrames.
 
 ## [Apr 28, 2024](/content/2024/04/28/README.md)
 

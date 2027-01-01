@@ -29,6 +29,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>. <br/> <br/> <
 *   [Syntax](#syntax)
 *   [Migrating from other editors](#migrating-from-other-editors)
     *   [Migrating from Vim](#migrating-from-vim)
+    *   [VSCode Neovim](#vscode-neovim)
     *   [Migrating from Atom](#migrating-from-atom)
     *   [Migrating from Sublime Text](#migrating-from-sublime-text)
     *   [Migrating from Visual Studio](#migrating-from-visual-studio)
@@ -44,6 +45,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>. <br/> <br/> <
         *   [Bash IDE](#bash-ide)
         *   [Bash Debug](#bash-debug)
         *   [Shellman](#shellman)
+    *   [Bicep](#bicep)
     *   [C++](#c)
         *   [More](#more)
     *   [C#, ASP .NET and .NET Core](#c-asp-net-and-net-core)
@@ -63,6 +65,7 @@ out <a href="https://github.com/sindresorhus/awesome">awesome</a>. <br/> <br/> <
         *   [Facebook Flow](#facebook-flow)
         *   [TypeScript](#typescript)
     *   [Kubernetes](#kubernetes)
+    *   [Lua](#lua)
     *   [MATLAB](#matlab)
     *   [Markdown](#markdown)
         *   [markdownlint](#markdownlint)
@@ -297,6 +300,10 @@ The VSCode team provides keymaps from popular editors, making the transition to 
 
 > **Vim Mode** - The most popular Vim emulation for VS Code: modal editing, motions, and support for many popular Vim plugins.
 
+## [VSCode Neovim](https://marketplace.visualstudio.com/items?itemName=asvetliakov.vscode-neovim)
+
+> Uses a real embedded Neovim instance as the editor backend.
+
 ## [Migrating from Atom](https://marketplace.visualstudio.com/items?itemName=ms-vscode.atom-keybindings)
 
 > Popular Atom key bindings for Visual Studio Code
@@ -362,6 +369,10 @@ Unlike some other editors, VS Code supports IntelliSense, linting, outline out-o
 > Bash script snippets extension
 
 ![Shellman](https://github.com/viatsko/awesome-vscode/raw/master/screenshots/shellman.gif)
+
+## Bicep
+
+*   [Bicep](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-bicep) - Azure Bicep infrastructure-as-code language support (Microsoft).
 
 ## C++
 
@@ -456,6 +467,8 @@ Unlike some other editors, VS Code supports IntelliSense, linting, outline out-o
 
 See the difference between these two [here (⭐133)](https://github.com/michaelgmcd/vscode-language-babel/issues/1)
 
+*   [Deno](https://marketplace.visualstudio.com/items?itemName=denoland.vscode-deno) - Official Deno language server support for the Deno runtime.
+
 *   [Playwright Test for VS Code](https://marketplace.visualstudio.com/items?itemName=ms-playwright.playwright) - Run, debug and record Playwright end-to-end tests (Microsoft).
 
 ### Linters
@@ -490,6 +503,10 @@ See the difference between these two [here (⭐133)](https://github.com/michaelg
 ## Kubernetes
 
 *   [Kubernetes](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.vscode-kubernetes-tools) - Develop, deploy and debug Kubernetes applications, and browse clusters (Microsoft).
+
+## Lua
+
+*   [Lua](https://marketplace.visualstudio.com/items?itemName=sumneko.lua) - Lua language server with IntelliSense, diagnostics, formatting and more (LuaLS).
 
 ## [MATLAB](https://marketplace.visualstudio.com/items?itemName=MathWorks.language-matlab)
 

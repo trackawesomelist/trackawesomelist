@@ -11,6 +11,14 @@ Curated list of fonts and everything
 ### Free fonts / Fonts
 
 *   [C64 Keyboard (⭐661)](https://github.com/szabadkai/c64-keyboard-font) - Commodore 64 keycap lettering and PETSCII symbols, reconstructed from keyboard photos
+*   [Mekkdo (⭐1)](https://github.com/Mek-awy/mekkdo) - Arabic and Latin display variable font with weight, width and optical size axes, under the SIL OFL
+*   [Pandion Petrarca](https://lukebradford.github.io/pandion-web/) - Francesco Griffo’s italic of 1503, restored as a free digital typeface
+
+### Other / Event listeners for fonts loading on a web page
+
+*   [easyfontkit (⭐1)](https://github.com/MakersMCP/easyfontkit) - Command line tool that saves the fonts a website really uses, with each one's license and the closest free match
+*   [OwnFonts (⭐6)](https://github.com/c4p0/OwnFonts) - Web app that turns a filled-in handwriting template into a font, with a spacing and kerning editor
+*   [TempleOS (⭐1)](https://github.com/umikosystems/templeos-font) - Generate fonts using the same glyphs as TempleOS
 
 ## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
 
@@ -47,7 +55,7 @@ Curated list of fonts and everything
 
 ### Free fonts / Fonts
 
-*   [Sixrow (⭐0)](https://github.com/excellent-so/sixrow) - Scanline display variable font with an adjustable gap between six rows, plus a mono
+*   [Sixrow (⭐1)](https://github.com/excellent-so/sixrow) - Scanline display variable font with an adjustable gap between six rows, plus a mono
 
 ### Programming fonts / Fonts
 

@@ -6,6 +6,12 @@ Awesome Hacker News: a collection of awesome Hacker News apps, libraries, resour
 
 [ [Daily](/content/cheeaun/awesome-hacker-news/README.md) / Weekly / [Overview](/content/cheeaun/awesome-hacker-news/readme/README.md) ]
 
+## [Jan 04 - Jan 10, 2027](/content/2026/53/README.md)
+
+### Command Line / Nevix
+
+*   [HN Hiring Review (⭐0)](https://github.com/ProgLover15/hn-hiring-review)
+
 ## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
 
 ### Web
@@ -325,11 +331,11 @@ Awesome Hacker News: a collection of awesome Hacker News apps, libraries, resour
 
 ### Android / Nevix
 
-*   [Glider for Hacker News (⭐580)](https://github.com/Mosc/Glider)
+*   [Glider for Hacker News (⭐581)](https://github.com/Mosc/Glider)
 
 ### Resources / Nevix
 
-*   [Hacker News Undocumented Features and Behaviors (⭐3.9k)](https://github.com/minimaxir/hacker-news-undocumented)
+*   [Hacker News Undocumented Features and Behaviors (⭐4.2k)](https://github.com/minimaxir/hacker-news-undocumented)
 
 ## [Dec 13 - Dec 19, 2021](/content/2021/50/README.md)
 
@@ -441,7 +447,7 @@ Awesome Hacker News: a collection of awesome Hacker News apps, libraries, resour
 
 *   [Hacker News client for Android (⭐228)](https://github.com/bishopmatthew/hackernews)
 *   [Hacker News](https://play.google.com/store/apps/details?id=com.hackernews.android)
-*   [HN-Android (⭐497)](https://github.com/manmal/hn-android/)
+*   [HN-Android (⭐496)](https://github.com/manmal/hn-android/)
 
 ### Emacs / Nevix
 
@@ -504,7 +510,7 @@ Awesome Hacker News: a collection of awesome Hacker News apps, libraries, resour
 
 *   [Gohn (⭐25)](https://github.com/gedex/gohn)
 *   [Hacker News in the Terminal](http://andrewvos.com/2013/08/02/hacker-news-in-the-terminal/)
-*   [Hacker News ncurses CLI (⭐274)](https://github.com/andrewstuart/hn)
+*   [Hacker News ncurses CLI (⭐273)](https://github.com/andrewstuart/hn)
 *   [Hackernews CLI (⭐48)](https://github.com/mtharrison/hackernews)
 *   [Haxor-News (⭐4.1k)](https://github.com/donnemartin/haxor-news)
 *   [Pyhn (⭐385)](https://github.com/socketubs/pyhn)

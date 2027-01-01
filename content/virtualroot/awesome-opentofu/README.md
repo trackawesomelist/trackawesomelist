@@ -74,6 +74,7 @@ A curated list of OpenTofu tools, resources, and related projects.
 ### Tools / Helpers
 
 *   [Cloudwright (⭐34)](https://github.com/xmpuspus/cloudwright) - AI-assisted tool that turns natural-language or YAML architecture specs into OpenTofu/Terraform configuration, with cost estimates and compliance reports.
+*   [OpsCrew (⭐18)](https://github.com/opscrew-hub/opscrew) - Generates OpenTofu configuration and deployment workflows from an application repository.
 *   [Pike (⭐941)](https://github.com/JamesWoolfenden/pike) - Calculates the IAM permissions needed to run your OpenTofu or Terraform code.
 *   [tfsort (⭐240)](https://github.com/AlexNabokikh/tfsort) - Sorts variables and outputs in OpenTofu and Terraform files, including `.tofu` files.
 

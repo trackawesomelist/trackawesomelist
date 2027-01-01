@@ -6,6 +6,25 @@ This is list of discounts on software (SaaS, PaaS, IaaS, etc.) and other offerin
 
 [ Daily / [Weekly](/content/AchoArnold/discount-for-student-dev/week/README.md) / [Overview](/content/AchoArnold/discount-for-student-dev/readme/README.md) ]
 
+## [Jan 01, 2027](/content/2027/01/01/README.md)
+
+### Design and Photo Editing
+
+*   [Motionmart](https://motionmart.store/pricing?promo=STUDENT50) \[DISCOUNT] - Animated components, landing pages, website kits and app UI kits for React, Next.js, Vue, HTML, Tailwind and Motion. Students get 50% off the first month of All-access with the code `STUDENT50`.
+
+### SaaS
+
+*   [Glide for Mac](https://www.glidemac.com/en/#pricing) \[DISCOUNT] - Lightweight native Swift mouse utility for macOS (independent external scroll reversal, 120Hz smooth scroll, driverless side buttons, right-click gestures, and 21 window layouts). Students and educators get 35% off lifetime Pro licenses with automatic academic email verification (`.edu`, `.ac.uk`, `.ac.jp`, `.edu.au`).
+*   [Omi Plus](https://builditomi.com/students) \[FREE] - Four AI products in one plan: Omi CLI (AI engineer for the terminal), Omi Work, Omi Done and Omi TeamUp. Free for six months with a school, college or university address; no card, nothing renews.
+
+### CI / CD
+
+*   [JustMac.app](https://justmac.app/en/mac-for-students) \[DISCOUNT] - Rent a real Mac in your browser by the day or week to build, sign and upload iOS apps with Xcode without owning a Mac. Students get 10% off one payment with the code STUDENT10.
+
+### Learning Resources
+
+*   [Nexalys Education](https://nexalys.app/en/education/) \[FREE] - Interactive Excel courses and 50 graded exercises in an online workbook, in English and French. Free for students, teachers and schools, with no sign-up.
+
 ## [Dec 30, 2026](/content/2026/12/30/README.md)
 
 ### SaaS

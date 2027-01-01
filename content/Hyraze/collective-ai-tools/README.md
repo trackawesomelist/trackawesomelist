@@ -6,6 +6,28 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 
 [ Daily / [Weekly](/content/Hyraze/collective-ai-tools/week/README.md) / [Overview](/content/Hyraze/collective-ai-tools/readme/README.md) ]
 
+## [Jan 01, 2027](/content/2027/01/01/README.md)
+
+### Developer Tools
+
+*   [Anubis Router](https://anubisrouter.com/) - Prepaid API gateway with one key for Claude, GPT, Gemini, DeepSeek, Qwen and other models, OpenAI- and Anthropic-compatible endpoints, and a spending limit and model list per key. `#freemium` `#api` `#llm`
+
+### Human Resources
+
+*   [FreshRemoteRoles](https://freshremoteroles.com/developers/mcp) - Searches fully remote jobs checked by FreshRemoteRoles and sourced directly from company career pages. `#mcp` `#jobs` `#free`
+
+### Summarizer
+
+*   [Retenu](https://retenu.app/en/) - iPhone app that turns the Instagram, TikTok and Facebook videos you share to it into structured, searchable notes with steps, places, prompts and transcript; read-only MCP server on the Pro plan. `#paid` `#mcp`
+
+### Travel
+
+*   [NuboTrip](https://nubotrip.com/) - Free read-only travel survival toolkit and remote Streamable HTTP MCP server (`https://nubotrip.com/mcp`) for bilateral visa & official arrival cards, roaming vs 5G eSIM benchmarks, and EU261 flight delay rights with zero auth. `#free` `#mcp`
+
+### Video
+
+*   [ShotCache (⭐3)](https://github.com/42potatohead/shotcache) - Local incremental build CLI for animation and AI video workflows that reuses unchanged renders, narration and assembly artifacts. `#opensource` `#free` `#video`
+
 ## [Dec 31, 2026](/content/2026/12/31/README.md)
 
 ### Developer Tools
@@ -100,7 +122,7 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 
 ### Experiments
 
-*   [DSH Explore](https://dshapp.ai/) - Try interactive AI projects in a browser and draft prompts for supported remixes in DeepSeek Harness. `#free`
+*   [DSH Explore](https://dshapp.ai/) - Play AI games and try 3D scenes in Beacon AI Labs' web gallery, with an optional DeepSeek Harness plugin for remix prompts on supported projects. `#free`
 
 ### Finance
 
@@ -2044,7 +2066,7 @@ Search across curated tools, MCP servers, prompts, skills, and trending repos, o
 
 ### Developer Tools
 
-*   [codex-profiles (⭐201)](https://github.com/Ducksss/codex-profiles) - Selects named CODEX\_HOME profiles and, on macOS, named ChatGPT Desktop windows with separate local state, without copying tokens. `#free` `#opensource`
+*   [codex-profiles (⭐209)](https://github.com/Ducksss/codex-profiles) - Selects named CODEX\_HOME profiles and, on macOS, named ChatGPT Desktop windows with separate local state, without copying tokens. `#free` `#opensource`
 
 ## [Jul 08, 2026](/content/2026/07/08/README.md)
 

@@ -6,6 +6,12 @@ Awesome Hacker News: a collection of awesome Hacker News apps, libraries, resour
 
 [ Daily / [Weekly](/content/cheeaun/awesome-hacker-news/week/README.md) / [Overview](/content/cheeaun/awesome-hacker-news/readme/README.md) ]
 
+## [Jan 01, 2027](/content/2027/01/01/README.md)
+
+### Command Line / Nevix
+
+*   [HN Hiring Review (⭐0)](https://github.com/ProgLover15/hn-hiring-review)
+
 ## [Dec 25, 2026](/content/2026/12/25/README.md)
 
 ### Web
@@ -331,11 +337,11 @@ Awesome Hacker News: a collection of awesome Hacker News apps, libraries, resour
 
 ### Android / Nevix
 
-*   [Glider for Hacker News (⭐580)](https://github.com/Mosc/Glider)
+*   [Glider for Hacker News (⭐581)](https://github.com/Mosc/Glider)
 
 ### Resources / Nevix
 
-*   [Hacker News Undocumented Features and Behaviors (⭐3.9k)](https://github.com/minimaxir/hacker-news-undocumented)
+*   [Hacker News Undocumented Features and Behaviors (⭐4.2k)](https://github.com/minimaxir/hacker-news-undocumented)
 
 ## [Dec 18, 2021](/content/2021/12/18/README.md)
 
@@ -421,7 +427,7 @@ Awesome Hacker News: a collection of awesome Hacker News apps, libraries, resour
 
 ### Android / Nevix
 
-*   [HN-Android (⭐497)](https://github.com/manmal/hn-android/)
+*   [HN-Android (⭐496)](https://github.com/manmal/hn-android/)
 
 ## [Jul 03, 2021](/content/2021/07/03/README.md)
 
@@ -533,7 +539,7 @@ Awesome Hacker News: a collection of awesome Hacker News apps, libraries, resour
 
 *   [Gohn (⭐25)](https://github.com/gedex/gohn)
 *   [Hacker News in the Terminal](http://andrewvos.com/2013/08/02/hacker-news-in-the-terminal/)
-*   [Hacker News ncurses CLI (⭐274)](https://github.com/andrewstuart/hn)
+*   [Hacker News ncurses CLI (⭐273)](https://github.com/andrewstuart/hn)
 *   [Hackernews CLI (⭐48)](https://github.com/mtharrison/hackernews)
 *   [Haxor-News (⭐4.1k)](https://github.com/donnemartin/haxor-news)
 *   [Pyhn (⭐385)](https://github.com/socketubs/pyhn)

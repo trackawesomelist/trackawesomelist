@@ -8,6 +8,10 @@
 
 ## [Jan 04 - Jan 10, 2027](/content/2026/53/README.md)
 
+### Bicep
+
+*   [Bicep](https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-bicep) - Azure Bicep infrastructure-as-code language support (Microsoft).
+
 ### C++
 
 *   [CodeLLDB](https://marketplace.visualstudio.com/items?itemName=vadimcn.vscode-lldb) - Native debugger based on LLDB for C++, Rust and other compiled languages.
@@ -26,6 +30,7 @@
 
 ### JavaScript / More
 
+*   [Deno](https://marketplace.visualstudio.com/items?itemName=denoland.vscode-deno) - Official Deno language server support for the Deno runtime.
 *   [Playwright Test for VS Code](https://marketplace.visualstudio.com/items?itemName=ms-playwright.playwright) - Run, debug and record Playwright end-to-end tests (Microsoft).
 
 ### Framework-specific / More
@@ -39,6 +44,10 @@
 ### Kubernetes / More
 
 *   [Kubernetes](https://marketplace.visualstudio.com/items?itemName=ms-kubernetes-tools.vscode-kubernetes-tools) - Develop, deploy and debug Kubernetes applications, and browse clusters (Microsoft).
+
+### Lua / More
+
+*   [Lua](https://marketplace.visualstudio.com/items?itemName=sumneko.lua) - Lua language server with IntelliSense, diagnostics, formatting and more (LuaLS).
 
 ### OCaml / ReasonML / More
 

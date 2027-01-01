@@ -235,7 +235,7 @@ System integration is the process of linking together different IT systems (com
     *   [Yaak (⭐19k) (⭐20k)](https://github.com/mountain-loop/yaak) - A fast, privacy-first desktop API client for REST, GraphQL, WebSocket, Server-Sent Events, and gRPC with offline-first design, built with Tauri and React.
 *   Contract testing
     *   [Pact](https://docs.pact.io/) - The de-facto standard for consumer-driven contract testing, with implementations in most major languages and a broker for sharing contracts between teams.
-    *   [Specmatic (⭐408) (⭐408)](https://github.com/specmatic/specmatic) - Turns OpenAPI, AsyncAPI, and gRPC specifications into executable contracts for contract-driven development and testing.
+    *   [Specmatic (⭐409) (⭐408)](https://github.com/specmatic/specmatic) - Turns OpenAPI, AsyncAPI, and gRPC specifications into executable contracts for contract-driven development and testing.
     *   [Stubborn Contract (⭐12) (⭐12)](https://github.com/stubborn-sh/stubborn-contract) - Consumer-driven contract testing for JVM applications (formerly Spring Cloud Contract), generating tests and stubs from Groovy or YAML contract definitions.
 *   MQ clients
     *   [AKHQ (⭐3.8k) (⭐3.9k)](https://github.com/tchiotludo/akhq) - A web GUI for Apache Kafka to browse topics and data and manage consumer groups, Schema Registry, and Kafka Connect.
@@ -272,7 +272,7 @@ System integration is the process of linking together different IT systems (com
     *   [ReadyAPI](https://smartbear.com/product/ready-api/) - A commercial API testing platform from SmartBear for automated functional and performance testing.
     *   [REST Assured (⭐7.1k) (⭐7.2k)](https://github.com/rest-assured/rest-assured) - A Java DSL for testing REST services, including in CI pipelines.
     *   [RESTler (⭐2.9k) (⭐3k)](https://github.com/microsoft/restler-fuzzer) - A stateful REST API fuzzing tool that automatically discovers security and reliability bugs by intelligently inferring producer-consumer dependencies from OpenAPI specifications.
-    *   [Schemathesis (⭐3.9k) (⭐3.9k)](https://github.com/schemathesis/schemathesis) - A Python library that generates property-based tests from API schemas to find edge cases.
+    *   [Schemathesis (⭐3.9k) (⭐4k)](https://github.com/schemathesis/schemathesis) - A Python library that generates property-based tests from API schemas to find edge cases.
     *   [Taurus (⭐2.1k) (⭐2.1k)](https://github.com/Blazemeter/taurus) - An open-source automation framework for continuous testing.
     *   [Tavern (⭐1.1k) (⭐1.2k)](https://github.com/taverntesting/tavern) - A pytest plugin and command-line tool for testing REST, MQTT, and gRPC APIs with YAML-based syntax.
 
@@ -289,7 +289,7 @@ System integration is the process of linking together different IT systems (com
 *   [Axway B2B Integration](https://www.axway.com/en/products/b2b-integration/b2bi) - EDI and API-based B2B integration platform for partner onboarding, document mapping, and exchange over AS2, AS4, and OFTP.
 *   [IBM Sterling B2B Integrator](https://www.ibm.com/products/b2b-integrator) - Enterprise B2B gateway for exchanging EDI and other business documents with trading partners over protocols including AS2 and AS4.
 *   [omniparser (⭐1k) (⭐1.1k)](https://github.com/jf-tech/omniparser) - Go library for streaming parsing and transformation of EDI (X12 and EDIFACT), CSV, XML, JSON, and other formats using declarative schemas.
-*   [OpenAS2 (⭐247) (⭐247)](https://github.com/OpenAS2/OpenAs2App) - Java-based open-source implementation of the AS2 protocol for secure, signed, and encrypted document exchange over HTTP.
+*   [OpenAS2 (⭐248) (⭐247)](https://github.com/OpenAS2/OpenAs2App) - Java-based open-source implementation of the AS2 protocol for secure, signed, and encrypted document exchange over HTTP.
 *   [phase4 (⭐248) (⭐247)](https://github.com/phax/phase4) - Embeddable, lightweight Java library implementing the AS4 messaging protocol, including the Peppol and CEF/eDelivery profiles.
 *   [SEEBURGER BIS](https://www.seeburger.com/platform) - Business integration suite that combines EDI and B2B integration, managed file transfer, API, and ERP connectivity in one platform.
 *   [Smooks (⭐421) (⭐421)](https://github.com/smooks/smooks) - Extensible Java framework for processing and transforming structured data such as EDI, XML, CSV, and JSON.
@@ -376,7 +376,7 @@ System integration is the process of linking together different IT systems (com
 *   [Azure Data Factory](https://azure.microsoft.com/products/data-factory) - Managed cloud service for building ETL, ELT, and hybrid data integration pipelines, with support for running SSIS packages.
 *   [CData Sync](https://www.cdata.com/sync/) - Data replication platform that runs ETL, ELT, reverse ETL, and CDC pipelines on-premises or in the cloud.
 *   [CloverDX](https://www.cloverdx.com/) - Commercial ETL suite (formerly named CloverETL) for data transformation and workflow orchestration.
-*   [Conduit (⭐620) (⭐619)](https://github.com/ConduitIO/conduit) - Lightweight data integration tool written in Go that streams data between systems using built-in or standalone connectors, with Kafka Connect compatibility.
+*   [Conduit (⭐621) (⭐619)](https://github.com/ConduitIO/conduit) - Lightweight data integration tool written in Go that streams data between systems using built-in or standalone connectors, with Kafka Connect compatibility.
 *   [dlt (⭐6.2k) (⭐6.2k)](https://github.com/dlt-hub/dlt) - Open-source Python library for building data pipelines as code, with schema evolution and incremental loading out of the box.
 *   [Estuary Flow (⭐1k) (⭐1k)](https://github.com/estuary/flow) - Versatile, scalable platform that provides both real-time and batch data integration for ETL and ELT pipelines.
 *   [Fivetran](https://www.fivetran.com/) - Managed ELT that syncs 700 + sources to data warehouses.
@@ -738,16 +738,16 @@ System integration is the process of linking together different IT systems (com
 *   [Camunda (⭐4.3k) (⭐4.4k)](https://github.com/camunda/camunda) - Process orchestration platform built on the horizontally scalable Zeebe engine, with full BPMN and DMN support.
 *   [Conductor (⭐32k) (⭐33k)](https://github.com/conductor-oss/conductor) - Durable workflow orchestration engine originally built at Netflix, now maintained by the community after the original repository was archived.
 *   [Dagster (⭐16k) (⭐17k)](https://github.com/dagster-io/dagster) - Data orchestrator with a declarative, asset-based programming model for building and observing data pipelines.
-*   [DBOS Transact (⭐1.7k) (⭐1.8k)](https://github.com/dbos-inc/dbos-transact-py) - Lightweight durable execution library that checkpoints workflows, queues, and schedules in PostgreSQL without a separate orchestration server.
+*   [DBOS Transact (⭐1.8k) (⭐1.8k)](https://github.com/dbos-inc/dbos-transact-py) - Lightweight durable execution library that checkpoints workflows, queues, and schedules in PostgreSQL without a separate orchestration server.
 *   [Elsa Core (⭐7.9k) (⭐8k)](https://github.com/elsa-workflows/elsa-core) - .NET library for running and managing workflows inside an application.
 *   [Flowable (⭐9.7k) (⭐9.7k)](https://github.com/flowable/flowable-engine) - Compact, efficient set of open-source engines for automating and scaling enterprise workflows.
 *   [Google Cloud Workflows](https://cloud.google.com/workflows) - Serverless orchestration to combine Google Cloud services and HTTP-based APIs into reliable, stateful workflows.
-*   [Hatchet (⭐8.6k) (⭐8.5k)](https://github.com/hatchet-dev/hatchet) - Orchestration engine for background tasks and durable workflows built on PostgreSQL, with DAGs, concurrency control, and SDKs for Python, TypeScript, Go, and Ruby.
+*   [Hatchet (⭐8.8k) (⭐8.5k)](https://github.com/hatchet-dev/hatchet) - Orchestration engine for background tasks and durable workflows built on PostgreSQL, with DAGs, concurrency control, and SDKs for Python, TypeScript, Go, and Ruby.
 *   [Inngest (⭐6.1k) (⭐6.2k)](https://github.com/inngest/inngest) - Event-driven durable execution platform that runs reliable step functions inside your existing services.
 *   [jBPM](https://kie.apache.org/jbpm/) - BPMN 2.0 workflow engine in Java from the Apache KIE project, embedded in Quarkus or Spring Boot services through Kogito.
 *   [Kestra (⭐30k) (⭐31k)](https://github.com/kestra-io/kestra) - Event-driven declarative orchestrator with workflows defined in YAML and hundreds of plugins for data and infrastructure automation.
 *   [LittleHorse (⭐405) (⭐404)](https://github.com/littlehorse-enterprises/littlehorse) - High-throughput, low-latency microservice orchestration engine built on Kafka Streams, with SDKs in multiple languages.
-*   [Operaton (⭐563) (⭐560)](https://github.com/operaton/operaton) - Community-maintained fork of Camunda 7 that provides an open-source BPMN 2.0 and DMN engine embeddable in Java applications.
+*   [Operaton (⭐564) (⭐560)](https://github.com/operaton/operaton) - Community-maintained fork of Camunda 7 that provides an open-source BPMN 2.0 and DMN engine embeddable in Java applications.
 *   [Prefect (⭐24k) (⭐24k)](https://github.com/PrefectHQ/prefect) - Modern, developer-friendly orchestration tool optimized for data pipelines and complex workflows.
 *   [Restate (⭐4.9k) (⭐4.9k)](https://github.com/restatedev/restate) - Durable execution engine for building resilient workflows, event-driven services, and stateful handlers as plain code.
 *   [StackStorm (⭐6.5k) (⭐6.6k)](https://github.com/StackStorm/st2) - Event-driven automation platform for DevOps and SRE teams that connects sensors, rules, and workflows through integration packs.
@@ -1070,7 +1070,7 @@ System integration is the process of linking together different IT systems (com
 ### API Specification
 
 *   [API Blueprint (⭐8.6k) (⭐8.6k)](https://github.com/apiaryio/api-blueprint) - A powerful high-level language for designing and documenting APIs that allows software engineers to easily collaborate and create efficient APIs.
-*   [Arazzo Specification (⭐502) (⭐502)](https://github.com/OAI/Arazzo-Specification) - A standard, programming language-agnostic representation for describing sequences of API calls (workflows) and their dependencies.
+*   [Arazzo Specification (⭐503) (⭐502)](https://github.com/OAI/Arazzo-Specification) - A standard, programming language-agnostic representation for describing sequences of API calls (workflows) and their dependencies.
 *   [AsyncAPI (⭐5.3k) (⭐5.4k)](https://github.com/asyncapi/spec) - An essential tool for developing Event-Driven Architectures (EDA) and enables engineers to build a better tooling ecosystem.
 *   [CloudEvents (⭐5.9k) (⭐6k)](https://github.com/cloudevents/spec) -  A specification for describing event data in common formats to provide interoperability across services, platforms and systems.
 *   [GraphQL (⭐14k) (⭐15k)](https://github.com/graphql/graphql-spec) - A sophisticated query language and runtime for building efficient APIs that empowers engineers to retrieve data from existing systems with ease.
@@ -1318,7 +1318,7 @@ System integration is the process of linking together different IT systems (com
 *   [MessagePack (⭐7.5k) (⭐7.5k)](https://github.com/msgpack/msgpack) - An efficient binary serialization format that lets you exchange data among multiple languages like JSON, but smaller and faster.
 *   [Protocol Buffers (⭐72k) (⭐72k)](https://github.com/protocolbuffers/protobuf) - A language-neutral and platform-neutral serialization mechanism that is designed to be highly efficient and extensible. It supports rich data types and is widely used in distributed systems, such as gRPC and Apache Kafka.
 *   [XML](https://www.w3.org/TR/xml11/) - A flexible and widely used markup language that is used for storing and exchanging structured data. It supports rich data types and is compatible with many programming languages.
-*   [YAML (⭐518) (⭐518)](https://github.com/yaml/yaml-spec) - A human-friendly and easy-to-read data serialization format that is widely used for configuration files and data exchange. It supports rich data types and is compatible with most programming languages.
+*   [YAML (⭐519) (⭐518)](https://github.com/yaml/yaml-spec) - A human-friendly and easy-to-read data serialization format that is widely used for configuration files and data exchange. It supports rich data types and is compatible with most programming languages.
 
 <!--lint disable-->
 

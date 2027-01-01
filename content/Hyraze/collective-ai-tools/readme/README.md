@@ -530,6 +530,7 @@ Use these hashtags in search to filter out the tools
 *   [ai-panel (⭐53)](https://github.com/ai-dashboad/ai-panel) - MIT-licensed, self-hosted AI API gateway and token relay in Go and React, with OpenAI and Anthropic compatibility, upstream key-pool failover, rate limits, and prepaid usage billing. `#opensource` `#free`
 *   [AI News MCP](https://ainews.pcfox.cn/api/mcp) - Free remote MCP server with 8 myhot\_\* tools for AI industry news aggregation and search. `#free` `#mcp`
 *   [aiXcoder](https://www.aixcoder.com/) - Chinese deep learning software dev assistant. `#freemium`
+*   [Anubis Router](https://anubisrouter.com/) - Prepaid API gateway with one key for Claude, GPT, Gemini, DeepSeek, Qwen and other models, OpenAI- and Anthropic-compatible endpoints, and a spending limit and model list per key. `#freemium` `#api` `#llm`
 *   [API Latency Test](https://apilatencytest.com/) - Free browser workbench to test OpenAI-compatible and Anthropic `/v1` API latency, TTFT, unbuffered SSE streaming, remote MCP servers, and multi-gateway token pricing with zero key storage. `#free` `#opensource` `#api` `#mcp`
 *   [Apify Web Intelligence MCP Servers](https://craftcamp1.github.io/apify-mcp-servers/) - Five hosted Streamable HTTP MCP servers on Apify for ATS job boards, domain contact & tech stack enrichment, Shopify store intel, SEO/llms.txt audits, and mobile app store data. `#freemium` `#mcp`
 *   [Apidly](https://apidly.com/) - AI developer platform to build, deploy and serve AI, with a REST API, CLI and SDKs. `#paid` `#api`
@@ -564,7 +565,7 @@ Use these hashtags in search to filter out the tools
 *   [CodeBuddy](https://codebuddy.cn/) - Tencent Cloud MCP ecosystem programming partner. `#free`
 *   [Codex CLI (⭐139k)](https://github.com/openai/codex) - OpenAI's open-source terminal AI agent that runs locally with any model. `#free` `#opensource`
 *   [Codex Quota Overlay (⭐3)](https://github.com/cpys/codex-quota-overlay) - Independent desktop companion showing Codex quota, reset time, and reset credits beside the conversation title on Windows and macOS. `#free` `#opensource`
-*   [codex-profiles (⭐201)](https://github.com/Ducksss/codex-profiles) - Selects named CODEX\_HOME profiles and, on macOS, named ChatGPT Desktop windows with separate local state, without copying tokens. `#free` `#opensource`
+*   [codex-profiles (⭐209)](https://github.com/Ducksss/codex-profiles) - Selects named CODEX\_HOME profiles and, on macOS, named ChatGPT Desktop windows with separate local state, without copying tokens. `#free` `#opensource`
 *   [CodeGeeX](https://codegeex.cn/) - 13B parameter multilingual programming asst. `#free`
 *   [Codeium](https://codeium.com/) - AI-powered code acceleration toolkit to code smarter, not harder. `#free`
 *   [Codeflash](https://www.codeflash.ai/) - Ship Blazing-Fast Python Code — Every Time. `#freemium`
@@ -861,7 +862,7 @@ Use these hashtags in search to filter out the tools
 
 ## Experiments
 
-*   [DSH Explore](https://dshapp.ai/) - Try interactive AI projects in a browser and draft prompts for supported remixes in DeepSeek Harness. `#free`
+*   [DSH Explore](https://dshapp.ai/) - Play AI games and try 3D scenes in Beacon AI Labs' web gallery, with an optional DeepSeek Harness plugin for remix prompts on supported projects. `#free`
 *   [Google Labs](https://labs.google/) - Google's hub for early-access AI experiments, including Whisk, NotebookLM, and other prototype tools. `#free`
 *   [Hey Data](https://heydata.org/) - Personalized prompt framework and shortcut suite for Apple devices that replaces Siri with ChatGPT. `#paid`
 
@@ -1004,6 +1005,7 @@ Use these hashtags in search to filter out the tools
 *   [CookLLM](https://cookllm.com/en/jobs/match) - AI job matcher that emails you new AI jobs from 1,300+ AI companies' career pages and hiring posts on X and LinkedIn, scored against your resume. `#paid`
 *   [Cover Letter Copilot](https://coverlettercopilot.ai/) - Your AI-Powered Cover Letter Generator `#freemium`
 *   [Deepbrain AI](https://www.deepbrain.io/) - Innovate HR Process with AI Interview. `#paid`
+*   [FreshRemoteRoles](https://freshremoteroles.com/developers/mcp) - Searches fully remote jobs checked by FreshRemoteRoles and sourced directly from company career pages. `#mcp` `#jobs` `#free`
 *   [Frontrunner Jobs](https://jobsfrontrunner.com/) - AI job search agent that matches 170,000+ open jobs to your resume and writes to the hiring manager and recruiter from your own accounts. Also a free JSON API and a hosted MCP server. `#freemium` `#mcp`
 *   [Greetigo](https://greetigo.com/employee-birthday-tracker) - Keeps a small team's birthdays and work anniversaries and emails the manager the day before and on the day, with an AI-drafted message ready. `#freemium`
 *   [India Jobs MCP](https://apify.com/getascraper/india-job-inventory-feed) - Searches job listings from Naukri, Instahyre, Internshala and Apna and flags new or closed jobs, as a hosted MCP server for AI agents. Needs an Apify account. `#freemium` `#mcp`
@@ -1589,6 +1591,7 @@ Use these hashtags in search to filter out the tools
 *   [ORANO](https://oranoai.com) - Turns saved Reels, TikToks, YouTube videos, articles and PDFs into searchable summaries and step-by-step plans. `#freemium`
 *   [Quill](https://apps.apple.com/us/app/quill-news-digest/id1669557131) - The AI Way to Stay Informed `#free`
 *   [Recall](https://www.recall.wiki/) - Summarize YouTube videos, blog posts, PDFs, articles or any other online content. `#freemium`
+*   [Retenu](https://retenu.app/en/) - iPhone app that turns the Instagram, TikTok and Facebook videos you share to it into structured, searchable notes with steps, places, prompts and transcript; read-only MCP server on the Pro plan. `#paid` `#mcp`
 *   [SummarizAI](https://summarizai.ink/) - Chrome extension that adds an AI summary, chapters, chat, and Study flashcards to the YouTube watch page. `#freemium`
 *   [SummaryTube](https://summarytube.com/) - AI Youtube Video Summarizer. Get key AI insights, extract key moments and transcription. `#freemium`
 *   [Too Long](https://toolongapp.com/) - Your Article Summarization Companion `#free`
@@ -1626,6 +1629,7 @@ Use these hashtags in search to filter out the tools
 *   [Famxplor](https://famxplor.com/) - Find activities for your family vacations worldwide. `#paid`
 *   [Latino Events MCP (⭐0)](https://github.com/AlonDrilich/latino-events-mcp) - Hosted MCP server for events.lat: search upcoming concerts, festivals and cultural events across Latin America by city, country, category and date, with venue, price and ticket page. Streamable HTTP, OAuth sign-in with an events.lat account. `#free` `#mcp`
 *   [MonkeyEatingMango](https://monkeyeatingmango.com/) - Your complete trip, planned in minutes with routes, attractions, budgets, and food guide. `#free`
+*   [NuboTrip](https://nubotrip.com/) - Free read-only travel survival toolkit and remote Streamable HTTP MCP server (`https://nubotrip.com/mcp`) for bilateral visa & official arrival cards, roaming vs 5G eSIM benchmarks, and EU261 flight delay rights with zero auth. `#free` `#mcp`
 *   [PLAN by Ixigo](https://www.ixigo.com/) - Your AI-Powered Travel Planning Companion `#free`
 *   [Roam Around](https://www.roamaround.io/) - Find interesting and fun places to visit `#free`
 *   [SkyAccess MCP (⭐8)](https://github.com/sky-access/skyaccess-mcp) - Search 5,000+ live empty leg flights, get charter price estimates and booking links. No account or API key. `#free` `#mcp`
@@ -1758,6 +1762,7 @@ Use these hashtags in search to filter out the tools
 *   [ScaleReach](https://www.scalereach.ai/) - Turns long YouTube and other videos into 9:16 short clips with AI captions and face-tracking crop. `#paid`
 *   [ShanShenBu AI](https://shanshenbuai.cc/) - One photo to \~13-15s flash-step dance; packs from $8.88. `#paid`
 *   [shortshort](https://www.shortshort.io/) - Turns one long talk, podcast or course into up to 20 vertical 9:16 shorts with word-by-word captions. `#freemium`
+*   [ShotCache (⭐3)](https://github.com/42potatohead/shotcache) - Local incremental build CLI for animation and AI video workflows that reuses unchanged renders, narration and assembly artifacts. `#opensource` `#free` `#video`
 *   [SkyReels](https://skyreels.ai/) - One-click text-to-animation platform. `#freemium`
 *   [Sora](https://openai.com/sora) - OpenAI's revolutionary text-to-video generation model with high-quality results `#freemium`
 *   [Sora2 Hub](https://sora2hub.org/) - AI image and video generation platform for text-to-video, image-to-video and text-to-image in one workspace. `#freemium`

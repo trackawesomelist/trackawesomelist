@@ -8,6 +8,10 @@ A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny
 
 ## [Jan 04 - Jan 10, 2027](/content/2026/53/README.md)
 
+### Debug
+
+*   [Tracy (⭐17k)](https://github.com/wolfpld/tracy) - A real-time, nanosecond resolution, remote telemetry frame profiler for games and other applications. \[BSD-3-Clause]
+
 ### Graphics
 
 *   [sokol (⭐11k)](https://github.com/floooh/sokol) - Minimal cross-platform standalone C headers for 3D graphics, audio and application code. \[zlib/libpng]
@@ -1878,7 +1882,7 @@ A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny
 
 ### Game Engine
 
-*   [quakeforge (⭐74)](https://github.com/quakeforge/quakeforge) - Actively maintained branch of the original Quake engine code with 20+ years of development. \[GPL-2.0]
+*   [quakeforge (⭐75)](https://github.com/quakeforge/quakeforge) - Actively maintained branch of the original Quake engine code with 20+ years of development. \[GPL-2.0]
 *   [ezEngine (⭐2.1k)](https://github.com/ezEngine/ezEngine) - Is a free, open-source game engine written in C++. Its philosophy is to be modular and flexible, such that it can be adapted to many different use cases. \[MIT] [website](https://ezengine.net/)
 
 ### Graph
@@ -4089,7 +4093,7 @@ A curated list of awesome C++ (or C) frameworks, libraries, resources, and shiny
 
 ### Other Awesome Projects
 
-*   [awesome (⭐554k)](https://github.com/sindresorhus/awesome) :zap: - A curated list of awesome lists.
+*   [awesome (⭐562k)](https://github.com/sindresorhus/awesome) :zap: - A curated list of awesome lists.
 *   [nothings/single\_file\_libs (⭐10k)](https://github.com/nothings/single_file_libs) :zap: - List of single-file C/C++ libraries.
 
 ## [Jun 05 - Jun 11, 2017](/content/2017/23/README.md)

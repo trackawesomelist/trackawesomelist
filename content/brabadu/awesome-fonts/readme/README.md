@@ -72,11 +72,13 @@ A curated list of fonts and typography resources.
 *   [Inter (⭐20k)](https://github.com/rsms/inter) - A typeface specially designed for user interfaces
 *   [Libre Franklin (⭐429)](https://github.com/impallari/Libre-Franklin) - An interpretation and expansion based on Morris Fuller Benton’s 1912 classic
 *   [Martian Mono (⭐2.8k)](https://github.com/evilmartians/mono) - Free and open-source monospaced font from Evil Martians
+*   [Mekkdo (⭐1)](https://github.com/Mek-awy/mekkdo) - Arabic and Latin display variable font with weight, width and optical size axes, under the SIL OFL
 *   [Monaspace (⭐20k)](https://github.com/githubnext/monaspace) - An innovative superfamily of fonts for code
 *   [Open Baskerville (⭐391)](https://github.com/klepas/open-baskerville)
+*   [Pandion Petrarca](https://lukebradford.github.io/pandion-web/) - Francesco Griffo’s italic of 1503, restored as a free digital typeface
 *   [Redacted (⭐5.4k)](https://github.com/christiannaths/Redacted-Font) - Keep your wireframes free of distracting Lorem Ipsum
 *   [SansBullshitSans (⭐324)](https://github.com/RoelN/SansBullshitSans)
-*   [Sixrow (⭐0)](https://github.com/excellent-so/sixrow) - Scanline display variable font with an adjustable gap between six rows, plus a mono
+*   [Sixrow (⭐1)](https://github.com/excellent-so/sixrow) - Scanline display variable font with an adjustable gap between six rows, plus a mono
 *   [Urbanist (⭐578)](https://github.com/coreyhu/Urbanist) - Geometric sans-serif variable font
 *   [Vazirmatn Soft (⭐7)](https://github.com/truthofmatthew/vazirmatn-soft) - A rounded Persian and Arabic typeface based on Vazirmatn, with a variable weight axis
 *   [Vigil (⭐4)](https://github.com/vigilantkeno/vigilfont) - A softened geometric grotesk for body copy, rounded by hierarchy rather than uniformly
@@ -229,13 +231,16 @@ A curated list of fonts and typography resources.
 
 *   [Command line font-manager (⭐20)](https://github.com/alyssais/font)
 *   [Ductus](https://ductus.sorenblank.com/) - Turn your own handwriting into a font right in the browser
+*   [easyfontkit (⭐1)](https://github.com/MakersMCP/easyfontkit) - Command line tool that saves the fonts a website really uses, with each one's license and the closest free match
 *   [fnt (⭐672)](https://github.com/alexmyczko/fnt) - Apt for fonts, the missing font manager for macOS/linux
 *   [FontForge (⭐8.2k)](https://github.com/fontforge/fontforge) - Cross-platform font editor
 *   [Moonotype](https://moonotype.jross.dev/) - Font that runs Lua programs and draws their output using glyph substitution rules
 *   [OneFont (⭐2)](https://github.com/recursive-ai-oss/onefont-csharp) - Font loading, OpenType shaping, subsetting and WOFF2 output for .NET in pure C#
+*   [OwnFonts (⭐6)](https://github.com/c4p0/OwnFonts) - Web app that turns a filled-in handwriting template into a font, with a spacing and kerning editor
 *   [Powerline Fonts (⭐26k)](https://github.com/powerline/fonts) - Patched fonts for Powerline users
 *   [Shellvetica](https://eieio.games/shellvetica/) - Unix-like operating system that runs inside a font using TrueType shaping
 *   [squigglist (⭐0)](https://github.com/monlex13/squigglist) - Command line tool that builds a font which underlines the words and phrases on your list
+*   [TempleOS (⭐1)](https://github.com/umikosystems/templeos-font) - Generate fonts using the same glyphs as TempleOS
 *   [TruFont (⭐505)](https://github.com/trufont/trufont) - a streamlined and hackable font editor
 
 ## License

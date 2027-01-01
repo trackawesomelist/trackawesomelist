@@ -12,7 +12,7 @@ A curated list of awesome big data frameworks, ressources and other awesomeness.
 
 [![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome)
 
-A curated list of awesome big data frameworks, resources and other awesomeness. Inspired by [awesome-php (⭐33k)](https://github.com/ziadoz/awesome-php), [awesome-python (⭐340k)](https://github.com/vinta/awesome-python), [awesome-ruby (⭐1.3k)](https://github.com/Sdogruyol/awesome-ruby), [hadoopecosystemtable](http://hadoopecosystemtable.github.io/) & [big-data](http://usefulstuff.io/big-data/).
+A curated list of awesome big data frameworks, resources and other awesomeness. Inspired by [awesome-php (⭐33k)](https://github.com/ziadoz/awesome-php), [awesome-python (⭐343k)](https://github.com/vinta/awesome-python), [awesome-ruby (⭐1.3k)](https://github.com/Sdogruyol/awesome-ruby), [hadoopecosystemtable](http://hadoopecosystemtable.github.io/) & [big-data](http://usefulstuff.io/big-data/).
 
 Your contributions are always welcome!
 
@@ -182,6 +182,7 @@ Your contributions are always welcome!
 *   [MarkLogic](http://www.marklogic.com/) - Schema-agnostic Enterprise NoSQL database technology.
 *   [Microsoft Azure DocumentDB](https://azure.microsoft.com/en-us/services/cosmos-db/) - NoSQL cloud database service with protocol support for MongoDB
 *   [MongoDB](https://www.mongodb.com/) - Document-oriented database system.
+*   [OliviaDB (⭐58)](https://github.com/OliviaDB/oliviadb) - open-source hierarchical database that stores each record as a tree and reads it in one call, with serializable transactions and field-level access rules.
 *   [RavenDB](https://ravendb.net/) - A transactional, open-source Document Database.
 *   [RethinkDB](https://rethinkdb.com/) - document database that supports queries like table joins and group by.
 
@@ -262,6 +263,7 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 *   [Neo4j](https://neo4j.com/) - graph database written entirely in Java.
 *   [OrientDB](http://orientdb.com/) - document and graph database.
 *   [Phoebus (⭐385)](https://github.com/xslogic/phoebus) - framework for large scale graph processing.
+*   [TerminusDB (⭐3.5k)](https://github.com/terminusdb/terminusdb) - the open-source knowledge graph database with git-like version control.
 *   [Titan](http://thinkaurelius.github.io/titan/) - distributed graph database, built over Cassandra.
 
 ## Columnar Databases
@@ -282,6 +284,7 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 *   [Amazon Redshift](https://aws.amazon.com/redshift/) - Amazon's cloud offering, also based on a columnar datastore backend.
 *   [IndexR (⭐449)](https://github.com/shunfei/indexr) - an open-source columnar storage format for fast & realtime analytic with big data.
 *   [LocustDB (⭐1.6k)](https://github.com/cswinter/LocustDB) - an experimental analytics database aiming to set a new standard for query performance on commodity hardware.
+*   [LynxDB (⭐511)](https://github.com/lynxbase/lynxdb) - S3-native search and columnar analytics database for logs and unstructured data, with PPL, SQL and LogSQL query frontends.
 *   [KoldStore (⭐6)](https://github.com/kalamdb/koldstore) - experimental PostgreSQL tiered-storage extension that moves historical rows to Parquet and queries supported hot and cold data through the original table; not production-ready.
 
 ## NewSQL Databases
@@ -375,6 +378,7 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 *   [Opteryx](https://opteryx.app/) - hosted single-node SQL engine that queries Parquet and JSONL files where they live (GCS, S3, HTTP), with Iceberg and PostgreSQL sources.
 *   [PipelineDB](https://www.pipelinedb.com/) - an open-source relational database that runs SQL queries continuously on streams, incrementally storing results in tables.
 *   [Pivotal HDB](https://pivotal.io/pivotal-hdb) - SQL-like data warehouse system for Hadoop.
+*   [QueryFlux (⭐172)](https://github.com/lakeops-org/queryflux) - open-source SQL proxy and router written in Rust that puts one endpoint in front of Trino, DuckDB, StarRocks, Athena, ClickHouse, and other engines, and translates between SQL dialects.
 *   [rawquery](https://rawquery.dev/) - managed lakehouse query service using DuckDB over Apache Iceberg tables on object storage.
 *   [RainstorDB](http://rainstor.com/products/rainstor-database/) - database for storing petabyte-scale volumes of structured and semi-structured data.
 *   [Spark Catalyst (⭐45k)](https://github.com/apache/spark/tree/master/sql) - is a Query Optimization Framework for Spark and Shark.
@@ -422,7 +426,8 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 *   [Embulk](http://www.embulk.org) - open-source bulk data loader that helps data transfer between various databases, storages, file formats, and cloud services.
 *   [Estuary](https://estuary.dev) - SaaS platform based on Gazette with plug-and-play connectors.
 *   [Facebook Scribe (⭐3.9k)](https://github.com/facebookarchive/scribe) - streamed log data aggregator.
-*   [Filament (⭐383)](https://github.com/galaxy-io/filament) - open source data replication engine written in Go that moves data between databases, APIs, queues and warehouses using full, incremental or change data capture (CDC) replication, with durable checkpoints and batch verification.
+*   [Filament (⭐386)](https://github.com/galaxy-io/filament) - open source data replication engine written in Go that moves data between databases, APIs, queues and warehouses using full, incremental or change data capture (CDC) replication, with durable checkpoints and batch verification.
+*   [FileFeed](https://www.filefeed.io) - hosted SFTP ingestion as a service that maps recurring CSV and Excel files to a schema and delivers JSON by webhook and API.
 *   [Flink CDC](https://nightlies.apache.org/flink/flink-cdc-docs-stable/) - streaming data integration tool powered by Apache Flink.
 *   [Fluentd](http://www.fluentd.org) - tool to collect events and logs.
 *   [Gazette (⭐802)](https://github.com/gazette/core) - Distributed streaming infrastructure built on cloud storage which makes it easy to mix and match batch and streaming paradigms.
@@ -444,8 +449,7 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 *   [OLake (⭐2.8k)](https://github.com/datazip-inc/olake) - Open-source replication of Postgres, MySQL, MongoDB, Oracle, SQL Server, DB2, Kafka and S3 into Apache Iceberg, with CDC and table maintenance. Written in Go.
 *   [Pinterest Secor (⭐1.9k)](https://github.com/pinterest/secor) - is a service implementing Kafka log persistance.
 *   [Linkedin Gobblin (⭐2.3k)](https://github.com/linkedin/gobblin) - linkedin's universal data ingestion framework.
-*   [Skizze (⭐773)](https://github.com/skizzehq/skizze) - sketch data store to deal with all problems around counting and sketching using probabilistic data-structures.
-*   [StreamSets Data Collector](https://github.com/streamsets/datacollector) - continuous big data ingest infrastructure with a simple to use IDE.
+*   [Skizze (⭐771)](https://github.com/skizzehq/skizze) - sketch data store to deal with all problems around counting and sketching using probabilistic data-structures.
 *   [Alooma](https://www.alooma.com/integrations/mysql) - data pipeline as a service enabling moving data sources such as MySQL into data warehouses.
 *   [RudderStack (⭐4.5k)](https://github.com/rudderlabs/rudder-server) - an open source customer data infrastructure (segment, mParticle  alternative) written in go.
 *   [Zilla (⭐1.7k)](https://github.com/aklivity/zilla) - An API gateway built for event-driven architectures and streaming that supports standard protocols such as HTTP, SSE, gRPC, MQTT and the native Kafka protocol.
@@ -455,12 +459,15 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 *   [CAT by justcat.it](https://justcat.it) - data quality toolkit for data teams: shared tests for databases, BI models and files, run from a desktop app, the command line or a pipeline, and written by people or coding agents.
 *   [Data Contract CLI](https://cli.datacontract.com) - open-source CLI for testing data in Spark, Databricks, Snowflake, BigQuery, Kafka and other sources against data contracts in the Open Data Contract Standard (ODCS).
 *   [DataKitchen Open Source Data Observability](https://docs.datakitchen.io/observability/get-started/) - open-source data observability for monitoring data journeys, data quality, and pipeline events.
-*   [DataOps TestGen (⭐82)](https://github.com/DataKitchen/dataops-testgen) - open-source data quality tool that profiles tables, generates tests from the profiling results, and monitors freshness, volume, and schema, with a web UI.
+*   [DataOps TestGen (⭐83)](https://github.com/DataKitchen/dataops-testgen) - open-source data quality tool that profiles tables, generates tests from the profiling results, and monitors freshness, volume, and schema, with a web UI.
 *   [Dex (⭐169)](https://github.com/exmergo/dex) - open-source agent skills for analytics engineering that profile warehouse tables read-only, flag PII and grain problems, verify joins, and detect schema, volume, and grain drift in dbt projects.
+*   [FeedLatch (⭐0)](https://github.com/kinglongxxx/feedlatch) - open-source JavaScript checks for repeated supplier CSV snapshots, missing SKUs, stockouts and large price changes before ingestion.
 *   [Great Expectations](https://greatexpectations.io/) - open-source framework for validating, documenting, and testing data quality.
-*   [market-data-sanity-checker (⭐5)](https://github.com/pacocartones/market-data-sanity-checker) - open-source CLI, TypeScript library and GitHub Action with 39 built-in data quality rules for daily market data (prices, volumes, splits, dividends, fundamentals), a 0-100 score and cross-source comparison.
+*   [LakeOps](https://lakeops.dev) - managed control plane for Apache Iceberg tables that monitors table health and runs compaction, snapshot expiry, manifest rewrites, and orphan file cleanup.
+*   [market-data-sanity-checker (⭐6)](https://github.com/pacocartones/market-data-sanity-checker) - open-source CLI, TypeScript library and GitHub Action with 39 built-in data quality rules for daily market data (prices, volumes, splits, dividends, fundamentals), a 0-100 score and cross-source comparison.
 *   [OpenLineage](https://openlineage.io/) - open standard and reference implementation for collecting lineage metadata from data pipelines.
 *   [quorumproof-verify (⭐0)](https://github.com/Quorum-Proof/quorumproof-verify) - open-source Python 3.10+ CLI and offline stdio MCP server for exact-decimal .NET vs SQL Server rounding tie-outs across CSV/TSV/JSON batches, multiset duplicate-row reconciliation, and SHA-256/Ed25519 release artifact verification.
+*   [shopify-csv-preflight (⭐0)](https://github.com/ww1049282751/shopify-csv-preflight) - zero-dependency Node.js CLI preflight validator for Shopify & WooCommerce supplier CSVs that catches Excel 1.23E+11 scientific-notation barcodes, stripped leading zeros, European comma decimals, UTF-8 BOM header drift, formula injection, and duplicate SKUs.
 *   [Soda Core](https://docs.soda.io/soda-core/overview-main.html) - open-source Python library and CLI for data quality tests.
 
 ## Service Programming
@@ -504,7 +511,7 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 *   [Oryx (⭐1.8k)](https://github.com/OryxProject/oryx) - Lambda architecture on Apache Spark, Apache Kafka for real-time large scale machine learning.
 *   [Concurrent Pattern](http://www.cascading.org/projects/pattern/) - machine learning library for Cascading.
 *   [convnetjs (⭐11k)](https://github.com/karpathy/convnetjs) - Deep Learning in Javascript. Train Convolutional Neural Networks (or ordinary ones) in your browser.
-*   [DataVec](https://github.com/deeplearning4j/DataVec) - A vectorization and data preprocessing library for deep learning in Java and Scala. Part of the Deeplearning4j ecosystem.
+*   [DataVec (⭐14k)](https://github.com/deeplearning4j/deeplearning4j/tree/master/datavec) - A vectorization and data preprocessing library for deep learning in Java and Scala. Part of the Deeplearning4j ecosystem.
 *   [Deeplearning4j](https://github.com/deeplearning4j) - Fast, open deep learning for the JVM (Java, Scala, Clojure). A neural network configuration layer powered by a C++ library. Uses Spark and Hadoop to train nets on multiple GPUs and CPUs.
 *   [Decider (⭐383)](https://github.com/danielsdeleo/Decider) - Flexible and Extensible Machine Learning in Ruby.
 *   [ENCOG](http://www.heatonresearch.com/encog/) - machine learning framework that supports a variety of advanced algorithms, as well as support classes to normalize and process data.
@@ -520,18 +527,17 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 *   [Little Ball of Fur (⭐715)](https://github.com/benedekrozemberczki/littleballoffur) - A subsampling library for graph structured data. Python
 *   [Mahout](http://mahout.apache.org/) - An Apache-backed machine learning library for Hadoop.
 *   [MLbase](http://www.mlbase.org/) - distributed machine learning libraries for the BDAS stack.
-*   [MLPNeuralNet (⭐897)](https://github.com/nikolaypavlov/MLPNeuralNet) - Fast multilayer perceptron neural network library for iOS and Mac OS X.
-*   [ML Workspace (⭐3.6k)](https://github.com/ml-tooling/ml-workspace) - All-in-one web-based IDE specialized for machine learning and data science.
+*   [MLPNeuralNet (⭐896)](https://github.com/nikolaypavlov/MLPNeuralNet) - Fast multilayer perceptron neural network library for iOS and Mac OS X.
+*   [ML Workspace (⭐3.5k)](https://github.com/ml-tooling/ml-workspace) - All-in-one web-based IDE specialized for machine learning and data science.
 *   [MOA](http://moa.cms.waikato.ac.nz) - MOA performs big data stream mining in real time, and large scale machine learning.
 *   [MonkeyLearn](https://monkeylearn.com/) - Text mining made easy. Extract and classify data from text.
-*   [ND4J](https://github.com/deeplearning4j/nd4j) - A matrix library for the JVM. Numpy for Java.
+*   [ND4J (⭐14k)](https://github.com/deeplearning4j/deeplearning4j/tree/master/nd4j) - A matrix library for the JVM. Numpy for Java.
 *   [Neptune](https://neptune.ai/) - experiment tracking and model registry for research and production machine learning teams.
 *   [nupic (⭐6.3k)](https://github.com/numenta/nupic) - Numenta Platform for Intelligent Computing: a brain-inspired machine intelligence platform, and biologically accurate neural network based on cortical learning algorithms.
 *   [PredictionIO](http://predictionio.incubator.apache.org/index.html) - machine learning server built on Hadoop, Mahout and Cascading.
 *   [PyTorch Geometric Temporal (⭐3k)](https://github.com/benedekrozemberczki/pytorch_geometric_temporal) - a temporal extension library for PyTorch Geometric .
-*   [RL4J](https://github.com/deeplearning4j/rl4j) - Reinforcement learning for Java and Scala. Includes Deep-Q learning and A3C algorithms, and integrates with Open AI's Gym. Runs in the Deeplearning4j ecosystem.
 *   [SAMOA](http://samoa.incubator.apache.org/) - distributed streaming machine learning framework.
-*   [scikit-learn (⭐68k)](https://github.com/scikit-learn/scikit-learn) - scikit-learn: machine learning in Python.
+*   [scikit-learn (⭐69k)](https://github.com/scikit-learn/scikit-learn) - scikit-learn: machine learning in Python.
 *   [Shapley (⭐228)](https://github.com/benedekrozemberczki/shapley) - A data-driven framework to quantify the value of classifiers in a machine learning ensemble.
 *   [Spark MLlib](http://spark.apache.org/docs/0.9.0/mllib-guide.html) - a Spark implementation of some common machine learning (ML) functionality.
 *   [Sibyl](https://users.soe.ucsc.edu/~niejiazhong/slides/chandra.pdf) - System for Large Scale Machine Learning at Google.
@@ -541,7 +547,7 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 *   [Velox (⭐110)](https://github.com/amplab/velox-modelserver) - System for serving machine learning predictions.
 *   [Vowpal Wabbit (⭐8.8k)](https://github.com/JohnLangford/vowpal_wabbit/wiki) - learning system sponsored by Microsoft and Yahoo!.
 *   [WEKA](http://www.cs.waikato.ac.nz/ml/weka/) - suite of machine learning software.
-*   [BidMach (⭐917)](https://github.com/BIDData/BIDMach) - CPU and GPU-accelerated Machine Learning Library.
+*   [BidMach (⭐918)](https://github.com/BIDData/BIDMach) - CPU and GPU-accelerated Machine Learning Library.
 
 ## Benchmarking
 
@@ -568,6 +574,7 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 *   [Apache Sentry](http://incubator.apache.org/projects/sentry.html) - security module for data stored in Hadoop.
 *   [BDA (⭐104)](https://github.com/kotobukki/BDA/) - The vulnerability detector for Hadoop and Spark
 *   [FileShot (⭐32)](https://github.com/FileShot/FileShotZKE) - zero-knowledge encrypted file transfer for sharing large datasets.
+*   [RowFence (⭐0)](https://github.com/NGrey9/rowfence) - local-first zero-dependency PostgreSQL and Supabase Row-Level Security (RLS) static policy auditor, 4x4 multi-tenant access matrix simulator, zero-downtime migration gate, and pgTAP test generator (Node.js 24, MIT).
 
 ## System Deployment
 
@@ -598,7 +605,6 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 *   [Apache Nutch](http://nutch.apache.org/) - open source web crawler.
 *   [Apache OODT](http://oodt.apache.org/) - capturing, processing and sharing of data for NASA's scientific archives.
 *   [Apache Tika](https://tika.apache.org/) - content analysis toolkit.
-*   [Argus](https://github.com/salesforce/Argus) - Time series monitoring and alerting platform.
 *   [AthenaX (⭐1.2k)](https://github.com/uber/AthenaX) - a streaming analytics platform that enables users to run production-quality, large scale streaming analytics using Structured Query Language (SQL).
 *   [Atlas (⭐3.6k)](https://github.com/Netflix/atlas) - a backend for managing dimensional time series data.
 *   [Countly](https://count.ly/) - open source mobile and web analytics platform, based on Node.js & MongoDB.
@@ -703,7 +709,9 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 *   [datapine](https://www.datapine.com/) - self-service business intelligence tool in the cloud.
 *   [DbSchema](https://dbschema.com/) - desktop SQL client and database design tool that draws ER diagrams from warehouses and databases such as Snowflake, Redshift, ClickHouse and Hive.
 *   [Dekart](https://dekart.xyz/) - Large scale geospatial analytics for Google BigQuery based on Kepler.gl.
+*   [FinHot](https://finhot.wangdada8208.xyz/en) - free, anonymous read-only bilingual (EN/ZH) financial and tech market intelligence platform with clustered hot topics, daily/weekly/monthly briefings, REST API v1 (OpenAPI 3.1), bilingual RSS feeds, and a zero-key remote MCP server.
 *   [GoodData](https://www.gooddata.com/) - platform for data products and embedded analytics.
+*   [hypequery](https://hypequery.com) - open-source semantic layer for ClickHouse: define metrics and tenant rules once in TypeScript or Python (beta), then use them in APIs, dashboards and AI agents.
 *   [Improvado AI Agent](https://improvado.io/products/ai-agent) - Hosted marketing analytics for comparing campaign performance and building dashboards from connected advertising and analytics data.
 *   [Jaspersoft](https://www.jaspersoft.com/) - powerful business intelligence suite.
 *   [Jedox Palo](https://www.jedox.com/en/) - customisable Business Intelligence platform.
@@ -718,6 +726,7 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 *   [Numeracy](https://numeracy.co/) - Fast, clean SQL client and business intelligence.
 *   [Pentaho](http://www.pentaho.com/) - business intelligence platform.
 *   [Qlik](http://www.qlik.com/us/) - business intelligence and analytics platform.
+*   [QueryGlow](https://queryglow.com/) - self-hosted web SQL client for browsing and querying TimescaleDB, CockroachDB and PostgreSQL databases.
 *   [Query.me](https://query.me/) - collaborative SQL notebooks for querying, scheduling, and sharing reporting workflows.
 *   [Redash](https://redash.io/) - Open source business intelligence platform, supporting multiple data sources and planned queries.
 *   [Datapallas](https://datapallas.com/) - BI and data platform with AI exploration, dashboards, and pixel-perfect report generation; formerly ReportBurster.
@@ -769,6 +778,7 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 *   [Lumify](http://lumify.io/) - open source big data analysis and visualization platform
 *   [Matplotlib (⭐24k)](https://github.com/matplotlib/matplotlib) - plotting with Python.
 *   [Metricsgraphic.js](https://metricsgraphicsjs.org/) - a library built on top of D3 that is optimized for time-series data
+*   [Neo.mjs (⭐3.4k)](https://github.com/neomjs/neo) - MIT-licensed JavaScript application engine with row and column virtualization, worker-owned data stores, and native multi-window dashboards; see the [50,000-record DevIndex](https://neomjs.com/devindex/).
 *   [NVD3](http://nvd3.org/) - chart components for d3.js.
 *   [Peity (⭐4.2k)](https://github.com/benpickles/peity) - Progressive SVG bar, line and pie charts.
 *   [Plot.ly](https://plot.ly/) - Easy-to-use web service that allows for rapid creation of complex charts, from heatmaps to histograms. Upload data to create and style charts with Plotly's online spreadsheet. Fork others' plots.
@@ -908,7 +918,7 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 # Other Awesome Lists
 
 *   Other awesome lists [awesome-awesomeness (⭐34k)](https://github.com/bayandin/awesome-awesomeness).
-*   Even more lists [awesome (⭐554k)](https://github.com/sindresorhus/awesome).
+*   Even more lists [awesome (⭐562k)](https://github.com/sindresorhus/awesome).
 *   Another list? [list (⭐12k)](https://github.com/jnv/lists).
 *   WTF! [awesome-awesome-awesome (⭐2.3k)](https://github.com/t3chnoboy/awesome-awesome-awesome).
 *   Analytics [awesome-analytics (⭐4.3k)](https://github.com/onurakpolat/awesome-analytics).
@@ -919,7 +929,7 @@ You can read more about this distinction on Prof. Daniel Abadi's blog: [Distingu
 *   Decision Tree Papers [awesome-decision-tree-papers (⭐2.5k)](https://github.com/benedekrozemberczki/awesome-decision-tree-papers).
 *   Fraud Detection Papers [awesome-fraud-detection-papers (⭐1.9k)](https://github.com/benedekrozemberczki/awesome-fraud-detection-papers).
 *   Gradient Boosting Papers [awesome-gradient-boosting-papers (⭐1.1k)](https://github.com/benedekrozemberczki/awesome-gradient-boosting-papers).
-*   Monte Carlo Tree Search Papers [awesome-monte-carlo-tree-search-papers (⭐718)](https://github.com/benedekrozemberczki/awesome-monte-carlo-tree-search-papers).
+*   Monte Carlo Tree Search Papers [awesome-monte-carlo-tree-search-papers (⭐719)](https://github.com/benedekrozemberczki/awesome-monte-carlo-tree-search-papers).
 *   Kafka [awesome-kafka (⭐216)](https://github.com/monksy/awesome-kafka).
 *   [Google Bigtable (⭐55)](https://github.com/zrosenbauer/awesome-bigtable).
 *   Data Annotation and Labeling Tools [awesome-open-data-annotation (⭐737)](https://github.com/zenml-io/awesome-open-data-annotation).

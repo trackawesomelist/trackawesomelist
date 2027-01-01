@@ -6,6 +6,12 @@ A curated list of awesome jQuery plugins, resources and other shiny things.
 
 [ [Daily](/content/petk/awesome-jquery/README.md) / Weekly / [Overview](/content/petk/awesome-jquery/readme/README.md) ]
 
+## [Jan 04 - Jan 10, 2027](/content/2026/53/README.md)
+
+### Forms / Paid Books
+
+*   [FormSaver (⭐1)](https://github.com/utilmind/form-saver/tree/master/jquery) - Automatically save and restore HTML forms using localStorage, sessionStorage or the URL hash.
+
 ## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
 
 ### Editors / Paid Books
@@ -440,7 +446,7 @@ A curated list of awesome jQuery plugins, resources and other shiny things.
 *   [Bootstrap Modal (⭐4.9k)](https://github.com/jschr/bootstrap-modal) - Extends the default Bootstrap Modal class. Responsive, stackable and ajax.
 *   [jBox (⭐1.4k)](https://github.com/StephanWagner/jBox) - Powerful and flexible plugin which takes care of all modal windows, tooltips and notices.
 *   [jQuery Modal (⭐2.6k)](https://github.com/kylefox/jquery-modal) - Simple and lightweight method of displaying modal windows.
-*   [jQuery Popup Overlay (⭐498)](https://github.com/vast-engineering/jquery-popup-overlay) - Responsive and accessible modal windows and tooltips.
+*   [jQuery Popup Overlay (⭐497)](https://github.com/vast-engineering/jquery-popup-overlay) - Responsive and accessible modal windows and tooltips.
 *   [Magnific Popup (⭐11k)](https://github.com/dimsemenov/Magnific-Popup) - Fast, light and responsive lightbox plugin.
 *   [SweetAlert (⭐22k)](https://github.com/t4t5/sweetalert) - A beautiful replacement for JavaScript's alert.
 *   [tipso (⭐318)](https://github.com/object505/tipso) - A Lightweight Responsive jQuery Tooltip Plugin.
@@ -501,7 +507,7 @@ A curated list of awesome jQuery plugins, resources and other shiny things.
 ### Looking for more lists like this? / Paid Books
 
 *   Awesome lists:
-    *   [awesome (⭐554k)](https://github.com/sindresorhus/awesome) - Awesome lists
+    *   [awesome (⭐562k)](https://github.com/sindresorhus/awesome) - Awesome lists
     *   [awesome-all (⭐240)](https://github.com/bradoyler/awesome-all) - Awesome lists
     *   [emijrp/awesome-awesome (⭐3.3k)](https://github.com/emijrp/awesome-awesome) - Awesome lists
     *   [erichs/awesome-awesome (⭐299)](https://github.com/erichs/awesome-awesome) - Awesome lists

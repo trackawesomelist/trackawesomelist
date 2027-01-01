@@ -232,7 +232,7 @@ A collection of awesome [Hacker News](https://news.ycombinator.com/) apps, libra
 
 ### Android
 
-*   [Glider for Hacker News (⭐580)](https://github.com/Mosc/Glider)
+*   [Glider for Hacker News (⭐581)](https://github.com/Mosc/Glider)
 *   [HackerFlow](https://hackerflow.app)
 *   [Hacker News client for Android (⭐228)](https://github.com/bishopmatthew/hackernews)
 *   [Hacker News](https://play.google.com/store/apps/details?id=com.hackernews.android)
@@ -240,7 +240,7 @@ A collection of awesome [Hacker News](https://news.ycombinator.com/) apps, libra
 *   [Hacki for Hacker News (⭐1.7k)](https://github.com/Livinglist/Hacki)
 *   [Haiker](https://haiker.app)
 *   [Hews](https://leavjenn.github.io/Hews/)
-*   [HN-Android (⭐497)](https://github.com/manmal/hn-android/)
+*   [HN-Android (⭐496)](https://github.com/manmal/hn-android/)
 *   [hn2 (⭐1)](https://github.com/ndom91/android-hn)
 *   [Materialistic](https://f-droid.org/de/packages/io.github.hidroh.materialistic/)
 *   [Pumpkin Reader (⭐25)](https://github.com/pumpkinz/pumpkin-reader)
@@ -269,11 +269,12 @@ A collection of awesome [Hacker News](https://news.ycombinator.com/) apps, libra
 *   [GO-HN](https://gitlab.com/shank/go-hn)
 *   [Gohn (⭐25)](https://github.com/gedex/gohn)
 *   [Hacker News in the Terminal](http://andrewvos.com/2013/08/02/hacker-news-in-the-terminal/)
-*   [Hacker News ncurses CLI (⭐274)](https://github.com/andrewstuart/hn)
+*   [Hacker News ncurses CLI (⭐273)](https://github.com/andrewstuart/hn)
 *   [Hacker Top (⭐133)](https://github.com/pkrumins/hacker-top)
 *   [HackerFeed (⭐3)](https://github.com/pratyushprakash/HackerFeed)
 *   [Hackernews CLI (⭐48)](https://github.com/mtharrison/hackernews)
 *   [Haxor-News (⭐4.1k)](https://github.com/donnemartin/haxor-news)
+*   [HN Hiring Review (⭐0)](https://github.com/ProgLover15/hn-hiring-review)
 *   [Node HackerNews (⭐3)](https://github.com/headcanon/node-hn)
 *   [Pyhn (⭐385)](https://github.com/socketubs/pyhn)
 *   [Circumflex (⭐2.1k)](https://github.com/bensadeh/circumflex)
@@ -296,7 +297,7 @@ A collection of awesome [Hacker News](https://news.ycombinator.com/) apps, libra
 
 *   [Hacker News Groups (⭐123)](https://github.com/antontarasenko/hacker-news-groups)
 *   [Hacker News TLDR Podcast](https://open.spotify.com/show/3lGKG0r7A6DB25bz7ONkub?si=79e95c9d70de4c98)
-*   [Hacker News Undocumented Features and Behaviors (⭐3.9k)](https://github.com/minimaxir/hacker-news-undocumented)
+*   [Hacker News Undocumented Features and Behaviors (⭐4.2k)](https://github.com/minimaxir/hacker-news-undocumented)
 
 ## API Wrappers
 

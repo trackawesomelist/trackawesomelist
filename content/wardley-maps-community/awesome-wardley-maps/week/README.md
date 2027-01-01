@@ -2,15 +2,21 @@
 
 Wardley maps community hub. Useful Wardley mapping resources
 
-[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/wardley-maps-community/awesome-wardley-maps/week/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 wardley-maps-community/awesome-wardley-maps](https://github.com/wardley-maps-community/awesome-wardley-maps) · ⭐ 837 · 🏷️ Business
+[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/wardley-maps-community/awesome-wardley-maps/week/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 wardley-maps-community/awesome-wardley-maps](https://github.com/wardley-maps-community/awesome-wardley-maps) · ⭐ 838 · 🏷️ Business
 
 [ [Daily](/content/wardley-maps-community/awesome-wardley-maps/README.md) / Weekly / [Overview](/content/wardley-maps-community/awesome-wardley-maps/readme/README.md) ]
+
+## [Jan 04 - Jan 10, 2027](/content/2026/53/README.md)
+
+### Mapping
+
+*   [MapAware](https://mapaware.io/) - A keyboard-first Wardley mapping tool for building clear value chains, modelling evolution, highlighting areas of interest and collaborating in real time on a shared canvas.
 
 ## [Dec 14 - Dec 20, 2026](/content/2026/50/README.md)
 
 ### Mapping
 
-*   [Miragon Wardley Maps Modeler](https://wardley-maps.modeler.miragon.io) - Open-source (MIT) modeler that draws maps on a canvas and keeps them as plain-text `.wmap` / `.owm` files in the OnlineWardleyMaps format, so a map lives in a repository and diffs in pull requests. Runs in the browser without an account and offline, and in VS Code. Online documentation [here](https://miragon.github.io/modeler-suite/modelers/wardley-maps), source on [GitHub (⭐9)](https://github.com/Miragon/modeler-suite).
+*   [Miragon Wardley Maps Modeler](https://wardley-maps.modeler.miragon.io) - Open-source (MIT) modeler that draws maps on a canvas and keeps them as plain-text `.wmap` / `.owm` files in the OnlineWardleyMaps format, so a map lives in a repository and diffs in pull requests. Runs in the browser without an account and offline, and in VS Code. Online documentation [here](https://miragon.github.io/modeler-suite/modelers/wardley-maps), source on [GitHub (⭐15)](https://github.com/Miragon/modeler-suite).
 
 ## [Mar 09 - Mar 15, 2026](/content/2026/10/README.md)
 
@@ -63,7 +69,7 @@ Wardley maps community hub. Useful Wardley mapping resources
 
 ### Mapping
 
-*   [Wardley Maps for Obsidian.md (⭐23)](https://github.com/damonsk/obsidian-wardley-maps) - Render and edit Wardley maps within Obsidian.md. This community plugin leverages the engine from OnlineWardleyMaps.com. Online documentation [Wardley Maps as Code](https://docs.onlinewardleymaps.com/).
+*   [Wardley Maps for Obsidian.md (⭐25)](https://github.com/damonsk/obsidian-wardley-maps) - Render and edit Wardley maps within Obsidian.md. This community plugin leverages the engine from OnlineWardleyMaps.com. Online documentation [Wardley Maps as Code](https://docs.onlinewardleymaps.com/).
 
 ## [Feb 26 - Mar 03, 2024](/content/2024/9/README.md)
 
@@ -268,14 +274,14 @@ Wardley maps community hub. Useful Wardley mapping resources
 
 ### Mapping
 
-*   [OnlineWardleyMaps (⭐312)](https://github.com/damonsk/onlinewardleymaps) - Online open source mapping tool. For updates follow [@MapsAsCode](https://twitter.com/MapsAsCode) on Twitter. Hosted version available [here](https://onlinewardleymaps.com/). Online documentation [Wardley Maps as Code](https://docs.onlinewardleymaps.com/).
+*   [OnlineWardleyMaps (⭐313)](https://github.com/damonsk/onlinewardleymaps) - Online open source mapping tool. For updates follow [@MapsAsCode](https://twitter.com/MapsAsCode) on Twitter. Hosted version available [here](https://onlinewardleymaps.com/). Online documentation [Wardley Maps as Code](https://docs.onlinewardleymaps.com/).
 
 ## [Nov 16 - Nov 22, 2020](/content/2020/46/README.md)
 
 ### Mapping
 
 *   [Wardley Maps for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=damonsk.vscode-wardley-maps) - Render and edit Wardley maps within Visual Studio Code. This VSCode extention leverages the engine from OnlineWardleyMaps.com. Online documentation [Wardley Maps as Code](https://docs.onlinewardleymaps.com/).
-*   [Wardley Maps for Jupyter Notebooks (ipywardley) (⭐21)](https://github.com/anjackson/ipywardley) - A plugin for generating Wardley maps in Jupyter Notebooks.
+*   [Wardley Maps for Jupyter Notebooks (ipywardley) (⭐22)](https://github.com/anjackson/ipywardley) - A plugin for generating Wardley maps in Jupyter Notebooks.
 
 ### Templates / ChatGPT
 

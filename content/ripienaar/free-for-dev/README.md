@@ -8,9 +8,21 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 
 ## [Jan 01, 2027](/content/2027/01/01/README.md)
 
+### APIs, Data, and ML
+
+*   [InternetData](https://internetdata.io) - Trusted IP data and domain intelligence. Free 50k requests per month, offering geolocation, anonymity, ownership, network, services and domain data.
+
 ### Monitoring
 
 *   [Cronlark](https://cronlark.com) - Heartbeat monitoring for cron jobs and scheduled tasks. Alerts you when a job is late, missing or reports a failure, then again on return to success. Free for personal projects, up to 20 monitors.
+
+### Email
+
+*   [Mailvetted](https://mailvetted.com) - 100 free email verifications per month
+
+### Screenshot APIs
+
+*   [ScreenshotRun.com](https://screenshotrun.com) - An API for taking screenshots that lets you convert any web page into images in several formats. You can also take screenshots for AI agents using access via the MCP server. The service provides 200 free screenshots each month.
 
 ## [Dec 31, 2026](/content/2026/12/31/README.md)
 

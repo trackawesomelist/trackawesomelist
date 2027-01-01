@@ -11,6 +11,7 @@ Actively maintained open-source game remakes.
 ### Arcade
 
 *   [KSPS-Rust (⭐0)](https://github.com/jakequicksilver9/KSPS-Rust) - Reimplementation of Kelly Slater's Pro Surfer (2003, PC) in Rust and Bevy. Free surf only, no career mode. Building it requires the original game files. Playable at <https://ksps.io>.
+*   [One Must Fall 2097 Remastered (⭐53)](https://github.com/Jared-woodruff/OMF-2097-Remastered) - HD remaster of One Must Fall 2097 (1994, DOS) for Windows, macOS, Linux and the browser.
 
 ### FPS
 
@@ -27,6 +28,7 @@ Actively maintained open-source game remakes.
 ### Strategy
 
 *   [aak2 (⭐5)](https://github.com/rowanseymour/aak2) - Work-in-progress reimplementation of Axis & Allies (2004) and Kohan II: Kings of War in Rust and Bevy, for Windows, Linux and macOS. Requires the original game files.
+*   [TA Reborn (⭐58)](https://github.com/Jared-woodruff/TA-Reborn) - Clean-room reimplementation of the Total Annihilation (1997) engine in Rust for Windows, macOS, Linux and Steam Deck.
 
 ### Visual Novel
 
@@ -555,7 +557,7 @@ Actively maintained open-source game remakes.
 *   [jftekwar (⭐30)](https://github.com/jonof/jftekwar) - No-promises port of the Capstone Software game "TekWar".
 *   [jfwhaven (⭐32)](https://github.com/jonof/jfwhaven) - No-promises port of the Capstone Software game "Witchaven".
 *   [OpenChasm (⭐21)](https://github.com/alexey-lysiuk/OpenChasm) - Free software reconstruction of Chasm: The Rift game.
-*   [quakeforge (⭐74)](https://github.com/quakeforge/quakeforge) - QuakeForge is descended from the original Quake engine as released by Id Software in December 1999, and can be used to play original Quake and QuakeWorld games and mods (including many modern mods).
+*   [quakeforge (⭐75)](https://github.com/quakeforge/quakeforge) - QuakeForge is descended from the original Quake engine as released by Id Software in December 1999, and can be used to play original Quake and QuakeWorld games and mods (including many modern mods).
 *   [Raze (⭐903)](https://github.com/ZDoom/Raze) - Build engine port backed by GZDoom tech. Currently supports Duke Nukem 3D, Blood, Shadow Warrior, Redneck Rampage and Powerslave/Exhumed.
 *   [SeriousSamAlphaRemake (⭐35)](https://github.com/tx00100xt/SeriousSamAlphaRemake) - Serious Sam Alpha Remake open source project based.
 
@@ -966,6 +968,6 @@ Actively maintained open-source game remakes.
 *   [Return To The Roots (⭐613)](https://github.com/Return-To-The-Roots/s25client) - Settlers II remake written in C++.
 *   [Sourcehold (⭐284)](https://github.com/sourcehold/Sourcehold) - Implementation of Stronghold by Firefly Studios.
 *   [VCMI (⭐6.1k)](https://github.com/vcmi/vcmi) - Engine for Heroes of Might and Magic III.
-*   [Wargus (⭐459)](https://github.com/Wargus/wargus) -  Warcraft 2 Mod that allows you to play Warcraft 2 with the Stratagus engine.
+*   [Wargus (⭐464)](https://github.com/Wargus/wargus) -  Warcraft 2 Mod that allows you to play Warcraft 2 with the Stratagus engine.
 *   [Warzone 2100 (⭐4.1k)](https://github.com/Warzone2100/warzone2100) - Free and open-source real time strategy game. :flower\_playing\_cards:
 *   [Zed Online](https://sourceforge.net/projects/zedonline/) - Remake of the 1996 classic game Z.

@@ -155,6 +155,8 @@ If you're not inclined to make PRs you can tweet me at [@acho\_arnold](https://t
 
 *   [UXPin](https://www.uxpin.com/pricing) \[FREE] - is an online tool for UI design, Prototyping, and UX design. comes with a Design UI with code-backed components.
 
+*   [Motionmart](https://motionmart.store/pricing?promo=STUDENT50) \[DISCOUNT] - Animated components, landing pages, website kits and app UI kits for React, Next.js, Vue, HTML, Tailwind and Motion. Students get 50% off the first month of All-access with the code `STUDENT50`.
+
 ## SaaS
 
 *   [TailoredCV.ai](https://tailoredcv.ai/) \[DISCOUNT] - Tailor your CVs to match job requirements with AI-powered assistance. Students get a 20% discount on TailoredCV subscriptions using the coupon code `STUDENTS20` at checkout. Start showcasing your skills and experiences effectively today!
@@ -203,6 +205,10 @@ If you're not inclined to make PRs you can tweet me at [@acho\_arnold](https://t
 
 *   [Geekflare API](https://geekflare.com/students/) \[FREE] - Web scraping, search and screenshot APIs. Students get 20,000 bonus API credits, valid for one year, on top of the free plan's 500 credits a month. Apply with a university email or a GitHub Student Developer Pack account.
 
+*   [Glide for Mac](https://www.glidemac.com/en/#pricing) \[DISCOUNT] - Lightweight native Swift mouse utility for macOS (independent external scroll reversal, 120Hz smooth scroll, driverless side buttons, right-click gestures, and 21 window layouts). Students and educators get 35% off lifetime Pro licenses with automatic academic email verification (`.edu`, `.ac.uk`, `.ac.jp`, `.edu.au`).
+
+*   [Omi Plus](https://builditomi.com/students) \[FREE] - Four AI products in one plan: Omi CLI (AI engineer for the terminal), Omi Work, Omi Done and Omi TeamUp. Free for six months with a school, college or university address; no card, nothing renews.
+
 ## PaaS
 
 *   [Amazon Web Services](https://aws.amazon.com/education/awseducate/) \[FREE] - Access cloud content, training, collaboration tools, and AWS technology at no cost by joining AWS Educate today.
@@ -232,6 +238,8 @@ If you're not inclined to make PRs you can tweet me at [@acho\_arnold](https://t
 *   [Semaphore](https://docs.semaphoreci.com/account-management/discounts/) \[FREE / DISCOUNT]- Free account for students and educators with a 25% discount for qualifying schools and institutions.
 
 *   [ConfigCat](https://configcat.com/student/) \[FREE] - Learn feature flags with the industry leading feature flag service.1000 feature flags, ∞ users for free.
+
+*   [JustMac.app](https://justmac.app/en/mac-for-students) \[DISCOUNT] - Rent a real Mac in your browser by the day or week to build, sign and upload iOS apps with Xcode without owning a Mac. Students get 10% off one payment with the code STUDENT10.
 
 ## Payments
 
@@ -412,6 +420,8 @@ If you're not inclined to make PRs you can tweet me at [@acho\_arnold](https://t
 *   [TCM Security](https://certifications.tcm-sec.com/) \[DISCOUNT] - Practical, hands-on cybersecurity certifications (PNPT, PJPT and more). Students get a 20% off coupon.
 
 *   [Nail Excel](https://nailexcel.com/free-excel-course-for-students) \[FREE] - Interactive Excel and accounting courses in the browser, with workbook projects and timed interview tests. Students get Pro free for 12 months with a school email.
+
+*   [Nexalys Education](https://nexalys.app/en/education/) \[FREE] - Interactive Excel courses and 50 graded exercises in an online workbook, in English and French. Free for students, teachers and schools, with no sign-up.
 
 ## Data science
 

@@ -11,6 +11,7 @@
 ### Datasets / Book Deals (Affiliated)
 
 *   [BenchAtlas](https://otterllm.github.io/BenchAtlas) - Up-to-date visualization atlas of all public Hugging Face LLM benchmarks across years, analyzed daily to trace how the AI evaluation frontier evolves. Includes an interactive visual atlas and reproducible pipeline on [GitHub (⭐4)](https://github.com/OtterLLM/BenchAtlas). CSV and JSON, no login, MIT / CC BY 4.0.
+*   [ModelShelf](https://modelshelf.cv/) - Bilingual (English and Arabic) curated directory of 20 open ML datasets and 10 developer APIs for students, recording primary-source licenses, sign-up needs, hardware fit, and runnable starter code ([GitHub (⭐1)](https://github.com/sama-moataz/ModelShelf)). No login, MIT.
 
 ## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
 
@@ -310,7 +311,7 @@
 
 ### General Machine Learning Packages / Deep Learning architectures
 
-*   [PhilanthroPy (⭐15)](https://github.com/PhilanthroPy-Project/PhilanthroPy) - Scikit-learn native toolkit for nonprofit fundraising analytics: leakage-safe donor propensity, lapse, planned-giving, wealth-screening and revenue-forecasting estimators.
+*   [PhilanthroPy (⭐16)](https://github.com/PhilanthroPy-Project/PhilanthroPy) - Scikit-learn native toolkit for nonprofit fundraising analytics: leakage-safe donor propensity, lapse, planned-giving, wealth-screening and revenue-forecasting estimators.
 
 ### Deep Learning Packages / PyTorch Ecosystem
 
@@ -793,7 +794,7 @@
 
 ### Comparison / Three kinds of Machine Learning Systems
 
-*   [datacompy (⭐674)](https://github.com/capitalone/datacompy) - DataComPy is a package to compare two Pandas DataFrames.
+*   [datacompy (⭐680)](https://github.com/capitalone/datacompy) - DataComPy is a package to compare two Pandas DataFrames.
 
 ## [Apr 22 - Apr 28, 2024](/content/2024/17/README.md)
 
