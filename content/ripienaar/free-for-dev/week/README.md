@@ -35,6 +35,7 @@ A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devo
 ### Monitoring
 
 *   [amonit.dev](https://www.amonit.dev) - Takes your monitoring alerts and wakes up whoever is on call, escalating to the next person if they don't answer. Free for up to 5 users with no time limit: unlimited alerts, push and email notifications, plus 20 phone calls total.
+*   [Cronlark](https://cronlark.com) - Heartbeat monitoring for cron jobs and scheduled tasks. Alerts you when a job is late, missing or reports a failure, then again on return to success. Free for personal projects, up to 20 monitors.
 
 ### Email
 

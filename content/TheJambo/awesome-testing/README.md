@@ -6,6 +6,12 @@ A curated list of testing resources
 
 [ Daily / [Weekly](/content/TheJambo/awesome-testing/week/README.md) / [Overview](/content/TheJambo/awesome-testing/readme/README.md) ]
 
+## [Jan 01, 2027](/content/2027/01/01/README.md)
+
+### Software / Test Execution Infrastructure
+
+*   [Antifailure (⭐49)](https://github.com/antifailure/antifailure) - Runs each pull request on a temporary copy of the app with a masked copy of its Postgres data, and reports slow migrations, broken user flows and slower queries.
+
 ## [Dec 31, 2026](/content/2026/12/31/README.md)
 
 ### Software / AI & LLM Testing
@@ -175,7 +181,7 @@ A curated list of testing resources
 
 ### Software / Security Testing
 
-*   [BotRange (⭐3)](https://github.com/WebDecoy/botrange) - Open-source CLI that requests your pages as five automated visitors, from curl to automated Chrome, and reports which ones your bot defenses allowed or blocked, with an exit code for CI.
+*   [BotRange (⭐11)](https://github.com/WebDecoy/botrange) - Open-source CLI that requests your pages as five automated visitors, from curl to automated Chrome, and reports which ones your bot defenses allowed or blocked, with an exit code for CI.
 
 ### Software / Accessibility & Usability Testing
 

@@ -6,6 +6,16 @@
 
 [ Daily / [Weekly](/content/jaywcjlove/awesome-mac/week/README.md) / [Overview](/content/jaywcjlove/awesome-mac/readme/README.md) ]
 
+## [Jan 01, 2027](/content/2027/01/01/README.md)
+
+### Developer Tools / Developer Utilities
+
+*   [Clew (⭐4)](https://github.com/RutaTang/Clew) - Open-source Integrated Understanding Environment (IUE) for reading, exploring, and understanding AI-generated and human-written code. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/RutaTang/Clew) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+
+### Utilities / Productivity
+
+*   [Tymbloc](https://shahriarpshuvo.github.io/tymbloc/) - Menu bar time block planner with a Kanban board, a work timer, an AI assistant, and an MCP server for Claude and other AI tools. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/shahriarpshuvo/tymbloc) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+
 ## [Dec 31, 2026](/content/2026/12/31/README.md)
 
 ### Reading and Writing Tools / Office
@@ -428,13 +438,13 @@
 ### AI Tools / Other Tools
 
 *   [EdgeDock (⭐1)](https://github.com/z5396120-maker/edgedock) - Mac app that docks a rail at the screen edge showing every Claude Code, Codex and Antigravity session's progress, lets you approve their permission requests from it, and shows each vendor's quota. [![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")](https://github.com/z5396120-maker/edgedock)
-*   [SnipToss (⭐1)](https://github.com/Moy339339/SnipToss) - Open-source app for pinning notes on images, videos or anything on screen and handing them to AI as one picture or as files Claude Code and Codex can read. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Moy339339/SnipToss) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [SnipToss (⭐2)](https://github.com/Moy339339/SnipToss) - Open-source app for pinning notes on images, videos or anything on screen and handing them to AI as one picture or as files Claude Code and Codex can read. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Moy339339/SnipToss) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [OpenBot](https://open.bot) - Desktop workspace for AI coworkers that each get their own computer and browser, with your choice of models, MCP tools and agents. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/CopilotKit/OpenBot) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 *   [Pi Bot](https://pibot.space) - Open-source, local-first AI agent team that runs Claude Code, Codex, Cursor, Ollama and your own keys inside an OS sandbox, with check-first 0-token routines, MCP support and mobile approval. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/w01fb0ss/PiBot) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ### Communication / Collaboration and Team Tools
 
-*   [Supermessage (⭐7)](https://github.com/tairabun/supermessage) - Keyboard-first client for Apple Messages with fast local search and an optional bring-your-own-model AI assistant. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/tairabun/supermessage) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
+*   [Supermessage (⭐11)](https://github.com/tairabun/supermessage) - Keyboard-first client for Apple Messages with fast local search and an optional bring-your-own-model AI assistant. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/tairabun/supermessage) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware")
 
 ### Education / Audio Record and Process
 
@@ -450,7 +460,7 @@
 
 ### Utilities / Finder Tools
 
-*   [Lighter (⭐29)](https://github.com/416rehman/Lighter) - Open-source native Rust desktop app, Finder Services action, CLI, and local web UI to compress and convert 136 file formats offline. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/416rehman/Lighter) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+*   [Lighter (⭐37)](https://github.com/416rehman/Lighter) - Open-source native Rust desktop app, Finder Services action, CLI, and local web UI to compress and convert 136 file formats offline. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/416rehman/Lighter) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
 ### Utilities / System Related Tools
 
@@ -472,7 +482,7 @@
 
 ### Design and Product / Other Tools
 
-*   [Refbin (⭐10)](https://github.com/unreadcode/refbin) - Open-source reference library that organizes images, videos, fonts and design assets in place, with OCR and color search. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/unreadcode/refbin) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+*   [Refbin (⭐9)](https://github.com/unreadcode/refbin) - Open-source reference library that organizes images, videos, fonts and design assets in place, with OCR and color search. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/unreadcode/refbin) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
 ### AI Tools / Other Tools
 
@@ -489,13 +499,13 @@
 
 ### Proxy and VPN Tools / Audio Record and Process
 
-*   [Sail (⭐50)](https://github.com/unreadcode/sail) - Native sing-box proxy client with system proxy and TUN modes, subscriptions, rule-based routing, and live traffic monitoring. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/unreadcode/sail) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+*   [Sail (⭐53)](https://github.com/unreadcode/sail) - Native sing-box proxy client with system proxy and TUN modes, subscriptions, rule-based routing, and live traffic monitoring. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/unreadcode/sail) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
 ### Utilities / Menu Bar Tools
 
 *   [OSX Stats Nano](https://hefeicoder.github.io/osx_stats_nano/) - Ultra-lightweight system monitor that shows CPU, memory and GPU usage alongside network speeds in one menu bar item. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/hefeicoder/osx_stats_nano) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 *   [Peel Good Inc.](https://fermium.ltd.uk/apps/peel-good-inc/) - Menu bar app that prints any PDF, screenshot or SVG as a thermal printer label, with native Zebra ZPL support. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Fermium/peel-good-inc) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
-*   [PanelBar (⭐1)](https://github.com/Retromadee/PanelBar) - Menu bar control panel for macOS 13 to 15 with controls you can move, resize, add and remove, plus your own Shortcuts and apps. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Retromadee/PanelBar) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+*   [PanelBar (⭐2)](https://github.com/Retromadee/PanelBar) - Menu bar control panel for macOS 13 to 15 with controls you can move, resize, add and remove, plus your own Shortcuts and apps. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/Retromadee/PanelBar) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
 ### Utilities / Cleanup and Uninstall
 
@@ -507,7 +517,7 @@
 
 ### Utilities / Quality of Life Improvements
 
-*   [DockTwin (⭐9)](https://github.com/docktwin356/DockTwin) - Open-source live mirror of the Dock on a second display, with the same apps, magnification, light and dark mode, and touch-monitor support. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/docktwin356/DockTwin) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
+*   [DockTwin (⭐10)](https://github.com/docktwin356/DockTwin) - Open-source live mirror of the Dock on a second display, with the same apps, magnification, light and dark mode, and touch-monitor support. [![](https://jaywcjlove.github.io/sb/ico/min-oss.svg "Open Source Software")](https://github.com/docktwin356/DockTwin) ![](https://jaywcjlove.github.io/sb/ico/min-free.svg "Freeware") ![](https://jaywcjlove.github.io/sb/ico/min-native-app.svg "Native App")
 
 ### Utilities / System Related Tools
 

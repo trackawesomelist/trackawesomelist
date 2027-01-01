@@ -13,6 +13,14 @@
   <br>
   <br>
 
+  <a href="https://metrix.bar/?ref=awesome-mac">
+    <img alt="Metrix.Bar" width="400" src="https://metrix.bar/media/awesome-mac/en.png">
+  </a >
+  <br/>
+  <a href="https://metrix.bar/?ref=awesome-mac"><b>Metrix.Bar</b> — Ask Codex or Claude Code, “Put my repo’s star count in the menu bar.”</a ><br/>
+  <a href="https://metrix.bar/?ref=awesome-mac">Run 3 tools at once for free. Save <b>20%</b> with code</a > <code>AWESOME-MAC</code>.
+  <br/><br/>
+
   <a href="https://geetree.app">
       <img  alt="Geetree" width="400" src="https://jaywcjlove.github.io/sponsor/geetree.app.jpg">
   </a>
@@ -506,6 +514,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 *   [Cacher](https://www.cacher.io/) - Cloud-based code snippet manager with Gist sync and multi-platform support.
 *   [CC-Switch (⭐165k)](https://github.com/farion1231/cc-switch) - A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode, and AI coding agents. [![][OSS]](https://github.com/farion1231/cc-switch) ![][FREE]
 *   [CleanerXcode (⭐94)](https://github.com/didisouzacosta/CleanerXcode) - Open-source tool that frees the disk space Xcode leaves behind, such as DerivedData, caches, archives, and old simulators and runtimes. [![][OSS]](https://github.com/didisouzacosta/CleanerXcode) ![][FREE]
+*   [Clew (⭐4)](https://github.com/RutaTang/Clew) - Open-source Integrated Understanding Environment (IUE) for reading, exploring, and understanding AI-generated and human-written code. [![][OSS]](https://github.com/RutaTang/Clew) ![][FREE]
 *   [CodeKit](https://codekitapp.com/) - Web development tool for compiling and auto-refreshing.
 *   [CodeMenu](https://extiri.com/codemenu.html) - Advanced snippets manager with IDE integration, natural language search, and more.
 *   [Conduktor](https://www.conduktor.io) - Kafka desktop client.  ![][FREE]
@@ -1016,7 +1025,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 *   [Preset Brewery](https://www.presetbrewery.com) - Tool to convert Lightroom presets to Adobe Camera Raw.
 *   [QuickFaceBlur (⭐25)](https://github.com/plan-teddy/QuickFaceBlur) - Open-source offline face and license plate blurring app with selective unblur, batch export, and automatic EXIF/GPS removal. [![][OSS] ![][FREE]](https://github.com/plan-teddy/QuickFaceBlur)
 *   [qView](https://interversehq.com/qview/) - qView is an image viewer designed with minimalism and usability in mind. [![][OSS] ![][FREE]](https://github.com/jurplel/qView)
-*   [Refbin (⭐10)](https://github.com/unreadcode/refbin) - Open-source reference library that organizes images, videos, fonts and design assets in place, with OCR and color search. [![][OSS]](https://github.com/unreadcode/refbin) ![][FREE] ![][NAT]
+*   [Refbin (⭐9)](https://github.com/unreadcode/refbin) - Open-source reference library that organizes images, videos, fonts and design assets in place, with OCR and color search. [![][OSS]](https://github.com/unreadcode/refbin) ![][FREE] ![][NAT]
 *   [Resize Master](https://www.boltnev.com/resizemaster/) - Batch resize and watermark your images fast and easy.  [![][APP]](https://apps.apple.com/app/resize-master/id1025306797?platform=mac)
 *   [Riffle (⭐6)](https://github.com/khlq29/riffle) - Open-source full-screen photo viewer: open one photo, then swipe, scroll or use the arrow keys to go through the whole folder. [![][OSS]](https://github.com/khlq29/riffle) ![][FREE] ![][NAT]
 *   [RightFont](https://rightfontapp.com/) - Preview, sync, install and manage fonts on Mac, Dropbox or Google Drive.
@@ -1109,7 +1118,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 *   [Runtime (⭐205)](https://github.com/runtime-org/runtime) - AI taskmate and take control of the web & your office tools
 *   [Sesame (⭐8)](https://github.com/qiwei66/sesame) - Open-source app that indexes the dashboards, reports, sites, PRs, and files Claude Code and Codex delivered, and reopens them when you type or say a few words. [![][OSS]](https://github.com/qiwei66/sesame) ![][FREE] ![][NAT]
 *   [Seshka](https://seshka.dev) - Open-source menu bar app that finds the dev servers, watchers, and browsers closed Claude Code sessions left running, and kills them. [![][OSS]](https://github.com/jigjoy-ai/seshka) ![][FREE] ![][NAT]
-*   [SnipToss (⭐1)](https://github.com/Moy339339/SnipToss) - Open-source app for pinning notes on images, videos or anything on screen and handing them to AI as one picture or as files Claude Code and Codex can read. [![][OSS]](https://github.com/Moy339339/SnipToss) ![][FREE]
+*   [SnipToss (⭐2)](https://github.com/Moy339339/SnipToss) - Open-source app for pinning notes on images, videos or anything on screen and handing them to AI as one picture or as files Claude Code and Codex can read. [![][OSS]](https://github.com/Moy339339/SnipToss) ![][FREE]
 *   [SpaceO](https://www.parthjadhav.com/products/spaceo) - Open-source tool that lets AI agents use Mac apps on separate virtual displays while you keep working. [![][OSS]](https://github.com/ParthJadhav/SpaceO) ![][FREE] ![][NAT]
 *   [SpecWithCode](https://specwithcode.com) - Open-source (MIT) desktop app that runs Claude Code, Codex and GitHub Copilot threads side by side, with a project coordinator and one git worktree per task. [![][OSS]](https://github.com/anton-abyzov/specwithcode) ![][FREE]
 *   [SpotAsk (⭐26)](https://github.com/shiquda/SpotAsk) - Native macOS menu bar AI assistant for quick questions: ask first, then use your own AI service for an in-app answer or send the question to another AI, app, or terminal command. [![][OSS] ![][FREE]](https://github.com/shiquda/SpotAsk)
@@ -1213,7 +1222,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 *   [Rambox](https://rambox.pro/) - Messaging and emailing app that combines common web applications into one. [![][OSS]](https://github.com/saenzramiro/rambox) ![][FREE]
 *   [Signal Desktop](https://signal.org/download/) - Fast, simple, secure. Privacy that fits in your pocket. [![][OSS]](https://github.com/signalapp/Signal-Desktop)
 *   [Slack](https://slack.com/downloads/mac) - Awesome tool for team collaboration and communication. ![][FREE]
-*   [Supermessage (⭐7)](https://github.com/tairabun/supermessage) - Keyboard-first client for Apple Messages with fast local search and an optional bring-your-own-model AI assistant. [![][OSS]](https://github.com/tairabun/supermessage) ![][FREE]
+*   [Supermessage (⭐11)](https://github.com/tairabun/supermessage) - Keyboard-first client for Apple Messages with fast local search and an optional bring-your-own-model AI assistant. [![][OSS]](https://github.com/tairabun/supermessage) ![][FREE]
 *   [Teams](https://teams.live.com/) - Free online meetings and video calls
 *   [Teambition](https://www.teambition.com) - Team collaboration tool for tasks, schedules, files, and discussions. ![][FREE]
 *   [Telegram](https://desktop.telegram.org) - Messaging app with a focus on speed and security. [![][APP]](https://apps.apple.com/us/app/telegram/id747648890?platform=mac)
@@ -1671,7 +1680,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 *   [Pax Connect](https://paxproxy.org/) - Native Pure AppKit sing-box proxy client with per-executable TUN routing, fail-closed pinned routes, local AI CLI usage analysis, and 59 local MCP tools. [![][OSS]](https://github.com/Moore-developers/pax-connect-app) ![][FREE] ![][NAT]
 *   [Rayfish](https://rayfish.xyz/) - Open-source peer-to-peer mesh VPN over iroh that connects devices without an account or control server. [![][OSS]](https://github.com/rayfish/rayfish) ![][FREE] ![][NAT]
 *   [RerouteMe](https://nadenco.gumroad.com/l/rerouteme) - An easy one-click macOS Proxy Configuration app. ![][FREE]
-*   [Sail (⭐50)](https://github.com/unreadcode/sail) - Native sing-box proxy client with system proxy and TUN modes, subscriptions, rule-based routing, and live traffic monitoring. [![][OSS]](https://github.com/unreadcode/sail) ![][FREE] ![][NAT]
+*   [Sail (⭐53)](https://github.com/unreadcode/sail) - Native sing-box proxy client with system proxy and TUN modes, subscriptions, rule-based routing, and live traffic monitoring. [![][OSS]](https://github.com/unreadcode/sail) ![][FREE] ![][NAT]
 *   [ShadowsocksX-NG (⭐1)](https://github.com/qiuyuzhou/ShadowsocksX-NG) - Next generation of ShadowsocksX. [![][OSS] ![][FREE]](https://github.com/qiuyuzhou/ShadowsocksX-NG)
 *   [ShadowsocksX](https://shadowsocks.org/) - Secure socks5 proxy, designed to protect your internet traffic. [![][OSS] ![][FREE]](https://github.com/shadowsocks/shadowsocks)
 *   [Shimo](https://www.shimovpn.com/) - VPN Client for Mac.
@@ -1996,7 +2005,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 
 *   [Pandan](https://sindresorhus.com/pandan) - Time awareness in your menu bar. ![][FREE] [![][APP]](https://apps.apple.com/app/id1569600264?platform=mac)
 
-*   [PanelBar (⭐1)](https://github.com/Retromadee/PanelBar) - Menu bar control panel for macOS 13 to 15 with controls you can move, resize, add and remove, plus your own Shortcuts and apps. [![][OSS]](https://github.com/Retromadee/PanelBar) ![][FREE] ![][NAT]
+*   [PanelBar (⭐2)](https://github.com/Retromadee/PanelBar) - Menu bar control panel for macOS 13 to 15 with controls you can move, resize, add and remove, plus your own Shortcuts and apps. [![][OSS]](https://github.com/Retromadee/PanelBar) ![][FREE] ![][NAT]
 
 *   [Peninsula (⭐457)](https://github.com/Celve/Peninsula) - Dynamic Peninsula for macOS, focusing on window switching, notifications, and file storage. [![][OSS]](https://github.com/Celve/Peninsula) ![][FREE]
 
@@ -2365,6 +2374,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 *   [Trace (⭐197)](https://github.com/lxyeternal/Trace) - Automatic time tracker that records apps, windows, files, and web pages, with all data kept on your Mac. [![][OSS]](https://github.com/lxyeternal/Trace) ![][FREE]
 *   [Trello](https://trello.com) - A collaboration tool that organizes your projects into Kanban boards.![][FREE][![][APP]](https://apps.apple.com/app/trello/id1278508951?ls=1\&platform=mac)
 *   [TripleClick (⭐9)](https://github.com/wilu222/tripleclick) - Open-source menu bar tool that turns a three-finger trackpad click into a middle click, with optional middle-drag. [![][OSS]](https://github.com/wilu222/tripleclick) ![][FREE]
+*   [Tymbloc](https://shahriarpshuvo.github.io/tymbloc/) - Menu bar time block planner with a Kanban board, a work timer, an AI assistant, and an MCP server for Claude and other AI tools. [![][OSS]](https://github.com/shahriarpshuvo/tymbloc) ![][FREE]
 *   [Ukelele](https://software.sil.org/ukelele/) - Unicode Keyboard Layout Editor.
 *   [UMST](https://nicoleyangcoding.github.io/UMST-UltimateMacSchedulingTool/) - Desktop calendar widget that brings together Google, iCloud, Outlook, Apple Reminders, Canvas and other LMS deadlines, Todoist, Asana and Trello, with menu bar quick add. [![][OSS]](https://github.com/nicoleyangcoding/UMST-UltimateMacSchedulingTool) ![][FREE] ![][NAT]
 *   [uvim](https://www.uvim.app/) - Open-source menu bar app that brings Vim motions and editing commands to the text fields of macOS apps. [![][OSS]](https://github.com/celve/uvim) ![][FREE] ![][NAT]
@@ -2474,7 +2484,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 *   [Findly](https://findly.rocavence.com) - Finder-style file drawer that slides in from any screen edge with a hotkey and slides away when you switch apps. [![][OSS]](https://github.com/rocavence/Findly-app) ![][FREE]
 *   [SaneClick](https://saneclick.com) - Finder extension that adds right-click actions for file tasks, conversion, and developer tools. [![][OSS]](https://github.com/sane-apps/SaneClick) ![][FREE]
 *   [FlowVision (⭐1.5k)](https://github.com/netdcy/FlowVision) - RWaterfall-style Image Viewer for macOS. [![][OSS] ![][FREE]](https://github.com/netdcy/FlowVision)
-*   [Lighter (⭐29)](https://github.com/416rehman/Lighter) - Open-source native Rust desktop app, Finder Services action, CLI, and local web UI to compress and convert 136 file formats offline. [![][OSS]](https://github.com/416rehman/Lighter) ![][FREE] ![][NAT]
+*   [Lighter (⭐37)](https://github.com/416rehman/Lighter) - Open-source native Rust desktop app, Finder Services action, CLI, and local web UI to compress and convert 136 file formats offline. [![][OSS]](https://github.com/416rehman/Lighter) ![][FREE] ![][NAT]
 *   [Lokii](https://lokii.huangy.top) - Ultra-fast, lightweight native macOS instant file search tool like Everything for Mac. [![][OSS]](https://github.com/huangy7/lokii) ![][FREE] ![][NAT]
 *   [MergeFolders (⭐2)](https://github.com/Davin-X/mergefolders) - Open-source Finder extension and CLI that merges folders and keeps same-named files instead of overwriting them. [![][OSS]](https://github.com/Davin-X/mergefolders) ![][FREE]
 *   [fman](https://fman.io) - The first dual-pane file manager to integrate features from Sublime Text.
@@ -2498,7 +2508,7 @@ If you have any suggestions, ideas, or discover excellent software, feel free to
 *   [DisplayBuddy](https://displaybuddy.app) - Control external display brightness, contrast, and input source.
 *   [Dimly](https://feuerbacher.me/projects/dimly) - Control brightness across mixed monitor setups from one menu bar app. [![][OSS]](https://github.com/punshnut/macos-dimly) ![][FREE] ![][NAT]
 *   [Dimmerly](https://dimmerly.olujic.in.rs/) - Open-source menu bar app for per-display brightness, warmth, and contrast, with presets, schedules, and DDC/CI monitor control. [![][OSS]](https://github.com/olujicz/Dimmerly) ![][FREE] ![][NAT]
-*   [DockTwin (⭐9)](https://github.com/docktwin356/DockTwin) - Open-source live mirror of the Dock on a second display, with the same apps, magnification, light and dark mode, and touch-monitor support. [![][OSS]](https://github.com/docktwin356/DockTwin) ![][FREE] ![][NAT]
+*   [DockTwin (⭐10)](https://github.com/docktwin356/DockTwin) - Open-source live mirror of the Dock on a second display, with the same apps, magnification, light and dark mode, and touch-monitor support. [![][OSS]](https://github.com/docktwin356/DockTwin) ![][FREE] ![][NAT]
 *   [f.lux](https://justgetflux.com/) - Makes the color of your computer's display adapt to the time of day. ![][FREE]
 *   [Grayscale Mode (⭐111)](https://github.com/rkbhochalya/grayscale-mode) - Toggle a grayscale screen filter from the menu bar or a shortcut. [![][OSS]](https://github.com/rkbhochalya/grayscale-mode) ![][FREE]
 *   [Hyperduck](https://sindresorhus.com/hyperduck) - Receive links from your iOS & visionOS devices. ![][FREE] [![][APP]](https://apps.apple.com/app/id1666327168?platform=mac)

@@ -126,7 +126,7 @@ You can find a (way cooler) web version of this list [here](https://gbdev.github
 
 *   [DMG Schematics](http://gbdev.gg8.se/wiki/articles/DMG_Schematics) - Hardware schematics.
 *   [The Game Boy Project](http://marc.rawer.de/Gameboy/Docs/GBProject.pdf) - Provides a study on the hardware and detailed constructional information for the implementation of three 8-bit bidirectional parallel ports.
-*   [Related custom hardware (⭐379)](https://github.com/Gekkio/gb-hardware) - by Gekkio.
+*   [Related custom hardware (⭐382)](https://github.com/Gekkio/gb-hardware) - by Gekkio.
 *   [ESP8266 GB Dev Board (⭐29)](https://github.com/applefreak/esp8266-gameboy-dev-board) - Dev board for Game Boy accessories development, powered by ESP8266.
 *   [fruttenboel](https://web.archive.org/web/20220628023315/https://verhoeven272.nl/fruttenboel/Gameboy/index.html) - Page with loads of information on the hardware, custom boards to interface with the console and other related projects.
 *   [Game Boy hardware database](https://gbhwdb.gekkio.fi/) - Data and photos of various types of Game Boy consoles.
@@ -135,7 +135,7 @@ You can find a (way cooler) web version of this list [here](https://gbdev.github
 ### Peripherals
 
 *   [Dan Docs](https://shonumi.github.io/dandocs.html) - Obscure Game Boy hardware documentation.
-*   [Edge of Emulation](https://shonumi.github.io/articles.html), a series of articles about emulating and investigating Game Boy accessories. Also available as [technical documents (⭐602)](https://github.com/shonumi/gbe-plus/tree/master/src/docs/technical) in the GBE- emulator documentation.
+*   [Edge of Emulation](https://shonumi.github.io/articles.html), a series of articles about emulating and investigating Game Boy accessories. Also available as [technical documents (⭐607)](https://github.com/shonumi/gbe-plus/tree/master/src/docs/technical) in the GBE- emulator documentation.
     *   [Mobile Adapter GB](https://shonumi.github.io/articles/art14.html) - Internet connectivity and DLC on the Game Boy Color.
     *   [The Game Boy Printer](https://shonumi.github.io/articles/art2.html)
     *   [Pocket Sonar](https://shonumi.github.io/articles/art13.html) - A blue cart with built-in sonar hardware.
@@ -176,8 +176,8 @@ You can find a (way cooler) web version of this list [here](https://gbdev.github
 *   [Emulating a GameBoy Cartridge](https://dhole.github.io/post/gameboy_cartridge_emu_1/) - Emulating the functionality of a Game Boy cartridge with the development board STM32F4.
 *   [Wolf](http://www.happydaze.se/wolf/) - Game Boy cartridge with co-processor.
 *   [Homebrew-Gameboy-Cartridge (⭐139)](https://github.com/dwaq/Homebrew-Gameboy-Cartridge) - Eagle library, schematic, and board files for a cartridge PCB using an Atmel AT49F040 as ROM.
-*   [Homebrew Gameboy Color Cartridge (⭐75)](https://github.com/Xyl2k/Gameboy-Color-Cartridge) - Board layout for an EEPROM powered cartridge.
-*   [Nekocart (⭐139)](https://github.com/zephray/NekoCart-GB) - Open-source flash cartridge using an Xilinx CPLD as MBC5 ([Post](https://hackaday.io/project/41160-nekocart-cpld-gameboy-cartridge)).
+*   [Homebrew Gameboy Color Cartridge (⭐76)](https://github.com/Xyl2k/Gameboy-Color-Cartridge) - Board layout for an EEPROM powered cartridge.
+*   [Nekocart (⭐141)](https://github.com/zephray/NekoCart-GB) - Open-source flash cartridge using an Xilinx CPLD as MBC5 ([Post](https://hackaday.io/project/41160-nekocart-cpld-gameboy-cartridge)).
 *   [Reiner Ziegler's Game Boy page](http://reinerziegler.de.mirrors.gg8.se/) - Commercial and homemade programmable cartridges and programming systems. Tutorials, wiring and schematics provided.
 *   [Gameboy-MBC5-MBC1-Hybrid (⭐54)](https://github.com/insidegadgets/Gameboy-MBC5-MBC1-Hybrid) - CPLD implementation of a MBC5/MBC1 Hybrid cartridge.
 
@@ -193,9 +193,9 @@ You can find a (way cooler) web version of this list [here](https://gbdev.github
 ## Emulator Development
 
 *   [Reverse Engineering fine details of Game Boy hardware](https://www.youtube.com/watch?v=GBYwjch6oEE) - 43 minutes talk by Gekkio given at Disobey 2018 ([errata](https://gekkio.fi/blog/2018-02-05-errata-for-reverse-engineering-fine-details-of-game-boy-hardware.html)).
-*   [Emulation of Nintendo Game Boy (⭐5.2k)](https://github.com/Baekalfen/PyBoy/blob/master/extras/PyBoy.pdf) - Overview of the Game Boy hardware with the perspective of building an emulator.
+*   [Emulation of Nintendo Game Boy (⭐5.3k)](https://github.com/Baekalfen/PyBoy/blob/master/extras/PyBoy.pdf) - Overview of the Game Boy hardware with the perspective of building an emulator.
 *   [DMG-01](https://rylev.github.io/DMG-01/public/book/) - An educational Gameboy Emulator in Rust and a companion book explaining its development. *[Oh Boy! Creating a Game Boy Emulator in Rust](https://media.ccc.de/v/rustfest-rome-3-gameboy-emulator)* is a talk given at Rust Fest 18 about this.
-*   [Building a Game Boy emulator in JavaScript](http://imrannazar.com/gameboy-Emulation-in-JavaScript) - Step by step tutorial.
+*   [Building a Game Boy emulator in JavaScript](https://imrannazar.com/GameBoy-Emulation-in-JavaScript) - Step by step tutorial.
 *   [Writing a Game Boy emulator, Cinoop](https://cturt.github.io/cinoop.html)
 *   [0dmg](https://jeremybanks.github.io/0dmg/2018/05/23/getting-started.html) - Learning Rust by building a partial Game Boy emulator.
 *   [RealBoy Emulator](https://realboyemulator.wordpress.com/posts/) - A series of posts about the design and implementation of the RealBoy Emulator.
@@ -219,7 +219,7 @@ You can find a (way cooler) web version of this list [here](https://gbdev.github
 *   [GB Accuracy Tests](http://tasvideos.org/EmulatorResources/GBAccuracyTests.html)
 *   [144p Test Suite (⭐299)](https://github.com/pinobatch/240p-test-mini/tree/master/gameboy) - Port of Artemio Urbina's 240p Test Suite to the Game Boy.
 *   [MBC3 RTC test ROM (⭐41)](https://github.com/aaaaaa123456789/rtc3test)
-*   [dmg-acid2 (⭐246)](https://github.com/mattcurrie/dmg-acid2) and [cgb-acid2 (⭐89)](https://github.com/mattcurrie/cgb-acid2) - Basic PPU rendering tests.
+*   [dmg-acid2 (⭐246)](https://github.com/mattcurrie/dmg-acid2) and [cgb-acid2 (⭐90)](https://github.com/mattcurrie/cgb-acid2) - Basic PPU rendering tests.
 
 ## Software Development
 
@@ -228,13 +228,13 @@ The [Choosing tools for Game Boy development](https://gbdev.io/guides/tools.html
 ### Assemblers
 
 *   [RGBDS (⭐1.7k)](https://github.com/gbdev/rgbds) - Assembler and linker package. [Documentation](https://rgbds.gbdev.io).
-*   [ASMotor (⭐91)](https://github.com/csoren/asmotor) - Assembler engine and development system targeting Game Boy, among other CPUs. Written by the original RGBDS author. [Documentation (⭐91)](https://github.com/asmotor/asmotor/tree/develop#further-reading).
-*   [wla-dx (⭐615)](https://github.com/vhelin/wla-dx) - Yet Another GB-Z80/Z80/... Multi Platform Cross Assembler Package. [Documentation](http://www.villehelin.com/wla.txt).
+*   [ASMotor (⭐92)](https://github.com/csoren/asmotor) - Assembler engine and development system targeting Game Boy, among other CPUs. Written by the original RGBDS author. [Documentation (⭐92)](https://github.com/asmotor/asmotor/tree/develop#further-reading).
+*   [wla-dx (⭐617)](https://github.com/vhelin/wla-dx) - Yet Another GB-Z80/Z80/... Multi Platform Cross Assembler Package. [Documentation](http://www.villehelin.com/wla.txt).
 *   [vasm](https://sun.hasenbraten.de/vasm/) - A portable and retargetable assembler, with source code [available by email](https://sun.hasenbraten.de/vasm/index.php?view=srcrel).
 
 ### Compilers
 
-*   [GBDK (⭐2.3k)](https://github.com/gbdk-2020/gbdk-2020/) - Maintained and modernized GBDK (Game Boy Development Kit) powered by an updated version of the SDCC toolchain. Provides a C compiler, assembler, linker and a set of libraries.
+*   [GBDK (⭐2.4k)](https://github.com/gbdk-2020/gbdk-2020/) - Maintained and modernized GBDK (Game Boy Development Kit) powered by an updated version of the SDCC toolchain. Provides a C compiler, assembler, linker and a set of libraries.
     *   [API docs: Getting Started](https://gbdk-2020.github.io/gbdk-2020/docs/api/docs_getting_started.html)
     *   [Examples (⭐205)](https://github.com/mrombout/gbdk_playground)
     *   [Documentation, links and tools](https://gbdk-2020.github.io/gbdk-2020/docs/api/docs_links_and_tools.html)
@@ -248,11 +248,11 @@ The [Choosing tools for Game Boy development](https://gbdev.io/guides/tools.html
 *   [Wiz (⭐442)](https://github.com/wiz-lang/wiz) - A high-level assembly language for writing homebrew on retro console platforms (Game Boy, NES, Atari 2600, and more).
 *   [gbforth (⭐152)](https://github.com/ams-hackers/gbforth) - A Forth-based Game Boy development kit.
 *   [gbasm-rs](https://gitlab.com/BonsaiDen/gbasm-rs) - An opinionated Rust based compiler for Game Boy z80 assembly code.
-*   [gbasm (⭐131)](https://github.com/BonsaiDen/gbasm) - A JavaScript based compiler for Game Boy z80 assembly code.
+*   [gbasm (⭐132)](https://github.com/BonsaiDen/gbasm) - A JavaScript based compiler for Game Boy z80 assembly code.
 *   [tniASM](http://www.tni.nl/products/tniasm.html) - Macro Assembler.
 *   [Assembler (⭐120)](https://github.com/ulrikdamm/Assembler) - written in Swift.
 *   [gbdk-go (⭐24)](https://github.com/pokemium/gbdk-go) - A compiler translates Go programs to C code. The output C code is built into GB ROM by GBDK.
-*   [Rust-GB (⭐360)](https://github.com/zlfn/rust-gb) - A toolchain and SDK that enable the development of GB ROMs using Rust.
+*   [Rust-GB (⭐363)](https://github.com/zlfn/rust-gb) - A toolchain and SDK that enable the development of GB ROMs using Rust.
 
 ### Emulators
 
@@ -262,15 +262,15 @@ The [Choosing tools for Game Boy development](https://gbdev.io/guides/tools.html
 
 *   [Mooneye GB (⭐969)](https://github.com/Gekkio/mooneye-gb) - Research project and emulator in Rust.
 
-*   [mGBA (⭐7.7k)](https://github.com/mgba-emu/mgba) - Modern cross platform GBA emulator which also runs GB/GBC games.
+*   [mGBA (⭐7.8k)](https://github.com/mgba-emu/mgba) - Modern cross platform GBA emulator which also runs GB/GBC games.
 
-*   [Binjgb (⭐615)](https://github.com/binji/binjgb) - 5Kloc emulator that passes most of the tests. *Rewind* feature. Runs in the browser using WebAssembly.
+*   [Binjgb (⭐617)](https://github.com/binji/binjgb) - 5Kloc emulator that passes most of the tests. *Rewind* feature. Runs in the browser using WebAssembly.
 
 *   [Gambatte (⭐9)](https://github.com/gb-archive/gambatte) - Cross-platform and accurate emulator.
 
 *   [MetroBoy (⭐1.2k)](https://github.com/aappleby/MetroBoy) - A playable, circuit-level simulation of an entire Game Boy.
 
-*   [gbe-plus (⭐602)](https://github.com/shonumi/gbe-plus) - A recently rewritten emulator that has a large effort in preserving the functions of obscure accessories (such as IR link, Mobile Network GB, Barcode Boy, GB Printer, local and online GB Serial Link Cable, ... )
+*   [gbe-plus (⭐607)](https://github.com/shonumi/gbe-plus) - A recently rewritten emulator that has a large effort in preserving the functions of obscure accessories (such as IR link, Mobile Network GB, Barcode Boy, GB Printer, local and online GB Serial Link Cable, ... )
 
 *   [Emulicious](https://emulicious.net/) - Provides accurate emulation and includes powerful tools such as a profiler and source-level debugging for ASM and C via a [VS Code debug adapter](https://marketplace.visualstudio.com/items?itemName=emulicious.emulicious-debugger).
 
@@ -291,7 +291,7 @@ The [Choosing tools for Game Boy development](https://gbdev.io/guides/tools.html
 
 *   [GBExtended](https://www.tensi.eu/thomas/programming/utilities/gbx_library/gbx_library.html) - C library extending gbdk.
 *   [gbdk-lib-extension (⭐13)](https://github.com/ProGM/gbdk-lib-extension) - A small set of sources and tools for the Game Boy Development Kit by Michael Hope.
-*   [mgbdis (⭐332)](https://github.com/mattcurrie/mgbdis) - Game Boy ROM disassembler with RGBDS compatible output.
+*   [mgbdis (⭐335)](https://github.com/mattcurrie/mgbdis) - Game Boy ROM disassembler with RGBDS compatible output.
 *   [ROM Header Utility](http://catskull.net/GB-Logo-Generator/) - An online tool to inspect and modify a ROM's header data, including the logo.
 *   [romusage (⭐58)](https://github.com/bbbbbr/romusage) - Command line tool for estimating usage (free space) of Game Boy ROMs from a .map, .noi or ihx file. Works with GBDK-2020 and RGBDS.
 *   [GB ROM layout explorer](https://codeberg.org/ISSOtm/gb-rom-layout-explorer) - A Rust program that lets you explore your RGBDS ROM's layout interactively.
@@ -317,15 +317,16 @@ The [Choosing tools for Game Boy development](https://gbdev.io/guides/tools.html
 *   [libstdgb (⭐12)](https://github.com/delwink/libstdgb) - A C library of useful Game Boy operations (SDCC).
 *   [Tilemap GB (⭐72)](https://github.com/bbbbbr/gimp-tilemap-gb) - GIMP image editor plug-in for importing & exporting GBMB and GBTD tilemaps and tilesets (as bitmap images or .GBM/.GBR files).
 *   [Tilemap Helper (⭐30)](https://github.com/bbbbbr/gimp-tilemap-helper) - GIMP image editor plug-in for optimizing tile maps and tile sets.
-*   [Tilemap Studio (⭐541)](https://github.com/Rangi42/tilemap-studio) - A tilemap editor for Game Boy, Color, Advance, and SNES projects. Written in C++ with FLTK.
-*   [Superfamiconv (⭐200)](https://github.com/Optiroc/SuperFamiconv) - Flexible and composable tile graphics converter supporting Super Nintendo, Game Boy, Game Boy Color, Game Boy Advance, Mega Drive and PC Engine formats.
+*   [Tilemap Studio (⭐546)](https://github.com/Rangi42/tilemap-studio) - A tilemap editor for Game Boy, Color, Advance, and SNES projects. Written in C++ with FLTK.
+*   [Superfamiconv (⭐202)](https://github.com/Optiroc/SuperFamiconv) - Flexible and composable tile graphics converter supporting Super Nintendo, Game Boy, Game Boy Color, Game Boy Advance, Mega Drive and PC Engine formats.
 *   [Tessarium](https://joelj.itch.io/tessarium) ‡ - Tile-first pixel art level editor with linked tile editing, shared tilesets, and live unique tile and colours-per-tile budget checks for Game Boy and Game Boy Color backgrounds.
+*   [Pixelorama (⭐12k)](https://github.com/Orama-Interactive/Pixelorama) - Free and open-source pixel art editor with indexed palettes and tilemap support, useful for Game Boy graphics.
 
 #### Hardware and ROM utilities
 
 *   [cart-dumper (⭐46)](https://github.com/Palmr/cart-dumper) - Game Boy Cartridge Dumper ROM.
 *   [gbcamextract (⭐53)](https://github.com/jkbenaim/gbcamextract) - Extracts photos from Game Boy Camera saves.
-*   [Game Boy LCD sniffing (⭐184)](https://github.com/svendahlstrand/game-boy-lcd-sniffing) - Sniff your Game Boy's LCD using a logic analyzer.
+*   [Game Boy LCD sniffing (⭐183)](https://github.com/svendahlstrand/game-boy-lcd-sniffing) - Sniff your Game Boy's LCD using a logic analyzer.
 *   [swapdump (⭐3)](https://github.com/sanqui/swapdump) - Diagnostic utility for Game Boy flashcarts.
 *   [Gameboy-LinkUp (⭐0)](https://github.com/JustinLloyd/Gameboy-LinkUp) - Game Boy LinkUp serial cable networking project.
 
@@ -337,9 +338,10 @@ The [Choosing tools for Game Boy development](https://gbdev.io/guides/tools.html
 *   [mmlgb (⭐43)](https://github.com/SimonLarsen/mmlgb) - A MML parser and GBDK sound driver for the Nintendo Game Boy.
 *   [XPMCK (⭐27)](https://github.com/bazzinotti/XPMCK) - An MML based music compiler with support for Game Boy & Game Boy Color.
 *   [GBSoundSystem (⭐20)](https://github.com/gbdev/GBSoundSystem) - A modernized audio driver for GameBoy Tracker (aka the Paragon 5 music player).
-*   [hUGETracker (⭐379)](https://github.com/SuperDisk/hUGETracker) - A music tracker based on OpenMPT, focused on ease of use, compact output, and embeddability in homebrew games.
+*   [hUGETracker (⭐383)](https://github.com/SuperDisk/hUGETracker) - A music tracker based on OpenMPT, focused on ease of use, compact output, and embeddability in homebrew games.
 *   [CBT-FX (⭐36)](https://github.com/datguywitha3ds/CBT-FX) - A GBDK-2020 sound effect driver compatible with FX-Hammer sound effects.
 *   [Furnace (⭐4k)](https://github.com/tildearrow/furnace) - Multi-System tracker with Game Boy support (VGM Output, Requires an external driver).
+*   [Blargg's Audio Libraries](http://www.slack.net/~ant/libs/audio.html) - Audio libraries written in C++, including some relevant to the Game Boy (Game\_Music\_Emu, Gb\_Snd\_Emu, and Blip\_Buffer).
 
 ## Programming
 
@@ -446,7 +448,7 @@ Complete and open source games.
 *   [exeman (⭐0)](https://github.com/gb-archive/exeman)
 *   [Aevilia](https://codeberg.org/ISSOtm/Aevilia-GB)
 *   [GBSlides (⭐31)](https://github.com/Kartones/gameboy) - A simple Game Boy Powerpoint-like slides viewer.
-*   [Pokered-gbc (⭐182)](https://github.com/dannye/pokered-gbc) - Pokémon Red remade with full GBC support.
+*   [Pokered-gbc (⭐184)](https://github.com/dannye/pokered-gbc) - Pokémon Red remade with full GBC support.
 *   [ToyToy (⭐10)](https://github.com/tslanina/Retro-GameBoyColor-ToyToy)
 *   [StefaN (⭐4)](https://github.com/tslanina/Retro-GameBoyColor-StefaN) - Fourway Breakout clone.
 *   [Galaxia (⭐4)](https://github.com/tslanina/Retro-GameBoyColor-Galaxia)
@@ -516,12 +518,13 @@ Complete and open source games.
 *   [matrix-rain-gb (⭐32)](https://github.com/wtjones/matrix-rain-gb) - A Matrix digital rain effect in assembler.
 *   [GBVideoPlayer (⭐105)](https://github.com/LIJI32/GBVideoPlayer) - A technical demo demonstrating how the Game Boy LCD controller can be hacked to make a Game Boy Color play a full motion video in color, together with music.
 *   [GBVideoPlayer2 (⭐134)](https://github.com/LIJI32/GBVideoPlayer2) - The second iteration of the above demo, which increases the resolution, adds *stereo* PCM audio, and introduces *video compression*.
+*   [pouët.net](https://www.pouet.net/prodlist.php?platform\[]=Gameboy\&platform\[]=Gameboy+Color\&page=1) - An archive of software demos for many systems, including the Game Boy and Game Boy Color.
 *   [Game Boy Demospotting](https://privat.bahnhof.se/wb800787/gb/) - An archive of Game Boy software demos made from 1996 to 2020.
 
 ## Reverse Engineering
 
 *   [Reverse engineering Kirby's Dreamland 2](http://ecc-comp.blogspot.it/2016/03/reverse-engineering-kirbys-dreamland-2.html)
-*   [pokemontools (⭐354)](https://github.com/pret/pokemon-reverse-engineering-tools) - a python module that provides various reverse engineering components for various Pokémon games.
+*   [pokemontools (⭐355)](https://github.com/pret/pokemon-reverse-engineering-tools) - a python module that provides various reverse engineering components for various Pokémon games.
 *   [Reverse Engineering a Gameboy ROM with radare2](https://www.megabeets.net/reverse-engineering-a-gameboy-rom-with-radare2) - A walkthrough to reverse engineer a Game Boy ROM challenge using radare2.
 *   [Disassembling Link's Awakening](http://kemenaran.winosx.com/posts/category-disassembling-links-awakening/) - A series of blog posts about disassembling Link's Awakening DX.
 *   [Reverse Engineering the GameBoy Tetris (⭐27)](https://github.com/h3nnn4n/Reverse-Engineering-the-GameBoy-Tetris)
@@ -532,14 +535,14 @@ Complete and open source games.
 
 *   [Pokémon Red/Blue (⭐5.1k)](https://github.com/pret/pokered)
 *   [Pokémon Crystal (⭐2.6k)](https://github.com/pret/pokecrystal)
-*   [Pokémon Yellow (⭐908)](https://github.com/pret/pokeyellow)
-*   [Pokémon Gold and Silver (⭐746)](https://github.com/pret/pokegold)
+*   [Pokémon Yellow (⭐913)](https://github.com/pret/pokeyellow)
+*   [Pokémon Gold and Silver (⭐749)](https://github.com/pret/pokegold)
 *   [Pokémon Pinball (⭐207)](https://github.com/pret/pokepinball)
-*   [Pokémon TCG (⭐335)](https://github.com/pret/poketcg)
-*   [pokegold-spaceworld (⭐405)](https://github.com/pret/pokegold-spaceworld) - Pokémon Gold and Silver 1997 Space World demo.
-*   [Link's Awakening DX (⭐922)](https://github.com/mojobojo/LADX-Disassembly)
-*   [Oracle of Ages (⭐226)](https://github.com/drenn1/ages-disasm)
-*   [Tetris (⭐32)](https://github.com/vinheim3/tetris-gb-disasm) - Complete Tetris disassembly.
+*   [Pokémon TCG (⭐338)](https://github.com/pret/poketcg)
+*   [pokegold-spaceworld (⭐408)](https://github.com/pret/pokegold-spaceworld) - Pokémon Gold and Silver 1997 Space World demo.
+*   [Link's Awakening DX (⭐924)](https://github.com/mojobojo/LADX-Disassembly)
+*   [Oracle of Ages (⭐227)](https://github.com/drenn1/ages-disasm)
+*   [Tetris (⭐33)](https://github.com/vinheim3/tetris-gb-disasm) - Complete Tetris disassembly.
 *   [FX Hammer (⭐9)](https://github.com/DevEd2/FXHammer-Disasm)
 *   [Harvest Moon 3 (⭐19)](https://github.com/sanqui/hm3)
 *   [Final Fantasy Adventure](https://daid.github.io/FFA-Disassembly/)
@@ -551,7 +554,7 @@ Complete and open source games.
 
 Game Boy Printer emulation (e.g. to retrieve images from the camera):
 
-*   [Arduino Gameboy Printer Emulator (⭐369)](https://github.com/mofosyne/arduino-gameboy-printer-emulator) - Emulate a gameboy printer via the gameboy link cable.
+*   [Arduino Gameboy Printer Emulator (⭐368)](https://github.com/mofosyne/arduino-gameboy-printer-emulator) - Emulate a gameboy printer via the gameboy link cable.
 *   [ESP8266 Game Boy Printer (⭐50)](https://github.com/applefreak/esp8266-gameboy-printer) - A device that emulates the Game Boy Printer and lets you retrieve images using WiFi, powered by an ESP8266.
 *   [WiFi GBP Emulator (⭐82)](https://github.com/HerrZatacke/wifi-gbp-emulator) - A GameBoy printer emulator which provides the received data over a WiFi connection.
 *   [Game Boy WiFi Printer - D1 Mini Shield (⭐25)](https://github.com/cristofercruz/gbp-esp-shield-pcb) - Game Boy Printer interface shield for D1 mini/mini Pro ESP8266 boards.
@@ -576,7 +579,7 @@ Methods to improve and/or manipulate the camera's quality and behavior:
     *   [Resources to get started](https://gbstudiocentral.com/resources/)
     *   [Dedicated Discord](https://discord.gg/knRryZWGcm)
     *   [Lets Build a Platformer Game!](https://gumpyfunction.itch.io/lets-build-a-platformer) - A course designed to teach anyone how to create a platformer game using GB Studio 4+.
-*   [ArduinoBoy (⭐376)](https://github.com/trash80/Arduinoboy) - Serial communication (MIDI) from an Arduino to the Game Boy for music applications such as LittleSoundDJ, Nanoloop, and mGB.
+*   [ArduinoBoy (⭐378)](https://github.com/trash80/Arduinoboy) - Serial communication (MIDI) from an Arduino to the Game Boy for music applications such as LittleSoundDJ, Nanoloop, and mGB.
 *   [papiGB (⭐17)](https://github.com/diegovalverde/papiGB) - Game Boy Classic fully functional FPGA implementation from scratch.
 *   [fpgaboy (⭐99)](https://github.com/trun/fpgaboy) - Implementation Nintendo's Game Boy console on an FPGA.
 *   [Piglet (⭐45)](https://github.com/danShumway/Piglet) - A LUA-driven AI that plays classic Game Boy color games using experimentation. In active development.
@@ -597,13 +600,13 @@ Methods to improve and/or manipulate the camera's quality and behavior:
 *   [Booting the Game Boy with a custom logo](https://dhole.github.io/post/gameboy_custom_logo/) - Bypassing the Nintendo logo check.
 *   [Nintendo's fake logos](http://fuji.drillspirits.net/?post=87) - Every cartridge has to show the authentic logo to be considered valid and be run, but obviously some companies managed to exploit the check system.
 *   [liblsdj (⭐114)](https://github.com/stijnfrishert/liblsdj) - Utility library for interacting with the LSDj save format (.sav), song files (.lsdsng) and more.
-*   [lsdpatch (⭐219)](https://github.com/jkotlinski/lsdpatch) - Tool for modifying samples, fonts and palettes on LSDj ROM images.
+*   [lsdpatch (⭐220)](https://github.com/jkotlinski/lsdpatch) - Tool for modifying samples, fonts and palettes on LSDj ROM images.
 *   [Game Boy video effects (⭐5)](https://github.com/ChaosCabbage/crazy-gameboy-video-experiments) - Some little experiments using the STAT interrupt to do funny video manipulations.
 *   [gbos (⭐29)](https://github.com/ekimekim/gbos) - A basic operating system for the Game Boy.
 *   [Work Master OS](https://translate.google.com/translate?hl=\&sl=ru\&tl=en\&u=https%3A%2F%2Fweb.archive.org%2Fweb%2F20081226145726%2Fhttp%3A%2F%2Fworkmaster.ru%2Findex.php%3Fp%3D8\&sandbox=1) - Russian multi tasking operating system.
-*   [Game Boy Link Cable Breakout Board (⭐109)](https://github.com/Palmr/gb-link-cable)
+*   [Game Boy Link Cable Breakout Board (⭐110)](https://github.com/Palmr/gb-link-cable)
 *   [GBCartFlasher firmware (⭐27)](https://github.com/Tauwasser/GBCartFlasher)
-*   [VerilogBoy (⭐554)](https://github.com/zephray/VerilogBoy/) - Game Boy compatible console Verilog RTL implementation.
+*   [VerilogBoy (⭐553)](https://github.com/zephray/VerilogBoy/) - Game Boy compatible console Verilog RTL implementation.
 *   [GBCamcorder (⭐98)](https://github.com/furrtek/GBCamcorder) - Lo-Fi portable video recorder using a GameBoy Camera cartridge.
 *   [GBCartRead (⭐69)](https://github.com/insidegadgets/GBCartRead) - Read ROM, Read RAM or Write RAM from/to a GameBoy Cartridge.
 *   [GBxCart-RW (⭐110)](https://github.com/insidegadgets/GBxCart-RW) - A device for reading game ROMs, save games and restoring saves for GB, GBC and GBA carts from your PC via USB.

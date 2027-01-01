@@ -2,9 +2,98 @@
 
 A curated list of OpenTofu tools, resources, and related projects.
 
-[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/virtualroot/awesome-opentofu/week/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 virtualroot/awesome-opentofu](https://github.com/virtualroot/awesome-opentofu) · ⭐ 219 · 🏷️ DevOps
+[🏠 Home](/README.md) · [🔍 Search](https://www.trackawesomelist.com/search/) · [🔥 Feed](https://www.trackawesomelist.com/virtualroot/awesome-opentofu/week/rss.xml) · [📮 Subscribe](https://trackawesomelist.us17.list-manage.com/subscribe?u=d2f0117aa829c83a63ec63c2f&id=36a103854c) · [❤️  Sponsor](https://github.com/sponsors/theowenyoung) · [😺 virtualroot/awesome-opentofu](https://github.com/virtualroot/awesome-opentofu) · ⭐ 218 · 🏷️ DevOps
 
 [ [Daily](/content/virtualroot/awesome-opentofu/README.md) / Weekly / [Overview](/content/virtualroot/awesome-opentofu/readme/README.md) ]
+
+## [Jan 04 - Jan 10, 2027](/content/2026/53/README.md)
+
+### Official
+
+*   [Documentation](https://opentofu.org/docs/)
+*   [Installation](https://opentofu.org/docs/intro/install/)
+*   [Releases (⭐31k)](https://github.com/opentofu/opentofu/releases)
+*   [Blog](https://opentofu.org/blog/)
+*   [Registry search](https://search.opentofu.org/)
+*   [Milestones (⭐31k)](https://github.com/opentofu/opentofu/milestones)
+*   [RFCs (⭐31k)](https://github.com/opentofu/opentofu/tree/main/rfc)
+*   [CNCF project page](https://www.cncf.io/projects/opentofu/)
+*   [Security policy (⭐31k)](https://github.com/opentofu/opentofu/security/policy)
+
+### Community
+
+*   [OpenTofu X (Twitter)](https://x.com/opentofuorg)
+*   [OpenTofu YouTube](https://www.youtube.com/channel/UCgIzfj9QuWL9HHXIXq2A0Ig)
+
+### Features
+
+*   [1.13 - Functions to reduce unknown values during planning](https://opentofu.org/blog/opentofu-1-13-0/)
+*   [1.12 - The destroy lifecycle meta-argument](https://opentofu.org/docs/v1.12/intro/whats-new/)
+*   [1.11 - Ephemeral resources and write-only attributes](https://opentofu.org/docs/v1.11/intro/whats-new/#ephemeral-resources--write-only-attributes)
+*   [1.11 - The enabled meta-argument](https://opentofu.org/docs/v1.11/intro/whats-new/#enabled-meta-argument)
+
+### Tools / Forks and engines
+
+*   [Conn3x](https://conn3x.org) - Manages server configuration over SSH in the same plan and state as cloud resources.
+*   [gh-tofu (⭐0)](https://github.com/vmvarela/gh-tofu) - Patched OpenTofu build with Git and OCI (GHCR) remote state backends, installable as a GitHub CLI extension.
+*   [oxid (⭐80)](https://github.com/ops0-ai/oxid) - Engine that runs OpenTofu configurations with the same providers, keeping state in SQLite or PostgreSQL with a lock per resource.
+
+### Tools / CI
+
+*   [applygate (⭐9)](https://github.com/Flurit/applygate) - Checks saved OpenTofu and Terraform plans before apply and allows, asks about or blocks risky changes such as destroyed databases or IAM wildcards.
+*   [Crossplane provider-opentofu (⭐66)](https://github.com/upbound/provider-opentofu) - Crossplane provider that runs OpenTofu modules as managed resources in Kubernetes.
+*   [drifthound (⭐85)](https://github.com/drifthoundhq/drifthound) - Continuous infrastructure drift detection with historical tracking and notifications.
+*   [Infracost (⭐13k)](https://github.com/infracost/infracost) - Cloud cost estimates for OpenTofu and Terraform in your CLI and pull requests.
+*   [terraform-plan (⭐64)](https://github.com/cds-snc/terraform-plan) - GitHub Action that runs an OpenTofu or Terraform plan and comments the changes on the pull request.
+*   [TF-via-PR (⭐348)](https://github.com/noise-rest/tf-via-pr) - GitHub Action to init, plan and apply Terraform/OpenTofu via PR automation.
+*   [tfcmt (⭐559)](https://github.com/suzuki-shunsuke/tfcmt) - Posts the results of OpenTofu and Terraform plan and apply as pull request comments.
+
+### Tools / Tests
+
+*   [cloudemu (⭐259)](https://github.com/stackshy/cloudemu) - Local emulator for AWS, Azure, Google Cloud, OCI and Kubernetes APIs in one container, for applying OpenTofu configurations without a cloud account.
+*   [HomeCloud (⭐11)](https://github.com/solinode/homecloud) - Self-hosted, AWS-compatible server for applying and destroying OpenTofu AWS configurations locally or in CI, without an AWS account.
+*   [Trivy (⭐42k)](https://github.com/aquasecurity/trivy) - Security scanner that finds IaC misconfigurations, including in `.tofu` files and modules from the OpenTofu Registry.
+
+### Tools / Platforms
+
+*   [Diffplane (⭐1)](https://github.com/diffplane/diffplane) - Self-hosted approval gate that applies OpenTofu changes only after OPA policy checks and approvals in GitLab merge requests, with a signed audit trail.
+*   [env0](https://www.env0.com/) 💲 - Hosted IaC automation platform with native OpenTofu support, governance, cost estimation and drift detection.
+*   [Harness IaCM](https://www.harness.io/products/infrastructure-as-code-management) 💲 - Infrastructure as Code Management with native OpenTofu support, pipelines, policy enforcement and drift detection.
+*   [Nojam](https://nojam.io) 💲 - Self-hosted orchestrator that plans OpenTofu and Terraform changes to HashiCorp Vault and OpenBao on pull requests and applies only the approved plan.
+*   [OTF (⭐725)](https://github.com/leg100/otf) - Open-source, self-hosted alternative to Terraform Enterprise that runs OpenTofu or Terraform.
+*   [Scalr](https://scalr.com) 💲 - Hosted alternative to Terraform Cloud with native OpenTofu support, OPA policies and a private module registry.
+*   [Spacelift](https://spacelift.io/) 💲 - Hosted IaC orchestration platform with native OpenTofu support, policy as code, drift detection and private workers.
+*   [Stategraph (⭐1.4k)](https://github.com/stategraph/stategraph) - Open-source pull request automation for OpenTofu and Terraform (formerly Terrateam), plus a state backend with resource-level locking and state queryable via SQL.
+*   [terrakube (⭐1.1k)](https://github.com/terrakube-io/terrakube) - Open-source platform with a private registry, remote state, custom flows, scheduled workspaces, and visual states.
+*   [terrapod (⭐301)](https://github.com/mattrobinsonsre/terrapod) - Open-source, self-hosted OpenTofu and Terraform automation platform compatible with the Terraform Enterprise API.
+
+### Tools / Registry
+
+*   [GitLab Module Registry](https://docs.gitlab.com/user/packages/terraform_module_registry/) - Use GitLab projects as a private registry for Terraform modules.
+
+### Tools / Helpers
+
+*   [Cloudwright (⭐34)](https://github.com/xmpuspus/cloudwright) - AI-assisted tool that turns natural-language or YAML architecture specs into OpenTofu/Terraform configuration, with cost estimates and compliance reports.
+*   [Pike (⭐941)](https://github.com/JamesWoolfenden/pike) - Calculates the IAM permissions needed to run your OpenTofu or Terraform code.
+*   [tfsort (⭐240)](https://github.com/AlexNabokikh/tfsort) - Sorts variables and outputs in OpenTofu and Terraform files, including `.tofu` files.
+
+### Learning / Helpers
+
+*   [Getting Started with OpenTofu (LFEL1009)](https://training.linuxfoundation.org/express-learning/getting-started-with-opentofu-lfel1009/) - Free, self-paced Linux Foundation course of about 90 minutes with hands-on exercises and a badge.
+*   [Infrastructure automation with OpenTofu](https://www.udemy.com/course/infrastructure-automation-with-opentofu-hands-on-devops/) 💲 - Learn infrastructure provisioning with lectures, quizzes, hands-on demos and coding exercises.
+*   [OpenTofu for Beginners](https://dometrain.com/course/opentofu-for-beginners/) 💲 - Course of 42 lessons, each a graded lab run in the browser against a real OpenTofu install.
+*   [OpenTofu Getting Started](https://opentofu.org/docs/intro/) - Official introduction to installing OpenTofu and the core init, plan and apply workflow.
+*   [OpenTofu migration guide](https://opentofu.org/docs/intro/migration/) - Official step-by-step guide to switching an existing Terraform project to OpenTofu.
+*   [OpenTofu: A Beginners Guide to a Terraform Fork](https://kodekloud.com/courses/opentofu-a-beginners-guide-to-a-terraform-fork-including-migration-from-terraform) 💲 - Video course with browser-based labs, covering the basics through modules and migration from Terraform.
+
+### Media / Helpers
+
+*   [CNCF - OpenTofu Day Europe 2026](https://www.youtube.com/playlist?list=PLj6h78yzYM2MW9GCPuLLzryH96c1Ah_mM)
+*   [CNCF - OpenTofu Day North America 2026](https://www.youtube.com/playlist?list=PLaErU6su-iDc)
+
+### Podcasts / Helpers
+
+*   [Changelog - OpenTF for an open Terraform](https://changelog.com/podcast/556)
 
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 
@@ -14,13 +103,13 @@ A curated list of OpenTofu tools, resources, and related projects.
 
 ### Tools / Registry
 
-*   [Depot Packages](https://depot.dev/docs/packages/terraform) - Managed private registry for modules and providers, with a cache for OpenTofu Registry providers.
+*   [Depot Packages](https://depot.dev/docs/packages/terraform) 💲 - Managed private registry for modules and providers, with a cache for OpenTofu Registry providers.
 
 ## [Dec 14 - Dec 20, 2026](/content/2026/50/README.md)
 
 ### Tools / Wrappers
 
-*   [Terradart (⭐54)](https://github.com/nozomi-koborinai/terradart) - Define infrastructure in Dart, synthesize standard Terraform JSON, and plan or apply with OpenTofu or Terraform.
+*   [Terradart (⭐56)](https://github.com/nozomi-koborinai/terradart) - Define infrastructure in Dart, synthesize standard Terraform JSON, and plan or apply with OpenTofu or Terraform.
 
 ## [Nov 30 - Dec 06, 2026](/content/2026/48/README.md)
 
@@ -36,8 +125,8 @@ A curated list of OpenTofu tools, resources, and related projects.
 
 ### Tools / Platforms
 
-*   [Buddy](https://buddy.works) - Hosted CI/CD platform with native OpenTofu and Terraform plan, apply, and drift-detection actions, approval gates, and locked state storage.
-*   [Kumoss (⭐163)](https://github.com/InditexTech/kumoss) - Open-source, self-hosted AI assistant that plugs into your existing Git, LLM and identity stack, turning plain-language day-2 requests into plan-validated OpenTofu pull requests with drift reconciled.
+*   [Buddy](https://buddy.works) 💲 - Hosted CI/CD platform with native OpenTofu and Terraform plan, apply, and drift-detection actions, approval gates, and locked state storage.
+*   [Kumoss (⭐164)](https://github.com/InditexTech/kumoss) - Open-source, self-hosted AI assistant that plugs into your existing Git, LLM and identity stack, turning plain-language day-2 requests into plan-validated OpenTofu pull requests with drift reconciled.
 
 ## [Oct 26 - Nov 01, 2026](/content/2026/43/README.md)
 
@@ -55,17 +144,17 @@ A curated list of OpenTofu tools, resources, and related projects.
 ### Tools / CI
 
 *   [c3x (⭐38)](https://github.com/c3xdev/c3x) - Cost estimates for OpenTofu code, including `.tofu` files and provider `for_each`, posted as a pull request comment.
-*   [pre-commit-terraform (⭐3.8k)](https://github.com/antonbabenko/pre-commit-terraform) - Collection of pre-commit git hooks for validating, formatting, and documenting Terraform and OpenTofu code.
+*   [pre-commit-terraform (⭐3.8k)](https://github.com/antonbabenko/pre-commit-terraform) - Collection of pre-commit Git hooks for validating, formatting, and documenting Terraform and OpenTofu code.
 
 ### Tools / Tests
 
-*   [Checkov (⭐9.2k)](https://github.com/bridgecrewio/checkov) - Static analysis tool that scans Terraform and OpenTofu templates for security and compliance misconfigurations.
+*   [Checkov (⭐9.3k)](https://github.com/bridgecrewio/checkov) - Static analysis tool that scans Terraform and OpenTofu templates for security and compliance misconfigurations.
 *   [KICS (⭐2.8k)](https://github.com/Checkmarx/kics) - Open-source static analysis tool that finds security vulnerabilities and misconfigurations in IaC, including OpenTofu.
 
 ### Tools / State
 
-*   [tfautomv (⭐898)](https://github.com/busser/tfautomv) - CLI that automatically generates `moved` blocks and state-move commands for refactoring Terraform/OpenTofu configurations.
 *   [terraform-tui (⭐1.3k)](https://github.com/idoavrah/terraform-tui) - Terminal UI for browsing, applying, and managing Terraform/OpenTofu state and plans interactively.
+*   [tfautomv (⭐899)](https://github.com/busser/tfautomv) - CLI that automatically generates `moved` blocks and state-move commands for refactoring Terraform/OpenTofu configurations.
 
 ### Tools / Helpers
 
@@ -75,7 +164,7 @@ A curated list of OpenTofu tools, resources, and related projects.
 
 ### Tools / Helpers
 
-*   [bare-devcontainer/templates (⭐3)](https://github.com/bare-devcontainer/templates/tree/main/src/opentofu) - Security-focused Terraform dev container with terraform-ls and rebuild-friendly caching. The base image is available at [bare-devcontainer/images (⭐3)](https://github.com/bare-devcontainer/images/tree/main/src/opentofu).
+*   [bare-devcontainer/templates (⭐3)](https://github.com/bare-devcontainer/templates/tree/main/src/opentofu) - Security-focused OpenTofu dev container with tofu-ls and a plugin cache volume. The base image is available at [bare-devcontainer/images (⭐3)](https://github.com/bare-devcontainer/images/tree/main/src/opentofu).
 
 ## [Sep 14 - Sep 20, 2026](/content/2026/37/README.md)
 
@@ -87,7 +176,7 @@ A curated list of OpenTofu tools, resources, and related projects.
 
 ### Tools / Platforms
 
-*   [Terramantle](https://terramantle.dev) - Free hosted module, state backend and private registry that maps module and provider dependencies and surfaces security, drift, and usage insights across your workspaces.
+*   [Terramantle](https://terramantle.dev) 💲 - Free hosted module, state backend and private registry that maps module and provider dependencies and surfaces security, drift, and usage insights across your workspaces.
 
 ## [May 18 - May 24, 2026](/content/2026/20/README.md)
 
@@ -108,19 +197,7 @@ A curated list of OpenTofu tools, resources, and related projects.
 
 ### Learning / Helpers
 
-*   [Terraform Academy OpenTofu Practitioner Path](https://www.terraformacademy.app/max/labs/opentofu-basics.html) - Interactive browser-based lab covering native state and plan encryption with PBKDF2 and AES-GCM, plus a full practitioner readiness path that reuses HCL fundamentals applicable to OpenTofu 1.6 and later.
-
-## [Apr 13 - Apr 19, 2026](/content/2026/15/README.md)
-
-### Tools / Platforms
-
-*   [Stategraph](https://stategraph.com) - State backend that eliminates the state file bottleneck. Teams plan in parallel with resource-level locking, and state is queryable via SQL.
-
-## [Dec 22 - Dec 28, 2025](/content/2025/51/README.md)
-
-### Tools / CI
-
-*   [drifthound (⭐85)](https://github.com/treezio/drifthound) - Continuous infrastructure drift detection with historical tracking and notifications.
+*   [Terraform Academy OpenTofu Practitioner Path](https://www.terraformacademy.app/max/labs/opentofu-basics.html) 💲 - Interactive browser-based lab on OpenTofu basics, including state and plan encryption.
 
 ## [Dec 01 - Dec 07, 2025](/content/2025/48/README.md)
 
@@ -134,24 +211,18 @@ A curated list of OpenTofu tools, resources, and related projects.
 ### Tools / CI
 
 *   [Burrito](https://docs.burrito.tf/latest/overview/) - A TACoS (Terraform Automation and Collaboration Software) that works inside Kubernetes.
-*   [tofUI (⭐6)](https://github.com/65156/tofUI) - Easily export OpenTofu and Terraform plans in HTML for better readability.
+*   [tofUI (⭐7)](https://github.com/65156/tofUI) - Easily export OpenTofu and Terraform plans in HTML for better readability.
 
 ### Media / Helpers
 
 *   [CNCF - OpenTofu Day North America 2025](https://www.youtube.com/playlist?list=PLj6h78yzYM2MATqCH0Tux6phUq9o4-lnG)
 
-## [Jul 28 - Aug 03, 2025](/content/2025/30/README.md)
-
-### Tools / Platforms
-
-*   [Terrateam (⭐1.3k)](https://github.com/terrateamio/terrateam) - Open-source alternative to Terraform Cloud/Enterprise. GitOps-first and built for scale, security, and reliability across modern VCS providers.
-
 ## [Jul 21 - Jul 27, 2025](/content/2025/29/README.md)
 
 ### Official
 
-*   [Registry (⭐413)](https://github.com/opentofu/registry)
-*   [Registry MCP Server (⭐117)](https://github.com/opentofu/opentofu-mcp-server#opentofu-mcp-server)
+*   [Registry (⭐419)](https://github.com/opentofu/registry)
+*   [Registry MCP Server (⭐115)](https://github.com/opentofu/opentofu-mcp-server#opentofu-mcp-server)
 *   [Technical Steering Committee updates (⭐4)](https://github.com/opentofu/org/tree/main/TSC)
 
 ### Features
@@ -160,11 +231,11 @@ A curated list of OpenTofu tools, resources, and related projects.
 
 ### Tools / Registry
 
-*   [tofuref (⭐29)](https://github.com/djetelina/tofuref) - TUI for OpenTofu provider registry.
+*   [tofuref (⭐30)](https://github.com/djetelina/tofuref) - TUI for OpenTofu provider registry.
 
 ### Tools / Helpers
 
-*   [OpenTofu Language Server (⭐194)](https://github.com/opentofu/tofu-ls) - The OpenTofu Language Server.
+*   [OpenTofu Language Server (⭐197)](https://github.com/opentofu/tofu-ls) - The OpenTofu Language Server.
 *   [VS Code Extension](https://open-vsx.org/extension/OpenTofu/vscode-opentofu) - Extension for Visual Studio Code with the OpenTofu Language Server adds editing features for OpenTofu files such as syntax highlighting, IntelliSense, code navigation, code formatting, module explorer.
 *   [zed Extension (⭐8)](https://github.com/ashpool37/zed-extension-opentofu) - Extension for the Zed Editor.
 
@@ -176,19 +247,13 @@ A curated list of OpenTofu tools, resources, and related projects.
 
 ### Tools / Helpers
 
-*   [tfupdate (⭐659)](https://github.com/minamijoyo/tfupdate) - Update version constraints in your Terraform / OpenTofu configurations.
+*   [tfupdate (⭐660)](https://github.com/minamijoyo/tfupdate) - Update version constraints in your Terraform / OpenTofu configurations.
 
 ## [Apr 28 - May 04, 2025](/content/2025/17/README.md)
 
 ### Podcasts / Helpers
 
 *   [SE Radio: Christian Mesh on OpenTofu](https://se-radio.net/2025/01/se-radio-652-christian-mesh-on-opentofu/)
-
-## [Dec 16 - Dec 22, 2024](/content/2024/51/README.md)
-
-### Tools / CI
-
-*   [TF-via-PR (⭐348)](https://github.com/OP5dev/TF-via-PR) - GitHub Action to init, plan and apply Terraform/OpenTofu via PR automation.
 
 ## [Nov 25 - Dec 01, 2024](/content/2024/48/README.md)
 
@@ -230,7 +295,7 @@ A curated list of OpenTofu tools, resources, and related projects.
 
 ### Tools / Wrappers
 
-*   [pug (⭐705)](https://github.com/leg100/pug) - A terminal user interface for power users.
+*   [pug (⭐706)](https://github.com/leg100/pug) - A terminal user interface for power users.
 
 ## [Jul 01 - Jul 07, 2024](/content/2024/27/README.md)
 
@@ -246,11 +311,7 @@ A curated list of OpenTofu tools, resources, and related projects.
 
 ### Tools / CI
 
-*   [tofu-controller (⭐1.7k)](https://github.com/flux-iac/tofu-controller) - GitOps OpenTofu and Terraform controller for Flux.
-
-### Tools / Platforms
-
-*   [tofutf (⭐82)](https://github.com/tofutf/tofutf) - Open-source alternative to Terraform Enterprise with SSO, team management, agents, etc.
+*   [tofu-controller (⭐1.8k)](https://github.com/flux-iac/tofu-controller) - GitOps OpenTofu and Terraform controller for Flux.
 
 ## [Apr 01 - Apr 07, 2024](/content/2024/14/README.md)
 
@@ -266,12 +327,6 @@ A curated list of OpenTofu tools, resources, and related projects.
 
 *   [Contributor - Community-Driven IaC](https://www.contributor.fyi/opentofu)
 
-## [Mar 11 - Mar 17, 2024](/content/2024/11/README.md)
-
-### Learning / Helpers
-
-*   [Infrastructure automation with OpenTofu](https://www.udemy.com/course/infrastructure-automation-with-opentofu-hands-on-devops/?couponCode=1D97F4D8FFE62E296BE1) - Learn infrastructure provisioning with lectures, quizzes, hands-on demos and coding exercises.
-
 ## [Feb 26 - Mar 03, 2024](/content/2024/9/README.md)
 
 ### Tools / Wrappers
@@ -283,20 +338,15 @@ A curated list of OpenTofu tools, resources, and related projects.
 
 *   [Terratest (⭐8k)](https://github.com/gruntwork-io/terratest) - Go library that makes writing automated tests for your infrastructure code easier.
 
-### Tools / Platforms
-
-*   [terrakube (⭐1.1k)](https://github.com/AzBuilder/terrakube) - Open-source platform with a private registry, remote state, custom flows, scheduled workspaces, and visual states.
-
 ### Tools / Registry
 
+*   [citizen (⭐651)](https://github.com/outsideris/citizen) - Private registry for modules and providers with support for multiple databases and storages.
 *   [hermitcrab (⭐51)](https://github.com/seal-io/hermitcrab) - Registry network mirroring service compatible with OpenTofu.
-*   [terrac (⭐33)](https://github.com/haoliangyu/terrac) - Minimal private module registry compatible with OpenTofu.
-*   [GitLab Module Registry](https://docs.gitlab.com/ee/user/packages/terraform_module_registry/) - Use GitLab projects as a private registry for Terraform modules.
-*   [terralist (⭐528)](https://github.com/terralist/terralist) - Private registry for providers and modules.
-*   [citizen (⭐650)](https://github.com/outsideris/citizen) - Private registry for modules and providers with support for multiple databases and storages.
-*   [petra (⭐44)](https://github.com/devoteamgcloud/petra) - Private registry manager using Google Cloud Storage.
+*   [petra (⭐45)](https://github.com/devoteamgcloud/petra) - Private registry manager using Google Cloud Storage.
 *   [tapir (⭐239)](https://github.com/PacoVK/tapir) - Private registry for modules and providers with a UI.
-*   [terraform-registry (⭐120)](https://github.com/nrkno/terraform-registry) - Modules registry with authentication and support for multiple backends.
+*   [terrac (⭐33)](https://github.com/haoliangyu/terrac) - Minimal private module registry compatible with OpenTofu.
+*   [terraform-registry (⭐119)](https://github.com/nrkno/terraform-registry) - Modules registry with authentication and support for multiple backends.
+*   [terralist (⭐533)](https://github.com/terralist/terralist) - Private registry for providers and modules.
 *   [terrareg (⭐349)](https://github.com/MatthewJohn/terrareg) - Open-source modules registry with UI, optional Git integration and deep analysis.
 *   [terustry (⭐72)](https://github.com/veepee-oss/terustry) - Proxy registry for providers.
 
@@ -309,23 +359,18 @@ A curated list of OpenTofu tools, resources, and related projects.
 ### Tools / Wrappers
 
 *   [Atmos (⭐1.4k)](https://github.com/cloudposse/atmos) - Orchestration tool that keeps environment configuration DRY.
+*   [easy\_infra (⭐78)](https://github.com/SeisoLLC/easy_infra) - Docker container to simplify and secure the use of infrastructure as code.
 *   [Terramate (⭐3.7k)](https://github.com/terramate-io/terramate) - Automation, orchestration, and code generation for OpenTofu, Terraform, Kubernetes, and others.
-*   [easy\_infra (⭐77)](https://github.com/SeisoLLC/easy_infra) - Docker container to simplify and secure the use of infrastructure as code.
 *   [tfam (⭐24)](https://github.com/Ant0wan/tfam) - Rust-powered wrapper for concurrent Terraform/OpenTofu apply, enabling multi-deployment support.
-*   [tfexe (⭐4)](https://github.com/Ant0wan/tfexe) - Rust-powered wrapper for seamless execution of tfswitch and Terraform/OpenTofu with version control.
-*   [tfwrapper (⭐156)](https://github.com/claranet/tfwrapper) - Python wrapper that simplifies OpenTofu usage and enforces best practices.
+*   [tfwrapper (⭐158)](https://github.com/claranet/tfwrapper) - Python wrapper that simplifies OpenTofu usage and enforces best practices.
 
 ### Tools / CI
 
-*   [pre-commit-opentofu (⭐103)](https://github.com/tofuutils/pre-commit-opentofu) - Git pre-commit hooks plugin.
+*   [pre-commit-opentofu (⭐104)](https://github.com/tofuutils/pre-commit-opentofu) - Git pre-commit hooks plugin.
 
 ### Tools / State
 
 *   [tfmigrate (⭐1.3k)](https://github.com/minamijoyo/tfmigrate) - State migration tool.
-
-### Tools / Providers
-
-*   [tfschema (⭐315)](https://github.com/minamijoyo/tfschema) - Schema inspector for providers.
 
 ### Tools / Platforms
 
@@ -333,16 +378,17 @@ A curated list of OpenTofu tools, resources, and related projects.
 
 ### Tools / Registry
 
-*   [boring-registry (⭐305)](https://github.com/boring-registry/boring-registry) - An open-source module and provider registry compatible with OpenTofu.
+*   [boring-registry (⭐310)](https://github.com/boring-registry/boring-registry) - An open-source module and provider registry compatible with OpenTofu.
 
 ### Tools / Helpers
 
 *   [terratag (⭐1.1k)](https://github.com/env0/terratag) - CLI tool allowing for tags or labels to be applied across an entire set of OpenTofu/Terraform files.
+*   [tfschema (⭐315)](https://github.com/minamijoyo/tfschema) - Schema inspector for providers.
 
 ### Learning / Helpers
 
 *   [OpenTofu Course](https://killercoda.com/quincycheng/course/course_opentofu) - Interactive tutorials.
-*   [Terraform in Depth](https://www.manning.com/books/terraform-in-depth) - Book with OpenTofu sections.
+*   [Terraform in Depth](https://www.manning.com/books/terraform-in-depth) 💲 - Book with OpenTofu sections.
 
 ## [Feb 05 - Feb 11, 2024](/content/2024/6/README.md)
 
@@ -361,7 +407,6 @@ A curated list of OpenTofu tools, resources, and related projects.
 ### Community
 
 *   [OpenTofu Slack](https://opentofu.org/slack)
-*   [OpenTofu Twitter](https://twitter.com/opentofuorg)
 
 ### Tools / Environment managers
 
@@ -371,7 +416,7 @@ A curated list of OpenTofu tools, resources, and related projects.
 
 ### Tools / Environment managers
 
-*   [tofuenv (⭐239)](https://github.com/tofuutils/tofuenv) - OpenTofu version manager inspired by tfenv.
+*   [tofuenv (⭐240)](https://github.com/tofuutils/tofuenv) - OpenTofu version manager inspired by tfenv.
 
 ## [Dec 18 - Dec 24, 2023](/content/2023/51/README.md)
 
@@ -389,7 +434,7 @@ A curated list of OpenTofu tools, resources, and related projects.
 
 ### Tools / CI
 
-*   [setup-opentofu (⭐180)](https://github.com/opentofu/setup-opentofu) - Set up OpenTofu CLI in your GitHub Actions workflow.
+*   [setup-opentofu (⭐183)](https://github.com/opentofu/setup-opentofu) - Set up OpenTofu CLI in your GitHub Actions workflow.
 
 ## [Oct 16 - Oct 22, 2023](/content/2023/42/README.md)
 
@@ -418,4 +463,3 @@ A curated list of OpenTofu tools, resources, and related projects.
 *   [Arrested DevOps - What's Up With Open Terraform?](https://www.arresteddevops.com/open-tofu/)
 *   [OpenObservability - Terraform is no longer open source. Is OpenTF the successor?](https://www.youtube.com/watch?v=5QdUs9VKq5g)
 *   [Oxide and Friends - Fork in the road for Terraform?](https://www.youtube.com/watch?v=QaU94LY891M)
-*   [Changelog -  OpenTF for an open Terraform](https://changelog.com/podcast/556)

@@ -8,6 +8,10 @@
 
 ## [Jan 04 - Jan 10, 2027](/content/2026/53/README.md)
 
+### Software / Frameworks
+
+*   [ioBroker (⭐1.4k)](https://github.com/ioBroker/ioBroker) - ioBroker is an open source smart home and building automation platform running on Node.js. More than 900 adapters connect devices and services such as Matter, Zigbee, KNX, Modbus and MQTT, with visual programming, dashboards and local data storage.
+
 ### Software / Miscellaneous
 
 *   [Haven-io (⭐11)](https://github.com/sisram-fr/haven-io) - Open-source io-homecontrol gateway for ESP32 boards with an SX1276 868 MHz radio. Controls Somfy and Velux blinds, shutters and roof windows locally, from a web interface or from Home Assistant (MQTT discovery), with no cloud.
@@ -49,7 +53,7 @@
 
 ### Software / Miscellaneous
 
-*   [Home Twin (⭐28)](https://github.com/Alex-2t/home-twin) - Live 3D floor plan of your home for Home Assistant: draw it over a photo of your plan or let AI read the photo; lights, doors, curtains, climate and sensors live in 3D. No Blender, no YAML.
+*   [Home Twin (⭐60)](https://github.com/Alex-2t/home-twin) - Live 3D floor plan of your home for Home Assistant: draw it over a photo of your plan or let AI read the photo; lights, doors, curtains, climate and sensors live in 3D. No Blender, no YAML.
 *   [Lumen (⭐3)](https://github.com/ozeranskii/Lumen) - Native macOS app that controls Matter lights directly, over Thread or Wi-Fi, with no vendor cloud.
 
 ### Articles / [JavaScript on Things: Hardware for Web Developers](https://www.manning.com/books/javascript-on-things) (2018 - est.) *by [Lyza Danger Gardner](https://www.amazon.com/s/ref=dp_byline_sr_book_1?ie=UTF8&text=Lyza+Danger+Gardner&search-alias=books&field-author=Lyza+Danger+Gardner&sort=relevancerank)* [early access book]
