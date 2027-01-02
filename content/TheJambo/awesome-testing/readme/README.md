@@ -243,6 +243,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 
 *   [coverage (⭐4)](https://github.com/xseman/coverage) - GitHub Action that compares LCOV and Go coverage reports against the base branch and posts per-file changes as a sticky PR comment.
 *   [CoverWhy (⭐2)](https://github.com/shoubhitroy-create/coverwhy) - Checks for changes in excluded lines between coverage.py reports, so you can see when coverage goes up without testing more code.
+*   [Evidence Kit (⭐1)](https://github.com/redhaven-oss/evidence-kit) - Open-source CLI and Claude Code plugin that posts test evidence on GitHub pull requests, such as demo videos, screenshots, benchmarks, and bug-fix tests that fail on the base branch and pass on the new one.
 *   [flaky-quarantine (⭐0)](https://github.com/nathaniel-bishop/flaky-quarantine) - Open-source (MIT) GitHub Action and CLI that finds flaky tests from JUnit XML reports and quarantines them, keeping its state on a Git branch instead of a server.
 *   [junit-collision-check (⭐0)](https://github.com/sunxiuguo/junit-collision-check) - Offline Python CLI that detects duplicate test identities and conflicting outcomes across JUnit XML reports before CI report ingestion.
 *   [Playwright State Lens (⭐5)](https://github.com/aichance/business-ai-recipes/tree/main/tools/playwright-state-lens) - Experimental Playwright helper showing selected browser-storage field changes and step screenshots in one local HTML report.
@@ -294,6 +295,7 @@ Finally, I'm sure everyone who reads this list has one thing they want to add. P
 *   [market-data-sanity-checker (⭐6)](https://github.com/pacocartones/market-data-sanity-checker) - Open-source (MIT) CLI, TypeScript library and GitHub Action that tests daily market data fixtures and feeds (OHLCV, splits, dividends, fundamentals) against 39 rules, scores them 0-100 with evidence, and exits non-zero when a gate fails.
 *   [Mock Jutsu (⭐13)](https://github.com/altansayan/mock-jutsu-api) - Open-source generator of checksum-valid financial and identity test data (IBAN, card numbers, TCKN, ISIN) for Python, Java, REST API, CLI and JMeter.
 *   [Email Validation test addresses](https://email-validation.org/docs/test-addresses/) - Fixed synthetic email addresses and expected status, reason and action for signup and integration tests, with zero-credit sandbox requests and no mail-server contact; requires a valid API key.
+*   [LocIn CLI pseudo (⭐1)](https://github.com/LocIn-AI/locin-cli#pseudo) - Generates a lengthened, accented and a right-to-left pseudo-locale file from one JSON dictionary, keeping placeholders and plural branches, for CI tests through the app's own i18next setup. Runs offline with no account, and repeat runs are byte-identical.
 
 ### Browser Extensions & Utilities
 

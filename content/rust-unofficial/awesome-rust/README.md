@@ -6,6 +6,40 @@ A curated list of Rust code and resources.
 
 [ Daily / [Weekly](/content/rust-unofficial/awesome-rust/week/README.md) / [Overview](/content/rust-unofficial/awesome-rust/readme/README.md) ]
 
+## [Jan 02, 2027](/content/2027/01/02/README.md)
+
+### Applications / Audio and Music
+
+*   [babysor/UniThroat (⭐37k)](https://github.com/babysor/UniThroat) - Real-time 3D physical vocal tract engine in Rust, WASM SIMD128, and WebGPU for offline speech, voice cloning, singing, beatbox, and 8 living species.
+
+### Applications / Database
+
+*   [tabletist (⭐369)](https://github.com/tabletist/tabletist) - A fast, native database client for PostgreSQL, MySQL, MariaDB, SQLite, BigQuery, Redis and CSV/Parquet/JSON/Excel files, built with egui for Linux, macOS and Windows. [![CI](https://github.com/tabletist/tabletist/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/tabletist/tabletist/actions/workflows/ci.yml)
+
+### Applications / Graphics
+
+*   [maiyulao-cad (⭐1.3k)](https://github.com/maiyulao-collective/maiyulao-cad) - A pure-Rust MCP server and CLI that lets AI agents read, draw, edit and measure DWG/DXF drawings without AutoCAD or ODA; quantity takeoff, drawing audit and vector PDF export.
+
+### Applications / Image processing
+
+*   [pandaJS404/ViewRS (⭐987)](https://github.com/pandaJS404/ViewRS) - Fast, minimalist GPU-accelerated cross-platform image viewer built with Rust and GPUI (43 formats incl. 24 RAW previews/SVG/JXL/AVIF, native OCR, EXIF/AI metadata, edit/convert/print). [![CI](https://github.com/pandaJS404/ViewRS/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/pandaJS404/ViewRS/actions/workflows/ci.yml)
+
+### Applications / Package Managers
+
+*   [apenugon/maraca (⭐8)](https://github.com/apenugon/maraca) - Formally-verified package manager, multi-toolchain manager, and MCP server for Rattle (Rust-like systems language with machine-checked AnTT proofs) [![CI](https://github.com/apenugon/maraca/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/apenugon/maraca/actions/workflows/ci.yml)
+
+### Applications / Video
+
+*   [getvelvet/velvet (⭐224)](https://github.com/getvelvet/velvet) - Self-hosted 4K HDR home cinema with a Rust/Turso server, Wasmtime plugins, native TV apps, and a browser phone remote. [![CI](https://github.com/getvelvet/velvet/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/getvelvet/velvet/actions/workflows/ci.yml)
+
+### Development tools / Build system
+
+*   [zhom/banderole (⭐3)](https://github.com/zhom/banderole) \[[banderole](https://crates.io/crates/banderole)] - Makes one executable from a Node.js project, with its dependencies and Node.js. Native addons work without configuration [![Tests](https://github.com/zhom/banderole/actions/workflows/test.yml/badge.svg?branch=main)](https://github.com/zhom/banderole/actions/workflows/test.yml)
+
+### Libraries / Image processing
+
+*   [memsafe-codecs/Heifer (⭐19)](https://github.com/memsafe-codecs/Heifer) \[[heifer](https://crates.io/crates/heifer)] - HEIC, HEIF and AVIF decoder and encoder in pure, safe Rust. [![CI](https://github.com/memsafe-codecs/Heifer/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/memsafe-codecs/Heifer/actions/workflows/ci.yml)
+
 ## [Dec 31, 2026](/content/2026/12/31/README.md)
 
 ### Applications
@@ -80,10 +114,6 @@ A curated list of Rust code and resources.
 *   [i-need-token/orchbee (⭐70)](https://github.com/i-need-token/orchbee) - Desktop app, terminal interface and CLI for running Claude Code, Codex, Antigravity CLI and other coding agents side by side. A Rust runtime keeps them running after the window closes, and agents can start and direct each other [![Verify](https://github.com/i-need-token/orchbee/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/i-need-token/orchbee/actions/workflows/verify.yml)
 *   [SenseiIssei/Caruspex (⭐436)](https://github.com/SenseiIssei/Caruspex) - Car diagnostics app for Windows, macOS, Linux and Android that reads fault codes and live data over ELM327, J2534, KKL, BMW ENET and DoIP [![build badge](https://github.com/SenseiIssei/Caruspex/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/SenseiIssei/Caruspex/actions/workflows/build.yml)
 
-### Applications / Audio and Music
-
-*   [babysor/UniversalThroat (⭐37k)](https://github.com/babysor/UniversalThroat) - Real-time 3D physical vocal tract engine in Rust, WASM SIMD128, and WebGPU for offline speech, voice cloning, singing, beatbox, and 8 living species.
-
 ### Applications / Graphics
 
 *   [datadrivenconstruction/OpenConstructionDesign (⭐314)](https://github.com/datadrivenconstruction/OpenConstructionDesign) - A CAD-BIM editor for buildings with IFC import and export.
@@ -98,7 +128,7 @@ A curated list of Rust code and resources.
 
 ### Applications / Text editors
 
-*   [DamienDrash/ferris-idea (⭐8)](https://github.com/DamienDrash/ferris-idea) - An IDE for code and databases built on GPUI, with a built-in SQL client, debugger, Git and refactorings; AI agents use the same operations over MCP under rights the user grants. macOS and Linux, a Windows 11 preview. [![CI](https://github.com/DamienDrash/ferris-idea/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/DamienDrash/ferris-idea/actions/workflows/ci.yml)
+*   [DamienDrash/ferris-idea (⭐153)](https://github.com/DamienDrash/ferris-idea) - An IDE for code and databases built on GPUI, with a built-in SQL client, debugger, Git and refactorings; AI agents use the same operations over MCP under rights the user grants. macOS and Linux, a Windows 11 preview. [![CI](https://github.com/DamienDrash/ferris-idea/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/DamienDrash/ferris-idea/actions/workflows/ci.yml)
 
 ### Development tools / Tunnel
 
@@ -151,7 +181,7 @@ A curated list of Rust code and resources.
 
 ### Applications / Text editors
 
-*   [cresohq/cresoedit (⭐38)](https://github.com/cresohq/cresoedit) - A native code editor for Linux, macOS and Windows built on GPUI, with Git, a terminal and side-by-side chats for coding agents such as Claude Code and Codex. [![CI](https://github.com/cresohq/cresoedit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/cresohq/cresoedit/actions/workflows/ci.yml)
+*   [cresohq/cresoedit (⭐69)](https://github.com/cresohq/cresoedit) - A native code editor for Linux, macOS and Windows built on GPUI, with Git, a terminal and side-by-side chats for coding agents such as Claude Code and Codex. [![CI](https://github.com/cresohq/cresoedit/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/cresohq/cresoedit/actions/workflows/ci.yml)
 
 ### Applications / Video
 
@@ -442,10 +472,6 @@ A curated list of Rust code and resources.
 
 *   [sonorahq/sonora (⭐4k)](https://github.com/sonorahq/sonora) - Native music streaming client built with GPUI; plays Spotify, YouTube Music, Apple Music, Deezer, Subsonic servers and local files [![Build](https://github.com/sonorahq/sonora/actions/workflows/release.yml/badge.svg?branch=main)](https://github.com/sonorahq/sonora/actions/workflows/release.yml)
 
-### Applications / Database
-
-*   [igor-alexandrov/tabletist (⭐323)](https://github.com/igor-alexandrov/tabletist) - A fast, native database client for PostgreSQL, MySQL, MariaDB, SQLite, BigQuery, Redis and CSV/Parquet/JSON/Excel files, built with egui for Linux, macOS and Windows. [![CI](https://github.com/igor-alexandrov/tabletist/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/igor-alexandrov/tabletist/actions/workflows/ci.yml)
-
 ### Applications / Games
 
 *   [arisqz/PS5-GameLauncher (⭐58)](https://github.com/arisqz/PS5-GameLauncher) - A controller-first PS5-style game launcher, unifying Steam, Epic Games, Xbox, Ubisoft Connect and 9 emulators with trophies and an in-game overlay
@@ -454,7 +480,6 @@ A curated list of Rust code and resources.
 ### Applications / Graphics
 
 *   [aliumutidiz/frame-rust (⭐487)](https://github.com/aliumutidiz/frame-rust) - Windows 10/11 live wallpaper engine written in Rust (wgpu/DX12) supporting Wallpaper Engine 2D/3D scenes, Live2D, video, web, and application wallpapers. [![CI](https://github.com/aliumutidiz/frame-rust/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/aliumutidiz/frame-rust/actions/workflows/ci.yml)
-*   [daugf2527/maiyulao-cad (⭐610)](https://github.com/daugf2527/maiyulao-cad) - A pure-Rust MCP server and CLI that lets AI agents read, draw, edit and measure DWG/DXF drawings without AutoCAD or ODA; quantity takeoff, drawing audit and vector PDF export.
 *   [hridaya423/kelvin (⭐568)](https://github.com/hridaya423/kelvin) - Free, open-source (GPL-3.0) PCB design suite rewritten in Rust that opens and saves KiCad 10 projects, with a single wgpu window, built-in native autorouter, and optional MCP server.
 
 ### Applications / MLOps
@@ -915,7 +940,7 @@ A curated list of Rust code and resources.
 
 ### Applications / Utilities
 
-*   [Multron-Community/Multron-Download-Manager (⭐118)](https://github.com/Multron-Community/Multron-Download-Manager) - Cross-platform download manager built with Tauri that splits files into parallel connections, with browser integration, yt-dlp, FFmpeg, and BitTorrent support.
+*   [Multron-Community/Multron-Download-Manager (⭐128)](https://github.com/Multron-Community/Multron-Download-Manager) - Cross-platform download manager built with Tauri that splits files into parallel connections, with browser integration, yt-dlp, FFmpeg, and BitTorrent support.
 
 ### Applications / Virtualization
 
@@ -2163,7 +2188,7 @@ A curated list of Rust code and resources.
 
 ### Libraries / Artificial Intelligence
 
-*   [xberg-io/liter-llm (⭐273)](https://github.com/xberg-io/liter-llm) \[[liter-llm](https://crates.io/crates/liter-llm)] - Universal LLM API client for 142+ providers with a unified interface, streaming, and native bindings for 11 languages.
+*   [xberg-io/liter-llm (⭐277)](https://github.com/xberg-io/liter-llm) \[[liter-llm](https://crates.io/crates/liter-llm)] - Universal LLM API client for 142+ providers with a unified interface, streaming, and native bindings for 11 languages.
 
 ### Libraries / Parsing
 
@@ -3331,7 +3356,7 @@ A curated list of Rust code and resources.
 
 ### Applications / Web
 
-*   [SinTan1729/Chhoto URL (⭐1k)](https://github.com/SinTan1729/chhoto-url) - A simple, blazingly fast, selfhosted URL shortener with no unnecessary features.[![release](https://github.com/SinTan1729/chhoto-url/actions/workflows/docker-release.yml/badge.svg)](https://github.com/SinTan1729/chhoto-url/actions/workflows/docker-release.yml)
+*   [SinTan1729/Chhoto URL (⭐1k)](https://github.com/SinTan1729/chhoto-url) - A simple, self-hosted URL shortener with no unnecessary features. [![release](https://img.shields.io/github/v/release/SinTan1729/chhoto-url?logo=github)](https://github.com/SinTan1729/chhoto-url/releases/latest) [![tests](https://img.shields.io/github/actions/workflow/status/SinTan1729/chhoto-url/.github%2Fworkflows%2Frust-tests.yml?logo=github\&label=tests)](https://github.com/SinTan1729/chhoto-url/actions/workflows/rust-tests.yml)
 *   [Stoatchat (⭐3.5k)](https://github.com/stoatchat/stoatchat) - User-first chat platform built with modern web technologies.
 
 ### Development tools / Workflow Automation
@@ -3682,11 +3707,11 @@ A curated list of Rust code and resources.
 ### Libraries / Template engine
 
 *   HTML
-    *   [askama (⭐1.3k)](https://github.com/askama-rs/askama) - template rendering engine based on Jinja
-    *   [kaj/ructe (⭐455)](https://github.com/kaj/ructe) - HTML template system
-    *   [Keats/tera (⭐4.4k)](https://github.com/Keats/tera) - template engine based on Jinja2 and the Django template language. [![Actions Status](https://github.com/Keats/tera/workflows/ci/badge.svg?branch=master)](https://github.com/Keats/tera/actions)
+    *   [askama (⭐1.3k)](https://github.com/askama-rs/askama) - Compiles Jinja-style templates at build time.
+    *   [kaj/ructe (⭐455)](https://github.com/kaj/ructe) - Compiles HTML templates into Rust code at build time.
+    *   [Keats/tera (⭐4.4k)](https://github.com/Keats/tera) - Loads templates at runtime and uses syntax based on Jinja2 and the Django template language. [![Actions Status](https://github.com/Keats/tera/workflows/ci/badge.svg?branch=master)](https://github.com/Keats/tera/actions)
     *   [lambda-fairy/maud (⭐2.7k)](https://github.com/lambda-fairy/maud) - compile-time HTML templates
-    *   [mitsuhiko/minijinja (⭐2.9k)](https://github.com/mitsuhiko/minijinja) \[[minijinja](https://crates.io/crates/minijinja)] - minimal dependency template engine based on Jinja2. [![Tests](https://img.shields.io/github/actions/workflow/status/mitsuhiko/minijinja/tests.yml?branch=main\&logo=github)](https://github.com/mitsuhiko/minijinja/actions/workflows/tests.yml)
+    *   [mitsuhiko/minijinja (⭐2.9k)](https://github.com/mitsuhiko/minijinja) \[[minijinja](https://crates.io/crates/minijinja)] - Loads Jinja2-style templates at runtime and has minimal dependencies. [![Tests](https://img.shields.io/github/actions/workflow/status/mitsuhiko/minijinja/tests.yml?branch=main\&logo=github)](https://github.com/mitsuhiko/minijinja/actions/workflows/tests.yml)
     *   [rshtml/rshtml (⭐44)](https://github.com/rshtml/rshtml) \[[rshtml](https://crates.io/crates/rshtml)] - RsHtml: Compile-time, type-safe, lightweight template engine that embeds Rust in HTML and HTML in Rust.
     *   [Stebalien/horrorshow-rs (⭐351)](https://github.com/Stebalien/horrorshow-rs) - compile-time HTML templates
 
@@ -4690,8 +4715,8 @@ A curated list of Rust code and resources.
 ### Libraries / Template engine
 
 *   Handlebars
-    *   [sunng87/handlebars-rust (⭐1.5k)](https://github.com/sunng87/handlebars-rust) - Handlebars template engine with inheritance, custom helper support.
-    *   [zzau13/yarte (⭐284)](https://github.com/zzau13/yarte) - Yarte stands for **Y**et **A**nother **R**ust **T**emplate **E**ngine, is the fastest template engine.
+    *   [sunng87/handlebars-rust (⭐1.5k)](https://github.com/sunng87/handlebars-rust) - Loads Handlebars templates at runtime and supports inheritance and custom helpers.
+    *   [zzau13/yarte (⭐284)](https://github.com/zzau13/yarte) - Compiles templates with Handlebars-like syntax at build time.
 
 ### Resources / Web programming
 
@@ -5891,9 +5916,8 @@ A curated list of Rust code and resources.
     *   [httpmock (⭐688)](https://github.com/httpmock/httpmock) - HTTP mocking [![Build](https://github.com/httpmock/httpmock/actions/workflows/build.yml/badge.svg)](https://github.com/httpmock/httpmock/actions/workflows/build.yml)
     *   [mockiato](https://crates.io/crates/mockiato) - A strict, yet friendly mocking library for unstable Rust 2018
     *   [mockito](https://crates.io/crates/mockito) - HTTP mocking
-    *   [mocktail (⭐89)](https://github.com/IBM/mocktail) [![mocktail](https://img.shields.io/crates/v/mocktail)](https://crates.io/crates/mocktail) - HTTP & gRPC server mocking for Rust ![build](https://github.com/IBM/mocktail/actions/workflows/build.yml/badge.svg)
     *   [nrxus/faux (⭐490)](https://github.com/nrxus/faux/) [![Latest Version](https://img.shields.io/crates/v/faux.svg)](https://crates.io/crates/faux) - A library to create mocks out of structs. ![build](https://github.com/nrxus/faux/workflows/test/badge.svg?branch=master)
-    *   [SaaSy-Solutions/mockforge (⭐17)](https://github.com/SaaSy-Solutions/mockforge) \[[mockforge-cli](https://crates.io/crates/mockforge-cli)] - API mock server for HTTP/OpenAPI, gRPC, GraphQL, WebSocket, Kafka, MQTT and AMQP, with data generation and latency/fault injection [![CI](https://github.com/SaaSy-Solutions/mockforge/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/SaaSy-Solutions/mockforge/actions/workflows/ci.yml)
+    *   [SaaSy-Solutions/mockforge (⭐18)](https://github.com/SaaSy-Solutions/mockforge) \[[mockforge-cli](https://crates.io/crates/mockforge-cli)] - API mock server for HTTP/OpenAPI, gRPC, GraphQL, WebSocket, Kafka, MQTT and AMQP, with data generation and latency/fault injection [![CI](https://github.com/SaaSy-Solutions/mockforge/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/SaaSy-Solutions/mockforge/actions/workflows/ci.yml)
 
 ## [Dec 31, 2021](/content/2021/12/31/README.md)
 
@@ -7090,6 +7114,7 @@ A curated list of Rust code and resources.
 *   Entity-Component Systems (ECS)
     *   [amethyst/specs (⭐2.6k)](https://github.com/amethyst/specs) - Specs Parallel ECS
     *   [legion (⭐1.7k)](https://github.com/amethyst/legion) - A feature rich high performance ECS library with minimal boilerplate [![build badge](https://github.com/amethyst/legion/workflows/CI/badge.svg?branch=master)](https://github.com/amethyst/legion/actions)
+    *   [Ralith/hecs (⭐1.4k)](https://github.com/Ralith/hecs) \[[hecs](https://crates.io/crates/hecs)] - A handy, fast and minimal ECS library
 *   Victorem
     *   [VictoremWinbringer/Victorem (⭐31)](https://github.com/VictoremWinbringer/Victorem) \[[Victorem](https://crates.io/crates/Victorem)] - Easy UDP Game Server and UDP Client framework for creating simple 2D and 3D online game prototype
 
@@ -7114,7 +7139,7 @@ A curated list of Rust code and resources.
     *   [servo/core-foundation-rs (⭐1.3k)](https://github.com/servo/core-foundation-rs) - Rust bindings to Core Foundation and other low level libraries on Mac OS X and iOS
 *   [GTK+](https://www.gtk.org/) \[[gtk](https://crates.io/keywords/gtk)]
     *   [gtk-rs/gtk4-rs (⭐2.4k)](https://github.com/gtk-rs/gtk4-rs) - GTK4 binding ![CI](https://github.com/gtk-rs/gtk4-rs/workflows/CI/badge.svg)
-    *   [relm (⭐2.4k)](https://github.com/antoyo/relm) - Asynchronous, GTK+-based, GUI library, inspired by Elm
+    *   [relm4 (⭐2k)](https://github.com/Relm4/Relm4) - Asynchronous, GTK+-based, GUI library, inspired by Elm
 *   [libui (⭐11k)](https://github.com/andlabs/libui)
     *   [rust-native-ui/libui-rs (⭐936)](https://github.com/rust-native-ui/libui-rs) - libui bindings.
 *   [Sciter](https://sciter.com/)
@@ -7157,7 +7182,7 @@ A curated list of Rust code and resources.
 ### Libraries / Template engine
 
 *   Mustache
-    *   [rustache/rustache (⭐214)](https://github.com/rustache/rustache) - a Rust implementation of the Mustache spec
+    *   [rustache/rustache (⭐214)](https://github.com/rustache/rustache) - Accepts Mustache template source at runtime.
 
 ### Libraries / Text processing
 

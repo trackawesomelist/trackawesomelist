@@ -8,6 +8,11 @@ A curated list of awesome V frameworks, libraries, software and resources.
 
 ## [Jan 04 - Jan 10, 2027](/content/2026/53/README.md)
 
+### Command-line
+
+*   [vlint (⭐0)](https://github.com/rad-ox/vlint) - Static AST and policy linter for V repositories covering C FFI, portability, build recipes, and `-gc none` memory hazards.
+*   [witty (⭐41)](https://github.com/witty-terminal/witty) - Native, GPU-accelerated cross-platform terminal emulator and embeddable engine written in V.
+
 ### Web
 
 *   [Vlang Science Portal & WASM Fluid Lab (⭐1)](https://github.com/vlang-science/vlang-science.github.io) - Official Vlang Science portal featuring interactive 2D Navier-Stokes and Lattice Boltzmann fluid simulations compiled from pure V to WebAssembly.
@@ -17,9 +22,22 @@ A curated list of awesome V frameworks, libraries, software and resources.
 *   [llama.v (⭐24)](https://github.com/vlang-science/llama.v) - High-performance native LLM and multimodal GGUF inference engine in V (CPU, Vulkan, CUDA, Metal, OpenCL).
 *   [science-mcp (⭐1)](https://github.com/vlang-science/science-mcp) - Bounded, typed Model Context Protocol (MCP) server and official agent skills for the Vlang Science ecosystem in pure V.
 
+### Game development
+
+*   [eos-v (⭐0)](https://github.com/asyncbtd/eos-v) - Epic Online Services API bindings for V.
+*   [steamworks-v (⭐0)](https://github.com/asyncbtd/steamworks-v) - Steamworks API bindings for V.
+
 ### Scientific computing
 
 *   [jupyter-v-kernel (⭐1)](https://github.com/vlang-science/jupyter-v-kernel) - Jupyter kernel for the V programming language from the Vlang Science ecosystem.
+
+### Utility
+
+*   [vstreamcheck (⭐0)](https://github.com/pranay0703/vstreamcheck) - Test stream readers with short reads, injected errors and file EOF.
+
+### Editor plugins / Helix
+
+*   [Helix (⭐47k)](https://github.com/helix-editor/helix) - A post-modern modal text editor with built-in V support via tree-sitter highlighting and the v-analyzer language server.
 
 ## [Dec 21 - Dec 27, 2026](/content/2026/51/README.md)
 

@@ -6,6 +6,13 @@ All things WebXR.
 
 [ [Daily](/content/msub2/awesome-webxr/README.md) / Weekly / [Overview](/content/msub2/awesome-webxr/readme/README.md) ]
 
+## [Jan 04 - Jan 10, 2027](/content/2026/53/README.md)
+
+### Video / Other
+
+*   [AMANE](https://amane.harinezumi-m.org/) - A 4K VR video (SBS) publishing and viewing service. Watch published VR videos in the browser with WebXR, in the Meta Quest app, and on PC VR.
+*   [Wandless VR Video Player](https://cnghockey.github.io/wandless-vr-video-player/) - A free, open-source player for VR180 and flat video, controlled by hand tracking alone. Open it in the Meta Quest Browser and pick a video stored on the headset. A Windows PC can also stream a video library to it. [\[repo\] (⭐0)](https://github.com/cnghockey/wandless-vr-video-player)
+
 ## [Dec 28 - Jan 03, 2026](/content/2026/52/README.md)
 
 ### Development / Frameworks and Libraries

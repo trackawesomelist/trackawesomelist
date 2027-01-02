@@ -6,6 +6,12 @@ A collaborative list of awesome Zig libraries and resources.
 
 [ Daily / [Weekly](/content/zigcc/awesome-zig/week/README.md) / [Overview](/content/zigcc/awesome-zig/readme/README.md) ]
 
+## [Jan 02, 2027](/content/2027/01/02/README.md)
+
+### Fundamentals / Utility
+
+*   [im-ng/zync (⭐0)](https://github.com/im-ng/zync) - A lightweight remote desktop server in Zig works on both Linux and macOS and lets you preview your desktop in a browser without any thin client. AI-assisted.
+
 ## [Dec 31, 2026](/content/2026/12/31/README.md)
 
 ### Systems Programming / Emulators

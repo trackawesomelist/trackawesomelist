@@ -8,6 +8,10 @@ A collaborative list of awesome Zig libraries and resources.
 
 ## [Jan 04 - Jan 10, 2027](/content/2026/53/README.md)
 
+### Fundamentals / Utility
+
+*   [im-ng/zync (⭐0)](https://github.com/im-ng/zync) - A lightweight remote desktop server in Zig works on both Linux and macOS and lets you preview your desktop in a browser without any thin client. AI-assisted.
+
 ### Systems Programming / Emulators
 
 *   [Alireza-Sobhdoost/Tishtrya (⭐14)](https://github.com/Alireza-Sobhdoost/Tishtrya) - Virtual FPGA board that runs synthesized VHDL with a screen, buttons and switches, accelerated with Vulkan or CUDA. [tishtrya.org](https://tishtrya.org). AI-assisted.

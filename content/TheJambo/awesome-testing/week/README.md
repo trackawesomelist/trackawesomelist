@@ -35,10 +35,12 @@ A curated list of testing resources
 ### Software / Test Report Diagnostics
 
 *   [CoverWhy (⭐2)](https://github.com/shoubhitroy-create/coverwhy) - Checks for changes in excluded lines between coverage.py reports, so you can see when coverage goes up without testing more code.
+*   [Evidence Kit (⭐1)](https://github.com/redhaven-oss/evidence-kit) - Open-source CLI and Claude Code plugin that posts test evidence on GitHub pull requests, such as demo videos, screenshots, benchmarks, and bug-fix tests that fail on the base branch and pass on the new one.
 
 ### Software / Test Data Management
 
 *   [Email Validation test addresses](https://email-validation.org/docs/test-addresses/) - Fixed synthetic email addresses and expected status, reason and action for signup and integration tests, with zero-credit sandbox requests and no mail-server contact; requires a valid API key.
+*   [LocIn CLI pseudo (⭐1)](https://github.com/LocIn-AI/locin-cli#pseudo) - Generates a lengthened, accented and a right-to-left pseudo-locale file from one JSON dictionary, keeping placeholders and plural branches, for CI tests through the app's own i18next setup. Runs offline with no account, and repeat runs are byte-identical.
 
 ### Software / Performance & Load Testing
 

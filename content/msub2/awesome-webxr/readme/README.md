@@ -37,9 +37,9 @@ All things WebXR.
 *   [Learning Resources](#learning-resources)
 *   [Monetization](#monetization)
 *   [Social Spaces](#social-spaces)
+*   [Video](#video)
 *   [Web3XR](#web3xr)
     *   [Galleries](#galleries)
-    *   [Realms](#realms)
 *   [YouTube](#youtube)
 
 ## Standout Projects
@@ -224,6 +224,13 @@ All things WebXR.
 *   [FRAME](https://framevr.io/) - A platform focused on enabling easy 3D collaborations in a virtual space.
 *   [Hubs](https://hubsfoundation.org/) - A community-owned platform for enabling users to gather and collaborate virtually, initially created by Mozilla.
 *   [w3dge](https://w3dge.io/) - A platform for gatherings and virtual showcases with AI integration.
+
+## Video
+
+*Projects centered around watching video in WebXR.*
+
+*   [AMANE](https://amane.harinezumi-m.org/) - A 4K VR video (SBS) publishing and viewing service. Watch published VR videos in the browser with WebXR, in the Meta Quest app, and on PC VR.
+*   [Wandless VR Video Player](https://cnghockey.github.io/wandless-vr-video-player/) - A free, open-source player for VR180 and flat video, controlled by hand tracking alone. Open it in the Meta Quest Browser and pick a video stored on the headset. A Windows PC can also stream a video library to it. [\[repo\] (⭐0)](https://github.com/cnghockey/wandless-vr-video-player)
 
 ## Web3XR
 

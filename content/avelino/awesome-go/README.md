@@ -6,6 +6,20 @@ A curated list of awesome Go frameworks, libraries and software
 
 [ Daily / [Weekly](/content/avelino/awesome-go/week/README.md) / [Overview](/content/avelino/awesome-go/readme/README.md) ]
 
+## [Jan 02, 2027](/content/2027/01/02/README.md)
+
+### Artificial Intelligence
+
+*   [talon (⭐19)](https://github.com/dativo-io/talon) - Self-hosted control plane that applies one company policy to LLM requests and MCP or HTTP actions, with budgets, PII blocking, human approval, and signed decision records.
+
+### Messaging
+
+*   [babelqueue-go (⭐2)](https://github.com/BabelQueue/babelqueue-go) - Codec and consumer runtime for a language-neutral JSON queue message envelope shared with PHP, Python, Node.js, Java and .NET.
+
+### Third-party APIs
+
+*   [gotero (⭐0)](https://github.com/aamoghS/gotero) - Client for the Zotero Web API v3 and Zotero desktop local API, with a command line tool.
+
 ## [Jan 01, 2027](/content/2027/01/01/README.md)
 
 ### Artificial Intelligence
@@ -154,7 +168,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ### Messaging
 
-*   [river (⭐6k)](https://github.com/riverqueue/river) - Fast and reliable background jobs on Postgres and SQLite, with transactional enqueueing, scheduling and a web UI.
+*   [river (⭐6.1k)](https://github.com/riverqueue/river) - Fast and reliable background jobs on Postgres and SQLite, with transactional enqueueing, scheduling and a web UI.
 
 ### Networking
 
@@ -465,7 +479,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ### Financial
 
-*   [canary (⭐15)](https://github.com/osauer/canary) - Clean-room client for the Interactive Brokers TWS socket protocol, in pkg/ibkr.
+*   [canary (⭐16)](https://github.com/osauer/canary) - Clean-room client for the Interactive Brokers TWS socket protocol, in pkg/ibkr.
 
 ### Forms
 
@@ -585,7 +599,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ### Standard CLI
 
-*   [gozen (⭐4)](https://github.com/tech-thinker/gozen) - gozen is a simplified golang MVC framework to generate projects and components with Support of REST, gRPC etc. Higly customizable and easy to add any api layer or worker.
+*   [gozen (⭐4)](https://github.com/tech-thinker/gozen) - gozen is a simplified golang MVC framework to generate projects and components with Support of REST, gRPC etc. Highly customizable and easy to add any api layer or worker.
 
 ## [Oct 10, 2026](/content/2026/10/10/README.md)
 
@@ -2451,7 +2465,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ### Distributed Systems
 
-*   [oras (⭐2.5k)](https://github.com/oras-project/oras) - CLI and library for OCI Artifacts in container registries.
+*   [oras (⭐2.6k)](https://github.com/oras-project/oras) - CLI and library for OCI Artifacts in container registries.
 
 ### Financial
 
@@ -3145,7 +3159,7 @@ A curated list of awesome Go frameworks, libraries and software
 
 ### Free e-books / Libraries for creating HTTP middleware
 
-*   [Build a blockchain from scratch in Go with gRPC (⭐555)](https://github.com/volodymyrprokopyuk/go-blockchain) - The foundational and practical guide for effectively learning and progressively building a blockchain from scratch in Go with gRPC.
+*   [Build a blockchain from scratch in Go with gRPC (⭐554)](https://github.com/volodymyrprokopyuk/go-blockchain) - The foundational and practical guide for effectively learning and progressively building a blockchain from scratch in Go with gRPC.
 
 ### Guided Learning / Libraries for creating HTTP middleware
 
@@ -7656,7 +7670,7 @@ A curated list of awesome Go frameworks, libraries and software
 *   [gocontracts (⭐119)](https://github.com/Parquery/gocontracts) - brings design-by-contract to Go by synchronizing the code with the documentation.
 *   [godal (⭐19)](https://github.com/mafulong/godal) - Generate orm models corresponding to golang by specifying sql ddl file, which can be used by gorm.
 *   [gonerics (⭐111)](https://github.com/bouk/gonerics) - Idiomatic Generics in Go.
-*   [gotests (⭐5.4k)](https://github.com/cweill/gotests) - Generate Go tests from your source code.
+*   [gotests (⭐5.3k)](https://github.com/cweill/gotests) - Generate Go tests from your source code.
 *   [gounit (⭐87)](https://github.com/hexdigest/gounit) - Generate Go tests using your own templates.
 *   [hasgo (⭐144)](https://github.com/DylanMeeus/hasgo) - Generate Haskell inspired functions for your slices.
 *   [TOML-to-Go](https://xuri.me/toml-to-go) - Translates TOML into a Go type in the browser instantly.

@@ -6,6 +6,26 @@ A curated list of awesome V frameworks, libraries, software and resources.
 
 [ Daily / [Weekly](/content/vlang/awesome-v/week/README.md) / [Overview](/content/vlang/awesome-v/readme/README.md) ]
 
+## [Jan 02, 2027](/content/2027/01/02/README.md)
+
+### Command-line
+
+*   [vlint (⭐0)](https://github.com/rad-ox/vlint) - Static AST and policy linter for V repositories covering C FFI, portability, build recipes, and `-gc none` memory hazards.
+*   [witty (⭐41)](https://github.com/witty-terminal/witty) - Native, GPU-accelerated cross-platform terminal emulator and embeddable engine written in V.
+
+### Game development
+
+*   [eos-v (⭐0)](https://github.com/asyncbtd/eos-v) - Epic Online Services API bindings for V.
+*   [steamworks-v (⭐0)](https://github.com/asyncbtd/steamworks-v) - Steamworks API bindings for V.
+
+### Utility
+
+*   [vstreamcheck (⭐0)](https://github.com/pranay0703/vstreamcheck) - Test stream readers with short reads, injected errors and file EOF.
+
+### Editor plugins / Helix
+
+*   [Helix (⭐47k)](https://github.com/helix-editor/helix) - A post-modern modal text editor with built-in V support via tree-sitter highlighting and the v-analyzer language server.
+
 ## [Dec 31, 2026](/content/2026/12/31/README.md)
 
 ### Web

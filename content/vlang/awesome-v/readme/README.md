@@ -123,6 +123,7 @@ A curated list of awesome V frameworks, libraries, software and resources.
 *   [vgoogle (⭐9)](https://github.com/changhz/vgoogle) - Make google search on the terminal.
 *   [vin (⭐10)](https://github.com/DeoDorqnt387/vin) - A Basic Command Line Interface for V.
 *   [vinit (⭐15)](https://github.com/pranavbaburaj/vinit) - A tool to generate v projects.
+*   [vlint (⭐0)](https://github.com/rad-ox/vlint) - Static AST and policy linter for V repositories covering C FFI, portability, build recipes, and `-gc none` memory hazards.
 *   [vLogQL (⭐17)](https://github.com/lmangani/vLogQL) - A tiny command-line utility to query LogQL APIs.
 *   [vlsh (⭐23)](https://github.com/vlshcc/vlsh) - \*nix Shell written in V (pipes, plugins, mux mode, etc).
 *   [vqrcode (⭐31)](https://github.com/carlosqsilva/vqrcode) - CLI for creating QR Codes.
@@ -131,6 +132,7 @@ A curated list of awesome V frameworks, libraries, software and resources.
 *   [vsqlite (⭐9)](https://github.com/quaesitor-scientiam/vsqlite) - SQLite CLI and module replacement written in pure V.
 *   [vWhois (⭐1)](https://github.com/davlgd/vWhois) - RDAP-first WHOIS client and library, with WHOIS fallback for top-level domains without RDAP.
 *   [vzcc (⭐29)](https://github.com/malisipi/vzcc) - A CLI cross-compiling tool based on Zig CC for V.
+*   [witty (⭐41)](https://github.com/witty-terminal/witty) - Native, GPU-accelerated cross-platform terminal emulator and embeddable engine written in V.
 *   [zilch (⭐4)](https://github.com/mike-ward/zilch) - An entertaining and amusing simulation of an installer.
 
 ### Editors
@@ -311,9 +313,11 @@ A curated list of awesome V frameworks, libraries, software and resources.
 
 *   [chipmunk2d (⭐4)](https://github.com/larpon/chipmunk2d) - V wrapper of the Chipmunk2D physics library.
 *   [engine (⭐45)](https://github.com/LouisSchmieder/engine) - WIP Vulkan in V.
+*   [eos-v (⭐0)](https://github.com/asyncbtd/eos-v) - Epic Online Services API bindings for V.
 *   [raylib.v (⭐70)](https://github.com/irishgreencitrus/raylib.v) - Updated V bindings for [raylib](https://www.raylib.com) with plans for complete cross-platform support.
 *   [sdl2test (⭐21)](https://github.com/nsauzede/sdl2test) - Exhaustive suite of tests and examples for SDL2 with V.
 *   [shy (⭐63)](https://github.com/Larpon/shy) - A foundation that helps you being creative in V.
+*   [steamworks-v (⭐0)](https://github.com/asyncbtd/steamworks-v) - Steamworks API bindings for V.
 *   [V\_ecs (⭐19)](https://github.com/mohamedLT/V_ecs) - ECS library made in V inspired by Bevy ECS.
 *   [vraylib (⭐7)](https://github.com/mohamedLT/vraylib) - A V wrapper for the awesome raylib library.
 *   [vraylib (⭐50)](https://github.com/MajorHard/vraylib) - V wrapper (bindings) for raylib, the C game development framework.
@@ -458,6 +462,7 @@ A curated list of awesome V frameworks, libraries, software and resources.
 *   [votp (⭐19)](https://github.com/OdaiGH/votp) - TOTP and HOTP implementation in v.
 *   [vpqc (⭐2)](https://github.com/vlang-science/vpqc) - V Post-Quantum Cryptography: pure-V FIPS 203 ML-KEM, FIPS 204/205, X25519+ML-KEM-768 hybrid, and NIST IR 8547 migration tooling.
 *   [vschema (⭐2)](https://github.com/gil-silva/vschema) - Fast JSON Schema validation.
+*   [vstreamcheck (⭐0)](https://github.com/pranay0703/vstreamcheck) - Test stream readers with short reads, injected errors and file EOF.
 
 ### Web
 
@@ -515,6 +520,10 @@ A curated list of awesome V frameworks, libraries, software and resources.
 
 *   [v-mode (⭐63)](https://github.com/damon-kwok/v-mode) - Emacs major mode for the V programming language.
 *   [vlang-mode.el (⭐14)](https://github.com/Naheel-Azawy/vlang-mode.el) - Emacs major mode for the V programming language.
+
+#### Helix
+
+*   [Helix (⭐47k)](https://github.com/helix-editor/helix) - A post-modern modal text editor with built-in V support via tree-sitter highlighting and the v-analyzer language server.
 
 #### Pulsar
 

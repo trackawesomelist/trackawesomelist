@@ -16,6 +16,7 @@ A curated list of awesome resources related to executable packing
 *   :notebook: [CAP - A context-aware framework for detection and analysis of packed malware](https://doi.org/10.1109/FIT63703.2024.10838408) (December 2024)  :star:
 *   :notebook: [Classification model of packed malware with attention mechanism](https://doi.org/10.1117/12.2683184) (June 2023)
 *   :notebook: [A comparative analysis of static and dynamic evasion techniques in packers for security product evaluation](https://doi.org/10.1109/ICoDSE68111.2025.11351851) (October 2025)  :star:
+*   :newspaper: [A comparison of static, dynamic, and hybrid analysis for malware detection](https://link.springer.com/article/10.1007/s11416-015-0261-z) (February 2017)
 *   :bookmark: [A core-structure-based automated analysis tool for commercial virtualization obfuscation deobfuscation](https://arxiv.org/abs/2605.30902) (May 2026)  :star:
 *   :newspaper: [Deep learning for cybersecurity classification: Utilizing depth-wise CNN and attention mechanism on VM-Obfuscated data](https://doi.org/10.3390/electronics13173393) (August 2024)  :star:
 *   :newspaper: [DeepVMUnProtect: Neural network-based recovery of VM-Protected Android Apps for semantics-aware malware detection](https://doi.org/10.1109/TIFS.2025.3550049) (March 2025)  :star:
@@ -29,9 +30,9 @@ A curated list of awesome resources related to executable packing
 *   :notebook: [Forced execution for malware protected by commercial virtualization obfuscators](https://doi.org/10.1145/3830454.3832741) (November 2026)  :star:
 *   :mortar\_board: [Generic malware unpacking: Existing solutions, requirements, new approach for Windows Malware](https://hdl.handle.net/20.500.11811/13547) (October 2025)  :star:
 *   :newspaper: [Gupacker: Generalized unpacking framework for Android Malware](https://doi.org/10.1109/TIFS.2025.3558592) (April 2025)  :star:
-*   :notebook: [Hide my payload: An empirical study of antimalware evasion tools](https://doi.org/10.1109/BigData59044.2023.10386838) (December 2023)  :star:
+*   :notebook: [Hide my payload: An empirical study of antimalware evasion tools](https://doi.org/10.1109/BigData59044.2023.10386838) (December 2023)
 *   :notebook: [Inspecting virtual machine diversification inside virtualization obfuscation](https://doi.org/10.1109/SP61157.2025.00071) (May 2025)  :star:
-*   :notebook: [Leveraging hardware performance counters for efficient classification of binary packers](https://doi.org/10.1109/TrustCom60117.2023.00252) (November 2023)  :star:
+*   :notebook: [Leveraging hardware performance counters for efficient classification of binary packers](https://doi.org/10.1109/TrustCom60117.2023.00252) (November 2023)
 *   :notebook: [Low-entropy packed binary detection via accurate hardware events profiling](https://doi.org/10.1109/HOST64725.2025.11050036) (May 2025)  :star:
 *   :newspaper: [Machine and deep learning for packing-based polymorphic malware detection: A KDD-based statistical and risk framework](https://doi.org/10.3389/frai.2026.1978488) (December 2026)  :star:
 *   :notebook: [A method for packed (and unpacked) malware detection by means of convolutional neural networks](https://doi.org/10.5220/0013210400003979) (June 2025)  :star:
@@ -40,14 +41,14 @@ A curated list of awesome resources related to executable packing
 *   :notebook: [Packed and unpacked malware detection by means of explainable federated machine learning](https://doi.org/10.5220/0014567500004103) (July 2026)  :star:
 *   :bookmark: [Packed malware detection using grayscale binary-to-image representations](https://arxiv.org/abs/2512.15414) (December 2025)  :star:
 *   :notebook: [Packer identification using grayscale images of binaries](https://doi.org/10.1109/CSR69374.2026.11759852) (August 2026)  :star:
-*   :notebook: [Packers and features: Efficacy of static analysis for packed Linux malware](https://doi.org/10.1109/ISDFS65363.2025.11012083) (April 2025)
+*   :notebook: [Packers and features: Efficacy of static analysis for packed Linux malware](https://doi.org/10.1109/ISDFS65363.2025.11012083) (April 2025)  :star:
 *   :notebook: [A packing-insensitive detection method for Android Malware based on image representation](https://doi.org/10.1109/APSEC66846.2025.00074) (December 2025)  :star:
 *   :newspaper: [Pinicorn: Towards automated dynamic analysis for unpacking 32-Bit PE malware](https://doi.org/10.3390/electronics13112081) (May 2024)  :star:
 *   :newspaper: [POS: A recognition method for packed software in opened-set scenario](https://doi.org/10.3390/electronics14224450) (November 2025)  :star:
 *   :bookmark: [Semantic validation of packer identification tools: Characterization, repair, and downstream impact](https://arxiv.org/abs/2605.25923) (May 2026)  :star:
 *   :notebook: [Staged LLM-Based original entry point identification using disassembled code](https://doi.org/10.1109/CANDAR68384.2025.00010) (November 2025)  :star:
 *   :mortar\_board: Static features exploration for executable packing with unsupervised learning (June 2023)  :star:
-*   :newspaper: [A taint analysis framework applied to Android applications in the packed state](https://doi.org/10.23919/JCC.2023.03.022) (March 2023)  :star:
+*   :newspaper: [A taint analysis framework applied to Android applications in the packed state](https://doi.org/10.23919/JCC.2023.03.022) (March 2023)
 *   :bookmark: [To unpack or not to unpack: Living with packers to enable dynamic analysis of Android Apps](https://arxiv.org/abs/2509.16340) (September 2025)  :star:
 *   :notebook: [Towards generic malware unpacking: A comprehensive study on the unpacking behavior of malicious run-time packers](https://doi.org/10.1007/978-3-031-47748-5_14) (November 2023)  :star:
 *   :newspaper: [UnSafengine64: A safengine unpacker for 64-Bit Windows Environments and detailed analysis results on safengine 2.4.0](https://doi.org/10.3390/s24030840) (January 2024)  :star:
@@ -252,7 +253,7 @@ A curated list of awesome resources related to executable packing
 *   :notebook: [Packed code detection using shannon entropy and homomorphic encrypted executables](https://ieeexplore.ieee.org/document/10793050) (October 2024)  :star:
 *   :newspaper: [Packed malware detection using entropy related analysis: A survey](https://www.semanticscholar.org/paper/7bc891420300f6e4c4d97d19a14d5c6a4dd422f0) (November 2015)
 *   :newspaper: [Packed malware variants detection using deep belief networks](https://www.matec-conferences.org/articles/matecconf/abs/2020/05/matecconf_cscns2020_02002/matecconf_cscns2020_02002.html) (March 2020)
-*   :bookmark: [PackHero: A scalable graph-based approach for efficient packer identification](https://re.public.polimi.it/handle/11311/1284225) (July 2025)  :star: :star:
+*   :bookmark: [PackHero: A scalable graph-based approach for efficient packer identification](https://re.public.polimi.it/handle/11311/1284225) (July 2025)  :star:
 *   :newspaper: [PE file features in detection of packed executables](https://www.ijcte.org/show-42-485-1.html) (January 2012)
 *   :newspaper: [Pitfalls in machine learning for computer security](https://dl.acm.org/doi/10.1145/3643456) (October 2024)  :star:
 *   :mortar\_board: [REFORM: A framework for malware packer analysis using information theory and statistical methods](https://scispace.com/papers/reform-a-framework-for-malware-packer-analysis-using-2muwuyaeox) (April 2010)
@@ -369,14 +370,14 @@ A curated list of awesome resources related to executable packing
 *   :bookmark: [MAB-Malware: A reinforcement learning framework for attacking static malware classifiers](https://arxiv.org/abs/2003.03100) (April 2021)  :star:
 *   :mortar\_board: [Malware detection through opcode sequence analysis using machine learning](https://api.semanticscholar.org/CorpusID:70282638) (June 2015)
 *   :notebook: [Malware family classification method based on static feature extraction](https://ieeexplore.ieee.org/document/8322598) (December 2017)
-*   :notebook: [MLxPack: Investigating the effects of packers on ML-based malware detection systems using static and dynamic traits](https://dl.acm.org/doi/10.1145/3494108.3522768) (May 2022)
+*   :notebook: [MLxPack: Investigating the effects of packers on ML-based malware detection systems using static and dynamic traits](https://dl.acm.org/doi/10.1145/3494108.3522768) (May 2022)  :star:
 *   :bookmark: [Novel feature extraction, selection and fusion for effective malware family classification](https://arxiv.org/abs/1511.04317) (March 2016)
 *   :newspaper: [On deceiving malware classification with section injection](https://arxiv.org/abs/2208.06092) (August 2022)
 *   :bookmark: [On evaluating adversarial robustness](https://arxiv.org/abs/1902.06705) (February 2019)
 *   :newspaper: [Opcode sequences as representation of executables for data-mining-based unknown malware detection](https://linkinghub.elsevier.com/retrieve/pii/S0020025511004336) (May 2013)
 *   :notebook: [Original entry point detection based on graph similarity](https://link.springer.com/chapter/10.1007/978-3-031-57537-2_22) (April 2024)  :star:
 *   :newspaper: [Potent and stealthy control flow obfuscation by stack based self-modifying code](http://ieeexplore.ieee.org/document/6473885/) (April 2013)
-*   :newspaper: [Practical attacks on machine learning: A case study on adversarial windows malware](https://arxiv.org/abs/2207.05548) (September 2022)  :star:
+*   :newspaper: [Practical attacks on machine learning: A case study on adversarial windows malware](https://arxiv.org/abs/2207.05548) (September 2022)
 *   :newspaper: [Sequential opcode embedding-based malware detection method](https://www.sciencedirect.com/science/article/pii/S0045790622000210) (March 2022)
 *   :notebook: [SoK: (state of) the art of war: Offensive techniques in binary analysis](https://ieeexplore.ieee.org/document/7546500) (May 2016)
 *   :notebook: [Static analysis method on portable executable files for REMNUX based malware identification](https://ieeexplore.ieee.org/document/8923331) (October 2019)
@@ -411,7 +412,7 @@ A curated list of awesome resources related to executable packing
 
 *   :newspaper: [2-SPIFF: A 2-stage packer identification method based on function call graph and file attributes](https://link.springer.com/article/10.1007/s10489-021-02347-w) (December 2021)  :star:
 *   :notebook: [Adversarial malware binaries: Evading deep learning for malware detection in executables](https://ieeexplore.ieee.org/document/8553214) (September 2018)  :star:
-*   :newspaper: [Analysis of machine learning approaches to packing detection](https://www.sciencedirect.com/science/article/pii/S0167404823004467) (October 2023)  :star: :star:
+*   :newspaper: [Analysis of machine learning approaches to packing detection](https://www.sciencedirect.com/science/article/pii/S0167404823004467) (October 2023)  :star:
 *   :newspaper: [Birds of a feature: Intrafamily clustering for version identification of packed malware](https://ieeexplore.ieee.org/document/8951062) (September 2020)
 *   :newspaper: [Bypassing anti-analysis of commercial protector methods using DBI tools](https://ieeexplore.ieee.org/document/9312198) (January 2021)  :star:
 *   :notebook: [A comprehensive solution for obfuscation detection and removal based on comparative analysis of deobfuscation tools](https://ieeexplore.ieee.org/document/9645824) (October 2021)
@@ -421,7 +422,7 @@ A curated list of awesome resources related to executable packing
 *   :newspaper: [Evading anti-malware engines with deep reinforcement learning](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=\&arnumber=8676031) (March 2019)
 *   :notebook: [Experimental toolkit for manipulating executable packing](https://link.springer.com/chapter/10.1007/978-3-031-61231-2_17) (June 2024)  :star:
 *   :newspaper: [Feature selection for malware detection based on reinforcement learning](https://ieeexplore.ieee.org/document/8920059) (December 2019)
-*   :notebook: [Generic black-box end-to-end attack against state of the art API call based malware classifiers](https://link.springer.com/chapter/10.1007/978-3-030-00470-5_23) (September 2018)  :star:
+*   :notebook: [Generic black-box end-to-end attack against state of the art API call based malware classifiers](https://link.springer.com/chapter/10.1007/978-3-030-00470-5_23) (September 2018)
 *   :bookmark: [Intriguing properties of neural networks](https://arxiv.org/abs/1312.6199) (February 2014)  :star:
 *   :bookmark: [Learning to evade static PE machine learning malware models via reinforcement learning](https://arxiv.org/abs/1801.08917) (January 2018)  :star:
 *   :notebook: [MetaAware: Identifying metamorphic malware](https://ieeexplore.ieee.org/document/4413007) (December 2007)
@@ -431,7 +432,7 @@ A curated list of awesome resources related to executable packing
 *   :notebook: [RePEF — A system for restoring packed executable file for malware analysis](https://ieeexplore.ieee.org/document/6016777) (July 2011)
 *   :notebook: [SoK: Automatic deobfuscation of virtualization-protected applications](https://dl.acm.org/doi/10.1145/3465481.3465772) (August 2021)  :star:
 *   :notebook: [A survey on machine learning-based detection and classification technology of malware](https://ieeexplore.ieee.org/document/9718826) (September 2021)
-*   :notebook: [Symbolic deobfuscation: From virtualized code back to the original](https://link.springer.com/chapter/10.1007/978-3-319-93411-2_17) (July 2018)  :star:
+*   :notebook: [Symbolic deobfuscation: From virtualized code back to the original](https://link.springer.com/chapter/10.1007/978-3-319-93411-2_17) (July 2018)
 *   :notebook: [Towards static analysis of virtualization-obfuscated binaries](https://ieeexplore.ieee.org/document/6385102) (October 2012)
 
 ### :package: Packers / After 2010
@@ -460,7 +461,7 @@ A curated list of awesome resources related to executable packing
 *   :notebook: [PackGenome: Automatically generating robust YARA rules for accurate malware packer detection](https://dl.acm.org/doi/10.1145/3576915.3616625) (November 2023)  :star:
 *   :newspaper: [A survey on run-time packers and mitigation techniques](https://link.springer.com/article/10.1007/s10207-023-00759-y) (November 2023)  :star:
 *   :notebook: [Symbolic execution of obfuscated code](https://dl.acm.org/doi/10.1145/2810103.2813663) (October 2015)
-*   :notebook: [VMHunt: A verifiable approach to partially-virtualized binary code simplification](https://dl.acm.org/doi/10.1145/3243734.3243827) (October 2018)  :star:
+*   :notebook: [VMHunt: A verifiable approach to partially-virtualized binary code simplification](https://dl.acm.org/doi/10.1145/3243734.3243827) (October 2018)
 
 ### :bookmark_tabs: Datasets / Scientific Research
 
@@ -595,7 +596,7 @@ A curated list of awesome resources related to executable packing
 ### :books: Literature / Scientific Research
 
 *   :mortar\_board: [Detecting packed PE files: Executable file analysis for the Windows operating system](https://uia.brage.unit.no/uia-xmlui/handle/11250/2823655) (June 2021)  :star:
-*   :mortar\_board: [Experimental toolkit for studying executable packing - Analysis of the state-of-the-art packing detection techniques](https://dial.uclouvain.be/memoire/ucl/en/object/thesis%3A35692) (June 2022)  :star:
+*   :mortar\_board: [Experimental toolkit for studying executable packing - Analysis of the state-of-the-art packing detection techniques](https://dial.uclouvain.be/memoire/ucl/en/object/thesis%3A35692) (June 2022)
 *   :notebook: [A generic approach to automatic deobfuscation of executable code](https://ieeexplore.ieee.org/document/7163054) (May 2015)  :star:
 *   :newspaper: [Malware analysis using multiple API sequence mining control flow graph](https://arxiv.org/abs/1707.02691) (July 2017)
 *   :notebook: [Obfuscation-resilient executable payload extraction from packed malware](https://www.usenix.org/conference/usenixsecurity21/presentation/cheng-binlin) (August 2021)  :star:
@@ -620,7 +621,7 @@ A curated list of awesome resources related to executable packing
 
 ### :books: Literature / Scientific Research
 
-*   :newspaper: [Effective, efficient, and robust packing detection and classification](http://www.sciencedirect.com/science/article/pii/S0167404818311040) (May 2019)  :star: :star: :star:
+*   :newspaper: [Effective, efficient, and robust packing detection and classification](http://www.sciencedirect.com/science/article/pii/S0167404818311040) (May 2019)  :star: :star:
 *   :notebook: [Syntia: Synthesizing the semantics of obfuscated code](https://www.usenix.org/conference/usenixsecurity17/technical-sessions/presentation/blazytko) (August 2017)
 
 ### :bookmark_tabs: Datasets / Scientific Research
@@ -915,7 +916,7 @@ A curated list of awesome resources related to executable packing
 *   :newspaper: [Two techniques for detecting packed portable executable files](https://ieeexplore.ieee.org/document/6636333) (June 2013)
 *   :newspaper: [Unpacking techniques and tools in malware analysis](https://www.scientific.net/AMM.198-199.343) (September 2012)
 *   :newspaper: [Using entropy analysis to find encrypted and packed malware](https://ieeexplore.ieee.org/document/4140989) (March 2007)
-*   :notebook: [VMAttack: Deobfuscating virtualization-based packed binaries](https://dl.acm.org/doi/10.1145/3098954.3098995) (August 2017)  :star:
+*   :notebook: [VMAttack: Deobfuscating virtualization-based packed binaries](https://dl.acm.org/doi/10.1145/3098954.3098995) (August 2017)
 
 ## [Feb 28 - Mar 06, 2022](/content/2022/9/README.md)
 
